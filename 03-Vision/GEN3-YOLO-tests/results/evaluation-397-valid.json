@@ -1,0 +1,260 @@
+{
+  "old_yolo11n_v0_50ep": {
+    "mAP50": 0.706,
+    "mAP50_95": 0.5,
+    "found": {
+      "greenlight": [
+        58,
+        82
+      ],
+      "greenlight_car": [
+        26,
+        51
+      ],
+      "redlight": [
+        138,
+        175
+      ],
+      "redlight_car": [
+        67,
+        100
+      ],
+      "yellowlight_car": [
+        9,
+        20
+      ],
+      "zebracrossing": [
+        244,
+        333
+      ]
+    },
+    "pedestrian_red_announced_green": [
+      1,
+      175
+    ],
+    "images_with_false_pedestrian_green": [
+      5,
+      397
+    ],
+    "median_inference_ms_server_cpu": 95
+  },
+  "old_yolo11n_v1": {
+    "mAP50": 0.675,
+    "mAP50_95": 0.446,
+    "found": {
+      "greenlight": [
+        55,
+        82
+      ],
+      "greenlight_car": [
+        27,
+        51
+      ],
+      "redlight": [
+        132,
+        175
+      ],
+      "redlight_car": [
+        60,
+        100
+      ],
+      "yellowlight_car": [
+        9,
+        20
+      ],
+      "zebracrossing": [
+        215,
+        333
+      ]
+    },
+    "pedestrian_red_announced_green": [
+      3,
+      175
+    ],
+    "images_with_false_pedestrian_green": [
+      5,
+      397
+    ],
+    "median_inference_ms_server_cpu": 96
+  },
+  "old_yolo11s_v2": {
+    "mAP50": 0.735,
+    "mAP50_95": 0.503,
+    "found": {
+      "greenlight": [
+        62,
+        82
+      ],
+      "greenlight_car": [
+        26,
+        51
+      ],
+      "redlight": [
+        144,
+        175
+      ],
+      "redlight_car": [
+        65,
+        100
+      ],
+      "yellowlight_car": [
+        10,
+        20
+      ],
+      "zebracrossing": [
+        246,
+        333
+      ]
+    },
+    "pedestrian_red_announced_green": [
+      1,
+      175
+    ],
+    "images_with_false_pedestrian_green": [
+      4,
+      397
+    ],
+    "median_inference_ms_server_cpu": 245
+  },
+  "old_yolo11m_v3": {
+    "mAP50": 0.73,
+    "mAP50_95": 0.489,
+    "found": {
+      "greenlight": [
+        54,
+        82
+      ],
+      "greenlight_car": [
+        28,
+        51
+      ],
+      "redlight": [
+        140,
+        175
+      ],
+      "redlight_car": [
+        69,
+        100
+      ],
+      "yellowlight_car": [
+        9,
+        20
+      ],
+      "zebracrossing": [
+        213,
+        333
+      ]
+    },
+    "pedestrian_red_announced_green": [
+      2,
+      175
+    ],
+    "images_with_false_pedestrian_green": [
+      7,
+      397
+    ],
+    "median_inference_ms_server_cpu": 696
+  },
+  "coco_yolo11n": {
+    "traffic_lights_found_any_colour": [
+      49,
+      428
+    ]
+  },
+  "coco_yolo26m": {
+    "traffic_lights_found_any_colour": [
+      105,
+      428
+    ]
+  },
+  "coco_yolo26n": {
+    "traffic_lights_found_any_colour": [
+      52,
+      428
+    ]
+  },
+  "coco_yolo26s": {
+    "traffic_lights_found_any_colour": [
+      95,
+      428
+    ]
+  },
+  "yolo11n_gen3": {
+    "mAP50": 0.764,
+    "mAP50_95": 0.549,
+    "found": {
+      "greenlight": [
+        58,
+        82
+      ],
+      "greenlight_car": [
+        28,
+        51
+      ],
+      "redlight": [
+        147,
+        175
+      ],
+      "redlight_car": [
+        73,
+        100
+      ],
+      "yellowlight_car": [
+        11,
+        20
+      ],
+      "zebracrossing": [
+        258,
+        333
+      ]
+    },
+    "pedestrian_red_announced_green": [
+      4,
+      175
+    ],
+    "images_with_false_pedestrian_green": [
+      12,
+      397
+    ],
+    "median_inference_ms_server_cpu": 85
+  },
+  "yolo26s_gen3": {
+    "mAP50": 0.792,
+    "mAP50_95": 0.594,
+    "found": {
+      "greenlight": [
+        64,
+        82
+      ],
+      "greenlight_car": [
+        30,
+        51
+      ],
+      "redlight": [
+        157,
+        175
+      ],
+      "redlight_car": [
+        76,
+        100
+      ],
+      "yellowlight_car": [
+        10,
+        20
+      ],
+      "zebracrossing": [
+        269,
+        333
+      ]
+    },
+    "pedestrian_red_announced_green": [
+      0,
+      175
+    ],
+    "images_with_false_pedestrian_green": [
+      8,
+      397
+    ],
+    "median_inference_ms_server_cpu": 204
+  }
+}
