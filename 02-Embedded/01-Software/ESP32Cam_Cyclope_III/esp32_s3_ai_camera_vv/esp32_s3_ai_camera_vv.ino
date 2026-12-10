@@ -1,20 +1,15 @@
-/*
-void setup() {
-  Serial.begin(115200);
-  delay(1000);
-
-  Serial.println("DFR1154 : connexion reussie !");
-}
-*/
-/*
-void loop() {
-  Serial.println("La camera fonctionne !");
-  delay(2000);
-}
-*/
 #include "esp_camera.h"
 #include <WiFi.h>
 #include <WebServer.h>
+
+#include "img_converters.h"
+
+#include "esp_https_server.h"
+#include "certificates.h"
+#include <string.h>
+
+httpd_handle_t httpsServer = NULL;
+esp_err_t handleHttpsStream(httpd_req_t *req);
 
 //brochage DFR1154
 #define PWDN_GPIO_NUM   -1
@@ -48,7 +43,7 @@ const char* password = "sbmw5997";//sbmw5997
 //https://adresseIP/           //lien pour vérifier connexion
 //https://adresseIP/capture    //lien pour demander image
 //https://adresseIP/stream     //lien pour demander flux video
-
+//https://192.168.154.197/stream
 
 //serveur HTTP
 WebServer server(80); //80 pour http...
@@ -82,8 +77,9 @@ bool initCamera() {
   config.xclk_freq_hz = 20000000;
   config.pixel_format = PIXFORMAT_JPEG;
 
-  config.frame_size = FRAMESIZE_QVGA;
-  config.jpeg_quality = 12;
+  //config.frame_size = FRAMESIZE_VGA; //resolution 640x480
+  config.frame_size = FRAMESIZE_XGA; //resolution 1024x768
+  config.jpeg_quality = 5; //12
   config.fb_count = 1;
   config.fb_location = CAMERA_FB_IN_PSRAM;
   config.grab_mode = CAMERA_GRAB_WHEN_EMPTY;
@@ -91,17 +87,89 @@ bool initCamera() {
   return esp_camera_init(&config) == ESP_OK;
 }
 
-//c'est pour la page d'acceuil
+//fonction pour la page d'acceuil
 void handleRoot() {
   server.send(200, "text/plain","serveur HTTP DFR1154 ok");//200 est la reponse HTTP pour dire que la requete a reussie
 }
 
-//capture et envoie 1 image JPEG
+//Page d'accueil HTTPS
+esp_err_t handleHttpsRoot(httpd_req_t *req)
+{
+    const char *message = "Serveur HTTPS Cyclope OK";
+
+    httpd_resp_set_type(req, "text/plain");
+    return httpd_resp_send(req, message, HTTPD_RESP_USE_STRLEN);
+}
+
+
+//Demarrage du serveur HTTPS
+bool startHttpsServer()
+{
+    httpd_ssl_config_t config = HTTPD_SSL_CONFIG_DEFAULT();
+
+    //Certificat et cle privee
+    config.servercert = (const uint8_t *)server_cert;
+    config.servercert_len = strlen(server_cert) + 1;
+
+    config.prvtkey_pem = (const uint8_t *)server_key;
+    config.prvtkey_len = strlen(server_key) + 1;
+
+    //Demarrage du serveur
+    esp_err_t ret = httpd_ssl_start(&httpsServer, &config);
+
+    if (ret != ESP_OK)
+    {
+      Serial.printf("Erreur route HTTPS /stream : %d\n", ret);
+      httpd_ssl_stop(httpsServer);
+      httpsServer = NULL;
+      return false;
+    }
+
+    //Creation route /
+    httpd_uri_t root = {};
+    root.uri = "/";
+    root.method = HTTP_GET;
+    root.handler = handleHttpsRoot;
+    root.user_ctx = NULL;
+
+    ret = httpd_register_uri_handler(httpsServer, &root);
+
+    if (ret != ESP_OK)
+    {
+        Serial.printf("Erreur route HTTPS : %d\n", ret);
+        httpd_ssl_stop(httpsServer);
+        httpsServer = NULL;
+        return false;
+    }
+
+    Serial.println("Serveur HTTPS demarre sur le port 443");
+
+    //Creation route /stream
+    httpd_uri_t stream = {};
+    stream.uri = "/stream";
+    stream.method = HTTP_GET;
+    stream.handler = handleHttpsStream;
+    stream.user_ctx = NULL;
+
+    ret = httpd_register_uri_handler(httpsServer, &stream);
+
+    if (ret != ESP_OK)
+    {
+        Serial.printf("Erreur route HTTPS /stream : %d\n", ret);
+        return false;
+    }
+
+    Serial.println("Route HTTPS /stream disponible");
+
+    return true;
+}
+
+//capture et envoie 1 image JPEG via http
 void handleCapture() {
   camera_fb_t *fb = esp_camera_fb_get();
 
   if (!fb) {
-    server.send(500, "text/plain", "erreur capture");//500 pour erreur internbe serveur
+    server.send(500, "text/plain", "erreur capture");//500 pour erreur interne serveur
     return;
   }
 
@@ -120,6 +188,8 @@ void handleCapture() {
 
   Serial.println("image envoyee");
 }
+
+
 
 //envoi continu d'images JPEG (flux MJPEG)
 void handleStream() {
@@ -163,16 +233,193 @@ void handleStream() {
     esp_camera_fb_return(fb);
 
     //delay pause entre deux images
-    delay(33);//en ms (pour 30fps => 33)
+    //delay(33);//en ms (pour 30fps => 33)
+    //delay(100);//10fps
+    delay(200);//5fps
   }
 
   client.stop();
   Serial.println("client deconnecte du stream");
 }
 
+//Flux video HTTPS
+esp_err_t handleHttpsStream(httpd_req_t *req)
+{
+    esp_err_t ret;
+
+    //Type de reponseflux MJPEG
+    httpd_resp_set_type(req, "multipart/x-mixed-replace; boundary=frame");
+    httpd_resp_set_hdr(req, "Cache-Control", "no-cache");
+    httpd_resp_set_hdr(req, "Access-Control-Allow-Origin", "*");
+
+    while (true)
+    {
+        camera_fb_t *fb = esp_camera_fb_get();
+
+        if (!fb)
+        {
+            Serial.println("Erreur capture image");
+            delay(100);
+            continue;
+        }
+
+        //Entete de la partie JPEG
+        char partHeader[128];
+
+        snprintf(partHeader, sizeof(partHeader),
+                 "--frame\r\n"
+                 "Content-Type: image/jpeg\r\n"
+                 "Content-Length: %u\r\n\r\n",
+                 (unsigned int)fb->len);
+
+        //Envoi entete
+        ret = httpd_resp_send_chunk(req, partHeader, strlen(partHeader));
+
+        //Envoi image JPEG
+        if (ret == ESP_OK)
+        {
+            ret = httpd_resp_send_chunk(
+                req,
+                (const char *)fb->buf,
+                fb->len
+            );
+        }
+
+        //Fin de la partie
+        if (ret == ESP_OK)
+        {
+            ret = httpd_resp_send_chunk(req, "\r\n", 2);
+        }
+
+        //Liberation buffer camera
+        esp_camera_fb_return(fb);
+
+        if (ret != ESP_OK)
+        {
+            Serial.println("Client deconnecte stream HTTPS");
+            break;
+        }
+        delay(200);//5fps
+    }
+
+    return ret;
+}
+
+/*
+void handleStream() {
+  WiFiClient client = server.client();
+
+  client.println("HTTP/1.1 200 OK");
+  client.println("Content-Type: multipart/x-mixed-replace; boundary=frame");
+  client.println("Access-Control-Allow-Origin: *");
+  client.println("Cache-Control: no-cache");
+  client.println("Connection: close");
+  client.println();
+
+  while (client.connected()) {
+
+    //Capture en XGA : 1024 x 768
+    camera_fb_t *fb = esp_camera_fb_get();
+
+    if (!fb) {
+      Serial.println("Erreur capture image");
+      delay(100);
+      continue;
+    }
+
+    int srcW = fb->width;
+    int srcH = fb->height;
+
+    const int largeur = 640;
+    const int hauteur = 640;
+
+    if (srcW < largeur || srcH < hauteur) {
+      esp_camera_fb_return(fb);
+      Serial.println("Dimensions insuffisantes");
+      break;
+    }
+
+    //Allocationbuffer RGB
+    uint8_t *rgb = (uint8_t*)ps_malloc(srcW * srcH * 3);
+
+    if (rgb == NULL) {
+      esp_camera_fb_return(fb);
+      Serial.println("Erreur allocation RGB");
+      break;
+    }
+
+    //Decodage JPEG vers RGB888
+    bool decoded = fmt2rgb888(fb->buf,fb->len,PIXFORMAT_JPEG,rgb);
+
+    esp_camera_fb_return(fb);
+
+    if (!decoded) {
+      free(rgb);
+      Serial.println("Erreur decodage JPEG");
+      delay(100);
+      continue;
+    }
+
+    int x_depart = (srcW - largeur) / 2;
+    int y_depart = (srcH - hauteur) / 2;
+
+    //Allocation du buffer recadr
+    uint8_t *crop = (uint8_t*)ps_malloc(largeur * hauteur * 3);
+
+    if (crop == NULL) {
+      free(rgb);
+      Serial.println("Erreur allocation crop");
+      break;
+    }
+
+    //Copie de la zone centrale
+    for (int y = 0; y < hauteur; y++) {
+      memcpy(
+        crop + y * largeur * 3,
+        rgb + ((y + y_depart) * srcW + x_depart) * 3,
+        largeur * 3
+      );
+    }
+
+    free(rgb);
+
+    //Rencodage en JPEG
+    uint8_t *jpeg = NULL;
+    size_t jpeg_len = 0;
+
+    bool encoded = fmt2jpg(crop,largeur * hauteur * 3,largeur,hauteur,PIXFORMAT_RGB888,5,&jpeg,&jpeg_len);//12
+
+    free(crop);
+
+    if (!encoded || jpeg == NULL) {
+      Serial.println("Erreur encodage JPEG");
+      delay(100);
+      continue;
+    }
+
+    //Envoi de l'image recadrée
+    client.println("--frame");
+    client.println("Content-Type: image/jpeg");
+    client.printf("Content-Length: %u\r\n", (unsigned int)jpeg_len);
+    client.println();
+
+    client.write(jpeg, jpeg_len);
+    client.println();
+
+    free(jpeg);
+
+    delay(100); //10 FPS
+  }
+
+  client.stop();
+  Serial.println("Client deconnecte du stream");
+}
+*/
 void setup() {
   Serial.begin(115200);
 
+  //Init Camera
+  ///////////////////////////////////////////////////
   Serial.println("init camera...");
 
   if (!initCamera()) {
@@ -180,8 +427,14 @@ void setup() {
     return;
   }
 
-  Serial.println("camera initialisee");
+  sensor_t *s = esp_camera_sensor_get();
 
+  s->set_vflip(s, 1);   //Inversion verticale
+
+  Serial.println("camera initialisee");
+  ///////////////////////////////////////////////////
+  //Init Serveur
+  ///////////////////////////////////////////////////
   WiFi.begin(ssid, password);
 
   Serial.print("connexion wifi");
@@ -191,18 +444,24 @@ void setup() {
     Serial.print(".");
   }
 
+  if (WiFi.status() == WL_CONNECTED)
+  {
+    startHttpsServer();
+  }
+
   Serial.println("\nwifi connecte");
   Serial.print("adresse ip:");
   Serial.println(WiFi.localIP());
 
   server.on("/", HTTP_GET, handleRoot);
   server.on("/capture", HTTP_GET, handleCapture);
-
-  server.on("/stream", HTTP_GET, handleStream);////
+  server.on("/stream", HTTP_GET, handleStream);
 
   server.begin();
 
   Serial.println("serveur http demarre");
+  ///////////////////////////////////////////////////
+  WiFi.localIP();
 }
 
 void loop() {
