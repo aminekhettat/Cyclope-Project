@@ -137,12 +137,20 @@ jobs:
     runs-on: ubuntu-latest
     # Trial period: failures are non-blocking until the product owner enables this gate.
     continue-on-error: true
-    timeout-minutes: 35
+    timeout-minutes: 45
     defaults:
       run:
         working-directory: 05-MobilApp/Android/NavigationLab/cyclope-navigation
     steps:
       - uses: actions/checkout@v4
+
+      # The emulator image + AVD need several GB: free disk space first
+      # (same as the AntennaPod emulator CI, which boots fine on ubuntu-latest).
+      - name: Remove unused packages to save disk space
+        run: |
+          df -h /
+          sudo apt-get remove -y firefox google-chrome-stable microsoft-edge-stable snapd azure-cli || true
+          df -h /
 
       - name: Enable KVM (hardware acceleration for the emulator)
         run: |
@@ -169,12 +177,16 @@ jobs:
       - name: Build app and instrumented test APKs
         run: ./gradlew --no-daemon :app:assembleDebug :app:assembleDebugAndroidTest
 
-      - name: Run app connectedCheck on Android 35
+      # aosp_atd = "Automated Test Device" image: no Google apps, made for headless CI, boots much
+      # faster than google_apis (which timed out). Options copied from a CI known to work on ubuntu-latest.
+      - name: Run app connectedCheck on Android 36 (ATD image)
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 35
-          target: google_apis
+          api-level: 36
+          target: aosp_atd
           arch: x86_64
+          channel: canary
+          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           disable-animations: true
           emulator-boot-timeout: 900
           working-directory: 05-MobilApp/Android/NavigationLab/cyclope-navigation
