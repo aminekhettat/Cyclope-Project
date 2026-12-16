@@ -150,4 +150,21 @@ class InstructionFormatter(private val lang: Lang = Lang.FR) {
 
     fun gpsRecovered(): String =
         if (lang == Lang.FR) "Signal GPS retrouvé." else "GPS signal recovered."
+
+    /** "Passage piéton dans 20 mètres, avec feu." / "Street crossing in 10 meters." */
+    fun crossing(c: Crossing, distanceM: Double): String {
+        val fr = lang == Lang.FR
+        val what = when {
+            c.zebra && fr -> "Passage piéton"
+            c.zebra -> "Zebra crossing"
+            fr -> "Traversée de rue"
+            else -> "Street crossing"
+        }
+        val lights = when {
+            !c.signals -> ""
+            fr -> ", avec feu"
+            else -> ", with traffic lights"
+        }
+        return if (fr) "$what dans ${distance(distanceM)}$lights." else "$what in ${distance(distanceM)}$lights."
+    }
 }

@@ -1,0 +1,78 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API (hand-made fixture)",
+  "osm3s": {
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 103,
+      "lat": 48.7108993,
+      "lon": 2.17,
+      "tags": {
+        "highway": "crossing",
+        "crossing": "traffic_signals",
+        "crossing:markings": "zebra",
+        "crossing:signals": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 102,
+      "lat": 48.7104497,
+      "lon": 2.17,
+      "tags": {
+        "highway": "crossing",
+        "crossing": "uncontrolled"
+      }
+    },
+    {
+      "type": "node",
+      "id": 999,
+      "lat": 48.7105,
+      "lon": 2.1702,
+      "tags": {
+        "highway": "crossing",
+        "crossing": "zebra"
+      }
+    },
+    {
+      "type": "node",
+      "id": 555,
+      "lat": 48.7106,
+      "lon": 2.1703,
+      "tags": {
+        "highway": "crossing",
+        "crossing": "traffic_signals",
+        "crossing_ref": "zebra"
+      }
+    },
+    {
+      "type": "node",
+      "id": 777,
+      "lat": 48.7107,
+      "lon": 2.1704,
+      "tags": {
+        "highway": "crossing",
+        "crossing:markings": "zebra:bicolour",
+        "crossing:signals": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 666,
+      "lat": 48.7101,
+      "lon": 2.1705
+    },
+    {
+      "type": "way",
+      "id": 888,
+      "nodes": [102, 103],
+      "tags": {
+        "highway": "footway",
+        "footway": "crossing"
+      }
+    }
+  ]
+}

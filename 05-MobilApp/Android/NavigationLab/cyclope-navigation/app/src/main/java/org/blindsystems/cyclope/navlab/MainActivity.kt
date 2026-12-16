@@ -19,12 +19,15 @@ import androidx.core.content.FileProvider
 import org.blindsystems.cyclope.voicekit.android.VoiceAccessibility
 import org.blindsystems.cyclope.navigation.core.AddressSelector
 import org.blindsystems.cyclope.navigation.core.ButtonEvent
+import org.blindsystems.cyclope.navigation.core.Crossing
 import org.blindsystems.cyclope.navigation.core.GeoPoint
 import org.blindsystems.cyclope.navigation.core.GuidanceEvent
 import org.blindsystems.cyclope.navigation.core.NominatimClient
 import org.blindsystems.cyclope.navigation.core.OsrmClient
+import org.blindsystems.cyclope.navigation.core.OverpassClient
 import org.blindsystems.cyclope.navigation.core.Place
 import org.blindsystems.cyclope.navigation.core.Priority
+import org.blindsystems.cyclope.navigation.core.Route
 import org.blindsystems.cyclope.navigation.core.RouteFollower
 import org.blindsystems.cyclope.navigation.core.RouteSimulator
 import org.blindsystems.cyclope.navigation.positioning.PositionRecorder
@@ -61,6 +64,7 @@ class MainActivity : Activity() {
     private val main = Handler(Looper.getMainLooper())
     private val nominatim = NominatimClient(USER_AGENT)
     private val osrm = OsrmClient(USER_AGENT)
+    private val overpass = OverpassClient(USER_AGENT)
 
     private lateinit var tvSources: TextView
     private lateinit var tvNav: TextView
@@ -346,10 +350,12 @@ class MainActivity : Activity() {
         thread {
             try {
                 val route = osrm.route(from, dest.point)
+                val crossings = crossingsFor(route)
                 runOnUiThread {
-                    val f = RouteFollower(route)
+                    val f = RouteFollower(route, crossings = crossings)
                     follower = f
                     appendNav("  route: ${route.steps.size} steps, ${route.distanceM.toInt()} m. Walk, or press \"Simulate walk\".")
+                    appendNav("  crossings on the route: ${crossings.size} (${crossings.count { it.zebra }} zebra)")
                     f.start().forEach { voice.speak(it.message, it.priority) }
                 }
             } catch (e: Exception) {
@@ -365,8 +371,9 @@ class MainActivity : Activity() {
         thread {
             try {
                 val route = osrm.route(from, dest.point)
+                val crossings = crossingsFor(route)
                 runOnUiThread {
-                    val f = RouteFollower(route)
+                    val f = RouteFollower(route, crossings = crossings)
                     follower = f
                     f.start().forEach { voice.speak(it.message, it.priority) }
                 }
@@ -377,6 +384,15 @@ class MainActivity : Activity() {
             }
         }
     }
+
+    /** Crossing announcements are a bonus: if Overpass fails, the guidance still works without them. */
+    private fun crossingsFor(route: Route): List<Crossing> =
+        try {
+            overpass.crossingsOnRoute(route)
+        } catch (e: Exception) {
+            runOnUiThread { appendNav("! Overpass error (no crossing announcements): ${e.message}") }
+            emptyList()
+        }
 
     private fun startSimulation() {
         val f = follower ?: run { toast("Compute a route first (search, then Long press to choose)"); return }

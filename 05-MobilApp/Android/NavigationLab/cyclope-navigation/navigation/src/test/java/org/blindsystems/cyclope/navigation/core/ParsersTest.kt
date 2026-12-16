@@ -72,7 +72,7 @@ class ParsersTest {
         client.route(GeoPoint(48.71, 2.17), GeoPoint(48.72, 2.18))
         assertEquals(
             "https://routing.openstreetmap.de/routed-foot/route/v1/foot/2.170000,48.710000;2.180000,48.720000" +
-                "?overview=full&geometries=geojson&steps=true",
+                    "?overview=full&geometries=geojson&steps=true&annotations=nodes",
             seenUrl,
         )
     }

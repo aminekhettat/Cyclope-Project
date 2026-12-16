@@ -23,6 +23,9 @@ sealed class GuidanceEvent {
     data class GpsWeak(val accuracyM: Double, override val message: String,
                        override val priority: Priority = Priority.WARNING) : GuidanceEvent()
     data class GpsRecovered(override val message: String, override val priority: Priority = Priority.INFO) : GuidanceEvent()
+    /** "Passage piéton dans 20 mètres." (crossing from OpenStreetMap, see Crossings.kt) */
+    data class CrossingAhead(val crossing: Crossing, val distanceM: Double, override val message: String,
+                             override val priority: Priority = Priority.INSTRUCTION) : GuidanceEvent()
 }
 
 /** Tuning values. Defaults are first guesses for a pedestrian; to be validated by field tests. */
@@ -49,6 +52,8 @@ data class FollowerConfig(
     val combineDistanceM: Double = 20.0,
     /** After a weak-GPS warning, "GPS recovered" needs at least this accuracy (hysteresis: no on/off flapping). */
     val gpsRecoveredAccuracyM: Double = 25.0,
+    /** A pedestrian crossing on the route is announced once, when it is this close. */
+    val crossingAnnounceM: Double = 20.0,
 )
 
 /** Snapshot for the UI / logs. */
@@ -75,9 +80,21 @@ class RouteFollower(
     val route: Route,
     private val formatter: InstructionFormatter = InstructionFormatter(),
     private val config: FollowerConfig = FollowerConfig(),
+    /** Pedestrian crossings on the route, in walking order (OverpassClient.crossingsOnRoute). */
+    val crossings: List<Crossing> = emptyList(),
 ) {
     private val geometry = RouteGeometry(route.geometry)
     private val steps = route.steps
+
+    /** Distance along the route of each crossing (same order as [crossings]). */
+    val crossingAlongM: DoubleArray = DoubleArray(crossings.size).also { arr ->
+        var prev = 0.0
+        for (i in crossings.indices) {
+            arr[i] = geometry.locate(crossings[i].point, minAlongM = prev - 1.0).alongM
+            prev = arr[i]
+        }
+    }
+    private var nextCrossing = 0
 
     /** Distance along the route at which each step's manoeuvre happens. */
     val stepAlongM: DoubleArray = DoubleArray(steps.size).also { arr ->
@@ -193,6 +210,17 @@ class RouteFollower(
                 events += GuidanceEvent.Prepare(nextStep, toNext, prepareMessage(nextStep, toNext))
             }
             break
+        }
+
+        // 5. Pedestrian crossings: each one is announced once, when it gets close
+        while (!arrived && nextCrossing < crossings.size) {
+            val toCrossing = crossingAlongM[nextCrossing] - lastAlong
+            if (toCrossing > config.crossingAnnounceM) break
+            if (toCrossing >= 0.0) { // < 0: already walked past it (e.g. GPS jump), too late to warn
+                val c = crossings[nextCrossing]
+                events += GuidanceEvent.CrossingAhead(c, toCrossing, formatter.crossing(c, toCrossing))
+            }
+            nextCrossing++
         }
         return events
     }

@@ -29,6 +29,11 @@ data class Route(
     /** Full geometry of the route (overview=full). */
     val geometry: List<GeoPoint>,
     val steps: List<RouteStep>,
+    /**
+     * OpenStreetMap node ids of the route, in walking order (OSRM annotations=nodes).
+     * Used to find the pedestrian crossings that are really ON the route.
+     */
+    val nodeIds: List<Long> = emptyList(),
 )
 
 /**

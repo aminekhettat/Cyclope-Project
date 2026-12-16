@@ -10,6 +10,7 @@ import kotlinx.serialization.json.intOrNull
 import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
+import kotlinx.serialization.json.longOrNull
 import java.io.IOException
 import java.util.Locale
 
@@ -31,7 +32,8 @@ class OsrmClient(
     fun route(from: GeoPoint, to: GeoPoint): Route {
         val url = String.format(
             Locale.US,
-            "%s/route/v1/foot/%.6f,%.6f;%.6f,%.6f?overview=full&geometries=geojson&steps=true",
+            // annotations=nodes: OSM node ids of the route, needed to find the crossings on it.
+            "%s/route/v1/foot/%.6f,%.6f;%.6f,%.6f?overview=full&geometries=geojson&steps=true&annotations=nodes",
             baseUrl, from.lon, from.lat, to.lon, to.lat,
         )
         limiter.acquire()
@@ -54,14 +56,21 @@ object OsrmParser {
         val r = root["routes"]?.jsonArray?.firstOrNull()?.jsonObject ?: throw IOException("OSRM: no route found")
 
         val geometry = r["geometry"]!!.jsonObject["coordinates"]!!.jsonArray.map { lonLat(it.jsonArray) }
-        val steps = r["legs"]!!.jsonArray.flatMap { leg ->
+        val legs = r["legs"]!!.jsonArray
+        val steps = legs.flatMap { leg ->
             leg.jsonObject["steps"]!!.jsonArray.map { parseStep(it.jsonObject) }
+        }
+        // Present only when the request asked for annotations=nodes.
+        val nodeIds = legs.flatMap { leg ->
+            val nodes = leg.jsonObject["annotation"]?.jsonObject?.get("nodes")?.jsonArray
+            nodes?.mapNotNull { it.jsonPrimitive.longOrNull }.orEmpty()
         }
         return Route(
             distanceM = r["distance"]?.jsonPrimitive?.doubleOrNull ?: 0.0,
             durationS = r["duration"]?.jsonPrimitive?.doubleOrNull ?: 0.0,
             geometry = geometry,
             steps = steps,
+            nodeIds = nodeIds,
         )
     }
 
