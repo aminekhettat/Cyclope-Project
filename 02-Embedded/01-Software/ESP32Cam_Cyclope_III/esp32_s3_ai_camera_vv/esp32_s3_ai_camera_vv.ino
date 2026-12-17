@@ -8,6 +8,9 @@
 #include "certificates.h"
 #include <string.h>
 
+/////////////////////////////////////
+//il faut installer la bibliotheque ESP_New_JPEG
+//https://github.com/sunfounder/arduino-esp-new-jpeg
 #include "esp_jpeg_dec.h"
 #include "esp_jpeg_enc.h"
 
