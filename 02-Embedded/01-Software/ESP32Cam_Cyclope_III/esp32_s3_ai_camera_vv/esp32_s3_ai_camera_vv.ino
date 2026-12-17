@@ -8,6 +8,9 @@
 #include "certificates.h"
 #include <string.h>
 
+#include "esp_jpeg_dec.h"
+#include "esp_jpeg_enc.h"
+
 httpd_handle_t httpsServer = NULL;
 esp_err_t handleHttpsStream(httpd_req_t *req);
 
@@ -43,7 +46,7 @@ const char* password = "sbmw5997";//sbmw5997
 //https://adresseIP/           //lien pour vérifier connexion
 //https://adresseIP/capture    //lien pour demander image
 //https://adresseIP/stream     //lien pour demander flux video
-//https://192.168.154.197/stream
+//https://192.168.3.197/stream
 
 //serveur HTTP
 WebServer server(80); //80 pour http...
@@ -242,7 +245,149 @@ void handleStream() {
   Serial.println("client deconnecte du stream");
 }
 
+
+bool cropAndEncodeJPEG(camera_fb_t *fb, uint8_t **jpegOut, size_t *jpegLen)
+{
+  const int CROP_W = 640;
+  const int CROP_H = 640;
+
+  *jpegOut = NULL;
+  *jpegLen = 0;
+
+  //config decodeur jpg en map rgb
+  /////////////////////////////////////////////////////////////
+  jpeg_dec_config_t decConfig = DEFAULT_JPEG_DEC_CONFIG();
+  decConfig.output_type = JPEG_PIXEL_FORMAT_RGB565_LE;
+
+  /////////////////////////////////////////////////////////////
+
+  jpeg_dec_handle_t decoder = NULL;
+
+  if (jpeg_dec_open(&decConfig, &decoder) != JPEG_ERR_OK)
+  {
+    return false;
+  }
+
+  jpeg_dec_io_t decIO = {};
+  jpeg_dec_header_info_t info = {};
+
+  decIO.inbuf = fb->buf;
+  decIO.inbuf_len = fb->len;
+
+  //lecture dimensions JPEG
+  jpeg_error_t ret = jpeg_dec_parse_header(decoder, &decIO, &info);
+
+  if (ret != JPEG_ERR_OK || info.width != 1024 || info.height != 768)
+  {
+    jpeg_dec_close(decoder);
+    return false;
+  }
+
+  //alloc image RGB565
+  size_t rgbSize = info.width * info.height * 2;
+
+  uint8_t *rgb = (uint8_t *)jpeg_calloc_align(rgbSize, 16);
+
+  if (rgb == NULL)
+  {
+    jpeg_dec_close(decoder);
+    return false;
+  }
+
+  decIO.outbuf = rgb;
+  decIO.out_size = rgbSize;
+
+  ret = jpeg_dec_process(decoder, &decIO);
+  jpeg_dec_close(decoder);
+
+  if (ret != JPEG_ERR_OK)
+  {
+    jpeg_free_align(rgb);
+    return false;
+  }
+
+  //alloc img recadree
+  size_t cropSize = CROP_W * CROP_H * 2;
+
+  uint8_t *crop = (uint8_t *)jpeg_calloc_align(cropSize, 16);
+
+  if (crop == NULL)
+  {
+    jpeg_free_align(rgb);
+    return false;
+  }
+
+  //coord du crop central
+  const int xStart = (info.width - CROP_W) / 2;
+  const int yStart = (info.height - CROP_H) / 2;
+
+  //copie ligne par ligne
+  for (int y = 0; y < CROP_H; y++)
+  {
+    memcpy(
+      crop + y * CROP_W * 2,
+      rgb + ((y + yStart) * info.width + xStart) * 2,
+      CROP_W * 2
+    );
+  }
+
+  jpeg_free_align(rgb);
+
+  //config encodeur map rgb en jpeg
+  /////////////////////////////////////////////////////////////
+  jpeg_enc_config_t encConfig = DEFAULT_JPEG_ENC_CONFIG();
+
+  encConfig.width = CROP_W;
+  encConfig.height = CROP_H;
+  encConfig.src_type = JPEG_PIXEL_FORMAT_RGB565_LE;
+  encConfig.subsampling = JPEG_SUBSAMPLE_420;
+  encConfig.quality = 60;
+  encConfig.task_enable = false;
+
+  /////////////////////////////////////////////////////////////
+
+  jpeg_enc_handle_t encoder = NULL;
+
+  ret = jpeg_enc_open(&encConfig, &encoder);
+
+  if (ret != JPEG_ERR_OK)
+  {
+    jpeg_free_align(crop);
+    return false;
+  }
+
+  //buffer JPEGsortie
+  size_t maxJpegSize = cropSize;
+  uint8_t *jpeg = (uint8_t *)ps_malloc(maxJpegSize);
+
+  if (jpeg == NULL)
+  {
+    jpeg_enc_close(encoder);
+    jpeg_free_align(crop);
+    return false;
+  }
+
+  int outputSize = 0;
+
+  ret = jpeg_enc_process(encoder,crop,cropSize,jpeg,maxJpegSize,&outputSize);
+
+  jpeg_enc_close(encoder);
+  jpeg_free_align(crop);
+
+  if (ret != JPEG_ERR_OK || outputSize <= 0)
+  {
+    free(jpeg);
+    return false;
+  }
+
+  *jpegOut = jpeg;
+  *jpegLen = outputSize;
+
+  return true;
+}
+
 //Flux video HTTPS
+/*
 esp_err_t handleHttpsStream(httpd_req_t *req)
 {
     esp_err_t ret;
@@ -303,118 +448,84 @@ esp_err_t handleHttpsStream(httpd_req_t *req)
     }
 
     return ret;
-}
+}*/
 
-/*
-void handleStream() {
-  WiFiClient client = server.client();
+//Flux video HTTPS
+esp_err_t handleHttpsStream(httpd_req_t *req)
+{
+  esp_err_t ret;
 
-  client.println("HTTP/1.1 200 OK");
-  client.println("Content-Type: multipart/x-mixed-replace; boundary=frame");
-  client.println("Access-Control-Allow-Origin: *");
-  client.println("Cache-Control: no-cache");
-  client.println("Connection: close");
-  client.println();
+  httpd_resp_set_type(req, "multipart/x-mixed-replace; boundary=frame");
+  httpd_resp_set_hdr(req, "Cache-Control", "no-cache");
+  httpd_resp_set_hdr(req, "Access-Control-Allow-Origin", "*");
 
-  while (client.connected()) {
-
-    //Capture en XGA : 1024 x 768
+  while (true)
+  {
     camera_fb_t *fb = esp_camera_fb_get();
 
-    if (!fb) {
+    if (!fb)
+    {
       Serial.println("Erreur capture image");
       delay(100);
       continue;
     }
 
-    int srcW = fb->width;
-    int srcH = fb->height;
+    //recadrage et encodage JPEG
+    uint8_t *jpegOut = NULL;
+    size_t jpegLen = 0;
 
-    const int largeur = 640;
-    const int hauteur = 640;
+    bool success = cropAndEncodeJPEG(fb, &jpegOut, &jpegLen);
 
-    if (srcW < largeur || srcH < hauteur) {
-      esp_camera_fb_return(fb);
-      Serial.println("Dimensions insuffisantes");
-      break;
-    }
-
-    //Allocationbuffer RGB
-    uint8_t *rgb = (uint8_t*)ps_malloc(srcW * srcH * 3);
-
-    if (rgb == NULL) {
-      esp_camera_fb_return(fb);
-      Serial.println("Erreur allocation RGB");
-      break;
-    }
-
-    //Decodage JPEG vers RGB888
-    bool decoded = fmt2rgb888(fb->buf,fb->len,PIXFORMAT_JPEG,rgb);
-
+    //liberation du buffer camera
     esp_camera_fb_return(fb);
 
-    if (!decoded) {
-      free(rgb);
-      Serial.println("Erreur decodage JPEG");
-      delay(100);
+    if (!success)
+    {
+      Serial.println("Erreur crop/encodage JPEG");
+      delay(200);
       continue;
     }
 
-    int x_depart = (srcW - largeur) / 2;
-    int y_depart = (srcH - hauteur) / 2;
+    //entete partie JPEG
+    char partHeader[128];
 
-    //Allocation du buffer recadr
-    uint8_t *crop = (uint8_t*)ps_malloc(largeur * hauteur * 3);
+    snprintf(partHeader, sizeof(partHeader),
+            "--frame\r\n"
+            "Content-Type: image/jpeg\r\n"
+            "Content-Length: %u\r\n\r\n",
+            (unsigned int)jpegLen
+            );
 
-    if (crop == NULL) {
-      free(rgb);
-      Serial.println("Erreur allocation crop");
+    //envoi entete
+    ret = httpd_resp_send_chunk(req, partHeader, strlen(partHeader));
+
+    //envoi image recadree
+    if (ret == ESP_OK)
+    {
+      ret = httpd_resp_send_chunk(req,(const char *)jpegOut,jpegLen);
+    }
+
+    //fin de la partie
+    if (ret == ESP_OK)
+    {
+      ret = httpd_resp_send_chunk(req, "\r\n", 2);
+    }
+
+    //liberation du JPEG
+    free(jpegOut);
+
+    if (ret != ESP_OK)
+    {
+      Serial.println("Client deconnecte stream HTTPS");
       break;
     }
 
-    //Copie de la zone centrale
-    for (int y = 0; y < hauteur; y++) {
-      memcpy(
-        crop + y * largeur * 3,
-        rgb + ((y + y_depart) * srcW + x_depart) * 3,
-        largeur * 3
-      );
-    }
-
-    free(rgb);
-
-    //Rencodage en JPEG
-    uint8_t *jpeg = NULL;
-    size_t jpeg_len = 0;
-
-    bool encoded = fmt2jpg(crop,largeur * hauteur * 3,largeur,hauteur,PIXFORMAT_RGB888,5,&jpeg,&jpeg_len);//12
-
-    free(crop);
-
-    if (!encoded || jpeg == NULL) {
-      Serial.println("Erreur encodage JPEG");
-      delay(100);
-      continue;
-    }
-
-    //Envoi de l'image recadrée
-    client.println("--frame");
-    client.println("Content-Type: image/jpeg");
-    client.printf("Content-Length: %u\r\n", (unsigned int)jpeg_len);
-    client.println();
-
-    client.write(jpeg, jpeg_len);
-    client.println();
-
-    free(jpeg);
-
-    delay(100); //10 FPS
+    delay(200); //5fps
   }
 
-  client.stop();
-  Serial.println("Client deconnecte du stream");
+  return ret;
 }
-*/
+
 void setup() {
   Serial.begin(115200);
 
