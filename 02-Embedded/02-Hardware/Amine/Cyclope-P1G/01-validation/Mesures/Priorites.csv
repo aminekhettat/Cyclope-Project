@@ -1,0 +1,49 @@
+﻿ID;Effet;S;O;D;NPR;Renvoi;Source;Priorite
+M1;Brûlure sans alerte au contact;10;6;9;540;F5;R3;Sécurité
+MC1;Point chaud contre la tempe, brûlure sans préavis;10;5;9;450;MC1 · F5 F6 · M1;Mecanique;Sécurité
+MC2;Pont conducteur dans J1, échauffement local sans alerte;10;4;10;400;MC2 · F1 F5 F9 · M6;Mecanique;Sécurité
+M6;Échauffement USB sans avertissement;10;4;9;360;F1 F5;R3;Sécurité
+E1;Reprise cyclique après refroidissement local, brûlure possible sans avertissement;10;4;9;360;E1 F5 V5 (M1, M6);Energie;Sécurité
+M2;Cellule percée avec risque de feu sans alerte;10;3;10;300;F5 F6;R3;Sécurité
+E2;Point chaud au port sans avertissement;10;3;10;300;E2 F1 V1 V5 (N8);Energie;Sécurité
+MC3;Pack pincé, endommagement interne avec départ de feu sans préavis;10;3;10;300;MC3 · F6 F5 · M2;Mecanique;Sécurité
+N8;Port en surcharge et échauffement;9;4;8;288;F1 F9;R3;Sécurité
+T2;Charge hors plage avec blessure thermique possible sans préavis;10;3;9;270;F1 F5;R3;Sécurité
+N6;Image ancienne utilisée comme actuelle, blessure possible;10;3;9;270;F4;R3;Sécurité
+E3;Charge hors plage thermique sans préavis;10;3;9;270;E3 F1 V1 V5 (T2);Energie;Sécurité
+C6;Une ancienne scène peut guider l’utilisateur sans alerte, risque de blessure;10;3;9;270;C6 F4 N6;Camera;Sécurité
+N9;Inversion ou défaut d’assemblage avec échauffement;9;3;8;216;F9;R3;Sécurité
+C1;Acquisition impossible, conflit de sorties possible, fonction principale perdue;8;10;7;560;C1 F3 T9;Camera;Action
+C2;Débit utile dégradé, assistance ralentie;7;10;8;560;C2 F4;Camera;Action
+M3;Perte de flux;8;6;8;384;F4;R3;Action
+M4;Perte image par nappe rompue;8;5;9;360;F3 F6;R3;Action
+N4;Destruction du cœur caméra;8;5;9;360;F3;R3;Action
+MC4;Conflit carte/coque ou actionneur décentré, assemblage inutilisable;8;9;5;360;MC4 · F6 F8 F9 · nouveau;Mecanique;Action
+MC5;Microcoupure de nappe sous vibration, perte de la scène;8;5;9;360;MC5 · F6 F3 · M4;Mecanique;Action
+C3;Mauvais cadrage transmis au modèle, détection dégradée;7;6;8;336;C3 F4;Camera;Action
+T3;Entrée caméra survoltée et acquisition perdue;8;5;8;320;F3;R3;Action
+M5;Chute et perte de visée;8;5;8;320;F6;R3;Action
+M9;Perte du 3 V3 au démarrage;8;5;8;320;F2;R3;Action
+N1;Réveil imprévu avec acquisition possible;8;5;8;320;F1 F7 F9;R3;Action
+N3;Protection U1 et démarrage impossible;8;5;8;320;F2;R3;Action
+N5;Alimentation partielle et dommage E/S;8;5;8;320;F3 F7;R3;Action
+C4;Pas de service si réseau absent, perte du retour utilisateur;8;5;8;320;C4 F4;Camera;Action
+MC6;Infiltration par vitre, joint de coque ou membrane, corrosion puis perte d’image;8;4;10;320;MC6 · F6 F9 · nouveau;Mecanique;Action
+MC7;Rotation sur la branche, scène utile perdue;8;5;8;320;MC7 · F6 · M5;Mecanique;Action
+M8;Image dégradée;6;5;10;300;F3;R3;Action
+MC8;Commande inaccessible ou bloquée par la membrane, arrêt impossible;8;4;9;288;MC8 · F8 F7 · N7;Mecanique;Action
+C5;Perte de trames lors du recadrage, assistance interrompue;8;5;7;280;C5 F3 F4;Camera;Action
+N2;Maintien sous tension après arrêt;8;4;8;256;F1 F7;R3;Action
+N7;Arrêt inaccessible ou redémarrage au relâchement;8;4;8;256;F7 F8;R3;Action
+E4;Perte de la consigne d’arrêt et redémarrage involontaire;8;4;8;256;E4 F2 F7 V2 V7 (M9, N1);Energie;Action
+E5;Démarrage impossible sur carte vierge ou logiciel tardif;8;6;5;240;E5 F2 V2 V9 (M9);Energie;Action
+C7;Maintenance interrompue sur carte vierge, mise en service impossible;8;6;5;240;C7 F9 F7 N1;Camera;Action
+M7;Blocage I2C et perte télémétrie;7;4;8;224;F7 F8;R3;Action
+T5;Acquisition interrompue par limitation;7;5;6;210;F2;R3;Action
+T6;Veille parasite et redémarrage incertain;6;7;5;210;F7;R3;Action
+T8;Coupure SYS et perte complète de service;8;5;5;200;F2;R3;Action
+T9;Initialisation impossible et absence image;8;5;5;200;F3;R3;Action
+N10;Charge indisponible après défaut USB;6;4;7;168;F1 F9;R3;Action
+E6;Retour du rail sans appui après un défaut bref, perte du contrôle de l’arrêt;8;4;5;160;E6 F7 V7 (N1, N2);Energie;Action
+E7;Déclenchement du disjoncteur et indisponibilité de la charge;6;5;5;150;E7 F1 V1 V2 (N8, N10);Energie;Action
+T10;Surtension ESP et acquisition perdue;8;3;6;144;F2;R3;Action

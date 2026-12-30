@@ -1,0 +1,23 @@
+TPS259474L behavioral threshold study, static corners from ponts.py
+.step param haut list 5.21487 5.28814 5.49104 5.56854
+.step param bas list 4.74289 4.80952 5.01094 5.08165
+.step param rec list 0 1
+Vbus bus 0 PWL(0 0 1m 5 2m 5 2.1m 5.25 3m 5.25 3.1m 6 4m 6 4.1m 5 5m 5 5.1m 4.6 6m 4.6 6.1m 5 9m 5 9.1m {if(rec,0,3.2)} 10m {if(rec,0,3.2)} 10.1m 5)
+Bov 0 ov I=if(V(bus)>haut,1-V(ov),if(V(bus)<bas,-V(ov),0))
+Cov ov 0 1u
+Rov ov 0 100Meg
+Vevent event 0 PWL(0 0 7m 0 7.01m 1 7.1m 1 7.11m 0)
+Bfault 0 mem I=if(V(bus)/3.49<.45,-V(mem),if(V(event)>.5,1-V(mem),0))
+Cmem mem 0 1u
+Rmem mem 0 100Meg
+Bpass ok 0 V=if(V(bus)>4.34,if(max(V(mem),V(ov))<.5,1,0),0)
+.tran 0 12m 0 5u
+.save V(bus) V(ok) V(ov) V(mem)
+.meas tran depart FIND V(ok) AT 1.5m
+.meas tran marge FIND V(ok) AT 2.5m
+.meas tran ovlo FIND V(ok) AT 3.5m
+.meas tran retour FIND V(ok) AT 4.5m
+.meas tran retabli FIND V(ok) AT 6.5m
+.meas tran faute FIND V(ok) AT 8m
+.meas tran reprise FIND V(ok) AT 11m
+.end

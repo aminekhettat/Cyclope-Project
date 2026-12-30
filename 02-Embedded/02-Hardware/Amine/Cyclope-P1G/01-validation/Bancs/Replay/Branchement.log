@@ -1,0 +1,182 @@
+LTspice 26.2.1 for Windows
+Circuit: Branchement.cir
+Start Time: Wed Dec 30 21:53:09 2026
+
+.step r=0.1 l=2e-07 tr=1e-07
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.3 l=2e-07 tr=1e-07
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.6 l=2e-07 tr=1e-07
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.1 l=1e-06 tr=1e-07
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.3 l=1e-06 tr=1e-07
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.6 l=1e-06 tr=1e-07
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.1 l=2e-06 tr=1e-07
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.3 l=2e-06 tr=1e-07
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.6 l=2e-06 tr=1e-07
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.1 l=2e-07 tr=1e-06
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.3 l=2e-07 tr=1e-06
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.6 l=2e-07 tr=1e-06
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.1 l=1e-06 tr=1e-06
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.3 l=1e-06 tr=1e-06
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.6 l=1e-06 tr=1e-06
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.1 l=2e-06 tr=1e-06
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.3 l=2e-06 tr=1e-06
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.6 l=2e-06 tr=1e-06
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.1 l=2e-07 tr=1e-05
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.3 l=2e-07 tr=1e-05
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.6 l=2e-07 tr=1e-05
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.1 l=1e-06 tr=1e-05
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.3 l=1e-06 tr=1e-05
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.6 l=1e-06 tr=1e-05
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.1 l=2e-06 tr=1e-05
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.3 l=2e-06 tr=1e-05
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step r=0.6 l=2e-06 tr=1e-05
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+Branchement.cir
+
+
+Measurement: pic
+  step	MAX(V(usb5))	FROM	TO
+     1	9.65180587769	0	8e-05
+     2	8.3973236084	0	8e-05
+     3	7.08211278915	0	8e-05
+     4	10.1141061783	0	8e-05
+     5	9.44546222687	0	8e-05
+     6	8.60034656525	0	8e-05
+     7	10.2260951996	0	8e-05
+     8	9.73288059235	0	8e-05
+     9	9.07898807526	0	8e-05
+    10	6.5450963974	0	8e-05
+    11	6.24248743057	0	8e-05
+    12	5.9199514389	0	8e-05
+    13	9.2515001297	0	8e-05
+    14	8.70195293427	0	8e-05
+    15	8.00807666779	0	8e-05
+    16	9.77238368988	0	8e-05
+    17	9.32420539856	0	8e-05
+    18	8.73014450073	0	8e-05
+    19	5.35847425461	0	8e-05
+    20	5.33357477188	0	8e-05
+    21	5.3087644577	0	8e-05
+    22	5.60784006119	0	8e-05
+    23	5.5054397583	0	8e-05
+    24	5.44812488556	0	8e-05
+    25	5.82030677795	0	8e-05
+    26	5.69633436203	0	8e-05
+    27	5.59278821945	0	8e-05
+
+Measurement: courant
+  step	MAX(I(L1))	FROM	TO
+     1	5.03203821182	0	8e-05
+     2	4.35175037384	0	8e-05
+     3	3.60104036331	0	8e-05
+     4	2.36930823326	0	8e-05
+     5	2.21021747589	0	8e-05
+     6	2.0052421093	0	8e-05
+     7	1.69486546516	0	8e-05
+     8	1.61223852634	0	8e-05
+     9	1.50125133991	0	8e-05
+    10	2.13269877434	0	8e-05
+    11	1.85403704643	0	8e-05
+    12	1.5619276762	0	8e-05
+    13	1.94911921024	0	8e-05
+    14	1.81854689121	0	8e-05
+    15	1.65075695515	0	8e-05
+    16	1.54033052921	0	8e-05
+    17	1.46526825428	0	8e-05
+    18	1.36447548866	0	8e-05
+    19	0.213268041611	0	8e-05
+    20	0.185404270887	0	8e-05
+    21	0.156191036105	0	8e-05
+    22	0.222714081407	0	8e-05
+    23	0.207976013422	0	8e-05
+    24	0.189348056912	0	8e-05
+    25	0.225078463554	0	8e-05
+    26	0.214217245579	0	8e-05
+    27	0.19981816411	0	8e-05
+
+Total elapsed time: 2.749 seconds.

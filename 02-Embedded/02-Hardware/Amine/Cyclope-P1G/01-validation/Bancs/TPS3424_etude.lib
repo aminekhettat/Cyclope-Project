@@ -1,0 +1,24 @@
+* Cyclope P1F independent timing approximation, NOT TI silicon model
+* Active low PB, active high RESET, active low INT. seconds, nF, normalized states.
+.subckt CYC3424 vdd pb kill rst irq params: cs=.33 cl=4.7 ks=1 kl=1 kt=1
+.param ts={max(.05,.422*cs)*ks} tl={.422*cl*kl} ti={.05*kt} tk={.5*kt}
+Bpressed press 0 V=if(V(vdd)>1,if(V(pb)<.3*V(vdd),1,0),0)
+Btimer 0 age I=if(V(press)>.5,1,-V(age)/20u)
+Cage age 0 1
+Rage age 0 1G
+* Trigger once, keep pulse when released
+Bshort 0 st I=if(V(age)>ts,if(V(press)>.5,1-V(st),-V(st)),-V(st))
+Cs st 0 250u
+Blong 0 lt I=if(V(age)>tl,if(V(press)>.5,1-V(lt),-V(lt)),-V(lt))
+Cl lt 0 250u
+Bts 0 sa I=if(V(st)*V(press)>.5,if(V(st)<.99,-V(sa)/50u,1),1)
+Csa sa 0 1 ic=1
+Btl 0 la I=if(V(lt)*V(press)>.5,if(V(lt)<.99,-V(la)/50u,1),1)
+Cla la 0 1 ic=1
+Bclear clr 0 V=if(V(vdd)<1,1,if(V(lt)>.5,1,if(V(sa)>ti+tk,if(V(kill)<.5*V(vdd),1,0),0)))
+Bstore 0 q I=if(V(clr)>.5,-V(q),if(V(sa)<ti,1-V(q),0))
+Cq q 0 50u
+Rq q 0 1G
+Br rst 0 V=if(V(q)>.5,V(vdd),0)
+Birq irq 0 I=if(min(V(sa)-ti,V(la)-2*ti)<0,V(irq)/50,0)
+.ends CYC3424

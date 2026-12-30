@@ -1,0 +1,29 @@
+P1G conventional external priority OFF. Abstract latch with finite capture and delay
+.step param duree list .1u 1u 10u 100u
+.step param tau list .1u 1u 10u
+.step param cd list 32u 60u
+Vbad brut 0 PWL(0 0 1m 0 1.00001m 1 {1m+duree} 1 {1m+duree+10n} 0)
+* Fast direct cutoff plus pulse extension assuming detection above 0.1us
+Bhold 0 ext I=if(V(brut)>.5,(1-V(ext))/10n,-V(ext)/30u)
+Cext ext 0 1 ic=0
+Bqualified bad 0 V=max(V(brut),V(ext))
+Vfresh rearm 0 PWL(0 0 19m 0 19.001m 1 19.2m 1 19.201m 0)
+* regenerative memory at midpoint, reset only on qualified event
+Bm 0 m I=if(V(bad)>.5,1-V(m),if(V(rearm)>.5,-V(m),if(V(m)>.5,1-V(m),-V(m))))
+Cm m 0 {tau} ic=0
+Rm m 0 1G
+Ben en 0 V=if(max(V(m),V(bad))>.5,0,3.3)
+Vs src 0 3.3
+Son src out en 0 active
+Bdump d 0 V=if(V(en)<.4,1,0)
+Sd out 0 d 0 discharge
+.model active SW(Ron=1 Roff=1G Vt=1)
+.model discharge SW(Ron=100 Roff=1G Vt=.5)
+Co out 0 {cd} ic=3.3
+.tran 0 20m 0 2u uic
+.options method=gear
+.save V(en) V(m) V(out)
+.meas tran retour MAX V(en) FROM 1.2m TO 18m
+.meas tran residu FIND V(out) AT 18m
+.meas tran relance FIND V(out) AT 19.9m
+.end

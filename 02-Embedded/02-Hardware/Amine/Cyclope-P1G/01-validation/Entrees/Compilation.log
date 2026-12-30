@@ -1,0 +1,17 @@
+Version verified: 0.1.0
+Compile gate: core=esp32:esp32@4.0.0; fqbn=esp32:esp32:esp32s3:PSRAM=opi,FlashSize=16M
+In file included from ard/data/packages/esp32/tools/esp32s3-libs/4.0.0/include/esp_https_server/include/esp_https_server.h:12,
+                 from 02-Embedded/01-Software/ESP32Cam_Cyclope_III/esp32_s3_ai_camera_vv/esp32_s3_ai_camera_vv.ino:7:
+ard/data/packages/esp32/tools/esp32s3-libs/4.0.0/include/esp_http_server/include/esp_http_server.h:121:9: warning: 'HTTP_ANY' redefined
+  121 | #define HTTP_ANY INT_MAX
+      |         ^~~~~~~~
+In file included from ard/data/packages/esp32/hardware/esp32/4.0.0/libraries/WebServer/src/WebServer.h:30,
+                 from 02-Embedded/01-Software/ESP32Cam_Cyclope_III/esp32_s3_ai_camera_vv/esp32_s3_ai_camera_vv.ino:3:
+ard/data/packages/esp32/hardware/esp32/4.0.0/libraries/WebServer/src/HTTP_Method.h:7:9: note: this is the location of the previous definition
+    7 | #define HTTP_ANY (HTTPMethod)(255)
+      |         ^~~~~~~~
+02-Embedded/01-Software/ESP32Cam_Cyclope_III/esp32_s3_ai_camera_vv/esp32_s3_ai_camera_vv.ino:48:1: warning: multi-line comment [-Wcomment]
+   48 | // /!\ IP peut changer d'un redémarage à un autre /!\
+      | ^
+Sketch uses 1269324 bytes (96%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 60860 bytes (18%) of dynamic memory, leaving 266820 bytes for local variables. Maximum is 327680 bytes.

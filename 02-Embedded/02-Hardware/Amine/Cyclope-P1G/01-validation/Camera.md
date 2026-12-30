@@ -1,0 +1,35 @@
+# AMDEC complémentaire · ESP32-S3 et caméra
+
+Revue de conception du 30 décembre 2026. Périmètre F3, F4, F9 depuis les E/S U4 jusqu’au contrat de réception des images. Le récepteur et les performances réelles du module restent à éprouver. Références locales utilisées dans les tableaux : netlist `KiCad/p1e.xml`, exigences R3 `09-Allocation.csv`, sketch `esp32_s3_ai_camera_vv.ino` de la branche ESP32CAMSW au commit `756007d`. Les lignes citées appartiennent au sketch. Les scénarios sont conditionnels à la réutilisation de ce firmware sur P1E. Les notes ne décrivent aucune fréquence terrain.
+
+**Décision proposée** — empêcher le flash de ce profil sur P1E et maintenir le capteur déconnecté pendant les tests électriques. L'horloge XCLK configurée sur GPIO5 aboutit sur D1 du capteur. Les boutons BTN2 et BTN3 aboutissent sur les entrées que le logiciel traite comme VSYNC et HREF. Contrôler les directions et niveaux réels sur charges fictives avant tout essai optique. Les mesures de tension et de retour de courant de V3 restent obligatoires en complément de cette revue logicielle.
+
+## Évaluation
+
+S mesure la gravité, O la vraisemblance de la cause et D la difficulté de détection avant effet, de 1 à 10. C = S × O, NPR = C × D. Seuil de travail proposé de 100 et action systématique pour S ≥ 9. Toutes les lignes restent ouvertes. Les références aux risques R3 précisent les recouvrements et évitent de compter deux fois une conséquence.
+
+| ID et origine | Mode et effet (S) | Cause et exposition (O) | Contrôle actuel et lacune (D) | S/O/D | C | NPR | Confiance mécanisme |
+|---|---|---|---|---|---:|---:|---|
+| C1 F3 T9 | Acquisition impossible, conflit de sorties possible, fonction principale perdue | Profil GPIO incompatible à chaque flash, RESET et PWDN désactivés, lignes 21–39 et 63–81 | Échec d’initialisation journalisé après excitation potentielle. Comparaison manuelle disponible sans blocage de compilation | 8/10/7 | 80 | 560 | Forte sur le conflit de profil, faible sur un dommage |
+| C2 F4 | Débit utile dégradé, assistance ralentie | Attente de 200 ms en plus de la capture, du traitement et du transport à chaque boucle, lignes 244 et 526 | Erreurs d’envoi surveillées sans contrôle de période ni d’âge de trame | 7/10/8 | 70 | 560 | Forte pour le budget, débit réel inconnu |
+| C3 F4 | Mauvais cadrage transmis au modèle, détection dégradée | Deux chemins actifs, flux HTTP XGA brut et flux HTTPS recadré. Mauvais choix possible à chaque intégration, lignes 220–244, 467–526 et 561–574 | Dimensions de l’entrée du décodeur contrôlées seulement sur la voie recadrée. Aucun contrat commun de sortie démontré | 7/6/8 | 42 | 336 | Moyenne |
+| C4 F4 | Pas de service si réseau absent, perte du retour utilisateur | Attente Wi-Fi sans échéance après démarrage caméra, lignes 535–559. Réseau indisponible plausible en mobilité | État lu et points imprimés sur port série. Aucune sortie accessible dans cette boucle | 8/5/8 | 40 | 320 | Forte sur le blocage, faible sur l’exposition |
+| C5 F3 F4 | Perte de trames lors du recadrage, assistance interrompue | Deux allocations simultanées de 1 572 864 et 819 200 octets avant libération du RGB, lignes 289–337. Fragmentation possible sous charge | Retours d’erreur contrôlés, nouvel essai après échec. Pas de garantie de réserve mémoire ni d’alerte persistante | 8/5/7 | 40 | 280 | Moyenne |
+| **C6 F4 N6** | **Une ancienne scène peut guider l’utilisateur sans alerte, risque de blessure** | Après une reconnexion, une trame retardée peut être utilisée. Hypothèse ponctuelle R3 | En-tête JPEG et longueur seuls, lignes 493–500. Contrôle côté récepteur inconnu, âge à la capture invérifiable avec cet en-tête | **10/3/9** | 30 | 270 | Faible sur l’effet en situation |
+| C7 F9 F7 N1 | Maintenance interrompue sur carte vierge, mise en service impossible | Extinction pendant programmation si le maintien exige un acquittement applicatif précoce. Exposition à chaque récupération avec ce verrou | BOOT, ESP_EN, UART et USB existent en netlist. Le maintien autonome durant programmation n'est pas démontré | 8/6/5 | 48 | 240 | Moyenne, dépend du choix de verrou |
+ 
+## Prévention et preuves à fournir
+
+Les cibles supposent les actions vérifiées. La gravité est conservée. La réduction visée de O vient de la prévention et celle de D du contrôle ajouté. L’ordre de levée des blocages électriques commence par C1 et C7. C6 est prioritaire avant tout essai d’assistance porté.
+
+| ID et pilote | Prévention O | Détection D et critère de sortie | S/O/D cible | NPR cible |
+|---|---|---|---|---:|
+| C1 HW et embarqué | Générer le profil GPIO depuis la révision validée. Interdire toute commande avant validation des rails | V3 comparer automatiquement les 16 signaux et directions au schéma, refuser une permutation injectée. Observer RESET, PWDN, XCLK, SCCB et première trame après chaque reprise | 8/2/2 | 32 |
+| C2 embarqué | Ordonnancer sur échéances absolues. Écraser la trame en attente par la plus récente | V4 chronométrer de la capture à la réception sur fantôme en rotation. Exiger 5 images distinctes/s puis caractériser 10. Sans parallélisme, le budget complet vaut respectivement 200 et 100 ms | 7/3/3 | 63 |
+| C3 interface applicative | Unifier les chemins de production après recadrage central. Réserver le brut au diagnostic volontaire | V4 injecter une mire asymétrique. Sur chaque chemin produit vérifier 640 × 640, origine (192,64) pour XGA et orientation correcte des deux côtés | 7/2/2 | 28 |
+| C4 embarqué | Connexion asynchrone bornée, mise au repos caméra sans client et traitement local indépendant des commandes | V4 et V7 supprimer le point d’accès au démarrage puis à chaud. Exiger signal local accessible, arrêt toujours disponible et rétablissement sans trame ancienne | 8/3/3 | 72 |
+| C5 embarqué | Réserver les tampons une fois. Étudier une fenêtre capteur uniquement après comparaison du champ et de la mire | V3 et V4 mesurer bloc libre maximal et erreurs sur 2 h avec radio. Forcer refus d’allocation puis vérifier l’alerte et la reprise avec une nouvelle trame | 8/3/3 | 72 |
+| **C6 embarqué et réception** | Identifiant de session, compteur et temps de capture monotone avec borne d’incertitude entre horloges. Purger les résultats en attente à chaque rupture | V4 retarder, dupliquer, réordonner puis redémarrer. Recontrôler l’âge avant restitution vocale. Zéro résultat expiré prononcé, alerte accessible à perte de fraîcheur. Fixer la limite d’âge avant validation | 10/2/3 | 60 |
+| C7 électronique et banc | Autorisation SERVICE physique volontaire, indépendante du programme utilisateur. Caméra inhibée, sortie sur retrait ou défaut | V9 effacer et récupérer sur banc les deux orientations du câble avec programme absent puis bloqué. Exiger programmation complète et aucun démarrage au branchement seul | 8/2/2 | 32 |
+
+Le pic minimal des deux allocations de C5 atteint 2 392 064 octets, hors capture, encodeur, réseau et système. Ce calcul ne démontre ni épuisement ni disponibilité réelle de la mémoire. L’alerte de C4 doit rester perceptible même si le téléphone est injoignable. Son transducteur et sa consommation restent à allouer avec F8.

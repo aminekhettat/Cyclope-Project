@@ -1,0 +1,158 @@
+LTspice 26.2.1 for Windows
+Circuit: Bancs\Replay\Camera.cir
+Start Time: Wed Dec 30 21:49:33 2026
+Options:reltol=.002
+
+.step vio=1.8 iso=0 panne=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.002
+Direct Newton iteration succeeded in finding operating point.
+
+.step vio=2.8 iso=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step vio=1.8 iso=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step vio=2.8 iso=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step vio=1.8 iso=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step vio=2.8 iso=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step vio=1.8 iso=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step vio=2.8 iso=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step vio=1.8 iso=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step vio=2.8 iso=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step vio=1.8 iso=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step vio=2.8 iso=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Bancs\Replay\Camera.cir
+Bancs\Replay\cam15.lib
+
+
+Measurement: mini
+  step	MIN(V(core))	FROM	TO
+     1	1.49511682987	0.0012	0.00179
+     2	1.49513351917	0.0012	0.00179
+     3	1.49513351917	0.0012	0.00179
+     4	1.49513351917	0.0012	0.00179
+     5	1.49511682987	0.0012	0.00179
+     6	1.49513351917	0.0012	0.00179
+     7	1.49513351917	0.0012	0.00179
+     8	1.49513351917	0.0012	0.00179
+     9	1.49511682987	0.0012	0.00179
+    10	1.49513351917	0.0012	0.00179
+    11	1.49513351917	0.0012	0.00179
+    12	1.49513351917	0.0012	0.00179
+
+Measurement: maxi
+  step	MAX(V(core))	FROM	TO
+     1	1.51558876038	0	0.005
+     2	1.51558876038	0	0.005
+     3	1.51558876038	0	0.005
+     4	1.51558876038	0	0.005
+     5	1.507335186	0	0.005
+     6	1.507335186	0	0.005
+     7	1.507335186	0	0.005
+     8	1.507335186	0	0.005
+     9	1.507335186	0	0.005
+    10	1.507335186	0	0.005
+    11	1.507335186	0	0.005
+    12	1.507335186	0	0.005
+
+Measurement: analog
+  step	MAX(V(ana))	FROM	TO
+     1	2.80021166801	0	0.005
+     2	2.80021166801	0	0.005
+     3	2.80021166801	0	0.005
+     4	2.80021166801	0	0.005
+     5	2.80021166801	0	0.005
+     6	2.80021166801	0	0.005
+     7	2.80021166801	0	0.005
+     8	2.80021166801	0	0.005
+     9	3.09616065025	0	0.005
+    10	3.09616065025	0	0.005
+    11	3.09616065025	0	0.005
+    12	3.09616065025	0	0.005
+
+Measurement: logique
+  step	MAX(V(io))	FROM	TO
+     1	1.80018246174	0	0.005
+     2	2.80019688606	0	0.005
+     3	1.80013597012	0	0.005
+     4	2.80021166801	0	0.005
+     5	2.62394833565	0	0.005
+     6	3.10126638412	0	0.005
+     7	2.62392234802	0	0.005
+     8	3.10126638412	0	0.005
+     9	1.80018246174	0	0.005
+    10	2.80019688606	0	0.005
+    11	1.80013597012	0	0.005
+    12	2.80021166801	0	0.005
+
+Measurement: retour
+  step	MAX(V(io))	FROM	TO
+     1	0.128459482895	0.0049	0.005
+     2	0.128580602036	0.0049	0.005
+     3	0.000325024017878	0.0049	0.005
+     4	0.000503954308211	0.0049	0.005
+     5	0.128258600831	0.0049	0.005
+     6	0.128259629011	0.0049	0.005
+     7	5.15701703989e-06	0.0049	0.005
+     8	6.27163472018e-06	0.0049	0.005
+     9	0.128258541226	0.0049	0.005
+    10	0.128259584308	0.0049	0.005
+    11	4.99291209053e-06	0.0049	0.005
+    12	6.19749534963e-06	0.0049	0.005
+
+Measurement: fin
+  step	MAX(V(core))	FROM	TO
+     1	0.000116775897397	0.0049	0.005
+     2	0.000116775897397	0.0049	0.005
+     3	0.000116775901259	0.0049	0.005
+     4	0.000116775901259	0.0049	0.005
+     5	7.28406220674e-08	0.0049	0.005
+     6	7.28406348571e-08	0.0049	0.005
+     7	7.28406291728e-08	0.0049	0.005
+     8	7.28406362782e-08	0.0049	0.005
+     9	7.28406348571e-08	0.0049	0.005
+    10	7.28406348571e-08	0.0049	0.005
+    11	7.28406362782e-08	0.0049	0.005
+    12	7.28406362782e-08	0.0049	0.005
+
+Measurement: verrou
+  step	V(trip)	at
+     1	0	0.004
+     2	0	0.004
+     3	0	0.004
+     4	0	0.004
+     5	0.999979019165	0.004
+     6	0.999979019165	0.004
+     7	0.999979019165	0.004
+     8	0.999979019165	0.004
+     9	0.999979019165	0.004
+    10	0.999979019165	0.004
+    11	0.999979019165	0.004
+    12	0.999979019165	0.004
+
+Total elapsed time: 3.438 seconds.

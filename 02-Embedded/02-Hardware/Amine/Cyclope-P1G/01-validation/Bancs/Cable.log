@@ -1,0 +1,116 @@
+LTspice 26.2.1 for Windows
+Circuit: Cable.cir
+Start Time: Wed Dec 30 21:46:35 2026
+Options:method=gear
+
+.step profil=0 test=0 coin=-1
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Per .tran options, skipping operating point for transient analysis.
+
+.step profil=1 test=0 coin=-1
+
+.step profil=2 test=0 coin=-1
+
+.step profil=0 test=1 coin=-1
+
+.step profil=1 test=1 coin=-1
+
+.step profil=2 test=1 coin=-1
+
+.step profil=0 test=0 coin=0
+
+.step profil=1 test=0 coin=0
+
+.step profil=2 test=0 coin=0
+
+.step profil=0 test=1 coin=0
+
+.step profil=1 test=1 coin=0
+
+.step profil=2 test=1 coin=0
+
+.step profil=0 test=0 coin=1
+
+.step profil=1 test=0 coin=1
+
+.step profil=2 test=0 coin=1
+
+.step profil=0 test=1 coin=1
+
+.step profil=1 test=1 coin=1
+
+.step profil=2 test=1 coin=1
+
+Files loaded:
+Cable.cir
+Temoin.lib
+
+
+Measurement: depart
+  step	MAX(V(rail))	FROM	TO
+     1	0	0	1.26
+     2	0	0	1.26
+     3	0	0	1.26
+     4	3.29999995232	0	1.26
+     5	3.29999995232	0	1.26
+     6	3.29999995232	0	1.26
+     7	0	0	1.26
+     8	0	0	1.26
+     9	0	0	1.26
+    10	3.29999995232	0	1.26
+    11	3.29999995232	0	1.26
+    12	3.29999995232	0	1.26
+    13	0	0	1.26
+    14	0	0	1.26
+    15	0	0	1.26
+    16	3.29999995232	0	1.26
+    17	3.29999995232	0	1.26
+    18	3.29999995232	0	1.26
+
+Measurement: retour
+  step	MAX(V(rail))	FROM	TO
+     1	0	1.35	3
+     2	0	1.35	3
+     3	0	1.35	3
+     4	0	1.35	3
+     5	0	1.35	3
+     6	0	1.35	3
+     7	0	1.35	3
+     8	0	1.35	3
+     9	0	1.35	3
+    10	0	1.35	3
+    11	0	1.35	3
+    12	0	1.35	3
+    13	0	1.35	3
+    14	0	1.35	3
+    15	0	1.35	3
+    16	0	1.35	3
+    17	0	1.35	3
+    18	0	1.35	3
+
+Measurement: haut
+  step	MAX(V(en))	FROM	TO
+     1	0	1.35	3
+     2	0.032683622092	1.35	3
+     3	0.032725892961	1.35	3
+     4	0.0119476247128	1.35	3
+     5	0.0326815210283	1.35	3
+     6	0.0327269546688	1.35	3
+     7	0	1.35	3
+     8	0.032683622092	1.35	3
+     9	0.032725892961	1.35	3
+    10	0.0119476241466	1.35	3
+    11	0.0326815210283	1.35	3
+    12	0.0327269546688	1.35	3
+    13	0	1.35	3
+    14	0.032683622092	1.35	3
+    15	0.032725892961	1.35	3
+    16	0.011947623556	1.35	3
+    17	0.0326815210283	1.35	3
+    18	0.0327269546688	1.35	3
+
+Total elapsed time: 9.513 seconds.

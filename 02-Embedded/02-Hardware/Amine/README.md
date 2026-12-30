@@ -1,5 +1,7 @@
 # Cyclope GEN 3 hardware working branch
 
+[Développement P1G et parcours étudiant](Cyclope-P1G/README.md)
+
 30 December 2026 | Engineering review | **Hold fabrication, power-up with camera and wear trials.**
 
 The current board is **P1E**. Open [P1A.kicad_pro](Cyclope-P1E/Dossier/P1A.kicad_pro) in KiCad 9. The original filenames and local library references remain intact. [P1F R3](Cyclope-P1F/Documents-R3/00-Lire.md) proposes the next hardware changes. [R4](Cyclope-P1F/Simulations/TPS3424/Rapport.pdf) tests the power button in simulation. Neither study changes the P1E schematic or PCB.

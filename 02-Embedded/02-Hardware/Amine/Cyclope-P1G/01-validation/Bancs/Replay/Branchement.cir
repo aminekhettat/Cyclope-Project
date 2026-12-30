@@ -1,0 +1,12 @@
+P1E USB5 before TVS conduction, ideal source and assumed harness
+.step param r list 0.1 0.3 0.6
+.step param l list 0.2u 1u 2u
+.step param tr list 0.1u 1u 10u
+V1 src 0 PWL(0 0 {tr} 5.25)
+R1 src fil {r}
+L1 fil usb5 {l}
+C36 usb5 0 220n
+.tran 0 80u 0 5n
+.meas tran pic MAX V(usb5)
+.meas tran courant MAX I(L1)
+.end

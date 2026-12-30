@@ -1,0 +1,17 @@
+# Cyclope GEN3 · Développement P1G
+
+**Banc uniquement.** Ne pas commander cette carte, brancher le capteur ou effectuer d’essais portés. Le travail de conception et la qualification se poursuivent. La référence de départ reste [P1E](../Cyclope-P1E/Dossier/LISEZ-MOI.md).
+
+## Parcours de lecture
+
+1. Lire les [besoins système](../Cyclope-P1F/Documents-R3/01-Systeme.md) puis le [rapport initial](01-validation/Cyclope-P1G.pdf). Il explique les arbitrages et les blocages.
+2. Choisir une fonction dans la [matrice du cycle en V](01-validation/Mesures/CycleV.csv). Identifier le critère associé et les [modes de défaillance](01-validation/AMDEC.pdf).
+3. Rejouer les [bancs et contrôles](01-validation/LIRE.md). Comparer les résultats et expliquer les limites avant de proposer une modification.
+
+## Journal des étapes
+
+|Étape|Référence|Résultat et décision|
+|---|---|---|
+|01 · Revue de conception|P1E, P1F R3, R4|27 exigences, 48 scénarios. DRC sans erreur après remplissage. Dix erreurs ERC. Défaut fugitif reproduit. Conserver ESP32-S3-WROOM-1-N16R8. Tester le verrou et les protections indépendamment.|
+
+Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

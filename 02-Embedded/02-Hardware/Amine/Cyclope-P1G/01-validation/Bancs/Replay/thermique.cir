@@ -1,0 +1,55 @@
+Cyclope GEN3 - degC V, W A, K/W ohm, J/K F. Air libre
+.step param mode list 0 1 2
+.step param amb list 25 35
+.step param h list 8 13 20
+.param area=.008896
+Vair air 0 {amb}
+* 20 min nominal, 60s forte charge, 10min repos, 20min a 25% nominal
+Vact act 0 PWL(0 0 .01 1 1200 1 1200.01 2 1260 2 1260.01 0 1860 0 1860.01 .25 3060 .25)
+Bbat 0 bat I=if(V(act)>1.5,.22*1.066**2,V(act)*.22*.511**2)
+Bpcb 0 pcb I=if(V(act)>1.5,3.7*1.066-.22*1.066**2,V(act)*(3.7*.511-.22*.511**2))
+Rpad pcb avant {if(mode==0,14,4)}
+Rint pcb bat 55
+Rbat bat arriere 9
+Rlong avant arriere {if(mode==0,100,23)}
+Ra avant air {2/(area*h*if(mode==2,1.6,1))}
+Rb arriere air {2/(area*h)}
+Cp pcb 0 7
+Cf avant 0 {if(mode==0,6,if(mode==1,7,10))}
+Cr arriere 0 7
+Cb bat 0 22
+.tran 0 3060 0 1
+.save V(avant) V(arriere) V(bat) V(pcb)
+.meas tran avant60 FIND V(avant) AT 60
+.meas tran avant300 FIND V(avant) AT 300
+.meas tran avant600 FIND V(avant) AT 600
+.meas tran avant1200 FIND V(avant) AT 1200
+.meas tran avant1260 FIND V(avant) AT 1260
+.meas tran avant1860 FIND V(avant) AT 1860
+.meas tran avant3060 FIND V(avant) AT 3060
+.meas tran avantmax MAX V(avant)
+.meas tran arriere60 FIND V(arriere) AT 60
+.meas tran arriere300 FIND V(arriere) AT 300
+.meas tran arriere600 FIND V(arriere) AT 600
+.meas tran arriere1200 FIND V(arriere) AT 1200
+.meas tran arriere1260 FIND V(arriere) AT 1260
+.meas tran arriere1860 FIND V(arriere) AT 1860
+.meas tran arriere3060 FIND V(arriere) AT 3060
+.meas tran arrieremax MAX V(arriere)
+.meas tran pcb60 FIND V(pcb) AT 60
+.meas tran pcb300 FIND V(pcb) AT 300
+.meas tran pcb600 FIND V(pcb) AT 600
+.meas tran pcb1200 FIND V(pcb) AT 1200
+.meas tran pcb1260 FIND V(pcb) AT 1260
+.meas tran pcb1860 FIND V(pcb) AT 1860
+.meas tran pcb3060 FIND V(pcb) AT 3060
+.meas tran pcbmax MAX V(pcb)
+.meas tran bat60 FIND V(bat) AT 60
+.meas tran bat300 FIND V(bat) AT 300
+.meas tran bat600 FIND V(bat) AT 600
+.meas tran bat1200 FIND V(bat) AT 1200
+.meas tran bat1260 FIND V(bat) AT 1260
+.meas tran bat1860 FIND V(bat) AT 1860
+.meas tran bat3060 FIND V(bat) AT 3060
+.meas tran batmax MAX V(bat)
+.end

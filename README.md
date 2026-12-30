@@ -1,5 +1,7 @@
 # Cyclope
 
+[Cyclope GEN3 · Études électroniques et mécaniques sur BG_WORK](02-Embedded/02-Hardware/Amine/Cyclope-P1G/README.md)
+
 **A street-crossing assistant for blind and visually impaired people.**
 
 The white cane tells you where to put your foot. GPS tells you where to go.
