@@ -38,6 +38,20 @@ assert len({r['ID'] for r in risques})==len(risques)==60
 for r in risques:
  assert r['Fonctions'] and r['Pilote'] and r['Verification'] and (racine/r['Source']).is_file(),r
  assert int(r['NPR'])==int(r['S'])*int(r['O'])*int(r['D'])
+saisie=lire(racine/'20-reception/preuves.csv')
+preuves={r['ID']:r for r in saisie}
+assert len(saisie)==len(preuves) and set(preuves)=={r['ID'] for r in risques}
+for r in risques:
+ x=preuves[r['ID']]
+ assert x['Risque']==r['Effet'] and x['Fonctions']==r['Fonctions'],r['ID']
+ assert x['Décision'] in ('Ouvert','En essai','À revoir','Clôturé'),r['ID']
+ if x['Décision']=='Clôturé':
+  assert all(v.strip() for v in x.values()),r['ID']
+  assert all(1<=int(x[k])<=10 for k in ('S_après','O_après','D_après'))
+  fichier=(racine/x['Preuve']).resolve()
+  assert fichier.is_relative_to(racine) and fichier.is_file() and fichier.stat().st_size>0
+  r['Preuve_cloture']=x['Preuve']
+ r['Etat']=x['Décision']
 ecrire('AMDEC.csv',risques)
 mat=lire(v/'Mesures/CycleV.csv')
 assert len(mat)==len({r['Exigence'] for r in mat})==27
@@ -69,6 +83,7 @@ for x in risques:
  corps=''.join(detail(t,x[k]) for t,k in [('Pilote proposé','Pilote'),('Prévention et détection','Action'),('Vérification','Verification')])
  corps+=detail('Gravité / occurrence / détection',' / '.join(x[k] for k in ('S','O','D')))
  corps+='<dt>Origine</dt><dd>'+lien(x['Source'],x['Source'])+'</dd>'
+ if rpreuve:=x['Preuve_cloture']:corps+='<dt>Preuve de clôture</dt><dd>'+lien(rpreuve,rpreuve)+'</dd>'
  blocs.append(fiche(x['Fonctions'],x['ID']+' · '+x['Effet'],x['Fonctions']+' · S '+x['S']+' · NPR '+x['NPR']+' · '+x['Etat'],corps))
 oblig=[]
 for x in mat:
@@ -79,5 +94,6 @@ for x in mat:
 opt=''.join(f'<option value="{f[:2]}">{esc(f)}</option>' for f in dict.fromkeys(x['Fonction'] for x in mat))
 bancs=''.join('<li>'+lien(x['Banc'],x['Banc'])+' · '+str(x['Cas'])+' cas</li>' for x in journal)
 page=(racine/'10-suivi/page.html.in').read_text()
+page=page.replace('{{ouverts}}',str(sum(x['Etat']!='Clôturé' for x in risques)))
 for k,x in [('options',opt),('risques',''.join(blocs)),('obligations',''.join(oblig)),('bancs',bancs),('total',str(sum(x['Cas'] for x in journal)))]:page=page.replace('{{'+k+'}}',x)
 (racine/'10-suivi/index.html').write_text(page)
