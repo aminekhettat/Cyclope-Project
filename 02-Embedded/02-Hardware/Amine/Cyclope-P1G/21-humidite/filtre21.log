@@ -1,0 +1,599 @@
+LTspice 26.2.1 for Windows
+Circuit: filtre21.cir
+Start Time: Wed Dec 30 23:40:19 2026
+
+.step choix=0 vtest=-25 dur=3e-08 cmin=6e-08 fil=3e-08
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-25 dur=3e-08 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-25 dur=3e-08 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-15 dur=3e-08 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-15 dur=3e-08 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-15 dur=3e-08 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=15 dur=3e-08 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=15 dur=3e-08 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=15 dur=3e-08 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=25 dur=3e-08 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=25 dur=3e-08 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=25 dur=3e-08 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-25 dur=1e-07 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-25 dur=1e-07 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-25 dur=1e-07 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-15 dur=1e-07 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-15 dur=1e-07 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-15 dur=1e-07 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=15 dur=1e-07 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=15 dur=1e-07 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=15 dur=1e-07 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=25 dur=1e-07 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=25 dur=1e-07 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=25 dur=1e-07 cmin=6e-08 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-25 dur=3e-08 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-25 dur=3e-08 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-25 dur=3e-08 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-15 dur=3e-08 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-15 dur=3e-08 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-15 dur=3e-08 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=15 dur=3e-08 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=15 dur=3e-08 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=15 dur=3e-08 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=25 dur=3e-08 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=25 dur=3e-08 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=25 dur=3e-08 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-25 dur=1e-07 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-25 dur=1e-07 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-25 dur=1e-07 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-15 dur=1e-07 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-15 dur=1e-07 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-15 dur=1e-07 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=15 dur=1e-07 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=15 dur=1e-07 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=15 dur=1e-07 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=25 dur=1e-07 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=25 dur=1e-07 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=25 dur=1e-07 cmin=1e-07 fil=3e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-25 dur=3e-08 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-25 dur=3e-08 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-25 dur=3e-08 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-15 dur=3e-08 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-15 dur=3e-08 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-15 dur=3e-08 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=15 dur=3e-08 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=15 dur=3e-08 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=15 dur=3e-08 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=25 dur=3e-08 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=25 dur=3e-08 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=25 dur=3e-08 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-25 dur=1e-07 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-25 dur=1e-07 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-25 dur=1e-07 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-15 dur=1e-07 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-15 dur=1e-07 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-15 dur=1e-07 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=15 dur=1e-07 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=15 dur=1e-07 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=15 dur=1e-07 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=25 dur=1e-07 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=25 dur=1e-07 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=25 dur=1e-07 cmin=6e-08 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-25 dur=3e-08 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-25 dur=3e-08 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-25 dur=3e-08 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-15 dur=3e-08 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-15 dur=3e-08 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-15 dur=3e-08 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=15 dur=3e-08 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=15 dur=3e-08 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=15 dur=3e-08 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=25 dur=3e-08 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=25 dur=3e-08 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=25 dur=3e-08 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-25 dur=1e-07 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-25 dur=1e-07 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-25 dur=1e-07 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=-15 dur=1e-07 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=-15 dur=1e-07 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=-15 dur=1e-07 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=15 dur=1e-07 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=15 dur=1e-07 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=15 dur=1e-07 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 vtest=25 dur=1e-07 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 vtest=25 dur=1e-07 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 vtest=25 dur=1e-07 cmin=1e-07 fil=1.5e-07
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+filtre21.cir
+
+
+Measurement: haut
+  step	MAX(V(pb))	FROM	TO
+     1	2.79999995232	0	1e-06
+     2	2.79999995232	0	1e-06
+     3	2.79999995232	0	1e-06
+     4	2.79999995232	0	1e-06
+     5	2.79999995232	0	1e-06
+     6	2.79999995232	0	1e-06
+     7	2.80627608299	0	1e-06
+     8	3.05754113197	0	1e-06
+     9	2.8893635273	0	1e-06
+    10	2.81142044067	0	1e-06
+    11	3.26864051819	0	1e-06
+    12	2.96261262894	0	1e-06
+    13	2.79999995232	0	1e-06
+    14	2.79999995232	0	1e-06
+    15	2.79999995232	0	1e-06
+    16	2.79999995232	0	1e-06
+    17	2.79999995232	0	1e-06
+    18	2.79999995232	0	1e-06
+    19	2.82047343254	0	1e-06
+    20	3.61409211159	0	1e-06
+    21	3.09118008614	0	1e-06
+    22	2.83725500107	0	1e-06
+    23	4.1995639801	0	1e-06
+    24	3.32949471474	0	1e-06
+    25	2.79999995232	0	1e-06
+    26	2.79999995232	0	1e-06
+    27	2.79999995232	0	1e-06
+    28	2.79999995232	0	1e-06
+    29	2.79999995232	0	1e-06
+    30	2.79999995232	0	1e-06
+    31	2.80376625061	0	1e-06
+    32	2.95517730713	0	1e-06
+    33	2.85371160507	0	1e-06
+    34	2.80685329437	0	1e-06
+    35	3.08237171173	0	1e-06
+    36	2.89773750305	0	1e-06
+    37	2.79999995232	0	1e-06
+    38	2.79999995232	0	1e-06
+    39	2.79999995232	0	1e-06
+    40	2.79999995232	0	1e-06
+    41	2.79999995232	0	1e-06
+    42	2.79999995232	0	1e-06
+    43	2.81228923798	0	1e-06
+    44	3.31262397766	0	1e-06
+    45	2.97572398186	0	1e-06
+    46	2.82236218452	0	1e-06
+    47	3.708558321	0	1e-06
+    48	3.11975979805	0	1e-06
+    49	2.79999995232	0	1e-06
+    50	2.79999995232	0	1e-06
+    51	2.79999995232	0	1e-06
+    52	2.79999995232	0	1e-06
+    53	2.79999995232	0	1e-06
+    54	2.79999995232	0	1e-06
+    55	2.80625581741	0	1e-06
+    56	3.01404380798	0	1e-06
+    57	2.88438034058	0	1e-06
+    58	2.81138348579	0	1e-06
+    59	3.18948936462	0	1e-06
+    60	2.95354437828	0	1e-06
+    61	2.79999995232	0	1e-06
+    62	2.79999995232	0	1e-06
+    63	2.79999995232	0	1e-06
+    64	2.79999995232	0	1e-06
+    65	2.79999995232	0	1e-06
+    66	2.79999995232	0	1e-06
+    67	2.82045316696	0	1e-06
+    68	3.58052706718	0	1e-06
+    69	3.08638167381	0	1e-06
+    70	2.83721804619	0	1e-06
+    71	4.14493703842	0	1e-06
+    72	3.32094192505	0	1e-06
+    73	2.79999995232	0	1e-06
+    74	2.79999995232	0	1e-06
+    75	2.79999995232	0	1e-06
+    76	2.79999995232	0	1e-06
+    77	2.79999995232	0	1e-06
+    78	2.79999995232	0	1e-06
+    79	2.80375385284	0	1e-06
+    80	2.92876434326	0	1e-06
+    81	2.8507039547	0	1e-06
+    82	2.80683088303	0	1e-06
+    83	3.03430891037	0	1e-06
+    84	2.89226460457	0	1e-06
+    85	2.79999995232	0	1e-06
+    86	2.79999995232	0	1e-06
+    87	2.79999995232	0	1e-06
+    88	2.79999995232	0	1e-06
+    89	2.79999995232	0	1e-06
+    90	2.79999995232	0	1e-06
+    91	2.81227684021	0	1e-06
+    92	3.28760409355	0	1e-06
+    93	2.97278356552	0	1e-06
+    94	2.8223400116	0	1e-06
+    95	3.66776394844	0	1e-06
+    96	3.11440944672	0	1e-06
+
+Measurement: bas
+  step	MIN(V(pb))	FROM	TO
+     1	2.78569865227	0	1e-06
+     2	2.21314382553	0	1e-06
+     3	2.59636807442	0	1e-06
+     4	2.79084300995	0	1e-06
+     5	2.42424321175	0	1e-06
+     6	2.66961693764	0	1e-06
+     7	2.79999995232	0	1e-06
+     8	2.79999995232	0	1e-06
+     9	2.79999995232	0	1e-06
+    10	2.79999995232	0	1e-06
+    11	2.79999995232	0	1e-06
+    12	2.79999995232	0	1e-06
+    13	2.75334715843	0	1e-06
+    14	0.881665050983	0	1e-06
+    15	2.13649129868	0	1e-06
+    16	2.77012872696	0	1e-06
+    17	1.57171356678	0	1e-06
+    18	2.37516355515	0	1e-06
+    19	2.79999995232	0	1e-06
+    20	2.79999995232	0	1e-06
+    21	2.79999995232	0	1e-06
+    22	2.79999995232	0	1e-06
+    23	2.79999995232	0	1e-06
+    24	2.79999995232	0	1e-06
+    25	2.79141807556	0	1e-06
+    26	2.44639921188	0	1e-06
+    27	2.67760801315	0	1e-06
+    28	2.79450511932	0	1e-06
+    29	2.5735938549	0	1e-06
+    30	2.72163391113	0	1e-06
+    31	2.79999995232	0	1e-06
+    32	2.79999995232	0	1e-06
+    33	2.79999995232	0	1e-06
+    34	2.79999995232	0	1e-06
+    35	2.79999995232	0	1e-06
+    36	2.79999995232	0	1e-06
+    37	2.77199697495	0	1e-06
+    38	1.63179790974	0	1e-06
+    39	2.39958000183	0	1e-06
+    40	2.78206992149	0	1e-06
+    41	2.05201435089	0	1e-06
+    42	2.54361605644	0	1e-06
+    43	2.79999995232	0	1e-06
+    44	2.79999995232	0	1e-06
+    45	2.79999995232	0	1e-06
+    46	2.79999995232	0	1e-06
+    47	2.79999995232	0	1e-06
+    48	2.79999995232	0	1e-06
+    49	2.78574514389	0	1e-06
+    50	2.31226110458	0	1e-06
+    51	2.60772371292	0	1e-06
+    52	2.79087281227	0	1e-06
+    53	2.48770666122	0	1e-06
+    54	2.67688775063	0	1e-06
+    55	2.79999995232	0	1e-06
+    56	2.79999995232	0	1e-06
+    57	2.79999995232	0	1e-06
+    58	2.79999995232	0	1e-06
+    59	2.79999995232	0	1e-06
+    60	2.79999995232	0	1e-06
+    61	2.75339365005	0	1e-06
+    62	0.971744596958	0	1e-06
+    63	2.14742541313	0	1e-06
+    64	2.77015852928	0	1e-06
+    65	1.62939035892	0	1e-06
+    66	2.3821644783	0	1e-06
+    67	2.79999995232	0	1e-06
+    68	2.79999995232	0	1e-06
+    69	2.79999995232	0	1e-06
+    70	2.79999995232	0	1e-06
+    71	2.79999995232	0	1e-06
+    72	2.79999995232	0	1e-06
+    73	2.79144597054	0	1e-06
+    74	2.50658607483	0	1e-06
+    75	2.68446135521	0	1e-06
+    76	2.79452300072	0	1e-06
+    77	2.61213064194	0	1e-06
+    78	2.72602200508	0	1e-06
+    79	2.79999995232	0	1e-06
+    80	2.79999995232	0	1e-06
+    81	2.79999995232	0	1e-06
+    82	2.79999995232	0	1e-06
+    83	2.79999995232	0	1e-06
+    84	2.79999995232	0	1e-06
+    85	2.77202486992	0	1e-06
+    86	1.68890213966	0	1e-06
+    87	2.40628004074	0	1e-06
+    88	2.78208780289	0	1e-06
+    89	2.08857750893	0	1e-06
+    90	2.54790592194	0	1e-06
+    91	2.79999995232	0	1e-06
+    92	2.79999995232	0	1e-06
+    93	2.79999995232	0	1e-06
+    94	2.79999995232	0	1e-06
+    95	2.79999995232	0	1e-06
+    96	2.79999995232	0	1e-06
+
+Measurement: inj
+  step	MAX(I(Bhi)+I(Blo))	FROM	TO
+     1	0	0	1e-06
+     2	0	0	1e-06
+     3	0	0	1e-06
+     4	0	0	1e-06
+     5	0	0	1e-06
+     6	0	0	1e-06
+     7	0	0	1e-06
+     8	0	0	1e-06
+     9	0	0	1e-06
+    10	0	0	1e-06
+    11	0	0	1e-06
+    12	0	0	1e-06
+    13	0	0	1e-06
+    14	0	0	1e-06
+    15	0	0	1e-06
+    16	0	0	1e-06
+    17	0	0	1e-06
+    18	0	0	1e-06
+    19	0	0	1e-06
+    20	0.0785230174661	0	1e-06
+    21	0	0	1e-06
+    22	0	0	1e-06
+    23	0.22489105165	0	1e-06
+    24	0.00737365055829	0	1e-06
+    25	0	0	1e-06
+    26	0	0	1e-06
+    27	0	0	1e-06
+    28	0	0	1e-06
+    29	0	0	1e-06
+    30	0	0	1e-06
+    31	0	0	1e-06
+    32	0	0	1e-06
+    33	0	0	1e-06
+    34	0	0	1e-06
+    35	0	0	1e-06
+    36	0	0	1e-06
+    37	0	0	1e-06
+    38	0	0	1e-06
+    39	0	0	1e-06
+    40	0	0	1e-06
+    41	0	0	1e-06
+    42	0	0	1e-06
+    43	0	0	1e-06
+    44	0.00315598840825	0	1e-06
+    45	0	0	1e-06
+    46	0	0	1e-06
+    47	0.102139554918	0	1e-06
+    48	0	0	1e-06
+    49	0	0	1e-06
+    50	0	0	1e-06
+    51	0	0	1e-06
+    52	0	0	1e-06
+    53	0	0	1e-06
+    54	0	0	1e-06
+    55	0	0	1e-06
+    56	0	0	1e-06
+    57	0	0	1e-06
+    58	0	0	1e-06
+    59	0	0	1e-06
+    60	0	0	1e-06
+    61	0	0	1e-06
+    62	0	0	1e-06
+    63	0	0	1e-06
+    64	0	0	1e-06
+    65	0	0	1e-06
+    66	0	0	1e-06
+    67	0	0	1e-06
+    68	0.0701317414641	0	1e-06
+    69	0	0	1e-06
+    70	0	0	1e-06
+    71	0.211234271526	0	1e-06
+    72	0.00523547828197	0	1e-06
+    73	0	0	1e-06
+    74	0	0	1e-06
+    75	0	0	1e-06
+    76	0	0	1e-06
+    77	0	0	1e-06
+    78	0	0	1e-06
+    79	0	0	1e-06
+    80	0	0	1e-06
+    81	0	0	1e-06
+    82	0	0	1e-06
+    83	0	0	1e-06
+    84	0	0	1e-06
+    85	0	0	1e-06
+    86	0	0	1e-06
+    87	0	0	1e-06
+    88	0	0	1e-06
+    89	0	0	1e-06
+    90	0	0	1e-06
+    91	0	0	1e-06
+    92	0	0	1e-06
+    93	0	0	1e-06
+    94	0	0	1e-06
+    95	0.0919409766793	0	1e-06
+    96	0	0	1e-06
+
+Total elapsed time: 267.390 seconds.

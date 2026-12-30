@@ -1,0 +1,21 @@
+P1G F7 - initial contact stress. Cable and 10nF discharge, switch parasitics omitted
+.step param sr list 22 68 1000
+.step param fil list .1 2 10
+.step param ll list 30n 150n
+.step param cc list 6n 11n
+.step param tens list 2.66 2.94
+Vcc v 0 {tens}
+Rp v pb {if(sr>500,4700,330)*.99}
+Cp pb 0 {cc}
+Rl pb f {fil}
+Ll f a {ll}
+Rs a distal {sr*.99}
+Vmes distal key 0
+Skey key 0 act 0 close
+.model close SW(Ron=.15 Roff=1G Vt=.5)
+Vact act 0 PWL(0 0 .1u 0 .101u 1)
+.tran 0 6u 0 .5n
+.meas tran pointe MAX I(Vmes)
+.meas tran stable FIND I(Vmes) AT 5.9u
+.meas tran tension FIND V(pb) AT 5.9u
+.end

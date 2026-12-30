@@ -1,0 +1,23 @@
+P1G F7 hypothetical residual pulses after TPD protection. Not IEC waveform.
+.step param choix list 0 1 2
+.step param vtest list -25 -15 15 25
+.step param dur list 30n 100n
+.step param cmin list 60n 100n
+.step param fil list 30n 150n
+.param sr=table(choix,0,1000,1,22,2,68) rr=if(choix,330,4700)
+Vdd v 0 2.8
+R1 v pb {rr}
+C1 pb 0 {cmin}
+Vimp source 0 PWL(0 2.8 100n 2.8 101n {vtest} {101n+dur} {vtest} {103n+dur} 2.8)
+Simp source k act 0 key
+Vact act 0 PWL(0 0 98n 0 99n 1 {101n+dur} 1 {102n+dur} 0)
+.model key SW(Ron=1 Roff=1G Vt=.5)
+Rser k filaire {sr}
+Lfil filaire pb {fil} Rser=.2
+Bhi pb v I={max(0,(V(pb,v)-.5)/4)}
+Blo 0 pb I={max(0,(-V(pb)-.5)/4)}
+.tran 0 1u 0 .1n
+.meas tran haut MAX V(pb)
+.meas tran bas MIN V(pb)
+.meas tran inj MAX (I(Bhi)+I(Blo))
+.end

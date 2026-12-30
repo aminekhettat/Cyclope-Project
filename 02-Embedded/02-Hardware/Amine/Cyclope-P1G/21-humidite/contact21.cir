@@ -1,0 +1,85 @@
+P1G F7 - system supply follows charger; normalized logic and hysteresis on critical input
+.param montage=1
+.param cas=2
+.step param version list 0 1
+.param rappel=if(version,330,4.7k)
+.step param film list .2 10 50 100 220 470 1k 10k
+.step param coin 0 5 1
+.param idx=mod(coin,3) k=table(idx,0,.55,1,1,2,1.15) seuil=table(idx,0,.45,1,.6,2,.72)
+.param hyst=if(coin>2,.15,.05) attente=table(idx,0,.18,1,.30,2,.42)
+* cas 0 no gesture, 1 held from reset, 2 normal, 3 trip after ON, 4 during press, 5 SYS dip, 6 jam
+.param tplug=1-k*ln(1-seuil)+.03
+Vusb usb 0 PWL(0 0 .11 0 .111 5 .119 0 .12 5 .55 5 .551 0 {tplug} 0 {tplug+.001} 5 3.7 5 3.701 0 4 0 4.001 5 5 5 5.001 0)
+Vsag sag 0 PWL(0 0 3.45 0 3.4501 {if(cas==5,1,0)} 3.47 {if(cas==5,1,0)} 3.4701 0)
+Bsys sys 0 V=3.2+.24*V(usb)-1.6*V(sag)
+Baon aon 0 V=if(montage,min(2.8,V(sys)-.15),V(sys))
+.param incident=table(cas,0,9,1,9,2,9,3,3.45,4,1.30,5,3.45,6,9)
+* Open drain reset with external pull up. Approximate supervisor delay, fault via MR or SENSE.
+Vrst fault 0 PWL(0 1 {attente} 1 {attente+.0001} 0 {incident} 0 {incident+.0001} 1 {incident+.0201+attente} 1 {incident+.0202+attente} 0)
+Sreset safe 0 fault 0 key
+R13 aon safe 10k
+R8 safe 0 100k
+.param initial=if(cas==1,1,0) use=if(cas>=2,1,0) endp=if(cas==6,7,2.8)
+Vkey tap 0 PWL(0 {initial} 1 {initial} 1.0001 {max(initial,use)} {endp} {max(initial,use)} {endp+.0001} 0)
+Rf pb fin {if(version,68,1k)}
+Cfil fin 0 100p
+Skey fin 0 tap 0 humid
+.model humid SW(Ron={film} Roff=1G Vt=.5)
+.model key SW(Ron=1 Roff=1G Vt=.5)
+R1 aon pb {rappel}
+C1 pb 0 10n
+B1 down 0 V=if(V(pb)<.4*V(aon),V(aon),0)
+* U1 gate 2, U3 AND, timer measured from qualified PRESS
+B2 ntime 0 V=if(V(timer)>seuil*V(aon),0,V(aon))
+Band clear 0 V=if(min(V(ntime),V(safe))>.5*V(aon),V(aon),0)
+R10 press mid 100k
+R11 mid timer 100k
+C7 timer 0 {10u*k}
+C8 timer 0 {10u*k}
+C9 timer 0 {10u*k}
+C10 aon 0 100n
+D4 timer dt d4148
+R12 dt press 1k
+R2 aon rel 100k
+C2 rel 0 {2.2u*k}
+D1 rel dr d4148
+R3 dr pb 1k
+D2 rel ds d4148
+R4 ds clear 1k
+R5 down hold 100k
+C3 hold 0 {10u*k}
+D3 hold dh d4148
+R6 dh down 1k
+.model d4148 D(Is=2n Rs=1 N=1.75)
+B3 nrel 0 V=if(V(rel)>seuil*V(aon),0,V(aon))
+B4 release 0 V=V(aon)-V(nrel)
+* Normalized threshold switch with memory
+Bnorm norm 0 V=V(hold)/max(.01,V(aon))
+Ssch nlogic 0 norm 0 trig
+.model trig SW(Ron=1 Roff=1G Vt={seuil-hyst/2} Vh={hyst/2})
+Vref ref 0 1
+Rhigh ref nlogic 10k
+B6 press 0 V=if(V(nlogic)<.5,V(aon),0)
+Bclr clr 0 V=if(V(clear)<.5*V(aon),1,0)
+Brel pulse 0 V=if(V(release)>.5*V(aon),1,0)
+Aarm ref 0 pulse 0 clr narm arm 0 DFLOP Vhigh=1 Td=100n
+Arun nrun 0 nlogic 0 narm nrun q 0 DFLOP Vhigh=1 Td=100n
+Bq run 0 V=V(q)*V(aon)
+R7 run en 1k
+R9 en 0 5.1k
+C4 en 0 12n
+R41 en 0 5.1k
+Rparasite usb en 100k
+Cparasite usb en 100p
+Ileak 0 en .2u
+C5 aon 0 100n
+C6 aon 0 100n
+.tran 0 5.5 0 500u
+.options method=gear
+.save V(pb) V(en) V(aon) V(sys) V(usb) V(arm) V(safe) V(norm) V(nlogic) V(hold)
+.meas tran bas FIND V(pb) AT 2.7
+.meas tran avant MAX V(en) FROM 0 TO 2.8
+.meas tran marche MIN V(en) FROM 3.1 TO 3.4
+.meas tran apres MAX V(en) FROM 3.48 TO 5.5
+.meas tran maxi MAX V(en)
+.end
