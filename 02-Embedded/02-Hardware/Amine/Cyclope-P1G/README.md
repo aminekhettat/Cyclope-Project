@@ -36,5 +36,6 @@
 |19 · [Nomenclature et substitution](19-catalogue/README.md)|53 fiches, empreinte TI et 90 essais LTspice|52 références indiquées disponibles après changement de boîtier du TCA9406.|
 |20 · [Revue d’intégration](20-reception/README.md)|28 projets audités, 60 risques, 27 obligations|Les cartes restent des bancs séparés. Validation physique indispensable.|
 |21 · [Fuite sur la commande](21-humidite/README.md)|Quatre cartes et 624 simulations|68 Ω, 330 Ω et 100 nF retenus pour le banc. Échec à 100 Ω de fuite.|
+|22 · [Appuis et vibrations](22-maintien/README.md)|Blender, KiCad et 48 réponses fréquentielles LTspice|Portée libre de 20 mm. Le gonflement réel du pack reste à confirmer.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

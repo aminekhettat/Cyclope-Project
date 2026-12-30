@@ -1,0 +1,20 @@
+P1G F6 - simplified first mode, voltage = displacement (m), unit sinusoidal base acceleration
+.step param span list .020 .041
+.step param masse list .002 .004
+.step param ep list .00072 .0008
+.step param el list 12G 18G
+.step param amort list .02 .05 .1
+.param largeur={if(span<.03,.041,.020)}
+.param inertie={largeur*ep**3/12}
+.param k={48*el*inertie/span**3}
+.param b={2*amort*sqrt(k*masse)}
+* m*x''+b*x'+k*x=F, scaled by k
+Lmasse x c {masse/k} Rser=0
+Rd c r {b/k}
+Cressort r 0 1
+Vbase x 0 AC {9.81*masse/k}
+.options meascplxfmt=cartesian
+.ac dec 1500 5 10000
+.meas AC amplitude MAX mag(V(r))
+.meas AC bande MAX mag(V(r)) FROM 5 TO 500
+.end
