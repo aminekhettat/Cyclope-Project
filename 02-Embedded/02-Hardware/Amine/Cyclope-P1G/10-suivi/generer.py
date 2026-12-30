@@ -49,10 +49,10 @@ ecrire('CycleV.csv',mat)
 journal=[]
 for log in sorted(racine.glob('[0-9][0-9]-*/*.log')):
  s=log.read_text()
- if '.step ' not in s:continue
+ if not s.startswith('LTspice'):continue
  assert 'Total elapsed time:' in s and log.with_suffix('.cir').is_file(),log
  assert not re.search(r'failed|fatal error',s,flags=re.I),log
- journal.append(dict(Banc=str(log.relative_to(racine)),Cas=len(re.findall(r'^\.step ',s,re.M)),Mesures_par_cas=s.count('Measurement: ')))
+ journal.append(dict(Banc=str(log.relative_to(racine)),Cas=len(re.findall(r'^\.step ',s,re.M)) or 1,Mesures_par_cas=s.count('Measurement: ') or len(re.findall(r'^\.meas ',log.with_suffix('.cir').read_text(),re.M))))
 ecrire('Simulations.csv',journal)
 print(len(risques),'modes,',len(mat),'obligations,',sum(x['Cas'] for x in journal),'cas LTspice hors revue initiale')
 from html import escape as esc

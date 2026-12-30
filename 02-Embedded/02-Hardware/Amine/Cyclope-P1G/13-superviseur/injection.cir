@@ -1,0 +1,21 @@
+P1G F7 USB perturbation applied to EN when OFF. Coupling and leakage are hypothetical.
+.step param choix list 0 1 2
+.step param serie 0 11 1
+.step param ton list 20n 10u 100u
+.param ro=table(choix,0,10k,1,1k,2,1k) rd=table(choix,0,100k,1,10k,2,5.1k) cap=table(choix,0,1n,1,10n,2,10n)
+.param cp=table(mod(serie,3),0,1p,1,15p,2,100p)
+.param rf=if(mod(floor(serie/3),2),100k,10Meg) actif=if(serie>5,1,0)
+Vusb usb 0 PWL(0 0 10u 0 {10u+ton} 5.25 1.8m 5.25 {1.8m+ton} 0)
+Cleak usb en {cp}
+Rleak usb en {rf}
+R7 sortie en {ro}
+R9 en 0 {rd}
+C4 en 0 {cap*.60}
+Rbas sortie 0 {if(actif,100,1G)}
+Ien 0 en .2u
+.tran 0 2.4m 0 .25u
+.meas tran pic MAX V(en)
+.meas tran creux MIN V(en)
+.meas tran plateau MAX V(en) FROM 1.6m TO 1.8m
+.meas tran reveil INTEG if(V(en)>1.07,1,0)
+.end

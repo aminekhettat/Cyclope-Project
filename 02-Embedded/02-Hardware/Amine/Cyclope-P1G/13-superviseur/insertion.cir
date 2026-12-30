@@ -1,0 +1,28 @@
+P1G F7 USB while OFF TPS63802 - adverse leakage and no drive
+.include TPS63802_TRANS.LIB
+Vusb usb 0 PWL(0 0 2u 0 2.02u 5.25 14u 5.25 14.02u 0 15u 0 15.02u 5.25)
+Vsys src 0 PWL(0 3.2 4u 3.2 20u 4.4)
+Rin src vin 30m
+Cin vin 0 20u Rser=8m
+Rleak usb en 100k
+Cleak usb en 100p
+Ien 0 en .2u
+R7 run en 1k
+Rout run 0 1G
+R9 en 0 5.1k
+C4 en 0 6n
+Xreg 0 en fb 0 sw1 sw2 0 pg vin out TPS63802_TRANS
+L1 sw1 sw2 470n Rser=40m
+Rtop out fb 511k
+Rbot fb 0 91k
+Rpg out pg 10k
+Cout out 0 40u Rser=15m
+Rwatch out 0 1Meg
+.options method=trap reltol=.002 trtol=7
+.tran 0 200u 0 100n
+.save V(usb) V(vin) V(en) V(out) V(pg) I(L1)
+.meas tran enpic MAX V(en)
+.meas tran sortie MAX V(out)
+.meas tran powergood MAX V(pg)
+.meas tran courant MAX abs(I(L1))
+.end
