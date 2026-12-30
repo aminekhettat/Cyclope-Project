@@ -26,5 +26,6 @@
 |09 · [Fenêtre de température](09-temperature/README.md)|Deux ERC, 1 056 cas LTspice et 3 072 calculs indépendants|Référence fixe retenue pour étude. Deux défauts simples neutralisent la seconde protection.|
 |10 · [Registre de vérification](10-suivi/README.md)|55 scénarios et 27 obligations|Suivi des preuves par fonction. Aucune clôture matérielle sur une simulation seule.|
 |11 · [Alimentations caméra](11-camera/README.md)|Trois ERC, 212 cas LTspice|Une surintensité persistante et une surtension exigent des protections distinctes. Variante à cœur interne conditionnelle.|
+|12 · [Interface ESP32 et caméra](12-interface/README.md)|136 broches vérifiées, 51 cas LTspice et compilation passive|16 GPIO différents. Profil généré pour diagnostic uniquement. Adaptation de niveaux sur banc distinct.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

@@ -1,0 +1,17 @@
+756007d9e6e87e9ba475547e8f61445663f08558
+esp32:esp32:esp32s3:PSRAM=opi,FlashSize=16M
+In file included from esp32/tools/esp32s3-libs/4.0.0/include/esp_https_server/include/esp_https_server.h:12,
+                 from banc/esp32_s3_ai_camera_vv/esp32_s3_ai_camera_vv.ino:25:
+esp32/tools/esp32s3-libs/4.0.0/include/esp_http_server/include/esp_http_server.h:121:9: warning: 'HTTP_ANY' redefined
+  121 | #define HTTP_ANY INT_MAX
+      |         ^~~~~~~~
+In file included from esp32/hardware/esp32/4.0.0/libraries/WebServer/src/WebServer.h:30,
+                 from banc/esp32_s3_ai_camera_vv/esp32_s3_ai_camera_vv.ino:21:
+esp32/hardware/esp32/4.0.0/libraries/WebServer/src/HTTP_Method.h:7:9: note: this is the location of the previous definition
+    7 | #define HTTP_ANY (HTTPMethod)(255)
+      |         ^~~~~~~~
+banc/esp32_s3_ai_camera_vv/esp32_s3_ai_camera_vv.ino:66:1: warning: multi-line comment [-Wcomment]
+   66 | // /!\ IP peut changer d'un redémarage à un autre /!\
+      | ^
+Sketch uses 403301 bytes (30%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 30556 bytes (9%) of dynamic memory, leaving 297124 bytes for local variables. Maximum is 327680 bytes.

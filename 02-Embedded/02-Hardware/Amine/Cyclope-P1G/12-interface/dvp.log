@@ -1,0 +1,182 @@
+LTspice 26.2.1 for Windows
+Circuit: dvp.cir
+Start Time: Wed Dec 30 23:03:05 2026
+
+.step mhz=10 skew=-1 cap=1e-11
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=20 skew=-1 cap=1e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=40 skew=-1 cap=1e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=10 skew=0 cap=1e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=20 skew=0 cap=1e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=40 skew=0 cap=1e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=10 skew=1 cap=1e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=20 skew=1 cap=1e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=40 skew=1 cap=1e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=10 skew=-1 cap=2.5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=20 skew=-1 cap=2.5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=40 skew=-1 cap=2.5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=10 skew=0 cap=2.5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=20 skew=0 cap=2.5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=40 skew=0 cap=2.5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=10 skew=1 cap=2.5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=20 skew=1 cap=2.5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=40 skew=1 cap=2.5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=10 skew=-1 cap=5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=20 skew=-1 cap=5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=40 skew=-1 cap=5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=10 skew=0 cap=5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=20 skew=0 cap=5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=40 skew=0 cap=5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=10 skew=1 cap=5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=20 skew=1 cap=5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step mhz=40 skew=1 cap=5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+dvp.cir
+
+
+Measurement: setup
+  step	setup	FROM	TO
+     1	4.52246634913e-08	2.0831867993e-08	6.60565314843e-08
+     2	2.02246634913e-08	2.0831867993e-08	4.10565314843e-08
+     3	7.7246634913e-09	2.0831867993e-08	2.85565314843e-08
+     4	4.97246689888e-08	1.83318624955e-08	6.80565314843e-08
+     5	2.47246689888e-08	1.83318624955e-08	4.30565314843e-08
+     6	1.22246634913e-08	1.8331867993e-08	3.05565314843e-08
+     7	5.42246689888e-08	1.63318624955e-08	7.05565314843e-08
+     8	2.92246689888e-08	1.63318624955e-08	4.55565314843e-08
+     9	1.67246634913e-08	1.6331867993e-08	3.30565314843e-08
+    10	4.48074285099e-08	2.1647422184e-08	6.64548506938e-08
+    11	1.98074285099e-08	2.1647422184e-08	4.14548506938e-08
+    12	7.30742850987e-09	2.1647422184e-08	2.89548506938e-08
+    13	4.93074292417e-08	1.91474214522e-08	6.84548506938e-08
+    14	2.43074292417e-08	1.91474214522e-08	4.34548506938e-08
+    15	1.18074285099e-08	1.9147422184e-08	3.09548506938e-08
+    16	5.38074292417e-08	1.71474214522e-08	7.09548506938e-08
+    17	2.88074292417e-08	1.71474214522e-08	4.59548506938e-08
+    18	1.63074285099e-08	1.7147422184e-08	3.34548506938e-08
+    19	4.41141017375e-08	2.30280215504e-08	6.71421232879e-08
+    20	1.91141017375e-08	2.30280215504e-08	4.21421232879e-08
+    21	6.61410173751e-09	2.30280215504e-08	2.96421232879e-08
+    22	4.86141017375e-08	2.05280215504e-08	6.91421232879e-08
+    23	2.36141017375e-08	2.05280215504e-08	4.41421232879e-08
+    24	1.11141017375e-08	2.05280215504e-08	3.16421232879e-08
+    25	5.31141017375e-08	1.85280215504e-08	7.16421232879e-08
+    26	2.81141017375e-08	1.85280215504e-08	4.66421232879e-08
+    27	1.56141017375e-08	1.85280215504e-08	3.41421232879e-08
+
+Measurement: hold
+  step	hold	FROM	TO
+     1	5.43067184372e-08	6.60565314843e-08	1.20363249921e-07
+     2	2.93067184372e-08	4.10565314843e-08	7.03632499215e-08
+     3	1.68067184372e-08	2.85565314843e-08	4.53632499215e-08
+     4	4.98067184372e-08	6.80565314843e-08	1.17863249921e-07
+     5	2.48067184372e-08	4.30565314843e-08	6.78632499215e-08
+     6	1.23067184372e-08	3.05565314843e-08	4.28632499215e-08
+     7	4.53067184372e-08	7.05565314843e-08	1.15863249921e-07
+     8	2.03067184372e-08	4.55565314843e-08	6.58632499215e-08
+     9	7.80671843718e-09	3.30565314843e-08	4.08632499215e-08
+    10	5.40950791821e-08	6.64548506938e-08	1.20549929876e-07
+    11	2.90950791821e-08	4.14548506938e-08	7.05499298759e-08
+    12	1.65950791821e-08	2.89548506938e-08	4.55499298759e-08
+    13	4.95950791821e-08	6.84548506938e-08	1.18049929876e-07
+    14	2.45950791821e-08	4.34548506938e-08	6.80499298759e-08
+    15	1.20950791821e-08	3.09548506938e-08	4.30499298759e-08
+    16	4.50950791821e-08	7.09548506938e-08	1.16049929876e-07
+    17	2.00950791821e-08	4.59548506938e-08	6.60499298759e-08
+    18	7.59507918206e-09	3.34548506938e-08	4.10499298759e-08
+    19	5.36892796324e-08	6.71421232879e-08	1.2083140292e-07
+    20	2.86892796324e-08	4.21421232879e-08	7.08314029203e-08
+    21	1.61892721709e-08	2.96421232879e-08	4.58313954587e-08
+    22	4.91892796324e-08	6.91421232879e-08	1.1833140292e-07
+    23	2.41892796324e-08	4.41421232879e-08	6.83314029203e-08
+    24	1.16892721709e-08	3.16421232879e-08	4.33313954587e-08
+    25	4.46892796324e-08	7.16421232879e-08	1.1633140292e-07
+    26	1.96892796324e-08	4.66421232879e-08	6.63314029203e-08
+    27	7.18927217086e-09	3.41421232879e-08	4.13313954587e-08
+
+Total elapsed time: 1.666 seconds.
