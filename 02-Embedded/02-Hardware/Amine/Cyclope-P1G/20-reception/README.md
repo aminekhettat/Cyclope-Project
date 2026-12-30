@@ -15,7 +15,7 @@
 
 ## Couverture et traçabilité
 
-En lançant python3 auditer.py avec KiCad 9.0.8, les projets des répertoires KiCad et Rappel sont contrôlés sur copies temporaires, hors revue initiale. Le [tableau](controle.csv) contient 37 projets. Sur 36 ERC, 33 passent et trois retrouvent les mêmes dix broches U1 sans instruction confirmée. Sur quatorze DRC, treize cartes routées passent aussi la parité et le quatorzième contrôle concerne l’empreinte DCT isolée. Case vide lorsque le support ne permet pas le contrôle. Aucun marquage NC ajouté pour forcer le résultat.
+En lançant python3 auditer.py avec KiCad 9.0.8, les projets des répertoires KiCad et Rappel sont contrôlés sur copies temporaires, hors revue initiale. Le [tableau](controle.csv) contient 39 projets. Sur 37 ERC, 34 passent et trois retrouvent les mêmes dix broches U1 sans instruction confirmée. Sur quinze DRC, treize cartes routées passent aussi la parité et deux contrôles concernent les empreintes isolées DCT et RJW. Case vide lorsque le support ne permet pas le contrôle. Aucun marquage NC ajouté pour forcer le résultat.
 
 Le registre comporte 61 scénarios ouverts après les [six ajouts](AMDEC.csv) des lots 20 et 26. Les indices sont proposés pour prioriser les actions. Toute fermeture exige une référence de configuration, un protocole, une limite approuvée, des résultats traçables et une réévaluation du risque résiduel. Refaire le calcul du registre avec python3 ../10-suivi/generer.py. Le nombre de cas LTspice inclut les régressions et les échecs. Il ne représente ni un taux de réussite ni des appareils testés.
 

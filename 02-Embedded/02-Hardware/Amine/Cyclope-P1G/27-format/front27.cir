@@ -1,0 +1,20 @@
+P1G F3 sensitivity to loop and mutual capacitance on clock escape
+.step param lp list 1n 3n 6n
+.step param cm list .1p .5p 1p
+.step param rs list 0 22 33 47
+.step param load list 5p 15p
+.step param driver list 20 50
+Vpulse s 0 PULSE(0 3.3 2n .8n .8n 20n 50n)
+Rout s a {driver+rs}
+Lloop a clk {lp}
+Cload clk 0 {load}
+Ccouple clk q {cm}
+Lquiet q b {lp}
+Rquiet b 0 {driver+rs}
+Cpin q 0 {load}
+.meas tran high MAX V(clk) FROM 2n TO 20n
+.meas tran low MIN V(clk) FROM 22n TO 42n
+.meas tran cross MAX abs(V(q)) FROM 2n TO 42n
+.meas tran retard TRIG V(s) VAL=1.65 RISE=1 TARG V(clk) VAL=2.475 RISE=1
+.tran 0 44n 0 10p
+.end

@@ -41,5 +41,6 @@
 |24 · [Détrompage](24-detrompage/README.md)|90 simulations, KiCad et gabarit Blender|Deux interfaces distinctes. Vérifier les cassettes et la continuité sur banc.|
 |25 · [Contrats électriques](25-interfaces/README.md)|10 contrôles de netlist et 324 cas LTspice|J3 harmonisé, rappel EANA rétabli, activation caméra filtrée.|
 |26 · [Carte principale](26-commande/README.md)|8 feuilles, 140 broches contrôlées indépendamment, 144 cas LTspice|Vérifier la perte de commande I²C. Schéma de banc sans routage intégré.|
+|27 · [Boîtiers des traducteurs](27-format/README.md)|KiCad et 144 cas LTspice|Conserver PW en première intention. Alternative RJW plus compacte et plus chère.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
