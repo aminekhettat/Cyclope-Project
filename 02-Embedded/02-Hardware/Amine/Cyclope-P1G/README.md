@@ -45,5 +45,6 @@
 |28 · [Placement intégré](28-placement/README.md)|157 empreintes, 144 cas LTspice|Variante RJW sur le contour du lot 16. 376 liaisons à router.|
 |29 · [Convertisseur](29-conversion/README.md)|KiCad et 96 cas LTspice|LX1 et LX2 sous 2 mm. Carte partiellement routée, 349 liaisons manquantes.|
 |30 · [Deux routages quatre couches](30-liaisons/README.md)|144 cas LTspice et deux cartes partielles|115 liaisons ouvertes sur le profil fin. Renforcer BAT et reprendre la paire USB.|
+|31 · [Distribution batterie](31-batterie/README.md)|Trois cartes et 144 cas LTspice|Couloir BAT sur In3 pour le prochain essai. 71,74 mV au pire simulé. 112 liaisons ouvertes.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
