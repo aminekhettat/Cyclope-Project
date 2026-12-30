@@ -1,0 +1,29 @@
+F1 - static TS on new insertion, no hysteresis
+.step param point 0 95 1
+.param coin=if(mod(point,2),1,-1) tol=if(mod(floor(point/2),2),1,-1) beta=table(mod(floor(point/4),3),0,3380,1,3435,2,3950)
+.param ecart=if(mod(floor(point/12),2),1,-1) ref=if(mod(floor(point/24),2),1,-1) top=if(point>47,1,-1)
+.step param alim list 3.8 4.35 4.75 5.25
+
+.param panne=0
+.param bias=table(coin,-1,72u,0,75u,1,78u)
+.param hot=table(coin,-1,.330,0,.300,1,.270)
+.param cold=table(coin,-1,2.0,0,2.1,1,2.2)
+Vdegre degre 0 PWL(0 -20 100m 80)
+Its 0 ts {bias}
+Bntc ts 0 I=V(ts)/if(panne==2,.1,if(panne==1,100Meg,10k*(1+.01*tol)*exp(beta*(1/(273.15+V(degre))-1/298.15))))
+* Ideal compliance clamp on current source
+Bshunt ts 0 I=max(0,(V(ts)-3.3)*.1)
+Bautorisation natif 0 V=if(V(ts)>hot,if(V(ts)<cold,1,0),0)
+* LM393LV open drains, 3 mV offsets. Dynamic gate behavior tested separately.
+Vcc vcc 0 {alim}
+R13 vcc froid {100k*(1-.01*top)}
+R14 froid mil {15k*(1+.01*ecart)}
+R15 mil chaud {15k*(1+.01*ecart)}
+R16 chaud 0 {15k*(1-.01*ref)}
+Bvalid ok 0 V=if(V(ts)>V(chaud)-.003*ecart,if(V(ts)<V(froid)+.003*ecart,V(natif),0),0)
+.tran 0 100m 0 100u
+.meas tran permis MAX V(ok)
+.meas tran froid MIN if(V(ok)>.5,V(degre),100)
+.meas tran chaud MAX if(V(ok)>.5,V(degre),-100)
+.meas tran horsplage MAX if(V(degre)<0,V(ok),if(V(degre)>45,V(ok),0))
+.end

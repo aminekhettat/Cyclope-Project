@@ -21,5 +21,6 @@
 |06b · [Retours de masse](06-relachement/README.md#06b--révision-des-retours)|Deux couches, 12 cas LTspice|42 vias, DRC et parité sans défaut. Chute continue estimée comparable.|
 |07 · [Prise et coque](07-usb/README.md)|KiCad, Blender, 324 combinaisons et 12 essais LTspice|9/12 gabarits au nominal. Retrait du surmoulage proposé ≥ 0,7 mm. Dix erreurs ERC sur U1.|
 |08 · [Charge et jauge](08-charge/README.md)|Schéma isolé, 153 cas LTspice|BQ24074 et MAX17048 à l’étude. La CTN seule dépasse la plage supposée dans 24 cas sur 27.|
+|09 · [Fenêtre de température](09-temperature/README.md)|Deux ERC, 1 056 cas LTspice et 3 072 calculs indépendants|Référence fixe retenue pour étude. Deux défauts simples neutralisent la seconde protection.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

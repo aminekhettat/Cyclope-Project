@@ -1,0 +1,413 @@
+LTspice 26.2.1 for Windows
+Circuit: autorisation.cir
+Start Time: Wed Dec 30 22:51:11 2026
+
+.step cas=0 seuil=1 qual=0.5
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=1 seuil=1 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=2 seuil=1 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=3 seuil=1 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=4 seuil=1 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=5 seuil=1 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=6 seuil=1 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=7 seuil=1 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=0 seuil=1.8 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=1 seuil=1.8 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=2 seuil=1.8 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=3 seuil=1.8 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=4 seuil=1.8 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=5 seuil=1.8 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=6 seuil=1.8 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=7 seuil=1.8 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=0 seuil=2.5 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=1 seuil=2.5 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=2 seuil=2.5 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=3 seuil=2.5 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=4 seuil=2.5 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=5 seuil=2.5 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=6 seuil=2.5 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=7 seuil=2.5 qual=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=0 seuil=1 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=1 seuil=1 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=2 seuil=1 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=3 seuil=1 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=4 seuil=1 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=5 seuil=1 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=6 seuil=1 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=7 seuil=1 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=0 seuil=1.8 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=1 seuil=1.8 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=2 seuil=1.8 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=3 seuil=1.8 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=4 seuil=1.8 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=5 seuil=1.8 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=6 seuil=1.8 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=7 seuil=1.8 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=0 seuil=2.5 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=1 seuil=2.5 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=2 seuil=2.5 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=3 seuil=2.5 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=4 seuil=2.5 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=5 seuil=2.5 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=6 seuil=2.5 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step cas=7 seuil=2.5 qual=1.2
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+autorisation.cir
+
+
+Measurement: depart
+  step	MIN(V(ce))	FROM	TO
+     1	4.25076532364	0	0.01
+     2	4.25076532364	0	0.01
+     3	4.25076532364	0	0.01
+     4	4.25076532364	0	0.01
+     5	4.25076532364	0	0.01
+     6	4.25076532364	0	0.01
+     7	4.25076532364	0	0.01
+     8	0.000439954455942	0	0.01
+     9	4.25076532364	0	0.01
+    10	4.25076532364	0	0.01
+    11	4.25076532364	0	0.01
+    12	4.25076532364	0	0.01
+    13	4.25076532364	0	0.01
+    14	4.25076532364	0	0.01
+    15	4.25076532364	0	0.01
+    16	0.000439954455942	0	0.01
+    17	4.25076532364	0	0.01
+    18	4.25076532364	0	0.01
+    19	4.25076532364	0	0.01
+    20	4.25076532364	0	0.01
+    21	4.25076532364	0	0.01
+    22	4.25076532364	0	0.01
+    23	4.25076532364	0	0.01
+    24	0.000439954455942	0	0.01
+    25	4.25076532364	0	0.01
+    26	4.25076532364	0	0.01
+    27	4.25076532364	0	0.01
+    28	4.25076532364	0	0.01
+    29	4.25076532364	0	0.01
+    30	4.25076532364	0	0.01
+    31	4.25076532364	0	0.01
+    32	0.000439954455942	0	0.01
+    33	4.25076532364	0	0.01
+    34	4.25076532364	0	0.01
+    35	4.25076532364	0	0.01
+    36	4.25076532364	0	0.01
+    37	4.25076532364	0	0.01
+    38	4.25076532364	0	0.01
+    39	4.25076532364	0	0.01
+    40	0.000439954455942	0	0.01
+    41	4.25076532364	0	0.01
+    42	4.25076532364	0	0.01
+    43	4.25076532364	0	0.01
+    44	4.25076532364	0	0.01
+    45	4.25076532364	0	0.01
+    46	4.25076532364	0	0.01
+    47	4.25076532364	0	0.01
+    48	0.000439954455942	0	0.01
+
+Measurement: stable
+  step	MAX(V(ce))	FROM	TO
+     1	0.00439545046538	0.18	0.199
+     2	4.25076532364	0.18	0.199
+     3	4.25076532364	0.18	0.199
+     4	4.25076532364	0.18	0.199
+     5	4.25076532364	0.18	0.199
+     6	0.00439545046538	0.18	0.199
+     7	0.00439545046538	0.18	0.199
+     8	0.000399962358642	0.18	0.199
+     9	0.00439545046538	0.18	0.199
+    10	4.25076532364	0.18	0.199
+    11	4.25076532364	0.18	0.199
+    12	4.25076532364	0.18	0.199
+    13	4.25076532364	0.18	0.199
+    14	0.00439545046538	0.18	0.199
+    15	0.00439545046538	0.18	0.199
+    16	0.000399962358642	0.18	0.199
+    17	0.00439545046538	0.18	0.199
+    18	4.25076532364	0.18	0.199
+    19	4.25076532364	0.18	0.199
+    20	4.25076532364	0.18	0.199
+    21	4.25076532364	0.18	0.199
+    22	0.00439545046538	0.18	0.199
+    23	0.00439545046538	0.18	0.199
+    24	0.000399962358642	0.18	0.199
+    25	0.00439545046538	0.18	0.199
+    26	4.25076532364	0.18	0.199
+    27	4.25076532364	0.18	0.199
+    28	4.25076532364	0.18	0.199
+    29	4.25076532364	0.18	0.199
+    30	0.00439545046538	0.18	0.199
+    31	0.00439545046538	0.18	0.199
+    32	0.000399962358642	0.18	0.199
+    33	0.00439545046538	0.18	0.199
+    34	4.25076532364	0.18	0.199
+    35	4.25076532364	0.18	0.199
+    36	4.25076532364	0.18	0.199
+    37	4.25076532364	0.18	0.199
+    38	0.00439545046538	0.18	0.199
+    39	0.00439545046538	0.18	0.199
+    40	0.000399962358642	0.18	0.199
+    41	0.00439545046538	0.18	0.199
+    42	4.25076532364	0.18	0.199
+    43	4.25076532364	0.18	0.199
+    44	4.25076532364	0.18	0.199
+    45	4.25076532364	0.18	0.199
+    46	0.00439545046538	0.18	0.199
+    47	0.00439545046538	0.18	0.199
+    48	0.000399962358642	0.18	0.199
+
+Measurement: incident
+  step	MIN(V(ce))	FROM	TO
+     1	0.00439545046538	0.225	0.399
+     2	4.25076532364	0.225	0.399
+     3	4.25076532364	0.225	0.399
+     4	4.25076532364	0.225	0.399
+     5	4.25076532364	0.225	0.399
+     6	4.25076532364	0.225	0.399
+     7	0.00439545046538	0.225	0.399
+     8	0.000399962358642	0.225	0.399
+     9	0.00439545046538	0.225	0.399
+    10	4.25076532364	0.225	0.399
+    11	4.25076532364	0.225	0.399
+    12	4.25076532364	0.225	0.399
+    13	4.25076532364	0.225	0.399
+    14	4.25076532364	0.225	0.399
+    15	0.00439545046538	0.225	0.399
+    16	0.000399962358642	0.225	0.399
+    17	0.00439545046538	0.225	0.399
+    18	4.25076532364	0.225	0.399
+    19	4.25076532364	0.225	0.399
+    20	4.25076532364	0.225	0.399
+    21	4.25076532364	0.225	0.399
+    22	4.25076532364	0.225	0.399
+    23	0.00439545046538	0.225	0.399
+    24	0.000399962358642	0.225	0.399
+    25	0.00439545046538	0.225	0.399
+    26	4.25076532364	0.225	0.399
+    27	4.25076532364	0.225	0.399
+    28	4.25076532364	0.225	0.399
+    29	4.25076532364	0.225	0.399
+    30	4.25076532364	0.225	0.399
+    31	0.00439545046538	0.225	0.399
+    32	0.000399962358642	0.225	0.399
+    33	0.00439545046538	0.225	0.399
+    34	4.25076532364	0.225	0.399
+    35	4.25076532364	0.225	0.399
+    36	4.25076532364	0.225	0.399
+    37	4.25076532364	0.225	0.399
+    38	4.25076532364	0.225	0.399
+    39	0.00439545046538	0.225	0.399
+    40	0.000399962358642	0.225	0.399
+    41	0.00439545046538	0.225	0.399
+    42	4.25076532364	0.225	0.399
+    43	4.25076532364	0.225	0.399
+    44	4.25076532364	0.225	0.399
+    45	4.25076532364	0.225	0.399
+    46	4.25076532364	0.225	0.399
+    47	0.00439545046538	0.225	0.399
+    48	0.000399962358642	0.225	0.399
+
+Measurement: residuel
+  step	MIN(V(ce))	FROM	TO
+     1	4.25076532364	0.55	0.6
+     2	4.25076532364	0.55	0.6
+     3	4.25076532364	0.55	0.6
+     4	4.25076532364	0.55	0.6
+     5	4.25076532364	0.55	0.6
+     6	4.25076532364	0.55	0.6
+     7	4.25076532364	0.55	0.6
+     8	0.000439954455942	0.55	0.6
+     9	4.25076532364	0.55	0.6
+    10	4.25076532364	0.55	0.6
+    11	4.25076532364	0.55	0.6
+    12	4.25076532364	0.55	0.6
+    13	4.25076532364	0.55	0.6
+    14	4.25076532364	0.55	0.6
+    15	4.25076532364	0.55	0.6
+    16	0.000439954455942	0.55	0.6
+    17	4.25076532364	0.55	0.6
+    18	4.25076532364	0.55	0.6
+    19	4.25076532364	0.55	0.6
+    20	4.25076532364	0.55	0.6
+    21	4.25076532364	0.55	0.6
+    22	4.25076532364	0.55	0.6
+    23	4.25076532364	0.55	0.6
+    24	0.000439954455942	0.55	0.6
+    25	4.25076532364	0.55	0.6
+    26	4.25076532364	0.55	0.6
+    27	4.25076532364	0.55	0.6
+    28	4.25076532364	0.55	0.6
+    29	4.25076532364	0.55	0.6
+    30	4.25076532364	0.55	0.6
+    31	4.25076532364	0.55	0.6
+    32	0.000439954455942	0.55	0.6
+    33	4.25076532364	0.55	0.6
+    34	4.25076532364	0.55	0.6
+    35	4.25076532364	0.55	0.6
+    36	4.25076532364	0.55	0.6
+    37	4.25076532364	0.55	0.6
+    38	4.25076532364	0.55	0.6
+    39	4.25076532364	0.55	0.6
+    40	0.000439954455942	0.55	0.6
+    41	4.25076532364	0.55	0.6
+    42	4.25076532364	0.55	0.6
+    43	4.25076532364	0.55	0.6
+    44	4.25076532364	0.55	0.6
+    45	4.25076532364	0.55	0.6
+    46	4.25076532364	0.55	0.6
+    47	4.25076532364	0.55	0.6
+    48	0.000439954455942	0.55	0.6
+
+Measurement: actif
+  step	INTEG(if(V(ce)<.4,1,0))	FROM	TO
+     1	0.442773587575	0	0.6
+     2	0	0	0.6
+     3	0	0	0.6
+     4	0	0	0.6
+     5	0	0	0.6
+     6	0.189698065575	0	0.6
+     7	0.445921627371	0	0.6
+     8	0.6	0	0.6
+     9	0.405187205305	0	0.6
+    10	0	0	0.6
+    11	0	0	0.6
+    12	0	0	0.6
+    13	0	0	0.6
+    14	0.175211409412	0	0.6
+    15	0.408330245174	0	0.6
+    16	0.6	0	0.6
+    17	0.3756870439	0	0.6
+    18	0	0	0.6
+    19	0	0	0.6
+    20	0	0	0.6
+    21	0	0	0.6
+    22	0.158615484578	0	0.6
+    23	0.378830083769	0	0.6
+    24	0.6	0	0.6
+    25	0.50690225191	0	0.6
+    26	0	0	0.6
+    27	0	0	0.6
+    28	0	0	0.6
+    29	0	0	0.6
+    30	0.177629636756	0	0.6
+    31	0.509748006187	0	0.6
+    32	0.6	0	0.6
+    33	0.416702931301	0	0.6
+    34	0	0	0.6
+    35	0	0	0.6
+    36	0	0	0.6
+    37	0	0	0.6
+    38	0.142833646747	0	0.6
+    39	0.419548685577	0	0.6
+    40	0.6	0	0.6
+    41	0.345828540276	0	0.6
+    42	0	0	0.6
+    43	0	0	0.6
+    44	0	0	0.6
+    45	0	0	0.6
+    46	0.103055414176	0	0.6
+    47	0.348679294544	0	0.6
+    48	0.6	0	0.6
+
+Total elapsed time: 4.715 seconds.

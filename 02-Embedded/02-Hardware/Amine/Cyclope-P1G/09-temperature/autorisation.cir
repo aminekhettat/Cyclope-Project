@@ -1,0 +1,34 @@
+P1G F1 window qualification - delay, one open output fault, approximate thresholds
+.step param cas 0 7 1
+.step param seuil list 1 1.8 2.5
+.step param qual list .5 1.2
+.param nominal=if(cas==0,.75,if(cas==1,3.3,if(cas==2,0,if(cas==3,.4,if(cas==4,1.9,if(cas==5,.75,if(cas==6,.4,.75)))))))
+Vcc vcc 0 PWL(0 0 1m 0 2m 5 400m 5 401m 0)
+Vsys sys 0 4.4
+Vts ts 0 PWL(0 0 2m 0 4m {nominal} 200m {nominal} 200.01m {if(cas==5,.40,nominal)})
+R13 vcc froid 100k
+R14 froid mil 15k
+R15 mil chaud 15k
+R16 chaud 0 15k
+R17 vcc gate 47k
+R18 gate retour 100k
+R19 retour 0 100k
+R20 gate block 2.2k
+C5 gate 0 {qual*2.2u}
+C6 vcc 0 100n
+* Fault 6 comparator output open, fault 7 Q1 drain-source short
+Btrip trip 0 V=if(V(vcc)<1.65,0,if(cas==6,0,if(V(ts)<V(chaud),1,if(V(ts)>V(froid),1,0))))
+Scomp block 0 trip 0 cmp
+.model cmp SW(Ron=75 Roff=1G Vt=.5)
+R1 sys ce 10k
+Rint ce 0 285k
+S1 ce 0 gate 0 mos
+.model mos SW(Ron=10 Roff=1G Vt={seuil} Vh=.01)
+Rf ce 0 {if(cas==7,1,1G)}
+.tran 0 600m 0 50u
+.meas tran depart MIN V(ce) FROM 0 TO 10m
+.meas tran stable MAX V(ce) FROM 180m TO 199m
+.meas tran incident MIN V(ce) FROM 225m TO 399m
+.meas tran residuel MIN V(ce) FROM 550m TO 600m
+.meas tran actif INTEG if(V(ce)<.4,1,0)
+.end
