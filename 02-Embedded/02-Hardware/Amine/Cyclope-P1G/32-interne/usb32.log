@@ -1,0 +1,530 @@
+LTspice 26.2.1 for Windows
+Circuit: usb32.cir
+Start Time: Thu Dec 31 00:39:09 2026
+
+.step rev=0 sens=0 z=35 front=1e-09 cv=2e-13
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=35 front=1e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=35 front=1e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=35 front=1e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=45 front=1e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=45 front=1e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=45 front=1e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=45 front=1e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=60 front=1e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=60 front=1e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=60 front=1e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=60 front=1e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=35 front=4e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=35 front=4e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=35 front=4e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=35 front=4e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=45 front=4e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=45 front=4e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=45 front=4e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=45 front=4e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=60 front=4e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=60 front=4e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=60 front=4e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=60 front=4e-09 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=35 front=1.2e-08 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=35 front=1.2e-08 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=35 front=1.2e-08 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=35 front=1.2e-08 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=45 front=1.2e-08 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=45 front=1.2e-08 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=45 front=1.2e-08 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=45 front=1.2e-08 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=60 front=1.2e-08 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=60 front=1.2e-08 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=60 front=1.2e-08 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=60 front=1.2e-08 cv=2e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=35 front=1e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=35 front=1e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=35 front=1e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=35 front=1e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=45 front=1e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=45 front=1e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=45 front=1e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=45 front=1e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=60 front=1e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=60 front=1e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=60 front=1e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=60 front=1e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=35 front=4e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=35 front=4e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=35 front=4e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=35 front=4e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=45 front=4e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=45 front=4e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=45 front=4e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=45 front=4e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=60 front=4e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=60 front=4e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=60 front=4e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=60 front=4e-09 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=35 front=1.2e-08 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=35 front=1.2e-08 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=35 front=1.2e-08 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=35 front=1.2e-08 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=45 front=1.2e-08 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=45 front=1.2e-08 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=45 front=1.2e-08 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=45 front=1.2e-08 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=0 z=60 front=1.2e-08 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=0 z=60 front=1.2e-08 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 sens=1 z=60 front=1.2e-08 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 sens=1 z=60 front=1.2e-08 cv=6e-13
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+usb32.cir
+
+
+Measurement: tp
+  step	V(jp)=.825
+     1	2.75091765967e-09
+     2	2.74908468376e-09
+     3	2.7446401017e-09
+     4	2.74283136002e-09
+     5	2.74505290386e-09
+     6	2.74319084465e-09
+     7	2.73873137239e-09
+     8	2.7369154444e-09
+     9	2.75558933592e-09
+    10	2.75362856744e-09
+    11	2.74896428185e-09
+    12	2.74707821172e-09
+    13	4.25102006357e-09
+    14	4.2492200838e-09
+    15	4.24482862647e-09
+    16	4.24303148514e-09
+    17	4.2447299422e-09
+    18	4.2429816299e-09
+    19	4.23873052398e-09
+    20	4.23698090467e-09
+    21	4.25539378583e-09
+    22	4.25356754179e-09
+    23	4.24914625054e-09
+    24	4.24731908868e-09
+    25	8.25101959254e-09
+    26	8.24922071955e-09
+    27	8.24482913295e-09
+    28	8.24303e-09
+    29	8.24473047248e-09
+    30	8.24298187861e-09
+    31	8.23873047248e-09
+    32	8.23698187861e-09
+    33	8.25539676301e-09
+    34	8.2535692241e-09
+    35	8.24914703078e-09
+    36	8.24731911573e-09
+    37	2.76019425925e-09
+    38	2.75833140382e-09
+    39	2.75383275794e-09
+    40	2.75200454708e-09
+    41	2.75480693008e-09
+    42	2.75289913376e-09
+    43	2.74833179461e-09
+    44	2.74647669284e-09
+    45	2.76569462049e-09
+    46	2.76369145341e-09
+    47	2.75894145594e-09
+    48	2.75700955389e-09
+    49	4.26001996821e-09
+    50	4.25821993932e-09
+    51	4.25382766993e-09
+    52	4.25203172753e-09
+    53	4.25373016087e-09
+    54	4.251981101e-09
+    55	4.24772850125e-09
+    56	4.24597989306e-09
+    57	4.264396706e-09
+    58	4.26256757694e-09
+    59	4.25814418649e-09
+    60	4.25631724071e-09
+    61	8.26001959254e-09
+    62	8.25822071955e-09
+    63	8.25382913295e-09
+    64	8.25203e-09
+    65	8.25373047248e-09
+    66	8.25198187861e-09
+    67	8.24773047248e-09
+    68	8.24598187861e-09
+    69	8.26439676301e-09
+    70	8.2625692241e-09
+    71	8.25814703078e-09
+    72	8.25631911573e-09
+
+Measurement: tm
+  step	V(jm)=.825
+     1	2.7690918609e-09
+     2	2.75765015996e-09
+     3	2.79719627514e-09
+     4	2.78621307049e-09
+     5	2.7642512512e-09
+     6	2.75229066169e-09
+     7	2.79051880355e-09
+     8	2.78018295885e-09
+     9	2.7761170647e-09
+    10	2.76348529947e-09
+    11	2.80329142645e-09
+    12	2.79319045345e-09
+    13	4.2679869672e-09
+    14	4.25746840052e-09
+    15	4.29513135479e-09
+    16	4.28428741875e-09
+    17	4.26154736994e-09
+    18	4.25122028804e-09
+    19	4.28785251698e-09
+    20	4.27721622898e-09
+    21	4.27332897735e-09
+    22	4.26245114129e-09
+    23	4.30076285522e-09
+    24	4.2895089358e-09
+    25	8.26798604248e-09
+    26	8.25746848721e-09
+    27	8.29513081925e-09
+    28	8.2842816645e-09
+    29	8.26154875723e-09
+    30	8.25121837885e-09
+    31	8.28785858382e-09
+    32	8.27720667534e-09
+    33	8.27335925444e-09
+    34	8.26243641092e-09
+    35	8.30076497616e-09
+    36	8.28950749892e-09
+    37	2.77861199135e-09
+    38	2.76711981475e-09
+    39	2.80632652392e-09
+    40	2.79562987358e-09
+    41	2.77421146093e-09
+    42	2.76226671639e-09
+    43	2.800365026e-09
+    44	2.79028104878e-09
+    45	2.78659528222e-09
+    46	2.7738681421e-09
+    47	2.81435481216e-09
+    48	2.80425219508e-09
+    49	4.27698364083e-09
+    50	4.26646963013e-09
+    51	4.3041206649e-09
+    52	4.29329491329e-09
+    53	4.27053068849e-09
+    54	4.26022679062e-09
+    55	4.29684963644e-09
+    56	4.28620553573e-09
+    57	4.28229958654e-09
+    58	4.27145995278e-09
+    59	4.30976565705e-09
+    60	4.2984853588e-09
+    61	8.27698604248e-09
+    62	8.26646848721e-09
+    63	8.30413081925e-09
+    64	8.2932816645e-09
+    65	8.27054875723e-09
+    66	8.26021837885e-09
+    67	8.29685858382e-09
+    68	8.28620667534e-09
+    69	8.28235925444e-09
+    70	8.27143641092e-09
+    71	8.30976497616e-09
+    72	8.29850749892e-09
+
+Measurement: ecart
+  step	abs(tm-tp)*1e12
+     1	18.1742012283
+     2	8.56547619754
+     3	52.5561734452
+     4	43.3817104719
+     5	19.1983473453
+     6	9.09981703884
+     7	51.7874311591
+     8	43.2675144482
+     9	20.5277287854
+    10	9.85673202371
+    11	54.3271446011
+    12	46.112241737
+    13	16.9669036297
+    14	8.24831671724
+    15	50.3027283201
+    16	41.2559336101
+    17	16.8174277457
+    18	8.2386581393
+    19	49.1219929968
+    20	40.2353243111
+    21	17.9351915268
+    22	8.88359949954
+    23	51.6166046744
+    24	42.1898471252
+    25	16.966449935
+    26	8.24776766363
+    27	50.3016862978
+    28	41.2516644994
+    29	16.8182847504
+    30	8.23650023427
+    31	49.12811134
+    32	40.2247967232
+    33	17.9624914372
+    34	8.86718682271
+    35	51.6179453836
+    36	42.1883831816
+    37	18.4177320916
+    38	8.78841092155
+    39	52.4937659788
+    40	43.6253264944
+    41	19.4045308546
+    42	9.3675826323
+    43	52.0332313803
+    44	43.8043559408
+    45	20.9006617252
+    46	10.1766886836
+    47	55.4133562208
+    48	47.2426411866
+    49	16.9636726178
+    50	8.24969081394
+    51	50.2929949737
+    52	41.2631857681
+    53	16.8005276222
+    54	8.24568962006
+    55	49.1211351903
+    56	40.2256426731
+    57	17.9028805428
+    58	8.89237583816
+    59	51.6214705575
+    60	42.1681180814
+    61	16.966449935
+    62	8.24776766363
+    63	50.3016862978
+    64	41.2516644994
+    65	16.8182847504
+    66	8.23650023427
+    67	49.12811134
+    68	40.2247967232
+    69	17.9624914372
+    70	8.86718682271
+    71	51.6179453836
+    72	42.1883831816
+
+Measurement: crete
+  step	MAX(V(jp))	FROM	TO
+     1	1.65285503864	0	2.3e-08
+     2	1.65284657478	0	2.3e-08
+     3	1.65286135674	0	2.3e-08
+     4	1.65285539627	0	2.3e-08
+     5	1.65495955944	0	2.3e-08
+     6	1.65492856503	0	2.3e-08
+     7	1.6549500227	0	2.3e-08
+     8	1.65493190289	0	2.3e-08
+     9	1.65642249584	0	2.3e-08
+    10	1.65633881092	0	2.3e-08
+    11	1.65634739399	0	2.3e-08
+    12	1.65630543232	0	2.3e-08
+    13	1.6507153511	0	2.3e-08
+    14	1.65071332455	0	2.3e-08
+    15	1.65071666241	0	2.3e-08
+    16	1.65071451664	0	2.3e-08
+    17	1.65124332905	0	2.3e-08
+    18	1.651237607	0	2.3e-08
+    19	1.65124332905	0	2.3e-08
+    20	1.651237607	0	2.3e-08
+    21	1.65159833431	0	2.3e-08
+    22	1.65158748627	0	2.3e-08
+    23	1.65160048008	0	2.3e-08
+    24	1.65158951283	0	2.3e-08
+    25	1.65023767948	0	2.3e-08
+    26	1.65023708344	0	2.3e-08
+    27	1.65023803711	0	2.3e-08
+    28	1.65023756027	0	2.3e-08
+    29	1.65041315556	0	2.3e-08
+    30	1.65041148663	0	2.3e-08
+    31	1.65041315556	0	2.3e-08
+    32	1.65041148663	0	2.3e-08
+    33	1.65053105354	0	2.3e-08
+    34	1.65052771568	0	2.3e-08
+    35	1.6505317688	0	2.3e-08
+    36	1.65052843094	0	2.3e-08
+    37	1.65318536758	0	2.3e-08
+    38	1.65316319466	0	2.3e-08
+    39	1.65317904949	0	2.3e-08
+    40	1.65316259861	0	2.3e-08
+    41	1.65646064281	0	2.3e-08
+    42	1.65641880035	0	2.3e-08
+    43	1.65640366077	0	2.3e-08
+    44	1.65638172626	0	2.3e-08
+    45	1.65901482105	0	2.3e-08
+    46	1.65893507004	0	2.3e-08
+    47	1.65886747837	0	2.3e-08
+    48	1.65880918503	0	2.3e-08
+    49	1.65079438686	0	2.3e-08
+    50	1.65079045296	0	2.3e-08
+    51	1.65079557896	0	2.3e-08
+    52	1.65079164505	0	2.3e-08
+    53	1.65160298347	0	2.3e-08
+    54	1.65159952641	0	2.3e-08
+    55	1.65160298347	0	2.3e-08
+    56	1.65159952641	0	2.3e-08
+    57	1.65220689774	0	2.3e-08
+    58	1.65220117569	0	2.3e-08
+    59	1.65220892429	0	2.3e-08
+    60	1.65220332146	0	2.3e-08
+    61	1.65026402473	0	2.3e-08
+    62	1.65026271343	0	2.3e-08
+    63	1.65026438236	0	2.3e-08
+    64	1.65026319027	0	2.3e-08
+    65	1.65053343773	0	2.3e-08
+    66	1.65053224564	0	2.3e-08
+    67	1.65053343773	0	2.3e-08
+    68	1.65053224564	0	2.3e-08
+    69	1.65073490143	0	2.3e-08
+    70	1.65073299408	0	2.3e-08
+    71	1.65073549747	0	2.3e-08
+    72	1.65073370934	0	2.3e-08
+
+Total elapsed time: 9.334 seconds.
