@@ -1,0 +1,29 @@
+P1G F1 - bounds only, charging stage, bench with cell emulator
+.step param mode list 0 1
+.step param coin list -1 0 1
+.step param choix list 0 1 2
+.step param etat list 0 1 2 3
+.param rs=table(choix,0,5100,1,3200,2,2700)*(1-.01*coin)
+.param ichg=table(coin,-1,797,0,890,1,975)/rs
+.param ilim=if(mode,table(coin,-1,.45,0,.475,1,.50),table(coin,-1,.09,0,.095,1,.1))
+.param load=table(etat,0,.001,1,.001,2,.080,3,.858)
+.param vb=table(etat,0,3.2,1,3.8,2,3.2,3,3.2)
+.param vin=5.25
+.param disponible=max(0,ilim-load)
+.param charge=min(ichg,disponible)
+.param tmr=(67*.99*10*36)/3600
+* Conditional calculations, constant current only. Assumes fixed OUT=4.4 when not in supplement.
+Vbat pack 0 {vb}
+Vusb entree 0 {vin}
+Bcharge entree pack I={charge}
+Bsys entree systeme I={min(load,ilim)}
+Vout systeme 0 {if(load>ilim,vb,4.4)}
+Bappoint pack systeme I={max(0,load-ilim)}
+Bpertes pertes 0 V=V(entree,pack)*{charge}+V(entree,systeme)*{min(load,ilim)}
+.tran 1m
+.meas tran charge_A AVG I(Vbat)
+.meas tran source_A AVG -I(Vusb)
+.meas tran pertes_W MAX V(pertes)
+.meas tran consigne_A PARAM ichg
+.meas tran plafond_h PARAM tmr
+.end

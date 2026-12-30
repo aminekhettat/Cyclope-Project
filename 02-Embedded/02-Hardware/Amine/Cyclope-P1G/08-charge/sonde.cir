@@ -1,0 +1,20 @@
+F1 - static TS on new insertion, no hysteresis
+.step param coin list -1 0 1
+.step param tol list -1 0 1
+.step param beta list 3380 3435 3950
+.step param panne list 0 1 2
+.param bias=table(coin,-1,72u,0,75u,1,78u)
+.param hot=table(coin,-1,.330,0,.300,1,.270)
+.param cold=table(coin,-1,2.0,0,2.1,1,2.2)
+Vdegre degre 0 PWL(0 -20 100m 80)
+Its 0 ts {bias}
+Bntc ts 0 I=V(ts)/if(panne==2,.1,if(panne==1,100Meg,10k*(1+.01*tol)*exp(beta*(1/(273.15+V(degre))-1/298.15))))
+* Ideal compliance clamp on current source
+Bshunt ts 0 I=max(0,(V(ts)-3.3)*.1)
+Bautorisation ok 0 V=if(V(ts)>hot,if(V(ts)<cold,1,0),0)
+.tran 0 100m 0 50u
+.meas tran permis MAX V(ok)
+.meas tran froid MIN if(V(ok)>.5,V(degre),100)
+.meas tran chaud MAX if(V(ok)>.5,V(degre),-100)
+.meas tran horsplage MAX if(V(degre)<0,V(ok),if(V(degre)>45,V(ok),0))
+.end
