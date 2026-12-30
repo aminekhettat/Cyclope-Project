@@ -1,0 +1,19 @@
+P1G F3 VIO U202 to J2 distribution, bounded load
+.step param rev list 0 1
+.step param ipeak list .07 .105 .14
+.step param tc list 20 70
+.step param section list .8 1
+.step param induct list 1n 8n
+.step param front list 20n 1u
+.param rpath={if(rev,10.190692480307263,10.15306556805452)*.001*(1+.00393*(tc-20))/section}
+Vldo reg 0 1.782
+Rout reg src .15
+C204 src 0 1.1u
+Rcu src pie {rpath}
+Laccess pie j {induct}
+Icam j 0 PWL(0 .01 1u .01 {1u+front} {ipeak} 6u {ipeak} {6u+front} .01)
+.meas tran drop FIND V(src,j) AT=5u
+.meas tran creux MIN V(j) FROM 1u TO 6u
+.meas tran pointe MAX V(j) FROM 6u TO 9u
+.tran 0 9u 0 1n
+.end

@@ -47,5 +47,6 @@
 |30 · [Deux routages quatre couches](30-liaisons/README.md)|144 cas LTspice et deux cartes partielles|115 liaisons ouvertes sur le profil fin. Renforcer BAT et reprendre la paire USB.|
 |31 · [Distribution batterie](31-batterie/README.md)|Trois cartes et 144 cas LTspice|Couloir BAT sur In3 pour le prochain essai. 71,74 mV au pire simulé. 112 liaisons ouvertes.|
 |32 · [Routage interne](32-interne/README.md)|Deux cartes et 72 cas USB sous LTspice|87 à 91 liaisons ouvertes. Revoir la distribution VIO et le retour des signaux.|
+|33 · [Plan VIO et PCLK](33-vio/README.md)|Deux cartes et 168 cas LTspice|Continuité VIO, GND et PCLK. 80 connexions ouvertes. Reprendre AVDD et les horloges.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
