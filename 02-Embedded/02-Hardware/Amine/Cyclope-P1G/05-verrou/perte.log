@@ -1,0 +1,276 @@
+LTspice 26.2.1 for Windows
+Circuit: perte.cir
+Start Time: Wed Dec 30 22:30:48 2026
+Options:method=gear
+
+.step rappel=10000 perte=0 coin=-1 alim=2.8
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=100000 perte=0 coin=-1 alim=2.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=10000 perte=1 coin=-1 alim=2.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=100000 perte=1 coin=-1 alim=2.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=10000 perte=0 coin=0 alim=2.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=100000 perte=0 coin=0 alim=2.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=10000 perte=1 coin=0 alim=2.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=100000 perte=1 coin=0 alim=2.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=10000 perte=0 coin=1 alim=2.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=100000 perte=0 coin=1 alim=2.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=10000 perte=1 coin=1 alim=2.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=100000 perte=1 coin=1 alim=2.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=10000 perte=0 coin=-1 alim=3.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=100000 perte=0 coin=-1 alim=3.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=10000 perte=1 coin=-1 alim=3.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=100000 perte=1 coin=-1 alim=3.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=10000 perte=0 coin=0 alim=3.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=100000 perte=0 coin=0 alim=3.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=10000 perte=1 coin=0 alim=3.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=100000 perte=1 coin=0 alim=3.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=10000 perte=0 coin=1 alim=3.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=100000 perte=0 coin=1 alim=3.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=10000 perte=1 coin=1 alim=3.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=100000 perte=1 coin=1 alim=3.2
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+perte.cir
+
+
+Measurement: flottant
+  step	MAX(V(safe))	FROM	TO
+     1	0.214449569583	4	4.9
+     2	1.1973515749	4	4.9
+     3	0.214449569583	4	4.9
+     4	1.1973515749	4	4.9
+     5	0.214449569583	4	4.9
+     6	1.1973515749	4	4.9
+     7	0.214449569583	4	4.9
+     8	1.1973515749	4	4.9
+     9	0.214449569583	4	4.9
+    10	1.1973515749	4	4.9
+    11	0.214449569583	4	4.9
+    12	1.1973515749	4	4.9
+    13	0.249865368009	4	4.9
+    14	1.39295876026	4	4.9
+    15	0.249865368009	4	4.9
+    16	1.39295876026	4	4.9
+    17	0.249865368009	4	4.9
+    18	1.39295876026	4	4.9
+    19	0.249865368009	4	4.9
+    20	1.39295876026	4	4.9
+    21	0.249865368009	4	4.9
+    22	1.39295876026	4	4.9
+    23	0.249865368009	4	4.9
+    24	1.39295876026	4	4.9
+
+Measurement: tardif
+  step	MAX(V(en))	FROM	TO
+     1	0	4	4.9
+     2	0	4	4.9
+     3	0	4	4.9
+     4	0	4	4.9
+     5	0	4	4.9
+     6	0	4	4.9
+     7	0	4	4.9
+     8	0	4	4.9
+     9	0	4	4.9
+    10	0	4	4.9
+    11	0	4	4.9
+    12	0	4	4.9
+    13	0	4	4.9
+    14	0	4	4.9
+    15	0	4	4.9
+    16	0	4	4.9
+    17	0	4	4.9
+    18	0	4	4.9
+    19	0	4	4.9
+    20	0	4	4.9
+    21	0	4	4.9
+    22	0	4	4.9
+    23	0	4	4.9
+    24	0	4	4.9
+
+Measurement: debut
+  step	MAX(V(en))	FROM	TO
+     1	0	0	0.695
+     2	0	0	0.695
+     3	0	0	0.695
+     4	0	0	0.695
+     5	0	0	0.695
+     6	0	0	0.695
+     7	0	0	0.695
+     8	0	0	0.695
+     9	0	0	0.695
+    10	0	0	0.695
+    11	0	0	0.695
+    12	0	0	0.695
+    13	0	0	0.695
+    14	0	0	0.695
+    15	0	0	0.695
+    16	0	0	0.695
+    17	0	0	0.695
+    18	0	0	0.695
+    19	0	0	0.695
+    20	0	0	0.695
+    21	0	0	0.695
+    22	0	0	0.695
+    23	0	0	0.695
+    24	0	0	0.695
+
+Measurement: premier
+  step	MAX(V(en))	FROM	TO
+     1	0	0.7	2.6
+     2	0	0.7	2.6
+     3	2.55205178261	0.7	2.6
+     4	2.55205178261	0.7	2.6
+     5	0	0.7	2.6
+     6	0	0.7	2.6
+     7	2.5515935421	0.7	2.6
+     8	2.5515935421	0.7	2.6
+     9	0	0.7	2.6
+    10	0	0.7	2.6
+    11	2.55205178261	0.7	2.6
+    12	2.55205178261	0.7	2.6
+    13	0	0.7	2.6
+    14	0	0.7	2.6
+    15	2.91707968712	0.7	2.6
+    16	2.91707968712	0.7	2.6
+    17	0	0.7	2.6
+    18	0	0.7	2.6
+    19	2.91642618179	0.7	2.6
+    20	2.91642618179	0.7	2.6
+    21	0	0.7	2.6
+    22	0	0.7	2.6
+    23	2.91692972183	0.7	2.6
+    24	2.91692972183	0.7	2.6
+
+Measurement: apres
+  step	MAX(V(en))	FROM	TO
+     1	0	4.1	4.95
+     2	0	4.1	4.95
+     3	0	4.1	4.95
+     4	0	4.1	4.95
+     5	0	4.1	4.95
+     6	0	4.1	4.95
+     7	0	4.1	4.95
+     8	0	4.1	4.95
+     9	0	4.1	4.95
+    10	0	4.1	4.95
+    11	0	4.1	4.95
+    12	0	4.1	4.95
+    13	0	4.1	4.95
+    14	0	4.1	4.95
+    15	0	4.1	4.95
+    16	0	4.1	4.95
+    17	0	4.1	4.95
+    18	0	4.1	4.95
+    19	0	4.1	4.95
+    20	0	4.1	4.95
+    21	0	4.1	4.95
+    22	0	4.1	4.95
+    23	0	4.1	4.95
+    24	0	4.1	4.95
+
+Measurement: fin
+  step	MAX(V(en))	FROM	TO
+     1	0	7.5	9
+     2	0	7.5	9
+     3	0	7.5	9
+     4	0	7.5	9
+     5	0	7.5	9
+     6	0	7.5	9
+     7	0	7.5	9
+     8	0	7.5	9
+     9	0	7.5	9
+    10	0	7.5	9
+    11	0	7.5	9
+    12	0	7.5	9
+    13	0	7.5	9
+    14	0	7.5	9
+    15	0	7.5	9
+    16	0	7.5	9
+    17	0	7.5	9
+    18	0	7.5	9
+    19	0	7.5	9
+    20	0	7.5	9
+    21	0	7.5	9
+    22	0	7.5	9
+    23	0	7.5	9
+    24	0	7.5	9
+
+Measurement: inhibe
+  step	MAX(V(en))	FROM	TO
+     1	0	1.301	2.49
+     2	0	1.301	2.49
+     3	2.5454313755	1.301	2.49
+     4	2.5454313755	1.301	2.49
+     5	0	1.301	2.49
+     6	0	1.301	2.49
+     7	2.5515935421	1.301	2.49
+     8	2.5515935421	1.301	2.49
+     9	0	1.301	2.49
+    10	0	1.301	2.49
+    11	2.55205178261	1.301	2.49
+    12	2.55205178261	1.301	2.49
+    13	0	1.301	2.49
+    14	0	1.301	2.49
+    15	2.90906453133	1.301	2.49
+    16	2.90906453133	1.301	2.49
+    17	0	1.301	2.49
+    18	0	1.301	2.49
+    19	2.91642618179	1.301	2.49
+    20	2.91642618179	1.301	2.49
+    21	0	1.301	2.49
+    22	0	1.301	2.49
+    23	2.91692972183	1.301	2.49
+    24	2.91692972183	1.301	2.49
+
+Total elapsed time: 4.649 seconds.

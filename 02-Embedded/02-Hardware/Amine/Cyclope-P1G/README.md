@@ -16,5 +16,6 @@
 |02 · [ESD et routage des retours](02-esd/README.md)|Trois variantes KiCad, 84 cas LTspice|C retenue comme essai. Cinq risques ESD ajoutés. Vérification IEC sur appareil ouverte.|
 |03 · [Pistes de puissance](03-puissance/README.md)|KiCad BAT6 et 24 cas LTspice|Chute BAT calculée de 70 mV à 1,2 A contre 147 mV sur P1E. Schéma historique maintenu pour comparaison.|
 |04 · [Maquette Blender](04-coque/README.md)|Trois largeurs, 48 cas thermiques, 12 gabarits de prise|18 mm étudiés. Insertion et thermique non validées. Découpe refusée au DRC.|
+|05 · [Verrou de marche](05-verrou/README.md)|Deux ERC, 144 cas LTspice|Isolation de SAFE améliorée. Deux démarrages sur six interrompus par la temporisation. Versions rejetées.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
