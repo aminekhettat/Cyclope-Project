@@ -1,0 +1,22 @@
+P1G 19 DCT F3 - SCCB pullup envelope without edge accelerator
+.step param vio list 1.8 2.8
+.step param rp list 1G 4700 2200
+.step param cb list 25p 50p 100p 150p 200p
+.step param supp list 0 2p 5p
+.param req=1/(1/10k+1/rp)
+Va a 0 {vio}
+Vb b 0 3.3
+Ra a sa {req}
+Rb b sb {req}
+Ca sa 0 {cb+supp}
+Cb sb 0 {cb+supp}
+Vclk en 0 PWL(0 1 1u 1 1.001u 0 9u 0 9.001u 1)
+Sa sa 0 en 0 sink
+Sb sb 0 en 0 sink
+.model sink SW(Ron=30 Roff=1G Vt=.5)
+.tran 0 11u 0 2n
+.meas tran tr_a TRIG V(sa) VAL={vio*.3} RISE=1 TARG V(sa) VAL={vio*.7} RISE=1
+.meas tran tr_b TRIG V(sb) VAL=.99 RISE=1 TARG V(sb) VAL=2.31 RISE=1
+.meas tran bas MAX V(sa) FROM .1u TO .9u
+.meas tran courant MAX (-I(Va)-I(Vb)) FROM .1u TO .9u
+.end
