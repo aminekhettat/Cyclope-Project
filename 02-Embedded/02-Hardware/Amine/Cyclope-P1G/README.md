@@ -32,5 +32,6 @@
 |15 · [Budget thermique et radio](15-budget/README.md)|576 simulations et contrôles KiCad du lot 07|La diffusion longitudinale réchauffe la cellule. Mesurer les temps actifs.|
 |16 · [Paire USB](16-paire/README.md)|171 vias et 72 cas LTspice|Détour D− supprimé. Impédance et ESD à mesurer.|
 |17 · [Protection avant U2](17-entree/README.md)|Quatre ERC et 288 cas LTspice|RC 4,7 µF à tester. Surtension durable et courant d’appel encore ouverts.|
+|18 · [Intégration et verrou latéral](18-integration/README.md)|Carte 41 × 20 mm, Blender et 120 cas LTspice|Prévoir le rappel EN à la réception. Le faisceau et la fixation restent à intégrer.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

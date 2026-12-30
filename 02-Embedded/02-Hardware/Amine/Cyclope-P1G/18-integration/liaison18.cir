@@ -1,0 +1,26 @@
+P1G F7 simulated connection RUN to power module. No shutdown sequence.
+.step param actif list 0 1
+.step param local list 0 1
+.step param defaut list 0 1 2 3 4
+.step param rf list 100k 1Meg 10Meg
+.step param cp list 10p 100p
+.param ro=if(actif,2.6,0)
+Vusb usb 0 PWL(0 0 10u 0 10.02u 5.25 1.8m 5.25 1.801m 0)
+Voff d 0 {if(defaut==3,.25,0)}
+Vlog s d {ro}
+R7 s a {if(defaut==2,1G,1100)}
+C4 a d 6n
+R9 a d 5100
+Rligne a b {if(defaut==1,1G,.3)}
+Lligne b en 150n
+Ravant en 0 {if(local,5100,1G)}
+Cavant en 0 {if(local,6n,20p)}
+Rhum usb en {if(defaut==4,1000,rf)}
+Chum usb en {cp}
+Ien 0 en {if(actif,-.2u,.2u)}
+.tran 0 2m 0 .1u
+.meas tran pic MAX V(en)
+.meas tran creux MIN V(en)
+.meas tran plateau FIND V(en) AT 1.7m
+.meas tran final FIND V(en) AT 2m
+.end
