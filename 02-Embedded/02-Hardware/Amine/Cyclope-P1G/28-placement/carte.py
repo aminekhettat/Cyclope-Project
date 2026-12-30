@@ -16,7 +16,7 @@ assert set(P)==set(nomen)
 for c in xml.findall('.//comp'):
  ref=c.get('ref');r=P[ref]
  a,b=c.findtext('footprint').split(':')
- f=k.FootprintLoad(str(D/'Cyclope.pretty'),b) if a=='Cyclope' else fetch(ref)
+ f=k.FootprintLoad(str(D/(a+'.pretty')),b) if a in ('Cyclope','Boutons') else fetch(ref)
  f.SetFPID(k.LIB_ID(a,b));f.SetReference(ref);f.SetValue(c.findtext('value'))
  f.SetPath(k.KIID_PATH('/'+root+c.find('sheetpath').get('tstamps')+c.findtext('tstamps')))
  f.SetSheetfile(c.find('property[@name="Sheetfile"]').get('value'))
@@ -31,5 +31,6 @@ for c in xml.findall('.//comp'):
   if num:pad.SetNet(board.FindNet(nets[ref,num]))
 pcb=str(D/'Principal.kicad_pcb')
 k.SaveBoard(pcb,board)
+shutil.copyfile("../26-commande/KiCad/Principal.kicad_pro",D/"Principal.kicad_pro")
 for cmd in [['sch','erc','--exit-code-violations','-o','erc.rpt',sch],['pcb','drc','--schematic-parity','--all-track-errors','-o','drc.rpt',pcb]]:
  subprocess.run(['kicad-cli',*cmd],check=True)

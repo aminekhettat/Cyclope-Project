@@ -38,3 +38,7 @@ Conserver la mise en service à 100 kHz. À 400 pF de bus et 100 pF de sonde, la
 ## Reproduction
 
 Lancer LTspice 26.2.1 en mode batch sur sonde28.cir, puis `bash reproduire.sh` dans ce dossier avec KiCad 9.0.8, pcbnew, NumPy, SciPy et Shapely. Les scripts reconstruisent le projet sur le contour du lot 16 et remplacent les fichiers KiCad de cette étape. La comparaison relit les réseaux réels du PCB par numéro contre le lot 26, en appliquant la permutation RJW. Le contrôle de cette étape attend précisément 376 liaisons ouvertes. Repartir d’une copie pour le routage et contrôler la baisse de ce nombre indépendamment de la parité.
+
+### Reprise du profil KiCad
+
+La sauvegarde d’une carte vierge par pcbnew réinitialisait le projet. Le générateur restaure maintenant le profil du lot 26 après sauvegarde. Ce profil impose notamment 0,13 mm de largeur minimale, 0,15 mm de dégagement par défaut, des vias de diamètre minimal 0,40 mm et un perçage minimal de 0,20 mm. La réactivation du contrôle des contours a fait apparaître deux réserves absentes sur J4 et J5. Les nouvelles empreintes locales reprennent les marges de placement des rubans. Le DRC de cette révision est relancé après restauration.

@@ -16,3 +16,7 @@ for ref,(p,v,fp,pins,code) in list(parts.items()):
  parts[ref]=(p,v,fp,pins,code)
 exec(src[split_at:].replace('P1G-26','P1G-28').replace('Révision 26','Révision 28').replace('name,mod=fp.split',"""if fp.startswith('Cyclope:'):continue
  name,mod=fp.split"""))
+# Réserver le débord de soudure des deux peignes sur la carte réceptrice.
+for mod,y0,y1 in [('Verrou9',-4.53,5.65),('Ruban6',-3.41,3.41)]:
+ path=D/'Boutons.pretty'/(mod+'.kicad_mod')
+ path.write_text(path.read_text().rstrip()[:-1]+f'(fp_rect(start -1.05 {y0})(end 1.05 {y1})(stroke(width .05)(type default))(fill none)(layer "F.CrtYd")))')
