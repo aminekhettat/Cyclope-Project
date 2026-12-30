@@ -1,0 +1,260 @@
+LTspice 26.2.1 for Windows
+Circuit: analogique34.cir
+Start Time: Thu Dec 31 00:48:35 2026
+
+.step rev=0 ipeak=0.028 tc=20 ep=25 section=0.8
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.028 tc=20 ep=25 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.028 tc=20 ep=25 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.056 tc=20 ep=25 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.056 tc=20 ep=25 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.056 tc=20 ep=25 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.028 tc=70 ep=25 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.028 tc=70 ep=25 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.028 tc=70 ep=25 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.056 tc=70 ep=25 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.056 tc=70 ep=25 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.056 tc=70 ep=25 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.028 tc=20 ep=35 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.028 tc=20 ep=35 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.028 tc=20 ep=35 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.056 tc=20 ep=35 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.056 tc=20 ep=35 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.056 tc=20 ep=35 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.028 tc=70 ep=35 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.028 tc=70 ep=35 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.028 tc=70 ep=35 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.056 tc=70 ep=35 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.056 tc=70 ep=35 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.056 tc=70 ep=35 section=0.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.028 tc=20 ep=25 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.028 tc=20 ep=25 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.028 tc=20 ep=25 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.056 tc=20 ep=25 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.056 tc=20 ep=25 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.056 tc=20 ep=25 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.028 tc=70 ep=25 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.028 tc=70 ep=25 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.028 tc=70 ep=25 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.056 tc=70 ep=25 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.056 tc=70 ep=25 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.056 tc=70 ep=25 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.028 tc=20 ep=35 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.028 tc=20 ep=35 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.028 tc=20 ep=35 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.056 tc=20 ep=35 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.056 tc=20 ep=35 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.056 tc=20 ep=35 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.028 tc=70 ep=35 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.028 tc=70 ep=35 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.028 tc=70 ep=35 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=0 ipeak=0.056 tc=70 ep=35 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=1 ipeak=0.056 tc=70 ep=35 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rev=2 ipeak=0.056 tc=70 ep=35 section=1
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+analogique34.cir
+
+
+Measurement: drop
+  step	V(src,j)	at
+     1	0.00506949424744	5e-06
+     2	0.00459384918213	5e-06
+     3	0.00459384918213	5e-06
+     4	0.0101389884949	5e-06
+     5	0.00918745994568	5e-06
+     6	0.00918745994568	5e-06
+     7	0.00606560707092	5e-06
+     8	0.00549650192261	5e-06
+     9	0.00549650192261	5e-06
+    10	0.0121314525604	5e-06
+    11	0.0109927654266	5e-06
+    12	0.0109927654266	5e-06
+    13	0.00364542007446	5e-06
+    14	0.00330567359924	5e-06
+    15	0.00330567359924	5e-06
+    16	0.0072910785675	5e-06
+    17	0.00661134719849	5e-06
+    18	0.00661134719849	5e-06
+    19	0.00436186790466	5e-06
+    20	0.00395512580872	5e-06
+    21	0.00395512580872	5e-06
+    22	0.00872373580933	5e-06
+    23	0.00791025161743	5e-06
+    24	0.00791025161743	5e-06
+    25	0.00407266616821	5e-06
+    26	0.00369215011597	5e-06
+    27	0.00369215011597	5e-06
+    28	0.00814533233643	5e-06
+    29	0.00738406181335	5e-06
+    30	0.00738406181335	5e-06
+    31	0.00487303733826	5e-06
+    32	0.00441765785217	5e-06
+    33	0.00441765785217	5e-06
+    34	0.00974607467651	5e-06
+    35	0.00883507728577	5e-06
+    36	0.00883507728577	5e-06
+    37	0.00293350219727	5e-06
+    38	0.00266170501709	5e-06
+    39	0.00266170501709	5e-06
+    40	0.00586700439453	5e-06
+    41	0.0053231716156	5e-06
+    42	0.0053231716156	5e-06
+    43	0.00350999832153	5e-06
+    44	0.00318455696106	5e-06
+    45	0.00318455696106	5e-06
+    46	0.00701975822449	5e-06
+    47	0.00636911392212	5e-06
+    48	0.00636911392212	5e-06
+
+Measurement: creux
+  step	MIN(V(j))	FROM	TO
+     1	2.76273059845	1e-06	6e-06
+     2	2.76320624352	1e-06	6e-06
+     3	2.76320624352	1e-06	6e-06
+     4	2.75346112251	1e-06	6e-06
+     5	2.75441265106	1e-06	6e-06
+     6	2.75441265106	1e-06	6e-06
+     7	2.76173448563	1e-06	6e-06
+     8	2.76230359077	1e-06	6e-06
+     9	2.76230359077	1e-06	6e-06
+    10	2.75146865845	1e-06	6e-06
+    11	2.75260734558	1e-06	6e-06
+    12	2.75260734558	1e-06	6e-06
+    13	2.76415467262	1e-06	6e-06
+    14	2.7644944191	1e-06	6e-06
+    15	2.7644944191	1e-06	6e-06
+    16	2.75630903244	1e-06	6e-06
+    17	2.75698876381	1e-06	6e-06
+    18	2.75698876381	1e-06	6e-06
+    19	2.76343822479	1e-06	6e-06
+    20	2.76384496689	1e-06	6e-06
+    21	2.76384496689	1e-06	6e-06
+    22	2.7548763752	1e-06	6e-06
+    23	2.75568985939	1e-06	6e-06
+    24	2.75568985939	1e-06	6e-06
+    25	2.76372742653	1e-06	6e-06
+    26	2.76410794258	1e-06	6e-06
+    27	2.76410794258	1e-06	6e-06
+    28	2.75545477867	1e-06	6e-06
+    29	2.75621604919	1e-06	6e-06
+    30	2.75621604919	1e-06	6e-06
+    31	2.76292705536	1e-06	6e-06
+    32	2.76338243484	1e-06	6e-06
+    33	2.76338243484	1e-06	6e-06
+    34	2.75385403633	1e-06	6e-06
+    35	2.75476503372	1e-06	6e-06
+    36	2.75476503372	1e-06	6e-06
+    37	2.7648665905	1e-06	6e-06
+    38	2.76513838768	1e-06	6e-06
+    39	2.76513838768	1e-06	6e-06
+    40	2.75773310661	1e-06	6e-06
+    41	2.75827693939	1e-06	6e-06
+    42	2.75827693939	1e-06	6e-06
+    43	2.76429009438	1e-06	6e-06
+    44	2.76461553574	1e-06	6e-06
+    45	2.76461553574	1e-06	6e-06
+    46	2.75658035278	1e-06	6e-06
+    47	2.75723099709	1e-06	6e-06
+    48	2.75723099709	1e-06	6e-06
+
+Total elapsed time: 12.224 seconds.
