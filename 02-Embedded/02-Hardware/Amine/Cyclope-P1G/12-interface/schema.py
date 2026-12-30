@@ -24,4 +24,4 @@ for j,nets in enumerate(['V33 OE_N','SCCB_EN GND','V33 PWDN','RESET GND','VIO CP
 for j,n in enumerate(['A8REF','B4REF']):component('R'+str(13+j),'10k','Resistor_SMD:R_0402_1005Metric','C25744','0402WGF1002TCE',round(251.46+j*66.04,2),99.06,n+' GND')
 text(20,247,'Séquence   •   Maintenir OE_N haut et SCCB_EN bas pendant les transitions. Piloter SCCB_EN dans le domaine VIO.')
 text(20,255,'Sécurité   •   Vérifier les tensions, fonctions des broches et synchronisations sur charges fictives avant intégration.')
-exec(src[src.index('out=Path'):].replace('Charge','Interface').replace('P1G-08','P1G-12'))
+exec(src[src.index('out=Path'):].replace('Charge','Interface').replace('P1G-08b','P1G-12'))

@@ -16,5 +16,5 @@ for i,name in enumerate(['Nu','Rappel']):
  Path('KiCad/'+name).mkdir(exist_ok=True)
  Path('KiCad/'+name+'/'+name+'.kicad_pro').write_text(Path('../08-charge/KiCad/Charge.kicad_pro').read_text().replace('Charge',name))
  s=base[base.index('out=Path'):]
- s=s.replace('KiCad/','KiCad/'+name+'/').replace('Charge',name).replace('P1G-08','P1G-18').replace('nomenclature.csv','bom-'+name+'.csv').replace('erc.rpt',name+'-erc.rpt').replace('nets.xml',name+'.xml')
+ s=s.replace('KiCad/','KiCad/'+name+'/').replace('Charge',name).replace('P1G-08b','P1G-18').replace('nomenclature.csv','bom-'+name+'.csv').replace('erc.rpt',name+'-erc.rpt').replace('nets.xml',name+'.xml')
  exec(s)

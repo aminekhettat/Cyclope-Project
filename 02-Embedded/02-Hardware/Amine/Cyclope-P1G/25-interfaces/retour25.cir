@@ -1,0 +1,15 @@
+P1G F1 - battery simulator only, no charging, no other return
+.step param inversion list 0 1
+.step param pack list 3.2 4.2
+.step param rntc list 3300 10000 26000
+.step param demande list 10 1000 100000
+Vpack bat neg {pack}
+Rntc ts neg {rntc}
+Rneg neg 0 {if(inversion,1G,.1)}
+Rts ts 0 {if(inversion,.1,1G)}
+Rcharge bat 0 {demande}
+.tran 0 1m 0 10u
+.meas tran tension AVG V(bat)
+.meas tran courant AVG -I(Vpack)
+.meas tran ctn AVG V(ts,neg)*I(Rntc)
+.end

@@ -1,12 +1,14 @@
 # 11 · F3 · Alimentations du capteur et défaillance du régulateur
 
+**Révision 11b** · Retour de R6 rétabli vers GND et commande caméra renommée CAM_REQ. Pour les essais de haute impédance, utiliser [les bancs filtrés](../25-interfaces/README.md).
+
 **Préférence conditionnelle pour le cœur interne, en logique 1,8 V.** Le [module IADIY](https://www.iadiy.com/dvp-esp32-camera-module-ov3660) propose 1,8 ou 2,8 V sur les E/S et une disposition de broches personnalisable. Demander le plan de la variante exacte, l’orientation du contact 1, la fonction de J2.10, la tension de J2.11, les composants déjà présents et la séquence validée. La documentation préliminaire du circuit nu ne suffit pas pour connecter le module.
 
 |Banc KiCad isolé|Nomenclature|Contrôle après génération|
 |---|---|---|
-|[Cœur externe et VIO 1,8 V](VIO18.pdf)|[Liste](bom-VIO18.csv)|[ERC](VIO18-erc.rpt), 57 broches raccordées|
-|[Cœur externe et VIO 2,8 V](VIO28.pdf)|[Liste](bom-VIO28.csv)|[ERC](VIO28-erc.rpt), 57 broches raccordées|
-|[Cœur interne et VIO 1,8 V](Interne.pdf)|[Liste](bom-Interne.csv)|[ERC](Interne-erc.rpt), 45 broches raccordées|
+|[Cœur externe et VIO 1,8 V](VIO18.pdf)|[Liste](bom-VIO18.csv)|[ERC](VIO18-erc.rpt), 58 broches raccordées|
+|[Cœur externe et VIO 2,8 V](VIO28.pdf)|[Liste](bom-VIO28.csv)|[ERC](VIO28-erc.rpt), 58 broches raccordées|
+|[Cœur interne et VIO 1,8 V](Interne.pdf)|[Liste](bom-Interne.csv)|[ERC](Interne-erc.rpt), 46 broches raccordées|
 
 ## Montée et arrêt
 

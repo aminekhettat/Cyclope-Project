@@ -55,10 +55,10 @@ for x,t in [(20,'1    Banc'),(104,'2    Partage de puissance'),(187,'3    Pack �
 h='Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical'
 component('J1','SOURCE',h,'C37208','2.54-1x6P',55.88,55.88,'IN GND SYS CE_N USB500 GND','IN GND SYS VALID_N USB500 GND','ppioox')
 component('U1','BQ24074','Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm','C54313','BQ24074RGTR',139.7,55.88,'TS BAT BAT CE_N GND USB500 PG_N GND CHG_N SYS SYS ILIM IN TMR NC ISET GND','TS BAT BAT CE_n EN2 EN1 PGOOD_n VSS CHG_n OUT OUT ILIM IN TMR ITERM ISET EP','ixxiiiovopxivixxv')
-component('J3','ÉMULATEUR','Banc:PH3_P1C','C160353','B3B-PH-SM4-TB(LF)(SN)',218.44,55.88,'BAT GND TS','BAT GND CTN','pxx')
+component('J3','ÉMULATEUR','Banc:PH3_P1C','C160353','B3B-PH-SM4-TB(LF)(SN)',218.44,55.88,'BAT TS GND','BAT CTN GND','pxx')
 component('U2','MAX17048','Package_DFN_QFN:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm','C2682616','MAX17048G+T10',294.64,55.88,'GND BAT BAT GND NC GND SCL SDA GND','CTG CELL VDD GND ALRT QSTRT SCL SDA EP','xivvxiixv')
 component('J2','LECTURE',h,'C37208','2.54-1x6P',368.3,55.88,'V33 GND SCL SDA PG_N CHG_N','V33 GND SCL SDA PG_n CHG_n','pxoxii')
-text(190,87,'CTN externe entre TS et GND.')
+text(190,87,'J3.1 BAT    •    J3.2 TS    •    J3.3 GND    •    CTN entre TS et GND.')
 text(190,94,'Validation CE_N par le banc uniquement.')
 text(190,101,'ITERM libre. ALRT non exploité.')
 catalog={'100n':('CL05B104KO5NNNC','C1525'),'10u':('CL21A106KAYNNNE','C15850'),'22u':('CL21A226MAQNNNE','C45783'),'10k':('0402WGF1002TCE','C25744'),'1k':('0402WGF1001TCE','C11702'),'2k2':('0402WGF2201TCE','C25879'),'47k':('0402WGF4702TCE','C25792'),'5k1':('0402WGF5101TCE','C25905')}
@@ -79,7 +79,7 @@ text(20,236,'Autorisation    •    Tirer CE_N vers la masse par drain ouvert ap
 text(20,246,'Lecture    •    PG_N et CHG_N sont actifs à zéro. Couper les rappels du bus en arrêt. Une lecture indisponible doit être signalée.')
 text(20,256,'Implantation    •    Vérifier les deux empreintes et leurs plages thermiques avant routage. Aucun pack réel sur ce banc.')
 out=Path('KiCad/Charge.kicad_sch')
-out.write_text(f'(kicad_sch(version 20231120)(generator "eeschema")(uuid "{sheet}")(paper "A3")(title_block(title "Cyclope F1 • banc isolé")(rev "P1G-08")(company "Blind Systems"))(lib_symbols '+ '\n'.join(lib)+')\n'+'\n'.join(items)+'(sheet_instances(path "/"(page "1"))))')
+out.write_text(f'(kicad_sch(version 20231120)(generator "eeschema")(uuid "{sheet}")(paper "A3")(title_block(title "Cyclope F1 • banc isolé")(rev "P1G-08b")(company "Blind Systems"))(lib_symbols '+ '\n'.join(lib)+')\n'+'\n'.join(items)+'(sheet_instances(path "/"(page "1"))))')
 Path('KiCad/F1.kicad_sym').write_text('(kicad_symbol_lib(version 20231120)(generator "kicad_symbol_editor")'+'\n'.join(lib).replace('"F1:','"')+')')
 Path('KiCad/sym-lib-table').write_text('(sym_lib_table(version 7)(lib(name "F1")(type "KiCad")(uri "${KIPRJMOD}/F1.kicad_sym")(options "")(descr "Banc F1 Cyclope")))')
 with open('nomenclature.csv' ,'w') as f:

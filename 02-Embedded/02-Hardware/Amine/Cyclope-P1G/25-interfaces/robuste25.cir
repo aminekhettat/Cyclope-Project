@@ -1,0 +1,23 @@
+P1G F3 TLV755P EN exposed to high impedance and adjacent edge
+.step param rser list 990 1100 1300
+.step param fuite list 1Meg 10Meg 100Meg
+.step param cp list 1p 5p 20p
+.step param io list 1.8 3.3
+.step param down list 4653 4747
+.step param filtre list 6n 11n
+V33 v 0 PWL(0 0 1u 0 1.1u 3.45 300u 3.45)
+Rparasite v e {fuite}
+Cparasite v e {cp}
+Rbas e 0 {down}
+Cporte e 0 8p
+Cfiltre e 0 {filtre}
+Vcmd h 0 {io*.95}
+Vporte a 0 PWL(0 0 100u 0 100.01u 1 190u 1 190.01u 0)
+Scmd h e a 0 actif
+.model actif SW(Ron={rser} Roff=100G Vt=.5)
+.tran 0 1m 0 50n
+.meas tran repos MAX V(e) FROM .9u TO 95u
+.meas tran haut MIN V(e) FROM 140u TO 185u
+.meas tran apres FIND V(e) AT 410u
+.meas tran fin FIND V(e) AT 1m
+.end

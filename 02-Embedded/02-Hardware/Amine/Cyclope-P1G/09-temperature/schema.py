@@ -22,5 +22,5 @@ for reg in (False,True):
  name='Reference' if reg else 'Direct'
  Path('KiCad/'+name+'.kicad_pro').write_text(Path('../08-charge/KiCad/Charge.kicad_pro').read_text().replace('Charge',name))
  s=base[base.index('out=Path'):]
- s=s.replace('Charge',name).replace('P1G-08','P1G-09'+name).replace('nomenclature.csv','bom-'+name+'.csv').replace('erc.rpt',name+'-erc.rpt')
+ s=s.replace('Charge',name).replace('P1G-08b','P1G-09b'+name).replace('nomenclature.csv','bom-'+name+'.csv').replace('erc.rpt',name+'-erc.rpt')
  exec(s)

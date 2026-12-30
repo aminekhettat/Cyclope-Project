@@ -1,5 +1,7 @@
 # 08 · F1, F5 et F7 · Partage de puissance sans configuration de l’ESP32
 
+**Révision 08b** · J3 utilise 1 BAT, 2 TS et 3 GND. Écarter les anciennes fiches. [Vérification intercartes](../25-interfaces/README.md).
+
 **Banc avec émulateur uniquement. La CTN seule ne suffit pas pour l’hypothèse 0 à 45 °C.** [Schéma](Charge.pdf) · [Nomenclature](nomenclature.csv) · [Rapport ERC](erc.rpt).
 
 ## Pourquoi séparer le chargeur et la jauge

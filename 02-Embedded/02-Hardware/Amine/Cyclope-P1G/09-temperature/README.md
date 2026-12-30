@@ -1,5 +1,7 @@
 # 09 · F1 et F5 · Seconde fenêtre de température sur la CTN
 
+**Révision 09b** · Le brochage de J3 est désormais 1 BAT, 2 TS et 3 GND. [Contrôle des interfaces](../25-interfaces/README.md).
+
 **Retenir la référence fixe pour le banc. Ne pas charger une cellule à ce stade.** Le circuit ajoute une deuxième décision mais partage la CTN du chargeur. Un défaut de contact thermique de la sonde peut donc tromper les deux voies.
 
 ## Lecture du circuit
