@@ -25,5 +25,6 @@
 |08 · [Charge et jauge](08-charge/README.md)|Schéma isolé, 153 cas LTspice|BQ24074 et MAX17048 à l’étude. La CTN seule dépasse la plage supposée dans 24 cas sur 27.|
 |09 · [Fenêtre de température](09-temperature/README.md)|Deux ERC, 1 056 cas LTspice et 3 072 calculs indépendants|Référence fixe retenue pour étude. Deux défauts simples neutralisent la seconde protection.|
 |10 · [Registre de vérification](10-suivi/README.md)|55 scénarios et 27 obligations|Suivi des preuves par fonction. Aucune clôture matérielle sur une simulation seule.|
+|11 · [Alimentations caméra](11-camera/README.md)|Trois ERC, 212 cas LTspice|Une surintensité persistante et une surtension exigent des protections distinctes. Variante à cœur interne conditionnelle.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

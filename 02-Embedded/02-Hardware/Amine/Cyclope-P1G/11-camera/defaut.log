@@ -1,0 +1,278 @@
+LTspice 26.2.1 for Windows
+Circuit: defaut.cir
+Start Time: Wed Dec 30 22:57:43 2026
+
+.step choix=0 coin=-1 panne=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 coin=-1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 coin=-1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 coin=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 coin=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 coin=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 coin=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 coin=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 coin=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 coin=-1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 coin=-1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 coin=-1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 coin=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 coin=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 coin=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 coin=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 coin=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 coin=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 coin=-1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 coin=-1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 coin=-1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 coin=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 coin=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 coin=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 coin=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 coin=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 coin=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 coin=-1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 coin=-1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 coin=-1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 coin=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 coin=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 coin=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=0 coin=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=1 coin=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step choix=2 coin=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+defaut.cir
+
+
+Measurement: coupure
+  step	MAX(V(coupe))	FROM	TO
+     1	0	0	0.014
+     2	0	0	0.014
+     3	0	0	0.014
+     4	0	0	0.014
+     5	0	0	0.014
+     6	0	0	0.014
+     7	0	0	0.014
+     8	0	0	0.014
+     9	0	0	0.014
+    10	1	0	0.014
+    11	1	0	0.014
+    12	1	0	0.014
+    13	1	0	0.014
+    14	1	0	0.014
+    15	1	0	0.014
+    16	1	0	0.014
+    17	1	0	0.014
+    18	1	0	0.014
+    19	0	0	0.014
+    20	0	0	0.014
+    21	0	0	0.014
+    22	0	0	0.014
+    23	0	0	0.014
+    24	0	0	0.014
+    25	0	0	0.014
+    26	0	0	0.014
+    27	0	0	0.014
+    28	0	0	0.014
+    29	0	0	0.014
+    30	0	0	0.014
+    31	0	0	0.014
+    32	0	0	0.014
+    33	0	0	0.014
+    34	0	0	0.014
+    35	0	0	0.014
+    36	0	0	0.014
+
+Measurement: pic
+  step	MAX(V(core))	FROM	TO
+     1	1.5	0	0.014
+     2	1.5	0	0.014
+     3	1.5	0	0.014
+     4	1.5	0	0.014
+     5	1.5	0	0.014
+     6	1.5	0	0.014
+     7	1.5	0	0.014
+     8	1.5	0	0.014
+     9	1.5	0	0.014
+    10	1.5	0	0.014
+    11	1.5	0	0.014
+    12	1.5	0	0.014
+    13	1.5	0	0.014
+    14	1.5	0	0.014
+    15	1.5	0	0.014
+    16	1.5	0	0.014
+    17	1.5	0	0.014
+    18	1.5	0	0.014
+    19	3.29999995232	0	0.014
+    20	3.29999995232	0	0.014
+    21	3.29999995232	0	0.014
+    22	3.29999995232	0	0.014
+    23	3.29999995232	0	0.014
+    24	3.29999995232	0	0.014
+    25	3.29999995232	0	0.014
+    26	3.29999995232	0	0.014
+    27	3.29999995232	0	0.014
+    28	1.5	0	0.014
+    29	1.5	0	0.014
+    30	1.5	0	0.014
+    31	1.5	0	0.014
+    32	1.5	0	0.014
+    33	1.5	0	0.014
+    34	1.5	0	0.014
+    35	1.5	0	0.014
+    36	1.5	0	0.014
+
+Measurement: courant
+  step	MAX(V(limite))	FROM	TO
+     1	0.097999997437	0	0.014
+     2	0.097999997437	0	0.014
+     3	0.097999997437	0	0.014
+     4	0.097999997437	0	0.014
+     5	0.097999997437	0	0.014
+     6	0.097999997437	0	0.014
+     7	0.097999997437	0	0.014
+     8	0.097999997437	0	0.014
+     9	0.097999997437	0	0.014
+    10	0.109182223678	0	0.014
+    11	0.156867265701	0	0.014
+    12	0.232020705938	0	0.014
+    13	0.128972545266	0	0.014
+    14	0.182741209865	0	0.014
+    15	0.266259759665	0	0.014
+    16	0.152253329754	0	0.014
+    17	0.212899506092	0	0.014
+    18	0.305810898542	0	0.014
+    19	0.097999997437	0	0.014
+    20	0.097999997437	0	0.014
+    21	0.097999997437	0	0.014
+    22	0.097999997437	0	0.014
+    23	0.097999997437	0	0.014
+    24	0.097999997437	0	0.014
+    25	0.097999997437	0	0.014
+    26	0.097999997437	0	0.014
+    27	0.097999997437	0	0.014
+    28	0.109182223678	0	0.014
+    29	0.156867265701	0	0.014
+    30	0.232020705938	0	0.014
+    31	0.128972545266	0	0.014
+    32	0.182741209865	0	0.014
+    33	0.266259759665	0	0.014
+    34	0.152253329754	0	0.014
+    35	0.212899506092	0	0.014
+    36	0.305810898542	0	0.014
+
+Measurement: energie
+  step	INTEG(V(limite)*3.3)	FROM	TO
+     1	0.00420419989005	0.001	0.014
+     2	0.00420419989005	0.001	0.014
+     3	0.00420419989005	0.001	0.014
+     4	0.00420419989005	0.001	0.014
+     5	0.00420419989005	0.001	0.014
+     6	0.00420419989005	0.001	0.014
+     7	0.00420419989005	0.001	0.014
+     8	0.00420419989005	0.001	0.014
+     9	0.00420419989005	0.001	0.014
+    10	0.00108076381363	0.001	0.014
+    11	0.00155277743515	0.001	0.014
+    12	0.00229668885873	0.001	0.014
+    13	0.00319190195085	0.001	0.014
+    14	0.00452259939218	0.001	0.014
+    15	0.00658956388446	0.001	0.014
+    16	0.00552659398285	0.001	0.014
+    17	0.00772796332648	0.001	0.014
+    18	0.0111005138047	0.001	0.014
+    19	0.00420419989005	0.001	0.014
+    20	0.00420419989005	0.001	0.014
+    21	0.00420419989005	0.001	0.014
+    22	0.00420419989005	0.001	0.014
+    23	0.00420419989005	0.001	0.014
+    24	0.00420419989005	0.001	0.014
+    25	0.00420419989005	0.001	0.014
+    26	0.00420419989005	0.001	0.014
+    27	0.00420419989005	0.001	0.014
+    28	0.00424110114401	0.001	0.014
+    29	0.00439846138767	0.001	0.014
+    30	0.00464646711788	0.001	0.014
+    31	0.00430640904131	0.001	0.014
+    32	0.00448384518907	0.001	0.014
+    33	0.00475945571153	0.001	0.014
+    34	0.00438323543726	0.001	0.014
+    35	0.00458336731678	0.001	0.014
+    36	0.00488997414219	0.001	0.014
+
+Total elapsed time: 9.950 seconds.

@@ -1,0 +1,47 @@
+P1G F3 TLV755P x 3 - load and startup envelope, enable sequencer external
+.step param vio list 1.8 2.8
+.step param rail list 3 3.1 3.3 3.45
+.step param point 0 11 1
+.param tol=if(mod(point,2),1,-1) mult=table(mod(floor(point/2),3),0,1,1,1.5,2,2)
+.param rapide=if(point>5,1,0) tr=if(rapide,.25m,1.2m) cout=if(rapide,2.64u,1.1u)
+.param rds=0.135
+* independent demand estimate, upstream limit must be checked before interpreting voltages
+Vsource v33 0 {rail}
+Vbus bus 0 PWL(0 0 1m 0 2m {rail} 35m {rail} 36m 0)
+Cbus bus 0 5.2u
+Vio ei 0 PWL(0 0 5m 0 5.01m 1 32m 1 32.01m 0)
+Van ea 0 PWL(0 0 8m 0 8.01m 1 29m 1 29.01m 0)
+Vco ed 0 PWL(0 0 11m 0 11.01m 1 26m 1 26.01m 0)
+* ramp and regulation referenced before switch, conservative 85 C headroom proxy
+Bup pre 0 V=max(0,V(bus)-rds*.25)
+Btotal amps 0 V=max(0,I(Cbus))+max(0,I(Vi))+max(0,I(Va))+max(0,I(Vd))
+Bvio iv 0 V=min(max(0,V(pre)-if(vio>2,.30,.38)),vio*(1+.01*tol)*limit((time-5.01m)/tr,0,1))
+Bana av 0 V=min(max(0,V(pre)-.30),2.8*(1+.01*tol)*limit((time-8.01m)/tr,0,1))
+Bdig dv 0 V=min(max(0,V(pre)-.42),1.5*(1+.01*tol)*limit((time-11.01m)/tr,0,1))
+Vi iv ii 0
+Va av ia 0
+Vd dv id 0
+Si ii io ei 0 swon
+Sa ia analog ea 0 swon
+Sd id core ed 0 swon
+.model swon SW(Ron=.15 Roff=1G Vt=.5)
+Cio io 0 {cout}
+Ca analog 0 {cout}
+Cd core 0 {cout}
+Bio io 0 I=if(V(ei)>.5,mult*if(vio>2,.006,.004)*limit(V(io)/1.5,0,1),V(io)/120)
+Ba analog 0 I=if(V(ea)>.5,mult*.028*limit(V(analog)/2.5,0,1),V(analog)/120)
+Bd core 0 I=if(V(ed)>.5,mult*.064*limit(V(core)/1.4,0,1),V(core)/120)
+.tran 0 37m 0 10u
+.options method=gear
+.meas tran demande MAX V(amps)
+.meas tran entree MIN V(pre) FROM 16m TO 25m
+.meas tran logique MIN V(io) FROM 16m TO 25m
+.meas tran avdd MIN V(analog) FROM 16m TO 25m
+.meas tran dvdd MIN V(core) FROM 16m TO 25m
+.meas tran debut_io WHEN V(io)={vio*.9} RISE=1
+.meas tran debut_a WHEN V(analog)=2.52 RISE=1
+.meas tran debut_d WHEN V(core)=1.35 RISE=1
+.meas tran fin_d WHEN V(core)=.2 FALL=1
+.meas tran fin_a WHEN V(analog)=.2 FALL=1
+.meas tran fin_io WHEN V(io)=.2 FALL=1
+.end

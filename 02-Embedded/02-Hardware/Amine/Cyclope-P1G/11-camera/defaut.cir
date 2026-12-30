@@ -1,0 +1,22 @@
+P1G F3 - demonstrate residual risk after input current limit
+.step param choix list 0 1 2
+.step param coin list -1 0 1
+.step param panne list 0 1 2 3
+.param rlim=table(choix,0,210,1,147,2,100)
+.param imax=table(coin,-1,25.23/(rlim*1.01)**1.016,0,23.95/rlim**.977,1,22.98/(rlim*.99)**.94)
+.param td=table(coin,-1,3m,0,7.5m,1,11m)
+.param defect=if(panne==0,0,1)
+* 0 normal, 1 short LDO output, 2 failed pass element, 3 intermittent short
+Vfault panne 0 PWL(0 0 1m 0 1.0001m {defect} 2m {defect} 2.0001m {if(panne==3,0,defect)})
+Bload demande 0 V=if(V(panne)<.5,.098,if(panne==2,.098,.387))
+Btrip coupe 0 V=if(time>1m+td,if(V(demande)>imax,1,0),0)
+Bsource limite 0 V=if(V(coupe)>.5,0,min(imax,V(demande)))
+Breg cible 0 V=if(V(coupe)>.5,0,if(V(panne)>.5,if(panne==2,3.3,0),1.5))
+Rdrive cible core 1
+Cco core 0 2.2u
+.tran 0 14m 0 1u
+.meas tran coupure MAX V(coupe)
+.meas tran pic MAX V(core)
+.meas tran courant MAX V(limite)
+.meas tran energie INTEG (V(limite)*3.3) FROM 1m TO 14m
+.end
