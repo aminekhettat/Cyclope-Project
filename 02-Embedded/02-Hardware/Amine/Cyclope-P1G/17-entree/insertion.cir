@@ -1,0 +1,25 @@
+P1G F1 hot plug cable test - unloaded upstream network
+.step param rev list 0 1 2
+.step param vin list 5.25 9 20
+.step param lc list 100n 500n 2u
+.step param rs list .1 .5
+.step param der list .35 1
+.step param tr list 50n 5u
+.param vbr={if(rev==0,7,27.6)} rd={if(rev==0,.35,.02)}
+Vgen a 0 PWL(0 0 .1u 0 {.1u+tr} {vin})
+Rsource a b {rs}
+Lcable b usb {lc}
+Rcap usb cap .03
+C36 cap 0 {der*if(rev==0,220n,1u)}
+Rdamp usb damp 1
+Cdamp damp 0 {if(rev==2,1u*der,1f)}
+Bprotect usb 0 I={max(0,(V(usb)-vbr)/rd)}
+Bslope pente 0 V={ddt(V(usb))*1u}
+.tran 0 20u 0 1n
+.meas tran crete MAX V(usb)
+.meas tran montee MAX V(pente)
+.meas tran descente MIN V(pente)
+.meas tran courant MAX I(Lcable)
+.meas tran watts AVG V(usb)*I(Bprotect) FROM 18u TO 20u
+.meas tran energie INTEG V(usb,damp)*V(usb,damp)
+.end
