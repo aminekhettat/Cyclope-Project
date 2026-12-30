@@ -1,0 +1,16 @@
+P1G F3 AVDD path
+.step param rev 0 1 1
+.step param ipeak list .028 .056
+.step param tc list 20 70
+.step param ep list 25 35
+.step param section list .8 1
+.param rpath={(table(rev,0,43.992400,1,43.992400)*.001*35/ep/section+2*.01724/(pi*.20*18))*(1+.00393*(tc-20))}
+Vldo reg 0 2.772
+Rout reg src .15
+C206 src 0 1.1u
+Rcu src j {rpath}
+Icam j 0 PWL(0 .001 1u .001 2u {ipeak} 6u {ipeak} 7u .001)
+.meas tran drop FIND V(src,j) AT=5u
+.meas tran creux MIN V(j) FROM 1u TO 6u
+.tran 0 9u 0 5n
+.end
