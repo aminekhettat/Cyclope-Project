@@ -1,0 +1,17 @@
+Cyclope P1G - sensitivity of local TVS return inductance, not IEC gun compliance
+.step param lp list .3n .6n 1n 2n 4n
+.step param pol list -1 1
+.step param rd list .25 .65
+* Stylized current imposed through the clamp, 30 A / ns with 0.8 ns 10-90%
+Istrike 0 line PWL(0 0 1n 0 2n {30*pol} 5n {20*pol} 31n {16*pol} 61n {8*pol} 201n 0)
+* Smooth odd surrogate V=6*tanh(I/.02)+rd*I. No IC, air arc or PCB extraction.
+Vsense line pad 0
+Btvs pad local V=6*tanh(I(Vsense)/.02)+rd*I(Vsense)
+Lg local 0 {lp}
+.tran 0 210n 0 5p
+.options plotwinsize=0
+.save V(line) V(local)
+.meas tran peak MAX abs(V(line)) FROM 1.02n TO 2.01n
+.meas tran bounce MAX abs(V(local)) FROM 1.05n TO 1.95n
+.meas tran tail FIND V(line) AT 31n
+.end

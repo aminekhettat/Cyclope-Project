@@ -1,0 +1,6 @@
+ID;Fonctions;Cause et mode;Effet;Contrôle existant et limite;S;O;D;NPR;Prévention;Essai;Responsable;État
+ES1;F1 F5 F7;Décharge sur blindage ou port pendant la charge;Défaut latent du chargeur ou échauffement sans alerte;D5 et U2, aucun essai appareil;10;4;9;360;Retour court au point d’entrée et barrière de charge indépendante;VE1 VE4;Alimentation;Ouvert
+ES2;F7 F8;Décharge sur poussoir ou fente, déclenchement parasite;Démarrage spontané ou arrêt inopérant;D6 à D8, aucun verrou P1E qualifié;8;5;8;320;Membrane et verrou à remise à zéro prioritaire;VE2 VE3;Électronique et ergonomie;Ouvert
+ES3;F3 F4;Décharge indirecte pendant la transmission;Scène périmée restituée sans alerte;Pas de preuve de fraîcheur de bout en bout;10;4;9;360;Invalider session et image et signaler l’indisponibilité;VE2 VE3;Embarqué et récepteur;Ouvert
+ES4;F1 F9;Décharge sur prise ou câble de service, perte de programmation;Blocage ou défaut latent des entrées;D1 à D4, aucune mesure du résidu aux broches;8;4;8;256;Chemin traversant vers TVS et récupération hors tension;VE1 VE4;CEM et production;Ouvert
+ES5;F3 F6;Arc vers fenêtre ou diffuseur par un joint vieilli;Détérioration caméra ou rupture du flux;Géométrie finale inconnue;8;4;9;288;Distance au diffuseur et retour maîtrisé sans couplage nappe;VE2 VE4;Mécanique et CEM;Ouvert

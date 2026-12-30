@@ -13,5 +13,6 @@
 |Étape|Référence|Résultat et décision|
 |---|---|---|
 |01 · Revue de conception|P1E, P1F R3, R4|27 exigences, 48 scénarios. DRC sans erreur après remplissage. Dix erreurs ERC. Défaut fugitif reproduit. Conserver ESP32-S3-WROOM-1-N16R8. Tester le verrou et les protections indépendamment.|
+|02 · [ESD et routage des retours](02-esd/README.md)|Trois variantes KiCad, 84 cas LTspice|C retenue comme essai. Cinq risques ESD ajoutés. Vérification IEC sur appareil ouverte.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
