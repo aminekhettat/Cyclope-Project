@@ -8,10 +8,10 @@ form{display:flex;gap:12px;flex-wrap:wrap;background:#153b43;padding:15px;margin
 </style>
 <header><small>BLIND SYSTEMS · CYCLOPE GEN 3 / P1G</small>
 <h1>Registre de validation</h1>
-<p><strong>Étude sur banc.</strong> Aucun essai porté ni raccordement du capteur ou d’une cellule réelle. Les 55 scénarios restent ouverts. Les {{total}} cas LTspice des étapes postérieures à la revue initiale incluent les échecs.</p>
-<nav><a href="#risques">AMDEC</a><a href="#cycle">Cycle en V</a><a href="#bancs">Journaux</a><a href="../01-validation/Cyclope-P1G.pdf">Revue initiale</a><a href="../07-usb/prise.png">Vue de la prise</a><a href="../09-temperature/Reference.pdf">Schéma de charge</a></nav></header>
+<p><strong>Étude sur banc.</strong> Aucun essai porté ni raccordement du capteur ou d’une cellule réelle. Les 60 scénarios restent ouverts. Les {{total}} cas LTspice des étapes postérieures à la revue initiale incluent les échecs.</p>
+<nav><a href="#risques">AMDEC</a><a href="#cycle">Cycle en V</a><a href="#bancs">Journaux</a><a href="../01-validation/Cyclope-P1G.pdf">Revue initiale</a><a href="../07-usb/prise.png">Vue de la prise</a><a href="../09-temperature/Reference.pdf">Schéma de charge</a><a href="../18-integration/lateral.png">Vue latérale</a><a href="../19-catalogue/achats.csv">Composants</a><a href="../20-reception/controle.csv">Contrôles KiCad</a></nav></header>
 <form id="tri"><label>Fonction<select id="fonction"><option value="">Toutes</option>{{options}}</select></label><label>Mot ou identifiant<input id="mot" type="search" placeholder="Ex. ESD, N1, sonde"></label><button type="reset">Réinitialiser</button><output id="compte" aria-live="polite"></output></form>
-<section id="risques"><h2>AMDEC · 55 scénarios</h2><p>La gravité S est prioritaire. Le nombre de priorité du risque (NPR) multiplie gravité, occurrence et difficulté de détection. Les notes sont des estimations initiales.</p>{{risques}}</section>
+<section id="risques"><h2>AMDEC · 60 scénarios</h2><p>La gravité S est prioritaire. Le nombre de priorité du risque (NPR) multiplie gravité, occurrence et difficulté de détection. Les notes sont des estimations initiales.</p>{{risques}}</section>
 <section id="cycle"><h2>Cycle en V · 27 obligations</h2><p>Ouvrir chaque ligne pour consulter le protocole et les critères d’acceptation.</p>{{obligations}}</section>
 <section id="bancs"><h2>Journaux LTspice</h2><p>Les filtres portent sur les deux registres ci-dessus. Les journaux sont toujours accessibles.</p><ul>{{bancs}}</ul></section>
 <script>

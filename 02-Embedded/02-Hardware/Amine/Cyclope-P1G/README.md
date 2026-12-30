@@ -4,7 +4,7 @@
 
 ## Parcours de lecture
 
-**Point d’entrée pour les élèves** · [Registre interactif hors ligne](10-suivi/index.html) · [Guide de vérification](10-suivi/README.md) · [AMDEC consolidée](10-suivi/AMDEC.csv)
+**Point d’entrée pour les élèves** · [Décisions et limites](20-reception/README.md) · [Registre interactif hors ligne](10-suivi/index.html) · [Guide de vérification](10-suivi/README.md) · [AMDEC consolidée](10-suivi/AMDEC.csv)
 
 1. Lire les [besoins système](../Cyclope-P1F/Documents-R3/01-Systeme.md) puis le [rapport initial](01-validation/Cyclope-P1G.pdf). Il explique les arbitrages et les blocages.
 2. Choisir une fonction dans la [matrice du cycle en V](01-validation/Mesures/CycleV.csv). Identifier le critère associé et les [modes de défaillance](01-validation/AMDEC.pdf).
@@ -34,5 +34,6 @@
 |17 · [Protection avant U2](17-entree/README.md)|Quatre ERC et 288 cas LTspice|RC 4,7 µF à tester. Surtension durable et courant d’appel encore ouverts.|
 |18 · [Intégration et verrou latéral](18-integration/README.md)|Carte 41 × 20 mm, Blender et 120 cas LTspice|Prévoir le rappel EN à la réception. Le faisceau et la fixation restent à intégrer.|
 |19 · [Nomenclature et substitution](19-catalogue/README.md)|53 fiches, empreinte TI et 90 essais LTspice|52 références indiquées disponibles après changement de boîtier du TCA9406.|
+|20 · [Revue d’intégration](20-reception/README.md)|28 projets audités, 60 risques, 27 obligations|Les cartes restent des bancs séparés. Validation physique indispensable.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

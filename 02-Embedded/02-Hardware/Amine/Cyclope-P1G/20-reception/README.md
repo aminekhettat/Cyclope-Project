@@ -1,0 +1,27 @@
+# Revue d’intégration · Décision avant prototype
+
+**Poursuivre les essais isolés. Suspendre la mise en fabrication, le branchement du capteur et les essais portés.** Le prototype complet n’existe pas encore. Le témoin routé du lot 16 comporte toujours l’AXP2101 et les liaisons caméra directes. Les bancs de remplacement sont indépendants. Les assembler en reliant des nets de même nom exposerait notamment à une erreur de tension et à une inversion de faisceau.
+
+## Ce que les élèves peuvent reprendre
+
+|Question|Document à consulter|Interprétation|
+|---|---|---|
+|Quelles fonctions doit assurer Cyclope ?|[Parcours des neuf fonctions](parcours.csv) et [registre interactif](../10-suivi/index.html)|Choisir une fonction puis l’obligation matériel, logiciel ou mécanique. Les essais de modèle ne valent pas acceptation du service.|
+|Quel circuit ouvrir ?|[Témoin USB](../16-paire/KiCad/P1A.kicad_pro), [verrou](../18-integration/KiCad/Protege.kicad_pro), [commandes](../14-commandes/KiCad/Touches.kicad_pro)|Chaque projet a ses propres repères. Identifier une pièce par son lot puis son repère.|
+|Comment étudier la charge ?|[Charge et fenêtre CTN](../09-temperature/Reference.pdf), [protection amont](../17-entree/Reservoir.pdf)|BQ24074 et MAX17048 en alternative à l’AXP. Émulateur uniquement. La protection de source et les durées limites restent ouvertes.|
+|Comment vérifier le capteur ?|[Rails hypothétiques](../11-camera/Interne.pdf), [adaptation des niveaux](../19-catalogue/Interface.pdf), [diagnostic logiciel](../12-interface/README.md)|Conserver l’ESP32-S3. Vérifier la variante OV3660 exacte avant de choisir la tension et la séquence. Le micrologiciel de production n’est pas validé.|
+|Quelle maquette examiner ?|[CAO du flanc](../18-integration/Cyclope-Lateral.blend), [commandes](../14-commandes/README.md) et [bilan thermique](../15-budget/README.md)|L’encombrement est provisoire. Les cotes maximales de la cellule, son maintien et le refroidissement conditionnent l’architecture.|
+|Que peut-on acheter ?|[Contrôle JLCPCB](../19-catalogue/README.md)|Inventaire chiffré des hypothèses retenues. Exclure toute commande automatique.|
+
+## Couverture et traçabilité
+
+En lançant python3 auditer.py avec KiCad 9.0.8, les projets des répertoires KiCad et Rappel sont contrôlés sur copies temporaires, hors revue initiale. Le [tableau](controle.csv) contient 28 projets. Sur 27 ERC, 24 passent et trois retrouvent les mêmes dix broches U1 sans instruction confirmée. Sur neuf DRC, huit cartes routées passent aussi la parité et le neuvième contrôle concerne l’empreinte DCT isolée. Case vide lorsque le support ne permet pas le contrôle. Aucun marquage NC ajouté pour forcer le résultat.
+
+Le registre comporte 60 scénarios ouverts après les [cinq ajouts](AMDEC.csv) du lot 20. Les indices sont proposés pour prioriser les actions. Toute fermeture exige une référence de configuration, un protocole, une limite approuvée, des résultats traçables et une réévaluation du risque résiduel. Refaire le calcul du registre avec python3 ../10-suivi/generer.py. Le nombre de cas LTspice inclut les régressions et les échecs. Il ne représente ni un taux de réussite ni des appareils testés.
+
+## Conditions pour figer le schéma commun
+
+1. Obtenir la configuration de démarrage et le traitement des broches inutilisées de l’AXP, ou qualifier sur émulateur le couple BQ24074 et MAX17048. Exiger les données du pack protégé, la CTN, les limites de courant et la géométrie après vieillissement.
+2. Exiger le plan de la nappe et la fiche électrique du module assemblé. Fermer la protection contre un régulateur défaillant et le séquencement d’arrêt avant toute acquisition. Vérifier l’image recadrée et sa fraîcheur sur téléphone.
+3. Vérifier le verrou, le retour de masse, les deux alimentations et l’absence de réveil par USB sur matériel. Corriger la possibilité de départ sur humidité. Valider le courant d’appel, les défauts amont et le comportement de la source.
+4. Dimensionner le boîtier suivant les mesures de consommation et les températures limites approuvées. Qualifier les deux orientations, la rétention, les vibrations et l’étanchéité après vieillissement. Tester le produit fermé selon le [plan ESD](../02-esd/README.md). Enregistrer les échecs avant toute modification des cotations.

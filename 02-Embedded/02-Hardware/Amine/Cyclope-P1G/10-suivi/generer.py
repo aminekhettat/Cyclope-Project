@@ -30,18 +30,20 @@ for r in lire(v/'Mesures/Priorites.csv'):
   x=next(z for z in extrait(n) if z.startswith('- '+i+' — '))
   pilote,action=x.split(' — ',1)[1].split('. ',1)
   ajouter(r,src,pilote,action,' '.join(re.findall('V[1-9]',r['Renvoi'])))
-for path in ('02-esd/AMDEC-ESD.csv','09-temperature/AMDEC.csv'):
+for path in ('02-esd/AMDEC-ESD.csv','09-temperature/AMDEC.csv','20-reception/AMDEC.csv'):
  for r in lire(racine/path):
   r['Renvoi']=r['Fonctions'];ajouter(r,path,r['Responsable'],r['Prévention'],r['Essai'])
 risques.sort(key=lambda r:(-int(r['S']),-int(r['NPR']),r['ID']))
-assert len({r['ID'] for r in risques})==len(risques)==55
+assert len({r['ID'] for r in risques})==len(risques)==60
 for r in risques:
  assert r['Fonctions'] and r['Pilote'] and r['Verification'] and (racine/r['Source']).is_file(),r
  assert int(r['NPR'])==int(r['S'])*int(r['O'])*int(r['D'])
 ecrire('AMDEC.csv',risques)
 mat=lire(v/'Mesures/CycleV.csv')
 assert len(mat)==len({r['Exigence'] for r in mat})==27
+parcours={r['Fonction']:r for r in lire(racine/'20-reception/parcours.csv')}
 for r in mat:
+ r.update(parcours[r['Exigence'][:2]] | {'Fonction':r['Fonction']})
  f=r['Exigence'].split('-')[0]
  r['Scenarios_fonction']=' '.join(x['ID'] for x in risques if f in x['Fonctions'].split())
  r['Preuve_acceptation']=''
@@ -71,6 +73,8 @@ for x in risques:
 oblig=[]
 for x in mat:
  corps=''.join(detail(t,x[k]) for t,k in [('Acceptation','Acceptation'),('Protocole','Protocole'),('Scénarios de la fonction','Scenarios_fonction'),('Modèles partiels','Modeles_partiels_du_service')])
+ corps+=detail('Décision proposée',x['Décision'])+detail('Preuve requise',x['Preuve requise'])
+ corps+='<dt>Études récentes</dt><dd>'+' · '.join(lien(str(next(racine.glob(n+'-*/README.md')).relative_to(racine)),'Lot '+n) for n in x['Études'].split())+'</dd>'
  oblig.append(fiche(x['Exigence'][:2],x['Exigence']+' · '+x['Obligation'],x['Responsable']+' · '+x['Essai'],corps))
 opt=''.join(f'<option value="{f[:2]}">{esc(f)}</option>' for f in dict.fromkeys(x['Fonction'] for x in mat))
 bancs=''.join('<li>'+lien(x['Banc'],x['Banc'])+' · '+str(x['Cas'])+' cas</li>' for x in journal)
