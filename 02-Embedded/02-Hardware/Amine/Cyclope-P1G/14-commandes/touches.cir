@@ -1,0 +1,24 @@
+P1G F8 harness + mechanical bounce + partial leakage
+.step param rail list 0 1
+.step param fil list 0.1 2 50
+.step param fuite list 10Meg 100k 47k 10k
+.step param longueur list 0 1
+.param tension=if(rail,3.3,2.8) pull=if(rail,10k,47k)
+Vcc vcc 0 {tension}
+Rp vcc mcu {pull}
+Cpin mcu 0 {if(rail,25p,10n)}
+Rw mcu ligne {fil}
+Lw ligne distal {if(longueur,100n,30n)}
+Cw distal 0 {if(longueur,90p,20p)}
+Rs distal contact 1k
+Ctv contact 0 12p
+Rwet contact 0 {fuite}
+Skey contact 0 cle 0 press
+.model press SW(Ron=.15 Roff=1G Vt=.5)
+Vpress cle 0 PWL(0 0 1m 0 1.001m 1 1.1m 1 1.101m 0 1.3m 0 1.301m 1 6m 1 6.001m 0)
+.tran 0 10m 0 2u
+.meas tran repos MIN V(mcu) FROM 0 TO .99m
+.meas tran appui MAX V(mcu) FROM 3m TO 5m
+.meas tran retour MIN V(mcu) FROM 9m TO 10m
+.meas tran courant MAX -I(Vcc)
+.end

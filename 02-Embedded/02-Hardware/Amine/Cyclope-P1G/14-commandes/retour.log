@@ -1,0 +1,107 @@
+LTspice 26.2.1 for Windows
+Circuit: retour.cir
+Start Time: Wed Dec 30 23:12:44 2026
+
+.step boucle=5e-09 courant=0.1 pol=-1
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=1.5e-08 courant=0.1 pol=-1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=5e-08 courant=0.1 pol=-1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=5e-09 courant=0.5 pol=-1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=1.5e-08 courant=0.5 pol=-1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=5e-08 courant=0.5 pol=-1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=5e-09 courant=1 pol=-1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=1.5e-08 courant=1 pol=-1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=5e-08 courant=1 pol=-1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=5e-09 courant=0.1 pol=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=1.5e-08 courant=0.1 pol=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=5e-08 courant=0.1 pol=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=5e-09 courant=0.5 pol=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=1.5e-08 courant=0.5 pol=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=5e-08 courant=0.5 pol=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=5e-09 courant=1 pol=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=1.5e-08 courant=1 pol=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step boucle=5e-08 courant=1 pol=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+retour.cir
+
+
+Measurement: rebond
+  step	MAX(abs(V(local)))	FROM	TO
+     1	0.510099828243	0	1.1e-07
+     2	1.51009976864	0	1.1e-07
+     3	5.01009988785	0	1.1e-07
+     4	2.5504989624	0	1.1e-07
+     5	7.5504989624	0	1.1e-07
+     6	25.0504989624	0	1.1e-07
+     7	5.1009979248	0	1.1e-07
+     8	15.1009979248	0	1.1e-07
+     9	50.1009979248	0	1.1e-07
+    10	0.510099828243	0	1.1e-07
+    11	1.51009976864	0	1.1e-07
+    12	5.01009988785	0	1.1e-07
+    13	2.5504989624	0	1.1e-07
+    14	7.5504989624	0	1.1e-07
+    15	25.0504989624	0	1.1e-07
+    16	5.1009979248	0	1.1e-07
+    17	15.1009979248	0	1.1e-07
+    18	50.1009979248	0	1.1e-07
+
+Total elapsed time: 3.114 seconds.

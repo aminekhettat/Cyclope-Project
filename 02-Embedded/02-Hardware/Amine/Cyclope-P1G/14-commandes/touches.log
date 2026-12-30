@@ -1,0 +1,362 @@
+LTspice 26.2.1 for Windows
+Circuit: touches.cir
+Start Time: Wed Dec 30 23:12:44 2026
+
+.step rail=0 fil=0.1 fuite=10000000 longueur=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=0.1 fuite=10000000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=2 fuite=10000000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=2 fuite=10000000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=50 fuite=10000000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=50 fuite=10000000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=0.1 fuite=100000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=0.1 fuite=100000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=2 fuite=100000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=2 fuite=100000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=50 fuite=100000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=50 fuite=100000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=0.1 fuite=47000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=0.1 fuite=47000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=2 fuite=47000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=2 fuite=47000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=50 fuite=47000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=50 fuite=47000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=0.1 fuite=10000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=0.1 fuite=10000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=2 fuite=10000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=2 fuite=10000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=50 fuite=10000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=50 fuite=10000 longueur=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=0.1 fuite=10000000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=0.1 fuite=10000000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=2 fuite=10000000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=2 fuite=10000000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=50 fuite=10000000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=50 fuite=10000000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=0.1 fuite=100000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=0.1 fuite=100000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=2 fuite=100000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=2 fuite=100000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=50 fuite=100000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=50 fuite=100000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=0.1 fuite=47000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=0.1 fuite=47000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=2 fuite=47000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=2 fuite=47000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=50 fuite=47000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=50 fuite=47000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=0.1 fuite=10000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=0.1 fuite=10000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=2 fuite=10000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=2 fuite=10000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=0 fil=50 fuite=10000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=1 fil=50 fuite=10000 longueur=1
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+touches.cir
+
+
+Measurement: repos
+  step	MIN(V(mcu))	FROM	TO
+     1	2.78677248955	0	0.00099
+     2	3.29667067528	0	0.00099
+     3	2.78677248955	0	0.00099
+     4	3.29667067528	0	0.00099
+     5	2.78677248955	0	0.00099
+     6	3.29667067528	0	0.00099
+     7	1.91075122356	0	0.00099
+     8	3.00267624855	0	0.00099
+     9	1.91076266766	0	0.00099
+    10	3.00268125534	0	0.00099
+    11	1.91105103493	0	0.00099
+    12	3.00280976295	0	0.00099
+    13	1.41470611095	0	0.00099
+    14	2.73101377487	0	0.00099
+    15	1.41473376751	0	0.00099
+    16	2.73103237152	0	0.00099
+    17	1.41543340683	0	0.00099
+    18	2.7315030098	0	0.00099
+    19	0.531034529209	0	0.00099
+    20	1.72857153416	0	0.00099
+    21	0.531108856201	0	0.00099
+    22	1.72871363163	0	0.00099
+    23	0.532984912395	0	0.00099
+    24	1.73229670525	0	0.00099
+    25	2.78677248955	0	0.00099
+    26	3.29667067528	0	0.00099
+    27	2.78677248955	0	0.00099
+    28	3.29667067528	0	0.00099
+    29	2.78677248955	0	0.00099
+    30	3.29667067528	0	0.00099
+    31	1.91075122356	0	0.00099
+    32	3.00267624855	0	0.00099
+    33	1.91076266766	0	0.00099
+    34	3.00268125534	0	0.00099
+    35	1.91105103493	0	0.00099
+    36	3.00280976295	0	0.00099
+    37	1.41470611095	0	0.00099
+    38	2.73101377487	0	0.00099
+    39	1.41473376751	0	0.00099
+    40	2.73103237152	0	0.00099
+    41	1.41543340683	0	0.00099
+    42	2.7315030098	0	0.00099
+    43	0.531034529209	0	0.00099
+    44	1.72857153416	0	0.00099
+    45	0.531108856201	0	0.00099
+    46	1.72871363163	0	0.00099
+    47	0.532984912395	0	0.00099
+    48	1.73229670525	0	0.00099
+
+Measurement: appui
+  step	MAX(V(mcu))	FROM	TO
+     1	0.0583477579057	0.003	0.005
+     2	0.300159275532	0.003	0.005
+     3	0.0584562569857	0.003	0.005
+     4	0.300616055727	0.003	0.005
+     5	0.061194870621	0.003	0.005
+     6	0.313615649939	0.003	0.005
+     7	0.0583477579057	0.003	0.005
+     8	0.300188302994	0.003	0.005
+     9	0.0584562569857	0.003	0.005
+    10	0.300611555576	0.003	0.005
+    11	0.061194870621	0.003	0.005
+    12	0.313615709543	0.003	0.005
+    13	0.058347761631	0.003	0.005
+    14	0.300176143646	0.003	0.005
+    15	0.0584562383592	0.003	0.005
+    16	0.300609737635	0.003	0.005
+    17	0.061194870621	0.003	0.005
+    18	0.313615679741	0.003	0.005
+    19	0.0583477802575	0.003	0.005
+    20	0.300148248672	0.003	0.005
+    21	0.0584562905133	0.003	0.005
+    22	0.30060556531	0.003	0.005
+    23	0.061194870621	0.003	0.005
+    24	0.313615530729	0.003	0.005
+    25	0.058347992599	0.003	0.005
+    26	0.300491303205	0.003	0.005
+    27	0.0584563873708	0.003	0.005
+    28	0.300890028477	0.003	0.005
+    29	0.061194870621	0.003	0.005
+    30	0.313616573811	0.003	0.005
+    31	0.0583480484784	0.003	0.005
+    32	0.300489723682	0.003	0.005
+    33	0.0584563948214	0.003	0.005
+    34	0.3008723557	0.003	0.005
+    35	0.061194870621	0.003	0.005
+    36	0.31361579895	0.003	0.005
+    37	0.058347992599	0.003	0.005
+    38	0.300494432449	0.003	0.005
+    39	0.0584564134479	0.003	0.005
+    40	0.300879329443	0.003	0.005
+    41	0.061194870621	0.003	0.005
+    42	0.313615858555	0.003	0.005
+    43	0.0583480075002	0.003	0.005
+    44	0.300494104624	0.003	0.005
+    45	0.0584564954042	0.003	0.005
+    46	0.300827234983	0.003	0.005
+    47	0.061194870621	0.003	0.005
+    48	0.313615888357	0.003	0.005
+
+Measurement: retour
+  step	MIN(V(mcu))	FROM	TO
+     1	2.78220125758	0.009	0.01
+     2	3.29667043686	0.009	0.01
+     3	2.78220156793	0.009	0.01
+     4	3.29667043686	0.009	0.01
+     5	2.78220608049	0.009	0.01
+     6	3.29667067528	0.009	0.01
+     7	1.91058567115	0.009	0.01
+     8	3.00265836716	0.009	0.01
+     9	1.91059708199	0.009	0.01
+    10	3.00266647339	0.009	0.01
+    11	1.91088541982	0.009	0.01
+    12	3.00280952454	0.009	0.01
+    13	1.41470146179	0.009	0.01
+    14	2.73097920418	0.009	0.01
+    15	1.4147291328	0.009	0.01
+    16	2.73100447655	0.009	0.01
+    17	1.41542875767	0.009	0.01
+    18	2.73150253296	0.009	0.01
+    19	0.531034529209	0.009	0.01
+    20	1.72855567932	0.009	0.01
+    21	0.531108856201	0.009	0.01
+    22	1.72870993614	0.009	0.01
+    23	0.532984912395	0.009	0.01
+    24	1.73229598999	0.009	0.01
+    25	2.78199429742	0.009	0.01
+    26	3.29667019844	0.009	0.01
+    27	2.78199463051	0.009	0.01
+    28	3.29667019844	0.009	0.01
+    29	2.78199929857	0.009	0.01
+    30	3.29667067528	0.009	0.01
+    31	1.91057456747	0.009	0.01
+    32	3.00263023376	0.009	0.01
+    33	1.910585997	0.009	0.01
+    34	3.00264382362	0.009	0.01
+    35	1.9108743976	0.009	0.01
+    36	3.00280880928	0.009	0.01
+    37	1.41470108103	0.009	0.01
+    38	2.73092556	0.009	0.01
+    39	1.41472876072	0.009	0.01
+    40	2.73096632957	0.009	0.01
+    41	1.41542828083	0.009	0.01
+    42	2.73150229454	0.009	0.01
+    43	0.531034469604	0.009	0.01
+    44	1.72835493088	0.009	0.01
+    45	0.531108856201	0.009	0.01
+    46	1.72862267494	0.009	0.01
+    47	0.532984912395	0.009	0.01
+    48	1.73229598999	0.009	0.01
+
+Measurement: courant
+  step	MAX(-I(Vcc))	FROM	TO
+     1	5.83330365771e-05	0	0.01
+     2	0.000300008105114	0	0.01
+     3	5.83307228226e-05	0	0.01
+     4	0.000299947656458	0	0.01
+     5	5.8272449678e-05	0	0.01
+     6	0.000298641854897	0	0.01
+     7	5.83330329391e-05	0	0.01
+     8	0.00030000944389	0	0.01
+     9	5.83307228226e-05	0	0.01
+    10	0.000299953127978	0	0.01
+    11	5.8272449678e-05	0	0.01
+    12	0.000298639788525	0	0.01
+    13	5.83330293011e-05	0	0.01
+    14	0.000300008396152	0	0.01
+    15	5.83307300985e-05	0	0.01
+    16	0.000299954059301	0	0.01
+    17	5.8272449678e-05	0	0.01
+    18	0.000298638798995	0	0.01
+    19	5.83330293011e-05	0	0.01
+    20	0.000300009181956	0	0.01
+    21	5.83307228226e-05	0	0.01
+    22	0.000299947860185	0	0.01
+    23	5.8272449678e-05	0	0.01
+    24	0.000298640632536	0	0.01
+    25	5.83330365771e-05	0	0.01
+    26	0.000300186948152	0	0.01
+    27	5.83307264606e-05	0	0.01
+    28	0.00029997350066	0	0.01
+    29	5.8272449678e-05	0	0.01
+    30	0.000298647151794	0	0.01
+    31	5.83330365771e-05	0	0.01
+    32	0.000300165032968	0	0.01
+    33	5.83307701163e-05	0	0.01
+    34	0.000299971608911	0	0.01
+    35	5.8272449678e-05	0	0.01
+    36	0.000298650877085	0	0.01
+    37	5.83330438531e-05	0	0.01
+    38	0.000300157000311	0	0.01
+    39	5.83307664783e-05	0	0.01
+    40	0.000299972220091	0	0.01
+    41	5.8272449678e-05	0	0.01
+    42	0.000298648083117	0	0.01
+    43	5.83330438531e-05	0	0.01
+    44	0.000300108687952	0	0.01
+    45	5.83307300985e-05	0	0.01
+    46	0.000299965409795	0	0.01
+    47	5.8272449678e-05	0	0.01
+    48	0.000298644736176	0	0.01
+
+Total elapsed time: 4.433 seconds.

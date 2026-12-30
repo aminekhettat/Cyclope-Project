@@ -1,0 +1,447 @@
+LTspice 26.2.1 for Windows
+Circuit: humide.cir
+Start Time: Wed Dec 30 23:13:50 2026
+Options:method=gear
+
+.step rappel=4700 film=0.2 coin=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=0.2 coin=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=1000 coin=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=1000 coin=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=4700 coin=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=4700 coin=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=10000 coin=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=10000 coin=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=47000 coin=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=47000 coin=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=0.2 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=0.2 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=1000 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=1000 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=4700 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=4700 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=10000 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=10000 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=47000 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=47000 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=0.2 coin=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=0.2 coin=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=1000 coin=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=1000 coin=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=4700 coin=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=4700 coin=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=10000 coin=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=10000 coin=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=47000 coin=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=47000 coin=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=0.2 coin=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=0.2 coin=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=1000 coin=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=1000 coin=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=4700 coin=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=4700 coin=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=10000 coin=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=10000 coin=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=47000 coin=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=47000 coin=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=0.2 coin=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=0.2 coin=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=1000 coin=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=1000 coin=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=4700 coin=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=4700 coin=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=10000 coin=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=10000 coin=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=47000 coin=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=47000 coin=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=0.2 coin=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=0.2 coin=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=1000 coin=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=1000 coin=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=4700 coin=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=4700 coin=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=10000 coin=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=10000 coin=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=4700 film=47000 coin=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step rappel=47000 film=47000 coin=5
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+humide.cir
+
+
+Measurement: avant
+  step	MAX(V(en))	FROM	TO
+     1	0.0418273918331	0	2.8
+     2	0.0418273918331	0	2.8
+     3	0.0418273918331	0	2.8
+     4	0.0418273918331	0	2.8
+     5	0.0418273918331	0	2.8
+     6	0.0418273918331	0	2.8
+     7	0.0418273918331	0	2.8
+     8	0.0418273918331	0	2.8
+     9	0.0418273918331	0	2.8
+    10	0.0418273918331	0	2.8
+    11	0.0418273918331	0	2.8
+    12	0.0418273918331	0	2.8
+    13	0.0418273918331	0	2.8
+    14	0.0418273918331	0	2.8
+    15	0.0418273918331	0	2.8
+    16	0.0418273918331	0	2.8
+    17	0.0418273918331	0	2.8
+    18	0.0418273918331	0	2.8
+    19	0.0418273918331	0	2.8
+    20	0.0418273918331	0	2.8
+    21	0.0418273918331	0	2.8
+    22	0.0418273918331	0	2.8
+    23	0.0418273918331	0	2.8
+    24	0.0418273918331	0	2.8
+    25	0.0418273918331	0	2.8
+    26	0.0418273918331	0	2.8
+    27	0.0418273918331	0	2.8
+    28	0.0418273918331	0	2.8
+    29	0.0418273918331	0	2.8
+    30	0.0418273918331	0	2.8
+    31	0.0418273918331	0	2.8
+    32	0.0418273918331	0	2.8
+    33	0.0418273918331	0	2.8
+    34	0.0418273918331	0	2.8
+    35	0.0418273918331	0	2.8
+    36	0.0418273918331	0	2.8
+    37	0.0418273918331	0	2.8
+    38	0.0418273918331	0	2.8
+    39	0.0418273918331	0	2.8
+    40	0.0418273918331	0	2.8
+    41	0.0418273918331	0	2.8
+    42	0.0418273918331	0	2.8
+    43	0.0418273918331	0	2.8
+    44	0.0418273918331	0	2.8
+    45	0.0418273918331	0	2.8
+    46	0.0418273918331	0	2.8
+    47	0.0418273918331	0	2.8
+    48	0.0418273918331	0	2.8
+    49	0.0418273918331	0	2.8
+    50	0.0418273918331	0	2.8
+    51	0.0418273918331	0	2.8
+    52	0.0418273918331	0	2.8
+    53	0.0418273918331	0	2.8
+    54	0.0418273918331	0	2.8
+    55	0.0418273918331	0	2.8
+    56	0.0418273918331	0	2.8
+    57	0.0418273918331	0	2.8
+    58	0.0418273918331	0	2.8
+    59	0.0418273918331	0	2.8
+    60	0.0418273918331	0	2.8
+
+Measurement: marche
+  step	MIN(V(en))	FROM	TO
+     1	2.36319613457	3.1	3.4
+     2	2.36319613457	3.1	3.4
+     3	2.36319613457	3.1	3.4
+     4	2.36319613457	3.1	3.4
+     5	0.0416225008667	3.1	3.4
+     6	2.36319613457	3.1	3.4
+     7	0.0416225008667	3.1	3.4
+     8	2.36319613457	3.1	3.4
+     9	0.0416225008667	3.1	3.4
+    10	0.0416225008667	3.1	3.4
+    11	2.36319613457	3.1	3.4
+    12	2.36319613457	3.1	3.4
+    13	2.36319613457	3.1	3.4
+    14	2.36319613457	3.1	3.4
+    15	0.0416225008667	3.1	3.4
+    16	2.36319613457	3.1	3.4
+    17	0.0416225008667	3.1	3.4
+    18	2.36319613457	3.1	3.4
+    19	0.0416225008667	3.1	3.4
+    20	0.0416225008667	3.1	3.4
+    21	2.36319613457	3.1	3.4
+    22	2.36319613457	3.1	3.4
+    23	2.36319613457	3.1	3.4
+    24	2.36319613457	3.1	3.4
+    25	0.0416225008667	3.1	3.4
+    26	2.36319613457	3.1	3.4
+    27	0.0416225008667	3.1	3.4
+    28	2.36319613457	3.1	3.4
+    29	0.0416225008667	3.1	3.4
+    30	0.0416225008667	3.1	3.4
+    31	2.36319613457	3.1	3.4
+    32	2.36319613457	3.1	3.4
+    33	2.36319613457	3.1	3.4
+    34	2.36319613457	3.1	3.4
+    35	0.0416225008667	3.1	3.4
+    36	2.36319613457	3.1	3.4
+    37	0.0416225008667	3.1	3.4
+    38	2.36319613457	3.1	3.4
+    39	0.0416225008667	3.1	3.4
+    40	0.0416225008667	3.1	3.4
+    41	2.36319613457	3.1	3.4
+    42	2.36319613457	3.1	3.4
+    43	2.36319613457	3.1	3.4
+    44	2.36319613457	3.1	3.4
+    45	0.0416225008667	3.1	3.4
+    46	2.36319613457	3.1	3.4
+    47	0.0416225008667	3.1	3.4
+    48	2.36319613457	3.1	3.4
+    49	0.0416225008667	3.1	3.4
+    50	0.0416225008667	3.1	3.4
+    51	2.36319613457	3.1	3.4
+    52	2.36319613457	3.1	3.4
+    53	2.36319613457	3.1	3.4
+    54	2.36319613457	3.1	3.4
+    55	0.0416225008667	3.1	3.4
+    56	2.36319613457	3.1	3.4
+    57	0.0416225008667	3.1	3.4
+    58	2.36319613457	3.1	3.4
+    59	0.0416225008667	3.1	3.4
+    60	0.0416225008667	3.1	3.4
+
+Measurement: apres
+  step	MAX(V(en))	FROM	TO
+     1	2.36340117455	3.48	5.5
+     2	2.36340117455	3.48	5.5
+     3	2.36340117455	3.48	5.5
+     4	2.36340117455	3.48	5.5
+     5	0.0418273918331	3.48	5.5
+     6	2.36340117455	3.48	5.5
+     7	0.0418273918331	3.48	5.5
+     8	2.36340117455	3.48	5.5
+     9	0.0418273918331	3.48	5.5
+    10	0.0418273918331	3.48	5.5
+    11	2.36340117455	3.48	5.5
+    12	2.36340117455	3.48	5.5
+    13	2.36340117455	3.48	5.5
+    14	2.36340117455	3.48	5.5
+    15	0.0418273918331	3.48	5.5
+    16	2.36340117455	3.48	5.5
+    17	0.0418273918331	3.48	5.5
+    18	2.36340117455	3.48	5.5
+    19	0.0418273918331	3.48	5.5
+    20	0.0418273918331	3.48	5.5
+    21	2.36340117455	3.48	5.5
+    22	2.36340117455	3.48	5.5
+    23	2.36340117455	3.48	5.5
+    24	2.36340117455	3.48	5.5
+    25	0.0418273918331	3.48	5.5
+    26	2.36340117455	3.48	5.5
+    27	0.0418273918331	3.48	5.5
+    28	2.36340117455	3.48	5.5
+    29	0.0418273918331	3.48	5.5
+    30	0.0418273918331	3.48	5.5
+    31	2.36340117455	3.48	5.5
+    32	2.36340117455	3.48	5.5
+    33	2.36340117455	3.48	5.5
+    34	2.36340117455	3.48	5.5
+    35	0.0418273918331	3.48	5.5
+    36	2.36340117455	3.48	5.5
+    37	0.0418273918331	3.48	5.5
+    38	2.36340117455	3.48	5.5
+    39	0.0418273918331	3.48	5.5
+    40	0.0418273918331	3.48	5.5
+    41	2.36340117455	3.48	5.5
+    42	2.36340117455	3.48	5.5
+    43	2.36340117455	3.48	5.5
+    44	2.36340117455	3.48	5.5
+    45	0.0418273918331	3.48	5.5
+    46	2.36340117455	3.48	5.5
+    47	0.0418273918331	3.48	5.5
+    48	2.36340117455	3.48	5.5
+    49	0.0418273918331	3.48	5.5
+    50	0.0418273918331	3.48	5.5
+    51	2.36340117455	3.48	5.5
+    52	2.36340117455	3.48	5.5
+    53	2.36340117455	3.48	5.5
+    54	2.36340117455	3.48	5.5
+    55	0.0418273918331	3.48	5.5
+    56	2.36340117455	3.48	5.5
+    57	0.0418273918331	3.48	5.5
+    58	2.36340117455	3.48	5.5
+    59	0.0418273918331	3.48	5.5
+    60	0.0418273918331	3.48	5.5
+
+Measurement: maxi
+  step	MAX(V(en))	FROM	TO
+     1	2.36966490746	0	5.5
+     2	2.36889219284	0	5.5
+     3	2.36958575249	0	5.5
+     4	2.36966490746	0	5.5
+     5	0.0418273918331	0	5.5
+     6	2.36941957474	0	5.5
+     7	0.0418273918331	0	5.5
+     8	2.36968684196	0	5.5
+     9	0.0418273918331	0	5.5
+    10	0.0418273918331	0	5.5
+    11	2.36926245689	0	5.5
+    12	2.36927628517	0	5.5
+    13	2.3692779541	0	5.5
+    14	2.36961364746	0	5.5
+    15	0.0418273918331	0	5.5
+    16	2.36954450607	0	5.5
+    17	0.0418273918331	0	5.5
+    18	2.36886644363	0	5.5
+    19	0.0418273918331	0	5.5
+    20	0.0418273918331	0	5.5
+    21	2.36910462379	0	5.5
+    22	2.3694486618	0	5.5
+    23	2.3697013855	0	5.5
+    24	2.36956763268	0	5.5
+    25	0.0418273918331	0	5.5
+    26	2.36969685555	0	5.5
+    27	0.0418273918331	0	5.5
+    28	2.36928033829	0	5.5
+    29	0.0418273918331	0	5.5
+    30	0.0418273918331	0	5.5
+    31	2.36953425407	0	5.5
+    32	2.36905860901	0	5.5
+    33	2.36966490746	0	5.5
+    34	2.36942243576	0	5.5
+    35	0.0418273918331	0	5.5
+    36	2.36929583549	0	5.5
+    37	0.0418273918331	0	5.5
+    38	2.36889767647	0	5.5
+    39	0.0418273918331	0	5.5
+    40	0.0418273918331	0	5.5
+    41	2.36929583549	0	5.5
+    42	2.36961364746	0	5.5
+    43	2.36954379082	0	5.5
+    44	2.36961364746	0	5.5
+    45	0.0418273918331	0	5.5
+    46	2.36892008781	0	5.5
+    47	0.0418273918331	0	5.5
+    48	2.36963796616	0	5.5
+    49	0.0418273918331	0	5.5
+    50	0.0418273918331	0	5.5
+    51	2.3697013855	0	5.5
+    52	2.3697013855	0	5.5
+    53	2.36939477921	0	5.5
+    54	2.36966490746	0	5.5
+    55	0.0418273918331	0	5.5
+    56	2.36956167221	0	5.5
+    57	0.0418273918331	0	5.5
+    58	2.3695731163	0	5.5
+    59	0.0418273918331	0	5.5
+    60	0.0418273918331	0	5.5
+
+Total elapsed time: 9.161 seconds.

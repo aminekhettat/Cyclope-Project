@@ -1,0 +1,10 @@
+F8 inter-board GND return sensitivity; not an IEC discharge model
+.step param boucle list 5n 15n 50n
+.step param courant list .1 .5 1
+.step param pol list -1 1
+Ig 0 local PWL(0 0 1n 0 2n {pol*courant} 30n {pol*courant*.5} 100n 0)
+Lg local loin {boucle}
+Rg loin 0 .1
+.tran 0 110n 0 20p
+.meas tran rebond MAX abs(V(local))
+.end
