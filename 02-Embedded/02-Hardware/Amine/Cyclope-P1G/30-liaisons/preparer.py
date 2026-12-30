@@ -1,0 +1,46 @@
+"""Conserver le convertisseur et libérer les sorties de la nappe et des traducteurs."""
+import pcbnew as k,shutil,json,sys
+from pathlib import Path
+src=Path('../29-conversion/KiCad')
+d=Path(sys.argv[1]);shutil.copytree(src,d,dirs_exist_ok=True,ignore=shutil.ignore_patterns('*.kicad_prl'))
+path=d/'Principal.kicad_pcb'
+b=k.LoadBoard(str(path))
+def move(r,x,y,a,side=1):
+ f=b.FindFootprintByReference(r)
+ if f.IsFlipped()!=side:f.Flip(f.GetPosition(),k.FLIP_DIRECTION_TOP_BOTTOM)
+ f.SetPosition(k.VECTOR2I_MM(x,y));f.SetOrientationDegrees(a)
+move('C12',86.48,65.94,90)
+move('C302',87.85,66.94,180)
+move('C304',87.60,73.28,180)
+move('C211',98.22,74.59,90)
+move('R205',98.22,68.37,-90)
+move('R209',98.22,66.50,90)
+move('R203',97.27,67.48,90)
+move('C210',97.27,69.34,90)
+move('R17',112.7,68.64,180)
+move('R3',107.26,66.55,90)
+move('C37',107.32,68.42,90)
+move('R117',117.80,66.92,90)
+move('R306',86.88,79.52,-90)
+move('R313',87.64,81.12,180)
+move('R26',108.28,75.74,90,0)
+move('R301',109.28,64.34,-90,0)
+move('R303',108.28,66.24,90,0)
+move('R312',79.88,77.84,90,0)
+move('TP17',79.8,76,0,0)
+move('TP14',87.55,80.99,0,0)
+move('TP43',119.92,64.5,0,0)
+move('TP2',118.67,64.6,0,0)
+move('TP1',119.56,66.0,0,0)
+move('TP4',119.56,67.25,0,0)
+move('TP19',108.02,80.54,0)
+move('TP45',120.06,66.73,0)
+move('TP6',119.86,68.98,0)
+move('TP41',118.90,67.6,0)
+move('C204',95.86,69.93,0)
+k.SaveBoard(str(path),b)
+p=json.loads((src/'Principal.kicad_pro').read_text())
+if sys.argv[2]=='fin':
+ p['board']['design_settings']['rules']['min_track_width']=.11
+ p['net_settings']['classes'][0]['clearance']=.11
+(d/'Principal.kicad_pro').write_text(json.dumps(p,indent=2)+'\n')
