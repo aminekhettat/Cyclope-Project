@@ -1,0 +1,28 @@
+P1G - sealed enclosure, estimated lumped thermal network (1V=1degC 1A=1W)
+.step param larg list 17 18 19
+.step param Ibat list .20 .25 .32 .511
+.step param h list 8 13
+.step param face list 0 1
+.param area={2*(102*larg+102*31.4+31.4*larg)*1u}
+Vair air 0 35
+* fractions assume 25% of rear surface obstructed at clip
+* test 20% or 45% of front half shielded with clip/head
+Bbat 0 bat I={.22*Ibat**2}
+Bpcb 0 pcb I={3.7*Ibat-.22*Ibat**2}
+Rpad pcb avant 4
+Rint pcb bat 55
+Rbat bat arriere 9
+Rlong avant arriere 55
+Ra avant air {2/(area*h*if(face==0,.8,.55))}
+Rb arriere air {2/(area*h*.75)}
+Cp pcb 0 7
+Cf avant 0 7
+Cr arriere 0 7
+Cb bat 0 22
+.tran 0 7200 0 2
+.save V(avant) V(arriere) V(bat) V(pcb)
+.meas tran faceavant FIND V(avant) AT 7200
+.meas tran facearriere FIND V(arriere) AT 7200
+.meas tran cellule FIND V(bat) AT 7200
+.meas tran carte FIND V(pcb) AT 7200
+.end

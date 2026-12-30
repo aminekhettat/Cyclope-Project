@@ -1,0 +1,362 @@
+LTspice 26.2.1 for Windows
+Circuit: coque.cir
+Start Time: Wed Dec 30 22:21:56 2026
+
+.step larg=17 ibat=0.2 h=8 face=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.2 h=8 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.2 h=8 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.25 h=8 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.25 h=8 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.25 h=8 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.32 h=8 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.32 h=8 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.32 h=8 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.511 h=8 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.511 h=8 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.511 h=8 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.2 h=13 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.2 h=13 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.2 h=13 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.25 h=13 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.25 h=13 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.25 h=13 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.32 h=13 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.32 h=13 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.32 h=13 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.511 h=13 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.511 h=13 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.511 h=13 face=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.2 h=8 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.2 h=8 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.2 h=8 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.25 h=8 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.25 h=8 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.25 h=8 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.32 h=8 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.32 h=8 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.32 h=8 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.511 h=8 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.511 h=8 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.511 h=8 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.2 h=13 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.2 h=13 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.2 h=13 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.25 h=13 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.25 h=13 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.25 h=13 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.32 h=13 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.32 h=13 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.32 h=13 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=17 ibat=0.511 h=13 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=18 ibat=0.511 h=13 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step larg=19 ibat=0.511 h=13 face=1
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+coque.cir
+
+
+Measurement: faceavant
+  step	V(avant)	at
+     1	48.8939743042	7200
+     2	48.609752655	7200
+     3	48.3380050659	7200
+     4	52.345867157	7200
+     5	51.9907684326	7200
+     6	51.651260376	7200
+     7	57.1640052795	7200
+     8	56.7097969055	7200
+     9	56.2755393982	7200
+    10	70.2245025635	7200
+    11	69.5005722046	7200
+    12	68.8084793091	7200
+    13	44.1751327515	7200
+    14	43.9882774353	7200
+    15	43.8094406128	7200
+    16	46.4511032104	7200
+    17	46.2177276611	7200
+    18	45.9943733215	7200
+    19	49.6254882812	7200
+    20	49.3271179199	7200
+    21	49.0415687561	7200
+    22	58.2159843445	7200
+    23	57.7410583496	7200
+    24	57.2865600586	7200
+    25	52.6476173401	7200
+    26	52.3046455383	7200
+    27	51.9765472412	7200
+    28	57.0320892334	7200
+    29	56.6035690308	7200
+    30	56.1936416626	7200
+    31	63.1519126892	7200
+    32	62.6037597656	7200
+    33	62.0793991089	7200
+    34	79.7408752441	7200
+    35	78.8670883179	7200
+    36	78.0312652588	7200
+    37	46.9186973572	7200
+    38	46.6897010803	7200
+    39	46.4703140259	7200
+    40	49.8752326965	7200
+    41	49.589214325	7200
+    42	49.3152046204	7200
+    43	53.9988288879	7200
+    44	53.6331329346	7200
+    45	53.2827987671	7200
+    46	65.1580734253	7200
+    47	64.575881958	7200
+    48	64.0181808472	7200
+
+Measurement: facearriere
+  step	V(arriere)	at
+     1	42.7245140076	7200
+     2	42.4910202026	7200
+     3	42.2691726685	7200
+     4	44.6786842346	7200
+     5	44.3866233826	7200
+     6	44.1091308594	7200
+     7	47.4300003052	7200
+     8	47.0558280945	7200
+     9	46.700302124	7200
+    10	55.029045105	7200
+    11	54.4300575256	7200
+    12	53.860874176	7200
+    13	39.0868873596	7200
+    14	38.9559440613	7200
+    15	38.8318061829	7200
+    16	40.1276092529	7200
+    17	39.963722229	7200
+    18	39.8083457947	7200
+    19	41.5973892212	7200
+    20	41.3872413635	7200
+    21	41.1879959106	7200
+    22	45.6835708618	7200
+    23	45.3463630676	7200
+    24	45.0265922546	7200
+    25	44.6031684875	7200
+    26	44.3180160522	7200
+    27	44.046913147	7200
+    28	47.0240783691	7200
+    29	46.6674919128	7200
+    30	46.3284721375	7200
+    31	50.4268722534	7200
+    32	49.9701843262	7200
+    33	49.5359802246	7200
+    34	59.7918739319	7200
+    35	59.0614738464	7200
+    36	58.3669891357	7200
+    37	40.13331604	7200
+    38	39.970993042	7200
+    39	39.8169784546	7200
+    40	41.4336166382	7200
+    41	41.2305412292	7200
+    42	41.0378608704	7200
+    43	43.2654380798	7200
+    44	43.0052032471	7200
+    45	42.7582817078	7200
+    46	48.3313713074	7200
+    47	47.9145088196	7200
+    48	47.5189247131	7200
+
+Measurement: cellule
+  step	V(bat)	at
+     1	43.9968833923	7200
+     2	43.7566757202	7200
+     3	43.5282249451	7200
+     4	46.2832565308	7200
+     5	45.9828529358	7200
+     6	45.6971511841	7200
+     7	49.5091400146	7200
+     8	49.124370575	7200
+     9	48.7584266663	7200
+    10	58.4593467712	7200
+    11	57.8438224792	7200
+    12	57.2583694458	7200
+    13	40.2161560059	7200
+    14	40.0778121948	7200
+    15	39.946434021	7200
+    16	41.5543403625	7200
+    17	41.3812561035	7200
+    18	41.216884613	7200
+    19	43.4507484436	7200
+    20	43.2289237976	7200
+    21	43.0182533264	7200
+    22	48.7614097595	7200
+    23	48.4059715271	7200
+    24	48.0683708191	7200
+    25	46.1236991882	7200
+    26	45.8308944702	7200
+    27	45.5522460938	7200
+    28	48.9384651184	7200
+    29	48.5723609924	7200
+    30	48.2239532471	7200
+    31	52.9018821716	7200
+    32	52.43309021	7200
+    33	51.9869537354	7200
+    34	63.8513183594	7200
+    35	63.101940155	7200
+    36	62.3887519836	7200
+    37	41.4872055054	7200
+    38	41.3160552979	7200
+    39	41.1533889771	7200
+    40	43.1406860352	7200
+    41	42.9266357422	7200
+    42	42.7231903076	7200
+    43	45.4768486023	7200
+    44	45.2026557922	7200
+    45	44.9420471191	7200
+    46	51.9775695801	7200
+    47	51.5388259888	7200
+    48	51.1217880249	7200
+
+Measurement: carte
+  step	V(pcb)	at
+     1	51.2884750366	7200
+     2	51.0072402954	7200
+     3	50.7384262085	7200
+     4	55.3327255249	7200
+     5	54.9813346863	7200
+     6	54.6454734802	7200
+     7	60.975944519	7200
+     8	60.5264434814	7200
+     9	60.0968170166	7200
+    10	76.2627258301	7200
+    11	75.5461425781	7200
+    12	74.8612823486	7200
+    13	46.6332359314	7200
+    14	46.4496688843	7200
+    15	46.2740478516	7200
+    16	49.516998291	7200
+    17	49.2877120972	7200
+    18	49.0683555603	7200
+    19	53.5377731323	7200
+    20	53.244594574	7200
+    21	52.9641189575	7200
+    22	64.4108581543	7200
+    23	63.9440307617	7200
+    24	63.4974594116	7200
+    25	54.9318275452	7200
+    26	54.5922546387	7200
+    27	54.2675094604	7200
+    28	59.8812484741	7200
+    29	59.4569625854	7200
+    30	59.0512046814	7200
+    31	66.787902832	7200
+    32	66.2451400757	7200
+    33	65.7260818481	7200
+    34	85.4994735718	7200
+    35	84.6341247559	7200
+    36	83.8066177368	7200
+    37	49.2769699097	7200
+    38	49.0518951416	7200
+    39	48.836353302	7200
+    40	52.816532135	7200
+    41	52.5353965759	7200
+    42	52.2661705017	7200
+    43	57.7519798279	7200
+    44	57.392490387	7200
+    45	57.0482368469	7200
+    46	71.1003417969	7200
+    47	70.5278701782	7200
+    48	69.9797058105	7200
+
+Total elapsed time: 1.633 seconds.
