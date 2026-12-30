@@ -29,5 +29,6 @@
 |12 · [Interface ESP32 et caméra](12-interface/README.md)|136 broches vérifiées, 51 cas LTspice et compilation passive|16 GPIO différents. Profil généré pour diagnostic uniquement. Adaptation de niveaux sur banc distinct.|
 |13 · [Verrou supervisé](13-superviseur/README.md)|Quatre ERC, un banc routé et 307 cas LTspice|Départs prématurés reproduits sous variation de SYS. Régulation et nouvelle commande EN retenues pour banc.|
 |14 · [Commandes supérieures](14-commandes/README.md)|Carte 34 × 8 mm, maquette Blender, 126 essais LTspice|Accès des deux côtés. Un film conducteur de 1 kΩ peut toujours simuler un appui.|
+|15 · [Budget thermique et radio](15-budget/README.md)|576 simulations et contrôles KiCad du lot 07|La diffusion longitudinale réchauffe la cellule. Mesurer les temps actifs.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
