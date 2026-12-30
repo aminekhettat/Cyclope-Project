@@ -1,0 +1,22 @@
+P1G F8 telemetry open drain test pad and high impedance probes
+.step param bus list 80p 150p 250p 400p
+.step param cp list .05p .2p .6p
+.step param sonde list 0 1 2
+.step param k list .99 1.01
+.step param piste list .15 1
+Vdd v 0 3.3
+Rhaut v s {2200*k}
+Cbus s 0 {bus}
+Vctrl gate 0 PWL(0 1 1u 1 1.001u 0 4u 0 4.001u 1)
+Sio s 0 gate 0 od
+.model od SW(Ron=100 Roff=100G Vt=.5)
+Rstub s test {piste}
+Cpad test 0 {cp}
+Cs test 0 {table(sonde,0,1f,1,12p,2,100p)}
+Rs test 0 {table(sonde,0,1G,1,10Meg,2,1Meg)}
+.meas tran tr TRIG V(s) VAL=.99 RISE=1 TARG V(s) VAL=2.31 RISE=1
+.meas tran tf TRIG V(s) VAL=2.31 FALL=1 TARG V(s) VAL=.99 FALL=1
+.meas tran haut FIND V(s) AT=3.9u
+.meas tran bas FIND V(s) AT=4.9u
+.tran 0 5u 0 2n
+.end

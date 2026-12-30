@@ -4,7 +4,7 @@
 
 ## Parcours de lecture
 
-**Point d’entrée pour les élèves** · [Maquette actuelle](24-detrompage/Cyclope-Verrou.blend) · [Schéma intégré](26-commande/Principal.pdf) · [Inventaire actuel](26-commande/achats.csv) · [Décisions et limites](20-reception/README.md) · [Registre interactif hors ligne](10-suivi/index.html) · [Guide de vérification](10-suivi/README.md) · [AMDEC consolidée](10-suivi/AMDEC.csv)
+**Point d’entrée pour les élèves** · [Maquette actuelle](24-detrompage/Cyclope-Verrou.blend) · [Schéma intégré](28-placement/Principal.pdf) · [Inventaire actuel](28-placement/achats.csv) · [Décisions et limites](20-reception/README.md) · [Registre interactif hors ligne](10-suivi/index.html) · [Guide de vérification](10-suivi/README.md) · [AMDEC consolidée](10-suivi/AMDEC.csv)
 
 1. Lire les [besoins système](../Cyclope-P1F/Documents-R3/01-Systeme.md) puis le [rapport initial](01-validation/Cyclope-P1G.pdf). Il explique les arbitrages et les blocages.
 2. Choisir une fonction dans la [matrice du cycle en V](01-validation/Mesures/CycleV.csv). Identifier le critère associé et les [modes de défaillance](01-validation/AMDEC.pdf).
@@ -42,5 +42,6 @@
 |25 · [Contrats électriques](25-interfaces/README.md)|10 contrôles de netlist et 324 cas LTspice|J3 harmonisé, rappel EANA rétabli, activation caméra filtrée.|
 |26 · [Carte principale](26-commande/README.md)|8 feuilles, 140 broches contrôlées indépendamment, 144 cas LTspice|Vérifier la perte de commande I²C. Schéma de banc sans routage intégré.|
 |27 · [Boîtiers des traducteurs](27-format/README.md)|KiCad et 144 cas LTspice|Conserver PW en première intention. Alternative RJW plus compacte et plus chère.|
+|28 · [Placement intégré](28-placement/README.md)|157 empreintes, 144 cas LTspice|Variante RJW sur le contour du lot 16. 376 liaisons à router.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
