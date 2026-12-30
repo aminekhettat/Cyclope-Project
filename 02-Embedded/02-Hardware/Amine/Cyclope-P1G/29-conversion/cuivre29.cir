@@ -1,0 +1,18 @@
+P1G F2 copper loss both switching traces, imposed triangular current
+.step param hum list 25 35
+.step param tempcu list 20 70
+.step param iavg list .5 1 1.5 2
+.step param di list .15 .4 .8
+.step param etch list 0 .025
+.param rho={17.24m*(1+.00393*(tempcu-20))/hum}
+.param ra={rho*(.82/(.26-etch)+1.1549/(.32-etch))}
+.param rb={rho*(.82/(.26-etch)+1.1715/(.32-etch))}
+Iload 0 a PULSE({iavg-di/2} {iavg+di/2} 0 249n 249n 1n 500n)
+Ra a b {ra}
+Lcoil b c 470n
+Rb c 0 {rb}
+.meas tran perte AVG ((V(a,b)+V(c))*I(Ra)) FROM 1u TO 6u
+.meas tran crete MAX (V(a,b)+V(c)) FROM 1u TO 6u
+.meas tran eff RMS I(Ra) FROM 1u TO 6u
+.tran 0 6u 0 1n
+.end

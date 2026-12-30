@@ -43,5 +43,6 @@
 |26 · [Carte principale](26-commande/README.md)|8 feuilles, 140 broches contrôlées indépendamment, 144 cas LTspice|Vérifier la perte de commande I²C. Schéma de banc sans routage intégré.|
 |27 · [Boîtiers des traducteurs](27-format/README.md)|KiCad et 144 cas LTspice|Conserver PW en première intention. Alternative RJW plus compacte et plus chère.|
 |28 · [Placement intégré](28-placement/README.md)|157 empreintes, 144 cas LTspice|Variante RJW sur le contour du lot 16. 376 liaisons à router.|
+|29 · [Convertisseur](29-conversion/README.md)|KiCad et 96 cas LTspice|LX1 et LX2 sous 2 mm. Carte partiellement routée, 349 liaisons manquantes.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

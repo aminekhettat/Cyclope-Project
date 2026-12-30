@@ -1,0 +1,599 @@
+LTspice 26.2.1 for Windows
+Circuit: cuivre29.cir
+Start Time: Thu Dec 31 00:20:40 2026
+
+.step hum=25 tempcu=20 iavg=0.5 di=0.15 etch=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=0.5 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=0.5 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=0.5 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=1 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=1 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=1 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=1 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=1.5 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=1.5 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=1.5 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=1.5 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=2 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=2 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=2 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=2 di=0.15 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=0.5 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=0.5 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=0.5 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=0.5 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=1 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=1 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=1 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=1 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=1.5 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=1.5 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=1.5 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=1.5 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=2 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=2 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=2 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=2 di=0.4 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=0.5 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=0.5 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=0.5 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=0.5 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=1 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=1 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=1 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=1 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=1.5 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=1.5 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=1.5 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=1.5 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=2 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=2 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=2 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=2 di=0.8 etch=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=0.5 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=0.5 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=0.5 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=0.5 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=1 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=1 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=1 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=1 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=1.5 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=1.5 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=1.5 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=1.5 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=2 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=2 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=2 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=2 di=0.15 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=0.5 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=0.5 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=0.5 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=0.5 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=1 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=1 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=1 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=1 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=1.5 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=1.5 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=1.5 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=1.5 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=2 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=2 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=2 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=2 di=0.4 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=0.5 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=0.5 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=0.5 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=0.5 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=1 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=1 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=1 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=1 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=1.5 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=1.5 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=1.5 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=1.5 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=20 iavg=2 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=20 iavg=2 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=25 tempcu=70 iavg=2 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step hum=35 tempcu=70 iavg=2 di=0.8 etch=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+cuivre29.cir
+
+
+Measurement: perte
+  step	AVG((V(a,b)+V(c))*I(Ra))	FROM	TO
+     1	0.0023584905042	1e-06	6e-06
+     2	0.0016846362039	1e-06	6e-06
+     3	0.00282193398387	1e-06	6e-06
+     4	0.00201566728115	1e-06	6e-06
+     5	0.00938087312907	1e-06	6e-06
+     6	0.00670062339551	1e-06	6e-06
+     7	0.0112242152039	1e-06	6e-06
+     8	0.0080172963601	1e-06	6e-06
+     9	0.0210848446118	1e-06	6e-06
+    10	0.0150606029158	1e-06	6e-06
+    11	0.0252280158093	1e-06	6e-06
+    12	0.0180200106234	1e-06	6e-06
+    13	0.037470402326	1e-06	6e-06
+    14	0.0267645731605	1e-06	6e-06
+    15	0.0448333366715	1e-06	6e-06
+    16	0.032023811509	1e-06	6e-06
+    17	0.00246663540678	1e-06	6e-06
+    18	0.00176188210326	1e-06	6e-06
+    19	0.00295132918085	1e-06	6e-06
+    20	0.00210809281968	1e-06	6e-06
+    21	0.00948901824788	1e-06	6e-06
+    22	0.00677787093793	1e-06	6e-06
+    23	0.0113536106831	1e-06	6e-06
+    24	0.00810972072806	1e-06	6e-06
+    25	0.0211929883512	1e-06	6e-06
+    26	0.0151378480676	1e-06	6e-06
+    27	0.0253574096425	1e-06	6e-06
+    28	0.0181124351871	1e-06	6e-06
+    29	0.0375785472524	1e-06	6e-06
+    30	0.0268418202507	1e-06	6e-06
+    31	0.0449627334792	1e-06	6e-06
+    32	0.0321162377132	1e-06	6e-06
+    33	0.00284415922313	1e-06	6e-06
+    34	0.00203154126189	1e-06	6e-06
+    35	0.00340303668042	1e-06	6e-06
+    36	0.00243074067903	1e-06	6e-06
+    37	0.00986654162714	1e-06	6e-06
+    38	0.00704752841305	1e-06	6e-06
+    39	0.0118053167234	1e-06	6e-06
+    40	0.00843237127872	1e-06	6e-06
+    41	0.0215705113822	1e-06	6e-06
+    42	0.015407506464	1e-06	6e-06
+    43	0.0258091164263	1e-06	6e-06
+    44	0.0184350835493	1e-06	6e-06
+    45	0.0379560729915	1e-06	6e-06
+    46	0.0271114837517	1e-06	6e-06
+    47	0.0454144427325	1e-06	6e-06
+    48	0.0324388829122	1e-06	6e-06
+    49	0.00258206990622	1e-06	6e-06
+    50	0.00184433551658	1e-06	6e-06
+    51	0.00308944678125	1e-06	6e-06
+    52	0.0022067476636	1e-06	6e-06
+    53	0.0102701572692	1e-06	6e-06
+    54	0.00733582659807	1e-06	6e-06
+    55	0.0122882435388	1e-06	6e-06
+    56	0.00877731673534	1e-06	6e-06
+    57	0.0230836359006	1e-06	6e-06
+    58	0.0164883110372	1e-06	6e-06
+    59	0.0276195713293	1e-06	6e-06
+    60	0.0197282649016	1e-06	6e-06
+    61	0.0410225067313	1e-06	6e-06
+    62	0.0293017905451	1e-06	6e-06
+    63	0.0490834298942	1e-06	6e-06
+    64	0.0350595936216	1e-06	6e-06
+    65	0.00270046669195	1e-06	6e-06
+    66	0.00192890461091	1e-06	6e-06
+    67	0.0032311084557	1e-06	6e-06
+    68	0.00230793441967	1e-06	6e-06
+    69	0.0103885536526	1e-06	6e-06
+    70	0.00742039570929	1e-06	6e-06
+    71	0.0124299042442	1e-06	6e-06
+    72	0.00887850391519	1e-06	6e-06
+    73	0.023202033	1e-06	6e-06
+    74	0.0165728799246	1e-06	6e-06
+    75	0.0277612317556	1e-06	6e-06
+    76	0.0198294509628	1e-06	6e-06
+    77	0.0411409016933	1e-06	6e-06
+    78	0.0293863599852	1e-06	6e-06
+    79	0.0492250915516	1e-06	6e-06
+    80	0.0351607770767	1e-06	6e-06
+    81	0.00311377835797	1e-06	6e-06
+    82	0.00222412704752	1e-06	6e-06
+    83	0.00372563530896	1e-06	6e-06
+    84	0.00266116748951	1e-06	6e-06
+    85	0.0108018667678	1e-06	6e-06
+    86	0.00771561844365	1e-06	6e-06
+    87	0.0129244338228	1e-06	6e-06
+    88	0.0092317376787	1e-06	6e-06
+    89	0.0236153418905	1e-06	6e-06
+    90	0.0168681030712	1e-06	6e-06
+    91	0.0282557578964	1e-06	6e-06
+    92	0.0201826841957	1e-06	6e-06
+    93	0.0415542146104	1e-06	6e-06
+    94	0.0296815828372	1e-06	6e-06
+    95	0.0497196169769	1e-06	6e-06
+    96	0.0355140156608	1e-06	6e-06
+
+Measurement: crete
+  step	MAX(V(a,b)+V(c))	FROM	TO
+     1	0.00538384076208	1e-06	6e-06
+     2	0.00384559633676	1e-06	6e-06
+     3	0.0064417575486	1e-06	6e-06
+     4	0.00460127252154	1e-06	6e-06
+     5	0.0100654312409	1e-06	6e-06
+     6	0.00718960212544	1e-06	6e-06
+     7	0.012043281924	1e-06	6e-06
+     8	0.00860234024003	1e-06	6e-06
+     9	0.0147470212542	1e-06	6e-06
+    10	0.0105335782282	1e-06	6e-06
+    11	0.017644806765	1e-06	6e-06
+    12	0.012603437528	1e-06	6e-06
+    13	0.019428611733	1e-06	6e-06
+    14	0.0138775841333	1e-06	6e-06
+    15	0.0232463311404	1e-06	6e-06
+    16	0.016604504548	1e-06	6e-06
+    17	0.00655423826538	1e-06	6e-06
+    18	0.00468159024604	1e-06	6e-06
+    19	0.00784211652353	1e-06	6e-06
+    20	0.0056015541777	1e-06	6e-06
+    21	0.0112358285114	1e-06	6e-06
+    22	0.00802562618628	1e-06	6e-06
+    23	0.0134436707012	1e-06	6e-06
+    24	0.00960262166336	1e-06	6e-06
+    25	0.0159174194559	1e-06	6e-06
+    26	0.0113696018234	1e-06	6e-06
+    27	0.0190451648086	1e-06	6e-06
+    28	0.0136036896147	1e-06	6e-06
+    29	0.0205990094692	1e-06	6e-06
+    30	0.0147135779262	1e-06	6e-06
+    31	0.0246467189863	1e-06	6e-06
+    32	0.017604816705	1e-06	6e-06
+    33	0.00842688651755	1e-06	6e-06
+    34	0.00601920462213	1e-06	6e-06
+    35	0.010082797613	1e-06	6e-06
+    36	0.0072019812651	1e-06	6e-06
+    37	0.0131084765308	1e-06	6e-06
+    38	0.00936318049207	1e-06	6e-06
+    39	0.0156842330471	1e-06	6e-06
+    40	0.0112031083554	1e-06	6e-06
+    41	0.0177900670096	1e-06	6e-06
+    42	0.0127072758041	1e-06	6e-06
+    43	0.0212857872248	1e-06	6e-06
+    44	0.0152041162364	1e-06	6e-06
+    45	0.0224716570228	1e-06	6e-06
+    46	0.0160512523726	1e-06	6e-06
+    47	0.0268873414025	1e-06	6e-06
+    48	0.0192052433267	1e-06	6e-06
+    49	0.00589420250617	1e-06	6e-06
+    50	0.00421017012559	1e-06	6e-06
+    51	0.00705241342075	1e-06	6e-06
+    52	0.00503745931201	1e-06	6e-06
+    53	0.0110196154565	1e-06	6e-06
+    54	0.00787114119157	1e-06	6e-06
+    55	0.0131849646568	1e-06	6e-06
+    56	0.00941782770678	1e-06	6e-06
+    57	0.0161449983716	1e-06	6e-06
+    58	0.011532141827	1e-06	6e-06
+    59	0.0193174863234	1e-06	6e-06
+    60	0.0137981958687	1e-06	6e-06
+    61	0.0212703822181	1e-06	6e-06
+    62	0.0151931424625	1e-06	6e-06
+    63	0.02545000799	1e-06	6e-06
+    64	0.0181785942987	1e-06	6e-06
+    65	0.00717554823495	1e-06	6e-06
+    66	0.00512544275261	1e-06	6e-06
+    67	0.00858559599146	1e-06	6e-06
+    68	0.00613255146891	1e-06	6e-06
+    69	0.0123009313829	1e-06	6e-06
+    70	0.0087864138186	1e-06	6e-06
+    71	0.0147180878557	1e-06	6e-06
+    72	0.0105129196309	1e-06	6e-06
+    73	0.0174263743684	1e-06	6e-06
+    74	0.0124473846518	1e-06	6e-06
+    75	0.020850638859	1e-06	6e-06
+    76	0.0148932882585	1e-06	6e-06
+    77	0.0225517572835	1e-06	6e-06
+    78	0.0161084150895	1e-06	6e-06
+    79	0.0269831903279	1e-06	6e-06
+    80	0.0192737160251	1e-06	6e-06
+    81	0.00922571355477	1e-06	6e-06
+    82	0.00658979546279	1e-06	6e-06
+    83	0.0110385809094	1e-06	6e-06
+    84	0.00788473477587	1e-06	6e-06
+    85	0.0143510964699	1e-06	6e-06
+    86	0.0102508855052	1e-06	6e-06
+    87	0.0171711919829	1e-06	6e-06
+    88	0.0122651029378	1e-06	6e-06
+    89	0.01947659906	1e-06	6e-06
+    90	0.0139118563384	1e-06	6e-06
+    91	0.0233036838472	1e-06	6e-06
+    92	0.0166454715654	1e-06	6e-06
+    93	0.0246018627658	1e-06	6e-06
+    94	0.0175728276372	1e-06	6e-06
+    95	0.0294361757115	1e-06	6e-06
+    96	0.0210258392617	1e-06	6e-06
+
+Measurement: eff
+  step	RMS(I(Ra))	FROM	TO
+     1	0.501886441155	1e-06	6e-06
+     2	0.501886441155	1e-06	6e-06
+     3	0.501886441155	1e-06	6e-06
+     4	0.501886441155	1e-06	6e-06
+     5	1.00094455327	1e-06	6e-06
+     6	1.00094455327	1e-06	6e-06
+     7	1.00094455327	1e-06	6e-06
+     8	1.00094455327	1e-06	6e-06
+     9	1.50062986764	1e-06	6e-06
+    10	1.50062986764	1e-06	6e-06
+    11	1.50062986764	1e-06	6e-06
+    12	1.50062986764	1e-06	6e-06
+    13	2.0004724446	1e-06	6e-06
+    14	2.0004724446	1e-06	6e-06
+    15	2.0004724446	1e-06	6e-06
+    16	2.0004724446	1e-06	6e-06
+    17	0.513264062406	1e-06	6e-06
+    18	0.513264062406	1e-06	6e-06
+    19	0.513264062406	1e-06	6e-06
+    20	0.513264062406	1e-06	6e-06
+    21	1.00669757142	1e-06	6e-06
+    22	1.00669757142	1e-06	6e-06
+    23	1.00669757142	1e-06	6e-06
+    24	1.00669757142	1e-06	6e-06
+    25	1.50447332915	1e-06	6e-06
+    26	1.50447332915	1e-06	6e-06
+    27	1.50447332915	1e-06	6e-06
+    28	1.50447332915	1e-06	6e-06
+    29	2.00335718138	1e-06	6e-06
+    30	2.00335718138	1e-06	6e-06
+    31	2.00335718138	1e-06	6e-06
+    32	2.00335718138	1e-06	6e-06
+    33	0.551144255967	1e-06	6e-06
+    34	0.551144255967	1e-06	6e-06
+    35	0.551144255967	1e-06	6e-06
+    36	0.551144255967	1e-06	6e-06
+    37	1.02652812481	1e-06	6e-06
+    38	1.02652812481	1e-06	6e-06
+    39	1.02652812481	1e-06	6e-06
+    40	1.02652812481	1e-06	6e-06
+    41	1.51781421486	1e-06	6e-06
+    42	1.51781421486	1e-06	6e-06
+    43	1.51781421486	1e-06	6e-06
+    44	1.51781421486	1e-06	6e-06
+    45	2.01339514283	1e-06	6e-06
+    46	2.01339514283	1e-06	6e-06
+    47	2.01339514283	1e-06	6e-06
+    48	2.01339514283	1e-06	6e-06
+    49	0.501886441155	1e-06	6e-06
+    50	0.501886441155	1e-06	6e-06
+    51	0.501886441155	1e-06	6e-06
+    52	0.501886441155	1e-06	6e-06
+    53	1.00094455327	1e-06	6e-06
+    54	1.00094455327	1e-06	6e-06
+    55	1.00094455327	1e-06	6e-06
+    56	1.00094455327	1e-06	6e-06
+    57	1.50062986764	1e-06	6e-06
+    58	1.50062986764	1e-06	6e-06
+    59	1.50062986764	1e-06	6e-06
+    60	1.50062986764	1e-06	6e-06
+    61	2.0004724446	1e-06	6e-06
+    62	2.0004724446	1e-06	6e-06
+    63	2.0004724446	1e-06	6e-06
+    64	2.0004724446	1e-06	6e-06
+    65	0.513264062406	1e-06	6e-06
+    66	0.513264062406	1e-06	6e-06
+    67	0.513264062406	1e-06	6e-06
+    68	0.513264062406	1e-06	6e-06
+    69	1.00669757142	1e-06	6e-06
+    70	1.00669757142	1e-06	6e-06
+    71	1.00669757142	1e-06	6e-06
+    72	1.00669757142	1e-06	6e-06
+    73	1.50447332915	1e-06	6e-06
+    74	1.50447332915	1e-06	6e-06
+    75	1.50447332915	1e-06	6e-06
+    76	1.50447332915	1e-06	6e-06
+    77	2.00335718138	1e-06	6e-06
+    78	2.00335718138	1e-06	6e-06
+    79	2.00335718138	1e-06	6e-06
+    80	2.00335718138	1e-06	6e-06
+    81	0.551144255967	1e-06	6e-06
+    82	0.551144255967	1e-06	6e-06
+    83	0.551144255967	1e-06	6e-06
+    84	0.551144255967	1e-06	6e-06
+    85	1.02652812481	1e-06	6e-06
+    86	1.02652812481	1e-06	6e-06
+    87	1.02652812481	1e-06	6e-06
+    88	1.02652812481	1e-06	6e-06
+    89	1.51781421486	1e-06	6e-06
+    90	1.51781421486	1e-06	6e-06
+    91	1.51781421486	1e-06	6e-06
+    92	1.51781421486	1e-06	6e-06
+    93	2.01339514283	1e-06	6e-06
+    94	2.01339514283	1e-06	6e-06
+    95	2.01339514283	1e-06	6e-06
+    96	2.01339514283	1e-06	6e-06
+
+Total elapsed time: 3.919 seconds.
