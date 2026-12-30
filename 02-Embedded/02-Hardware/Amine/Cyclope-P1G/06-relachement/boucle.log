@@ -1,0 +1,65 @@
+LTspice 26.2.1 for Windows
+Circuit: boucle.cir
+Start Time: Wed Dec 30 22:41:15 2026
+
+.step version=0 courant=0.001 tempcu=20
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step version=1 courant=0.001 tempcu=20
+Direct Newton iteration succeeded in finding operating point.
+
+.step version=0 courant=0.01 tempcu=20
+Direct Newton iteration succeeded in finding operating point.
+
+.step version=1 courant=0.01 tempcu=20
+Direct Newton iteration succeeded in finding operating point.
+
+.step version=0 courant=0.03 tempcu=20
+Direct Newton iteration succeeded in finding operating point.
+
+.step version=1 courant=0.03 tempcu=20
+Direct Newton iteration succeeded in finding operating point.
+
+.step version=0 courant=0.001 tempcu=60
+Direct Newton iteration succeeded in finding operating point.
+
+.step version=1 courant=0.001 tempcu=60
+Direct Newton iteration succeeded in finding operating point.
+
+.step version=0 courant=0.01 tempcu=60
+Direct Newton iteration succeeded in finding operating point.
+
+.step version=1 courant=0.01 tempcu=60
+Direct Newton iteration succeeded in finding operating point.
+
+.step version=0 courant=0.03 tempcu=60
+Direct Newton iteration succeeded in finding operating point.
+
+.step version=1 courant=0.03 tempcu=60
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+boucle.cir
+
+
+Measurement: perte
+  step	MAX(V(cc)-V(aon,masse))	FROM	TO
+     1	0.000577000202611	0	0.001
+     2	0.000584240566241	0	0.001
+     3	0.00577047886327	0	0.001
+     4	0.00584192876704	0	0.001
+     5	0.0173114361241	0	0.001
+     6	0.0175260249525	0	0.001
+     7	0.000667735061143	0	0.001
+     8	0.000676086521707	0	0.001
+     9	0.00667758891359	0	0.001
+    10	0.00676038861275	0	0.001
+    11	0.0200327662751	0	0.001
+    12	0.0202811649069	0	0.001
+
+Total elapsed time: 0.229 seconds.

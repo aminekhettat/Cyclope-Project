@@ -1,0 +1,12 @@
+F7 alimentation de laboratoire - enveloppe continue haute
+.step param version list 0 1
+.step param courant list 1m 10m 30m
+.step param tempcu list 20 60
+.param facteur=1+.00393*(tempcu-20)
+Vsource cc 0 2.8
+Raller cc aon {facteur*if(version==0,0.2425192,0.2395719)}
+Icharge aon masse {courant}
+Rretour masse 0 {facteur*if(version==0,0.3345285,0.3446299)}
+.tran 1m
+.meas tran perte MAX (V(cc)-V(aon,masse))
+.end

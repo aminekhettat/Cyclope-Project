@@ -27,3 +27,11 @@ Le banc de 48 × 32 mm comporte 30 composants et deux couches. La première impl
 - Relier J1.1 à une source de laboratoire limitée, J1.2 à la masse, J1.3 au générateur SAFE, J1.4 à un contact sec vers la masse. Observer EN et ARM aux broches 5 et 6. Ne raccorder ni cellule ni USB directement.
 
 Les hypothèses du banc 05 restent applicables. Tester la tolérance de chaque RC, le relâchement rebondissant, les défauts pendant le retour du bouton, les seuils et le courant propres au silicium. Le superviseur externe reste à concevoir. Aucune clôture de F7 sur la seule simulation.
+
+## 06b · Révision des retours
+
+Les pistes de masse restent nécessaires. La tentative de les supprimer en comptant uniquement sur les deux remplissages a laissé sept liaisons manquantes. La version conservée associe pistes et plans sur les deux faces. Les dérivations rejoignent un point proche du cuivre déjà tiré. Les vias passent de 44 à 42 et la longueur totale de 566,28 à 568,11 mm. Aucun défaut au DRC après remplissage.
+
+[bornes.py](bornes.py) compare le commit a165935 et le PCB courant. Il additionne toutes les branches AON puis GND en série en ignorant les plans, sur cuivre de 35 µm et fûts de 20 µm. C’est une estimation pessimiste du cuivre, hors résistances de contact et pastilles. Le [banc LTspice](boucle.cir) fait varier version, courant et température. À 30 mA et 60 °C, le maximum théorique passe de 20,03 à 20,28 mV, sans gain démontré sur la chute continue. Les deux vias économisés et les nouveaux plans justifient l’essai sur banc. Vérifier la tension réellement disponible à chaque circuit et le rebond de masse au scope. Le test ne modélise aucune inductance de boucle.
+
+Pour reproduire, lancer python3 bornes.py dans le dépôt complet, puis LTspice -b boucle.cir. Voir [longueurs](bornes.csv) et [12 mesures](boucle.log).

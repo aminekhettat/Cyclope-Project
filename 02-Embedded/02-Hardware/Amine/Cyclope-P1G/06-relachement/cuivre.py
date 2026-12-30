@@ -83,12 +83,12 @@ def search(start,goal,mask):
   for i,(dx,dy) in enumerate(dirs+[(0,0)]):
    q=(x+dx,y+dy,1-z if i==8 else z)
    if mask[q] or (i==8 and mask[x,y,2]):continue
-   g=c+(120 if i==8 else 14 if i>3 else 10)
+   g=c+(280 if i==8 else 14 if i>3 else 10)
    if pred[p] and (x-dx,y-dy,z)!=pred[p]:g+=5
    if g>=cost.get(q,1e9):continue
    a,b=abs(q[0]-gx),abs(q[1]-gy)
    cost[q]=g;pred[q]=p
-   heapq.heappush(queue,(g+10*max(a,b)+4*min(a,b)+(120 if q[2]!=gz else 0),g,q))
+   heapq.heappush(queue,(g+10*max(a,b)+4*min(a,b)+(280 if q[2]!=gz else 0),g,q))
  raise ValueError((net,start,goal))
 def loc(p):return pos(p[0]/5,p[1]/5)
 def route(net,path):
@@ -121,8 +121,23 @@ for net,pl in pads.items():
    dist=8+(3 if p[1] in (68,75,82) else 0)
    for j in range(dist):obstacles.append((net,(p[0]+j*sign)/5,p[1]/5,0,0,0,"track"))
    obstacles.append((net,(p[0]+dist*sign)/5,p[1]/5,0,0,2,"reserve"))
+linked={n:[] for n in nets}
 for l,net,a,b in sorted(pairs,key=lambda p:(p[1] not in ('/PRESS','/RELEASE'),p)):
- route(net,search(a,b,masks(net)))
+ tree=next((group for group in linked[net] if a in group),{a})
+ target=min(sorted(tree),key=lambda p:math.dist(p,b)+15*p[2])
+ path=search(target,b,masks(net))
+ other=next((group for group in linked[net] if b in group),{b})
+ linked[net]=[group for group in linked[net] if group is not tree and group is not other]+[tree|other|set(path)]
+ route(net,path)
+for layer in (k.F_Cu,k.B_Cu):
+ z=k.ZONE(board);z.SetLayer(layer);z.SetNet(nets["/GND"])
+ z.SetLocalClearance(mm(.2));z.SetMinThickness(mm(.2));z.SetPadConnection(k.ZONE_CONNECTION_FULL)
+ contour=k.SHAPE_LINE_CHAIN()
+ for x,y in [(.55,.55),(W-.55,.55),(W-.55,H-.55),(.55,H-.55)]:contour.Append(pos(x,y))
+ contour.SetClosed(True);z.AddPolygon(contour);board.Add(z)
+save()
+board=k.LoadBoard(str(Path("KiCad/Verrou.kicad_pcb").resolve()))
+board.BuildConnectivity();k.ZONE_FILLER(board).Fill(board.Zones())
 save()
 import json
 pr=Path('KiCad/Verrou.kicad_pro')
