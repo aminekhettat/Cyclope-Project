@@ -1,0 +1,749 @@
+LTspice 26.2.1 for Windows
+Circuit: bus26.cir
+Start Time: Thu Dec 31 00:00:13 2026
+
+.step rail=3 capa=4e-11 k=0.99 wet=1000000000
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=4e-11 k=0.99 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=4e-11 k=0.99 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=1e-10 k=0.99 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=1e-10 k=0.99 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=1e-10 k=0.99 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=1.5e-10 k=0.99 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=1.5e-10 k=0.99 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=1.5e-10 k=0.99 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=2.5e-10 k=0.99 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=2.5e-10 k=0.99 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=2.5e-10 k=0.99 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=4e-10 k=0.99 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=4e-10 k=0.99 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=4e-10 k=0.99 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=4e-11 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=4e-11 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=4e-11 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=1e-10 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=1e-10 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=1e-10 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=1.5e-10 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=1.5e-10 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=1.5e-10 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=2.5e-10 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=2.5e-10 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=2.5e-10 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=4e-10 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=4e-10 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=4e-10 k=1.01 wet=1000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=4e-11 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=4e-11 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=4e-11 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=1e-10 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=1e-10 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=1e-10 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=1.5e-10 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=1.5e-10 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=1.5e-10 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=2.5e-10 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=2.5e-10 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=2.5e-10 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=4e-10 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=4e-10 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=4e-10 k=0.99 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=4e-11 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=4e-11 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=4e-11 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=1e-10 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=1e-10 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=1e-10 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=1.5e-10 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=1.5e-10 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=1.5e-10 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=2.5e-10 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=2.5e-10 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=2.5e-10 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=4e-10 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=4e-10 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=4e-10 k=1.01 wet=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=4e-11 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=4e-11 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=4e-11 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=1e-10 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=1e-10 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=1e-10 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=1.5e-10 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=1.5e-10 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=1.5e-10 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=2.5e-10 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=2.5e-10 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=2.5e-10 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=4e-10 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=4e-10 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=4e-10 k=0.99 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=4e-11 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=4e-11 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=4e-11 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=1e-10 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=1e-10 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=1e-10 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=1.5e-10 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=1.5e-10 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=1.5e-10 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=2.5e-10 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=2.5e-10 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=2.5e-10 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3 capa=4e-10 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.3 capa=4e-10 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step rail=3.6 capa=4e-10 k=1.01 wet=10000
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+bus26.cir
+
+
+Measurement: rise
+  step	rise	FROM	TO
+     1	7.37871524224e-08	1.027676394e-06	1.10146354642e-06
+     2	7.37871666055e-08	1.0276763932e-06	1.1014635598e-06
+     3	7.378715866e-08	1.02767639498e-06	1.10146355364e-06
+     4	1.8453459313e-07	1.06841681365e-06	1.25295140678e-06
+     5	1.84534595631e-07	1.06841681198e-06	1.25295140761e-06
+     6	1.84534578729e-07	1.06841680885e-06	1.25295138758e-06
+     7	2.76808351013e-07	1.10236548331e-06	1.37917383433e-06
+     8	2.76808363372e-07	1.10236547986e-06	1.37917384323e-06
+     9	2.76808326967e-07	1.10236547857e-06	1.37917380553e-06
+    10	4.61349868754e-07	1.17026832591e-06	1.63161819466e-06
+    11	4.61349787568e-07	1.17026833118e-06	1.63161811875e-06
+    12	4.61349849415e-07	1.1702683267e-06	1.63161817612e-06
+    13	7.38163281062e-07	1.27212804327e-06	2.01029132434e-06
+    14	7.38163223879e-07	1.2721280513e-06	2.01029127518e-06
+    15	7.38163204967e-07	1.27212805799e-06	2.01029126296e-06
+    16	7.52909424494e-08	1.02831182072e-06	1.10360276317e-06
+    17	7.52909390415e-08	1.02831182121e-06	1.10360276025e-06
+    18	7.52909377064e-08	1.02831182011e-06	1.10360275782e-06
+    19	1.88273297533e-07	1.0699705874e-06	1.25824388493e-06
+    20	1.88273299531e-07	1.06997058803e-06	1.25824388756e-06
+    21	1.88273306397e-07	1.06997058336e-06	1.25824388976e-06
+    22	2.82398086546e-07	1.10471302914e-06	1.38711111568e-06
+    23	2.82398073759e-07	1.10471302868e-06	1.38711110244e-06
+    24	2.82398063104e-07	1.1047130283e-06	1.38711109141e-06
+    25	4.70669644164e-07	1.17418332195e-06	1.64485296612e-06
+    26	4.70669570793e-07	1.17418332158e-06	1.64485289238e-06
+    27	4.70669606322e-07	1.1741833179e-06	1.64485292422e-06
+    28	7.53073999347e-07	1.27838946787e-06	2.03146346722e-06
+    29	7.53073893454e-07	1.27838945776e-06	2.03146335121e-06
+    30	7.53073974075e-07	1.27838946048e-06	2.03146343455e-06
+    31	7.37871524224e-08	1.027676394e-06	1.10146354642e-06
+    32	7.37871666055e-08	1.0276763932e-06	1.1014635598e-06
+    33	7.378715866e-08	1.02767639498e-06	1.10146355364e-06
+    34	1.8453459313e-07	1.06841681365e-06	1.25295140678e-06
+    35	1.84534595631e-07	1.06841681198e-06	1.25295140761e-06
+    36	1.84534578729e-07	1.06841680885e-06	1.25295138758e-06
+    37	2.76808351013e-07	1.10236548331e-06	1.37917383433e-06
+    38	2.76808363372e-07	1.10236547986e-06	1.37917384323e-06
+    39	2.76808326967e-07	1.10236547857e-06	1.37917380553e-06
+    40	4.61349868754e-07	1.17026832591e-06	1.63161819466e-06
+    41	4.61349787568e-07	1.17026833118e-06	1.63161811875e-06
+    42	4.61349849415e-07	1.1702683267e-06	1.63161817612e-06
+    43	7.38163281062e-07	1.27212804327e-06	2.01029132434e-06
+    44	7.38163223879e-07	1.2721280513e-06	2.01029127518e-06
+    45	7.38163204967e-07	1.27212805799e-06	2.01029126296e-06
+    46	7.52909424494e-08	1.02831182072e-06	1.10360276317e-06
+    47	7.52909390415e-08	1.02831182121e-06	1.10360276025e-06
+    48	7.52909377064e-08	1.02831182011e-06	1.10360275782e-06
+    49	1.88273297533e-07	1.0699705874e-06	1.25824388493e-06
+    50	1.88273299531e-07	1.06997058803e-06	1.25824388756e-06
+    51	1.88273306397e-07	1.06997058336e-06	1.25824388976e-06
+    52	2.82398086546e-07	1.10471302914e-06	1.38711111568e-06
+    53	2.82398073759e-07	1.10471302868e-06	1.38711110244e-06
+    54	2.82398063104e-07	1.1047130283e-06	1.38711109141e-06
+    55	4.70669644164e-07	1.17418332195e-06	1.64485296612e-06
+    56	4.70669570793e-07	1.17418332158e-06	1.64485289238e-06
+    57	4.70669606322e-07	1.1741833179e-06	1.64485292422e-06
+    58	7.53073999347e-07	1.27838946787e-06	2.03146346722e-06
+    59	7.53073893454e-07	1.27838945776e-06	2.03146335121e-06
+    60	7.53073974075e-07	1.27838946048e-06	2.03146343455e-06
+    61	7.37871524224e-08	1.027676394e-06	1.10146354642e-06
+    62	7.37871666055e-08	1.0276763932e-06	1.1014635598e-06
+    63	7.378715866e-08	1.02767639498e-06	1.10146355364e-06
+    64	1.8453459313e-07	1.06841681365e-06	1.25295140678e-06
+    65	1.84534595631e-07	1.06841681198e-06	1.25295140761e-06
+    66	1.84534578729e-07	1.06841680885e-06	1.25295138758e-06
+    67	2.76808351013e-07	1.10236548331e-06	1.37917383433e-06
+    68	2.76808363372e-07	1.10236547986e-06	1.37917384323e-06
+    69	2.76808326967e-07	1.10236547857e-06	1.37917380553e-06
+    70	4.61349868754e-07	1.17026832591e-06	1.63161819466e-06
+    71	4.61349787568e-07	1.17026833118e-06	1.63161811875e-06
+    72	4.61349849415e-07	1.1702683267e-06	1.63161817612e-06
+    73	7.38163281062e-07	1.27212804327e-06	2.01029132434e-06
+    74	7.38163223879e-07	1.2721280513e-06	2.01029127518e-06
+    75	7.38163204967e-07	1.27212805799e-06	2.01029126296e-06
+    76	7.52909424494e-08	1.02831182072e-06	1.10360276317e-06
+    77	7.52909390415e-08	1.02831182121e-06	1.10360276025e-06
+    78	7.52909377064e-08	1.02831182011e-06	1.10360275782e-06
+    79	1.88273297533e-07	1.0699705874e-06	1.25824388493e-06
+    80	1.88273299531e-07	1.06997058803e-06	1.25824388756e-06
+    81	1.88273306397e-07	1.06997058336e-06	1.25824388976e-06
+    82	2.82398086546e-07	1.10471302914e-06	1.38711111568e-06
+    83	2.82398073759e-07	1.10471302868e-06	1.38711110244e-06
+    84	2.82398063104e-07	1.1047130283e-06	1.38711109141e-06
+    85	4.70669644164e-07	1.17418332195e-06	1.64485296612e-06
+    86	4.70669570793e-07	1.17418332158e-06	1.64485289238e-06
+    87	4.70669606322e-07	1.1741833179e-06	1.64485292422e-06
+    88	7.53073999347e-07	1.27838946787e-06	2.03146346722e-06
+    89	7.53073893454e-07	1.27838945776e-06	2.03146335121e-06
+    90	7.53073974075e-07	1.27838946048e-06	2.03146343455e-06
+
+Measurement: lo
+  step	V(sda)	at
+     1	0.131694465876	9e-07
+     2	0.144863918424	9e-07
+     3	0.158033356071	9e-07
+     4	0.131694465876	9e-07
+     5	0.144863918424	9e-07
+     6	0.158033356071	9e-07
+     7	0.131694465876	9e-07
+     8	0.144863918424	9e-07
+     9	0.158033356071	9e-07
+    10	0.131694465876	9e-07
+    11	0.144863918424	9e-07
+    12	0.158033356071	9e-07
+    13	0.131694465876	9e-07
+    14	0.144863918424	9e-07
+    15	0.158033356071	9e-07
+    16	0.12919896841	9e-07
+    17	0.142118856311	9e-07
+    18	0.155038759112	9e-07
+    19	0.12919896841	9e-07
+    20	0.142118856311	9e-07
+    21	0.155038759112	9e-07
+    22	0.12919896841	9e-07
+    23	0.142118856311	9e-07
+    24	0.155038759112	9e-07
+    25	0.12919896841	9e-07
+    26	0.142118856311	9e-07
+    27	0.155038759112	9e-07
+    28	0.12919896841	9e-07
+    29	0.142118856311	9e-07
+    30	0.155038759112	9e-07
+    31	0.131694465876	9e-07
+    32	0.144863918424	9e-07
+    33	0.158033356071	9e-07
+    34	0.131694465876	9e-07
+    35	0.144863918424	9e-07
+    36	0.158033356071	9e-07
+    37	0.131694465876	9e-07
+    38	0.144863918424	9e-07
+    39	0.158033356071	9e-07
+    40	0.131694465876	9e-07
+    41	0.144863918424	9e-07
+    42	0.158033356071	9e-07
+    43	0.131694465876	9e-07
+    44	0.144863918424	9e-07
+    45	0.158033356071	9e-07
+    46	0.12919896841	9e-07
+    47	0.142118856311	9e-07
+    48	0.155038759112	9e-07
+    49	0.12919896841	9e-07
+    50	0.142118856311	9e-07
+    51	0.155038759112	9e-07
+    52	0.12919896841	9e-07
+    53	0.142118856311	9e-07
+    54	0.155038759112	9e-07
+    55	0.12919896841	9e-07
+    56	0.142118856311	9e-07
+    57	0.155038759112	9e-07
+    58	0.12919896841	9e-07
+    59	0.142118856311	9e-07
+    60	0.155038759112	9e-07
+    61	0.131694465876	9e-07
+    62	0.144863918424	9e-07
+    63	0.158033356071	9e-07
+    64	0.131694465876	9e-07
+    65	0.144863918424	9e-07
+    66	0.158033356071	9e-07
+    67	0.131694465876	9e-07
+    68	0.144863918424	9e-07
+    69	0.158033356071	9e-07
+    70	0.131694465876	9e-07
+    71	0.144863918424	9e-07
+    72	0.158033356071	9e-07
+    73	0.131694465876	9e-07
+    74	0.144863918424	9e-07
+    75	0.158033356071	9e-07
+    76	0.12919896841	9e-07
+    77	0.142118856311	9e-07
+    78	0.155038759112	9e-07
+    79	0.12919896841	9e-07
+    80	0.142118856311	9e-07
+    81	0.155038759112	9e-07
+    82	0.12919896841	9e-07
+    83	0.142118856311	9e-07
+    84	0.155038759112	9e-07
+    85	0.12919896841	9e-07
+    86	0.142118856311	9e-07
+    87	0.155038759112	9e-07
+    88	0.12919896841	9e-07
+    89	0.142118856311	9e-07
+    90	0.155038759112	9e-07
+
+Measurement: off0
+  step	V(rst)	at
+     1	1.41124828588e-05	3e-06
+     2	1.55237303261e-05	3e-06
+     3	1.69349787029e-05	3e-06
+     4	1.41124828588e-05	3e-06
+     5	1.55237303261e-05	3e-06
+     6	1.69349787029e-05	3e-06
+     7	1.41124828588e-05	3e-06
+     8	1.55237303261e-05	3e-06
+     9	1.69349787029e-05	3e-06
+    10	1.41124828588e-05	3e-06
+    11	1.55237303261e-05	3e-06
+    12	1.69349787029e-05	3e-06
+    13	1.41124828588e-05	3e-06
+    14	1.55237303261e-05	3e-06
+    15	1.69349787029e-05	3e-06
+    16	1.43975821629e-05	3e-06
+    17	1.58373404702e-05	3e-06
+    18	1.72770978679e-05	3e-06
+    19	1.43975821629e-05	3e-06
+    20	1.58373404702e-05	3e-06
+    21	1.72770978679e-05	3e-06
+    22	1.43975821629e-05	3e-06
+    23	1.58373404702e-05	3e-06
+    24	1.72770978679e-05	3e-06
+    25	1.43975821629e-05	3e-06
+    26	1.58373404702e-05	3e-06
+    27	1.72770978679e-05	3e-06
+    28	1.43975821629e-05	3e-06
+    29	1.58373404702e-05	3e-06
+    30	1.72770978679e-05	3e-06
+    31	0.133383795619	3e-06
+    32	0.146722182631	3e-06
+    33	0.160060554743	3e-06
+    34	0.133383795619	3e-06
+    35	0.146722182631	3e-06
+    36	0.160060554743	3e-06
+    37	0.133383795619	3e-06
+    38	0.146722182631	3e-06
+    39	0.160060554743	3e-06
+    40	0.133383795619	3e-06
+    41	0.146722182631	3e-06
+    42	0.160060554743	3e-06
+    43	0.133383795619	3e-06
+    44	0.146722182631	3e-06
+    45	0.160060554743	3e-06
+    46	0.135956302285	3e-06
+    47	0.149551928043	3e-06
+    48	0.163147568703	3e-06
+    49	0.135956302285	3e-06
+    50	0.149551928043	3e-06
+    51	0.163147568703	3e-06
+    52	0.135956302285	3e-06
+    53	0.149551928043	3e-06
+    54	0.163147568703	3e-06
+    55	0.135956302285	3e-06
+    56	0.149551928043	3e-06
+    57	0.163147568703	3e-06
+    58	0.135956302285	3e-06
+    59	0.149551928043	3e-06
+    60	0.163147568703	3e-06
+    61	0.952637732029	3e-06
+    62	1.04790151119	3e-06
+    63	1.14316534996	3e-06
+    64	0.952637732029	3e-06
+    65	1.04790151119	3e-06
+    66	1.14316534996	3e-06
+    67	0.952637732029	3e-06
+    68	1.04790151119	3e-06
+    69	1.14316534996	3e-06
+    70	0.952637732029	3e-06
+    71	1.04790151119	3e-06
+    72	1.14316534996	3e-06
+    73	0.952637732029	3e-06
+    74	1.04790151119	3e-06
+    75	1.14316534996	3e-06
+    76	0.965687990189	3e-06
+    77	1.06225681305	3e-06
+    78	1.15882563591	3e-06
+    79	0.965687990189	3e-06
+    80	1.06225681305	3e-06
+    81	1.15882563591	3e-06
+    82	0.965687990189	3e-06
+    83	1.06225681305	3e-06
+    84	1.15882563591	3e-06
+    85	0.965687990189	3e-06
+    86	1.06225681305	3e-06
+    87	1.15882563591	3e-06
+    88	0.965687990189	3e-06
+    89	1.06225681305	3e-06
+    90	1.15882563591	3e-06
+
+Measurement: run
+  step	V(rst)	at
+     1	2.93688201904	6e-06
+     2	3.2305700779	6e-06
+     3	3.52425837517	6e-06
+     4	2.93688201904	6e-06
+     5	3.2305700779	6e-06
+     6	3.52425837517	6e-06
+     7	2.93688201904	6e-06
+     8	3.2305700779	6e-06
+     9	3.52425837517	6e-06
+    10	2.93688201904	6e-06
+    11	3.2305700779	6e-06
+    12	3.52425837517	6e-06
+    13	2.93688201904	6e-06
+    14	3.2305700779	6e-06
+    15	3.52425837517	6e-06
+    16	2.93810606003	6e-06
+    17	3.23191666603	6e-06
+    18	3.52572727203	6e-06
+    19	2.93810606003	6e-06
+    20	3.23191666603	6e-06
+    21	3.52572727203	6e-06
+    22	2.93810606003	6e-06
+    23	3.23191666603	6e-06
+    24	3.52572727203	6e-06
+    25	2.93810606003	6e-06
+    26	3.23191666603	6e-06
+    27	3.52572727203	6e-06
+    28	2.93810606003	6e-06
+    29	3.23191666603	6e-06
+    30	3.52572727203	6e-06
+    31	2.93694376945	6e-06
+    32	3.23063802719	6e-06
+    33	3.52433252335	6e-06
+    34	2.93694376945	6e-06
+    35	3.23063802719	6e-06
+    36	3.52433252335	6e-06
+    37	2.93694376945	6e-06
+    38	3.23063802719	6e-06
+    39	3.52433252335	6e-06
+    40	2.93694376945	6e-06
+    41	3.23063802719	6e-06
+    42	3.52433252335	6e-06
+    43	2.93694376945	6e-06
+    44	3.23063802719	6e-06
+    45	3.52433252335	6e-06
+    46	2.93816661835	6e-06
+    47	3.23198318481	6e-06
+    48	3.5257999897	6e-06
+    49	2.93816661835	6e-06
+    50	3.23198318481	6e-06
+    51	3.5257999897	6e-06
+    52	2.93816661835	6e-06
+    53	3.23198318481	6e-06
+    54	3.5257999897	6e-06
+    55	2.93816661835	6e-06
+    56	3.23198318481	6e-06
+    57	3.5257999897	6e-06
+    58	2.93816661835	6e-06
+    59	3.23198318481	6e-06
+    60	3.5257999897	6e-06
+    61	2.93749380112	6e-06
+    62	3.23124337196	6e-06
+    63	3.52499270439	6e-06
+    64	2.93749380112	6e-06
+    65	3.23124337196	6e-06
+    66	3.52499270439	6e-06
+    67	2.93749380112	6e-06
+    68	3.23124337196	6e-06
+    69	3.52499270439	6e-06
+    70	2.93749380112	6e-06
+    71	3.23124337196	6e-06
+    72	3.52499270439	6e-06
+    73	2.93749380112	6e-06
+    74	3.23124337196	6e-06
+    75	3.52499270439	6e-06
+    76	2.93870639801	6e-06
+    77	3.23257708549	6e-06
+    78	3.52644753456	6e-06
+    79	2.93870639801	6e-06
+    80	3.23257708549	6e-06
+    81	3.52644753456	6e-06
+    82	2.93870639801	6e-06
+    83	3.23257708549	6e-06
+    84	3.52644753456	6e-06
+    85	2.93870639801	6e-06
+    86	3.23257708549	6e-06
+    87	3.52644753456	6e-06
+    88	2.93870639801	6e-06
+    89	3.23257708549	6e-06
+    90	3.52644753456	6e-06
+
+Measurement: off1
+  step	V(rst)	at
+     1	1.58759364131e-05	9e-06
+     2	1.74635301228e-05	9e-06
+     3	1.90511238325e-05	9e-06
+     4	1.58759364131e-05	9e-06
+     5	1.74635301228e-05	9e-06
+     6	1.90511238325e-05	9e-06
+     7	1.58759364131e-05	9e-06
+     8	1.74635301228e-05	9e-06
+     9	1.90511238325e-05	9e-06
+    10	1.58759364131e-05	9e-06
+    11	1.74635301228e-05	9e-06
+    12	1.90511238325e-05	9e-06
+    13	1.58759364131e-05	9e-06
+    14	1.74635301228e-05	9e-06
+    15	1.90511238325e-05	9e-06
+    16	1.67405559041e-05	9e-06
+    17	1.84146110696e-05	9e-06
+    18	2.00886676757e-05	9e-06
+    19	1.67405559041e-05	9e-06
+    20	1.84146110696e-05	9e-06
+    21	2.00886676757e-05	9e-06
+    22	1.67405559041e-05	9e-06
+    23	1.84146110696e-05	9e-06
+    24	2.00886676757e-05	9e-06
+    25	1.67405559041e-05	9e-06
+    26	1.84146110696e-05	9e-06
+    27	2.00886676757e-05	9e-06
+    28	1.67405559041e-05	9e-06
+    29	1.84146110696e-05	9e-06
+    30	2.00886676757e-05	9e-06
+    31	0.133384666085	9e-06
+    32	0.146723127604	9e-06
+    33	0.160061592221	9e-06
+    34	0.133384666085	9e-06
+    35	0.146723127604	9e-06
+    36	0.160061592221	9e-06
+    37	0.133384666085	9e-06
+    38	0.146723127604	9e-06
+    39	0.160061592221	9e-06
+    40	0.133384666085	9e-06
+    41	0.146723127604	9e-06
+    42	0.160061592221	9e-06
+    43	0.133384666085	9e-06
+    44	0.146723127604	9e-06
+    45	0.160061592221	9e-06
+    46	0.135957455873	9e-06
+    47	0.149553192139	9e-06
+    48	0.163148937106	9e-06
+    49	0.135957455873	9e-06
+    50	0.149553192139	9e-06
+    51	0.163148937106	9e-06
+    52	0.135957455873	9e-06
+    53	0.149553192139	9e-06
+    54	0.163148937106	9e-06
+    55	0.135957455873	9e-06
+    56	0.149553192139	9e-06
+    57	0.163148937106	9e-06
+    58	0.135957455873	9e-06
+    59	0.149553192139	9e-06
+    60	0.163148937106	9e-06
+    61	0.952637732029	9e-06
+    62	1.04790151119	9e-06
+    63	1.14316534996	9e-06
+    64	0.952637732029	9e-06
+    65	1.04790151119	9e-06
+    66	1.14316534996	9e-06
+    67	0.952637732029	9e-06
+    68	1.04790151119	9e-06
+    69	1.14316534996	9e-06
+    70	0.952637732029	9e-06
+    71	1.04790151119	9e-06
+    72	1.14316534996	9e-06
+    73	0.952637732029	9e-06
+    74	1.04790151119	9e-06
+    75	1.14316534996	9e-06
+    76	0.965687990189	9e-06
+    77	1.06225681305	9e-06
+    78	1.15882563591	9e-06
+    79	0.965687990189	9e-06
+    80	1.06225681305	9e-06
+    81	1.15882563591	9e-06
+    82	0.965687990189	9e-06
+    83	1.06225681305	9e-06
+    84	1.15882563591	9e-06
+    85	0.965687990189	9e-06
+    86	1.06225681305	9e-06
+    87	1.15882563591	9e-06
+    88	0.965687990189	9e-06
+    89	1.06225681305	9e-06
+    90	1.15882563591	9e-06
+
+Total elapsed time: 7.508 seconds.

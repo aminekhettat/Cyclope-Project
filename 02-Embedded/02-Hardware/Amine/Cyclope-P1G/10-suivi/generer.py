@@ -34,7 +34,7 @@ for path in ('02-esd/AMDEC-ESD.csv','09-temperature/AMDEC.csv','20-reception/AMD
  for r in lire(racine/path):
   r['Renvoi']=r['Fonctions'];ajouter(r,path,r['Responsable'],r['Prévention'],r['Essai'])
 risques.sort(key=lambda r:(-int(r['S']),-int(r['NPR']),r['ID']))
-assert len({r['ID'] for r in risques})==len(risques)==60
+assert len({r['ID'] for r in risques})==len(risques)==61
 for r in risques:
  assert r['Fonctions'] and r['Pilote'] and r['Verification'] and (racine/r['Source']).is_file(),r
  assert int(r['NPR'])==int(r['S'])*int(r['O'])*int(r['D'])
@@ -94,6 +94,7 @@ for x in mat:
 opt=''.join(f'<option value="{f[:2]}">{esc(f)}</option>' for f in dict.fromkeys(x['Fonction'] for x in mat))
 bancs=''.join('<li>'+lien(x['Banc'],x['Banc'])+' · '+str(x['Cas'])+' cas</li>' for x in journal)
 page=(racine/'10-suivi/page.html.in').read_text()
+page=page.replace("{{nombre}}",str(len(risques)))
 page=page.replace('{{ouverts}}',str(sum(x['Etat']!='Clôturé' for x in risques)))
 for k,x in [('options',opt),('risques',''.join(blocs)),('obligations',''.join(oblig)),('bancs',bancs),('total',str(sum(x['Cas'] for x in journal)))]:page=page.replace('{{'+k+'}}',x)
 (racine/'10-suivi/index.html').write_text(page)

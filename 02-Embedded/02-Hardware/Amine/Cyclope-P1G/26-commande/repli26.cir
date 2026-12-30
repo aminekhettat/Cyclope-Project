@@ -1,0 +1,32 @@
+P1G F3 F7 FAIL SAFE release of P0 and P3 and USB500 after reset
+.step param rail list 3 3.3 3.6
+.step param cause list 0 1 2
+.step param fuite list 1Meg 100k 10k
+.step param k list .8 1.2
+Vdd v 0 {rail}
+* cause=0 reset released by GPIO, 1 bus stalled GPIO still high, 2 unsafe port latch at startup
+Vdrive d 0 PWL(0 0 50u 0 50.01u 1 250u 1 250.01u {if(cause==1,1,0)})
+Ven en 0 PWL(0 0 100u 0 100.01u 1 250u 1 250.01u {if(cause==1,1,0)})
+Bstart t 0 V=if({cause}==2,V(d),V(en))
+S0 v cmd t 0 push
+S3 oe 0 en 0 push
+S5 v usb t 0 push
+.model push SW(Ron=100 Roff=100G Vt=.5)
+R8 cmd req 1k
+C9 req 0 {k*10n}
+R1 req 0 4700
+R2 usb 0 10k
+R3 v oe 10k
+Cusb usb 0 30p
+Coe oe 0 30p
+Rwet0 v cmd {fuite}
+Rwet3 oe 0 {fuite}
+Rwet5 v usb {fuite}
+.meas tran pre FIND V(req) AT=90u
+.meas tran preusb FIND V(usb) AT=90u
+.meas tran actif FIND V(req) AT=200u
+.meas tran fin FIND V(req) AT=600u
+.meas tran finusb FIND V(usb) AT=600u
+.meas tran finoe FIND V(oe) AT=600u
+.tran 0 650u 0 100n
+.end
