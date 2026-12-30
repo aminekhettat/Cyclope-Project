@@ -1,0 +1,20 @@
+Cyclope GEN3 - commutation TI sur batterie
+.include TPS63802_TRANS.LIB
+.include charges.lib
+.param eoc=3.2 ri=80m rfet=75m cs=22u ci=10u co=33u rl=.11052 ll=300n
+.include depart.inc
+Cbat bat 0 1u Rser=20m
+Rsw sys depart 75m
+Ven en 0 PWL(0 0 100u 0 101u 2.5)
+Xreg 0 en fb 0 sw1 sw2 0 pg vin out TPS63802_TRANS
+L1 sw1 sw2 470n Rser=26m
+Rtop out fb 511k
+Rbot fb 0 91k
+Rpg out pg 100k
+.include mesuresTI.inc
+.save I(L1) V(pg)
+.meas tran bobine MAX I(L1)
+.meas tran vsysmin MIN V(sys) FROM 1.4m TO 2.4m
+.meas tran dem MAX V(out) TO 1.4m
+.options method=trap
+.end

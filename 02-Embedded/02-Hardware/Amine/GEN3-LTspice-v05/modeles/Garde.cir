@@ -1,0 +1,31 @@
+Cyclope v05 - logique indicative de coupure, batterie seule
+.step param eoc list 3 3.2 3.4
+.step param charge list .453 .91
+.step param seuil list 2.6 2.8
+Vcell oc 0 {eoc}
+Rcell oc pol .18
+Rpol pol bat .04
+Cpol pol bat .25
+Cbat bat 0 1u Rser=20m
+Raxp bat sys .12
+Csys sys 0 11u Rser=8m
+Baux sys 0 I=.12/max(V(sys),1)
+Rsw sys port .075
+Rwire port n .20052
+Lwire n vin 300n
+Cin vin 0 5u Rser=6m
+Vprofil p 0 PWL(0 .193 1m .193 1.02m {charge} 51m {charge} 51.02m .193)
+* Filtre 100 us suppose, verrouillage de la demande jusqu'au prochain demarrage
+Rfil sys fil 10k
+Cfil fil 0 10n
+Btrip 0 stop I=if(V(fil)<{seuil},limit(1-V(stop),0,1)*.01,0)
+Cmem stop 0 10n
+Rmem stop 0 1G
+Bcharge vin 0 I=V(p)*3.40/(.85*max(V(vin),1.5))*limit(1-V(stop),0,1)
+.tran 0 55m 0 20u
+.save V(sys) V(fil) V(stop) V(vin) I(Lwire)
+.meas tran minimum MIN V(sys) FROM 1m TO 51m
+.meas tran alarme MAX V(stop)
+.meas tran demande AVG I(Lwire) FROM 50m TO 50.9m
+.meas tran maxligne MAX I(Lwire)
+.end

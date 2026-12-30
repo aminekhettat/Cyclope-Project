@@ -1,0 +1,6 @@
+.subckt modules rail g params: stress=1
+Besp rail g I=V(cpu,g)*limit(V(rail,g)/2.9,0,1)
+Bcam rail g I=V(cam,g)*limit(V(rail,g)/2.9,0,1)
+Vcpu cpu g PWL(0 0 1.2m 0 1.21m 95m 1.4m 95m 1.401m 355m 1.6m 355m 1.601m {95m+205m*stress} 1.8m {95m+205m*stress} 1.8002m {355m+405m*stress} 2m {355m+405m*stress} 2.0002m {95m+205m*stress})
+Vcam cam g PWL(0 0 1.2m 0 1.21m 100m 1.4m 100m 1.401m 150m 1.6m 150m 1.601m 100m 1.8m 100m 1.8002m 150m 2m 150m 2.0002m 100m)
+.ends

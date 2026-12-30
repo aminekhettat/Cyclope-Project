@@ -1,0 +1,13 @@
+Cyclope - ligne I2C equivalente 50 kHz, drain ouvert
+.step param cap list 200p 400p
+.step param tirage list 3300 2200 2000
+Vcc cc 0 3.3
+Rpull cc sda {tirage}
+Cligne sda 0 {cap}
+Vcmd cmd 0 PULSE(0 3.3 1u 1n 1n 10u 20u)
+Sda sda 0 cmd 0 contact
+.model contact SW(Ron=25 Roff=1G Vt=1.65 Vh=.1)
+.tran 0 42u 0 2n
+.meas tran montee TRIG V(sda) VAL=.99 RISE=1 TARG V(sda) VAL=2.31 RISE=1
+.meas tran bas AVG V(sda) FROM 5u TO 9u
+.end

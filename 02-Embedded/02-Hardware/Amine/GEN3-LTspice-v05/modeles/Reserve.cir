@@ -1,0 +1,26 @@
+Cyclope v05 - pointe longue, regime etabli, pack use, 3.4 V de sortie
+.step param eoc list 3 3.2 3.4 3.7
+.step param charge list .453 .6 .75 .91
+Vcell oc 0 {eoc}
+Rcell oc pol .18
+Rpol pol bat .04
+Cpol pol bat .25
+Cbat bat 0 1u Rser=20m
+Raxp bat sys .12
+Csys sys 0 11u Rser=8m
+Baux sys 0 I=.12/max(V(sys),1)
+Rsw sys port .075
+Rwire port n .20052
+Lwire n vin 300n
+Cin vin 0 5u Rser=6m
+Vprofil p 0 PWL(0 .193 1m .193 1.02m {charge} 51m {charge} 51.02m .193)
+Bcharge vin 0 I=V(p)*3.40/(.85*max(V(vin),1.5))
+.tran 0 55m 0 20u
+.save V(sys) V(vin) I(Vcell) I(Lwire)
+.meas tran debut AVG V(sys) FROM 1.16m TO 1.19m
+.meas tran fin AVG V(sys) FROM 50m TO 50.9m
+.meas tran minimum MIN V(sys) FROM 1m TO 51m
+.meas tran entree MIN V(vin) FROM 1m TO 51m
+.meas tran courant MAX I(Lwire) FROM 1m TO 51m
+.meas tran continu AVG I(Lwire) FROM 50m TO 50.9m
+.end

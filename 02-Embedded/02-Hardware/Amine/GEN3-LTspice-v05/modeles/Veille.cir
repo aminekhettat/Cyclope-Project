@@ -1,0 +1,20 @@
+Cyclope v05 - 2 lignes au repos, batterie presente, camera arretee depuis longtemps
+.include BSS138.lib
+.step param actif list 1 0
+.step param fuite list 1k 10k 100k
+Vt tempin 0 25
+Vlo lo 0 {1.8*actif}
+Rlo lo a 2.2k
+Rhi rail b 2.2k
+Xq b lo a tempin BSS138
+Rlo2 lo a2 2.2k
+Rhi2 rail b2 2.2k
+Xq2 b2 lo a2 tempin BSS138
+Rrepos rail 0 {fuite}
+Crail rail 0 33u Rser=12m
+.tran 0 10u 0 100n
+.save V(rail) V(b) V(a) I(Vlo)
+.meas tran residu AVG V(rail) FROM 5u TO 10u
+.meas tran injection AVG -I(Vlo) FROM 5u TO 10u
+.meas tran sda AVG V(b) FROM 5u TO 10u
+.end

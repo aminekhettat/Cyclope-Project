@@ -1,0 +1,121 @@
+Cyclope v04 modeles moyens
+.param part=.5
+.step param niveau list 3 3.2
+.step param coin list 1 3
+.param pire=if(coin==1,0,1)
+.param eoc={niveau} ri={80m+100m*pire} rfet={75m+45m*pire} cs={22u-11u*pire} ci={10u-5u*pire} co={33u-16.5u*pire} rl={.11052+.09*pire} ll=300n ilim=0 tau={10u+10u*pire} eta=if(niveau>3.2,.9,.85)
+.include charges.lib
+* Cellule 1S, polarisation, BATFET actif et auxiliaires
+Vcell oc 0 PWL(0 0 50u {eoc})
+Rcell oc pol {ri}
+Rpol pol bat 40m
+Cpol pol bat 250m
+Raxp bat sys {rfet}
+Baux sys 0 I=.12*limit(V(sys)-1,0,1)/max(V(sys),1)
+Csys sys 0 {cs} Rser=8m
+
+.model esd D(Bv=6.4 Ibv=1m Rs=.9 Cjo=152p)
+* Contact + cuivre aller retour en serie
+* Bouton et logique de validation representes par une commande
+.include switch.lib
+Vautor enport 0 PWL(0 0 100u 0 101u 2.8)
+Xprot sys 0 enport 0 faute lim port TPS2553_TRANS
+Rlim lim 0 15k
+Rpull sys faute 10k
+Dport 0 port esd
+Vsonde port fil 0
+.save V(port) V(faute)
+.meas tran irush MAX I(Vsonde) FROM 0 TO 5m
+.meas tran pret WHEN V(vin)={niveau*.9} RISE=1
+.meas tran vport MIN V(port) FROM 6.8m TO 7m
+.meas tran chute_sw AVG V(sys,port) FROM 6.93m TO 6.99m
+Rligne fil bout {rl/2}
+Lligne bout vin {ll/2}
+Rret g mid {rl/2}
+Lret mid 0 {ll/2}
+Darr g vin esd
+Cin vin g {ci} Rser=6m
+Chf vin g 100n Rser=20m
+Cout out g {co} Rser=12m
+Cdec out g 100n Rser=20m
+
+Cbat bat 0 1u Rser=20m
+Vusb usb 0 0
+* Charge lineaire simplifiee avec supplement batterie par Raxp
+Bpath usb sys I=limit((V(usb)-V(sys))*10,0,min({ilim},max(0,I(Vsonde)+.12/max(V(sys),1)+limit((4.2-V(bat))*10,0,.4))))
+Vref ref g PWL(0 0 5.1m 0 6m {table(coin,1,3.309,2,3.22,3,3.40)})
+Bload demand g V=I(Vsense)
+Rf demand filtered 1k
+Cf filtered g {tau/1k}
+Bconv g gen I=limit((V(filtered,g)+2*(V(ref,g)-V(out,g)))*limit((V(vin,g)-1.8)*5,0,1),0,2)
+Vmon gen out 0
+Bin vin g I=I(Vmon)*max(V(out,g),0)/({eta}*max(V(vin,g),1))
+Rbleed out g 100k
+.include cam15.lib
+Vsense out rail 0
+Vena enld g PWL(0 0 6.02m 0 6.021m 3)
+Xcore enld g rail core nc1 TLV75515P_TRANS
+* XC6206P282 equivalent statique 250 mV a 100 mA, plafond indicatif
+Bxc rail ana I=limit(min((V(rail,g)-V(ana,g))/2.5,(2.8-V(ana,g))*20),0,.2)
+Irepos rail g 3u
+Rleak ana g 10Meg
+
+Ccore core g 1u Rser=10m
+Cana ana g 1u Rser=10m
+* Chargement seulement apres stabilisation des rails
+Vcpu cpu g PWL(0 0 6.2m 0 6.21m 95m 6.55m 95m 6.551m 355m 6.7m 355m 6.701m 300m 6.8m 300m 6.8002m 760m 7m 760m 7.0002m 300m)
+Vcam cam g PWL(0 0 6.5m 0 6.51m 98m 6.8m 98m 6.8002m 150m 7m 150m 7.0002m 98m)
+.meas tran tcore WHEN V(core,g)=1.425 RISE=1 TD=5m
+.meas tran tana WHEN V(ana,g)=2.66 RISE=1 TD=5m
+
+Besp rail g I=V(cpu,g)*limit(V(rail,g)/2.9,0,1)
+Bc core g I=V(cam,g)*{part}*limit(V(core,g)/1.4,0,1)
+Ba ana g I=V(cam,g)*(1-{part})*limit(V(ana,g)/2.6,0,1)
+.save V(core) V(ana) I(Bc) I(Ba)
+.meas tran vcore MIN V(core,g) FROM 6.5m TO 7.4m
+.meas tran vana MIN V(ana,g) FROM 6.5m TO 7.4m
+.meas tran plin AVG (V(out,g)-V(core,g))*I(Bc)+(V(out,g)-V(ana,g))*I(Ba) FROM 6.9m TO 6.99m
+
+.tran 0 7.4m 0 100n
+.save V(vin) V(out) V(bat) V(sys) I(Vcell) I(Vsense)
+.meas tran rx AVG I(Vsense) FROM 6.32m TO 6.39m
+.meas tran tx AVG I(Vsense) FROM 6.58m TO 6.65m
+.meas tran pic AVG I(Vsense) FROM 6.91m TO 6.99m
+.meas tran creux MIN V(out,g) FROM 6.4m TO 7.4m
+.meas tran haut MAX V(out,g) FROM 6.4m TO 7.4m
+.meas tran entree MIN V(vin,g) FROM 6.8m TO 7m
+.meas tran cellule AVG -I(Vcell) FROM 6.93m TO 6.99m
+
+.save I(Vsonde) I(Vusb)
+.meas tran source_min MIN V(sys) FROM 6.4m TO 7.4m
+.meas tran vmaxin MAX V(vin,g) FROM 6.2m TO 7.4m
+.meas tran watt AVG I(Vsonde)*I(Vsonde)*{rl} FROM 6.93m TO 6.99m
+.meas tran ibase AVG -I(Vcell) FROM 6.72m TO 6.79m
+.meas tran iusb AVG -I(Vusb) FROM 6.93m TO 6.99m
+.meas tran ibat_rx AVG -I(Vcell) FROM 6.32m TO 6.39m
+.meas tran ibat_tx AVG -I(Vcell) FROM 6.58m TO 6.65m
+.meas tran ligne AVG I(Vsonde) FROM 6.93m TO 6.99m
+.options method=gear cshunt=1p
+.meas tran defaut MIN V(faute) FROM 6.8m TO 7m
+.meas tran ichoc MAX I(Vsonde) FROM 6.8m TO 7m
+* Bus SDA, 2 sens, une transaction pendant la pointe
+.include BSS138.lib
+Vtemp tempin 0 25
+Vlo lo 0 1.8
+Rlo lo a 2.2k
+Rhi rail b 2.2k
+Ca a 0 30p
+Cb b g 200p
+Xq b lo a tempin BSS138
+Va cmd1 0 PULSE(0 3.3 6.91m 10n 10n 10u 1m)
+Vb cmd2 0 PULSE(0 3.3 6.93m 10n 10n 10u 1m)
+Sa a 0 cmd1 0 contact
+Sb b g cmd2 0 contact
+.model contact SW(Ron=25 Roff=1G Vt=1.65 Vh=.1)
+.save V(g) V(a) V(b)
+.meas tran gmax MAX V(g) FROM 6.8m TO 7.1m
+.meas tran gmin MIN V(g) FROM 6.8m TO 7.1m
+.meas tran bas_esp MIN V(b,g) FROM 6.915m TO 6.919m
+.meas tran bas_axp MAX V(a) FROM 6.935m TO 6.939m
+.meas tran tr TRIG V(b,g) VAL=.99 TD=6.919m RISE=1 TARG V(b,g) VAL=2.31 TD=6.919m RISE=1
+.end
