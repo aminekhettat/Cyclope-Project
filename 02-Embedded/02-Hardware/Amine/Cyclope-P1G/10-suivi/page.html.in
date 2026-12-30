@@ -1,0 +1,23 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cyclope P1G · Registre de validation</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:3vw;background:#f6f7f5;font:16px/1.5 system-ui;color:#172e36}
+header{border-top:5px solid #067264;padding-top:1em}small,h2{color:#056859;font-weight:650}h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.04em;line-height:1.08;margin:.35em 0}a{color:#005d76}nav{display:flex;flex-wrap:wrap;gap:1em}
+section{margin-top:24px}details{background:white;border:1px solid #d5dedc;margin:5px 0;border-radius:6px;overflow-wrap:anywhere}summary{cursor:pointer;padding:14px}summary span{display:block;color:#54646a;font-size:.88em;margin:4px 0 0 1.15em}details[open] summary{background:#e2f1ed}dl{padding:0 20px}dt{font-weight:bold;font-size:.9em;color:#07584d}dd{margin:2px 0 12px}
+form{display:flex;gap:12px;flex-wrap:wrap;background:#153b43;padding:15px;margin-top:22px;border-radius:8px;color:white;align-items:end}input,select,button{display:block;font:inherit;border:0;padding:8px;border-radius:4px;max-width:100%}label{max-width:100%}button{background:#a4ecce;color:#0b3937;cursor:pointer}output{padding:8px}li{overflow-wrap:anywhere}
+</style>
+<header><small>BLIND SYSTEMS · CYCLOPE GEN 3 / P1G</small>
+<h1>Registre de validation</h1>
+<p><strong>Étude sur banc.</strong> Aucun essai porté ni raccordement du capteur ou d’une cellule réelle. Les 55 scénarios restent ouverts. Les {{total}} cas LTspice des étapes postérieures à la revue initiale incluent les échecs.</p>
+<nav><a href="#risques">AMDEC</a><a href="#cycle">Cycle en V</a><a href="#bancs">Journaux</a><a href="../01-validation/Cyclope-P1G.pdf">Revue initiale</a><a href="../07-usb/prise.png">Vue de la prise</a><a href="../09-temperature/Reference.pdf">Schéma de charge</a></nav></header>
+<form id="tri"><label>Fonction<select id="fonction"><option value="">Toutes</option>{{options}}</select></label><label>Mot ou identifiant<input id="mot" type="search" placeholder="Ex. ESD, N1, sonde"></label><button type="reset">Réinitialiser</button><output id="compte" aria-live="polite"></output></form>
+<section id="risques"><h2>AMDEC · 55 scénarios</h2><p>La gravité S est prioritaire. Le nombre de priorité du risque (NPR) multiplie gravité, occurrence et difficulté de détection. Les notes sont des estimations initiales.</p>{{risques}}</section>
+<section id="cycle"><h2>Cycle en V · 27 obligations</h2><p>Ouvrir chaque ligne pour consulter le protocole et les critères d’acceptation.</p>{{obligations}}</section>
+<section id="bancs"><h2>Journaux LTspice</h2><p>Les filtres portent sur les deux registres ci-dessus. Les journaux sont toujours accessibles.</p><ul>{{bancs}}</ul></section>
+<script>
+const form=document.querySelector('form'),simplifier=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function filtrer(){let n=0;const f=document.querySelector('#fonction').value,q=simplifier(document.querySelector('#mot').value.trim());
+for(const d of document.querySelectorAll('details')){d.hidden=!!((f&&!d.dataset.f.split(' ').includes(f))||!simplifier(d.textContent).includes(q));if(!d.hidden)n++}
+document.querySelector('#compte').textContent=n+' fiches visibles'}
+form.oninput=filtrer;form.onchange=filtrer;form.onreset=()=>setTimeout(filtrer);form.onsubmit=e=>e.preventDefault();filtrer()
+</script></html>

@@ -4,6 +4,8 @@
 
 ## Parcours de lecture
 
+**Point d’entrée pour les élèves** · [Registre interactif hors ligne](10-suivi/index.html) · [Guide de vérification](10-suivi/README.md) · [AMDEC consolidée](10-suivi/AMDEC.csv)
+
 1. Lire les [besoins système](../Cyclope-P1F/Documents-R3/01-Systeme.md) puis le [rapport initial](01-validation/Cyclope-P1G.pdf). Il explique les arbitrages et les blocages.
 2. Choisir une fonction dans la [matrice du cycle en V](01-validation/Mesures/CycleV.csv). Identifier le critère associé et les [modes de défaillance](01-validation/AMDEC.pdf).
 3. Rejouer les [bancs et contrôles](01-validation/LIRE.md). Comparer les résultats et expliquer les limites avant de proposer une modification.
@@ -22,5 +24,6 @@
 |07 · [Prise et coque](07-usb/README.md)|KiCad, Blender, 324 combinaisons et 12 essais LTspice|9/12 gabarits au nominal. Retrait du surmoulage proposé ≥ 0,7 mm. Dix erreurs ERC sur U1.|
 |08 · [Charge et jauge](08-charge/README.md)|Schéma isolé, 153 cas LTspice|BQ24074 et MAX17048 à l’étude. La CTN seule dépasse la plage supposée dans 24 cas sur 27.|
 |09 · [Fenêtre de température](09-temperature/README.md)|Deux ERC, 1 056 cas LTspice et 3 072 calculs indépendants|Référence fixe retenue pour étude. Deux défauts simples neutralisent la seconde protection.|
+|10 · [Registre de vérification](10-suivi/README.md)|55 scénarios et 27 obligations|Suivi des preuves par fonction. Aucune clôture matérielle sur une simulation seule.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
