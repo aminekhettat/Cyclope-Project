@@ -1,0 +1,36 @@
+Cyclope 07 - independent load steps on extracted PCB resistances
+.step param carte list 0 1
+.step param deg list 20 70
+.step param tension list 3.2 3.5 4.2
+.param f={1+.00393*(deg-20)}
+.param rBAT={1m*f*table(carte,0,58.04463,1,58.04463)}
+.param rVSYS={1m*f*table(carte,0,16.26512,1,16.26512)}
+.param rUSB5={1m*f*table(carte,0,20.52603,1,20.52603)}
+.param rVBUS={1m*f*table(carte,0,57.34521,1,56.85026)}
+.param rV33={1m*f*table(carte,0,70.19529,1,70.19559)}
+* Independent sources, stress at forced current. Not simultaneous operation.
+Vpack bat 0 {tension}
+Rpack bat j3 .22
+Rbec j3 pmic {rBAT}
+Rfet pmic sys .06
+Rin sys in {rVSYS}
+Istep in 0 PWL(0 .08 1m .08 1.01m 1.2 3m 1.2 3.01m .08)
+Cin in 0 60u Rser=15m
+Vusb j1 0 4.75
+Rusb j1 ef {rUSB5}
+Ref ef protected .028
+Rpmic protected vbus {rVBUS}
+Iusb vbus 0 PWL(0 .1 1m .1 1.01m 1.307 3m 1.307 3.01m .1)
+Cvbus vbus 0 10u Rser=10m
+* Inject former regulator minimum as conservative source plateau
+Vreg out 0 3.167621
+Rrail out module {rV33}
+Icpu module 0 PWL(0 .065 1m .065 1.01m .858 3m .858 3.01m .065)
+Ccpu module 0 10u Rser=12m
+.tran 0 4m 0 1u
+.meas tran convertisseur MIN V(in)
+.meas tran chargeur MIN V(vbus)
+.meas tran module MIN V(module)
+.meas tran pertebat MAX V(j3,pmic)
+.meas tran dissipation MAX V(j3,pmic)*I(Rbec)
+.end

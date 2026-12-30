@@ -19,5 +19,6 @@
 |05 · [Verrou de marche](05-verrou/README.md)|Deux ERC, 144 cas LTspice|Isolation de SAFE améliorée. Deux démarrages sur six interrompus par la temporisation. Versions rejetées.|
 |06 · [Commande au relâchement](06-relachement/README.md)|108 cas LTspice, banc KiCad routé|Aucun départ avant relâchement observé. Coupure sur blocage en marche jusqu’à 10,05 s.|
 |06b · [Retours de masse](06-relachement/README.md#06b--révision-des-retours)|Deux couches, 12 cas LTspice|42 vias, DRC et parité sans défaut. Chute continue estimée comparable.|
+|07 · [Prise et coque](07-usb/README.md)|KiCad, Blender, 324 combinaisons et 12 essais LTspice|9/12 gabarits au nominal. Retrait du surmoulage proposé ≥ 0,7 mm. Dix erreurs ERC sur U1.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
