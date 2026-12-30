@@ -1,0 +1,18 @@
+P1G F6 F7 F8 - Fault screen for SYS, no battery or actual switch under test
+.step param sys list 3.2 4.4
+.step param cas list 0 1 2 3 4
+.step param source list .5 2 10
+.step param fil list .1 .5 2
+* 0 intended bench 1 wrong idle 2 wrong held 3 wrong reversed 4 partial short
+Vsys v 0 {sys}
+Rs v j {source}
+Rc j h {fil}
+R1 h pb 68
+Rcontact pb 0 {if(cas==2,.2,1G)}
+Rdef h 0 {if(cas==3,.1,if(cas==4,100,1G))}
+Rcharge h 0 {if(cas==0,2800,1G)}
+.tran 0 1m 0 10u
+.meas tran courant AVG -I(Vsys)
+.meas tran perte AVG V(h,pb)*I(R1)
+.meas tran tension AVG V(h)
+.end

@@ -4,7 +4,7 @@
 
 ## Parcours de lecture
 
-**Point d’entrée pour les élèves** · [Maquette actuelle](22-maintien/Cyclope-Maintien.blend) · [Inventaire actuel](21-humidite/achats.csv) · [Décisions et limites](20-reception/README.md) · [Registre interactif hors ligne](10-suivi/index.html) · [Guide de vérification](10-suivi/README.md) · [AMDEC consolidée](10-suivi/AMDEC.csv)
+**Point d’entrée pour les élèves** · [Maquette actuelle](24-detrompage/Cyclope-Verrou.blend) · [Inventaire actuel](21-humidite/achats.csv) · [Décisions et limites](20-reception/README.md) · [Registre interactif hors ligne](10-suivi/index.html) · [Guide de vérification](10-suivi/README.md) · [AMDEC consolidée](10-suivi/AMDEC.csv)
 
 1. Lire les [besoins système](../Cyclope-P1F/Documents-R3/01-Systeme.md) puis le [rapport initial](01-validation/Cyclope-P1G.pdf). Il explique les arbitrages et les blocages.
 2. Choisir une fonction dans la [matrice du cycle en V](01-validation/Mesures/CycleV.csv). Identifier le critère associé et les [modes de défaillance](01-validation/AMDEC.pdf).
@@ -37,5 +37,7 @@
 |20 · [Revue d’intégration](20-reception/README.md)|28 projets audités, 60 risques, 27 obligations|Les cartes restent des bancs séparés. Validation physique indispensable.|
 |21 · [Fuite sur la commande](21-humidite/README.md)|Quatre cartes et 624 simulations|68 Ω, 330 Ω et 100 nF retenus pour le banc. Échec à 100 Ω de fuite.|
 |22 · [Appuis et vibrations](22-maintien/README.md)|Blender, KiCad et 48 réponses fréquentielles LTspice|Portée libre de 20 mm. Le gonflement réel du pack reste à confirmer.|
+|23 · [Réception et preuves](20-reception/README.md)|Registre et contrôles sur archive|Le formulaire conserve la décision de revue.|
+|24 · [Détrompage](24-detrompage/README.md)|90 simulations, KiCad et gabarit Blender|Deux interfaces distinctes. Vérifier les cassettes et la continuité sur banc.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
