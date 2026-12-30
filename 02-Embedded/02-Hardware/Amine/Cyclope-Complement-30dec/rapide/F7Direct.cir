@@ -1,0 +1,15 @@
+Option directe, regime permanent
+.step param eoc list 3.2 3.7 4.2
+.step param courant list .453 .91
+Vpack oc 0 {eoc}
+Rpack oc sys .34
+Baux sys 0 I=.12/max(V(sys),1)
+Rsw sys source .075
+Rp source vin .14052
+Bcam vin 0 I=3.3*{courant}/(.9*max(V(vin),1.5))
+.tran 0 20u 0 1u
+.meas tran minimum MIN V(sys)
+.meas tran pack AVG -I(Vpack)
+.meas tran ligne AVG I(Rp)
+.meas tran arrivee AVG V(vin)
+.end

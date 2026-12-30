@@ -1,0 +1,28 @@
+Cyclope v05 - courant dans le retour, liaison 30 cm, 910 mA en sortie
+.include BSS138.lib
+.step param boucle list .11052 .1404 .20052
+.step param cap list 100p 200p 400p 600p
+.param amp={table(boucle,.11052,1.288,.1404,1.31,.20052,1.65)}
+Iret 0 g PWL(0 .55 2u .55 12u {amp} 60u {amp} 70u .55)
+Rret g n {boucle/2}
+Lret n 0 150n
+Vt tempin 0 25
+Vlo lo 0 1.8
+Vhi hi g 3.3
+Rlo lo a 2.2k
+Rhi hi b 2.2k
+Ca a 0 30p
+Cb b g {cap}
+Xq b lo a tempin BSS138
+Va cmd1 0 PULSE(0 3.3 20u 10n 10n 10u 100u)
+Vb cmd2 0 PULSE(0 3.3 40u 10n 10n 10u 100u)
+Sa a 0 cmd1 0 contact
+Sb b g cmd2 0 contact
+.model contact SW(Ron=25 Roff=1G Vt=1.65 Vh=.1)
+.tran 0 75u 0 10n
+.save V(a) V(b) V(g)
+.meas tran masse AVG V(g) FROM 15u TO 19u
+.meas tran bas_esp MIN V(b,g) FROM 25u TO 29u
+.meas tran bas_axp MAX V(a) FROM 45u TO 49u
+.meas tran tr TRIG V(b,g) VAL=.99 RISE=1 TARG V(b,g) VAL=2.31 RISE=1
+.end

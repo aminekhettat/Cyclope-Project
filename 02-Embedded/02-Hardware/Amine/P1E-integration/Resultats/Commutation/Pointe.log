@@ -1,0 +1,47 @@
+LTspice 26.2.1 for Windows
+Circuit: P1E-integration\Dossier\Commutation\Pointe.cir
+Start Time: Wed Dec 30 17:15:34 2026
+Options:method=trap reltol=.002 trtol=7
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.002
+trtol = 7
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+P1E-integration\Dossier\Commutation\Pointe.cir
+P1E-integration\Dossier\Commutation\TPS63802_TRANS.LIB
+
+dem: MAX(V(out))=3.46137070656 FROM 0 TO 0.0005
+pre: AVG(V(out))=3.21964096717 FROM 0.00054 TO 0.00056
+creux: MIN(V(out))=3.20186328888 FROM 0.000561 TO 0.000659
+haut: MAX(V(out))=3.44221138954 FROM 0.000561 TO 0.000659
+fin: AVG(V(out))=3.39400670065 FROM 0.00063 TO 0.000655
+bobine: MAX(I(L1))=2.71418499947 FROM 0 TO 0.000659
+minvin: MIN(V(vin))=2.59972143173 FROM 0.00054 TO 0.000625
+minout: MIN(V(out))=3.16815805435 FROM 0.00052 TO 0.000625
+maxl: MAX(I(L1))=2.03695654869 FROM 0.00054 TO 0.000625
+
+Total elapsed time: 345.092 seconds.

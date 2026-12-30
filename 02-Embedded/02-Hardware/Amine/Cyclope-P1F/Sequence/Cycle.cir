@@ -1,0 +1,86 @@
+P1F - sequence comparative
+.step param cas list 1 2 3 4 5 6 7 8 9 10 11 12
+.step param coin list 1 2
+.step param modef list 0 1
+.param k=if(coin==1,.95,1.05) td=if(coin==1,8m,64m)
+.param forceoff=if(cas==4,1,0) zoff=if(cas==5,1,0) stuck=if(cas==6,1,0)
+.param nodc=if(cas==7,1,0) bad=if(cas==8,1,0) glitch=if(cas==9,1,0)
+.param vb=if(cas==10,3,if(coin==1,3.2,4.2)) rb=if(cas==10,.55,.25)
+.param nosrc=if(cas==11,1,0) usb=if(cas==1,0,1)
+Vbat bat 0 {vb*(1-nosrc)}
+Vusb cable 0 PWL(0 {usb*4.7} 115m {usb*4.7} 115.1m {if(cas==2,4.7,0)} 131m {if(cas==2,4.7,0)} 131.1m {usb*4.7})
+Bcell 0 vin I=limit((V(bat)-V(vin))/rb,0,3)
+Busb 0 vin I=limit((V(cable)-V(vin))/.12,0,1.3)
+Csys vin 0 44u
+Rleak vin 0 100k
+Vrun run 0 PWL(0 0 1m 0 1.1m 1 154m 1 154.01m 0)
+Bdc 0 dc I=limit((min(V(vin),3.3*k)-V(dc))/.3,0,.4)*V(run)*(1-nodc)
+Cdc dc 0 22u
+Rbleed dc 0 {if(modef,1000,1Meg)}
+Rup dc en 10k
+Rdown en 0 100k
+Cen en 0 1n
+Vgate gate 0 PWL(0 1 {td+2m} 1 {td+2.01m} {stuck} 150m {stuck} 150.01m {1-zoff})
+Spg en 0 gate 0 pin
+.model pin SW(Ron={if(coin==1,100,500)} Roff=1G Vt=.5)
+Ileak en 0 .2u
+Bcmd cmd 0 V=limit((V(en)-1)*10,0,1)*limit((V(vin)-1.8)*5,0,1)
+Rsoft cmd ramp 1k
+Csoft ramp 0 100n
+Bdrive 0 out I=limit((3.31*V(ramp)-V(out))/.06,0,2)*V(cmd)
+Cout out 0 40u
+Rdis out 0 100k
+Bload out 0 I=V(amp)*limit(V(out)/2.8,0,1)
+Vamp amp 0 PWL(0 .01 88m .01 89m .065 110m .065 110.1m .762 135m .762 135.1m .065)
+Bdraw vin 0 I=limit((V(out)*I(Bdrive)/.85+V(dc)*I(Bdc)+V(run)*V(camload)*V(vin))/max(V(vin),1),0,3)+.005*limit(V(vin),0,1)
+Bpg pg 0 V=if(V(out)>3.14,if(V(cmd)>.5,V(out),0),0)
+Rreset pg rst 10k
+Crst rst 0 100n
+Bfast rst 0 I=if(V(pg)<1,max(0,V(rst)/100),0)
+Bready ready 0 V=if(V(rst)>2.5,if(V(pg)>2,1,0),0)
+Vio io0 0 PWL(0 0 3m 1.8)
+Va a0 0 PWL(0 0 91m 0 92m 2.8)
+Vc c0 0 PWL(0 0 3m 3.3 89m 3.3 90m {if(bad,3.3,1.5)} 120m {if(bad,3.3,1.5)} 120.01m {if(bad+glitch,3.3,1.5)})
+Vfw fw 0 PWL(0 0 93m 0 93.01m 1 140m 1 140.01m {forceoff})
+Vstep va 0 PWL(0 0 95m 0 95.01m 1)
+Vstep2 vc 0 PWL(0 0 97m 0 97.01m 1)
+Bok valid 0 V=if(V(c0)<1.56,if(V(c0)>1.44,1,0),0)
+Rmon valid sense 1k
+Cmon sense 0 1n
+Bgo go 0 V=V(ready)*V(fw)*(1-bad)*if(modef,if(V(sense)>.5,1,0),1)
+Bga ga 0 V=V(go)*V(va)
+Bgc gc 0 V=V(go)*V(vc)
+.model ls SW(Ron=.15 Roff=100Meg Vt=.5)
+.model qod SW(Ron=100 Roff=100Meg Vt=-.5)
+.subckt channel src dest ctl run
+Bsrc s 0 V=V(src)*V(run)
+Srail s dest ctl 0 ls
+Sdis dest 0 0 ctl qod
+Cdec dest 0 2.2u
+.ends
+Xio io0 io go run channel
+Xa a0 ana ga run channel
+Xc c0 core gc run channel
+Bback out io I=if(cas==12,if(modef,0,max((V(out)-V(io)-.35)/100,0)),0)
+Vactive active 0 PWL(0 0 105m 0 105.1m 1 139m 1 139.1m 0)
+Bcam camload 0 V=V(active)*V(gc)*.15
+Bcore core 0 I=V(camload)*.64*limit(V(core),0,1)
+Bana ana 0 I=V(camload)*.2933*limit(V(ana),0,1)
+Bio io 0 I=V(camload)*.0667*limit(V(io),0,1)
+.options method=gear reltol=.002
+.tran 0 220m 0 20u
+.save V(en) V(dc) V(vin) V(out) V(rst) V(io) V(ana) V(core) V(ready) V(go) I(Bcell) I(Busb)
+.meas tran boot MIN V(out) FROM 83m TO 88m
+.meas tran high MIN V(en) FROM 83m TO 88m
+.meas tran low MAX V(en) FROM 210m TO 220m
+.meas tran stop MAX V(out) FROM 210m TO 220m
+.meas tran cpu MIN V(out) FROM 110m TO 135m
+.meas tran inputmin MIN V(vin) FROM 110m TO 135m
+.meas tran before MAX V(io) FROM 0 TO 92m
+.meas tran worst MAX V(core)
+.meas tran coeur MIN V(core) FROM 106m TO 118m
+.meas tran analog MIN V(ana) FROM 106m TO 118m
+.meas tran logic MIN V(io) FROM 106m TO 118m
+.meas tran ib MAX I(Bcell) FROM 110m TO 135m
+.meas tran apres MAX V(core) FROM 153m TO 154m
+.end

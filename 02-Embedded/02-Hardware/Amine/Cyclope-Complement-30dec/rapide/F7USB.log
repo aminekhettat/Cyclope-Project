@@ -1,0 +1,110 @@
+LTspice 26.2.1 for Windows
+Circuit: Cyclope-Complement-30dec\essais\F7USB.cir
+Start Time: Wed Dec 30 02:32:01 2026
+
+.step eoc=3.2 courant=0.453 pont=0.005
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.7 courant=0.453 pont=0.005
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=4.2 courant=0.453 pont=0.005
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.2 courant=0.91 pont=0.005
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.7 courant=0.91 pont=0.005
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=4.2 courant=0.91 pont=0.005
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.2 courant=0.453 pont=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.7 courant=0.453 pont=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=4.2 courant=0.453 pont=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.2 courant=0.91 pont=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.7 courant=0.91 pont=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=4.2 courant=0.91 pont=0.025
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Cyclope-Complement-30dec\essais\F7USB.cir
+
+
+Measurement: minimum
+  step	MIN(V(sys))	FROM	TO
+     1	2.96977972984	0	2e-05
+     2	3.50493097305	0	2e-05
+     3	4.03036165237	0	2e-05
+     4	2.70664620399	0	2e-05
+     5	3.29470252991	0	2e-05
+     6	3.85347247124	0	2e-05
+     7	2.95591974258	0	2e-05
+     8	3.49347758293	0	2e-05
+     9	4.02055168152	0	2e-05
+    10	2.68944382668	0	2e-05
+    11	3.2815682888	0	2e-05
+    12	3.8426668644	0	2e-05
+
+Measurement: pack
+  step	AVG(-I(Vpack))	FROM	TO
+     1	0.677118659019	0	2e-05
+     2	0.573732614517	0	2e-05
+     3	0.498936146498	0	2e-05
+     4	1.45104074478	0	2e-05
+     5	1.19205105305	0	2e-05
+     6	1.01919865608	0	2e-05
+     7	0.717882871628	0	2e-05
+     8	0.607418894768	0	2e-05
+     9	0.527789354324	0	2e-05
+    10	1.50163567066	0	2e-05
+    11	1.23068130016	0	2e-05
+    12	1.05097973347	0	2e-05
+
+Measurement: ligne
+  step	AVG(-I(Vboost))	FROM	TO
+     1	0.335360765457	0	2e-05
+     2	0.335360765457	0	2e-05
+     3	0.335360765457	0	2e-05
+     4	0.680341660976	0	2e-05
+     5	0.680341660976	0	2e-05
+     6	0.680341660976	0	2e-05
+     7	0.335360765457	0	2e-05
+     8	0.335360765457	0	2e-05
+     9	0.335360765457	0	2e-05
+    10	0.680341660976	0	2e-05
+    11	0.680341660976	0	2e-05
+    12	0.680341660976	0	2e-05
+
+Measurement: arrivee
+  step	AVG(V(vin))	FROM	TO
+     1	4.95287513733	0	2e-05
+     2	4.95287513733	0	2e-05
+     3	4.95287513733	0	2e-05
+     4	4.90439844131	0	2e-05
+     5	4.90439844131	0	2e-05
+     6	4.90439844131	0	2e-05
+     7	4.95287513733	0	2e-05
+     8	4.95287513733	0	2e-05
+     9	4.95287513733	0	2e-05
+    10	4.90439844131	0	2e-05
+    11	4.90439844131	0	2e-05
+    12	4.90439844131	0	2e-05
+
+Total elapsed time: 7.892 seconds.

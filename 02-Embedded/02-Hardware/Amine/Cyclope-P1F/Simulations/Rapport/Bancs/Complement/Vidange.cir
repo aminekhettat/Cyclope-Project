@@ -1,0 +1,9 @@
+After high impedance shutdown of buck. Equivalent starting voltage, conservative open load
+.step param r list 47 100 1000 100000
+.step param c list 32u 40u 60u
+Cout out 0 {c} ic=3.6
+Rdump out 0 {r}
+.tran 0 {3*r*c} 0 {r*c/200} uic
+.meas tran bas WHEN V(out)=.4 FALL=1
+.meas tran pic MAX I(Rdump)
+.end

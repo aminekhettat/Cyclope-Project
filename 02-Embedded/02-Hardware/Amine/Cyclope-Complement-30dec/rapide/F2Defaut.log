@@ -1,0 +1,64 @@
+LTspice 26.2.1 for Windows
+Circuit: Cyclope-Complement-30dec\essais\F2Defaut.cir
+Start Time: Wed Dec 30 02:31:03 2026
+
+.step fuite=5 protection=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Per .tran options, skipping operating point for transient analysis.
+
+.step fuite=10 protection=0
+
+.step fuite=50 protection=0
+
+.step fuite=100 protection=0
+
+.step fuite=5 protection=1
+
+.step fuite=10 protection=1
+
+.step fuite=50 protection=1
+
+.step fuite=100 protection=1
+
+Files loaded:
+Cyclope-Complement-30dec\essais\F2Defaut.cir
+
+
+Measurement: hausse
+  step	MAX(V(dt))	FROM	TO
+     1	177.590164185	0	30
+     2	92.8327102661	0	30
+     3	19.2528915405	0	30
+     4	9.67067623138	0	30
+     5	10.0076446533	0	30
+     6	10.0037975311	0	30
+     7	10.00045681	0	30
+     8	9.67067623138	0	30
+
+Measurement: pic
+  step	MAX(-I(Vbat))	FROM	TO
+     1	0.803059279919	0	30
+     2	0.410557180643	0	30
+     3	0.0836153700948	0	30
+     4	0.0419036224484	0	30
+     5	0.803059279919	0	30
+     6	0.410557180643	0	30
+     7	0.0836153700948	0	30
+     8	0.0419036224484	0	30
+
+Measurement: restant
+  step	AVG(V(b))	FROM	TO
+     1	4.0152964592	29	30
+     2	4.10557174683	29	30
+     3	4.18076848984	29	30
+     4	4.19036197662	29	30
+     5	2.10210000518e-08	29	30
+     6	4.20420001035e-08	29	30
+     7	2.10209989859e-07	29	30
+     8	4.19036197662	29	30
+
+Total elapsed time: 16.302 seconds.

@@ -1,0 +1,27 @@
+LTspice 26.2.1 for Windows
+Circuit: P1E-integration\Dossier\Commutation\Aval.cir
+Start Time: Wed Dec 30 17:21:24 2026
+Options:method=trap reltol=.002 trtol=7
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.002
+trtol = 7
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+P1E-integration\Dossier\Commutation\Aval.cir
+P1E-integration\Dossier\Commutation\cam28.lib
+P1E-integration\Dossier\Commutation\io18.lib
+P1E-integration\Dossier\Commutation\cam15.lib
+
+cpu_min: MIN(V(cpu))=3.13787651062 FROM 0.00747 TO 0.007717
+ana_min: MIN(V(ana))=2.80521702766 FROM 0.00747 TO 0.007717
+dig_min: MIN(V(dig))=1.80508637428 FROM 0.00747 TO 0.007717
+coeur_min: MIN(V(core))=1.49480938911 FROM 0.00747 TO 0.007717
+moyenne: AVG(I(Vsense))=0.925197883393 FROM 0.0076 TO 0.00768
+pointe: MAX(I(Vsense))=1.45993971825 FROM 0.00747 TO 0.007717
+
+Total elapsed time: 2.681 seconds.

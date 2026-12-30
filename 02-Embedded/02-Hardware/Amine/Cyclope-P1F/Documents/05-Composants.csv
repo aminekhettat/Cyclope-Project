@@ -1,0 +1,106 @@
+﻿Repère;Valeur P1E;Candidat;Code catalogue;Réseaux;Bloc;Fonctions;Essais;Justification
+C1;1u;CL05A105KA5NQNC;C52923;BAT, GND;B2;F1 F5 F7;V1 V5 V7;Découpler la broche batterie du gestionnaire
+C10;22u;CL21A226MAQNNNE;C45783;GND, V33;B4;F2 F7;V2 V7;Réduire le creux pendant une rafale, vérifier la capacité sous polarisation et la stabilité
+C11;22u;CL21A226MAQNNNE;C45783;GND, V33;B4;F2 F7;V2 V7;Réduire le creux pendant une rafale, vérifier la capacité sous polarisation et la stabilité
+C12;1u;CL05A105KA5NQNC;C52923;ESP_EN, GND;B4;F2 F7;V2 V7;Retarder le relâchement du reset, intégrer la condition PG et une décharge rapide
+C14;2u2;CL05A225MQ5NSNC;C12530;GND, V15;B5;F3 F6 F7;V3 V6 V7;Stabiliser chaque sortie caméra sous échelon de charge, répartir entre régulateur et interrupteur
+C16;2u2;CL05A225MQ5NSNC;C12530;GND, V28;B5;F3 F6 F7;V3 V6 V7;Stabiliser chaque sortie caméra sous échelon de charge, répartir entre régulateur et interrupteur
+C17;100n;CL05B104KO5NNNC;C1525;GND, V28;B5;F3 F6 F7;V3 V6 V7;Fermer localement le trajet haute fréquence de chaque domaine caméra
+C18;100n;CL05B104KO5NNNC;C1525;GND, V15;B5;F3 F6 F7;V3 V6 V7;Fermer localement le trajet haute fréquence de chaque domaine caméra
+C19;100n;CL05B104KO5NNNC;C1525;GND, VIO;B5;F3 F6 F7;V3 V6 V7;Fermer localement le trajet haute fréquence de chaque domaine caméra
+C2;22u;CL21A226MAQNNNE;C45783;GND, VSYS;B2;F1 F5 F7;V1 V5 V7;Partager la réserve d’énergie de VSYS pendant les transferts de source
+C20;100n;CL05B104KO5NNNC;C1525;GND, VSYS;B2;F1 F5 F7;V1 V5 V7;Dériver les fronts rapides sur VSYS près du gestionnaire
+C21;10u;CL21A106KAYNNNE;C15850;GND, V33;B6;F3 F4 F9;V3 V4 V9;Soutenir localement le module pendant les pointes radio et les fronts rapides
+C22;100n;CL05B104KO5NNNC;C1525;GND, V33;B6;F3 F4 F9;V3 V4 V9;Soutenir localement le module pendant les pointes radio et les fronts rapides
+C25;1u 6V3 min;CL05A105KA5NQNC;C52923;GND, VREF;B2;F1 F5 F7;V1 V5 V7;Stabiliser la référence analogique de U1
+C26;2u2;CL05A225MQ5NSNC;C12530;GND, VMID;B2;F1 F5 F7;V1 V5 V7;Découpler VMID, confirmer capacité et câblage selon mode de charge
+C27;1u;CL05A105KA5NQNC;C52923;GND, VRTC;B2;F1 F5 F7;V1 V5 V7;Stabiliser le domaine RTC maintenu en veille
+C28;2u2;CL05A225MQ5NSNC;C12530;GND, VLOGIC;B3;F2 F7 F8;V2 V7 V8;Stabiliser ALDO4, réévaluer si la voie est supprimée
+C29;2u2;CL05A225MQ5NSNC;C12530;GND, VIO;B5;F3 F6 F7;V3 V6 V7;Stabiliser chaque sortie caméra sous échelon de charge, répartir entre régulateur et interrupteur
+C3;22u;CL21A226MAQNNNE;C45783;GND, VSYS;B2;F1 F5 F7;V1 V5 V7;Partager la réserve d’énergie de VSYS pendant les transferts de source
+C30;10u;CL10A106KP8NNNC;C19702;GND, VSYS;B2;F1 F5 F7;V1 V5 V7;Répartir le découplage des entrées alimentées par VSYS, vérifier utilité et implantation de chaque capacité après choix des voies
+C31;10u;CL10A106KP8NNNC;C19702;GND, VSYS;B2;F1 F5 F7;V1 V5 V7;Répartir le découplage des entrées alimentées par VSYS, vérifier utilité et implantation de chaque capacité après choix des voies
+C32;10u;CL10A106KP8NNNC;C19702;GND, VSYS;B2;F1 F5 F7;V1 V5 V7;Répartir le découplage des entrées alimentées par VSYS, vérifier utilité et implantation de chaque capacité après choix des voies
+C33;10u;CL10A106KP8NNNC;C19702;GND, VSYS;B2;F1 F5 F7;V1 V5 V7;Répartir le découplage des entrées alimentées par VSYS, vérifier utilité et implantation de chaque capacité après choix des voies
+C34;10u;CL10A106KP8NNNC;C19702;GND, VSYS;B2;F1 F5 F7;V1 V5 V7;Répartir le découplage des entrées alimentées par VSYS, vérifier utilité et implantation de chaque capacité après choix des voies
+C35;10u;CL10A106KP8NNNC;C19702;GND, VSYS;B2;F1 F5 F7;V1 V5 V7;Répartir le découplage des entrées alimentées par VSYS, vérifier utilité et implantation de chaque capacité après choix des voies
+C36;220n 25V;CC0402KRX5R8BB224;C326836;GND, USB5;B1;F1 F5 F9;V1 V5 V9;Découpler localement l’amont avec une capacité limitée à l’insertion
+C37;3n3 C0G;GRM1555C1H332JE01D;C1518207;DVDT, GND;B1;F1 F5 F9;V1 V5 V9;Régler la rampe de U2 pour limiter le courant de charge des capacités aval
+C4;10u;CL21A106KAYNNNE;C15850;GND, VBUS;B1;F1 F5 F9;V1 V5 V9;Stabiliser VBUS après protection à l’entrée du chargeur
+C5;10u;CL21A106KAYNNNE;C15850;GND, VSYS;B4;F2 F7;V2 V7;Fournir le courant pulsé d’entrée du convertisseur
+C6;10u;CL21A106KAYNNNE;C15850;GND, VSYS;B4;F2 F7;V2 V7;Fournir le courant pulsé d’entrée du convertisseur
+C7;100n;CL05B104KO5NNNC;C1525;GND, VSYS;B4;F2 F7;V2 V7;Réduire la boucle haute fréquence à l’entrée
+C8;100n;CL05B104KO5NNNC;C1525;GND, V33;B4;F2 F7;V2 V7;Absorber les composantes rapides en sortie
+C9;22u;CL21A226MAQNNNE;C45783;GND, V33;B4;F2 F7;V2 V7;Réduire le creux pendant une rafale, vérifier la capacité sous polarisation et la stabilité
+D1;TPD1E05U06DPYR;TPD1E05U06DPYR;C436349;GND, USB_DP;B1;F1 F5 F9;V1 V5 V9;Dériver les décharges sur la paire USB avec faible capacité
+D2;TPD1E05U06DPYR;TPD1E05U06DPYR;C436349;GND, USB_DM;B1;F1 F5 F9;V1 V5 V9;Dériver les décharges sur la paire USB avec faible capacité
+D3;TPD1E10B06DPYR;TPD1E10B06DPYR;C48260;CC1, GND;B1;F1 F5 F9;V1 V5 V9;Protéger séparément les deux contacts de configuration réversibles
+D4;TPD1E10B06DPYR;TPD1E10B06DPYR;C48260;CC2, GND;B1;F1 F5 F9;V1 V5 V9;Protéger séparément les deux contacts de configuration réversibles
+D5;TPD1E10B06DPYR;TPD1E10B06DPYR;C48260;GND, USB5;B1;F1 F5 F9;V1 V5 V9;Écrêter les impulsions sur le 5 V avant U2, vérifier dissipation en défaut permanent
+D6;TPD1E10B06DPYR;TPD1E10B06DPYR;C48260;GND, PWRON;B3;F2 F7 F8;V2 V7 V8;Dériver les décharges du bouton de marche
+D7;TPD1E10B06DPYR;TPD1E10B06DPYR;C48260;BTN2, GND;B7;F8;V8;Évacuer les décharges des boutons secondaires
+D8;TPD1E10B06DPYR;TPD1E10B06DPYR;C48260;BTN3, GND;B7;F8;V8;Évacuer les décharges des boutons secondaires
+D9;Ambre 0603;BL-HJC36G-AV-TRB;C165983;GND, LED_A;B7;F8;V8;Indiquer visuellement l’état et l’acquisition sans éblouir la caméra
+J1;TYPE-C-31-M-12;TYPE-C-31-M-12;C165948;CC1, CC2, GND, USB5, USB_DM, USB_DP;B1;F1 F5 F9;V1 V5 V9;Recevoir énergie et données dans les deux orientations du câble
+J2;DCM3M120M7 • côté nappe;FH12-24S-0.5SH(55);C202112;D0, D1, D2, D3, D4, D5, D6, D7, GND, HREF, MCLK, PCLK, PWDN, RESET, SIO_C, SIO_D, V15, V28, VIO, VSYNC;B5;F3 F6 F7;V3 V6 V7;Recevoir les 24 contacts de la nappe, vérifier face active, verrouillage et contact 1
+J3;B3B-PH-SM4-TB(LF)(SN);B3B-PH-SM4-TB(LF)(SN);C160353;BAT, GND, TS;B2;F1 F5 F7;V1 V5 V7;Raccorder sans soudure le pack, sa sonde et la masse
+L1;470n DFE201610P à qualifier;DFE201610P-R47M=P2;C882980;LX1, LX2;B4;F2 F7;V2 V7;Stocker et transférer l’énergie de commutation, vérifier saturation à chaud et résistance série
+R1;5k1;0402WGF5101TCE;C25905;CC1, GND;B1;F1 F5 F9;V1 V5 V9;Signaler le rôle de consommateur sur chaque orientation, sans mesure du courant autorisé
+R10;91k 0.1%;RT0402BRD0791KL;C852952;FB, GND;B4;F2 F7;V2 V7;Fixer le retour de régulation à environ 3,31 V, vérifier la précision cumulée
+R11;100k;0402WGF1003TCE;C25741;PG, V33;B4;F2 F7;V2 V7;Tirer la sortie PG à drain ouvert, valeur à revoir avec la temporisation
+R12;2k2;0402WGF2201TCE;C25879;SDA, V33;B6;F3 F4 F9;V3 V4 V9;Rappeler le bus de U1 à 3,3 V, vérifier niveaux et injection hors tension
+R13;2k2;0402WGF2201TCE;C25879;SCK, V33;B6;F3 F4 F9;V3 V4 V9;Rappeler le bus de U1 à 3,3 V, vérifier niveaux et injection hors tension
+R14;10k;0402WGF1002TCE;C25744;ESP_EN, V33;B4;F2 F7;V2 V7;Retarder le relâchement du reset, intégrer la condition PG et une décharge rapide
+R15;10k;0402WGF1002TCE;C25744;BOOT, V33;B6;F3 F4 F9;V3 V4 V9;Maintenir le démarrage normal et permettre la récupération via BOOT
+R16;10k 0.1%;RT0402BRD0710KL;C190095;GND, UV;B1;F1 F5 F9;V1 V5 V9;Établir le seuil de sous-tension par le pont UV
+R17;34k8 0.1%;RT0402BRD0734K8L;C852732;OV, USB5;B1;F1 F5 F9;V1 V5 V9;Établir le seuil haut du pont OV, nominal 5,376 V à vérifier aux tolérances
+R18;10k 0.1%;RT0402BRD0710KL;C190095;GND, OV;B1;F1 F5 F9;V1 V5 V9;Établir le seuil haut du pont OV, nominal 5,376 V à vérifier aux tolérances
+R19;22;0402WGF220JTCE;C25092;DP, USB_DP;B6;F3 F4 F9;V3 V4 V9;Amortir les fronts USB et préserver la symétrie des deux lignes
+R2;5k1;0402WGF5101TCE;C25905;CC2, GND;B1;F1 F5 F9;V1 V5 V9;Signaler le rôle de consommateur sur chaque orientation, sans mesure du courant autorisé
+R20;22;0402WGF220JTCE;C25092;DM, USB_DM;B6;F3 F4 F9;V3 V4 V9;Amortir les fronts USB et préserver la symétrie des deux lignes
+R21;10k;0402WGF1002TCE;C25744;BTN2, V33;B7;F8;V8;Garantir un repos haut pour chaque bouton secondaire
+R22;10k;0402WGF1002TCE;C25744;BTN3, V33;B7;F8;V8;Garantir un repos haut pour chaque bouton secondaire
+R23;1k5;0402WGF1501TCE;C25867;LED_A, LED_CMD;B7;F8;V8;Limiter le courant du témoin et ajuster sa luminosité
+R24;4k7;0402WGF4701TCE;C25900;SIO_C, VIO;B5;F3 F6 F7;V3 V6 V7;Rappeler les lignes SCCB vers le domaine caméra pour éviter une injection depuis V33
+R25;4k7;0402WGF4701TCE;C25900;SIO_D, VIO;B5;F3 F6 F7;V3 V6 V7;Rappeler les lignes SCCB vers le domaine caméra pour éviter une injection depuis V33
+R26;10k;0402WGF1002TCE;C25744;GND, IO3_PD;B6;F3 F4 F9;V3 V4 V9;Définir l’état au reset, vérifier les broches de configuration et la tension mémoire avant montage
+R27;10k;0402WGF1002TCE;C25744;GND, IO46_PD;B6;F3 F4 F9;V3 V4 V9;Définir l’état au reset, vérifier les broches de configuration et la tension mémoire avant montage
+R28;10k;0402WGF1002TCE;C25744;GND, IO45_PD;B6;F3 F4 F9;V3 V4 V9;Définir l’état au reset, vérifier les broches de configuration et la tension mémoire avant montage
+R29;10k;0402WGF1002TCE;C25744;GND, IO39_PD;B6;F3 F4 F9;V3 V4 V9;Éviter des entrées flottantes, revoir en cas de réaffectation GPIO ou diagnostic
+R3;2k55 1%;0402WGF2551TCE;C95596;GND, ILIM;B1;F1 F5 F9;V1 V5 V9;Fixer le seuil nominal de disjonction à environ 1,307 A
+R30;10k;0402WGF1002TCE;C25744;GND, IO41_PD;B6;F3 F4 F9;V3 V4 V9;Éviter des entrées flottantes, revoir en cas de réaffectation GPIO ou diagnostic
+R31;10k;0402WGF1002TCE;C25744;GND, IO42_PD;B6;F3 F4 F9;V3 V4 V9;Éviter des entrées flottantes, revoir en cas de réaffectation GPIO ou diagnostic
+R32;0R;0402WGF0000TCE;C17168;MCLK, MCLK_ESP;B5;F3 F6 F7;V3 V6 V7;Permettre isolation en diagnostic et adaptation série de l’horloge ou du reset, aucune translation à zéro ohm
+R33;0R;0402WGF0000TCE;C17168;RESET, RESET_ESP;B5;F3 F6 F7;V3 V6 V7;Permettre isolation en diagnostic et adaptation série de l’horloge ou du reset, aucune translation à zéro ohm
+R4;24k9 0.1%;RT0402BRD0724K9L;C852664;USB5, UV;B1;F1 F5 F9;V1 V5 V9;Établir le seuil de sous-tension par le pont UV
+R5;100k;0402WGF1003TCE;C25741;GND, VLOGIC;B3;F2 F7 F8;V2 V7 V8;Rappeler VLOGIC à zéro, réaffectation à EN à étudier après séparation de ALDO4
+R6;4k7;0402WGF4701TCE;C25900;IRQ, VLOGIC;B3;F2 F7 F8;V2 V7 V8;Tirer IRQ au niveau haut, revoir la source de rappel et le raccordement à U4
+R9;511k 1%;0402WGF5113TCE;C64042;FB, V33;B4;F2 F7;V2 V7;Fixer le retour de régulation à environ 3,31 V, vérifier la précision cumulée
+SW1;KMR232NGULCLFS;KMR232NGULCLFS;C221681;GND, PWRON;B3;F2 F7 F8;V2 V7 V8;Transmettre la demande mécanique à PWRON, ajouter une prise en compte autonome par le verrou
+SW2;KMR232NGULCLFS;KMR232NGULCLFS;C221681;BTN2, GND;B7;F8;V8;Déclencher les deux commandes secondaires avec retour mécanique
+SW3;KMR232NGULCLFS;KMR232NGULCLFS;C221681;BTN3, GND;B7;F8;V8;Déclencher les deux commandes secondaires avec retour mécanique
+TP1;UART_RX;;;UART_RX;B9;F9;V9;Accès de banc à UART_RX pour observer le signal sans sonder les broches du circuit
+TP10;USB5;;;USB5;B9;F9;V9;Accès de banc à USB5 pour observer le signal sans sonder les broches du circuit
+TP11;VBUS;;;VBUS;B9;F9;V9;Accès de banc à VBUS pour observer le signal sans sonder les broches du circuit
+TP12;BAT;;;BAT;B9;F9;V9;Accès de banc à BAT pour observer le signal sans sonder les broches du circuit
+TP13;VSYS;;;VSYS;B9;F9;V9;Accès de banc à VSYS pour observer le signal sans sonder les broches du circuit
+TP14;VIO;;;VIO;B9;F9;V9;Accès de banc à VIO pour observer le signal sans sonder les broches du circuit
+TP15;V28;;;V28;B9;F9;V9;Accès de banc à V28 pour observer le signal sans sonder les broches du circuit
+TP16;V15;;;V15;B9;F9;V9;Accès de banc à V15 pour observer le signal sans sonder les broches du circuit
+TP17;GND;;;GND;B9;F9;V9;Accès de banc à GND pour référence de mesure
+TP18;SDA;;;SDA;B9;F9;V9;Accès de banc à SDA pour observer le signal sans sonder les broches du circuit
+TP19;SCK;;;SCK;B9;F9;V9;Accès de banc à SCK pour observer le signal sans sonder les broches du circuit
+TP2;UART_TX;;;UART_TX;B9;F9;V9;Accès de banc à UART_TX pour observer le signal sans sonder les broches du circuit
+TP20;IRQ;;;IRQ;B9;F9;V9;Accès de banc à IRQ pour observer le signal sans sonder les broches du circuit
+TP21;LED_CMD;;;LED_CMD;B9;F9;V9;Accès de banc à LED_CMD pour observer le signal sans sonder les broches du circuit
+TP3;BOOT;;;BOOT;B9;F9;V9;Accès de banc à BOOT pour observer le signal sans sonder les broches du circuit
+TP4;ESP_EN;;;ESP_EN;B9;F9;V9;Accès de banc à ESP_EN pour observer le signal sans sonder les broches du circuit
+TP5;V33;;;V33;B9;F9;V9;Accès de banc à V33 pour observer le signal sans sonder les broches du circuit
+TP6;GND;;;GND;B9;F9;V9;Accès de banc à GND pour référence de mesure
+TP7;PWRON;;;PWRON;B9;F9;V9;Accès de banc à PWRON pour observer le signal sans sonder les broches du circuit
+TP8;BTN2;;;BTN2;B9;F9;V9;Accès de banc à BTN2 pour observer le signal sans sonder les broches du circuit
+TP9;BTN3;;;BTN3;B9;F9;V9;Accès de banc à BTN3 pour observer le signal sans sonder les broches du circuit
+U1;AXP2101;AXP2101;C3036461;BAT, GND, IRQ, PWRON, SCK, SDA, TS, V15, V28, VBUS, VIO, VLOGIC, VMID, VREF, VRTC, VSYS;B2;F1 F5 F7;V1 V5 V7;Arbitrer USB et batterie, gérer charge et mesure, fournir les domaines régulés
+U2;TPS259474LRPWR;TPS259474LRPWR;C2864845;DVDT, GND, ILIM, OV, USB5, UV, VBUS;B1;F1 F5 F9;V1 V5 V9;Isoler le port sur défaut et maîtriser la mise sous tension, sans protéger le trajet batterie
+U3;TPS63802DLAR;TPS63802DLAR;C2845237;FB, GND, LX1, LX2, PG, V33, VLOGIC, VSYS;B4;F2 F7;V2 V7;Réguler à 3,3 V malgré le franchissement de cette tension par VSYS
+U4;ESP32-S3-WROOM-1-N16R8;ESP32-S3-WROOM-1-N16R8;C2913202;BOOT, BTN2, BTN3, D0, D1, D2, D3, D4, D5, D6, D7, DM, DP, ESP_EN, GND, HREF, IO39_PD, IO3_PD, IO41_PD, IO42_PD, IO45_PD, IO46_PD, LED_CMD, MCLK_ESP, PCLK, PG, PWDN, RESET_ESP, SCK, SDA, SIO_C, SIO_D, UART_RX, UART_TX, V33, VSYNC;B6;F3 F4 F9;V3 V4 V9;Acquérir, horodater, transmettre, gérer les modes et l’USB après démarrage

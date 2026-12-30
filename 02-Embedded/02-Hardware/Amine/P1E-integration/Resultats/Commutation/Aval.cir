@@ -1,0 +1,35 @@
+P1E - charge LDO sous tension rejouee, pointe 912 mA
+.include cam28.lib
+.include io18.lib
+.param io=1.8
+Vrail out 0 PWL FILE="sortie.pwl"
+Vsense out rail 0
+Rdist rail cpu 45m
+Ccpu cpu 0 6u Rser=20m
+Icpu cpu 0 PWL(0 0 480u 0 500u .065 7579u .065 7582u .355 7593u .355 7596u .76 7684u .76 7688u .065)
+Rcam rail cam 70m
+Ccam cam 0 2u Rser=15m
+Vio ei 0 PWL(0 0 510u 0 511u 3)
+Va ea 0 PWL(0 0 1110u 0 1111u 3)
+Xd ei 0 cam dig nc1 TLV75518P_TRANS
+Xa ea 0 cam ana nc2 TLV75528P_TRANS
+Cd dig 0 2.2u Rser=10m
+Ca ana 0 2.2u Rser=10m
+Iio dig 0 PWL(0 0 7579u 0 7582u .006 7593u .006 7596u .01)
+Ia ana 0 PWL(0 0 7579u 0 7582u .028 7593u .028 7596u .044)
+Vcore ec 0 PWL(0 0 1710u 0 1711u 3)
+.include cam15.lib
+Xc ec 0 cam core nc3 TLV75515P_TRANS
+Cc core 0 2.2u Rser=10m
+Ic core 0 PWL(0 0 7579u 0 7582u .064 7593u .064 7596u .096)
+Iled rail 0 PWL(0 0 500u 0 501u .002)
+.options method=trap reltol=.002 trtol=7
+.tran 0 7717u 0 3u
+.save V(out) V(cpu) V(ana) V(dig) V(core) I(Vsense)
+.meas tran cpu_min MIN V(cpu) FROM 7470u TO 7717u
+.meas tran ana_min MIN V(ana) FROM 7470u TO 7717u
+.meas tran dig_min MIN V(dig) FROM 7470u TO 7717u
+.meas tran coeur_min MIN V(core) FROM 7470u TO 7717u
+.meas tran moyenne AVG I(Vsense) FROM 7600u TO 7680u
+.meas tran pointe MAX I(Vsense) FROM 7470u TO 7717u
+.end

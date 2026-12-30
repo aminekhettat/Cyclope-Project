@@ -1,0 +1,25 @@
+P1F comparison of clamp only and added qualification window
+.step param cas list 0 1 2 3 4
+.step param controle list 0 1
+.step param rappel list 9500 10500
+Vdc dc 0 PWL(0 0 1m {if(cas==1,2.1,3.3)} 6m {if(cas==1,2.1,3.3)} 6.01m {if(cas==2,2.1,3.3)} 7m {if(cas==2,2.1,3.3)} 7.01m 3.3)
+Vreq req 0 PWL(0 0 2m 0 2.01m 1 10m 1 10.01m 0)
+Vbad bad 0 PWL(0 0 6m 0 6.01m {if(cas==3,1,0)} 7m {if(cas==3,1,0)} 7.01m 0)
+* cas 4 open drain open even though unable to run
+Btrip 0 trip I=if(V(req)>.5,if(max(V(bad),if(V(dc)<2.9,1,0))>.5,1-V(trip),0),-V(trip))
+Ctrip trip 0 1u
+Rtrip trip 0 1G
+Bkill kill 0 V=max(1-V(req),max(V(bad),controle*if(V(trip)>.5,1,if(V(dc)<2.9,1,0))))
+Scl en 0 kill 0 sw
+.model sw SW(Ron=500 Roff=1G Vt=.5)
+Rup dc en {rappel}
+Rdown en 0 100k
+Cen en 0 1n
+.tran 0 12m 0 5u
+.save V(en) V(trip)
+.meas tran debut MAX V(en) FROM 0 TO 2m
+.meas tran haut MIN V(en) FROM 3m TO 5m
+.meas tran incident MAX V(en) FROM 6.1m TO 6.9m
+.meas tran retour MAX V(en) FROM 7.2m TO 9m
+.meas tran arret MAX V(en) FROM 10.1m TO 12m
+.end

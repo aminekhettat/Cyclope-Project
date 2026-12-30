@@ -1,0 +1,155 @@
+LTspice 26.2.1 for Windows
+Circuit: Cyclope-P1F\Sequence\Coeur.cir
+Start Time: Wed Dec 30 18:27:21 2026
+Options:reltol=.002
+
+.step edge=1e-07 tau=1e-07 v33=3.05
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.002
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-05 tau=1e-07 v33=3.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0001 tau=1e-07 v33=3.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-07 tau=1e-06 v33=3.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-05 tau=1e-06 v33=3.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0001 tau=1e-06 v33=3.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-07 tau=5e-06 v33=3.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-05 tau=5e-06 v33=3.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0001 tau=5e-06 v33=3.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-07 tau=1e-07 v33=3.48
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-05 tau=1e-07 v33=3.48
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0001 tau=1e-07 v33=3.48
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-07 tau=1e-06 v33=3.48
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-05 tau=1e-06 v33=3.48
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0001 tau=1e-06 v33=3.48
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-07 tau=5e-06 v33=3.48
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-05 tau=5e-06 v33=3.48
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0001 tau=5e-06 v33=3.48
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Cyclope-P1F\Sequence\Coeur.cir
+Cyclope-P1F\Sequence\cam15.lib
+
+
+Measurement: surveille
+  step	MAX(V(test))	FROM	TO
+     1	1.60442996025	0	0.003
+     2	1.51544034481	0	0.003
+     3	1.54134356976	0	0.003
+     4	3.0388674736	0	0.003
+     5	1.63950932026	0	0.003
+     6	1.54671013355	0	0.003
+     7	3.2856566906	0	0.003
+     8	2.14003252983	0	0.003
+     9	1.59650623798	0	0.003
+    10	1.60442996025	0	0.003
+    11	1.51544034481	0	0.003
+    12	1.54134356976	0	0.003
+    13	3.0388674736	0	0.003
+    14	1.63950932026	0	0.003
+    15	1.54671013355	0	0.003
+    16	3.2856566906	0	0.003
+    17	2.14003252983	0	0.003
+    18	1.59650623798	0	0.003
+
+Measurement: fixe
+  step	MAX(V(safe))	FROM	TO
+     1	1.51544988155	0	0.003
+     2	1.51545000076	0	0.003
+     3	1.51545000076	0	0.003
+     4	1.51545274258	0	0.003
+     5	1.51545906067	0	0.003
+     6	1.51545000076	0	0.003
+     7	1.51544964314	0	0.003
+     8	1.51545226574	0	0.003
+     9	1.51545000076	0	0.003
+    10	1.51566052437	0	0.003
+    11	1.515660882	0	0.003
+    12	1.515660882	0	0.003
+    13	1.51566767693	0	0.003
+    14	1.51566624641	0	0.003
+    15	1.515660882	0	0.003
+    16	1.51565659046	0	0.003
+    17	1.51566958427	0	0.003
+    18	1.515660882	0	0.003
+
+Measurement: mini
+  step	MIN(V(safe))	FROM	TO
+     1	1.49493789673	0.001	0.002
+     2	1.49493789673	0.001	0.002
+     3	1.49493789673	0.001	0.002
+     4	1.49495184422	0.001	0.002
+     5	1.49495184422	0.001	0.002
+     6	1.49495184422	0.001	0.002
+     7	1.49493646622	0.001	0.002
+     8	1.49493646622	0.001	0.002
+     9	1.49493646622	0.001	0.002
+    10	1.49514997005	0.001	0.002
+    11	1.49514997005	0.001	0.002
+    12	1.49514997005	0.001	0.002
+    13	1.49517631531	0.001	0.002
+    14	1.49517631531	0.001	0.002
+    15	1.49517631531	0.001	0.002
+    16	1.49515104294	0.001	0.002
+    17	1.49515104294	0.001	0.002
+    18	1.49515104294	0.001	0.002
+
+Measurement: fin
+  step	MAX(V(safe))	FROM	TO
+     1	0.0882616814929	0.00295	0.003
+     2	0.088259659903	0.00295	0.003
+     3	0.088259659895	0.00295	0.003
+     4	0.0882351671724	0.00295	0.003
+     5	0.0882351671724	0.00295	0.003
+     6	0.0882596599049	0.00295	0.003
+     7	0.0882094836326	0.00295	0.003
+     8	0.0882351671724	0.00295	0.003
+     9	0.0882596598773	0.00295	0.003
+    10	0.088247739711	0.00295	0.003
+    11	0.088247739711	0.00295	0.003
+    12	0.088247739711	0.00295	0.003
+    13	0.088247739711	0.00295	0.003
+    14	0.0882229784483	0.00295	0.003
+    15	0.088247739711	0.00295	0.003
+    16	0.088247739711	0.00295	0.003
+    17	0.088247739711	0.00295	0.003
+    18	0.088247739711	0.00295	0.003
+
+Total elapsed time: 92.617 seconds.

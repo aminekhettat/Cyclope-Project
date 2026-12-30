@@ -1,0 +1,54 @@
+* P1 USB - lumped, average behavioral equivalents. Currents in A
+.subckt Cable in
+Vplug src 0 PWL(0 0 1m 0 1.05m {usb} 32m {usb} 32.05m 0)
+Rw src in {wireR}
+Cin in 0 220n Rser=30m
+Rleak in 0 100k
+.ends
+.subckt Fuse in bus amp
+* threshold simplified; ideal slope after fixed turn-on delay
+Bref ref 0 V=limit((time-2m)*2e6/{ctpf},0,{usb})
+Bpass in n I=if(V(in)>5.376,0,limit((min(V(in),V(ref))-V(bus))/{ron},0,{imax}))
+Vsense n bus 0
+Bamp amp 0 V=I(Vsense)
+C4 bus 0 10u Rser=10m
+Rbleed bus 0 10k
+.ends
+.subckt Cell bat
+Voc oc 0 {vb}
+Rint oc bat {ri}
+C1 bat 0 1u Rser=20m
+.ends
+.subckt AXP bus bat sys chg
+* Input current reduced below 4.36 V; effective path to VSYS
+Bpath bus sys I=limit((V(bus)-V(sys))/.12,0,min(if(time<15m,{initial},{plafond}),max(0,(V(bus)-4.31)*{gain})))
+Rsys sys 0 10Meg
+Csys sys 0 44u Rser=12m
+Bfet bat sys I=max(0,(V(bat)-V(sys))/.145)
+* charging disabled below 0 or above 45 deg C (hypothesis)
+Bchg sys cc I=limit((V(sys)-V(bat)-.05)*4,0,min({ich},max(0,(4.2-V(bat))*8)))
+Vcharge cc bat 0
+Bmon chg 0 V=I(Vcharge)
+.ends
+.subckt BB63802 sys rail
+* Buck-boost equivalent: enabled above 1.8V, softened undervoltage transition; no switching
+Breg 0 rail I=limit((limit((V(sys)-1.3)*6.6,0,3.30769)-V(rail))/.065,0,2)
+Rrail rail 0 10Meg
+Cout rail 0 32u Rser=.015
+Bin sys 0 I=max(0,V(rail)*limit((limit((V(sys)-1.3)*6.6,0,3.30769)-V(rail))/.065,0,2)/({eta}*max(V(sys),1)))
+.ends
+.subckt ESP rail
+Bcpu rail 0 I=(.065+({peak}-.065)*limit((time-23m)/100u,0,1)*limit((38m-time)/100u,0,1))*limit(V(rail)/2.8,0,1)
+.ends
+.subckt Camera rail sys vio avdd dvdd
+Baux sys 0 I=.03*limit(V(sys)/2,0,1)
+B1 rail vio I=limit((min(V(rail)-.15,2.8*limit((time-17m)/.5m,0,1))-V(vio))/.2,0,.3)
+B2 rail avdd I=limit((min(V(rail)-.15,2.8*limit((time-18m)/.5m,0,1))-V(avdd))/.2,0,.3)
+B3 sys dvdd I=limit((min(V(sys)-.15,1.5*limit((time-19m)/.5m,0,1))-V(dvdd))/.2,0,.3)
+Ci vio 0 2.2u
+Ca avdd 0 2.2u
+Cd dvdd 0 2.2u
+Ri vio 0 {2.8/.006/fcam}
+Ra avdd 0 {2.8/.028/fcam}
+Rd dvdd 0 {1.5/.064/fcam}
+.ends

@@ -1,0 +1,40 @@
+LTspice 26.2.1 for Windows
+Circuit: Cyclope-Complement-30dec\rapide\F6Niveaux.cir
+Start Time: Wed Dec 30 02:34:54 2026
+
+.step signal=1.8 alim=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step signal=3.3 alim=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step signal=1.8 alim=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step signal=3.3 alim=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Cyclope-Complement-30dec\rapide\F6Niveaux.cir
+
+
+Measurement: injection
+  step	AVG(I(Vio))	FROM	TO
+     1	0.0117669505999	0	5e-06
+     2	0.0262691844255	0	5e-06
+     3	-2.71418637904e-25	0	5e-06
+     4	0.00889667868614	0	5e-06
+
+Measurement: niveau
+  step	AVG(V(pin))	FROM	TO
+     1	0.623304903508	0	5e-06
+     2	0.673081576825	0	5e-06
+     3	1.79999995232	0	5e-06
+     4	2.41033220291	0	5e-06
+
+Total elapsed time: 0.818 seconds.

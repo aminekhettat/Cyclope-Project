@@ -1,0 +1,12 @@
+Entree 1.8 V avec diode fictive
+.step param signal list 1.8 3.3
+.step param alim list 0 1.8
+Vio io 0 {alim}
+Vdrive src 0 {signal}
+Rdrive src pin 100
+Dpin pin io clamp
+.model clamp D(Is=1p Rs=2)
+.tran 0 5u 0 10n
+.meas tran injection AVG I(Vio)
+.meas tran niveau AVG V(pin)
+.end

@@ -1,0 +1,41 @@
+boitier;designateurs;quantite;code;reference;stock_affiche;canPresaleNumber;notes;lien
+B;U1;1;C3036461;AXP2101;64;0;Gestion 1S et jauge. Configuration OTP et disponibilité à confirmer;https://jlcpcb.com/partdetail/X_Powers-AXP2101/C3036461
+B;SW1;1;C221681;KMR232NGULCLFS;5307;4490;Contact PWRON. Vérifier effort et joint;https://jlcpcb.com/partdetail/CK-KMR232NGULCLFS/C221681
+B;J1;1;C165948;TYPE-C-31-M-12;160813;143051;Entrée USB-C 5 V uniquement. Étanchéité à qualifier;https://jlcpcb.com/partdetail/Korean_HropartsElec-TYPE_C_31_M12/C165948
+B;R1,R2;2;C23186;0603WAF5101T5E;11401532;10010831;Rd CC1 et CC2 indépendants 5,1 kΩ. Ajouter détection du courant annoncé;https://jlcpcb.com/partdetail/23913-0603WAF5101T5E/C23186
+B;C1;1;C15849;CL10A105KB8NNNC;11249293;8299039;BAT 1 µF;https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849
+B;C2,C3;2;C45783;CL21A226MAQNNNE;3554588;2667984;VSYS 2 fois 22 µF près de U1;https://jlcpcb.com/partdetail/46786-CL21A226MAQNNNE/C45783
+B;C4;1;C15850;CL21A106KAYNNNE;9382320;7387353;VBUS 10 µF à valider avec limite USB;https://jlcpcb.com/partdetail/16532-CL21A106KAYNNNE/C15850
+B;U2;1;C55266;TPS2553DBVR;21564;19747;Sortie dédiée protégée 1,5 A continu. EN doit rester bas au repos;https://jlcpcb.com/partdetail/TexasInstruments-TPS2553DBVR/C55266
+B;R3;1;C22809;0603WAF1502T5E;2580869;2173422;ILIM 15 kΩ 1 pour cent. Vérifier courant sûr de la cellule;https://jlcpcb.com/partdetail/C22809
+B;R4;1;C25804;0603WAF1002T5E;50915889;40277507;FAULT sortie ouverte 10 kΩ vers logique compatible;https://jlcpcb.com/partdetail/26547-0603WAF1002T5E/C25804
+B;R5;1;C25803;0603WAF1003T5E;14765303;12463781;100 kΩ rappel EN au zéro à vérifier;https://jlcpcb.com/partdetail/26546-0603WAF1003T5E/C25803
+B;R6;1;C23162;0603WAF4701T5E;19964416;16463475;IRQ 4,7 kΩ si câblé;https://jlcpcb.com/partdetail/23889-0603WAF4701T5E/C23162
+B;Q1,Q2;2;C52895;BSS138;23196;22527;Adaptation SDA SCL à qualifier à 1,8 V;https://jlcpcb.com/partdetail/C52895
+B;R7,R8;2;C4190;0603WAF2201T5E;3822215;3146421;Tirages 2,2 kΩ vers 1,8 V;https://jlcpcb.com/partdetail/C4190
+B;D1;1;C85402;PESD5V0S1UL,315;248947;247999;Candidat ESD départ. Ne garantit pas la protection VIN;https://jlcpcb.com/partdetail/Nexperia-PESD5V0S1UL315/C85402
+C;D2;1;C85402;PESD5V0S1UL,315;248947;247999;Candidat ESD arrivée. À revoir pour VIN absolu 6 V;https://jlcpcb.com/partdetail/Nexperia-PESD5V0S1UL315/C85402
+C;C5,C6;2;C15850;CL21A106KAYNNNE;9382320;7387353;Entrée convertisseur 2 fois 10 µF. Cible effective 10 µF;https://jlcpcb.com/partdetail/16532-CL21A106KAYNNNE/C15850
+C;C7,C8;2;C14663;CC0603KRX7R9BB104;43882503;25679825;Découplages rapides entrée et sortie 100 nF;https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663
+C;U3;1;C2845237;TPS63802DLAR;19472;18884;Buck-boost 3,309 V;https://jlcpcb.com/partdetail/TexasInstruments-TPS63802DLAR/C2845237
+C;L1;1;C668312;DFE201612E-R47M=P2;16771;16601;470 nH 26 mΩ. Contrôler saturation et thermique;https://jlcpcb.com/partdetail/MurataElectronics-DFE201612E_R47MP2/C668312
+C;R9;1;C23194;0603WAF5113T5E;121623;105930;Retour haut 511 kΩ;https://jlcpcb.com/partdetail/23921-0603WAF5113T5E/C23194
+C;R10;1;C23265;0603WAF9102T5E;197020;149122;Retour bas 91 kΩ;https://jlcpcb.com/partdetail/23992-0603WAF9102T5E/C23265
+C;R11;1;C25803;0603WAF1003T5E;14765303;12463781;PG 100 kΩ;https://jlcpcb.com/partdetail/26546-0603WAF1003T5E/C25803
+C;C9,C10,C11;3;C45783;CL21A226MAQNNNE;3554588;2667984;Sortie 3 fois 22 µF. Cible effective totale 33 µF;https://jlcpcb.com/partdetail/46786-CL21A226MAQNNNE/C45783
+C;U4;1;C2913202;ESP32-S3-WROOM-1-N16R8;29722;10472;Module ESP32-S3. Vérifier antenne et broches PSRAM;https://jlcpcb.com/partdetail/3198300-ESP32_S3_WROOM_1N16R8/C2913202
+C;R12,R13;2;C4190;0603WAF2201T5E;3822215;3146421;Tirages 2,2 kΩ vers 3,3 V;https://jlcpcb.com/partdetail/C4190
+C;R14;1;C25804;0603WAF1002T5E;50915889;40277507;EN ESP 10 kΩ. Temporisation à revoir avec PG;https://jlcpcb.com/partdetail/26547-0603WAF1002T5E/C25804
+C;C12;1;C15849;CL10A105KB8NNNC;11249293;8299039;EN ESP 1 µF;https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849
+C;U5;1;C2867152;TLV75515PDBVR;2383;1665;Cœur caméra 1,5 V;https://jlcpcb.com/partdetail/TexasInstruments-TLV75515PDBVR/C2867152
+C;U6;1;C2891263;XC6206P282MR-G;10003;9523;Analogique et IO 2,8 V. Valider ordre des rails;https://jlcpcb.com/partdetail/TorexSemicon-XC6206P282MRG/C2891263
+C;C13,C14,C15,C16;4;C15849;CL10A105KB8NNNC;11249293;8299039;Entrées et sorties des deux LDO 1 µF à confirmer sous polarisation;https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849
+C;C17,C18,C19;3;C14663;CC0603KRX7R9BB104;43882503;25679825;Proximité FPC 100 nF par domaine;https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663
+C;J2;1;C49166984;HC-FPC-0.5-24P-FHH10;1457;1444;24 contacts pas 0,5 mm. Sens et brochage à confirmer;https://jlcpcb.com/partdetail/HongCheng-HC_FPC_0_5_24PFHH10/C49166984
+B;BAT1;1;;;;;Cellule protégée 1S et sonde TS compatibles à sélectionner;
+BC;W1;1;;;;;Cuivre souple 30 cm paire puissance AWG24 plus SDA SCL et retours dédiés si nécessaire;
+BC;J3,J4;2;;;;;Connectique détrompée étanche hors USB et tenue mécanique à définir;
+C;CAM1;1;;;;;IADIY DCM3M120M7. Vérifier version sans filtre IR;
+B;AUX1;?;;;;;Passifs PMIC VREF VRTC ALDO et DCDC selon variante OTP à compléter;
+B;AUX2;?;;;;;Détection CC protection entrée et commande EN selon stratégie retenue;
+C;AUX3;?;;;;;Adaptation niveaux XCLK SCCB DVP RESET et PWDN après confirmation du module;

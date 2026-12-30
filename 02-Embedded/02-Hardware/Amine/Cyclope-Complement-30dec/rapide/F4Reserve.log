@@ -1,0 +1,176 @@
+LTspice 26.2.1 for Windows
+Circuit: Cyclope-Complement-30dec\rapide\F4Reserve.cir
+Start Time: Wed Dec 30 02:34:42 2026
+
+.step eoc=3 charge=0.453
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.2 charge=0.453
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.4 charge=0.453
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.7 charge=0.453
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3 charge=0.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.2 charge=0.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.4 charge=0.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.7 charge=0.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3 charge=0.75
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.2 charge=0.75
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.4 charge=0.75
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.7 charge=0.75
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3 charge=0.91
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.2 charge=0.91
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.4 charge=0.91
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.7 charge=0.91
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Cyclope-Complement-30dec\rapide\F4Reserve.cir
+
+
+Measurement: debut
+  step	AVG(V(sys))	FROM	TO
+     1	2.76642516162	0.00116	0.00119
+     2	2.98510995644	0.00116	0.00119
+     3	3.20071287612	0.00116	0.00119
+     4	3.51993989254	0.00116	0.00119
+     5	2.68236914609	0.00116	0.00119
+     6	2.91084589604	0.00116	0.00119
+     7	3.13384243338	0.00116	0.00119
+     8	3.46140653091	0.00116	0.00119
+     9	2.58138625218	0.00116	0.00119
+    10	2.8252113067	0.00116	0.00119
+    11	3.05870422991	0.00116	0.00119
+    12	3.39721767304	0.00116	0.00119
+    13	2.44138360028	0.00116	0.00119
+    14	2.71677233283	0.00116	0.00119
+    15	2.96774219008	0.00116	0.00119
+    16	3.32237222881	0.00116	0.00119
+
+Measurement: fin
+  step	AVG(V(sys))	FROM	TO
+     1	2.74805228203	0.05	0.0509
+     2	2.9686799472	0.05	0.0509
+     3	3.18579956692	0.05	0.0509
+     4	3.50678292353	0.05	0.0509
+     5	2.64994466161	0.05	0.0509
+     6	2.88262973791	0.05	0.0509
+     7	3.10868805545	0.05	0.0509
+     8	3.43960521079	0.05	0.0509
+     9	2.52851743619	0.05	0.0509
+    10	2.78154186058	0.05	0.0509
+    11	3.02088663911	0.05	0.0509
+    12	3.36528424768	0.05	0.0509
+    13	2.34459377821	0.05	0.0509
+    14	2.64857822096	0.05	0.0509
+    15	2.91224494941	0.05	0.0509
+    16	3.27754939835	0.05	0.0509
+
+Measurement: minimum
+  step	MIN(V(sys))	FROM	TO
+     1	2.74804472923	0.001	0.051
+     2	2.96867322922	0.001	0.051
+     3	3.18579339981	0.001	0.051
+     4	3.50677752495	0.001	0.051
+     5	2.64993071556	0.001	0.051
+     6	2.88261795044	0.001	0.051
+     7	3.10867762566	0.001	0.051
+     8	3.43959617615	0.001	0.051
+     9	2.52849340439	0.001	0.051
+    10	2.78152275085	0.001	0.051
+    11	3.02087044716	0.001	0.051
+    12	3.36527085304	0.001	0.051
+    13	2.34453988075	0.001	0.051
+    14	2.64854598045	0.001	0.051
+    15	2.91222023964	0.001	0.051
+    16	3.27753019333	0.001	0.051
+
+Measurement: entree
+  step	MIN(V(vin))	FROM	TO
+     1	2.59697079659	0.001	0.051
+     2	2.83004117012	0.001	0.051
+     3	3.05747365952	0.001	0.051
+     4	3.39108181	0.001	0.051
+     5	2.43666911125	0.001	0.051
+     6	2.68939685822	0.001	0.051
+     7	2.93140864372	0.001	0.051
+     8	3.28122615814	0.001	0.051
+     9	2.23828959465	0.001	0.051
+    10	2.52418875694	0.001	0.051
+    11	2.78787589073	0.001	0.051
+    12	3.15969419479	0.001	0.051
+    13	1.93783128262	0.001	0.051
+    14	2.30690526962	0.001	0.051
+    15	2.61028695107	0.001	0.051
+    16	3.0162332058	0.001	0.051
+
+Measurement: courant
+  step	MAX(I(Lwire))	FROM	TO
+     1	0.697735905647	0.001	0.051
+     2	0.640273272991	0.001	0.051
+     3	0.592646062374	0.001	0.051
+     4	0.534342706203	0.001	0.051
+     5	0.984950959682	0.001	0.051
+     6	0.892393290997	0.001	0.051
+     7	0.818718910217	0.001	0.051
+     8	0.731433808804	0.001	0.051
+     9	1.34030890465	0.001	0.051
+    10	1.18850052357	0.001	0.051
+    11	1.07608783245	0.001	0.051
+    12	0.949458897114	0.001	0.051
+    13	1.87838792801	0.001	0.051
+    14	1.57787108421	0.001	0.051
+    15	1.3944824934	0.001	0.051
+    16	1.20680308342	0.001	0.051
+
+Measurement: continu
+  step	AVG(I(Lwire))	FROM	TO
+     1	0.697733720631	0.05	0.0509
+     2	0.640271686523	0.05	0.0509
+     3	0.592644843126	0.05	0.0509
+     4	0.534341850755	0.05	0.0509
+     5	0.984944804527	0.05	0.0509
+     6	0.892389031179	0.05	0.0509
+     7	0.818715831433	0.05	0.0509
+     8	0.731431684481	0.05	0.0509
+     9	1.3402922685	0.05	0.0509
+    10	1.18849050296	0.05	0.0509
+    11	1.07608109472	0.05	0.0509
+    12	0.949454592714	0.05	0.0509
+    13	1.87832172293	0.05	0.0509
+    14	1.57784520999	0.05	0.0509
+    15	1.3944675492	0.05	0.0509
+    16	1.20679463311	0.05	0.0509
+
+Total elapsed time: 7.446 seconds.

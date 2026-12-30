@@ -1,0 +1,10 @@
+Quatre lignes isolees, fuite par voie
+.step param fuite list .1u .25u 1u 5u
+.step param decharge list 100k 4.7k
+Iio 0 rail {4*fuite}
+Roff rail 0 {decharge}
+Crail rail 0 33u IC=3.3
+.tran 0 25 0 1m uic
+.meas tran veille FIND V(rail) AT=25
+.meas tran rapide FIND V(rail) AT=1
+.end

@@ -1,0 +1,20 @@
+Defaut resistif, Rth 60 K/W Cth .2 J/K illustratifs
+.step param fuite list 5 10 50 100
+.step param protection list 0 1
+Vbat bat 0 4.2
+Rsource bat a .2
+Sprot a b en 0 sw1
+.model sw1 sw(Ron=.03 Roff=1G Vt=.5)
+Rdef b 0 {fuite}
+Bchaleur 0 dt I=V(b)*V(b)/{fuite}
+Rth dt 0 60
+Cth dt 0 .2
+Btrip 0 latch I=if(V(dt)>10,1,0)
+Cl latch 0 1m
+Rl latch 0 1G
+Ben en 0 V=if({protection}*V(latch)>.5,0,1)
+.tran 0 30 0 1m uic
+.meas tran hausse MAX V(dt)
+.meas tran pic MAX -I(Vbat)
+.meas tran restant AVG V(b) FROM 29 TO 30
+.end

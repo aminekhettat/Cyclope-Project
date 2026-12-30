@@ -1,0 +1,95 @@
+Cyclope v04 modeles moyens
+.param part=.5
+.step param niveau list 3 3.2 3.7 4.2
+.param eoc={niveau} ri=80m rfet=75m cs=22u ci=10u co=33u rl=.1404 ll=300n ilim=0 tau=10u eta=if(niveau>3.2,.9,.85)
+.include charges.lib
+* Cellule 1S, polarisation, BATFET actif et auxiliaires
+Vcell oc 0 PWL(0 0 50u {eoc})
+Rcell oc pol {ri}
+Rpol pol bat 40m
+Cpol pol bat 250m
+Raxp bat sys {rfet}
+Baux sys 0 I=.12*limit(V(sys)-1,0,1)/max(V(sys),1)
+Csys sys 0 {cs} Rser=8m
+
+.model esd D(Bv=6.4 Ibv=1m Rs=.9 Cjo=152p)
+* Contact + cuivre aller retour en serie
+* Bouton et logique de validation representes par une commande
+.include switch.lib
+Vautor enport 0 PWL(0 0 100u 0 101u 2.8)
+Xprot sys 0 enport 0 faute lim port TPS2553_TRANS
+Rlim lim 0 15k
+Rpull sys faute 10k
+Dport 0 port esd
+Vsonde port fil 0
+.save V(port) V(faute)
+.meas tran irush MAX I(Vsonde) FROM 0 TO 5m
+.meas tran pret WHEN V(vin)={niveau*.9} RISE=1
+.meas tran vport MIN V(port) FROM 6.8m TO 7m
+.meas tran chute_sw AVG V(sys,port) FROM 6.93m TO 6.99m
+Rligne fil bout {rl}
+Lligne bout vin {ll}
+Darr 0 vin esd
+Cin vin 0 {ci} Rser=6m
+Chf vin 0 100n Rser=20m
+Cout out 0 {co} Rser=12m
+Cdec out 0 100n Rser=20m
+
+Cbat bat 0 1u Rser=20m
+Vusb usb 0 0
+* Charge lineaire simplifiee avec supplement batterie par Raxp
+Bpath usb sys I=limit((V(usb)-V(sys))*10,0,min({ilim},max(0,I(Vsonde)+.12/max(V(sys),1)+limit((4.2-V(bat))*10,0,.4))))
+Vref ref 0 PWL(0 0 5.1m 0 6m 3.309)
+Bload demand 0 V=I(Vsense)
+Rf demand filtered 1k
+Cf filtered 0 {tau/1k}
+Bconv 0 gen I=limit((V(filtered)+2*(V(ref)-V(out)))*limit((V(vin)-1.8)*5,0,1),0,2)
+Vmon gen out 0
+Bin vin 0 I=I(Vmon)*max(V(out),0)/({eta}*max(V(vin),1))
+Rbleed out 0 100k
+.include cam15.lib
+Vsense out rail 0
+Vena enld 0 PWL(0 0 6.02m 0 6.021m 3)
+Xcore enld 0 rail core nc1 TLV75515P_TRANS
+* XC6206P282 equivalent statique 250 mV a 100 mA, plafond indicatif
+Bxc rail ana I=limit(min((V(rail)-V(ana))/2.5,(2.8-V(ana))*20),0,.2)
+Irepos rail 0 3u
+Rleak ana 0 10Meg
+
+Ccore core 0 1u Rser=10m
+Cana ana 0 1u Rser=10m
+* Chargement seulement apres stabilisation des rails
+Vcpu cpu 0 PWL(0 0 6.2m 0 6.21m 95m 6.55m 95m 6.551m 355m 6.7m 355m 6.701m 300m 6.8m 300m 6.8002m 760m 7m 760m 7.0002m 300m)
+Vcam cam 0 PWL(0 0 6.5m 0 6.51m 98m 6.8m 98m 6.8002m 150m 7m 150m 7.0002m 98m)
+.meas tran tcore WHEN V(core)=1.425 RISE=1 TD=5m
+.meas tran tana WHEN V(ana)=2.66 RISE=1 TD=5m
+
+Besp rail 0 I=V(cpu)*limit(V(rail)/2.9,0,1)
+Bc core 0 I=V(cam)*{part}*limit(V(core)/1.4,0,1)
+Ba ana 0 I=V(cam)*(1-{part})*limit(V(ana)/2.6,0,1)
+.save V(core) V(ana) I(Bc) I(Ba)
+.meas tran vcore MIN V(core) FROM 6.5m TO 7.4m
+.meas tran vana MIN V(ana) FROM 6.5m TO 7.4m
+.meas tran plin AVG (V(out)-V(core))*I(Bc)+(V(out)-V(ana))*I(Ba) FROM 6.9m TO 6.99m
+
+.tran 0 7.4m 0 250n
+.save V(vin) V(out) V(bat) V(sys) I(Vcell) I(Vsense)
+.meas tran rx AVG I(Vsense) FROM 6.32m TO 6.39m
+.meas tran tx AVG I(Vsense) FROM 6.58m TO 6.65m
+.meas tran pic AVG I(Vsense) FROM 6.91m TO 6.99m
+.meas tran creux MIN V(out) FROM 6.4m TO 7.4m
+.meas tran haut MAX V(out) FROM 6.4m TO 7.4m
+.meas tran entree MIN V(vin) FROM 6.8m TO 7m
+.meas tran cellule AVG -I(Vcell) FROM 6.93m TO 6.99m
+
+.save I(Vsonde) I(Vusb)
+.meas tran source_min MIN V(sys) FROM 6.4m TO 7.4m
+.meas tran vmaxin MAX V(vin) FROM 6.2m TO 7.4m
+.meas tran watt AVG I(Vsonde)*I(Vsonde)*{rl} FROM 6.93m TO 6.99m
+.meas tran ibase AVG -I(Vcell) FROM 6.72m TO 6.79m
+.meas tran iusb AVG -I(Vusb) FROM 6.93m TO 6.99m
+.meas tran ibat_rx AVG -I(Vcell) FROM 6.32m TO 6.39m
+.meas tran ibat_tx AVG -I(Vcell) FROM 6.58m TO 6.65m
+.meas tran ligne AVG I(Vsonde) FROM 6.93m TO 6.99m
+.options method=gear
+.end

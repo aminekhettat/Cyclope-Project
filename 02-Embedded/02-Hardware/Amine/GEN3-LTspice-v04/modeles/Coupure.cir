@@ -1,0 +1,28 @@
+Ouverture sur charge, TVS aux deux extremites, essai exploratoire
+.step param delai list 1u 20u 100u
+.step param ci list 5u 10u 22u
+.step param cote list 0 1
+Vbat bat 0 3.2
+Rpm bat sys .155
+Csys sys 0 22u Rser=8m
+Vcmd cmd 0 PWL(0 1 50u 1 50.1u 0 {50.1u+delai} 0 {50.2u+delai} 1)
+Bdep a 0 V=if({cote},1,V(cmd))
+Barr b 0 V=if({cote},V(cmd),1)
+Sdep sys fil a 0 sw
+Sarr bout vin b 0 sw
+.model sw SW(Ron=.03 Roff=100Meg Vt=.5 Vh=-.4)
+Ccontact1 sys fil 15p
+Ccontact2 bout vin 15p
+Lligne fil bout 300n Rser=.0804
+Ddep 0 sys esd
+Darr 0 vin esd
+.model esd D(Bv=6.4 Ibv=1m Rs=.9 Cjo=152p)
+Cin vin 0 {ci} Rser=6m
+Breg vin 0 I=3.003/.85*limit((V(vin)-1.8)*5,0,1)/max(1,V(vin))
+.tran 0 200u 0 10n
+.save V(sys) V(fil) V(bout) V(vin) I(Lligne)
+.meas tran vmin MIN V(vin)
+.meas tran vmax MAX V(vin)
+.meas tran appel MAX I(Lligne)
+.meas tran contact MAX abs(V(sys,fil)+V(bout,vin))
+.end

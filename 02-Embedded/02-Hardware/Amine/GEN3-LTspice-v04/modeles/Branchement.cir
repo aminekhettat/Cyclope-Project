@@ -1,0 +1,25 @@
+Connexion 4.2 V a vide, convertisseur inhibe, capacite de depart chargee
+.step param ci list 5u 10u 22u
+.step param rl list .06 .14 .26
+.step param rampe list 10n 100u
+Vcell bat 0 4.2
+Rpm bat sys .155
+Csys sys 0 22u Rser=8m Lser=600p
+* Source commandee pour reproduire une montee progressive sous charge
+Vcmd cmd 0 PWL(0 0 10u 0 {10u+rampe} 1)
+Bport dep 0 V=V(sys)*V(cmd)
+Bdraw sys 0 I=I(Vmes)*V(cmd)
+Vmes dep fil 0
+Rligne fil bout {rl}
+Lligne bout vin 300n
+Cin vin 0 {ci} Rser=6m Lser=600p
+Chf vin 0 100n Rser=20m Lser=500p
+Darr 0 vin esd
+.model esd D(Bv=6.4 Ibv=1m Rs=.9 Cjo=152p)
+.tran 0 150u 0 5n
+.options method=gear
+.save V(vin) V(sys) I(Vmes)
+.meas tran pointe MAX I(Vmes)
+.meas tran surtension MAX V(vin)
+.meas tran vsysmin MIN V(sys)
+.end

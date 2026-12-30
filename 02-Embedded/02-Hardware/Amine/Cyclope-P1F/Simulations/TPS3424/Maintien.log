@@ -1,0 +1,87 @@
+LTspice 26.2.1 for Windows
+Circuit: Cyclope-P1F\Simulations\TPS3424\Maintien.cir
+Start Time: Wed Dec 30 21:18:00 2026
+Options:method=gear
+
+.step profil=0 garde=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+ERROR: Node age is floating and connected to current source Bboot
+ERROR: Node xbutton:st is floating and connected to current source xbutton:Bshort
+ERROR: Node xbutton:lt is floating and connected to current source xbutton:Blong
+
+Per .tran options, skipping operating point for transient analysis.
+
+.step profil=1 garde=0
+
+.step profil=2 garde=0
+
+.step profil=0 garde=1
+
+.step profil=1 garde=1
+
+.step profil=2 garde=1
+
+Files loaded:
+Cyclope-P1F\Simulations\TPS3424\Maintien.cir
+Cyclope-P1F\Simulations\TPS3424\TPS3424_etude.lib
+
+
+Measurement: debut
+  step	MAX(V(rail))	FROM	TO
+     1	3.29999995232	0	0.65
+     2	3.29999995232	0	0.65
+     3	3.29999995232	0	0.65
+     4	0	0	0.65
+     5	0	0	0.65
+     6	0	0	0.65
+
+Measurement: valide
+  step	MIN(V(rail))	FROM	TO
+     1	3.29999995232	0.95	0.99
+     2	3.29999995232	0.95	0.99
+     3	3.29999995232	0.95	0.99
+     4	3.29999995232	0.95	0.99
+     5	3.29999995232	0.95	0.99
+     6	3.29999995232	0.95	0.99
+
+Measurement: menu
+  step	MIN(V(irq))	FROM	TO
+     1	3.29999995232	1.05	1.21
+     2	3.29999995232	1.05	1.21
+     3	3.29999995232	1.05	1.21
+     4	3.29999995232	1.05	1.21
+     5	3.29999995232	1.05	1.21
+     6	3.29999995232	1.05	1.21
+
+Measurement: retour
+  step	MAX(V(rail))	FROM	TO
+     1	3.29999995232	1.4	1.9
+     2	3.29999995232	1.4	1.9
+     3	3.29999995232	1.4	1.9
+     4	3.29999995232	1.4	1.9
+     5	3.29999995232	1.4	1.9
+     6	3.29999995232	1.4	1.9
+
+Measurement: en_fin
+  step	MAX(V(en))	FROM	TO
+     1	2.99993634224	2.85	2.99
+     2	2.99993634224	2.85	2.99
+     3	2.99993634224	2.85	2.99
+     4	2.99993634224	2.85	2.99
+     5	2.99993634224	2.85	2.99
+     6	2.99993634224	2.85	2.99
+
+Measurement: fin
+  step	MAX(V(rail))	FROM	TO
+     1	3.29999995232	2.85	2.99
+     2	3.29999995232	2.85	2.99
+     3	3.29999995232	2.85	2.99
+     4	3.29999995232	2.85	2.99
+     5	3.29999995232	2.85	2.99
+     6	3.29999995232	2.85	2.99
+
+Total elapsed time: 1.042 seconds.

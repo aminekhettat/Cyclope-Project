@@ -1,0 +1,27 @@
+<html lang="fr"><head><meta charset="UTF-8"><style>@page{size:A4;margin:2cm}body{font-family:Liberation Sans;font-size:12pt;color:#18324b}h1{font-size:20pt;color:#163655}h2{font-size:14pt;color:#00665d;margin-bottom:3pt;margin-top:10pt}p{margin-top:3pt;margin-bottom:7pt}</style></head><body>
+<h1>Cyclope P1F | Verrou TPS3424</h1>
+<p>Complément R4 au registre R3 • 30 décembre 2026 • F2, F7, F8 et F9</p>
+<h2>Décision d’architecture</h2>
+<p>Le TPS3424A11C13ADRLR reste candidat. Son comportement ne suffit pas à garantir une marche sur appui long, un menu sur appui bref et la programmation sur carte vierge. Maintenir une autorisation distincte du réveil USB. Ne pas valider le schéma à partir de cette étude.</p>
+<h2>Nature du modèle</h2>
+<p>Aucun modèle constructeur SPICE identifié dans les sources vérifiées. TPS3424_etude.lib est une approximation locale indépendante de TI. Le sous-circuit CYC3424 remplace la mémoire de demande dans une copie du banc R3. La sortie RESET active à un est convertie en demande logique. La commande EN, son rappel DCDC1 et l’inhibition sont repris de R3. Le 3,3 V est idéal et les stimuli de batterie et USB sont imposés. Aucun couplage au modèle à commutation dans cet essai.</p>
+<h2>Hypothèses de temps</h2>
+<p>La fiche TI SNVSCN9C, figure 4-3 et section 7.3.1, donne 0,422 seconde par nanofarad. Avec 330 pF et 4,7 nF, les seuils sont 139 ms et 1,983 s. Le premier active RESET, le second le désactive. La fenêtre nominale avant contrôle de KILL vaut 50 + 500 ms. Le délai de réponse démarre à la montée du rail dans le modèle.</p>
+<p>Les trois variantes combinent des écarts de −20 %, zéro et +20 % sur les seuils et de −10 %, zéro et +10 % sur les délais internes. La borne positive du délai long est une hypothèse de sensibilité, le tableau TI consulté imprime deux fois −20 %. Les tolérances des condensateurs et les dispersions indépendantes ne sont pas couvertes.</p>
+<h2>Limites</h2>
+<p>Alimentation idéale permanente à 3,3 V. Les broches sont logiques, sans courant de veille, rampes, mise sous tension réelle, défaut d’alimentation ni immunité aux parasites. La temporisation utilise des états numériques lissés. Les appuis rapprochés pendant les périodes de masquage restent à qualifier. Les entrées ne représentent pas un brochage physique.</p>
+<h1 style="page-break-before:always">Résultats et vérifications à prévoir</h1>
+<h2>Marche.cir • 72 cas</h2>
+<p>Huit scénarios, trois profils de réveil du PMIC et trois jeux de temps. La colonne fin mesure le maximum du rail de 2,85 à 2,99 s. Les nombres de cas ne mesurent pas une probabilité de panne.</p>
+<p>1. KILL haut après 250 ms. Maintien dans 9 cas sur 9.</p>
+<p>2. Après 520 ms, maintien dans 6 cas sur 9. Les trois fenêtres courtes de 495 ms expirent.</p>
+<p>3 et 4. Après 650 ms ou sans réponse, extinction dans les 18 cas. Une carte vierge doit pouvoir rester alimentée sur demande de maintenance indépendante du logiciel.</p>
+<p>5. Un appui de 80 ms ne lance aucune des neuf variantes.</p>
+<p>6. Un maintien de 2,7 s lance puis éteint les neuf variantes. Un très long appui peut donc provoquer une mise sous tension transitoire.</p>
+<p>7. Un second geste de 220 ms active INT et conserve la marche dans les neuf cas. Le traitement du menu reste à tester sur firmware.</p>
+<p>8. Arrêt demandé à 1,28 s puis retour du câble à 1,5 s. Aucun réveil dans les neuf cas. EN reste sous 33 mV en fin d’essai.</p>
+<h2>Maintien.cir et Precision.cir</h2>
+<p>Avec détection par niveau au branchement, trois réveils sur trois si le bouton est fermé. Zéro sur trois avec garde externe de relâchement, puis redémarrage volontaire. Le comportement initial du silicium reste inconnu. Precision répète les 72 cas avec un pas maximal de 250 µs au lieu de 500 µs. Les cinq verdicts logiques par cas concordent.</p>
+<h2>Conditions de passage au prototype</h2>
+<p>Mesurer le délai depuis RESET jusqu’à KILL, démarrage du PMIC compris. Vérifier la maintenance et la priorité de l’arrêt forcé. KILL exige au moins 0,7 fois VDD au niveau haut, soit 3,5 V si VDD vaut 5 V. Une sortie 3,3 V directe ne suffit alors pas. Étudier une interface compatible hors tension et vérifier les limites absolues. Tester le bouton déjà fermé et le retour USB sur carte.</p>
+<p>Reproduction dans ce dossier avec LTspice en mode batch sur les trois .cir puis python3 verifier.py. Voir Sources/Recherche.txt et les journaux. Les exigences de R3 restent ouvertes.</p></body></html>

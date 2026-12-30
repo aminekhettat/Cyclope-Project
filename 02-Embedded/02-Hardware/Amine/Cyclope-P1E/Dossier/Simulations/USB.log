@@ -1,0 +1,167 @@
+LTspice 26.2.1 for Windows
+Circuit: Cyclope-P1E\USB.cir
+Start Time: Wed Dec 30 14:22:09 2026
+
+.step mode=0 corner=1 wire=0.08
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=1 corner=1 wire=0.08
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=2 corner=1 wire=0.08
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=3 corner=1 wire=0.08
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=0 corner=2 wire=0.08
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=1 corner=2 wire=0.08
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=2 corner=2 wire=0.08
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=3 corner=2 wire=0.08
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=0 corner=3 wire=0.08
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=1 corner=3 wire=0.08
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=2 corner=3 wire=0.08
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=3 corner=3 wire=0.08
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=0 corner=1 wire=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=1 corner=1 wire=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=2 corner=1 wire=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=3 corner=1 wire=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=0 corner=2 wire=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=1 corner=2 wire=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=2 corner=2 wire=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=3 corner=2 wire=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=0 corner=3 wire=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=1 corner=3 wire=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=2 corner=3 wire=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step mode=3 corner=3 wire=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Cyclope-P1E\USB.cir
+
+
+Measurement: maxi
+  step	MAX(I(Vsense))	FROM	TO
+     1	0.49456474185	0.00095	0.0021
+     2	2.18818497658	0.00095	0.0021
+     3	23.5740299225	0.00095	0.0021
+     4	1.20786368847	0.00095	0.0021
+     5	0.49456474185	0.00095	0.0021
+     6	2.21453142166	0.00095	0.0021
+     7	23.5740299225	0.00095	0.0021
+     8	1.22271513939	0.00095	0.0021
+     9	0.49456474185	0.00095	0.0021
+    10	2.24746012688	0.00095	0.0021
+    11	23.5740299225	0.00095	0.0021
+    12	38.5407791138	0.00095	0.0021
+    13	0.477103799582	0.00095	0.0021
+    14	1.51640510559	0.00095	0.0021
+    15	6.65369844437	0.00095	0.0021
+    16	1.10257363319	0.00095	0.0021
+    17	0.477103799582	0.00095	0.0021
+    18	1.60435295105	0.00095	0.0021
+    19	6.8186879158	0.00095	0.0021
+    20	1.10257363319	0.00095	0.0021
+    21	0.477103799582	0.00095	0.0021
+    22	1.69410204887	0.00095	0.0021
+    23	6.96743535995	0.00095	0.0021
+    24	1.10257363319	0.00095	0.0021
+
+Measurement: fin
+  step	V(out)	at
+     1	4.94559860229	0.0039
+     2	2.5024998962e-08	0.0039
+     3	2.5024998962e-08	0.0039
+     4	5.00514865109e-08	0.0039
+     5	4.94559860229	0.0039
+     6	5.00499979239e-08	0.0039
+     7	2.5024998962e-08	0.0039
+     8	5.00515309199e-08	0.0039
+     9	4.94559860229	0.0039
+    10	5.00499979239e-08	0.0039
+    11	5.00499979239e-08	0.0039
+    12	6.03004028929e-08	0.0039
+    13	4.77099227905	0.0039
+    14	5.00482393306e-08	0.0039
+    15	2.5024998962e-08	0.0039
+    16	5.00515895396e-08	0.0039
+    17	4.77099227905	0.0039
+    18	5.00482286725e-08	0.0039
+    19	2.5024998962e-08	0.0039
+    20	5.00516783575e-08	0.0039
+    21	4.77099227905	0.0039
+    22	5.00499979239e-08	0.0039
+    23	5.00499979239e-08	0.0039
+    24	4.77099227905	0.0039
+
+Measurement: gatefin
+  step	V(gate)	at
+     1	1	0.0039
+     2	0	0.0039
+     3	0	0.0039
+     4	1	0.0039
+     5	1	0.0039
+     6	0	0.0039
+     7	0	0.0039
+     8	1	0.0039
+     9	1	0.0039
+    10	0	0.0039
+    11	0	0.0039
+    12	0	0.0039
+    13	1	0.0039
+    14	1	0.0039
+    15	0	0.0039
+    16	1	0.0039
+    17	1	0.0039
+    18	1	0.0039
+    19	0	0.0039
+    20	1	0.0039
+    21	1	0.0039
+    22	0	0.0039
+    23	0	0.0039
+    24	1	0.0039
+
+Total elapsed time: 6.814 seconds.

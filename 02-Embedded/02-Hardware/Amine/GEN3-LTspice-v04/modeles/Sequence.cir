@@ -1,0 +1,30 @@
+Cyclope v04 modeles moyens
+.step param part list .25 .5 .75
+.param eoc=3.2 ri=80m rfet=75m cs=22u ci=10u co=33u rl=.1404 ll=300n ilim=0 tau=10u eta=.85
+.include charges.lib
+.include liaison.inc
+Cbat bat 0 1u Rser=20m
+Vusb usb 0 PWL(0 0 1.28m 0 1.30m 5 2.08m 5 2.1m 0)
+* Charge lineaire simplifiee avec supplement batterie par Raxp
+Bpath usb sys I=limit((V(usb)-V(sys))*10,0,min({ilim},max(0,I(Vsonde)+.12/max(V(sys),1)+limit((4.2-V(bat))*10,0,.4))))
+Vref ref 0 PWL(0 0 100u 0 1m 3.3)
+Bload demand 0 V=I(Vsense)
+Rf demand filtered 1k
+Cf filtered 0 {tau/1k}
+Bconv 0 gen I=limit((V(filtered)+2*(V(ref)-V(out)))*limit((V(vin)-1.8)*5,0,1),0,2)
+Vmon gen out 0
+Bin vin 0 I=I(Vmon)*max(V(out),0)/({eta}*max(V(vin),1))
+Rbleed out 0 100k
+.include retard.inc
+.include mesSeq.inc
+.save I(Vsonde) I(Vusb)
+.meas tran source_min MIN V(sys) FROM 1.4m TO 2.4m
+.meas tran vmaxin MAX V(vin) FROM 1.2m TO 2.4m
+.meas tran watt AVG I(Vsonde)*I(Vsonde)*{rl} FROM 1.93m TO 1.99m
+.meas tran ibase AVG -I(Vcell) FROM 1.72m TO 1.79m
+.meas tran iusb AVG -I(Vusb) FROM 1.93m TO 1.99m
+.meas tran ibat_rx AVG -I(Vcell) FROM 1.32m TO 1.39m
+.meas tran ibat_tx AVG -I(Vcell) FROM 1.58m TO 1.65m
+.meas tran ligne AVG I(Vsonde) FROM 1.93m TO 1.99m
+.options method=gear
+.end

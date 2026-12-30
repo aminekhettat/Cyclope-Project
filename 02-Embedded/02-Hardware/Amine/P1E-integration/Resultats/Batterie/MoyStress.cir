@@ -1,0 +1,62 @@
+P1E - trois LDO VIO 2.8
+
+.include cam28.lib
+.param vb=3.0 rp=.51 io=2.8
+Vcell bat 0 {batt}
+Bbat 0 sys I=max(0,(V(bat)-V(sys))/{path})
+Vusb usb 0 PWL(0 0 20u 4.7 7620u 4.7 7670u 0)
+Busb 0 sys I=limit((V(usb)-V(sys))/.12,0,1.3)
+Rleak sys 0 10Meg
+Ridle core 0 10Meg
+Roff out 0 10Meg
+Csys sys 0 44u Rser=12m
+Rin sys vin 40m
+Cin vin 0 14u Rser=8m
+Bdrv 0 out I=limit((min(3.30769*limit((time-330u)/145u,0,1),max(0,(V(vin)-1.3)*6.6))-V(out))/.065,0,2)
+Bdraw vin 0 I=max(0,V(out)*I(Bdrv)/({eff}*max(V(vin),1)))
+.step param cas list 1 3
+.step param batt list 3 3.2 3.5 4.2
+.param eff=table(cas,1,.85,2,.87,3,.90,4,.9)
+.param path=table(cas,1,.51,2,.4,3,.32,4,.27)
+Cout out 0 22u Rser=15m
+Vsense out rail 0
+Rdist rail cpu 45m
+Ccpu cpu 0 6u Rser=20m
+Icpu cpu 0 PWL(0 0 480u 0 500u .065 7500u .065 7504u .355 7580u .355 7583u .76 8650u .76 8654u .065)
+Rcam rail cam 70m
+Ccam cam 0 2u Rser=15m
+Vio ei 0 PWL(0 0 510u 0 511u 3)
+Va ea 0 PWL(0 0 1110u 0 1111u 3)
+.include io18.lib
+Xd ei 0 cam dig nc1 TLV75528P_TRANS
+Xa ea 0 cam ana nc2 TLV75528P_TRANS
+Cd dig 0 2.2u Rser=10m
+Ca ana 0 2.2u Rser=10m
+Iio dig 0 PWL(0 0 7470u 0 7480u .006 7580u .006 7583u .01)
+Ia ana 0 PWL(0 0 7470u 0 7480u .028 7580u .028 7583u .044)
+Vcore ec 0 PWL(0 0 1710u 0 1711u 3)
+.include cam15.lib
+Xc ec 0 cam core nc3 TLV75515P_TRANS
+Cc core 0 2.2u Rser=10m
+Ic core 0 PWL(0 0 7470u 0 7480u .064 7580u .064 7583u .096)
+Iaux sys 0 30m
+Iled rail 0 PWL(0 0 500u 0 501u .002)
+.options method=trap reltol=.002 trtol=7
+.tran 0 8.75m 0 4u
+.save V(sys) V(vin) V(out) V(cpu) V(ana) V(dig) V(core) I(Vsense) I(Rin) I(Bbat)
+.meas tran vstart MAX V(cpu)
+.meas tran vcpu MIN V(cpu) FROM 7470u TO 8750u
+.meas tran vinmin MIN V(vin) FROM 7470u TO 8750u
+.meas tran va_min MIN V(ana) FROM 7470u TO 8750u
+.meas tran vd_min MIN V(dig) FROM 7470u TO 8750u
+.meas tran vc_min MIN V(core) FROM 7470u TO 8750u
+.meas tran imoy AVG I(Rin) FROM 8300u TO 8500u
+.meas tran ibat MAX I(Bbat)
+.meas tran iout MAX I(Vsense) FROM 7470u TO 8750u
+.meas tran charge AVG I(Vsense) FROM 8300u TO 8500u
+.meas tran t_io WHEN V(dig)={io*.95} RISE=1
+.meas tran t_ana WHEN V(ana)=2.66 RISE=1
+.meas tran t_core WHEN V(core)=1.425 RISE=1
+.meas tran ibatt_avg AVG I(Bbat) FROM 8300u TO 8500u
+.meas tran vbat_avg AVG V(vin) FROM 8300u TO 8500u
+.end

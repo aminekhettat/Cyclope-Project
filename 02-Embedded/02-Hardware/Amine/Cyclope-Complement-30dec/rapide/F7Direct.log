@@ -1,0 +1,68 @@
+LTspice 26.2.1 for Windows
+Circuit: Cyclope-Complement-30dec\essais\F7Direct.cir
+Start Time: Wed Dec 30 02:32:39 2026
+
+.step eoc=3.2 courant=0.453
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.7 courant=0.453
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=4.2 courant=0.453
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.2 courant=0.91
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=3.7 courant=0.91
+Direct Newton iteration succeeded in finding operating point.
+
+.step eoc=4.2 courant=0.91
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Cyclope-Complement-30dec\essais\F7Direct.cir
+
+
+Measurement: minimum
+  step	MIN(V(sys))	FROM	TO
+     1	2.98917841911	0	2e-05
+     2	3.52321863174	0	2e-05
+     3	4.04718923569	0	2e-05
+     4	2.71591520309	0	2e-05
+     5	3.32025265694	0	2e-05
+     6	3.8817718029	0	2e-05
+
+Measurement: pack
+  step	AVG(-I(Vpack))	FROM	TO
+     1	0.62006354332	0	2e-05
+     2	0.519945323467	0	2e-05
+     3	0.44944280386	0	2e-05
+     4	1.42377853394	0	2e-05
+     5	1.11690425873	0	2e-05
+     6	0.935965120792	0	2e-05
+
+Measurement: ligne
+  step	AVG(I(Rp))	FROM	TO
+     1	0.57991874218	0	2e-05
+     2	0.48588553071	0	2e-05
+     3	0.419792592525	0	2e-05
+     4	1.37959444523	0	2e-05
+     5	1.08076238632	0	2e-05
+     6	0.905051350594	0	2e-05
+
+Measurement: arrivee
+  step	AVG(V(vin))	FROM	TO
+     1	2.86419439316	0	2e-05
+     2	3.41850042343	0	2e-05
+     3	3.95671582222	0	2e-05
+     4	2.41858506203	0	2e-05
+     5	3.08732652664	0	2e-05
+     6	3.68671512604	0	2e-05
+
+Total elapsed time: 1.253 seconds.

@@ -1,0 +1,90 @@
+LTspice 26.2.1 for Windows
+Circuit: Cyclope-P1F\Sequence\Limite.cir
+Start Time: Wed Dec 30 18:29:21 2026
+Options:reltol=.001
+
+.step edge=1e-07 tau=1e-07 courant=0.3
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-05 tau=1e-07 courant=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0001 tau=1e-07 courant=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-07 tau=1e-06 courant=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-05 tau=1e-06 courant=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0001 tau=1e-06 courant=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-07 tau=5e-06 courant=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-05 tau=5e-06 courant=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0001 tau=5e-06 courant=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-07 tau=1e-07 courant=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-05 tau=1e-07 courant=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0001 tau=1e-07 courant=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-07 tau=1e-06 courant=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-05 tau=1e-06 courant=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0001 tau=1e-06 courant=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-07 tau=5e-06 courant=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=1e-05 tau=5e-06 courant=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0001 tau=5e-06 courant=0.45
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Cyclope-P1F\Sequence\Limite.cir
+
+
+Measurement: surveille
+  step	MAX(V(test))	FROM	TO
+     1	1.53319382668	0	0.00015
+     2	1.5334777832	0	0.00015
+     3	1.54083275795	0	0.00015
+     4	1.56193637848	0	0.00015
+     5	1.56222033501	0	0.00015
+     6	1.55199074745	0	0.00015
+     7	1.69082725048	0	0.00015
+     8	1.69111120701	0	0.00015
+     9	1.60203003883	0	0.00015
+    10	1.52449381351	0	0.00015
+    11	1.52512693405	0	0.00015
+    12	1.54083275795	0	0.00015
+    13	1.57425236702	0	0.00015
+    14	1.57488536835	0	0.00015
+    15	1.55199074745	0	0.00015
+    16	1.79780519009	0	0.00015
+    17	1.79843819141	0	0.00015
+    18	1.60203003883	0	0.00015
+
+Total elapsed time: 8.251 seconds.

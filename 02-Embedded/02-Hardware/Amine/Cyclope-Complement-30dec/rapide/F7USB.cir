@@ -1,0 +1,17 @@
+Option 5V, demande en regime permanent, hors negotiation
+.step param eoc list 3.2 3.7 4.2
+.step param courant list .453 .91
+.step param pont list .005 .025
+Vpack oc 0 {eoc}
+Rpack oc sys .34
+Baux sys 0 I=.12/max(V(sys),1)
+Vboost source 0 5
+Rp source vin .14052
+Bcam vin 0 I=3.3*{courant}/(.9*max(V(vin),2))
+Bamont sys 0 I=(5*(-I(Vboost)+{pont}))/(.9*max(V(sys),2))
+.tran 0 20u 0 1u
+.meas tran minimum MIN V(sys)
+.meas tran pack AVG -I(Vpack)
+.meas tran ligne AVG -I(Vboost)
+.meas tran arrivee AVG V(vin)
+.end

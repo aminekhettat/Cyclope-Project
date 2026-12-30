@@ -1,0 +1,36 @@
+P1F behavioural cold USB reinsert after off
+.step param profil list 0 1 2
+.step param verrou list 0 1
+.step param initial list 3.15 3.75
+Vusb usb 0 PWL(0 5 100m 5 100.1m 0 200m 0 200.1m 5)
+Vbtn run 0 PWL(0 1 50m 1 50.01m 0)
+Cbat bat 0 .06 ic={initial}
+Rbat bat 0 100Meg
+Baccept accept 0 V=if(V(usb)>4.4,1,0)
+Bcc 0 bat I=V(accept)*limit((4.2-V(bat))/.2,0,.3)*if(V(done)>.5,0,1)
+Bterm 0 done I=if(V(accept)<.5,-V(done)*.001,if(V(bat)>4.175,(1-V(done))*.001,0))
+Rdone done 0 100Meg
+Cdone done 0 1n
+Bstart start 0 V=if(time>0.2,if(profil==1,V(accept),if(profil==2,if(V(bat)>3.3,V(accept),0),0)),0)
+Bpm pm 0 V=max(V(run),V(start))
+Bdc dc 0 V=3.3*V(pm)
+Rpg dc pg 10k
+Rdown pg 0 100k
+Cpg pg 0 1n
+Bok ok 0 V=if(V(pm)<.5,1,0)
+Rdelay ok hold 100k
+Cdelay hold 0 100n
+Bpull pg 0 I=if(V(hold)>.45,V(pg)/100,0)
+Ben en 0 V=V(pg)*if(verrou,V(run),1)
+Breg target 0 V=if(V(en)>1.2,3.3,0)
+Rreg target v33 10
+Creg v33 0 40u
+.tran 0 550m 0 10u uic
+.options method=gear
+.save V(usb) V(bat) V(v33) V(pm) V(en) V(done) I(Bcc)
+.meas tran off MAX V(v33) FROM 80m TO 200m
+.meas tran retour MAX V(v33) FROM 200m TO 550m
+.meas tran charge MAX I(Bcc) FROM 201m TO 395m
+.meas tran termine MAX I(Bcc) FROM 540m TO 550m
+.meas tran fin FIND V(bat) AT 549m
+.end

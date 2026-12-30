@@ -1,0 +1,31 @@
+P1F stress ALDO3 vs fixed core from V33
+.include cam15.lib
+.step param edge list 100n 10u 100u
+.step param tau list 100n 1u 5u
+.step param v33 list 3.05 3.48
+V33 src 0 {v33}
+Rdist src rail 70m
+Cin rail 0 2.2u
+Venable enable 0 PWL(0 0 100u 0 101u 3 2.2m 3 2.201m 0)
+Xc enable 0 rail safe nc TLV75515P_TRANS
+Cout safe 0 2.2u Rser=10m
+Vfault aldo 0 PWL(0 3.3 60u 3.3 90u 1.5 1.5m 1.5 {1.5m+edge} 3.3)
+Bflag flag 0 V=if(V(aldo)>1.56,0,V(enable))
+Rdelay flag ctl 1k
+Cdelay ctl 0 {tau/1k}
+.model pass SW(Ron=.15 Roff=100Meg Vt=1.5)
+.model sink SW(Ron=100 Roff=100Meg Vt=-1.5)
+S1 aldo test ctl 0 pass
+S2 test 0 0 ctl sink
+C1 test 0 2.2u
+Vload load 0 PWL(0 0 1m 0 1.001m .096 2m .096 2.001m 0)
+B1 safe 0 I=V(load)*limit(V(safe),0,1)
+B2 test 0 I=V(load)*limit(V(test),0,1)
+.tran 0 3m 0 1u
+.options reltol=.002
+.save V(test) V(safe) V(ctl) V(aldo)
+.meas tran surveille MAX V(test)
+.meas tran fixe MAX V(safe)
+.meas tran mini MIN V(safe) FROM 1m TO 2m
+.meas tran fin MAX V(safe) FROM 2.95m TO 3m
+.end

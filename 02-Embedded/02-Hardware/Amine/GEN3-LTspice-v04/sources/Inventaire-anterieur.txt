@@ -1,0 +1,21 @@
+Cyclope GEN 3. Recherche du 30 décembre 2026. LTspice 26.2.1 sous Wine.
+Périmètre des recherches : étude V0.3, étude V0.2 et nomenclatures Arch2 caméra et batterie de novembre. Les variantes ne doivent pas être assemblées ensemble par défaut.
+Les archives TI sont dans sources. Téléchargement via https://www.ti.com/lit/zip/ suivi du code en minuscules sans extension. Intégrité ZIP vérifiée. Bibliothèques extraites dans originaux. Les adaptations locales sont dans essais. Lancer depuis essais avec ~/.local/bin/ltspice -b equivalents.cir par exemple. Lire les mesures à la fin du journal .log. Les essais sont indépendants, les bibliothèques TI peuvent avoir des noms internes en commun.
+
+Étude récente
+AXP2101. Aucun modèle complet identifié dans les ressources X-Powers consultées. Fiche V1.4 hébergée par le projet tiers github.com/lewisxhe/XPowersLib, dossier datasheet. Section 6.8, résistance de passage pouvant descendre à 50 milliohms. Dans equivalents.lib, chemin batterie déjà activé, hors USB. Chute de 50 mV à 1 A pour cette hypothèse optimiste. Aucune charge, protection, régulation, jauge ni commande simulée.
+ESP32-S3-WROOM-1-N16R8. Aucun modèle SPICE complet trouvé chez Espressif. Fiche Espressif enregistrée sous ESP32-S3.pdf, tableau 6-4 page 28. Courants Wi-Fi de deux modes différents, réception 95 mA et émission 355 mA. Durées fictives. Aucun logiciel ni comportement radio simulé.
+DCM3M120M7, OV3660. Aucun modèle identifié sur www.iadiy.com/dvp-esp32-camera-module-ov3660. Profil hypothétique caméra de 100 à 150 mA repris de la préétude. Le banc equivalents.cir retrouve les sommes imposées de 195 et 505 mA sur une source indépendante de 3,3 V. Ce ne sont ni des mesures ni une limite maximale. Conserver aussi le scénario de stress à 910 mA.
+TPS63802, SLVMCX1C. Copie déjà adaptée pour la porte XNOR. Comparaison avec la nouvelle archive et reprise du test logique et du banc Cyclope.cir. Démarrage observé précédemment, essais sous charge encore à valider.
+
+Variantes et anciennes nomenclatures
+TLV75515P, SBVM820. Sortie de 1,507 V sous 100 ohms, entrée 3,3 V.
+TPS2553, SLVM425B. Essai initial sans sortie utile. switch5.cir avec XNOR adaptée, 1 microfarad et 100 ohms, moyenne de 4,995 V de 4,8 à 5 ms. Limitation de courant non testée.
+TPS562201, SLVMBE2B. Essai partiel, copie buck.lib avec XOR explicite. Pas de conclusion sur la régulation.
+TPS61022, SLVMCZ3A. Utiliser boost22_5V.cir pour le pont de 732 et 100 kiloohms. Premier banc TPS61022.cir réglé trop haut.
+TPS61023, SLVMD68A. Paramètre SS=0 nécessaire dans le banc de démarrage. Bibliothèque principale TPS61023_TRANS.LIB. La seconde bibliothèque homonyme de casse différente est renommée variante_archive_61023.lib.
+Attention au pont proposé dans bom-battery-arch2-two-port.csv. La fiche TI TPS61023, tableau des caractéristiques électriques, donne 595 mV en PWM et 601 mV en PFM. Avec 100 et 11 kiloohms la consigne théorique est de 6,00 à 6,06 V, hors plage de réglage jusqu’à 5,5 V. Ne pas utiliser ce pont pour 5 V. Le banc boost23_5V.cir essaie 81 et 11 kiloohms, à vérifier avec tolérances, charge et protections. Aucun changement dans le projet.
+
+Pas de SPICE identifié pour BQ24074, PCA9554 ou CH32V203 dans les pages accessibles. TI propose un fichier IBIS pour TUSB320LI sur la page TUSB320LAI. Ce format concerne les entrées et sorties numériques. Recherche incomplète pour DMG3415U, XC6206P282, AP2112, USBLC6-2SC6, PESD5V0S1UL, MCP2221A, MAX17048 et MAX17055, plusieurs sites ayant refusé l’accès ou dépassé le délai. Passifs génériques dans les bancs, sans caractérisation des références physiques.
+
+Les essais boost22_5V et boost23_5V ont chacun donné 5,059 V en moyenne entre 700 et 750 microsecondes, sous 100 ohms avec entrée 3,7 V. Ce court intervalle de démarrage ne garantit pas la stabilité. LTspice avertit de paramètres de diodes pouvant poser des problèmes numériques. Les anciens essais interrompus ne servent pas à conclure.

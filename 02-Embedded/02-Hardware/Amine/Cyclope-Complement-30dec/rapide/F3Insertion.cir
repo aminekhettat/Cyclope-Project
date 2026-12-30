@@ -1,0 +1,10 @@
+Rampe ideale avant demarrage
+.step param capacite list 10u 20u 30u
+.step param duree list .42m .5m .7m
+Vrampe src 0 PWL(0 0 {duree} 4.2)
+Rsw src vin .03
+Cin vin 0 {capacite}
+.tran 0 1m 0 .1u
+.meas tran appel MAX -I(Vrampe)
+.meas tran final FIND V(vin) AT=.99m
+.end

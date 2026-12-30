@@ -1,0 +1,24 @@
+P1F verification EN comparison, independent of ALDO4
+.step param cas list 1 2 3 4 5 6 7 8
+.step param vaux list 1.71 3.465
+.step param sys list 2.6 4.7
+.param del=table(cas,1,8m,2,16m,3,32m,4,64m,5,8m,6,8m,7,8m,8,8m)
+.param ron=if(cas==8,5000,500) fuite=if(cas==7,5u,1.2u)
+Vrtc rtc 0 PWL(0 0 1m {vaux})
+Vsys vin 0 PWL(0 0 1m {sys})
+Vgate gate 0 PWL(0 1 {del+2m} 1 {del+2.01m} {if(cas==5,1,0)} 80m {if(cas==5,1,0)} 80.01m {if(cas==6,0,1)} 90m 1 91m 0)
+Sok en 0 gate 0 pin
+.model pin SW(Ron={ron} Roff=1G Vt=.5)
+R5 rtc en 47k
+Cpcb en 0 100p
+Bleak en 0 I={fuite}*tanh(V(en)*10)
+Bdirect direct 0 V=V(vin)
+Bancien ancien 0 V=0
+.tran 0 100m 0 10u
+.meas tran attente MAX V(en) FROM 1m TO 9m
+.meas tran marche MIN V(en) FROM 67m TO 79m
+.meas tran arret MAX V(en) FROM 81m TO 89m
+.meas tran reprise MIN V(en) FROM 92m TO 99m
+.meas tran directoff MIN V(direct) FROM 81m TO 89m
+.meas tran ancienon MAX V(ancien) FROM 67m TO 79m
+.end

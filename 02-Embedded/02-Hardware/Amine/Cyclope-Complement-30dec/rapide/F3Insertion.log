@@ -1,0 +1,74 @@
+LTspice 26.2.1 for Windows
+Circuit: Cyclope-Complement-30dec\essais\F3Insertion.cir
+Start Time: Wed Dec 30 02:31:20 2026
+
+.step capacite=1e-05 duree=0.00042
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capacite=2e-05 duree=0.00042
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capacite=3e-05 duree=0.00042
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capacite=1e-05 duree=0.0005
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capacite=2e-05 duree=0.0005
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capacite=3e-05 duree=0.0005
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capacite=1e-05 duree=0.0007
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capacite=2e-05 duree=0.0007
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capacite=3e-05 duree=0.0007
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+Cyclope-Complement-30dec\essais\F3Insertion.cir
+
+
+Measurement: appel
+  step	MAX(-I(Vrampe))	FROM	TO
+     1	0.10000000149	0	0.001
+     2	0.20000000298	0	0.001
+     3	0.300000011921	0	0.001
+     4	0.0839999988675	0	0.001
+     5	0.167999997735	0	0.001
+     6	0.252000004053	0	0.001
+     7	0.0599999986589	0	0.001
+     8	0.119999997318	0	0.001
+     9	0.180000007153	0	0.001
+
+Measurement: final
+  step	V(vin)	at
+     1	4.19999980927	0.00099
+     2	4.19999980927	0.00099
+     3	4.19999980927	0.00099
+     4	4.19999980927	0.00099
+     5	4.19999980927	0.00099
+     6	4.19999980927	0.00099
+     7	4.19999980927	0.00099
+     8	4.19999980927	0.00099
+     9	4.19999980927	0.00099
+
+Total elapsed time: 2.706 seconds.

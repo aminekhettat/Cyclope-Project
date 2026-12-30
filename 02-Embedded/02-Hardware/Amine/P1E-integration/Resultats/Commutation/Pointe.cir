@@ -1,0 +1,26 @@
+P1 - TI transient - imposed SYS ramp (switching test only)
+.include TPS63802_TRANS.LIB
+Vsys src 0 PWL(0 0 20u 4.7 561u 4.7 599u 2.65 659u 2.65)
+Rin src vin 30m
+Cin vin 0 20u Rser=8m
+Ven en 0 PWL(0 0 30u 0 31u 2.5)
+Xreg 0 en fb 0 sw1 sw2 0 pg vin out TPS63802_TRANS
+L1 sw1 sw2 470n Rser=40m
+Rtop out fb 511k
+Rbot fb 0 91k
+Rpg out pg 100k
+Cout out 0 40u Rser=15m
+Icpu out 0 PWL(0 0 480u 0 500u .065 520u .065 523u .455 534u .455 537u .912 625u .912 629u .217 659u .217)
+.options method=trap reltol=.002 trtol=7
+.tran 0 659u 0 20n
+.save V(vin) V(out) V(pg) I(L1)
+.meas tran dem MAX V(out) TO 500u
+.meas tran pre AVG V(out) FROM 540u TO 560u
+.meas tran creux MIN V(out) FROM 561u TO 659u
+.meas tran haut MAX V(out) FROM 561u TO 659u
+.meas tran fin AVG V(out) FROM 630u TO 655u
+.meas tran bobine MAX I(L1)
+.meas tran minVin MIN V(vin) FROM 540u TO 625u
+.meas tran minOut MIN V(out) FROM 520u TO 625u
+.meas tran maxL MAX I(L1) FROM 540u TO 625u
+.end

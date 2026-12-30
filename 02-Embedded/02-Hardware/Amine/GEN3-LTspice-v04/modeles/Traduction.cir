@@ -1,0 +1,24 @@
+SDA bidirectionnelle avec BSS138, impulsions alternees
+.include BSS138.lib
+.step param cap list 100p 200p 400p
+.step param deg list 0 25 60
+Vt tempin 0 {deg}
+Vlo lo 0 1.8
+Vhi hi 0 3.3
+Rlo lo a 2.2k
+Rhi hi b 2.2k
+Ca a 0 30p
+Cb b 0 {cap}
+Xq b lo a tempin BSS138
+Va cmd1 0 PULSE(0 3.3 1u 10n 10n 10u 40u)
+Vb cmd2 0 PULSE(0 3.3 21u 10n 10n 10u 40u)
+Sa a 0 cmd1 0 contact
+Sb b 0 cmd2 0 contact
+.model contact SW(Ron=25 Roff=1G Vt=1.65 Vh=.1)
+.tran 0 40u 0 5n
+.save V(a) V(b)
+.meas tran bas_esp MAX V(b) FROM 5u TO 9u
+.meas tran bas_axp MAX V(a) FROM 25u TO 29u
+.meas tran montee_esp TRIG V(b) VAL=.99 RISE=1 TARG V(b) VAL=2.31 RISE=1
+.meas tran montee_axp TRIG V(a) VAL=.54 RISE=2 TARG V(a) VAL=1.26 RISE=2
+.end

@@ -1,0 +1,10 @@
+TS - commande ideale, intervalle indicatif
+.step param sonde list 1 4171 4924 10000 26490 32550 1Meg
+.step param biais list 40u 50u 60u
+Its 0 ts {biais}
+Rts ts 0 {sonde}
+Bcharge en 0 V=if(min(V(ts)-.24619,1.32451-V(ts))>0,1,0)
+.tran 0 10u 0 100n
+.meas tran tension AVG V(ts)
+.meas tran autorisation AVG V(en)
+.end

@@ -1,0 +1,21 @@
+P1F fault of current-bounded ALDO already enabled, C before and after switch
+.step param edge list 100n 10u 100u
+.step param tau list 100n 1u 5u
+.step param courant list .3 .45
+Vfault cons 0 PWL(0 1.5 10u 1.5 {10u+edge} 3.3)
+Breg 0 aldo I=limit((V(cons)-V(aldo))/.05,0,courant)
+Cldo aldo 0 2.2u
+Bflag flag 0 V=if(V(aldo)>1.56,0,3)
+Rdelay flag ctl 1k
+Cdelay ctl 0 {tau/1k}
+.model pass SW(Ron=.15 Roff=100Meg Vt=1.5)
+.model sink SW(Ron=100 Roff=100Meg Vt=-1.5)
+S1 aldo test ctl 0 pass
+S2 test 0 0 ctl sink
+C1 test 0 2.2u
+B2 test 0 I=.096*limit(V(test),0,1)
+.tran 0 150u 0 10n
+.options reltol=.001
+.save V(test) V(ctl) V(aldo)
+.meas tran surveille MAX V(test)
+.end

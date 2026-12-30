@@ -1,0 +1,44 @@
+LTspice 26.2.1 for Windows
+Circuit: Cyclope-P1F\Complement\Charge.cir
+Start Time: Wed Dec 30 18:50:25 2026
+Options:method=trap reltol=.002 trtol=7
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.002
+trtol = 7
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Cyclope-P1F\Complement\Charge.cir
+Cyclope-P1F\Complement\TPS63802_TRANS.LIB
+
+dem: MAX(V(out))=3.46313905716 FROM 0 TO 0.0012
+creux: MIN(V(out))=3.16762113571 FROM 0.00049 TO 0.00061
+bobine: MAX(I(L1))=2.71332263947 FROM 0 TO 0.0012
+enoff: MAX(V(en))=0.0310089093563 FROM 0.000612 TO 0.0012
+fin: V(out)=0.0384341587373 at 0.001199
+pgon: V(pg)=2 AT 0.000444009542823
+
+Total elapsed time: 733.190 seconds.

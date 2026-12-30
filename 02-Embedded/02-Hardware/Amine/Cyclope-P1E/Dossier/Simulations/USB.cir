@@ -1,0 +1,29 @@
+P1E behavioural breaker, steady state only
+.step param mode list 0 1 2 3
+.step param corner list 1 2 3
+.step param wire list .08 .45
+.param trip=table(corner,1,1.165,2,1.307,3,1.453)
+.param up=table(corner,1,5.288,2,5.376,3,5.491)
+.param down=table(corner,1,4.809,2,4.883,3,5.011)
+Vsrc src 0 PWL(0 0 .5m 5 1m 5 1.01m {if(mode==3,5.7,5)} 2m {if(mode==3,5.7,5)} 2.01m 5 4m 5)
+Rcab src vin {wire}
+Bctrl ctrl 0 V=-V(vin)
+Sov vin mid ctrl 0 lock
+.model lock SW(Ron=.01 Roff=1G Vt={-(up+down)/2} Vh={(up-down)/2})
+Vsense mid e 0
+Sc e out gate 0 breaker
+.model breaker SW(Ron=.02 Roff=1G Vt=.5)
+Bgate gate 0 V=if(V(mem)>.5,0,1)
+Btrip 0 mem I=if(I(Vsense)>{trip},if(I(Vsense)>3*{trip},1,.25),0)
+Cmem mem 0 1u
+Rleak mem 0 1G
+C4 out 0 10u Rser=.02
+Rload out 0 10
+Vfault fault 0 PWL(0 0 1m 0 1.001m 1 2m 1 2.001m 0)
+Sfault out 0 fault 0 fail
+.model fail SW(Ron={table(mode,0,1Meg,1,2.4,2,.05,3,1Meg)} Roff=1G Vt=.5)
+.tran 0 4m 0 .1u
+.meas tran maxI MAX I(Vsense) FROM .95m TO 2.1m
+.meas tran fin FIND V(out) AT=3.9m
+.meas tran gatefin FIND V(gate) AT=3.9m
+.end

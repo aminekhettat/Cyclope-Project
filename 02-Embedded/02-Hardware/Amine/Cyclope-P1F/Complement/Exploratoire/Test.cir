@@ -1,0 +1,32 @@
+P1F TPS63802 after DCDC1 ready, abbreviated time
+.include TPS63802_TRANS.LIB
+Vsys src 0 PWL(0 4.7 530u 4.7 570u 2.16 1200u 2.16)
+Rin src vin 30m
+Cin vin 0 20u Rser=8m
+Vdc dc 0 3.135
+Rup dc en 10k
+Rdown en 0 100k
+Cen en 0 1n
+Vgate gate 0 PWL(0 1 5u 1 5.1u 0 610u 0 610.1u 1)
+Spg en 0 gate 0 pin
+.model pin SW(Ron=100 Roff=1G Vt=.5)
+Xreg 0 en fb 0 sw1 sw2 0 pg vin out TPS63802_TRANS
+L1 sw1 sw2 470n Rser=40m
+Rtop out fb 511k
+Rbot fb 0 91k
+Rpg out pg 10k
+Cout out 0 40u Rser=15m
+Bcpu out 0 I=V(load)*limit(V(out)/2.8,0,1)
+Vload load 0 PWL(0 0 455u 0 460u .065 490u .065 495u .858 1200u .858)
+.options method=trap reltol=.002 trtol=7
+.tran 0 1u 0 25n
+.meas tran bas WHEN V(out)=0.4 FALL=LAST
+.meas tran entree MIN V(vin) FROM 570u TO 610u
+.save V(vin) V(en) V(out) V(pg) I(L1)
+.meas tran dem MAX V(out)
+.meas tran creux MIN V(out) FROM 490u TO 610u
+.meas tran bobine MAX I(L1)
+.meas tran enoff MAX V(en) FROM 612u TO 1u
+.meas tran fin FIND V(out) AT 1199u
+.meas tran pgon WHEN V(pg)=2 RISE=1
+.end
