@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/Reserve.kicad_sch</source>
+    <date>2026-12-31T12:20:48+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope F17 • étude monocarte</title>
+        <company>Blind Systems</company>
+        <rev>P1H-17</rev>
+        <date/>
+        <source>Reserve.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C171">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F17" part="C171_F17" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Reserve.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>761dd823-a546-5ccf-9d9a-f93ccbf3188d</tstamps>
+    </comp>
+    <comp ref="C172">
+      <value>22u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C45783</field>
+        <field name="MPN">CL21A226MAQNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F17" part="C172_F17" description=""/>
+      <property name="LCSC" value="C45783"/>
+      <property name="MPN" value="CL21A226MAQNNNE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Reserve.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cfc47b33-bf99-5ba5-9675-d3ab1632b436</tstamps>
+    </comp>
+    <comp ref="J0">
+      <value>PORTS</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F17" part="J0_F17" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Reserve.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ee1ce24-a93f-567d-b7a3-3ad19defd805</tstamps>
+    </comp>
+    <comp ref="U171">
+      <value>LM66100DCKR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-363_SC-70-6</footprint>
+      <fields>
+        <field name="LCSC">C2869734</field>
+        <field name="MPN">LM66100DCKR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-363_SC-70-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F17" part="U171_F17" description=""/>
+      <property name="LCSC" value="C2869734"/>
+      <property name="MPN" value="LM66100DCKR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Reserve.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>91db3f48-211a-56c5-86e5-60ed4e582bbc</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="F17" part="C171_F17">
+      <fields>
+        <field name="Reference">C171</field>
+        <field name="Value">1u</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F17" part="C172_F17">
+      <fields>
+        <field name="Reference">C172</field>
+        <field name="Value">22u</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F17" part="J0_F17">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">PORTS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="V33" type="power_out"/>
+        <pin num="2" name="GND" type="power_out"/>
+        <pin num="3" name="RES" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="F17" part="U171_F17">
+      <fields>
+        <field name="Reference">U171</field>
+        <field name="Value">LM66100DCKR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="CE_N" type="input"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="ST" type="open_collector"/>
+        <pin num="6" name="VOUT" type="power_out"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="F17">
+      <uri>KiCad/F17.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/GND" class="Default">
+      <node ref="C171" pin="2" pintype="passive"/>
+      <node ref="C172" pin="2" pintype="passive"/>
+      <node ref="J0" pin="2" pinfunction="GND" pintype="power_out"/>
+      <node ref="U171" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U171" pin="5" pinfunction="ST" pintype="open_collector"/>
+    </net>
+    <net code="2" name="/RES" class="Default">
+      <node ref="C172" pin="1" pintype="passive"/>
+      <node ref="J0" pin="3" pinfunction="RES" pintype="input"/>
+      <node ref="U171" pin="3" pinfunction="CE_N" pintype="input"/>
+      <node ref="U171" pin="6" pinfunction="VOUT" pintype="power_out"/>
+    </net>
+    <net code="3" name="/V33" class="Default">
+      <node ref="C171" pin="1" pintype="passive"/>
+      <node ref="J0" pin="1" pinfunction="V33" pintype="power_out"/>
+      <node ref="U171" pin="1" pinfunction="VIN" pintype="power_in"/>
+    </net>
+    <net code="4" name="unconnected-(U171-NC-Pad4)" class="Default">
+      <node ref="U171" pin="4" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,12 @@
+* Reference ZX: 1 ohm sense, variable control from 0.1 to 90.
+.include zx17.lib
+.step param setting list .1 40 90
+.step param amp list -.01 .01
+Vctrl c 0 {setting}
+Iload 0 a {amp}
+Xtest c 0 z a 0 ZX
+Rz z 0 1
+.tran 0 5u 0 100n
+.meas tran drop find V(a) at=4u
+.meas tran sensed find V(z) at=4u
+.end

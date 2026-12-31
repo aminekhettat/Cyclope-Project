@@ -1,0 +1,6 @@
+* Behavioural variable resistance, emulating PSpice ZX only for 1 ohm reference.
+.subckt ZX ctrl ref z a b
+Vsen a p 0
+Bdrop p b I=V(p,b)/max(1u,V(ctrl,ref))
+Bz z 0 I=-I(Vsen)
+.ends ZX

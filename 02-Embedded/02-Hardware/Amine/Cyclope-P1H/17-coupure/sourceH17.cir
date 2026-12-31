@@ -1,0 +1,34 @@
+* Shutdown with local converter output capacitor. Simulated LM66100 or direct link.
+.include zx17.lib
+.include lm17.lib
+.step param supply list 3.094 3.3
+.step param amp list .2 .62
+.step param lost list 0 1 2
+.step param lm list 0 1
+Vsrc gen 0 {supply}
+Vloss cut 0 PWL(0 1 1m 1 1.0001m 0 2m 0 2.0001m 1)
+Bsrc gen vin I=V(cut)*limit(V(gen,vin)/.02,0,1.3)
+Cconv vin 0 24u Rser=10m
+Bshort vin 0 I=(1-V(cut))*V(vin)/table(lost,0,1Meg,1,1,2,.1)
+Vsense vin a 0
+Renable a in {if(lm,1m,1G)}
+Roff in 0 {if(lm,1G,1k)}
+X1 diode 0 in nc diode st LM66100_TRANS
+Rnc nc 0 1G
+Rst diode st 47k
+Rout diode out {if(lm,1m,1G)}
+Rdown diode 0 {if(lm,1G,1k)}
+Rbypass a out {if(lm,1G,.02)}
+Cout out 0 10u Rser=10m
+Bload out 0 I=limit(V(out)/.4,0,1)*if(time>600u,if(time<1.005m,amp,1m),1m)
+.save V(vin) V(out) V(st) I(Vsense)
+.options method=gear reltol=.003
+.tran 0 2.4m 0 100n
+.meas tran run find V(out) at=990u
+.meas tran forward find I(Vsense) at=990u
+.meas tran reverse max -I(Vsense) from=1m to=1.99m
+.meas tran hold min V(out) from=1m to=1.005m
+.meas tran after find V(out) at=1.05m
+.meas tran back find V(out) at=1.99m
+.meas tran resume find V(out) at=2.39m
+.end

@@ -1,0 +1,53 @@
+LTspice 26.2.1 for Windows
+Circuit: zxH17.cir
+Start Time: Thu Dec 31 12:21:15 2026
+
+.step setting=0.1 amp=-0.01
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+ERROR: Node xtest:p is floating and connected to current source xtest:Bdrop
+
+Direct Newton iteration succeeded in finding operating point.
+
+.step setting=40 amp=-0.01
+Direct Newton iteration succeeded in finding operating point.
+
+.step setting=90 amp=-0.01
+Direct Newton iteration succeeded in finding operating point.
+
+.step setting=0.1 amp=0.01
+Direct Newton iteration succeeded in finding operating point.
+
+.step setting=40 amp=0.01
+Direct Newton iteration succeeded in finding operating point.
+
+.step setting=90 amp=0.01
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+zxH17.cir
+zx17.lib
+
+
+Measurement: drop
+  step	V(a)	at
+     1	-0.0010000000475	4e-06
+     2	-0.40000000596	4e-06
+     3	-0.899999976158	4e-06
+     4	0.0010000000475	4e-06
+     5	0.40000000596	4e-06
+     6	0.899999976158	4e-06
+
+Measurement: sensed
+  step	V(z)	at
+     1	-0.00999999977648	4e-06
+     2	-0.00999999977648	4e-06
+     3	-0.00999999977648	4e-06
+     4	0.00999999977648	4e-06
+     5	0.00999999977648	4e-06
+     6	0.00999999977648	4e-06
+
+Total elapsed time: 0.408 seconds.

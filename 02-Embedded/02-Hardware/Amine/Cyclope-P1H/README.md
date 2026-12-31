@@ -35,3 +35,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H15 · Alimentation caméra, coupure et réserve locale](15-ldo/README.md)
 
 [H16 · OV3660, drains ouverts, MCLK et onze retours directs](16-dvp/README.md)
+
+[H17 · Réserve commune, coupure et retours caméra](17-coupure/README.md)

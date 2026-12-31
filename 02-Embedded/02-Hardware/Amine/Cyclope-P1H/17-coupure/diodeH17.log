@@ -1,0 +1,243 @@
+LTspice 26.2.1 for Windows
+Circuit: diodeH17.cir
+Start Time: Thu Dec 31 12:18:17 2026
+Options:method=gear reltol=.003 plotwinsize=0
+
+.step edge=2e-06 cp=1e-05 amp=0.2
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+reltol = 0.003
+dd: Emission coefficient, N=0.0001, too small, this might lead to numerical problems.
+dd: Emission coefficient, N=0.0001, too small, this might lead to numerical problems.
+dd: Emission coefficient, N=0.0001, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=2e-05 cp=1e-05 amp=0.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0002 cp=1e-05 amp=0.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=2e-06 cp=3.4e-05 amp=0.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=2e-05 cp=3.4e-05 amp=0.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0002 cp=3.4e-05 amp=0.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=2e-06 cp=6.8e-05 amp=0.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=2e-05 cp=6.8e-05 amp=0.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0002 cp=6.8e-05 amp=0.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=2e-06 cp=1e-05 amp=0.62
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=2e-05 cp=1e-05 amp=0.62
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0002 cp=1e-05 amp=0.62
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=2e-06 cp=3.4e-05 amp=0.62
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=2e-05 cp=3.4e-05 amp=0.62
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0002 cp=3.4e-05 amp=0.62
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=2e-06 cp=6.8e-05 amp=0.62
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=2e-05 cp=6.8e-05 amp=0.62
+Direct Newton iteration succeeded in finding operating point.
+
+.step edge=0.0002 cp=6.8e-05 amp=0.62
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+diodeH17.cir
+zx17.lib
+lm17.lib
+
+
+Measurement: run
+  step	V(out)	at
+     1	3.26404428482	0.00099
+     2	3.26404428482	0.00099
+     3	3.26404428482	0.00099
+     4	3.26404428482	0.00099
+     5	3.26404428482	0.00099
+     6	3.26404428482	0.00099
+     7	3.26404428482	0.00099
+     8	3.26404428482	0.00099
+     9	3.26404428482	0.00099
+    10	3.18795895576	0.00099
+    11	3.18795895576	0.00099
+    12	3.18795895576	0.00099
+    13	3.18795895576	0.00099
+    14	3.18795895576	0.00099
+    15	3.18795895576	0.00099
+    16	3.18795895576	0.00099
+    17	3.18795895576	0.00099
+    18	3.18795895576	0.00099
+
+Measurement: ston
+  step	V(st)	at
+     1	3.26389074326	0.00099
+     2	3.26389074326	0.00099
+     3	3.26389074326	0.00099
+     4	3.26389074326	0.00099
+     5	3.26389074326	0.00099
+     6	3.26389074326	0.00099
+     7	3.26389074326	0.00099
+     8	3.26389074326	0.00099
+     9	3.26389074326	0.00099
+    10	3.18780899048	0.00099
+    11	3.18780899048	0.00099
+    12	3.18780899048	0.00099
+    13	3.18780899048	0.00099
+    14	3.18780899048	0.00099
+    15	3.18780899048	0.00099
+    16	3.18780899048	0.00099
+    17	3.18780899048	0.00099
+    18	3.18780899048	0.00099
+
+Measurement: peak
+  step	MAX(-I(Vsrc))	FROM	TO
+     1	2.63572263718	0.0015	0.002
+     2	1.9602367878	0.0015	0.002
+     3	2.3954679966	0.0015	0.002
+     4	1.92715060711	0.0015	0.002
+     5	0.806094765663	0.0015	0.002
+     6	1.00145811643e-07	0.0015	0.002
+     7	1.13795399666	0.0015	0.002
+     8	1.00098304756e-07	0.0015	0.002
+     9	1.00086140264e-07	0.0015	0.002
+    10	2.58019971848	0.0015	0.002
+    11	2.56412696838	0.0015	0.002
+    12	2.3954679966	0.0015	0.002
+    13	2.48571228981	0.0015	0.002
+    14	1.45858681202	0.0015	0.002
+    15	1.08683431149	0.0015	0.002
+    16	1.61062335968	0.0015	0.002
+    17	1.04126036167	0.0015	0.002
+    18	0.833290219307	0.0015	0.002
+
+Measurement: reverse
+  step	MAX(I(Vsrc))	FROM	TO
+     1	8.0894203186	0.001	0.0015
+     2	1.03139126301	0.001	0.0015
+     3	0.166379436851	0.001	0.0015
+     4	11.0810022354	0.001	0.0015
+     5	1.63556182384	0.001	0.0015
+     6	0.396155565977	0.001	0.0015
+     7	12.0191421509	0.001	0.0015
+     8	1.8116723299	0.001	0.0015
+     9	0.451861083508	0.001	0.0015
+    10	7.62272262573	0.001	0.0015
+    11	0.756041169167	0.001	0.0015
+    12	0.166379436851	0.001	0.0015
+    13	10.5641994476	0.001	0.0015
+    14	1.50677657127	0.001	0.0015
+    15	0.391302198172	0.001	0.0015
+    16	11.4795179367	0.001	0.0015
+    17	1.7290968895	0.001	0.0015
+    18	0.444970995188	0.001	0.0015
+
+Measurement: hold
+  step	V(out)	at
+     1	2.47848963737	0.001005
+     2	3.00721384439	0.001005
+     3	3.21053135395	0.001005
+     4	2.95120813187	0.001005
+     5	3.17061887465	0.001005
+     6	3.23707199097	0.001005
+     7	3.09383797646	0.001005
+     8	3.21458421889	0.001005
+     9	3.24739336967	0.001005
+    10	2.26990380883	0.001005
+    11	2.76918765915	0.001005
+    12	3.13724958897	0.001005
+    13	2.83697873354	0.001005
+    14	3.04296025633	0.001005
+    15	3.16322875023	0.001005
+    16	3.00013801455	0.001005
+    17	3.11094396273	0.001005
+    18	3.17342865467	0.001005
+
+Measurement: after
+  step	V(out)	at
+     1	2.47375307977	0.00105
+     2	3.00264187839	0.00105
+     3	2.50795841217	0.00105
+     4	2.95082711238	0.00105
+     5	3.17081914097	0.00105
+     6	3.18280238842	0.00105
+     7	3.09402828664	0.00105
+     8	3.21531426432	0.00105
+     9	3.22745422176	0.00105
+    10	2.26570416987	0.00105
+    11	2.76702514291	0.00105
+    12	2.50795841217	0.00105
+    13	2.83950959193	0.00105
+    14	3.04362753974	0.00105
+    15	3.11635783538	0.00105
+    16	3.00148989679	0.00105
+    17	3.11283179522	0.00105
+    18	3.15313542787	0.00105
+
+Measurement: back
+  step	V(out)	at
+     1	2.42746374104	0.00149
+     2	2.95585845348	0.00149
+     3	1.38504311536	0.00149
+     4	2.93707711074	0.00149
+     5	3.15700867353	0.00149
+     6	3.16898864356	0.00149
+     7	3.0871331729	0.00149
+     8	3.20840244791	0.00149
+     9	3.22054072004	0.00149
+    10	2.21960911481	0.00149
+    11	2.72046195305	0.00149
+    12	1.38504311536	0.00149
+    13	2.82579007576	0.00149
+    14	3.02985201599	0.00149
+    15	3.10256232694	0.00149
+    16	2.99460738199	0.00149
+    17	3.10593398703	0.00149
+    18	3.14623219916	0.00149
+
+Measurement: resume
+  step	V(out)	at
+     1	3.29982066154	0.00199
+     2	3.29982066154	0.00199
+     3	3.29982066154	0.00199
+     4	3.29982066154	0.00199
+     5	3.29982066154	0.00199
+     6	3.15329563618	0.00199
+     7	3.29981851578	0.00199
+     8	3.20054924488	0.00199
+     9	3.21268558502	0.00199
+    10	3.29982066154	0.00199
+    11	3.29982066154	0.00199
+    12	3.29982066154	0.00199
+    13	3.29982066154	0.00199
+    14	3.29982066154	0.00199
+    15	3.29982066154	0.00199
+    16	3.29981899261	0.00199
+    17	3.29981827736	0.00199
+    18	3.29981827736	0.00199
+
+Total elapsed time: 7.979 seconds.

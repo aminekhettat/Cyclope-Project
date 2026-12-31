@@ -1,0 +1,25 @@
+* LM66100 SLVMD40B CE tied to OUT. Fast and slow rail losses.
+.include zx17.lib
+.include lm17.lib
+.step param edge list 2u 20u 200u
+.step param cp list 10u 34u 68u
+.step param amp list .2 .62
+Vsrc gen 0 PWL(0 3.3 300u 3.3 1m 3.3 {1m+edge} 0 1.5m 0 1.8m 3.3)
+Rsrc gen in .08
+X1 out 0 in nc out st LM66100_TRANS
+Rnc nc 0 1G
+Rst out st 47k
+Cout out 0 {cp} Rser=10m
+Bload out 0 I=limit(V(out)/.4,0,1)*if(time>600u,if(time<1.005m,amp,1m),1m)
+.save V(in) V(out) V(st) I(Vsrc)
+.options method=gear reltol=.003 plotwinsize=0
+.tran 0 2m 0 100n
+.meas tran run find V(out) at=990u
+.meas tran ston find V(st) at=990u
+.meas tran peak max -I(Vsrc) from=1.5m to=2m
+.meas tran reverse max I(Vsrc) from=1m to=1.5m
+.meas tran hold find V(out) at=1.005m
+.meas tran after find V(out) at=1.05m
+.meas tran back find V(out) at=1.49m
+.meas tran resume find V(out) at=1.99m
+.end

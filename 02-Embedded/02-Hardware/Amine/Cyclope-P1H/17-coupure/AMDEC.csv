@@ -1,0 +1,6 @@
+ID;Défaillance;Effet;Allocation;Preuve requise;État
+H17-1;Maintien DOVDD seul;Réalimentation GPIO;HW;Mesurer les quinze liaisons et MCLK sur extinction et perte ESP;Ouvert
+H17-2;Blocage inverse tardif;Surcharge ou destruction;HW;Mesurer tension et courant sous retrait et court-circuit contrôlé avec limitation;Ouvert
+H17-3;Courant CPU maintenu;Perte de reset et séquence;HW et FW;Chronogramme CHIP_PU RESETB MCLK et trois EN sous charge radio;Ouvert
+H17-4;Coupure sur creux admissible;Indisponibilité produit;Système et HW;Vérifier seuil durée et hystérésis pendant appels réels;Ouvert
+H17-5;Retour source;Redémarrage non sollicité;HW;Tester verrou H12 avec caméra et USB sur batterie faible ou absente;Ouvert
