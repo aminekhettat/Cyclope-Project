@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/Budget.kicad_sch</source>
+    <date>2026-12-31T14:01:32+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope H28 • étude monocarte</title>
+        <company>Blind Systems</company>
+        <rev>P1H-28</rev>
+        <date/>
+        <source>Budget.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J0">
+      <value>INTERFACES</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H28" part="J0_H28" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Budget.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d3e02ee9-144f-5bb1-9613-37892456ea68</tstamps>
+    </comp>
+    <comp ref="Q281">
+      <value>BSS806NH6327</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="LCSC">C151480</field>
+        <field name="MPN">BSS806NH6327</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H28" part="Q281_H28" description=""/>
+      <property name="LCSC" value="C151480"/>
+      <property name="MPN" value="BSS806NH6327"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Budget.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>52262ad7-8e34-5435-a32d-24bdff622d63</tstamps>
+    </comp>
+    <comp ref="R28">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="MPN">0402WGF1002TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H28" part="R28_H28" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="MPN" value="0402WGF1002TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Budget.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dfc1fc48-27a7-523c-9364-9a08fafd9435</tstamps>
+    </comp>
+    <comp ref="RN281">
+      <value>4x2k2</value>
+      <footprint>Cyclope:YC124</footprint>
+      <fields>
+        <field name="LCSC">C728724</field>
+        <field name="MPN">YC124-FR-072K2L</field>
+        <field name="Footprint">Cyclope:YC124</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H28" part="RN281_H28" description=""/>
+      <property name="LCSC" value="C728724"/>
+      <property name="MPN" value="YC124-FR-072K2L"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Budget.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>81dbc3a6-b63e-5f6d-b1e9-bfd9ea551dad</tstamps>
+    </comp>
+    <comp ref="RN282">
+      <value>4x10k</value>
+      <footprint>Cyclope:YC124</footprint>
+      <fields>
+        <field name="LCSC">C136853</field>
+        <field name="MPN">YC124-FR-0710KL</field>
+        <field name="Footprint">Cyclope:YC124</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H28" part="RN282_H28" description=""/>
+      <property name="LCSC" value="C136853"/>
+      <property name="MPN" value="YC124-FR-0710KL"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Budget.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bd0757b6-e150-551c-8bc1-b435b26c484e</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="H28" part="J0_H28">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">INTERFACES</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="DOVDD" type="power_out"/>
+        <pin num="2" name="GND" type="power_out"/>
+        <pin num="3" name="IO21" type="open_collector"/>
+        <pin num="4" name="IO13" type="open_collector"/>
+        <pin num="5" name="IO14" type="open_collector"/>
+        <pin num="6" name="IO12" type="open_collector"/>
+        <pin num="7" name="IO39" type="output"/>
+        <pin num="8" name="IO41" type="output"/>
+        <pin num="9" name="IO42" type="output"/>
+        <pin num="10" name="IO11" type="output"/>
+        <pin num="11" name="IO45" type="output"/>
+        <pin num="12" name="MR_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H28" part="Q281_H28">
+      <fields>
+        <field name="Reference">Q281</field>
+        <field name="Value">BSS806NH6327</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="H28" part="R28_H28">
+      <fields>
+        <field name="Reference">R28</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H28" part="RN281_H28">
+      <fields>
+        <field name="Reference">RN281</field>
+        <field name="Value">4x2k2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="R1" type="passive"/>
+        <pin num="2" name="R2" type="passive"/>
+        <pin num="3" name="R3" type="passive"/>
+        <pin num="4" name="R4" type="passive"/>
+        <pin num="5" name="R4" type="passive"/>
+        <pin num="6" name="R3" type="passive"/>
+        <pin num="7" name="R2" type="passive"/>
+        <pin num="8" name="R1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H28" part="RN282_H28">
+      <fields>
+        <field name="Reference">RN282</field>
+        <field name="Value">4x10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="R1" type="passive"/>
+        <pin num="2" name="R2" type="passive"/>
+        <pin num="3" name="R3" type="passive"/>
+        <pin num="4" name="R4" type="passive"/>
+        <pin num="5" name="R4" type="passive"/>
+        <pin num="6" name="R3" type="passive"/>
+        <pin num="7" name="R2" type="passive"/>
+        <pin num="8" name="R1" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="H28">
+      <uri>KiCad/H28.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/DOVDD" class="Default">
+      <node ref="J0" pin="1" pinfunction="DOVDD" pintype="power_out"/>
+      <node ref="RN281" pin="5" pinfunction="R4" pintype="passive"/>
+      <node ref="RN281" pin="6" pinfunction="R3" pintype="passive"/>
+      <node ref="RN281" pin="7" pinfunction="R2" pintype="passive"/>
+      <node ref="RN281" pin="8" pinfunction="R1" pintype="passive"/>
+    </net>
+    <net code="2" name="/EN_A" class="Default">
+      <node ref="J0" pin="8" pinfunction="IO41" pintype="output"/>
+      <node ref="RN282" pin="3" pinfunction="R3" pintype="passive"/>
+    </net>
+    <net code="3" name="/EN_D" class="Default">
+      <node ref="J0" pin="9" pinfunction="IO42" pintype="output"/>
+      <node ref="RN282" pin="4" pinfunction="R4" pintype="passive"/>
+    </net>
+    <net code="4" name="/EN_IO" class="Default">
+      <node ref="J0" pin="7" pinfunction="IO39" pintype="output"/>
+      <node ref="RN282" pin="2" pinfunction="R2" pintype="passive"/>
+    </net>
+    <net code="5" name="/GND" class="Default">
+      <node ref="J0" pin="2" pinfunction="GND" pintype="power_out"/>
+      <node ref="Q281" pin="2" pinfunction="S" pintype="passive"/>
+      <node ref="R28" pin="2" pintype="passive"/>
+      <node ref="RN282" pin="5" pinfunction="R4" pintype="passive"/>
+      <node ref="RN282" pin="6" pinfunction="R3" pintype="passive"/>
+      <node ref="RN282" pin="7" pinfunction="R2" pintype="passive"/>
+      <node ref="RN282" pin="8" pinfunction="R1" pintype="passive"/>
+    </net>
+    <net code="6" name="/MCLK" class="Default">
+      <node ref="J0" pin="10" pinfunction="IO11" pintype="output"/>
+      <node ref="RN282" pin="1" pinfunction="R1" pintype="passive"/>
+    </net>
+    <net code="7" name="/PWDN" class="Default">
+      <node ref="J0" pin="4" pinfunction="IO13" pintype="open_collector"/>
+      <node ref="RN281" pin="2" pinfunction="R2" pintype="passive"/>
+    </net>
+    <net code="8" name="/RESET" class="Default">
+      <node ref="J0" pin="6" pinfunction="IO12" pintype="open_collector"/>
+      <node ref="RN281" pin="4" pinfunction="R4" pintype="passive"/>
+    </net>
+    <net code="9" name="/SCL" class="Default">
+      <node ref="J0" pin="3" pinfunction="IO21" pintype="open_collector"/>
+      <node ref="RN281" pin="1" pinfunction="R1" pintype="passive"/>
+    </net>
+    <net code="10" name="/SDA" class="Default">
+      <node ref="J0" pin="5" pinfunction="IO14" pintype="open_collector"/>
+      <node ref="RN281" pin="3" pinfunction="R3" pintype="passive"/>
+    </net>
+    <net code="11" name="/STOP" class="Default">
+      <node ref="J0" pin="11" pinfunction="IO45" pintype="output"/>
+      <node ref="Q281" pin="1" pinfunction="G" pintype="input"/>
+      <node ref="R28" pin="1" pintype="passive"/>
+    </net>
+    <net code="12" name="/STOP_N" class="Default">
+      <node ref="J0" pin="12" pinfunction="MR_N" pintype="passive"/>
+      <node ref="Q281" pin="3" pinfunction="D" pintype="open_collector"/>
+    </net>
+  </nets>
+</export>

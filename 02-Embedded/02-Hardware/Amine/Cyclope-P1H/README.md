@@ -59,3 +59,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H26 · Contrôleurs de bouton et maintien de l’armement](26-bouton/README.md)
 
 [H27 · U83, fronts de touche et contrôle à 0,20 mm](27-logique/README.md)
+
+[H28 · GPIO, rappels caméra et nomenclature monocarte](28-budget/README.md)

@@ -1,0 +1,39 @@
+* RN281 shared switched DOVDD pull-ups. SCCB at 400kHz.
+.step param cap list 15p 35p 50p 60p 75p
+.step param mutual list .001p .25p 1p 2p
+.step param driver list 30 100
+.step param hot list 0 1
+.param rail=2.716 top=2200*(1.01+hot*.02)
+Vcam cam 0 {rail}
+Vclk clk 0 pulse(0 1 1u 2n 2n 1.35u 2.5u)
+Vdata data 0 pulse(1 0 1.9u 2n 2n 15u 30u)
+Sc scl 0 clk 0 esp
+Sd sda 0 data 0 ov
+.model esp SW(Ron=50 Roff=1T Vt=.5)
+.model ov SW(Ron={driver} Roff=1T Vt=.5)
+R1 cam scl {top}
+R2 cam sda {top}
+R3 cam rst {top}
+R4 cam pwd {top}
+C1 scl 0 {cap}
+C2 sda 0 {cap}
+C3 rst 0 {cap}
+C4 pwd 0 {cap}
+* SCL, PWD (low during communication), SDA, RESET
+Ca scl pwd {mutual}
+Cb pwd sda {mutual}
+Cc sda rst {mutual}
+Cr scl sda {mutual/4}
+Rlow pwd 0 50
+Rov pwd 0 10k
+Rhi cam rst 10k
+Il1 scl 0 1u
+Il2 sda 0 1u
+.tran 0 4u 0 .5n
+.meas tran trclk trig V(scl) val={rail*.1} rise=1 targ V(scl) val={rail*.9} rise=1
+.meas tran trdata trig V(sda) val={rail*.1} rise=1 targ V(sda) val={rail*.9} rise=1
+.meas tran pmax max V(pwd)
+.meas tran rmin min V(rst)
+.meas tran rmax max V(rst)
+.meas tran data find V(sda) at=3.0u
+.end

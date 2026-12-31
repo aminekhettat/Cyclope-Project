@@ -1,0 +1,38 @@
+U4;GPIO;affectation projetée;contrainte
+3;;CHIP_PU;TP4
+4;4;D0;entrée
+5;5;D1;entrée
+6;6;D2;entrée
+7;7;D3;entrée
+8;15;D4;entrée
+9;16;D5;entrée
+10;17;D6;entrée
+11;18;D7;entrée
+12;8;PCLK;entrée
+13;19;USB DM;R20
+14;20;USB DP;R19
+15;3;strap;R26 bas
+16;46;strap;R27 bas
+17;9;HREF;entrée
+18;10;VSYNC;entrée
+19;11;MCLK;R164 bas en entrée U161 et R32 série sortie
+20;12;RESETB;drain ouvert R33 RN281.4
+21;13;PWDN;drain ouvert RN281.2
+22;14;SDA caméra;drain ouvert RN281.3
+23;21;SCL caméra;drain ouvert RN281.1
+24;47;SDA énergie;TP18
+25;48;SCL énergie;TP19
+26;45;STOP;strap R28 bas puis Q281
+27;0;BOOT;TP3
+28;35;PSRAM;réservé
+29;36;PSRAM;réservé
+30;37;PSRAM;réservé
+31;38;MCLK_OE_N;drain ouvert R163 vers DOVDD
+32;39;EN_IO;R151 bas
+33;40;LED;R23 et TP21
+34;41;EN_A;R152 bas
+35;42;EN_D;R153 bas
+36;44;INT_N;R87 et TP1 entrée seulement
+37;43;TXD0;TP2
+38;2;BTN3;TP9
+39;1;BTN2;TP8

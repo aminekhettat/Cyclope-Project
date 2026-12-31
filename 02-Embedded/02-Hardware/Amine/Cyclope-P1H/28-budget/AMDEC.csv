@@ -1,0 +1,6 @@
+Risque;Effet;Disposition à vérifier;Preuve requise;État
+H28-1;EN parasite ou rail hors séquence;écarter RN282 et éloigner MCLK;sondes EN et rails y compris arrêt et démarrage vierge;ouvert
+H28-2;défaut commun RN281 ou liaison RESETB-SDA;inhibition matérielle et contrôle module;essais ouvert et court entre chaque paire et perte V33;ouvert
+H28-3;GPIO45 haut pendant strap ou arrêt injustifié;R28 et validation de Q281;reset pendant STOP et fuite en humidité puis essais ESD IEC 61000-4-2;ouvert
+H28-4;JTAG ou UART commande les rails en débogage;USB et mesure passive TP1;essai ROM vierge et contrôle eFuse sans écriture;ouvert
+H28-5;DVP alimente ESP hors tension;isolation ou coupure matérielle anticipée;courants mesurés et garanties temporelles sur les onze fils;ouvert
