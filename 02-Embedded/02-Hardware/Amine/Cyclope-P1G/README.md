@@ -4,7 +4,7 @@
 
 ## Configuration de banc à ouvrir en premier
 
-[Carte principale 77](77-parasites/KiCad/Marge/Principal.kicad_pro) · [Verrou thermique 67](67-plages/KiCad/Protege.kicad_pro) · [Deux sondes 67 de 10 kΩ](67-plages/Sonde/KiCad/Sonde.kicad_pro) · [Touches 77](77-parasites/KiCad/Touches.kicad_pro) · [Assemblage 3D](77-parasites/Cyclope-Filtre.blend) · [Composants](77-parasites/ensemble.csv)
+[Carte principale 77](77-parasites/KiCad/Marge/Principal.kicad_pro) · [Verrou thermique 67](67-plages/KiCad/Protege.kicad_pro) · [Deux sondes 67 de 10 kΩ](67-plages/Sonde/KiCad/Sonde.kicad_pro) · [Touches 77](77-parasites/KiCad/Touches.kicad_pro) · [Assemblage 3D](78-faisceau/Cyclope-Cablage.blend) · [Composants](77-parasites/ensemble.csv)
 
 Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du faisceau et les incompatibilités de sonde](67-plages/README.md) et le [registre des preuves](10-suivi/index.html). Les versions antérieures ci-dessous documentent les arbitrages.
 
@@ -110,5 +110,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |75 · [Surveillance au verso des touches](75-integration/README.md)|KiCad, Blender et 168 cas LTspice|Carte de 34 × 8 mm conservée. Jeu de 1,05 mm à vérifier sous appui. Amortir WDI au départ.|
 |76 · [Amortissement du signal de vie](76-depart/README.md)|KiCad, Blender et 144 cas LTspice|Relier TP46 à J13. R404 de 68 Ω préserve les niveaux simulés. Vérifier la tenue du fil.|
 |77 · [Fil coupé et couplage](77-parasites/README.md)|Deux cartes KiCad, Blender et 504 cas LTspice|R404 passe à 330 Ω avec C3 de 3,3 nF. Un pont de 1 kΩ peut encore imiter un signal valide.|
+|78 · [Faisceau des touches](78-faisceau/README.md)|Blender, KiCad et 112 cas LTspice|Dix conducteurs. La coupure de V33 ou de MR_N laisse les touches actives et supprime la surveillance.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

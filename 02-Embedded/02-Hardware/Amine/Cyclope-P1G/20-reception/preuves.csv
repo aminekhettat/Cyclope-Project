@@ -85,3 +85,4 @@ IN28;F5 F6 F7;Autorisation à chaud après une alarme à température ambiante;V
 IN29;F1 F3 F7;Alimentation ou liaison caméra active malgré le reset;V1 V3 V7 balayer les fuites sur charges fictives et vérifier les tensions avant et après reset;;;;;;;;Ouvert;;;;
 IN30;F3 F4 F7;Caméra active sans progression ni information fiable;V3 V4 V7 geler les tâches une par une puis injecter des fronts parasites et relever WDI MR_N et EN;;;;;;;;Ouvert;;;;
 IN31;F5 F6 F7 F8;Pression ponctuelle sur la cellule ou dégradation de la surveillance;V5 V6 V7 V8 contrôler sur faux pack sous appui et vibrations avec carte au pire des tolérances;;;;;;;;Ouvert;;;;
+IN32;F5 F6 F7 F8;Surveillance perdue avec bouton encore fonctionnel;V5 V6 V7 V8 interrompre les fils un à un puis geler le calcul et mesurer EN avec et sans USB;;;;;;;;Ouvert;;;;

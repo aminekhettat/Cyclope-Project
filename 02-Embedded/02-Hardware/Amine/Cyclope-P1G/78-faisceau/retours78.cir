@@ -1,0 +1,47 @@
+P1G F7 F8 ten wires. Forced watchdog demand. PB pushed or released. KCL on common return.
+.step param defaut list 0 1 2 3 4 5 6
+.step param appui list 0 1
+.step param rail list 3 3.6
+.step param sys list 3.2 4.4
+.step param contact list .05 2
+.param cuivre=.65
+.func fil(mm) {mm*cuivre/1000+2*contact}
+.func lien(mm,actif) {if(actif,fil(mm),100Meg)}
+Vaon aon 0 2.8
+Vsys bat 0 {sys}
+Vreg v33 0 {rail}
+Rtp5 v33 v {lien(49,abs(defaut-5)>.5)}
+Rtp6 g 0 {lien(26,defaut==0 | defaut==2 | defaut==5 | defaut==6)}
+Rg2 g 0 {lien(22,defaut==0 | defaut==1 | defaut==5 | defaut==6)}
+Rg4 g 0 {lien(26,defaut==0 | defaut==1 | defaut==5 | defaut==6)}
+Rg6 g 0 {lien(30,abs(defaut-2)>.5 & abs(defaut-4)>.5)}
+Rload v g 33k
+Cdec v g 200n
+R25 bat mr 10k
+Rinternal bat mr 70k
+Imr mr 0 10u
+Cmr mr 0 200p
+R14 mr out {lien(50,abs(defaut-6)>.5)}
+Vtest test 0 PWL(0 0 100u 0 100.05u 1 350u 1 350.05u 0)
+Bctrl ctrl 0 V=if(V(v,g)>2.7,V(test),0)
+Ssink out g ctrl 0 sw
+.model sw SW(Ron=45 Roff=1T Vt=.5 Vh=.1)
+Raux v c 4950
+Swd c g test 0 sw
+Rpb aon pb 330
+Cpb pb 0 100n
+Rwire pb btn {fil(21)}
+Rbtn btn g {if(appui,70,1G)}
+Vgpio src 0 0
+Rdrive src w {355+fil(34)}
+R11 w g 2200
+C3 w g 3.3n
+.tran 0 500u 0 100n
+.save V(g) V(mr) V(pb) V(v)
+.meas tran repos FIND V(mr) AT=80u
+.meas tran actif FIND V(mr) AT=340u
+.meas tran retour FIND V(mr) AT=480u
+.meas tran masse MAX V(g)
+.meas tran mini MIN V(v,g)
+.meas tran bouton FIND V(pb) AT=340u
+.end
