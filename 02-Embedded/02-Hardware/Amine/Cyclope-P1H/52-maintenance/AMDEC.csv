@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Essai restant;État
+F13;Écriture ou effacement interrompu;Perte de contexte;Coupure aléatoire sur flash réelle et reprise des deux journaux;Ouvert
+F13;Rafale de défauts;Usure ou saturation;Mesurer le débit après agrégation et l’endurance garantie;Ouvert
+F15;Taille ou version incompatible;Mise à jour impossible;Vérifier partition et image signée avec marge de croissance;Ouvert
+F16;Retour à un schéma NVS incompatible;Boucle au démarrage;Interrompre migration et redémarrer les deux versions;Bloquant
+F18;Firmware historique chargé sur mauvais PCB;Sorties en conflit;Contrôler révision et brochage avant première initialisation;Bloquant

@@ -1,6 +1,8 @@
 # Cyclope GEN3 · P1H monocarte
 
 [Spécification système en vigueur et essais de réception](49-specification/README.md)
+[Journal de défauts, partitions et scénarios OTA](52-maintenance/README.md)
+
 [B1 sur PWRON et réveil par interruption AXP](51-interruption/README.md)
 
 [Étude de la commande B1 et du secours sans verrou](50-boutons/README.md)
