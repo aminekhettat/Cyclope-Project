@@ -37,3 +37,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H16 · OV3660, drains ouverts, MCLK et onze retours directs](16-dvp/README.md)
 
 [H17 · Réserve commune, coupure et retours caméra](17-coupure/README.md)
+
+[H18 · SYS, verrou, pointes radio et résistance du pack](18-sys/README.md)

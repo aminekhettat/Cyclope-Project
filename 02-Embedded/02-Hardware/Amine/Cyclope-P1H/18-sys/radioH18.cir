@@ -1,0 +1,24 @@
+* MAX811 supply filter sensitivity on SYS near TPS63802
+.include onde18.inc
+.step param scene 0 5 1
+.step param series list .1 470 1000 2200 4700 10000
+.step param cap list 60n 100n 120n
+.param iq=10u
+Rfilter sys sense {series}
+Cdec sense 0 {cap}
+Imax sense 0 {iq}
+Btimer 0 len I=if(time>1n,if(V(sense)<3.15,1,-V(len)/10n),-V(len)/10n)
+Ctimer len 0 1
+Rt len 0 10Meg
+Btimer2 0 len2 I=if(time>1n,if(V(sense)<3,1,-V(len2)/10n),-V(len2)/10n)
+Ctimer2 len2 0 1
+Rt2 len2 0 10Meg
+.save V(sys) V(sense) V(len) V(len2)
+.options method=gear
+.tran 0 200u 0 50n
+.meas tran vmin min V(sys)
+.meas tran detect min V(sense)
+.meas tran back max V(sense,sys)
+.meas tran dt315 max V(len)
+.meas tran dt300 max V(len2)
+.end

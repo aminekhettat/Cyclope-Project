@@ -1,0 +1,21 @@
+* Source envelope under burst load. efficiency and path values are hypotheses.
+.step param openv list 3.32 3.6 3.9 4.2
+.step param path list .1 .15 .19 .25 .32 .485 .52
+.step param amp list .2 .35 .5 .62 .858
+.step param eff list .84 .90
+Vpack pack 0 {openv}
+Rpath pack sys {path}
+Csys sys 0 10u Rser=8m
+Vload load 0 PWL(0 .065 20u .065 25u {amp} 125u {amp} 130u .065 200u .065)
+Bconv sys 0 I=V(load)*3.3/eff/max(2,V(sys))
+Bclock 0 duration I=if(V(sys)<3.15,1,-V(duration)/10n)
+Cclock duration 0 1
+Rclock duration 0 1G
+.save V(sys) I(Vpack) V(duration)
+.options method=gear
+.tran 0 200u 0 100n
+.meas tran low min V(sys)
+.meas tran maxinput max -I(Vpack)
+.meas tran dt max V(duration)
+.meas tran endval find V(sys) at=199u
+.end

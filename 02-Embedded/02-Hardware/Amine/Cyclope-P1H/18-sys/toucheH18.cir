@@ -1,0 +1,22 @@
+* Degradation of MAX811T supply when SAFE feeds H12 button. Active-high before first detection.
+.step param series list .1 470 1000 2200 4700 10000
+.step param cap list 60n 100n 120n
+.step param sys list 3.16 3.32 3.6 4.4
+Vsys s 0 {sys}
+Rf s vcc {series}
+Cdec vcc 0 {cap}
+Iq vcc 0 10u
+Rout vcc safe 100
+Rqual safe rel 39390
+Cqual rel 0 470n
+Rkey rel raw 1k
+Vpress key 0 PULSE(0 1 1m 1u 1u 20m 60m)
+Skey raw 0 key 0 press
+.model press SW(Ron=2 Roff=1T Vt=.5)
+Ileak rel 0 2u
+.save V(raw) V(vcc) V(rel) V(safe)
+.tran 0 25m 0 10u
+.meas tran before find V(vcc) at=900u
+.meas tran pressed min V(vcc) from=1m to=20m
+.meas tran keylow find V(raw) at=19m
+.end

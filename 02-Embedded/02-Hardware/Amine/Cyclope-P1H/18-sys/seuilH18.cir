@@ -1,0 +1,22 @@
+* U81 falling threshold exposure. Ideal 10ns timer reset and assumed 20us qualifying duration.
+.include onde18.inc
+.step param scene 0 5 1
+.step param threshold list 2.55 2.63 2.70 2.85 2.93 3.00 3.08 3.15
+.step param drive list .8 1 2
+Bclock 0 timer I=if(time>1n,if(V(sys)<threshold,1,-V(timer)/10n),-V(timer)/10n)
+Cclock timer 0 1
+Rclock timer 0 10Meg
+Bpilot pilot 0 V=if(drive==2,V(sys)-.1,drive*V(sys))
+Rout pilot op 75
+Rtop op en 56560
+Rbot en 0 46530
+Ibad en 0 1u
+Cen en 0 100p
+.save V(sys) V(timer) V(en)
+.options method=gear
+.tran 0 200u 0 50n
+.meas tran below max V(timer)
+.meas tran enmin min V(en)
+.meas tran init find V(en) at=10u
+.meas tran vlow min V(sys)
+.end

@@ -1,0 +1,7 @@
+ID;Défaillance;Conséquence;Allocation;Preuve requise;État
+H18-1;SYS sous seuil pendant émission;Extinction involontaire;HW et FW;Mesurer SYS et SAFE sur pointe pack froid et usé avec image 640 carrée;Ouvert
+H18-2;Filtre série et touche;Effacement du verrou;HW;Écarter le filtre et mesurer la tension à U81 en appui maintenu;Ouvert
+H18-3;Perte SYS rapide;Reset tardif et injection caméra;HW;Capturer CHIP_PU et rails caméra sur perte et défaut local avec H17;Ouvert
+H18-4;Résistance de contact en hausse;Autonomie et disponibilité dégradées;HW et CAO;Mesures quatre fils sur pack complet avant et après vibrations;Ouvert
+H18-5;Seuil abaissé;Maintien hors domaine du verrou;Système;Valider tous les seuils et protection du pack avant toute substitution de U81;Ouvert
+H18-6;Réduction de pointe;Débit insuffisant;FW;Mesurer FPS latence consommation et autonomie deux heures à usage identique;Ouvert

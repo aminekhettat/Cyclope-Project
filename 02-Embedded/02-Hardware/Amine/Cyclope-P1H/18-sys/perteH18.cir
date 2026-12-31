@@ -1,0 +1,17 @@
+* Passive supply filter. Estimate delay of supervisor, separate expected adverse edge.
+.step param series list .1 470 1000 2200 4700 10000
+.step param cap list 60n 100n 120n
+.step param tfall list 2u 20u 200u 2m 20m
+.step param initial list 3.32 4.4
+Vsys sys 0 PWL(0 {initial} 100u {initial} {100u+tfall} 0)
+Rf sys vcc {series}
+Cdec vcc 0 {cap}
+Biq vcc 0 I=2.7u*limit(V(vcc),0,1)
+.save V(sys) V(vcc)
+.tran 0 {100u+tfall+3m} 0 {min(tfall/20,2u)}
+.meas tran high when V(vcc)=3.15 fall=1
+.meas tran low when V(vcc)=3 fall=1
+.meas tran enloss when V(sys)=2.7 fall=1
+.meas tran logic when V(sys)=2 fall=1
+.meas tran carry max V(vcc,sys)
+.end
