@@ -1,0 +1,566 @@
+LTspice 26.2.1 for Windows
+Circuit: perte77.cir
+Start Time: Thu Dec 31 05:48:28 2026
+
+.step cf=1e-15 cc=5e-12 film=100000000 active=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.135e-09 cc=5e-12 film=100000000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.465e-09 cc=5e-12 film=100000000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=1e-15 cc=2e-11 film=100000000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.135e-09 cc=2e-11 film=100000000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.465e-09 cc=2e-11 film=100000000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=1e-15 cc=6e-11 film=100000000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.135e-09 cc=6e-11 film=100000000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.465e-09 cc=6e-11 film=100000000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=1e-15 cc=5e-12 film=47000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.135e-09 cc=5e-12 film=47000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.465e-09 cc=5e-12 film=47000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=1e-15 cc=2e-11 film=47000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.135e-09 cc=2e-11 film=47000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.465e-09 cc=2e-11 film=47000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=1e-15 cc=6e-11 film=47000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.135e-09 cc=6e-11 film=47000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.465e-09 cc=6e-11 film=47000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=1e-15 cc=5e-12 film=10000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.135e-09 cc=5e-12 film=10000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.465e-09 cc=5e-12 film=10000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=1e-15 cc=2e-11 film=10000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.135e-09 cc=2e-11 film=10000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.465e-09 cc=2e-11 film=10000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=1e-15 cc=6e-11 film=10000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.135e-09 cc=6e-11 film=10000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.465e-09 cc=6e-11 film=10000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=1e-15 cc=5e-12 film=1000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.135e-09 cc=5e-12 film=1000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.465e-09 cc=5e-12 film=1000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=1e-15 cc=2e-11 film=1000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.135e-09 cc=2e-11 film=1000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.465e-09 cc=2e-11 film=1000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=1e-15 cc=6e-11 film=1000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.135e-09 cc=6e-11 film=1000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=3.465e-09 cc=6e-11 film=1000 active=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cf=1e-15 cc=5e-12 film=100000000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.135e-09 cc=5e-12 film=100000000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.465e-09 cc=5e-12 film=100000000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-15 cc=2e-11 film=100000000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.135e-09 cc=2e-11 film=100000000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.465e-09 cc=2e-11 film=100000000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-15 cc=6e-11 film=100000000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.135e-09 cc=6e-11 film=100000000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.465e-09 cc=6e-11 film=100000000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-15 cc=5e-12 film=47000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.135e-09 cc=5e-12 film=47000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.465e-09 cc=5e-12 film=47000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-15 cc=2e-11 film=47000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.135e-09 cc=2e-11 film=47000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.465e-09 cc=2e-11 film=47000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-15 cc=6e-11 film=47000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.135e-09 cc=6e-11 film=47000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.465e-09 cc=6e-11 film=47000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-15 cc=5e-12 film=10000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.135e-09 cc=5e-12 film=10000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.465e-09 cc=5e-12 film=10000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-15 cc=2e-11 film=10000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.135e-09 cc=2e-11 film=10000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.465e-09 cc=2e-11 film=10000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-15 cc=6e-11 film=10000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.135e-09 cc=6e-11 film=10000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.465e-09 cc=6e-11 film=10000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-15 cc=5e-12 film=1000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.135e-09 cc=5e-12 film=1000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.465e-09 cc=5e-12 film=1000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-15 cc=2e-11 film=1000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.135e-09 cc=2e-11 film=1000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.465e-09 cc=2e-11 film=1000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-15 cc=6e-11 film=1000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.135e-09 cc=6e-11 film=1000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=3.465e-09 cc=6e-11 film=1000 active=1
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+perte77.cir
+
+
+Measurement: mini
+  step	MIN(V(wdi))	FROM	TO
+     1	-0.335491746664	0	2.4e-05
+     2	-0.00283742998727	0	2.4e-05
+     3	-0.00244887219742	0	2.4e-05
+     4	-1.00982546806	0	2.4e-05
+     5	-0.0113452989608	0	2.4e-05
+     6	-0.00981114711612	0	2.4e-05
+     7	-1.83168065548	0	2.4e-05
+     8	-0.0331726446748	0	2.4e-05
+     9	-0.0287571456283	0	2.4e-05
+    10	-0.18582482636	0	2.4e-05
+    11	0	0	2.4e-05
+    12	0	0	2.4e-05
+    13	-0.856236279011	0	2.4e-05
+    14	0	0	2.4e-05
+    15	0	0	2.4e-05
+    16	-1.67435991764	0	2.4e-05
+    17	0	0	2.4e-05
+    18	0	0	2.4e-05
+    19	0	0	2.4e-05
+    20	0	0	2.4e-05
+    21	0	0	2.4e-05
+    22	-0.408000141382	0	2.4e-05
+    23	0	0	2.4e-05
+    24	0	0	2.4e-05
+    25	-1.2115342617	0	2.4e-05
+    26	0	0	2.4e-05
+    27	0	0	2.4e-05
+    28	0	0	2.4e-05
+    29	0	0	2.4e-05
+    30	0	0	2.4e-05
+    31	0	0	2.4e-05
+    32	0	0	2.4e-05
+    33	0	0	2.4e-05
+    34	0	0	2.4e-05
+    35	0	0	2.4e-05
+    36	0	0	2.4e-05
+    37	2.87860441208	0	2.4e-05
+    38	3.0220310688	0	2.4e-05
+    39	3.02215766907	0	2.4e-05
+    40	2.52538013458	0	2.4e-05
+    41	3.01840782166	0	2.4e-05
+    42	3.0189101696	0	2.4e-05
+    43	1.93577528	0	2.4e-05
+    44	3.00890660286	0	2.4e-05
+    45	3.01038384438	0	2.4e-05
+    46	2.87744498253	0	2.4e-05
+    47	3.0174882412	0	2.4e-05
+    48	3.0174882412	0	2.4e-05
+    49	2.52414155006	0	2.4e-05
+    50	3.0174882412	0	2.4e-05
+    51	3.0174882412	0	2.4e-05
+    52	1.93526804447	0	2.4e-05
+    53	3.00882863998	0	2.4e-05
+    54	3.0102493763	0	2.4e-05
+    55	2.87095046043	0	2.4e-05
+    56	2.99636983871	0	2.4e-05
+    57	2.99636983871	0	2.4e-05
+    58	2.51984572411	0	2.4e-05
+    59	2.99636983871	0	2.4e-05
+    60	2.99636983871	0	2.4e-05
+    61	1.93334770203	0	2.4e-05
+    62	2.99636983871	0	2.4e-05
+    63	2.99636983871	0	2.4e-05
+    64	2.7707798481	0	2.4e-05
+    65	2.77438855171	0	2.4e-05
+    66	2.77438855171	0	2.4e-05
+    67	2.46961665154	0	2.4e-05
+    68	2.77438855171	0	2.4e-05
+    69	2.77438855171	0	2.4e-05
+    70	1.90659463406	0	2.4e-05
+    71	2.77438855171	0	2.4e-05
+    72	2.77438855171	0	2.4e-05
+
+Measurement: maxi
+  step	MAX(V(wdi))	FROM	TO
+     1	0.335571169853	0	2.4e-05
+     2	0.00560230854899	0	2.4e-05
+     3	0.00507982680574	0	2.4e-05
+     4	1.01014971733	0	2.4e-05
+     5	0.0222231447697	0	2.4e-05
+     6	0.0201647523791	0	2.4e-05
+     7	1.83162915707	0	2.4e-05
+     8	0.0652942359447	0	2.4e-05
+     9	0.0593502186239	0	2.4e-05
+    10	0.34581309557	0	2.4e-05
+    11	0.0865651741624	0	2.4e-05
+    12	0.0825547575951	0	2.4e-05
+    13	1.01616001129	0	2.4e-05
+    14	0.0943276062608	0	2.4e-05
+    15	0.0899588167667	0	2.4e-05
+    16	1.83422255516	0	2.4e-05
+    17	0.114913932979	0	2.4e-05
+    18	0.109593749046	0	2.4e-05
+    19	0.632248222828	0	2.4e-05
+    20	0.357921928167	0	2.4e-05
+    21	0.341836094856	0	2.4e-05
+    22	1.04012167454	0	2.4e-05
+    23	0.364152997732	0	2.4e-05
+    24	0.347866863012	0	2.4e-05
+    25	1.84381914139	0	2.4e-05
+    26	0.380752712488	0	2.4e-05
+    27	0.363911032677	0	2.4e-05
+    28	2.24572396278	0	2.4e-05
+    29	1.77603566647	0	2.4e-05
+    30	1.70897769928	0	2.4e-05
+    31	2.24572396278	0	2.4e-05
+    32	1.77617394924	0	2.4e-05
+    33	1.70931339264	0	2.4e-05
+    34	2.24572396278	0	2.4e-05
+    35	1.7767919302	0	2.4e-05
+    36	1.71051084995	0	2.4e-05
+    37	3.16782832146	0	2.4e-05
+    38	3.02449393272	0	2.4e-05
+    39	3.02437663078	0	2.4e-05
+    40	3.51972746849	0	2.4e-05
+    41	3.02821826935	0	2.4e-05
+    42	3.0277531147	0	2.4e-05
+    43	4.11305618286	0	2.4e-05
+    44	3.03798651695	0	2.4e-05
+    45	3.03661990166	0	2.4e-05
+    46	3.16373705864	0	2.4e-05
+    47	3.02333140373	0	2.4e-05
+    48	3.02327489853	0	2.4e-05
+    49	3.51519727707	0	2.4e-05
+    50	3.02343416214	0	2.4e-05
+    51	3.02340579033	0	2.4e-05
+    52	4.10804367065	0	2.4e-05
+    53	3.03236055374	0	2.4e-05
+    54	3.0309855938	0	2.4e-05
+    55	3.14934468269	0	2.4e-05
+    56	3.02351880074	0	2.4e-05
+    57	3.02322173119	0	2.4e-05
+    58	3.49844574928	0	2.4e-05
+    59	3.02361941338	0	2.4e-05
+    60	3.02335000038	0	2.4e-05
+    61	4.08964347839	0	2.4e-05
+    62	3.02388954163	0	2.4e-05
+    63	3.02369379997	0	2.4e-05
+    64	3.0360057354	0	2.4e-05
+    65	3.02583575249	0	2.4e-05
+    66	3.02310323715	0	2.4e-05
+    67	3.33704090118	0	2.4e-05
+    68	3.02591538429	0	2.4e-05
+    69	3.02320623398	0	2.4e-05
+    70	3.89925980568	0	2.4e-05
+    71	3.02612948418	0	2.4e-05
+    72	3.02348160744	0	2.4e-05
+
+Measurement: haut
+  step	MIN(V(wdi))	FROM	TO
+     1	7.91978018242e-05	3e-06	4e-06
+     2	0.00372120240626	3e-06	4e-06
+     3	0.00350885328887	3e-06	4e-06
+     4	7.91991129395e-05	3e-06	4e-06
+     5	0.0147721228273	3e-06	4e-06
+     6	0.0139311080279	3e-06	4e-06
+     7	8.95249489817e-05	3e-06	4e-06
+     8	0.0440194611442	3e-06	4e-06
+     9	0.0415175670501	3e-06	4e-06
+    10	0.159913361073	3e-06	4e-06
+    11	0.0452854784649	3e-06	4e-06
+    12	0.0416335519063	3e-06	4e-06
+    13	0.159913361073	3e-06	4e-06
+    14	0.0575245245606	3e-06	4e-06
+    15	0.053052164434	3e-06	4e-06
+    16	0.159918296523	3e-06	4e-06
+    17	0.0898579832806	3e-06	4e-06
+    18	0.0832321541435	3e-06	4e-06
+    19	0.632248222828	3e-06	4e-06
+    20	0.188217710362	3e-06	4e-06
+    21	0.173206023101	3e-06	4e-06
+    22	0.632248222828	3e-06	4e-06
+    23	0.198798881915	3e-06	4e-06
+    24	0.183168286603	3e-06	4e-06
+    25	0.632248580456	3e-06	4e-06
+    26	0.226815418178	3e-06	4e-06
+    27	0.209550960174	3e-06	4e-06
+    28	2.24572396278	3e-06	4e-06
+    29	1.19676432995	3e-06	4e-06
+    30	1.11859252534	3e-06	4e-06
+    31	2.24572396278	3e-06	4e-06
+    32	1.19916109771	3e-06	4e-06
+    33	1.12112116572	3e-06	4e-06
+    34	2.24572396278	3e-06	4e-06
+    35	1.20562911764	3e-06	4e-06
+    36	1.12792499807	3e-06	4e-06
+    37	3.02324700356	3e-06	4e-06
+    38	3.02333194926	3e-06	4e-06
+    39	3.0233464241	3e-06	4e-06
+    40	3.02324700356	3e-06	4e-06
+    41	3.02358796675	3e-06	4e-06
+    42	3.02364566403	3e-06	4e-06
+    43	3.02324700356	3e-06	4e-06
+    44	3.02427385571	3e-06	4e-06
+    45	3.024447186	3e-06	4e-06
+    46	3.02345895767	3e-06	4e-06
+    47	3.0226805697	3e-06	4e-06
+    48	3.02251218289	3e-06	4e-06
+    49	3.02345895767	3e-06	4e-06
+    50	3.02330818465	3e-06	4e-06
+    51	3.02318587593	3e-06	4e-06
+    52	3.02345895767	3e-06	4e-06
+    53	3.02408020745	3e-06	4e-06
+    54	3.02413570251	3e-06	4e-06
+    55	3.02423620224	3e-06	4e-06
+    56	3.01984618899	3e-06	4e-06
+    57	3.01900381313	3e-06	4e-06
+    58	3.02423620224	3e-06	4e-06
+    59	3.02046362105	3e-06	4e-06
+    60	3.01966697351	3e-06	4e-06
+    61	3.02423620224	3e-06	4e-06
+    62	3.02211713498	3e-06	4e-06
+    63	3.02144205209	3e-06	4e-06
+    64	3.03240656853	3e-06	4e-06
+    65	2.99112610529	3e-06	4e-06
+    66	2.98328248499	3e-06	4e-06
+    67	3.03240656853	3e-06	4e-06
+    68	2.99164290602	3e-06	4e-06
+    69	2.98384029423	3e-06	4e-06
+    70	3.03240656853	3e-06	4e-06
+    71	2.99302649806	3e-06	4e-06
+    72	2.98533300807	3e-06	4e-06
+
+Measurement: bas
+  step	MAX(V(wdi))	FROM	TO
+     1	-1.5513862592e-27	1e-05	1.2e-05
+     2	-0.000896804606276	1e-05	1.2e-05
+     3	-0.000827321802281	1e-05	1.2e-05
+     4	-1.67659603893e-21	1e-05	1.2e-05
+     5	-0.00361504041894	1e-05	1.2e-05
+     6	-0.00333790679445	1e-05	1.2e-05
+     7	-9.62281622931e-13	1e-05	1.2e-05
+     8	-0.0107868862033	1e-05	1.2e-05
+     9	-0.00995682363744	1e-05	1.2e-05
+    10	-1.63017801095e-15	1e-05	1.2e-05
+    11	0.0330076101365	1e-05	1.2e-05
+    12	0.0330158228757	1e-05	1.2e-05
+    13	-1.09666619965e-22	1e-05	1.2e-05
+    14	0.0294443626408	1e-05	1.2e-05
+    15	0.0297846616927	1e-05	1.2e-05
+    16	-1.92886197264e-13	1e-05	1.2e-05
+    17	0.0200741662948	1e-05	1.2e-05
+    18	0.0212884333877	1e-05	1.2e-05
+    19	2.20471765637e-26	1e-05	1.2e-05
+    20	0.132268934732	1e-05	1.2e-05
+    21	0.133924870877	1e-05	1.2e-05
+    22	-3.36666162139e-15	1e-05	1.2e-05
+    23	0.129017021206	1e-05	1.2e-05
+    24	0.130887503533	1e-05	1.2e-05
+    25	-5.08311072913e-16	1e-05	1.2e-05
+    26	0.120421153671	1e-05	1.2e-05
+    27	0.122864796348	1e-05	1.2e-05
+    28	4.23113365354e-16	1e-05	1.2e-05
+    29	0.261866766342	1e-05	1.2e-05
+    30	0.299988357037	1e-05	1.2e-05
+    31	1.10232867756e-15	1e-05	1.2e-05
+    32	0.261777520086	1e-05	1.2e-05
+    33	0.299735036049	1e-05	1.2e-05
+    34	9.82548689694e-16	1e-05	1.2e-05
+    35	0.261499352361	1e-05	1.2e-05
+    36	0.299024366381	1e-05	1.2e-05
+    37	3.02324414253	1e-05	1.2e-05
+    38	3.02324199677	1e-05	1.2e-05
+    39	3.02324056625	1e-05	1.2e-05
+    40	3.02324414253	1e-05	1.2e-05
+    41	3.02323508263	1e-05	1.2e-05
+    42	3.023229599	1e-05	1.2e-05
+    43	3.02324414253	1e-05	1.2e-05
+    44	3.02321696281	1e-05	1.2e-05
+    45	3.02319979668	1e-05	1.2e-05
+    46	3.0174882412	1e-05	1.2e-05
+    47	3.01753902435	1e-05	1.2e-05
+    48	3.01756715775	1e-05	1.2e-05
+    49	3.0174882412	1e-05	1.2e-05
+    50	3.01749801636	1e-05	1.2e-05
+    51	3.01751089096	1e-05	1.2e-05
+    52	3.0174882412	1e-05	1.2e-05
+    53	3.0174715519	1e-05	1.2e-05
+    54	3.01746320724	1e-05	1.2e-05
+    55	2.99636983871	1e-05	1.2e-05
+    56	2.99665568021	1e-05	1.2e-05
+    57	2.99680514632	1e-05	1.2e-05
+    58	2.99636983871	1e-05	1.2e-05
+    59	2.99661554304	1e-05	1.2e-05
+    60	2.99675014425	1e-05	1.2e-05
+    61	2.99636983871	1e-05	1.2e-05
+    62	2.99650812149	1e-05	1.2e-05
+    63	2.99660271829	1e-05	1.2e-05
+    64	2.77438855171	1e-05	1.2e-05
+    65	2.77697522098	1e-05	1.2e-05
+    66	2.77833920986	1e-05	1.2e-05
+    67	2.77438855171	1e-05	1.2e-05
+    68	2.77694429353	1e-05	1.2e-05
+    69	2.77829598789	1e-05	1.2e-05
+    70	2.77438855171	1e-05	1.2e-05
+    71	2.77686102118	1e-05	1.2e-05
+    72	2.77818027386	1e-05	1.2e-05
+
+Total elapsed time: 33.148 seconds.

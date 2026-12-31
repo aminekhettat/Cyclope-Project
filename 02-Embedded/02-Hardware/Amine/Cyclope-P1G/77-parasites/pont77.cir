@@ -1,0 +1,21 @@
+P1G F7 WDI sustained bridge from external 3V6 signal. freeze low, high or broken.
+.step param etat list 0 1 2
+.step param rail list 3 3.6
+.step param film list 100Meg 47k 10k 1k 100 1
+.step param delta list -.2 .2
+Vdrive src 0 {if(etat==1,rail,0)}
+Rout src a {if(etat==2,1G,25)}
+R404 a wdi 330
+C3 wdi 0 3.3n
+R11 wdi 0 2200
+Vcross x 0 PULSE({delta} {3.6+delta} 50u 20n 20n 120u 240u)
+Rwet x wdi {film}
+Cwet x wdi 60p
+.tran 0 300u 0 100n
+.save V(wdi) I(R404)
+.meas tran mini MIN V(wdi)
+.meas tran maxi MAX V(wdi)
+.meas tran bas FIND V(wdi) AT=290u
+.meas tran haut FIND V(wdi) AT=160u
+.meas tran pic MAX abs(I(R404))
+.end

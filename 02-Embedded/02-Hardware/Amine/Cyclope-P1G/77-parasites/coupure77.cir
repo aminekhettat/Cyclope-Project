@@ -1,0 +1,20 @@
+P1G F7 WDI broken wire, stray coupling to neighbour 3V6
+.step param cf list 1f 3.135n 3.465n
+.step param cc list 5p 20p 60p
+.step param film list 100Meg 47k 10k 1k
+.step param active list 0 1
+Vagl wire 0 PULSE(0 3.6 1u 5n 5n 4u 12u)
+Ccouple wire wdi {cc}
+Rleak wire wdi {film}
+R11 wdi 0 2200
+Cend wdi 0 30p
+C3 wdi 0 {cf}
+Vdrive src 0 {3.6*active}
+R404 src wdi {if(active,93,1G)}
+.tran 0 24u 0 1n
+.save V(wdi)
+.meas tran mini MIN V(wdi)
+.meas tran maxi MAX V(wdi)
+.meas tran haut MIN V(wdi) FROM 3u TO 4u
+.meas tran bas MAX V(wdi) FROM 10u TO 12u
+.end
