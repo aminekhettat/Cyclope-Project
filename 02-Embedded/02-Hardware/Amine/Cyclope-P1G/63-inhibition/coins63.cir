@@ -1,0 +1,28 @@
+P1G F1 charge inhibit. CE thresholds 0.4 and 1.4 V. No electrochemical model.
+.step param rev list 62 63 64
+.step param fault 0 9 1
+.step param sys list 3 4.4
+.step param ri list 150k 285k 500k
+.step param ron list 10 200
+.step param tol list .99 1.01
+* 0 healthy, 1 R101 open, 2 R125 open, 3 bond open, 4 Q short,
+* 5 10k wet, 6 1k wet, 7 new branch broken, 8 old path to controller broken, 9 R125 short
+Vs sys 0 {sys}
+R101 sys ctl {if(fault==1,1T,10000*tol)}
+R125 sys aux {if(rev==62,1T,if(fault==2,1T,if(fault==9,.1,if(rev==63,2200,5100)*tol)))}
+Rnew aux pin {if(fault==7,1T,.1)}
+Rold ctl pin {if(fault==8,1T,.1)}
+Rbond pin ce {if(fault==3,1T,.1)}
+Rint ce 0 {ri}
+Cpin ce 0 20p
+Vgate gate 0 PWL(0 0 1m 0 1.01m 3 2m 3 2.01m 0)
+S1 ctl 0 gate 0 mos
+.model mos SW(Ron={ron} Roff=1G Vt=2)
+Rf ctl 0 {if(fault==4,1,1G)}
+Rwet pin 0 {if(fault==5,10000,if(fault==6,1000,1T))}
+.tran 0 3m 0 5u
+.meas tran debut FIND V(ce) AT=.9m
+.meas tran demande FIND V(ce) AT=1.5m
+.meas tran blocage FIND V(ce) AT=2.5m
+.meas tran courant FIND -I(Vs) AT=1.5m
+.end
