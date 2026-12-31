@@ -1,0 +1,221 @@
+LTspice 26.2.1 for Windows
+Circuit: rebondsH08.cir
+Start Time: Thu Dec 31 11:01:15 2026
+
+.step corner=0 capacity=1e-07 low=0.012
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 capacity=1e-07 low=0.012
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 capacity=1e-07 low=0.012
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 capacity=1e-06 low=0.012
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 capacity=1e-06 low=0.012
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 capacity=1e-06 low=0.012
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 capacity=1e-07 low=0.028
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 capacity=1e-07 low=0.028
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 capacity=1e-07 low=0.028
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 capacity=1e-06 low=0.028
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 capacity=1e-06 low=0.028
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 capacity=1e-06 low=0.028
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 capacity=1e-07 low=0.1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 capacity=1e-07 low=0.1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 capacity=1e-07 low=0.1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 capacity=1e-06 low=0.1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 capacity=1e-06 low=0.1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 capacity=1e-06 low=0.1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 capacity=1e-07 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 capacity=1e-07 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 capacity=1e-07 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 capacity=1e-06 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 capacity=1e-06 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 capacity=1e-06 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+rebondsH08.cir
+
+
+Measurement: bounce
+  step	MAX(V(set))	FROM	TO
+     1	0	0.046	0.299
+     2	0	0.046	0.299
+     3	1	0.046	0.299
+     4	0	0.046	0.299
+     5	0	0.046	0.299
+     6	0	0.046	0.299
+     7	0	0.046	0.299
+     8	0	0.046	0.299
+     9	1	0.046	0.299
+    10	0	0.046	0.299
+    11	0	0.046	0.299
+    12	0	0.046	0.299
+    13	0	0.046	0.299
+    14	0	0.046	0.299
+    15	1	0.046	0.299
+    16	0	0.046	0.299
+    17	0	0.046	0.299
+    18	0	0.046	0.299
+    19	0	0.046	0.299
+    20	0	0.046	0.299
+    21	1	0.046	0.299
+    22	0	0.046	0.299
+    23	0	0.046	0.299
+    24	0	0.046	0.299
+
+Measurement: valid
+  step	V(set)	at
+     1	1	0.549
+     2	1	0.549
+     3	1	0.549
+     4	1	0.549
+     5	1	0.549
+     6	1	0.549
+     7	1	0.549
+     8	1	0.549
+     9	1	0.549
+    10	1	0.549
+    11	1	0.549
+    12	1	0.549
+    13	1	0.549
+    14	1	0.549
+    15	1	0.549
+    16	1	0.549
+    17	1	0.549
+    18	1	0.549
+    19	1	0.549
+    20	1	0.549
+    21	1	0.549
+    22	1	0.549
+    23	1	0.549
+    24	1	0.549
+
+Measurement: keymin
+  step	MIN(V(pb))	FROM	TO
+     1	0.000798667431809	0.551	0.599
+     2	0.000788771081716	0.551	0.599
+     3	0.000848251918796	0.551	0.599
+     4	0.000798667431809	0.551	0.599
+     5	0.000788771081716	0.551	0.599
+     6	0.000848251918796	0.551	0.599
+     7	0.000798667431809	0.551	0.599
+     8	0.000788771081716	0.551	0.599
+     9	0.000848251918796	0.551	0.599
+    10	0.000798667431809	0.551	0.599
+    11	0.000788771081716	0.551	0.599
+    12	0.000848251918796	0.551	0.599
+    13	0.000798667431809	0.551	0.599
+    14	0.000788771081716	0.551	0.599
+    15	0.000848251918796	0.551	0.599
+    16	0.000798667431809	0.551	0.599
+    17	0.000788771081716	0.551	0.599
+    18	0.000848251918796	0.551	0.599
+    19	0.000798667431809	0.551	0.599
+    20	0.000788771081716	0.551	0.599
+    21	0.000848251918796	0.551	0.599
+    22	0.000798667431809	0.551	0.599
+    23	0.000788771081716	0.551	0.599
+    24	0.000848251918796	0.551	0.599
+
+Measurement: recovered
+  step	V(set)	at
+     1	1	1.399
+     2	1	1.399
+     3	1	1.399
+     4	1	1.399
+     5	0	1.399
+     6	0	1.399
+     7	1	1.399
+     8	1	1.399
+     9	1	1.399
+    10	1	1.399
+    11	0	1.399
+    12	0	1.399
+    13	1	1.399
+    14	1	1.399
+    15	1	1.399
+    16	1	1.399
+    17	1	1.399
+    18	1	1.399
+    19	1	1.399
+    20	1	1.399
+    21	1	1.399
+    22	1	1.399
+    23	1	1.399
+    24	1	1.399
+
+Measurement: minimum
+  step	MIN(V(rel))	FROM	TO
+     1	1.19868183136	0.7	1.399
+     2	1.28762626648	0.7	1.399
+     3	0.79833561182	0.7	1.399
+     4	1.97672748566	0.7	1.399
+     5	2.61972284317	0.7	1.399
+     6	3.63959264755	0.7	1.399
+     7	0.46157681942	0.7	1.399
+     8	0.454958796501	0.7	1.399
+     9	0.313305050135	0.7	1.399
+    10	1.74882209301	0.7	1.399
+    11	2.26950669289	0.7	1.399
+    12	2.79563736916	0.7	1.399
+    13	0.216251790524	0.7	1.399
+    14	0.242857187986	0.7	1.399
+    15	0.285002350807	0.7	1.399
+    16	1.03743112087	0.7	1.399
+    17	1.23197507858	0.7	1.399
+    18	0.966447234154	0.7	1.399
+    19	0.215771019459	0.7	1.399
+    20	0.242694288492	0.7	1.399
+    21	0.285002291203	0.7	1.399
+    22	0.267157644033	0.7	1.399
+    23	0.283516943455	0.7	1.399
+    24	0.287073880434	0.7	1.399
+
+Total elapsed time: 11.472 seconds.

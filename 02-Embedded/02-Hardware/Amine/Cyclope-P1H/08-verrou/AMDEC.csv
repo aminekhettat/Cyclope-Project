@@ -1,0 +1,6 @@
+ID;Défaillance;Effet;Disposition;Preuve requise;Allocation;État
+H08-1;DEM persiste pendant défaut;Reprise intempestive;Mémoire sur front et effacement;Capturer SYS SAFE DEM KILL EN et V33 lors des retours USB et sous-tensions;HW;Ouvert
+H08-2;Sorties indéterminées à basse tension;Activation parasite;Comparer pont et forçage indépendant;Balayer pentes et interruptions sur A et B avec et sans cellule;HW;Ouvert
+H08-3;Rebond ou touche maintenue;Faux départ;Filtrer REL et bloquer PB;Mesurer C81 polarisé et rebonds avec joint vibration humidité et ESD;HW et CAO;Ouvert
+H08-4;Front DEM trop faible ou tardif;Marche impossible ou instable;Qualifier niveaux et délai KILL;Mesurer aux extrêmes de SYS température et charge;HW;Ouvert
+H08-5;STOP_N ouvert ou logiciel figé;Maintien sous tension;Arrêt long et coupures indépendantes;Tester câble débranché commande absente carte vierge et défaut thermique;HW et FW;Ouvert

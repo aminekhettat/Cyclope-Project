@@ -1,0 +1,89 @@
+* P1H latch logic, seconds. TPS3424 function envelope, no vendor IC or analog POR model.
+.step param scene 0 11 1
+.step param edge list 0 1 2
+.param sp=table(edge,0,.10584,1,.13926,2,.17547)
+.param lp=table(edge,0,1.5074,1,1.9834,2,2.4991)
+.param blank=table(edge,0,.495,1,.55,2,.605)
+.param qual=table(edge,0,.004,1,.01,2,.017)
+* Voltage of a valid source including autonomous supervisor delay condensed into 'safe'.
+Vready ready 0 PWL(0 0 .0499 0 .05 1)
+Vusb usb 0 PWL(0 0 .1999 0 .2 1 .22 1 .2201 0 .2299 0 .23 1 1.05 1 1.0501 0 1.3 0 1.3001 1 3.5 1 3.5001 0 3.75 0 3.7501 1)
+* Scripted physical button pressure, fault and STOP. Intentional new press at 4.1s.
+Vboot boot 0 PWL(0 1 .65 1 .6501 0)
+Vfirst first 0 PULSE(0 1 .2 10u 10u .25 10)
+Vshort short 0 PULSE(0 1 .2 10u 10u .035 10)
+Vjam jam 0 PULSE(0 1 .2 10u 10u 3.6 10)
+Vsecond second 0 PULSE(0 1 .95 10u 10u .25 10)
+Vlater later 0 PULSE(0 1 .95 10u 10u 2.8 10)
+Vnew fresh 0 PULSE(0 1 4.1 10u 10u .25 10)
+Vbounce bounce 0 PULSE(0 1 .1 10u 10u .008 .02 4)
+Vfault fault 0 PULSE(0 1 .43 10u 10u .08 10)
+Vearly early 0 PULSE(0 1 .22 10u 10u .07 10)
+Vstop stop 0 PULSE(0 1 .98 10u 10u .08 10)
+Vlow low 0 PULSE(0 1 .7 10u 10u 1.1 10)
+Vstuck stuck 0 PWL(0 1 3.8 1 3.8001 0)
+Bbutton key 0 V=if(time>4,V(fresh),table(scene,0,0,1,V(boot),2,V(first),3,V(first),4,V(first),5,V(jam),6,V(stuck),7,V(first)+V(later),8,V(short),9,V(first)+V(second),10,V(first)+V(bounce),11,V(first)))
+Bfault bad 0 V=table(scene,0,0,1,0,2,V(stop),3,V(fault),4,V(early),5,0,6,0,7,0,8,0,9,0,10,V(low),11,0)
+Bsafe safe 0 V=V(ready)*(1-V(bad))
+* Worst case USB path: VALID only when USB present in case 0, no button before 4s
+Bvalid valid 0 V=if(scene==0,V(safe)*V(usb),V(safe))
+Xdirect key valid raw 0 LATCH params: ver=0
+Xgate key valid gate 0 LATCH params: ver=1
+Xguard key valid guard 0 LATCH params: ver=2
+.subckt LATCH key valid en g params: ver=2
+Vone one 0 1
+Bclear clr 0 V=1-V(valid)
+* A clocks only after continuous valid and released interval
+Brel 0 rel I=if(V(valid)>.5,if(V(key)<.5,1,-V(rel)/50u),-V(rel)/50u)
+Crel rel 0 1
+Rrel rel 0 1G
+Bclk clk 0 V=if(V(rel)>qual,1,0)
+Aarm one 0 clk 0 clr narm arm 0 DFLOP Vhigh=1 Td=100n
+* Assume PB held at power-up can be accepted in direct and simple gate
+Bpb push 0 V=if(ver==2,V(arm)*V(key),V(key))
+Bage 0 age I=if(V(push)>.5,1,-V(age)/50u)
+Cage age 0 1
+Rage age 0 1G
+Bsp s 0 V=if(V(age)>sp,1,0)
+Blp l 0 V=if(V(age)>lp,1,0)
+* One pulse at tSP. Keep a clock even if button releases soon.
+Bdelay sd 0 V=delay(V(s),200u)
+Bevent event 0 V=if(V(s)-V(sd)>.5,1,0)
+Btime 0 elapsed I=if(V(event)>.5,-V(elapsed)/10u,1)
+Ctime elapsed 0 1 ic=1
+Rtime elapsed 0 1G
+* KILL low via STOP in direct cases, via Q_B=0 on the guarded design.
+Bkill kill 0 V=if(ver==2,V(run),V(valid))
+Breset clear 0 V=if(V(l)>.5,1,if(V(elapsed)>blank,1-V(kill),0))
+Rpulse event tr 1k
+Cpulse tr 0 100n
+Atps one 0 tr 0 clear nr rst 0 DFLOP Vhigh=1 Td=100n
+Arun arm 0 rst 0 clr nrun run 0 DFLOP Vhigh=1 Td=100n
+Ben en 0 V=if(ver==0,V(rst),if(ver==1,V(rst)*V(valid),V(rst)*V(run)))
+.ends LATCH
+.options method=trap
+.tran 0 4.6 0 200u uic
+.save V(raw) V(gate) V(guard) V(key) V(valid)
+* measures
+.meas tran raw_on MAX V(raw) FROM 0 TO 0.429
+.meas tran raw_restart MAX V(raw) FROM 0.53 TO 0.85
+.meas tran raw_off MAX V(raw) FROM 3.81 TO 4.09
+.meas tran raw_new MIN V(raw) FROM 4.35 TO 4.58
+.meas tran raw_duration INTEG V(raw) FROM 0 TO 4.09
+.meas tran raw_after MAX V(raw) FROM 1.1 TO 3.8
+.meas tran raw_before MAX V(raw) FROM 0 TO 0.19
+.meas tran gate_on MAX V(gate) FROM 0 TO 0.429
+.meas tran gate_restart MAX V(gate) FROM 0.53 TO 0.85
+.meas tran gate_off MAX V(gate) FROM 3.81 TO 4.09
+.meas tran gate_new MIN V(gate) FROM 4.35 TO 4.58
+.meas tran gate_duration INTEG V(gate) FROM 0 TO 4.09
+.meas tran gate_after MAX V(gate) FROM 1.1 TO 3.8
+.meas tran gate_before MAX V(gate) FROM 0 TO 0.19
+.meas tran guard_on MAX V(guard) FROM 0 TO 0.429
+.meas tran guard_restart MAX V(guard) FROM 0.53 TO 0.85
+.meas tran guard_off MAX V(guard) FROM 3.81 TO 4.09
+.meas tran guard_new MIN V(guard) FROM 4.35 TO 4.58
+.meas tran guard_duration INTEG V(guard) FROM 0 TO 4.09
+.meas tran guard_after MAX V(guard) FROM 1.1 TO 3.8
+.meas tran guard_before MAX V(guard) FROM 0 TO 0.19
+.end

@@ -19,3 +19,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H06 · Aluminium, charge hors port et deux heures au porté](06-aluminium/README.md)
 
 [H07 · TPS63802, pointes simultanées et validité des rails caméra](07-conversion/README.md)
+
+[H08 · Verrou, appui bloqué et rampes de démarrage](08-verrou/README.md)

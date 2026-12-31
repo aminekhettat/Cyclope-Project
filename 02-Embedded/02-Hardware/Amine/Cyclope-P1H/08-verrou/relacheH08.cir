@@ -1,0 +1,44 @@
+* Normally open physical guard: switched button, passive RC and ideal Schmitt D input.
+.step param corner list 0 1 2
+.step param rp list 47000 1e12
+.step param leakage list 0 1u 5u 10u
+.param supply=table(corner,0,3.0,1,3.7,2,4.8)
+.param trh=table(corner,0,.75,1,.6,2,.35)
+.param der=table(corner,0,1.15,1,1,2,.55)
+Vsys sys 0 {supply}
+* Simulated supervisor releases at 20 ms, clears 140 to 160 ms
+Vfault bad 0 PWL(0 1 19.999m 1 20m 0 139.999m 0 140m 1 159.999m 1 160m 0)
+Rgood sys safe 10k
+Sfault safe 0 bad 0 sup
+.model sup SW(Ron=400 Roff=1e12 Vt=.5)
+Rqual safe rel 100k
+Crel rel 0 {100n*der}
+Rstop rel raw 1k
+Vpress key 0 PWL(0 1 60m 1 60.001m 0 110m 0 110.001m 1 210m 1 210.001m 0 250m 0 250.001m 1)
+Skey raw 0 key 0 switch
+.model switch SW(Ron=2 Roff=1e12 Vt=.5)
+Rpb sys pb 1Meg
+Rextra sys pb {rp}
+Cpb pb 0 220p
+* FET is generic Level 1. Off leakage forced from drain to source.
+Mgate pb arm raw raw pass
+.model pass NMOS(level=1 Vto=1.6 Kp=.1 Rd=1 Rs=1)
+Dbody raw pb silicon
+.model silicon D(Is=10p Rs=.2)
+Boff pb raw I=leakage*limit(V(pb,raw)/.2,0,1)
+Vone one 0 1
+Bclock clk 0 V=if(V(rel)>supply*trh,1,0)
+Aarm one 0 clk 0 bad narm set 0 DFLOP Vhigh=1 Td=100n
+Barm arm 0 V=supply*V(set)
+.save V(rel) V(pb) V(safe) V(arm) V(set)
+.tran 0 280m 0 10u
+.meas tran blocked min V(pb) from 25m to 59m
+.meas tran allowed max V(pb) from 115m to 139m
+.meas tran inhibit min V(pb) from 162m to 205m
+.meas tran held max V(set) from 161m to 209m
+.meas tran armed find V(set) at=249m
+.meas tran next max V(pb) from 254m to 279m
+.meas tran wait1 when V(set)=.5 rise=1
+.meas tran wait2 when V(set)=.5 rise=2
+.meas tran ready min V(safe) from 25m to 59m
+.end

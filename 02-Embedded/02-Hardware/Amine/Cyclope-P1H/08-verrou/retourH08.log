@@ -1,0 +1,389 @@
+LTspice 26.2.1 for Windows
+Circuit: retourH08.cir
+Start Time: Thu Dec 31 11:01:45 2026
+
+.step corner=0 eff=0.2 low=0.18
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=0.2 low=0.18
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=0.2 low=0.18
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 eff=0.35 low=0.18
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=0.35 low=0.18
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=0.35 low=0.18
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 eff=0.55 low=0.18
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=0.55 low=0.18
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=0.55 low=0.18
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 eff=1 low=0.18
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=1 low=0.18
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=1 low=0.18
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 eff=1.2 low=0.18
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=1.2 low=0.18
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=1.2 low=0.18
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 eff=0.2 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=0.2 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=0.2 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 eff=0.35 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=0.35 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=0.35 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 eff=0.55 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=0.55 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=0.55 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 eff=1 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=1 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=1 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 eff=1.2 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=1.2 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=1.2 low=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 eff=0.2 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=0.2 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=0.2 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 eff=0.35 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=0.35 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=0.35 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 eff=0.55 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=0.55 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=0.55 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 eff=1 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=1 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=1 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 eff=1.2 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 eff=1.2 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 eff=1.2 low=0.42
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+retourH08.cir
+
+
+Measurement: bounce
+  step	MAX(V(set))	FROM	TO
+     1	0	0.046	0.299
+     2	0	0.046	0.299
+     3	1	0.046	0.299
+     4	0	0.046	0.299
+     5	0	0.046	0.299
+     6	0	0.046	0.299
+     7	0	0.046	0.299
+     8	0	0.046	0.299
+     9	0	0.046	0.299
+    10	0	0.046	0.299
+    11	0	0.046	0.299
+    12	0	0.046	0.299
+    13	0	0.046	0.299
+    14	0	0.046	0.299
+    15	0	0.046	0.299
+    16	0	0.046	0.299
+    17	0	0.046	0.299
+    18	1	0.046	0.299
+    19	0	0.046	0.299
+    20	0	0.046	0.299
+    21	0	0.046	0.299
+    22	0	0.046	0.299
+    23	0	0.046	0.299
+    24	0	0.046	0.299
+    25	0	0.046	0.299
+    26	0	0.046	0.299
+    27	0	0.046	0.299
+    28	0	0.046	0.299
+    29	0	0.046	0.299
+    30	0	0.046	0.299
+    31	0	0.046	0.299
+    32	0	0.046	0.299
+    33	1	0.046	0.299
+    34	0	0.046	0.299
+    35	0	0.046	0.299
+    36	0	0.046	0.299
+    37	0	0.046	0.299
+    38	0	0.046	0.299
+    39	0	0.046	0.299
+    40	0	0.046	0.299
+    41	0	0.046	0.299
+    42	0	0.046	0.299
+    43	0	0.046	0.299
+    44	0	0.046	0.299
+    45	0	0.046	0.299
+
+Measurement: valid
+  step	V(set)	at
+     1	1	0.549
+     2	1	0.549
+     3	1	0.549
+     4	1	0.549
+     5	1	0.549
+     6	1	0.549
+     7	1	0.549
+     8	1	0.549
+     9	1	0.549
+    10	1	0.549
+    11	1	0.549
+    12	1	0.549
+    13	1	0.549
+    14	1	0.549
+    15	1	0.549
+    16	1	0.549
+    17	1	0.549
+    18	1	0.549
+    19	1	0.549
+    20	1	0.549
+    21	1	0.549
+    22	1	0.549
+    23	1	0.549
+    24	1	0.549
+    25	1	0.549
+    26	1	0.549
+    27	1	0.549
+    28	1	0.549
+    29	1	0.549
+    30	1	0.549
+    31	1	0.549
+    32	1	0.549
+    33	1	0.549
+    34	1	0.549
+    35	1	0.549
+    36	1	0.549
+    37	1	0.549
+    38	1	0.549
+    39	1	0.549
+    40	1	0.549
+    41	1	0.549
+    42	1	0.549
+    43	1	0.549
+    44	1	0.549
+    45	1	0.549
+
+Measurement: keymin
+  step	MIN(V(pb))	FROM	TO
+     1	0.00084806146333	0.551	0.599
+     2	0.000849684176501	0.551	0.599
+     3	0.000927270739339	0.551	0.599
+     4	0.00084806146333	0.551	0.599
+     5	0.000849684176501	0.551	0.599
+     6	0.000927270739339	0.551	0.599
+     7	0.00084806146333	0.551	0.599
+     8	0.000849684176501	0.551	0.599
+     9	0.000927270739339	0.551	0.599
+    10	0.00084806146333	0.551	0.599
+    11	0.000849684176501	0.551	0.599
+    12	0.000927270739339	0.551	0.599
+    13	0.00084806146333	0.551	0.599
+    14	0.000849684176501	0.551	0.599
+    15	0.000927270739339	0.551	0.599
+    16	0.00084806146333	0.551	0.599
+    17	0.000849684176501	0.551	0.599
+    18	0.000927270739339	0.551	0.599
+    19	0.00084806146333	0.551	0.599
+    20	0.000849684176501	0.551	0.599
+    21	0.000927270739339	0.551	0.599
+    22	0.00084806146333	0.551	0.599
+    23	0.000849684176501	0.551	0.599
+    24	0.000927270739339	0.551	0.599
+    25	0.00084806146333	0.551	0.599
+    26	0.000849684176501	0.551	0.599
+    27	0.000927270739339	0.551	0.599
+    28	0.00084806146333	0.551	0.599
+    29	0.000849684176501	0.551	0.599
+    30	0.000927270739339	0.551	0.599
+    31	0.00084806146333	0.551	0.599
+    32	0.000849684176501	0.551	0.599
+    33	0.000927270739339	0.551	0.599
+    34	0.00084806146333	0.551	0.599
+    35	0.000849684176501	0.551	0.599
+    36	0.000927270739339	0.551	0.599
+    37	0.00084806146333	0.551	0.599
+    38	0.000849684176501	0.551	0.599
+    39	0.000927270739339	0.551	0.599
+    40	0.00084806146333	0.551	0.599
+    41	0.000849684176501	0.551	0.599
+    42	0.000927270739339	0.551	0.599
+    43	0.00084806146333	0.551	0.599
+    44	0.000849684176501	0.551	0.599
+    45	0.000927270739339	0.551	0.599
+
+Measurement: recovered
+  step	V(set)	at
+     1	1	1.399
+     2	1	1.399
+     3	1	1.399
+     4	1	1.399
+     5	1	1.399
+     6	1	1.399
+     7	1	1.399
+     8	1	1.399
+     9	1	1.399
+    10	1	1.399
+    11	1	1.399
+    12	1	1.399
+    13	1	1.399
+    14	1	1.399
+    15	1	1.399
+    16	1	1.399
+    17	1	1.399
+    18	1	1.399
+    19	1	1.399
+    20	1	1.399
+    21	1	1.399
+    22	1	1.399
+    23	1	1.399
+    24	1	1.399
+    25	1	1.399
+    26	1	1.399
+    27	1	1.399
+    28	1	1.399
+    29	1	1.399
+    30	1	1.399
+    31	1	1.399
+    32	1	1.399
+    33	1	1.399
+    34	1	1.399
+    35	1	1.399
+    36	1	1.399
+    37	1	1.399
+    38	1	1.399
+    39	1	1.399
+    40	1	1.399
+    41	1	1.399
+    42	1	1.399
+    43	1	1.399
+    44	1	1.399
+    45	1	1.399
+
+Measurement: minimum
+  step	MIN(V(rel))	FROM	TO
+     1	0.162770107388	0.7	1.399
+     2	0.189693272114	0.7	1.399
+     3	0.232001125813	0.7	1.399
+     4	0.16282479465	0.7	1.399
+     5	0.18976098299	0.7	1.399
+     6	0.23208925128	0.7	1.399
+     7	0.16555327177	0.7	1.399
+     8	0.193143725395	0.7	1.399
+     9	0.236501023173	0.7	1.399
+    10	0.219085633755	0.7	1.399
+    11	0.260250329971	0.7	1.399
+    12	0.325098723173	0.7	1.399
+    13	0.263393342495	0.7	1.399
+    14	0.316605985165	0.7	1.399
+    15	0.400632321835	0.7	1.399
+    16	0.162770092487	0.7	1.399
+    17	0.189693257213	0.7	1.399
+    18	0.23200109601	0.7	1.399
+    19	0.16277012229	0.7	1.399
+    20	0.189693301916	0.7	1.399
+    21	0.232001155615	0.7	1.399
+    22	0.162797942758	0.7	1.399
+    23	0.189727783203	0.7	1.399
+    24	0.232046127319	0.7	1.399
+    25	0.167245075107	0.7	1.399
+    26	0.195299908519	0.7	1.399
+    27	0.239398881793	0.7	1.399
+    28	0.174964681268	0.7	1.399
+    29	0.20507389307	0.7	1.399
+    30	0.252437621355	0.7	1.399
+    31	0.162770092487	0.7	1.399
+    32	0.189693257213	0.7	1.399
+    33	0.23200109601	0.7	1.399
+    34	0.162770092487	0.7	1.399
+    35	0.189693257213	0.7	1.399
+    36	0.23200109601	0.7	1.399
+    37	0.162770360708	0.7	1.399
+    38	0.189693599939	0.7	1.399
+    39	0.232001543045	0.7	1.399
+    40	0.163125678897	0.7	1.399
+    41	0.19013877213	0.7	1.399
+    42	0.232588946819	0.7	1.399
+    43	0.164247959852	0.7	1.399
+    44	0.191557243466	0.7	1.399
+    45	0.234477818012	0.7	1.399
+
+Total elapsed time: 10.463 seconds.
