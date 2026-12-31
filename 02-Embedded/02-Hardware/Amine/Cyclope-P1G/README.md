@@ -8,6 +8,8 @@
 
 Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du faisceau et les incompatibilités de sonde](67-plages/README.md) et le [registre des preuves](10-suivi/index.html). Les versions antérieures ci-dessous documentent les arbitrages.
 
+Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/README.md) au témoin 64 avec la [séquence 70](70-sequence/README.md).
+
 ## Parcours de lecture
 
 **Comparaison des jauges sur banc** · [Décision du lot 56](56-jauge/README.md) · [Cuivre de la carte séparée](56-jauge/Cuivre.png)
@@ -99,5 +101,6 @@ Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du fai
 |68 · [Écran côté tempe](68-ecran/README.md)|Blender, quatre projets KiCad et 96 cas LTspice|Variante écartée. L’écran refroidit la surface accessible mais réchauffe la coque sous les sondes.|
 |69 · [Recadrage et cadence](69-cadrage/README.md)|KiCad, Arduino, test C++ et 216 cas LTspice|Tampon partagé et attente résiduelle en HTTPS. Les 5 Hz et la thermique restent à mesurer.|
 |70 · [Commande progressive caméra](70-sequence/README.md)|KiCad, Arduino, injections C++ et 81 cas LTspice|Limiter les sorties de U401 au besoin courant. Une fuite peut encore alimenter la caméra après reset.|
+|71 · [Rappels caméra](71-rappels/README.md)|Deux cartes KiCad et 144 cas LTspice|Filtre pour comparaison IN29. Gain à 10 kΩ contre 28 mW supplémentaires en service.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
