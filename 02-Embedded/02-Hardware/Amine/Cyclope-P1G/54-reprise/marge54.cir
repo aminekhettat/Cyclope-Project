@@ -1,0 +1,26 @@
+P1G54 VCOMP load and rectangular downstream excursions. No eFuse model
+.step param haut list 4.4 5.25 6.05 9 20
+.step param duree list 1u 10u 100u
+.step param coin list -1 1
+.step param iq list 0 100u
+.step param capa list 40n 100n
+.step param bloc list 0 1
+Vs vbus 0 PWL(0 4.4 5u 4.4 5.1u {haut} {5.1u+duree} {haut} {5.2u+duree} 4.4)
+R123 vbus src {1000*(1-.01*coin)}
+Rligne src c .08
+Lligne c vc 15n
+C106 vc 0 {capa}
+Iq vc 0 {iq}
+R124 vc 0 {5100*(1+.01*coin)}
+R117 vc gate {47000*(1-.01*coin)}
+Rbas gate 0 {200000*(1+.01*coin)}
+Rbloc gate 0 {if(bloc,2275,1T)}
+C105 gate 0 2.2u
+.tran 0 140u 0 20n
+.save V(vc) V(gate) V(vbus)
+.meas tran debut find V(vc) at 2u
+.meas tran fin find V(vc) at 139u
+.meas tran vmax max V(vc)
+.meas tran gmin min V(gate)
+.meas tran gmax max V(gate)
+.end

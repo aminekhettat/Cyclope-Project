@@ -4,6 +4,8 @@
 
 ## Parcours de lecture
 
+**Variante pour la reprise de charge P1G-54** · [Résultats et limites](54-reprise/README.md) · [Schéma](54-reprise/Schema.pdf) · [Projet KiCad](54-reprise/KiCad/Reprise/Principal.kicad_pro) · [Gabarit spécifique](54-reprise/Points.html)
+
 **Carte principale P1G-52B** · [Projet KiCad](52-retours/KiCad/Separes/Principal.kicad_pro) · [Retours ESD et limites](52-retours/README.md) · [24 points de test](52-retours/Points.html)
 
 **Point d’entrée pour les élèves** · [Maquette actuelle](52-retours/Cyclope-Separes.blend) · [Schéma intégré](52-retours/Schema52B.pdf) · [Inventaire actuel](52-retours/ensemble.csv) · [Décisions et limites](20-reception/README.md) · [Registre interactif hors ligne](10-suivi/index.html) · [Guide de vérification](10-suivi/README.md) · [AMDEC consolidée](10-suivi/AMDEC.csv)
@@ -70,5 +72,6 @@
 |51 · [Continuité et sondage](51-continuite/README.md)|KiCad, Blender et 276 cas LTspice|Zéro connexion ouverte. TP12 et INT_N reliés. Fabrication suspendue.|
 |52 · [Retours USB et marge de protection](52-retours/README.md)|Deux variantes KiCad, Blender et 1 044 cas LTspice|52B retenue pour étude. Pas de marge garantie entre U5 et U2.|
 |53 · [Reprise de charge et limites de commande](53-entree/README.md)|Deux tests KiCad et 192 cas LTspice|R17 à 39,2 kΩ écartée. Revoir la protection amont de U2 et U103.|
+|54 · [Reprise de charge et alimentation de U103](54-reprise/README.md)|KiCad, Blender et 848 cas LTspice|Variante à deux résistances supplémentaires. Reprise à 5,25 V simulée. Protection sous défaut à revoir.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
