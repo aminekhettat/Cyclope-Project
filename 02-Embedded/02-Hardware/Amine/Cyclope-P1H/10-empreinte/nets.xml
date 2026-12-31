@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/Charge.kicad_sch</source>
+    <date>2026-12-31T11:17:13+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope F2 • étude monocarte</title>
+        <company>Blind Systems</company>
+        <rev>P1H-10</rev>
+        <date/>
+        <source>Charge.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J0">
+      <value>PORTS DE CONTRÔLE</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F2" part="J0_F2" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Charge.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>94dcbdfb-d7ed-536e-9a9f-3e9a9be84ef5</tstamps>
+    </comp>
+    <comp ref="U91">
+      <value>BQ25628RYKR</value>
+      <footprint>Cyclope:RYK0018A</footprint>
+      <fields>
+        <field name="LCSC">C6055599</field>
+        <field name="MPN">BQ25628RYKR</field>
+        <field name="Footprint">Cyclope:RYK0018A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F2" part="U91_F2" description=""/>
+      <property name="LCSC" value="C6055599"/>
+      <property name="MPN" value="BQ25628RYKR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Charge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5c77f381-c026-5263-a330-6446d848184e</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="F2" part="J0_F2">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">PORTS DE CONTRÔLE</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="BTST" type="passive"/>
+        <pin num="2" name="REGN" type="passive"/>
+        <pin num="3" name="PMID_GD" type="passive"/>
+        <pin num="4" name="ILIM" type="passive"/>
+        <pin num="5" name="TS_BIAS" type="passive"/>
+        <pin num="6" name="TS" type="passive"/>
+        <pin num="7" name="QON" type="passive"/>
+        <pin num="8" name="BAT" type="passive"/>
+        <pin num="9" name="SYS" type="passive"/>
+        <pin num="10" name="STAT" type="passive"/>
+        <pin num="11" name="INT" type="passive"/>
+        <pin num="12" name="SDA" type="passive"/>
+        <pin num="13" name="SCL" type="passive"/>
+        <pin num="14" name="CE" type="passive"/>
+        <pin num="15" name="GND" type="power_out"/>
+        <pin num="16" name="SW" type="passive"/>
+        <pin num="17" name="PMID" type="passive"/>
+        <pin num="18" name="VBUS" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="F2" part="U91_F2">
+      <fields>
+        <field name="Reference">U91</field>
+        <field name="Value">BQ25628RYKR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="BTST" type="passive"/>
+        <pin num="2" name="REGN" type="power_out"/>
+        <pin num="3" name="PMID_GD" type="open_collector"/>
+        <pin num="4" name="ILIM" type="passive"/>
+        <pin num="5" name="TS_BIAS" type="passive"/>
+        <pin num="6" name="TS" type="input"/>
+        <pin num="7" name="QON" type="input"/>
+        <pin num="8" name="BAT" type="passive"/>
+        <pin num="9" name="SYS" type="power_out"/>
+        <pin num="10" name="STAT" type="open_collector"/>
+        <pin num="11" name="INT" type="open_collector"/>
+        <pin num="12" name="SDA" type="passive"/>
+        <pin num="13" name="SCL" type="input"/>
+        <pin num="14" name="CE" type="input"/>
+        <pin num="15" name="GND" type="power_in"/>
+        <pin num="16" name="SW" type="output"/>
+        <pin num="17" name="PMID" type="passive"/>
+        <pin num="18" name="VBUS" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="F2">
+      <uri>KiCad/F2.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/BAT" class="Default">
+      <node ref="J0" pin="8" pinfunction="BAT" pintype="passive"/>
+      <node ref="U91" pin="8" pinfunction="BAT" pintype="passive"/>
+    </net>
+    <net code="2" name="/BTST" class="Default">
+      <node ref="J0" pin="1" pinfunction="BTST" pintype="passive"/>
+      <node ref="U91" pin="1" pinfunction="BTST" pintype="passive"/>
+    </net>
+    <net code="3" name="/CE" class="Default">
+      <node ref="J0" pin="14" pinfunction="CE" pintype="passive"/>
+      <node ref="U91" pin="14" pinfunction="CE" pintype="input"/>
+    </net>
+    <net code="4" name="/GND" class="Default">
+      <node ref="J0" pin="15" pinfunction="GND" pintype="power_out"/>
+      <node ref="U91" pin="15" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="5" name="/ILIM" class="Default">
+      <node ref="J0" pin="4" pinfunction="ILIM" pintype="passive"/>
+      <node ref="U91" pin="4" pinfunction="ILIM" pintype="passive"/>
+    </net>
+    <net code="6" name="/INT" class="Default">
+      <node ref="J0" pin="11" pinfunction="INT" pintype="passive"/>
+      <node ref="U91" pin="11" pinfunction="INT" pintype="open_collector"/>
+    </net>
+    <net code="7" name="/PMID" class="Default">
+      <node ref="J0" pin="17" pinfunction="PMID" pintype="passive"/>
+      <node ref="U91" pin="17" pinfunction="PMID" pintype="passive"/>
+    </net>
+    <net code="8" name="/PMID_GD" class="Default">
+      <node ref="J0" pin="3" pinfunction="PMID_GD" pintype="passive"/>
+      <node ref="U91" pin="3" pinfunction="PMID_GD" pintype="open_collector"/>
+    </net>
+    <net code="9" name="/QON" class="Default">
+      <node ref="J0" pin="7" pinfunction="QON" pintype="passive"/>
+      <node ref="U91" pin="7" pinfunction="QON" pintype="input"/>
+    </net>
+    <net code="10" name="/REGN" class="Default">
+      <node ref="J0" pin="2" pinfunction="REGN" pintype="passive"/>
+      <node ref="U91" pin="2" pinfunction="REGN" pintype="power_out"/>
+    </net>
+    <net code="11" name="/SCL" class="Default">
+      <node ref="J0" pin="13" pinfunction="SCL" pintype="passive"/>
+      <node ref="U91" pin="13" pinfunction="SCL" pintype="input"/>
+    </net>
+    <net code="12" name="/SDA" class="Default">
+      <node ref="J0" pin="12" pinfunction="SDA" pintype="passive"/>
+      <node ref="U91" pin="12" pinfunction="SDA" pintype="passive"/>
+    </net>
+    <net code="13" name="/STAT" class="Default">
+      <node ref="J0" pin="10" pinfunction="STAT" pintype="passive"/>
+      <node ref="U91" pin="10" pinfunction="STAT" pintype="open_collector"/>
+    </net>
+    <net code="14" name="/SW" class="Default">
+      <node ref="J0" pin="16" pinfunction="SW" pintype="passive"/>
+      <node ref="U91" pin="16" pinfunction="SW" pintype="output"/>
+    </net>
+    <net code="15" name="/SYS" class="Default">
+      <node ref="J0" pin="9" pinfunction="SYS" pintype="passive"/>
+      <node ref="U91" pin="9" pinfunction="SYS" pintype="power_out"/>
+    </net>
+    <net code="16" name="/TS" class="Default">
+      <node ref="J0" pin="6" pinfunction="TS" pintype="passive"/>
+      <node ref="U91" pin="6" pinfunction="TS" pintype="input"/>
+    </net>
+    <net code="17" name="/TS_BIAS" class="Default">
+      <node ref="J0" pin="5" pinfunction="TS_BIAS" pintype="passive"/>
+      <node ref="U91" pin="5" pinfunction="TS_BIAS" pintype="passive"/>
+    </net>
+    <net code="18" name="/VBUS" class="Default">
+      <node ref="J0" pin="18" pinfunction="VBUS" pintype="power_out"/>
+      <node ref="U91" pin="18" pinfunction="VBUS" pintype="power_in"/>
+    </net>
+  </nets>
+</export>

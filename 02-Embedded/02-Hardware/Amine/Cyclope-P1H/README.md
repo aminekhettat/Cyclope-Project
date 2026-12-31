@@ -23,3 +23,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H08 · Verrou, appui bloqué et rampes de démarrage](08-verrou/README.md)
 
 [H09 · Terminaison, reprise et sonde du pack sans logiciel](09-charge/README.md)
+
+[H10 · Brochage et empreinte TI du BQ25628](10-empreinte/README.md)
