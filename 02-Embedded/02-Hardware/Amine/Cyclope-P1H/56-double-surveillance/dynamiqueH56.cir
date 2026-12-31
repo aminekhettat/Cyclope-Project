@@ -1,0 +1,33 @@
+* EN to SENSE transfer for G01. V33 retained. PG unavailable. t=0 before shutdown.
+.step param corner 0 7 1
+.step param methodx 0 2 1
+.step param filtro 0 2 1
+.param vv=if(mod(corner,2),1.8,3.3)
+.param rp=if(mod(corner,4)>1,100k,100)
+.param pol=if(corner>3,1,-1)
+.param tr=if(pol>0,.01,-.01)
+.param cf=table(filtro,0,10p,1,110p,2,1010p)
+Vsrc src 0 {vv}
+Voff off 0 {if(methodx==1,.4,0)}
+Vctrl val 0 PWL(0 1 5u 1 5.01u 0 4005u 0 4005.01u 1)
+Son src out val 0 onmod
+Soff off out 0 val offmod
+.model onmod SW(Ron=.01 Roff=1T Vt=.5)
+.model offmod SW(Ron={if(methodx==2,1T,.01)} Roff=1T Vt=-.5)
+Rsource out en {rp+10k*(1+tr)}
+Rtop en sense {280k*(1+tr)}
+Rbt sense 0 {150k*(1-tr)}
+Cen en 0 15p
+Cs sense 0 {cf}
+Ien en 0 {pol*1u}
+Isense sense 0 {pol*25n}
+Dlimit 0 en clamp
+.model clamp D(Ron=.01 Roff=1T Vfwd=.01)
+.tran 0 5500u 0 3u
+.save V(en) V(sense)
+.meas tran init find V(sense) at 4u
+.meas tran endval find V(sense) at 4004u
+.meas tran ten when V(en)=.97 fall=1
+.meas tran tsense when V(sense)=.3789 fall=1
+.meas tran resume when V(sense)=.424 rise=1
+.end

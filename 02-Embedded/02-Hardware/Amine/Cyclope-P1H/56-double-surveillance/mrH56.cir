@@ -1,0 +1,20 @@
+* Independently replay open drain low at worst VOL. Simulated 12ms minimum reset on TPS3808, PG stuck high-Z.
+.step param corner 0 7 1
+.step param drive 0 2 1
+.param sup=if(mod(corner,2),3.6,3.16)
+.param pull=if(mod(corner,4)>1,10k,30k)
+.param cap=if(corner>3,400p,20p)
+Vdd v 0 {sup}
+Rmr v mr {pull}
+Cprobe mr 0 {cap}
+Ileak mr 0 3.3u
+Vlow ref 0 .4
+Vhold cmd 0 PULSE(0 1 20u 1n 1n 12m 40m)
+Sdr mr ref cmd 0 driver
+.model driver SW(Ron={table(drive,0,1,1,1000,2,1T)} Roff=1T Vt=.5)
+.tran 0 13m 0 5u
+.meas tran startval find V(mr) at 10u
+.meas tran low max V(mr) from=30u to=12m
+.meas tran high find V(mr) at 12.1m
+.meas tran imax max I(Vlow) from=30u to=12m
+.end

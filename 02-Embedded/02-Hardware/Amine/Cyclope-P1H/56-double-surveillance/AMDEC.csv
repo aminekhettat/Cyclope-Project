@@ -1,0 +1,8 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F7;PWROK reste haut malgré l’appui;Aucune demande de reset par EN;Vérifier profil AXP et observer TP22 en maintenant le CPU figé avec et sans USB;Bloquant
+F7;EN flottant et capacité trop élevée;Impulsion ignorée;Mesurer la durée minimale du lot et refaire l’essai sur C57 et capacité de sonde;Bloquant
+F2;Sortie PWROK trop faible;Démarrage impossible ou autoréinitialisation;Essai de charge et contrôle de REG25 en sortie usine;Bloquant
+F7;PG_MR en court-circuit à V33;Superviseur incapable de tirer MR bas;Injection limitée sur carte de validation, vérifier mise en sécurité indépendante;Bloquant
+F3;Perte du processeur avant isolation caméra;Retour de courant ou ordre de chute incorrect;Tracer MCLK RESETB PWDN et trois rails sous coupure arbitraire;Bloquant
+F2;Transfert de U81 prématuré;Perte de surveillance SYS;Conserver U81 sur SYS et étudier séparément son éventuelle redondance;Bloquant
+F9;Confusion du signal PG_MR avec PG seul;Erreur de diagnostic;Identifier les deux sorties sur la procédure de test et tracer EN en parallèle;Ouvert

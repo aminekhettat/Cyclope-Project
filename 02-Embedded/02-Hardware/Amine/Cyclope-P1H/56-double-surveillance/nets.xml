@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/Signal.kicad_sch</source>
+    <date>2026-12-31T22:01:44+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope GEN3   |   F07 – Reset EN et V33</title>
+        <company>BLIND SYSTEMS</company>
+        <rev>P1H-56</rev>
+        <date>2026-12-31</date>
+        <source>Signal.kicad_sch</source>
+        <comment number="1" value="Étude isolée • non fabricable"/>
+        <comment number="2" value="Codex • vérification V2 / V7 / V9"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C12">
+      <value>100 nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Secours" part="C12_Secours" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dfe8be28-8040-58ec-b832-abafd48c3f98</tstamps>
+    </comp>
+    <comp ref="C56">
+      <value>100 nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Secours" part="C56_Secours" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b524a8c-c6d3-5d7b-8f0e-e469af66c454</tstamps>
+    </comp>
+    <comp ref="C57">
+      <value>1 nF   DNP</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C113780</field>
+        <field name="MPN">CC0402JRNPO9BN102</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Secours" part="C57_Secours" description=""/>
+      <property name="LCSC" value="C113780"/>
+      <property name="MPN" value="CC0402JRNPO9BN102"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f2acc5d1-0a87-5097-910d-4bedd2f652ac</tstamps>
+    </comp>
+    <comp ref="J0">
+      <value>Frontière du banc</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Secours" part="J0_Secours" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f3384bb-ae74-5f14-b6d7-ae32b6d6d5c7</tstamps>
+    </comp>
+    <comp ref="R14">
+      <value>100 kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25741</field>
+        <field name="MPN">0402WGF1003TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Secours" part="R14_Secours" description=""/>
+      <property name="LCSC" value="C25741"/>
+      <property name="MPN" value="0402WGF1003TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b92e3f7a-7906-58d5-80e1-3532ba6df64d</tstamps>
+    </comp>
+    <comp ref="R56">
+      <value>150 kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25755</field>
+        <field name="MPN">0402WGF1503TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Secours" part="R56_Secours" description=""/>
+      <property name="LCSC" value="C25755"/>
+      <property name="MPN" value="0402WGF1503TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>14dd1320-3860-5482-83aa-63b206d5b23c</tstamps>
+    </comp>
+    <comp ref="R85">
+      <value>280 kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C46006</field>
+        <field name="MPN">0402WGF2803TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Secours" part="R85_Secours" description=""/>
+      <property name="LCSC" value="C46006"/>
+      <property name="MPN" value="0402WGF2803TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5904490b-05e9-5825-a58e-b5cc24e96083</tstamps>
+    </comp>
+    <comp ref="R89">
+      <value>10 kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="MPN">0402WGF1002TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Secours" part="R89_Secours" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="MPN" value="0402WGF1002TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>659f9412-f343-577c-b4cb-77709543c0dd</tstamps>
+    </comp>
+    <comp ref="TP4">
+      <value>Sonde seule</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Secours" part="TP4_Secours" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>db124dd7-d7a5-5cd8-8c1a-d07700a9429e</tstamps>
+    </comp>
+    <comp ref="TP24">
+      <value>MR • drain ouvert</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Secours" part="TP24_Secours" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>99061a02-a0e8-5cf2-baac-090ba534d34d</tstamps>
+    </comp>
+    <comp ref="U56">
+      <value>TPS3808G01DRVR</value>
+      <footprint>Cyclope:DRV0006</footprint>
+      <fields>
+        <field name="LCSC">C477447</field>
+        <field name="MPN">TPS3808G01DRVR</field>
+        <field name="Footprint">Cyclope:DRV0006</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Secours" part="U56_Secours" description=""/>
+      <property name="LCSC" value="C477447"/>
+      <property name="MPN" value="TPS3808G01DRVR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e4f88159-9352-5a02-bd62-17ddfb0ae0a2</tstamps>
+    </comp>
+    <comp ref="U81">
+      <value>MAX811TEUS+T</value>
+      <footprint>Package_TO_SOT_SMD:SOT-143</footprint>
+      <fields>
+        <field name="LCSC">C7272</field>
+        <field name="MPN">MAX811TEUS+T</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-143</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Secours" part="U81_Secours" description=""/>
+      <property name="LCSC" value="C7272"/>
+      <property name="MPN" value="MAX811TEUS+T"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af5c021f-0afc-5677-94c6-4ce307554522</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Secours" part="C12_Secours">
+      <fields>
+        <field name="Reference">C12</field>
+        <field name="Value">100 nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Secours" part="C56_Secours">
+      <fields>
+        <field name="Reference">C56</field>
+        <field name="Value">100 nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Secours" part="C57_Secours">
+      <fields>
+        <field name="Reference">C57</field>
+        <field name="Value">1 nF   DNP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Secours" part="J0_Secours">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">Frontière du banc</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="U1.29" type="output"/>
+        <pin num="2" name="U3.EN" type="input"/>
+        <pin num="3" name="U3.PG" type="open_collector"/>
+        <pin num="4" name="U4.EN" type="input"/>
+        <pin num="5" name="V33" type="power_out"/>
+        <pin num="6" name="GND" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Secours" part="R14_Secours">
+      <fields>
+        <field name="Reference">R14</field>
+        <field name="Value">100 kΩ</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Secours" part="R56_Secours">
+      <fields>
+        <field name="Reference">R56</field>
+        <field name="Value">150 kΩ</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Secours" part="R85_Secours">
+      <fields>
+        <field name="Reference">R85</field>
+        <field name="Value">280 kΩ</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Secours" part="R89_Secours">
+      <fields>
+        <field name="Reference">R89</field>
+        <field name="Value">10 kΩ</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Secours" part="TP24_Secours">
+      <fields>
+        <field name="Reference">TP24</field>
+        <field name="Value">MR • drain ouvert</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Secours" part="TP4_Secours">
+      <fields>
+        <field name="Reference">TP4</field>
+        <field name="Value">Sonde seule</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Secours" part="U56_Secours">
+      <fields>
+        <field name="Reference">U56</field>
+        <field name="Value">TPS3808G01DRVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="SENSE" type="input"/>
+        <pin num="3" name="CT" type="passive"/>
+        <pin num="4" name="MR_N" type="input"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="RESET_N" type="open_collector"/>
+        <pin num="7" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Secours" part="U81_Secours">
+      <fields>
+        <field name="Reference">U81</field>
+        <field name="Value">MAX811TEUS+T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="RESET_N" type="output"/>
+        <pin num="3" name="MR_N" type="input"/>
+        <pin num="4" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Secours">
+      <uri>KiCad/Secours.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/EN_SENSE" class="Default">
+      <node ref="C57" pin="1" pintype="passive"/>
+      <node ref="R56" pin="1" pintype="passive"/>
+      <node ref="R85" pin="2" pintype="passive"/>
+      <node ref="U56" pin="2" pinfunction="SENSE" pintype="input"/>
+    </net>
+    <net code="2" name="/ESP_EN" class="Default">
+      <node ref="J0" pin="4" pinfunction="U4.EN" pintype="input"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="TP4" pin="1" pintype="passive"/>
+      <node ref="U81" pin="2" pinfunction="RESET_N" pintype="output"/>
+    </net>
+    <net code="3" name="/GND" class="Default">
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C56" pin="2" pintype="passive"/>
+      <node ref="C57" pin="2" pintype="passive"/>
+      <node ref="J0" pin="6" pinfunction="GND" pintype="power_out"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R56" pin="2" pintype="passive"/>
+      <node ref="U56" pin="5" pinfunction="GND" pintype="power_in"/>
+      <node ref="U56" pin="7" pinfunction="EP" pintype="power_in"/>
+      <node ref="U81" pin="1" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="4" name="/PG_MR" class="Default">
+      <node ref="J0" pin="3" pinfunction="U3.PG" pintype="open_collector"/>
+      <node ref="TP24" pin="1" pintype="passive"/>
+      <node ref="U56" pin="6" pinfunction="RESET_N" pintype="open_collector"/>
+      <node ref="U81" pin="3" pinfunction="MR_N" pintype="input"/>
+    </net>
+    <net code="5" name="/PWROK" class="Default">
+      <node ref="J0" pin="1" pinfunction="U1.29" pintype="output"/>
+      <node ref="R89" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="/V33" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C56" pin="1" pintype="passive"/>
+      <node ref="J0" pin="5" pinfunction="V33" pintype="power_out"/>
+      <node ref="U56" pin="1" pinfunction="VDD" pintype="power_in"/>
+      <node ref="U56" pin="4" pinfunction="MR_N" pintype="input"/>
+      <node ref="U81" pin="4" pinfunction="VCC" pintype="power_in"/>
+    </net>
+    <net code="7" name="/V33_EN" class="Default">
+      <node ref="J0" pin="2" pinfunction="U3.EN" pintype="input"/>
+      <node ref="R85" pin="1" pintype="passive"/>
+      <node ref="R89" pin="2" pintype="passive"/>
+    </net>
+    <net code="8" name="unconnected-(U56-CT-Pad3)" class="Default">
+      <node ref="U56" pin="3" pinfunction="CT" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,31 @@
+* SENSE voltage through interruption and recovery. V33 retained. Guard 0.95 * 0.985 * 405mV
+.step param edge 0 7 1
+.step param interruption 0 3 1
+.step param filterx 0 2 1
+.param vv=if(mod(edge,2),1.8,3.3)
+.param rp=if(mod(edge,4)>1,100k,100)
+.param pol=if(edge>3,1,-1)
+.param tr=if(pol>0,.01,-.01)
+.param cf=table(filterx,0,10p,1,110p,2,1010p)
+.param dur=table(interruption,0,40u,1,100u,2,1m,3,4m)
+Vsrc src 0 {vv}
+Vctrl val 0 PWL(0 1 5u 1 5.01u 0 {5u+dur} 0 {5.01u+dur} 1)
+Son src out val 0 onmod
+.model onmod SW(Ron=.01 Roff=1T Vt=.5)
+Rsource out en {rp+10k*(1+tr)}
+Rtop en sense {280k*(1+tr)}
+Rbt sense 0 {150k*(1-tr)}
+Cen en 0 15p
+Cs sense 0 {cf}
+Ien en 0 {pol*1u}
+Isense sense 0 {pol*25n}
+Dlimit 0 en clamp
+.model clamp D(Ron=.01 Roff=1T Vfwd=.01)
+.tran 0 {dur+500u} 0 {min(dur/120,2u)}
+.save V(en) V(sense)
+.meas tran init find V(sense) at 4u
+.meas tran vmin min V(sense)
+.meas tran emin min V(en)
+.meas tran endval find V(sense) at {dur+490u}
+.meas tran guard max V(sense) from={dur-15u} to={dur+5u}
+.end

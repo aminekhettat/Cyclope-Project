@@ -1,0 +1,25 @@
+* EN loading and independent SENSE. 0=fixed G12, 1=adjustable 280k/150k, 2=H50 reference.
+.step param topology 0 2 1
+.step param edge 0 7 1
+.step param drive 0 5 1
+.param pol=if(mod(edge,2),1,-1)
+.param tol=if(mod(edge,4)>1,.01,-.01)
+.param tol2=if(edge>3,.01,-.01)
+.param rsrc=table(drive,0,100,1,100k,2,100,3,100k,4,100k,5,1T)
+.param vs=table(drive,0,1.8,1,1.8,2,3.3,3,3.3,4,.4,5,0)
+Vsource ok 0 {vs}
+Rsource ok pw {rsrc}
+R89 pw en {10k*(1+tol)}
+Rhi en sense {if(topology==1,280k*(1+tol),.01)}
+Rlo sense 0 {if(topology==1,150k,330k)*(1+tol2)}
+Ien en 0 {pol*1u}
+Isense sense 0 {if(topology==1,pol*25n,if(topology==0,if(pol==1,1.7u,0),0))}
+* Stop negative bias near ground
+Dlimit 0 en clamp
+.model clamp D(Ron=.01 Roff=1T Vfwd=.01)
+.tran 0 2u 0 200n
+.meas tran ven find V(en) at 1u
+.meas tran vsense find V(sense) at 1u
+.meas tran vpw find V(pw) at 1u
+.meas tran current find I(Vsource) at 1u
+.end

@@ -1,0 +1,194 @@
+LTspice 26.2.1 for Windows
+Circuit: mrH56.cir
+Start Time: Thu Dec 31 22:00:34 2026
+
+.step corner=0 drive=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 drive=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 drive=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 drive=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 drive=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 drive=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 drive=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 drive=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 drive=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 drive=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 drive=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 drive=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 drive=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 drive=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 drive=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 drive=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 drive=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 drive=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 drive=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 drive=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 drive=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 drive=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 drive=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 drive=2
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+mrH56.cir
+
+
+Measurement: startval
+  step	V(mr)	at
+     1	3.0609998703	1e-05
+     2	3.50099992752	1e-05
+     3	3.12699985504	1e-05
+     4	3.56699991226	1e-05
+     5	3.0609998703	1e-05
+     6	3.50099992752	1e-05
+     7	3.12699985504	1e-05
+     8	3.56699991226	1e-05
+     9	3.0609998703	1e-05
+    10	3.50099992752	1e-05
+    11	3.12699985504	1e-05
+    12	3.56699991226	1e-05
+    13	3.0609998703	1e-05
+    14	3.50099992752	1e-05
+    15	3.12699985504	1e-05
+    16	3.56699991226	1e-05
+    17	3.0609998703	1e-05
+    18	3.50099992752	1e-05
+    19	3.12699985504	1e-05
+    20	3.56699991226	1e-05
+    21	3.0609998703	1e-05
+    22	3.50099992752	1e-05
+    23	3.12699985504	1e-05
+    24	3.56699991226	1e-05
+
+Measurement: low
+  step	MAX(V(mr))	FROM	TO
+     1	0.40008893609	3e-05	0.012
+     2	0.400103390217	3e-05	0.012
+     3	0.40027281642	3e-05	0.012
+     4	0.400316685438	3e-05	0.012
+     5	0.400089800358	3e-05	0.012
+     6	0.400104135275	3e-05	0.012
+     7	0.400273561478	3e-05	0.012
+     8	0.400317728519	3e-05	0.012
+     9	0.485840141773	3e-05	0.012
+    10	0.500033318996	3e-05	0.012
+    11	0.647909939289	3e-05	0.012
+    12	0.687912106514	3e-05	0.012
+    13	0.485839635134	3e-05	0.012
+    14	0.500034093857	3e-05	0.012
+    15	0.647911190987	3e-05	0.012
+    16	0.68791359663	3e-05	0.012
+    17	3.0609998703	3e-05	0.012
+    18	3.50099992752	3e-05	0.012
+    19	3.12699985504	3e-05	0.012
+    20	3.56699991226	3e-05	0.012
+    21	3.0609998703	3e-05	0.012
+    22	3.50099992752	3e-05	0.012
+    23	3.12699985504	3e-05	0.012
+    24	3.56699991226	3e-05	0.012
+
+Measurement: high
+  step	V(mr)	at
+     1	3.0609998703	0.0121
+     2	3.5009997361	0.0121
+     3	3.12700045755	0.0121
+     4	3.56700023376	0.0121
+     5	3.05786122219	0.0121
+     6	3.49736083509	0.0121
+     7	3.12699985504	0.0121
+     8	3.56699991226	0.0121
+     9	3.0609998703	0.0121
+    10	3.5009996972	0.0121
+    11	3.12699936252	0.0121
+    12	3.56699969431	0.0121
+    13	3.05794756019	0.0121
+    14	3.4974503896	0.0121
+    15	3.12699985504	0.0121
+    16	3.56699991226	0.0121
+    17	3.0609998703	0.0121
+    18	3.50099992752	0.0121
+    19	3.12699985504	0.0121
+    20	3.56699991226	0.0121
+    21	3.0609998703	0.0121
+    22	3.50099992752	0.0121
+    23	3.12699985504	0.0121
+    24	3.56699991226	0.0121
+
+Measurement: imax
+  step	MAX(I(Vlow))	FROM	TO
+     1	8.89327420737e-05	3e-05	0.012
+     2	0.000103390324512	3e-05	0.012
+     3	0.000272819946986	3e-05	0.012
+     4	0.000316692661727	3e-05	0.012
+     5	8.97970530787e-05	3e-05	0.012
+     6	0.000104128717794	3e-05	0.012
+     7	0.000273570767604	3e-05	0.012
+     8	0.000317740748869	3e-05	0.012
+     9	8.58401326695e-05	3e-05	0.012
+    10	0.000100033314084	3e-05	0.012
+    11	0.00024790992029	3e-05	0.012
+    12	0.000287912116619	3e-05	0.012
+    13	8.58396306285e-05	3e-05	0.012
+    14	0.000100034107163	3e-05	0.012
+    15	0.000247911229962	3e-05	0.012
+    16	0.00028791357181	3e-05	0.012
+    17	5.32199978531e-12	3e-05	0.012
+    18	6.2019994175e-12	3e-05	0.012
+    19	5.45400009877e-12	3e-05	0.012
+    20	6.33399973096e-12	3e-05	0.012
+    21	5.32199978531e-12	3e-05	0.012
+    22	6.2019994175e-12	3e-05	0.012
+    23	5.45400009877e-12	3e-05	0.012
+    24	6.33399973096e-12	3e-05	0.012
+
+Total elapsed time: 1.605 seconds.
