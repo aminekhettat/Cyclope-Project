@@ -1,0 +1,7 @@
+Risque;Effet;Détection;Action et responsable;État
+Retour commun;Charge trop chaude;69 sur 96 à 45 °C;HW qualifier retour séparé ou seuil pack;Ouvert
+Sonde décollée;Lecture plausible;Essai thermique après vibrations;Pack qualifier adhésion et gradient;Ouvert
+Sortie ouverte ou R446 rompue;Charge en défaut;Cas 5 et 7;HW démontrer seuil indépendant AXP usine;Ouvert
+Reconnexion rapide;Autorisation possible;16 sur 16 à 20 µs avec RC;HW mesurer VBUS UV courant SYS EN et 3V3;Ouvert
+Faisceau pincé;Court-circuit et perte sonde;Huit collisions;CAO conserver le témoin sans fabrication;Écart bloquant
+Surtension USB;Dépassement UV;Calcul à 24 V;HW vérifier écrêtage et ESD IEC 61000-4-2 sur carte;Ouvert

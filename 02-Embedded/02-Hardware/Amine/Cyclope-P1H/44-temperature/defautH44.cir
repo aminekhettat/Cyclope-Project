@@ -1,0 +1,20 @@
+* Reference and charge inhibit DC stress, piecewise nominal OD
+.step param usb 4.75 5.5 0.75
+.step param panne 0 7 1
+Vbus v 0 {usb}
+R443 v ref 10k
+Bsh ref 0 I=if(panne==3,0,if(panne==4,V(ref),max(0,(V(ref)-2.5)/1)))
+R441 ref a 68k
+R442 a b 7500
+Rntc b 0 {if(panne==1,1G,if(panne==2,.01,if(panne==6,10000,if(panne>4,4000,10000))))}
+Btest ctrl 0 V=if(panne==5,0,if(panne==6,1,if(V(a)<.4,1,if(V(b)>.4,1,0))))
+S1 pin 0 ctrl 0 drain
+.model drain SW(Ron=50 Roff=1T Vt=.5)
+R446 uv pin {if(panne==7,1G,330)}
+R4 v uv 24.9k
+R16 uv 0 10k
+.tran 0 10u
+.meas tran commande find V(uv) at=9u
+.meas tran mesure find V(b) at=9u
+.meas tran reference find V(ref) at=9u
+.end

@@ -1,0 +1,45 @@
+* U441 start up with worst case high impedance until cold indication. Hot or cold idle lock. UV threshold rising min.
+.step param corner 0 7 1
+.step param test 0 4 1
+.step param option 0 2 1
+.param tr=if(mod(corner,2),1u,150u)
+.param high=if(mod(corner,4)>1,5.5,4.75)
+.param cdelay=if(corner>3,220n,70n)
+.param td=if(mod(test,2),600u,155u)
+.param gap=if(test>1,5m,20u)
+.param r=if(option==1,1000,if(option==2,2200,1))
+.param c=if(option==0,20p,cdelay)
+* Second channel initially healthy for tests 0..3, thermal lock appears on second connection. test 4 = healthy throughout
+Vusb usb 0 PWL(0 0 {tr} {high} 9m {high} 9.001m 0 {9.001m+gap} 0 {9.001m+gap+tr} {high})
+R4 usb uv 24.8751k
+R16 uv 0 10.01k
+R444 uv del {r}
+C444 del 0 {c}
+Cpar uv 0 20p
+Ileak 0 uv 700n
+* Model two outputs for identical VBUS input, adversarial delay on first or second plug
+Vfault one 0 PWL(0 0 {td+tr} 0 {td+tr+10n} {if(test==4,0,1)})
+Vfault2 two 0 PWL(0 0 {9.001m+gap+td+tr} 0 {9.001m+gap+td+tr+10n} {if(test==4,0,1)})
+R446 uv pin 330
+S1 pin 0 one 0 drain
+R447 uv2 pin2 330
+S2 pin2 0 two 0 drain
+.model drain SW(Ron=50 Roff=1T Vt=.5)
+R42 usb uv2 24.8751k
+R162 uv2 0 10.01k
+R445 uv2 del2 {r}
+C445 del2 0 {c}
+Cpar2 uv2 0 20p
+Ileak2 0 uv2 700n
+* Criterion simultaneous presence of VBUS and possible enable; not actual switch current
+Bcheck en 0 V=if(V(usb)>2.7,V(uv),0)
+Bcheck2 en2 0 V=if(V(usb)>2.7,V(uv2),0)
+.tran 0 23m 0 3u
+.options method=gear
+.save V(en) V(en2) V(uv) V(uv2) I(R447)
+.meas tran premier MAX V(en) from=0 to=8m
+.meas tran retour MAX V(en2) from={9.001m+gap} to=22m
+.meas tran repos MAX V(en2) from=21m to=22m
+.meas tran crete MAX I(R447) from=8m to=22m
+.meas tran dernier MIN V(uv2) from=21m to=22m
+.end

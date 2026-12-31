@@ -1,0 +1,119 @@
+LTspice 26.2.1 for Windows
+Circuit: defautH44.cir
+Start Time: Thu Dec 31 16:47:05 2026
+
+.step usb=4.75 panne=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=5.5 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=4.75 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=5.5 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=4.75 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=5.5 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=4.75 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=5.5 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=4.75 panne=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=5.5 panne=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=4.75 panne=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=5.5 panne=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=4.75 panne=6
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=5.5 panne=6
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=4.75 panne=7
+Direct Newton iteration succeeded in finding operating point.
+
+.step usb=5.5 panne=7
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+defautH44.cir
+
+
+Measurement: commande
+  step	V(uv)	at
+     1	1.36103153229	9e-06
+     2	1.57593119144	9e-06
+     3	0.0688243061304	9e-06
+     4	0.079691298306	9e-06
+     5	0.0688243061304	9e-06
+     6	0.079691298306	9e-06
+     7	0.0688243061304	9e-06
+     8	0.079691298306	9e-06
+     9	0.0688243061304	9e-06
+    10	0.079691298306	9e-06
+    11	1.36103153229	9e-06
+    12	1.57593119144	9e-06
+    13	0.0688243061304	9e-06
+    14	0.079691298306	9e-06
+    15	1.36102175713	9e-06
+    16	1.57591998577	9e-06
+
+Measurement: mesure
+  step	V(b)	at
+     1	0.292420566082	9e-06
+     2	0.292429327965	9e-06
+     3	2.50003623962	9e-06
+     4	2.50011110306	9e-06
+     5	3.31151198907e-07	9e-06
+     6	3.31161118083e-07	9e-06
+     7	0.497382193804	9e-06
+     8	0.575916230679	9e-06
+     9	5.55493497814e-05	9e-06
+    10	6.43203020445e-05	9e-06
+    11	0.125795900822	9e-06
+    12	0.125799670815	9e-06
+    13	0.292420566082	9e-06
+    14	0.292429327965	9e-06
+    15	0.125795900822	9e-06
+    16	0.125799670815	9e-06
+
+Measurement: reference
+  step	V(ref)	at
+     1	2.50019574165	9e-06
+     2	2.50027084351	9e-06
+     3	2.50022506714	9e-06
+     4	2.50029993057	9e-06
+     5	2.50019192696	9e-06
+     6	2.50026679039	9e-06
+     7	4.252617836	9e-06
+     8	4.92408370972	9e-06
+     9	0.000474946951726	9e-06
+    10	0.000549938587938	9e-06
+    11	2.50019359589	9e-06
+    12	2.50026845932	9e-06
+    13	2.50019574165	9e-06
+    14	2.50027084351	9e-06
+    15	2.50019359589	9e-06
+    16	2.50026845932	9e-06
+
+Total elapsed time: 2.386 seconds.

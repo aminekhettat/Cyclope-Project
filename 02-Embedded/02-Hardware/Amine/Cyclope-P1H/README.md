@@ -91,3 +91,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H42 · Résistance série et ruptures de liaison](42-serie/README.md)
 
 [H43 · AXP2101, profil usine et seuils de charge](43-profil/README.md)
+
+[H44 · Seconde sonde et inhibition autonome de charge](44-temperature/README.md)

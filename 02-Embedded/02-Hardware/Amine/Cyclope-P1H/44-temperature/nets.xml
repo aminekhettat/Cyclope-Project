@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/Signal.kicad_sch</source>
+    <date>2026-12-31T16:47:52+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope Therm • étude monocarte</title>
+        <company>Blind Systems</company>
+        <rev>P1H-44</rev>
+        <date/>
+        <source>Signal.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C36">
+      <value>220n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C326836</field>
+        <field name="MPN">CC0402KRX5R8BB224</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Therm" part="C36_Therm" description=""/>
+      <property name="LCSC" value="C326836"/>
+      <property name="MPN" value="CC0402KRX5R8BB224"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4a20d41d-4412-5dc1-bf81-78adace66850</tstamps>
+    </comp>
+    <comp ref="C444">
+      <value>220n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C326836</field>
+        <field name="MPN">CC0402KRX5R8BB224</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Therm" part="C444_Therm" description=""/>
+      <property name="LCSC" value="C326836"/>
+      <property name="MPN" value="CC0402KRX5R8BB224"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b0f4123f-0ea5-5959-8738-fba6ff974c54</tstamps>
+    </comp>
+    <comp ref="J0">
+      <value>Interfaces</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Therm" part="J0_Therm" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7107faaa-7cfb-5adb-b0b4-d9ef80c68c27</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>BM05B-ACHSS-A-GAN-ETF(LF)(SN)</value>
+      <footprint>Cyclope:ACH5</footprint>
+      <fields>
+        <field name="LCSC">C5304901</field>
+        <field name="MPN">BM05B-ACHSS-A-GAN-ETF(LF)(SN)</field>
+        <field name="Footprint">Cyclope:ACH5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Therm" part="J3_Therm" description=""/>
+      <property name="LCSC" value="C5304901"/>
+      <property name="MPN" value="BM05B-ACHSS-A-GAN-ETF(LF)(SN)"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c2a234c0-e2ab-5c69-8162-832854e2ccfd</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>24k9</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C852664</field>
+        <field name="MPN">RT0402BRD0724K9L</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Therm" part="R4_Therm" description=""/>
+      <property name="LCSC" value="C852664"/>
+      <property name="MPN" value="RT0402BRD0724K9L"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8466f073-fe8a-51e8-9c86-a8514e8ba919</tstamps>
+    </comp>
+    <comp ref="R16">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C190095</field>
+        <field name="MPN">RT0402BRD0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Therm" part="R16_Therm" description=""/>
+      <property name="LCSC" value="C190095"/>
+      <property name="MPN" value="RT0402BRD0710KL"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74e24165-d9a8-5ff0-abe1-dc77a4e84416</tstamps>
+    </comp>
+    <comp ref="R441">
+      <value>68k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C36871</field>
+        <field name="MPN">0402WGF6802TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Therm" part="R441_Therm" description=""/>
+      <property name="LCSC" value="C36871"/>
+      <property name="MPN" value="0402WGF6802TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55d75f24-1c2e-568f-ac67-fe84bc4b3c7e</tstamps>
+    </comp>
+    <comp ref="R442">
+      <value>7k5</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25918</field>
+        <field name="MPN">0402WGF7501TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Therm" part="R442_Therm" description=""/>
+      <property name="LCSC" value="C25918"/>
+      <property name="MPN" value="0402WGF7501TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f330ea2-ee8d-593e-ad07-2a3185b75bfc</tstamps>
+    </comp>
+    <comp ref="R443">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C17414</field>
+        <field name="MPN">0805W8F1002T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Therm" part="R443_Therm" description=""/>
+      <property name="LCSC" value="C17414"/>
+      <property name="MPN" value="0805W8F1002T5E"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>769b6b0b-7f97-564e-bcf4-e879d41d330a</tstamps>
+    </comp>
+    <comp ref="R444">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C11702</field>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Therm" part="R444_Therm" description=""/>
+      <property name="LCSC" value="C11702"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>135c90eb-8ba0-5c6a-854a-badb71164630</tstamps>
+    </comp>
+    <comp ref="R446">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25104</field>
+        <field name="MPN">0402WGF3300TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Therm" part="R446_Therm" description=""/>
+      <property name="LCSC" value="C25104"/>
+      <property name="MPN" value="0402WGF3300TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c35ea738-b1ff-5f05-81e2-3b15f913c1c8</tstamps>
+    </comp>
+    <comp ref="U441">
+      <value>TPS3701DDCR</value>
+      <footprint>Package_TO_SOT_SMD:TSOT-23-6</footprint>
+      <fields>
+        <field name="LCSC">C132788</field>
+        <field name="MPN">TPS3701DDCR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:TSOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Therm" part="U441_Therm" description=""/>
+      <property name="LCSC" value="C132788"/>
+      <property name="MPN" value="TPS3701DDCR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74e40b63-86de-5737-9546-5d40d5791138</tstamps>
+    </comp>
+    <comp ref="U442">
+      <value>LM4040A25IDBZR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="LCSC">C9421</field>
+        <field name="MPN">LM4040A25IDBZR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Therm" part="U442_Therm" description=""/>
+      <property name="LCSC" value="C9421"/>
+      <property name="MPN" value="LM4040A25IDBZR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d7394ea-02a4-5266-8193-cac89b4e440c</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Therm" part="C36_Therm">
+      <fields>
+        <field name="Reference">C36</field>
+        <field name="Value">220n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Therm" part="C444_Therm">
+      <fields>
+        <field name="Reference">C444</field>
+        <field name="Value">220n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Therm" part="J0_Therm">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">Interfaces</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="USB5" type="power_out"/>
+        <pin num="2" name="EN" type="input"/>
+        <pin num="3" name="BAT" type="passive"/>
+        <pin num="4" name="TS" type="input"/>
+        <pin num="5" name="GND" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Therm" part="J3_Therm">
+      <fields>
+        <field name="Reference">J3</field>
+        <field name="Value">BM05B-ACHSS-A-GAN-ETF(LF)(SN)</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="BAT" type="passive"/>
+        <pin num="2" name="TS" type="passive"/>
+        <pin num="3" name="BAT-" type="passive"/>
+        <pin num="4" name="NTC2" type="passive"/>
+        <pin num="5" name="RET" type="passive"/>
+        <pin num="6" name="MP1" type="passive"/>
+        <pin num="7" name="MP2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Therm" part="R16_Therm">
+      <fields>
+        <field name="Reference">R16</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Therm" part="R441_Therm">
+      <fields>
+        <field name="Reference">R441</field>
+        <field name="Value">68k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Therm" part="R442_Therm">
+      <fields>
+        <field name="Reference">R442</field>
+        <field name="Value">7k5</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Therm" part="R443_Therm">
+      <fields>
+        <field name="Reference">R443</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Therm" part="R444_Therm">
+      <fields>
+        <field name="Reference">R444</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Therm" part="R446_Therm">
+      <fields>
+        <field name="Reference">R446</field>
+        <field name="Value">330</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Therm" part="R4_Therm">
+      <fields>
+        <field name="Reference">R4</field>
+        <field name="Value">24k9</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Therm" part="U441_Therm">
+      <fields>
+        <field name="Reference">U441</field>
+        <field name="Value">TPS3701DDCR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUTA" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="INA" type="input"/>
+        <pin num="4" name="INB" type="input"/>
+        <pin num="5" name="VDD" type="power_in"/>
+        <pin num="6" name="OUTB" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="Therm" part="U442_Therm">
+      <fields>
+        <field name="Reference">U442</field>
+        <field name="Value">LM4040A25IDBZR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+        <pin num="3" name="STAR" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Therm">
+      <uri>KiCad/Therm.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/BAT" class="Default">
+      <node ref="J0" pin="3" pinfunction="BAT" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="BAT" pintype="passive"/>
+    </net>
+    <net code="2" name="/DEL" class="Default">
+      <node ref="C444" pin="1" pintype="passive"/>
+      <node ref="R444" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="/GND" class="Default">
+      <node ref="C36" pin="2" pintype="passive"/>
+      <node ref="C444" pin="2" pintype="passive"/>
+      <node ref="J0" pin="5" pinfunction="GND" pintype="power_out"/>
+      <node ref="J3" pin="3" pinfunction="BAT-" pintype="passive"/>
+      <node ref="J3" pin="5" pinfunction="RET" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="U441" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U442" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="U442" pin="3" pinfunction="STAR" pintype="passive"/>
+    </net>
+    <net code="4" name="/INA" class="Default">
+      <node ref="R441" pin="2" pintype="passive"/>
+      <node ref="R442" pin="1" pintype="passive"/>
+      <node ref="U441" pin="3" pinfunction="INA" pintype="input"/>
+    </net>
+    <net code="5" name="/INB" class="Default">
+      <node ref="J3" pin="4" pinfunction="NTC2" pintype="passive"/>
+      <node ref="R442" pin="2" pintype="passive"/>
+      <node ref="U441" pin="4" pinfunction="INB" pintype="input"/>
+    </net>
+    <net code="6" name="/LOCK" class="Default">
+      <node ref="R446" pin="2" pintype="passive"/>
+      <node ref="U441" pin="1" pinfunction="OUTA" pintype="open_collector"/>
+      <node ref="U441" pin="6" pinfunction="OUTB" pintype="open_collector"/>
+    </net>
+    <net code="7" name="/REF" class="Default">
+      <node ref="R441" pin="1" pintype="passive"/>
+      <node ref="R443" pin="2" pintype="passive"/>
+      <node ref="U442" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="8" name="/TS" class="Default">
+      <node ref="J0" pin="4" pinfunction="TS" pintype="input"/>
+      <node ref="J3" pin="2" pinfunction="TS" pintype="passive"/>
+    </net>
+    <net code="9" name="/USB5" class="Default">
+      <node ref="C36" pin="1" pintype="passive"/>
+      <node ref="J0" pin="1" pinfunction="USB5" pintype="power_out"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="R443" pin="1" pintype="passive"/>
+      <node ref="U441" pin="5" pinfunction="VDD" pintype="power_in"/>
+    </net>
+    <net code="10" name="/UV" class="Default">
+      <node ref="J0" pin="2" pinfunction="EN" pintype="input"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R444" pin="1" pintype="passive"/>
+      <node ref="R446" pin="1" pintype="passive"/>
+    </net>
+    <net code="11" name="unconnected-(J3-MP1-Pad6)" class="Default">
+      <node ref="J3" pin="6" pinfunction="MP1" pintype="passive+no_connect"/>
+    </net>
+    <net code="12" name="unconnected-(J3-MP2-Pad7)" class="Default">
+      <node ref="J3" pin="7" pinfunction="MP2" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>
