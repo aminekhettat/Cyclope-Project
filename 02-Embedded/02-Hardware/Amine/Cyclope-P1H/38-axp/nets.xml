@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/Signal.kicad_sch</source>
+    <date>2026-12-31T16:03:39+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope RGB • étude monocarte</title>
+        <company>Blind Systems</company>
+        <rev>P1H-38</rev>
+        <date/>
+        <source>Signal.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="D9">
+      <value>E6C1615RGBC3UDA</value>
+      <footprint>Cyclope:LED_RGB_1.6x1.6mm_6Pin</footprint>
+      <fields>
+        <field name="LCSC">C375568</field>
+        <field name="MPN">E6C1615RGBC3UDA</field>
+        <field name="Footprint">Cyclope:LED_RGB_1.6x1.6mm_6Pin</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RGB" part="D9_RGB" description=""/>
+      <property name="LCSC" value="C375568"/>
+      <property name="MPN" value="E6C1615RGBC3UDA"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a33fc26d-9204-5a59-a964-91c5e5a4c1ab</tstamps>
+    </comp>
+    <comp ref="J0">
+      <value>Interfaces</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RGB" part="J0_RGB" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5ae842dd-c4ce-51b7-b598-d8ee1563d6b6</tstamps>
+    </comp>
+    <comp ref="R23">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C11702</field>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RGB" part="R23_RGB" description=""/>
+      <property name="LCSC" value="C11702"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a5aaeaf0-5995-51bc-ae66-a9dc26af6aab</tstamps>
+    </comp>
+    <comp ref="R381">
+      <value>2k2</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25879</field>
+        <field name="MPN">0402WGF2201TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RGB" part="R381_RGB" description=""/>
+      <property name="LCSC" value="C25879"/>
+      <property name="MPN" value="0402WGF2201TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0c37373e-709d-5ab3-b852-72aebdb098a3</tstamps>
+    </comp>
+    <comp ref="R382">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C11702</field>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RGB" part="R382_RGB" description=""/>
+      <property name="LCSC" value="C11702"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9acabeda-09f5-51cb-9537-11a52603232c</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="RGB" part="D9_RGB">
+      <fields>
+        <field name="Reference">D9</field>
+        <field name="Value">E6C1615RGBC3UDA</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="AG" type="passive"/>
+        <pin num="2" name="KG" type="passive"/>
+        <pin num="3" name="AR" type="passive"/>
+        <pin num="4" name="KR" type="passive"/>
+        <pin num="5" name="AB" type="passive"/>
+        <pin num="6" name="KB" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RGB" part="J0_RGB">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">Interfaces</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SYS" type="power_out"/>
+        <pin num="2" name="CHGLED" type="open_collector"/>
+        <pin num="3" name="V33" type="power_out"/>
+        <pin num="4" name="IO40" type="passive"/>
+        <pin num="5" name="GND" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="RGB" part="R23_RGB">
+      <fields>
+        <field name="Reference">R23</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RGB" part="R381_RGB">
+      <fields>
+        <field name="Reference">R381</field>
+        <field name="Value">2k2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RGB" part="R382_RGB">
+      <fields>
+        <field name="Reference">R382</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="RGB">
+      <uri>KiCad/RGB.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/AB" class="Default">
+      <node ref="D9" pin="5" pinfunction="AB" pintype="passive"/>
+      <node ref="R382" pin="2" pintype="passive"/>
+    </net>
+    <net code="2" name="/AG" class="Default">
+      <node ref="D9" pin="1" pinfunction="AG" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="/CHGLED" class="Default">
+      <node ref="J0" pin="2" pinfunction="CHGLED" pintype="open_collector"/>
+      <node ref="R381" pin="2" pintype="passive"/>
+    </net>
+    <net code="4" name="/GND" class="Default">
+      <node ref="D9" pin="2" pinfunction="KG" pintype="passive"/>
+      <node ref="J0" pin="5" pinfunction="GND" pintype="power_out"/>
+    </net>
+    <net code="5" name="/KR" class="Default">
+      <node ref="D9" pin="4" pinfunction="KR" pintype="passive"/>
+      <node ref="R381" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="/LED_CMD" class="Default">
+      <node ref="D9" pin="6" pinfunction="KB" pintype="passive"/>
+      <node ref="J0" pin="4" pinfunction="IO40" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/SYS" class="Default">
+      <node ref="D9" pin="3" pinfunction="AR" pintype="passive"/>
+      <node ref="J0" pin="1" pinfunction="SYS" pintype="power_out"/>
+    </net>
+    <net code="8" name="/V33" class="Default">
+      <node ref="J0" pin="3" pinfunction="V33" pintype="power_out"/>
+      <node ref="R382" pin="1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

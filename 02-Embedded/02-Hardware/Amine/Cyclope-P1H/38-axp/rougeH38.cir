@@ -1,0 +1,20 @@
+* H38 individual RGB dies. R from SYS via CHGLED. B from switched V33 to GPIO40, G from GPIO40 to GND.
+* Effective I-V at 20mA from catalog, slope, series resistance and leakage assumed
+.model red D(Is={.02*exp(-(vr-.1)/.05173)} N=2 Rs=5 Cjo=15p)
+.model gb D(Is={.02*exp(-(vf-.1)/.05173)} N=2 Rs=5 Cjo=15p)
+Vsys sys 0 {supply}
+Vldo ldo 0 {vl}
+Dred sys red red
+Rred red chg {2200*fact}
+Rint ldo chg {rp}
+Vchg flag 0 PWL(0 1 2m 1 2.001m 0 8m 0 8.001m 1)
+Schg chg 0 flag 0 drain
+.model drain SW(Ron=30 Roff=1T Vt=.5)
+.step param supply list 3.16 3.7 4.8
+.step param vl list 1.8 3 3.3
+.step param rp list 10k 100k 1Meg
+.param fact=.99 vr=1.8 vf=2.7
+.tran 0 3m 0 1u
+.meas tran residuel AVG I(Rred) from=2.5m to=2.99m
+.meas tran charge AVG I(Rred) from=.1m to=1.99m
+.end

@@ -1,0 +1,155 @@
+LTspice 26.2.1 for Windows
+Circuit: rougeH38.cir
+Start Time: Thu Dec 31 16:03:00 2026
+
+.step supply=3.16 vl=1.8 rp=10000
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 vl=1.8 rp=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 vl=1.8 rp=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 vl=3 rp=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 vl=3 rp=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 vl=3 rp=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 vl=3.3 rp=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 vl=3.3 rp=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 vl=3.3 rp=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 vl=1.8 rp=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 vl=1.8 rp=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 vl=1.8 rp=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 vl=3 rp=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 vl=3 rp=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 vl=3 rp=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 vl=3.3 rp=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 vl=3.3 rp=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 vl=3.3 rp=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 vl=1.8 rp=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 vl=1.8 rp=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 vl=1.8 rp=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 vl=3 rp=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 vl=3 rp=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 vl=3 rp=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 vl=3.3 rp=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 vl=3.3 rp=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 vl=3.3 rp=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+rougeH38.cir
+
+
+Measurement: residuel
+  step	AVG(I(Rred))	FROM	TO
+     1	6.31693865216e-06	0.0025	0.00299
+     2	4.25425860158e-05	0.0025	0.00299
+     3	0.000128150204546	0.0025	0.00299
+     4	1.62248740918e-13	0.0025	0.00299
+     5	8.11681138969e-11	0.0025	0.00299
+     6	3.51454691554e-05	0.0025	0.00299
+     7	-1.40099750919e-13	0.0025	0.00299
+     8	6.43677362465e-13	0.0025	0.00299
+     9	1.43302449942e-05	0.0025	0.00299
+    10	1.48582830661e-06	0.0025	0.00299
+    11	6.05890545558e-06	0.0025	0.00299
+    12	1.63222175615e-05	0.0025	0.00299
+    13	1.62249533188e-13	0.0025	0.00299
+    14	8.11575806559e-11	0.0025	0.00299
+    15	5.16143063579e-06	0.0025	0.00299
+    16	-1.40098937768e-13	0.0025	0.00299
+    17	6.43680533658e-13	0.0025	0.00299
+    18	2.57712963503e-06	0.0025	0.00299
+    19	2.44618462375e-07	0.0025	0.00299
+    20	7.27205588191e-07	0.0025	0.00299
+    21	1.77864524176e-06	0.0025	0.00299
+    22	1.62255022238e-13	0.0025	0.00299
+    23	8.10524432893e-11	0.0025	0.00299
+    24	6.34467426154e-07	0.0025	0.00299
+    25	-1.40092857013e-13	0.0025	0.00299
+    26	6.43710715195e-13	0.0025	0.00299
+    27	3.63825904515e-07	0.0025	0.00299
+
+Measurement: charge
+  step	AVG(I(Rred))	FROM	TO
+     1	0.00073457340477	0.0001	0.00199
+     2	0.000972047913819	0.0001	0.00199
+     3	0.00145962764509	0.0001	0.00199
+     4	0.000733001564024	0.0001	0.00199
+     5	0.000970464074402	0.0001	0.00199
+     6	0.00145803124178	0.0001	0.00199
+     7	0.00073260860466	0.0001	0.00199
+     8	0.000970068097841	0.0001	0.00199
+     9	0.00145763216574	0.0001	0.00199
+    10	0.000736668938533	0.0001	0.00199
+    11	0.000974150781985	0.0001	0.00199
+    12	0.00146172963458	0.0001	0.00199
+    13	0.00073651131231	0.0001	0.00199
+    14	0.000973991991262	0.0001	0.00199
+    15	0.00146156956907	0.0001	0.00199
+    16	0.000736471905786	0.0001	0.00199
+    17	0.000973952292898	0.0001	0.00199
+    18	0.0014615295222	0.0001	0.00199
+    19	0.000736879125134	0.0001	0.00199
+    20	0.000974361726548	0.0001	0.00199
+    21	0.00146194046829	0.0001	0.00199
+    22	0.000736863351872	0.0001	0.00199
+    23	0.000974345835601	0.0001	0.00199
+    24	0.00146192440297	0.0001	0.00199
+    25	0.000736859394793	0.0001	0.00199
+    26	0.000974341875695	0.0001	0.00199
+    27	0.00146192044485	0.0001	0.00199
+
+Total elapsed time: 3.288 seconds.

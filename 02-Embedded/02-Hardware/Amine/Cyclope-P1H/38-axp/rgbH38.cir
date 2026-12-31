@@ -1,0 +1,49 @@
+* H38 individual RGB dies. R from SYS via CHGLED. B from switched V33 to GPIO40, G from GPIO40 to GND.
+.step param corner 0 2 1
+.step param test 0 9 1
+.step param variant 0 1 1
+.param supply=table(corner,0,3.16,1,3.7,2,4.8)
+.param vled=table(corner,0,3.135,1,3.3,2,3.465)
+.param vl=table(corner,0,1.8,1,3,2,3.3)
+.param rp=table(corner,0,10k,1,100k,2,1Meg)
+.param fact=table(corner,0,1.01,1,1,2,.99)
+.param vf=table(test,0,2.7,1,2.9,2,3.3,3,2.7,4,2.9,5,3.3,6,2.7,7,2.9,8,3.3,9,2.9)
+.param vr=table(mod(test,3),0,1.8,1,2,2,2.4)
+.param rled=if(variant,1000,1500)
+* Effective I-V at 20mA from catalog, slope, series resistance and leakage assumed
+.model red D(Is={.02*exp(-(vr-.1)/.05173)} N=2 Rs=5 Cjo=15p)
+.model gb D(Is={.02*exp(-(vf-.1)/.05173)} N=2 Rs=5 Cjo=15p)
+Vsys sys 0 {supply}
+Vldo ldo 0 {vl}
+Dred sys red red
+Rred red chg {2200*fact}
+Rint ldo chg {rp}
+Vchg flag 0 PWL(0 1 2m 1 2.001m 0 8m 0 8.001m 1)
+Schg chg 0 flag 0 drain
+.model drain SW(Ron=30 Roff=1T Vt=.5)
+V33 v33 0 PWL(0 0 3m 0 3.1m {vled} 7m {vled} 7.1m 0)
+Vgreen g 0 pulse(0 1 4m 100n 100n .99m 20m)
+Vblue b 0 pulse(0 1 5m 100n 100n .99m 20m)
+Sg v33 io g 0 gpio
+Sb io 0 b 0 gpio
+.model gpio SW(Ron=50 Roff=1T Vt=.5)
+Cpad io 0 15p
+Rleak io 0 1G
+Rup io v33 {if(test>2,if(test<6,45k,1T),1T)}
+Rdn io 0 {if(test>5,if(test<9,45k,1T),1T)}
+Rfault io v33 {if(test==9,1,1T)}
+Rg io ag {rled*fact}
+Dgreen ag 0 gb
+Rb v33 ab {rled*fact}
+Dblue ab io gb
+.tran 0 10m 0 2u
+.save I(Rred) I(Rg) I(Rb) I(V33) V(io)
+.meas tran charge AVG I(Rred) from=.1m to=1.99m
+.meas tran fini AVG I(Rred) from=2.1m to=2.99m
+.meas tran vert AVG I(Rg) from=4.1m to=4.9m
+.meas tran bleu AVG I(Rb) from=5.1m to=5.9m
+.meas tran reposG AVG I(Rg) from=3.2m to=3.9m
+.meas tran reposB AVG I(Rb) from=3.2m to=3.9m
+.meas tran courant MAX (-I(V33)) from=5.1m to=5.9m
+.meas tran parasite MAX V(io) from=8.1m to=9.9m
+.end
