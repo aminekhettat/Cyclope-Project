@@ -1,0 +1,27 @@
+P1G F5 detection of open wire on one flank; comparator and supervisor idealized.
+.step param alim list 2.7 2.9
+.step param sys list 3.2 4.4
+.step param eps list -.01 .01
+.step param cp list 30p 150p 1n
+.step param cm list 50p 300p
+.step param rleak list 1G 1Meg 470k
+Va aon 0 {alim}
+Vs sys 0 {sys}
+R1 aon sensor {1e5*(1+eps)}
+Rt sensor 0 R=if(time<10u,1e5,if(time<600u,1T,1e5))
+Rleak sensor 0 {rleak}
+Cin sensor 0 {cp}
+Rh aon hi {2e4*(1+eps)}
+Rl hi 0 {168e3*(1-eps)}
+Bcomp hit 0 V=if(V(sensor)>V(hi)-.3*eps,1,0)
+Sw mr 0 hit 0 output
+.model output SW(Ron=75 Roff=1G Vt=.5)
+R25 sys mr 10k
+Rmr sys mr 90k
+Cmr mr 0 {cm}
+.tran 0 1m 0 .1u
+.save V(mr) V(sensor)
+.meas tran manque INTEG if(V(mr)>.3*sys,1,0) FROM 10u TO 590u
+.meas tran alarme FIND V(mr) AT 590u
+.meas tran retour FIND V(mr) AT 990u
+.end

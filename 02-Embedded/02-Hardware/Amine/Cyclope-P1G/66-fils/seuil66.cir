@@ -1,0 +1,21 @@
+F5 trigger point from NTC law. Two extreme resistance chains, offset strain.
+.step param alim list 2.7 2.9
+.step param k list -.01 .01
+.step param erreur list -.003 .003
+.step param beta list 4207.5 4292.5
+.step param r25 list 99000 101000
+.step param rf list 1T 1Meg 100k
+V1 sys 0 {alim}
+Vt deg 0 PWL(0 20 1 60)
+R1 sys sense {100000*(1+k)}
+Rt sense 0 R=r25*exp(beta*(1/(273.15+V(deg))-1/298.15))
+Rf sys sense {rf}
+R2 sys mid {10000*(1-k)}
+R3 mid cold {10000*(1-k)}
+R4 cold hot {100000*(1-k)}
+R5 hot 0 {68000*(1+k)}
+Bdelta diff 0 V=V(sense)-V(hot)+erreur
+.tran 0 1 0 1m
+.meas tran marge MIN V(diff)
+.meas tran degres FIND V(deg) WHEN V(diff)=0 fall=1
+.end

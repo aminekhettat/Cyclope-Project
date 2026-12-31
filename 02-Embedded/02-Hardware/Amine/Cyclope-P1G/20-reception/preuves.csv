@@ -80,3 +80,4 @@ IN23;F1 F8 F9;Annonce erronée de charge ou de réserve restante;V1 V8 V9 confro
 IN24;F1 F5 F6;Échauffement du transistor et perte de la commande de charge;V1 V5 V6 vérifier sur émulateur limité les tensions, courants et températures avec défaut résistif progressif;;;;;;;;Ouvert;;;;
 IN25;F5 F6 F7;Arrêt thermique perdu malgré une alarme locale;V5 V6 V7 ouvrir chaque conducteur puis demander la marche et contrôler EN à chaud;;;;;;;;Ouvert;;;;
 IN26;F5 F6;Surchauffe de la coque sous-estimée par la sonde;V5 V6 cartographier les points chauds après humidité et vibrations sur mannequin;;;;;;;;Ouvert;;;;
+IN27;F5 F6 F7;Température dangereuse ou rupture masquée par une tension plausible;V5 V6 V7 injecter les ponts entre voies puis les fuites après vieillissement en mesurant EN et la température de coque;;;;;;;;Ouvert;;;;

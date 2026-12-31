@@ -2,6 +2,12 @@
 
 **Banc uniquement.** Ne pas commander cette carte, brancher le capteur ou effectuer d’essais portés. Le travail de conception et la qualification se poursuivent. La référence de départ reste [P1E](../Cyclope-P1E/Dossier/LISEZ-MOI.md).
 
+## Configuration de banc à ouvrir en premier
+
+[Carte principale 64](64-reprise/KiCad/Reserve/Principal.kicad_pro) · [Verrou thermique 66](66-fils/KiCad/Protege.kicad_pro) · [Deux sondes 66](66-fils/Sonde/KiCad/Sonde.kicad_pro) · [Touches 21](21-humidite/KiCad/Limite/Touches.kicad_pro) · [Assemblage 3D](66-fils/Cyclope-Fils.blend) · [Composants](66-fils/ensemble.csv)
+
+Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du faisceau](66-fils/README.md) et le [registre des preuves](10-suivi/index.html). Les versions antérieures ci-dessous documentent les arbitrages.
+
 ## Parcours de lecture
 
 **Comparaison des jauges sur banc** · [Décision du lot 56](56-jauge/README.md) · [Cuivre de la carte séparée](56-jauge/Cuivre.png)
@@ -88,5 +94,6 @@
 |63 · [Inhibition de charge](63-inhibition/README.md)|KiCad, Blender et 1 912 cas LTspice|R125 de 5,1 kΩ couvre une ouverture simple. Le contact CE reste critique.|
 |64 · [Reprise thermique](64-reprise/README.md)|Deux cartes KiCad et 504 cas LTspice|R120 de 1,33 kΩ à essayer. Contrôler la polarisation de TS avec CE haut.|
 |65 · [Arrêt thermique au contact](65-tempe/README.md)|KiCad, Blender et 784 cas LTspice|Le verrou reste arrêté au refroidissement dans le modèle. Budget thermique incompatible avec deux heures garanties à 35 °C.|
+|66 · [Sondes passives et verrou](66-fils/README.md)|Deux cartes KiCad, Blender et 528 cas LTspice|Quatre ruptures simples détectées à sec. Un pont entre signaux reste critique.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
