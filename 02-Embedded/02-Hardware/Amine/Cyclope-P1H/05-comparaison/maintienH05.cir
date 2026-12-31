@@ -1,0 +1,29 @@
+* KILL from a SYS pull-up, switched low by open drain. Compare raw GPIO.
+* Stress on 3V3 collapse, KILL to dead IO, boot ROM, and independent kill.
+.step param sys list 2.7 3 3.7 4.4 4.8
+.step param mode list 0 1 2 3
+.step param rp list 10000 100000 470000
+.step param fail list 0 1
+Vsys sys 0 {sys}
+Vio mcu 0 PWL(0 0 1m 0 2m 3.3 60m 3.3 61m 0)
+* mode 0 high-Z MCU pin with external SYS pull-up, 1 drain only,
+* 2 drain with independent fault path, 3 as 2 with open pull-up
+Rpull sys kill {if(mode==3,1e12,rp)}
+Bin kill 0 I=25n*limit(V(kill)*100,0,1)
+Cgate kill 0 50p
+Rleak kill 0 1G
+Dclamp kill link clamp
+.model clamp D(Is=10p N=1.2 Rs=5)
+Rpath link mcu {if(mode==0,10,1e12)}
+Vkill cmd 0 PULSE(0 {1-fail} 40m 1u 1u 10m 150m)
+Soff kill 0 cmd 0 drain
+Vfault flt 0 PULSE(0 {if(mode>1,fail,0)} 55m 1u 1u 45m 150m)
+Sfault kill 0 flt 0 drain
+.model drain SW(Ron=35 Roff=1e12 Vt=.5)
+.tran 0 90m 0 20u
+.meas tran startup find V(kill) at=.8m
+.meas tran run find V(kill) at=30m
+.meas tran requested find V(kill) at=45m
+.meas tran after find V(kill) at=80m
+.meas tran inject find I(Dclamp) at=.8m
+.end

@@ -13,3 +13,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H03 · Courant USB avant démarrage](03-courant/README.md)
 
 [H04 · Interface caméra, nappe et alimentation](04-camera/README.md)
+
+[H05 · Plan du 31 décembre, variantes R, A et B](05-comparaison/README.md)
