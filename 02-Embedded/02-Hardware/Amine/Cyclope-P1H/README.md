@@ -1,6 +1,8 @@
 # Cyclope GEN3 · P1H monocarte
 
 [Spécification système en vigueur et essais de réception](49-specification/README.md)
+[Étude de la commande B1 et du secours sans verrou](50-boutons/README.md)
+
 
 **Décision H48.** La veille profonde avec bref réveil technique est acceptée. Aucun démarrage fonctionnel par USB. [Étude de veille, alimentation hybride et retours](48-veille/README.md) et [contrat des états](48-veille/allocation.md). Les exigences antérieures de coupure totale restent des témoins pour l’arrêt matériel.
 

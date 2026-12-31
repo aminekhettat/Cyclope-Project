@@ -1,0 +1,35 @@
+* B1 shared, parameter envelopes. Vf at 1 mA, reverse leakage limited independently.
+.step param corner 0 23 1
+.step param typ 0 3 1
+.step param fault 0 4 1
+.param vi=table(mod(corner,4),0,1.8,1,2.5,2,3.3,3,4.2)
+.param ve=if(mod(corner,8)>3,3.6,3)
+.param rp=table(floor(corner/8),0,70k,1,100k,2,130k)
+.param hp=if(fault==1,0,vi) he=if(fault==2,0,ve)
+.param vf=table(typ,0,.32,1,.48,2,.75,3,.9)
+.param il=table(typ,0,2u,1,20u,2,25n,3,1u)
+Vint vin 0 {hp}
+Vesp vdd 0 {he}
+Rpwr vin pw {rp}
+Rio vdd io 10k
+Rpd io 0 {if(fault==3,30k,1T)}
+Rwet key 0 {if(fault==4,100k,100Meg)}
+Dp pw key envelope
+De io key envelope
+.model envelope D(Ron=50 Roff={3/il} Vfwd={vf-.05} epsilon=1m)
+.options method=gear trtol=7
+.save V(pw) V(io) I(Vint) I(Vesp)
+Cp pw 0 30p
+Ce io 0 30p
+Ck key 0 100p
+Vbtn btn 0 PULSE(0 1 100u 10n 10n 100u 1m)
+S1 key 0 btn 0 kontakt
+.model kontakt sw(Ron=2 Roff=1T Vt=.5)
+.tran 0 400u 0 1u
+.meas tran ph find V(pw) at 390u
+.meas tran eh find V(io) at 390u
+.meas tran pl find V(pw) at 180u
+.meas tran el find V(io) at 180u
+.meas tran backp find I(Vint) at 390u
+.meas tran backe find I(Vesp) at 390u
+.end

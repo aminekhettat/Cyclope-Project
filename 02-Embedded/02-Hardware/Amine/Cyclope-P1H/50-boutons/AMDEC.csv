@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Mesure;État
+F7;Fuite de la diode vers ESP éteint;PWRON indéterminé;Étudier IRQ native et vérifier injection sur carte;Bloquant
+F7;Résistance interne basse GPIO;Seuil haut perdu;Désactiver rappel bas et mesurer au reset;Bloquant
+F7;Profil extinction programmé en redémarrage;Marche répétée;Vérifier sur lot avant logiciel;Bloquant
+F7;EN trop faible;Démarrage refusé;Vérifier charge sur PWROK et absence de réinitialisation;Bloquant
+F10;Seuil long ou double mal traité;Action perdue ou doublée;Rejouer les limites sur module réel;Ouvert
+F11;Appui commencé avant reconnexion;Action indésirable;Purger les gestes et attendre relâchement;Ouvert

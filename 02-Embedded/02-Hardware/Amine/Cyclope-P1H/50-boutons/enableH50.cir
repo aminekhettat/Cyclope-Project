@@ -1,0 +1,34 @@
+* Conditional PWROK drive and TPS63802 TI transient response. Times referenced to possible PMIC ready, NOT USB insertion.
+.include TPS63802_TRANS.LIB
+.step param test 0 7 1
+.param rp=table(test,0,100,1,100,2,100,3,100,4,100,5,100k,6,100,7,100k)
+.param duree=table(test,0,1u,1,2u,2,10u,3,100u,4,500u,5,500u,6,500u,7,500u)
+.param niveau=if(test==0,0,if(test>=6,1.8,3.3))
+Vsys src 0 4.4
+Rin src vin .12
+Cin vin 0 10u Rser=8m
+Vok ok 0 PWL(0 0 10u 0 10.1u {niveau} {10.1u+duree} {niveau} {10.2u+duree} 0)
+Rsource ok pwrok {rp}
+R89 pwrok en 10k
+R85 en 0 330k
+Cpar en 0 15p
+Ccouple usb en 1p
+Vplug usb 0 PWL(0 0 1u 0 1.1u 5 4u 5 4.1u 0 7u 0 7.1u 5)
+Xreg 0 en fb 0 sw1 sw2 0 pg vin out TPS63802_TRANS
+L1 sw1 sw2 470n Rser=40m
+Rtop out fb 280k
+Rbot fb 0 49.9k
+Rpg out pg 100k
+Cout out 0 12u Rser=15m
+Rdist out esp .08
+Cmc esp 0 4u Rser=20m
+Ridle esp 0 1k
+.options method=gear reltol=.002 trtol=7
+.tran 0 550u 0 40n
+.save V(en) V(esp) V(pg) I(L1)
+.meas tran autor MAX V(en)
+.meas tran rail MAX V(esp)
+.meas tran pgmax MAX V(pg)
+.meas tran pic MAX I(L1)
+.meas tran fin FIND V(esp) AT=549u
+.end
