@@ -1,0 +1,19 @@
+P1G F1 equivalent resistance under leakage, BQ24074 datasheet relations
+.step param rev 0 1 1
+.step param tol list .99 1 1.01
+.step param ki list 797 890 975
+.step param kt list 36 48 60
+.step param fuite list 1T 1Meg 100k
+* Inject 1uA into isolated resistor networks to measure Req, not actual pin bias
+Ib 0 iset 1u
+It 0 tmr 1u
+R104 iset 0 {if(rev,3300,3200)*tol}
+R106 tmr 0 {if(rev,68000,67000)*tol}
+Rwet1 iset 0 {fuite}
+Rwet2 tmr 0 {fuite}
+Bcharge a 0 V={ki}*1u/V(iset)
+Btimeout h 0 V=10*{kt}*V(tmr)*1000/3600
+.tran 0 1u 0 10n
+.meas tran amps FIND V(a) AT=.9u
+.meas tran hours FIND V(h) AT=.9u
+.end
