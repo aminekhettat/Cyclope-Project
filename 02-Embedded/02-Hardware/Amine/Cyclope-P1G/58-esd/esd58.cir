@@ -1,0 +1,26 @@
+P1G 58 - Residual at protected branch, TLP surrogate only
+.step param path58 list 0 1 2 3 4
+.step param lmm list .3n .7n
+.step param loop58 list .4n 1.2n
+.step param imax list 1 5
+.step param pol list -1 1
+.step param tr list .8n 2n
+* 55 DP A/B, 55 and 58 DM A/B, 58 DP A and B
+.param stub={table(path58,0,4.08137,1,6.10563,2,1.06067,3,0,4,0)}
+.param gnd={table(path58,0,.880,1,.880,2,.836,3,.836,4,0)}
+I1 0 tap PWL(0 0 1n 0 {1n+tr} {imax*pol} 10n {imax*pol} 15n 0)
+Lbranch tap diode {1p+stub*lmm} Rser=1m
+* V = 9+I or -2+I, fitted at magnitudes of 1 A and 5 A
+Bdiode diode ret I=min(0,V(diode,ret)+2)+max(0,V(diode,ret)-9)
+Rleak diode ret 100Meg
+Cdiode diode ret .5p
+Lg ret 0 {loop58+gnd*lmm} Rser=1m
+Rout tap zero 50
+Cload zero 0 3p
+.tran 0 12n 0 2p
+.options plotwinsize=0
+.save V(tap) V(ret)
+.meas tran peak MAX abs(V(tap)) FROM 1n TO 6n
+.meas tran bounce MAX abs(V(ret)) FROM 1n TO 6n
+.meas tran plat FIND V(tap) AT 9n
+.end

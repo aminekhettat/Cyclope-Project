@@ -80,5 +80,6 @@
 |55 · [Sonde et information de charge](55-telemetrie/README.md)|KiCad, 1 680 cas LTspice et banc ESP32-S3 compilé|Rappels à 2,2 kΩ. CHG bas reste ambigu. Protection thermique indépendante à qualifier.|
 |56 · [Jauge et courant signé](56-jauge/README.md)|Carte de banc KiCad, 668 cas LTspice et lecteur compilé|BQ27421-G1A à tester sur émulateur. La carte 55 conserve sa MAX17048.|
 |57 · [Jeux et point chaud](57-coque/README.md)|Blender, trois cartes KiCad et 288 cas LTspice|Isolant déplacé. Pont thermique seul écarté pour le port sur la tempe.|
+|58 · [Protection D+ en ligne](58-esd/README.md)|KiCad, Blender et 224 cas LTspice|D1 en face avant, retours séparés. Couplage avec V33 et immunité IEC à mesurer.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
