@@ -1,0 +1,118 @@
+Cyclope F7 watchdog and latched OFF. Behavioral timing model.
+.step param scenario 0 9 1
+.step param coin list 0 1 2
+.step param wd list 1.12 1.6 2.24
+.param montage=1 version=1 cas=2 film=.2 retard=.25
+.param rappel=330
+.param idx=mod(coin,3) k=table(idx,0,.55,1,1,2,1.15) seuil=table(idx,0,.45,1,.6,2,.72)
+.param hyst=if(coin>2,.15,.05) attente=table(idx,0,.18,1,.30,2,.42)
+* cas 0 no gesture, 1 held from reset, 2 normal, 3 trip after ON, 4 during press, 5 SYS dip, 6 jam
+.param tplug=1-k*ln(1-seuil)+.03
+Vusb usb 0 PWL(0 0 .11 0 .111 5 .119 0 .12 5 .55 5 .551 0 {tplug} 0 {tplug+.001} 5 3.7 5 3.701 0 4 0 4.001 5 5 5 5.001 0 7 0 7.001 5 7.7 5 7.701 0)
+Vsag sag 0 PWL(0 0 3.45 0 3.4501 {if(cas==5,1,0)} 3.47 {if(cas==5,1,0)} 3.4701 0)
+Bsys sys 0 V=3.2+.24*V(usb)-1.6*V(sag)
+Baon aon 0 V=if(montage,min(2.8,V(sys)-.15),V(sys))
+
+V0 b0 0 PWL(0 0 3300m 0 3300001u 1 3301m 1 3301001u 0 3500m 0 3500001u 1 3501m 1 3501001u 0 3700m 0 3700001u 1 3701m 1 3701001u 0 3900m 0 3900001u 1 3901m 1 3901001u 0 4100m 0 4100001u 1 4101m 1 4101001u 0 4300m 0 4300001u 1 4301m 1 4301001u 0 4500m 0 4500001u 1 4501m 1 4501001u 0 4700m 0 4700001u 1 4701m 1 4701001u 0 4900m 0 4900001u 1 4901m 1 4901001u 0 5100m 0 5100001u 1 5101m 1 5101001u 0 5300m 0 5300001u 1 5301m 1 5301001u 0 5500m 0 5500001u 1 5501m 1 5501001u 0 5700m 0 5700001u 1 5701m 1 5701001u 0 5900m 0 5900001u 1 5901m 1 5901001u 0 6100m 0 6100001u 1 6101m 1 6101001u 0 6300m 0 6300001u 1 6301m 1 6301001u 0 6500m 0 6500001u 1 6501m 1 6501001u 0 6700m 0 6700001u 1 6701m 1 6701001u 0 6900m 0 6900001u 1 6901m 1 6901001u 0 7100m 0 7100001u 1 7101m 1 7101001u 0 7300m 0 7300001u 1 7301m 1 7301001u 0 7500m 0 7500001u 1 7501m 1 7501001u 0 7700m 0 7700001u 1 7701m 1 7701001u 0 7900m 0 7900001u 1 7901m 1 7901001u 0)
+V1 b1 0 PWL(0 0 3300m 0 3300001u 1 3301m 1 3301001u 0 3500m 0 3500001u 1 3501m 1 3501001u 0 3700m 0 3700001u 1 3701m 1 3701001u 0 3900m 0 3900001u 1 3901m 1 3901001u 0 4100m 0 4100001u 1 4101m 1 4101001u 0 4300m 0 4300001u 1 4301m 1 4301001u 0 4500m 0 4500001u 1 4501m 1 4501001u 0 4700m 0 4700001u 1 4701m 1 4701001u 0 4900m 0 4900001u 1 4901m 1 4901001u 0 5100m 0 5100001u 1 5101m 1 5101001u 0 5300m 0 5300001u 1 5301m 1 5301001u 0 5500m 0 5500001u 1 5501m 1 5501001u 0 5700m 0 5700001u 1 5701m 1 5701001u 0 5900m 0 5900001u 1 5901m 1 5901001u 0 6100m 0 6100001u 1 6101m 1 6101001u 0 6300m 0 6300001u 1 6301m 1 6301001u 0 6500m 0 6500001u 1 6501m 1 6501001u 0 6700m 0 6700001u 1 6701m 1 6701001u 0 6900m 0 6900001u 1 6901m 1 6901001u 0 7100m 0 7100001u 1 7101m 1 7101001u 0 7300m 0 7300001u 1 7301m 1 7301001u 0 7500m 0 7500001u 1 7501m 1 7501001u 0 7700m 0 7700001u 1 7701m 1 7701001u 0 7900m 0 7900001u 1 7901m 1 7901001u 0)
+V2 b2 0 PWL(0 0 3300m 0 3300001u 1 3301m 1 3301001u 0 3500m 0 3500001u 1 3501m 1 3501001u 0 3700m 0 3700001u 1 3701m 1 3701001u 0 3900m 0 3900001u 1 3901m 1 3901001u 0 4100m 0 4100001u 1 4101m 1 4101001u 0 4300m 0 4300001u 1 4301m 1 4301001u 0 4500m 0 4500001u 1 4501m 1 4501001u 0)
+V3 b3 0 PWL(0 0 3300m 0 3300001u 1 3301m 1 3301001u 0 3500m 0 3500001u 1 3501m 1 3501001u 0 3700m 0 3700001u 1 3701m 1 3701001u 0 3900m 0 3900001u 1 3901m 1 3901001u 0)
+V4 b4 0 PWL(0 0 3300m 0 3300001u 1 3301m 1 3301001u 0 3500m 0 3500001u 1 3501m 1 3501001u 0 3700m 0 3700001u 1 3701m 1 3701001u 0 3900m 0 3900001u 1 3901m 1 3901001u 0)
+V5 b5 0 PWL(0 0 3300m 0 3300001u 1 3301m 1 3301001u 0 3500m 0 3500001u 1 3501m 1 3501001u 0 3700m 0 3700001u 1 3701m 1 3701001u 0 3900m 0 3900001u 1 3901m 1 3901001u 0 4100m 0 4100001u 1 4101m 1 4101001u 0 4300m 0 4300001u 1 4301m 1 4301001u 0 4500m 0 4500001u 1 4501m 1 4501001u 0)
+V6 b6 0 PWL(0 0 3300m 0 3300001u 1 3301m 1 3301001u 0 3500m 0 3500001u 1 3501m 1 3501001u 0 3700m 0 3700001u 1 3701m 1 3701001u 0 3900m 0 3900001u 1 3901m 1 3901001u 0 4100m 0 4100001u 1 4101m 1 4101001u 0 4300m 0 4300001u 1 4301m 1 4301001u 0 4500m 0 4500001u 1 4501m 1 4501001u 0 4700m 0 4700001u 1 4701m 1 4701001u 0 4900m 0 4900001u 1 4901m 1 4901001u 0 5100m 0 5100001u 1 5101m 1 5101001u 0 5300m 0 5300001u 1 5301m 1 5301001u 0 5500m 0 5500001u 1 5501m 1 5501001u 0 5700m 0 5700001u 1 5701m 1 5701001u 0 5900m 0 5900001u 1 5901m 1 5901001u 0 6100m 0 6100001u 1 6101m 1 6101001u 0 6300m 0 6300001u 1 6301m 1 6301001u 0 6500m 0 6500001u 1 6501m 1 6501001u 0 6700m 0 6700001u 1 6701m 1 6701001u 0 6900m 0 6900001u 1 6901m 1 6901001u 0 7100m 0 7100001u 1 7101m 1 7101001u 0 7300m 0 7300001u 1 7301m 1 7301001u 0 7500m 0 7500001u 1 7501m 1 7501001u 0 7700m 0 7700001u 1 7701m 1 7701001u 0 7900m 0 7900001u 1 7901m 1 7901001u 0)
+V7 b7 0 PWL(0 0 3300m 0 3300001u 1 3301m 1 3301001u 0 3500m 0 3500001u 1 3501m 1 3501001u 0 3700m 0 3700001u 1 3701m 1 3701001u 0 3900m 0 3900001u 1 3901m 1 3901001u 0 4100m 0 4100001u 1 4101m 1 4101001u 0 4300m 0 4300001u 1 4301m 1 4301001u 0 4500m 0 4500001u 1 4501m 1 4501001u 0 4700m 0 4700001u 1 4701m 1 4701001u 0 4900m 0 4900001u 1 4901m 1 4901001u 0 5100m 0 5100001u 1 5101m 1 5101001u 0 5300m 0 5300001u 1 5301m 1 5301001u 0 5500m 0 5500001u 1 5501m 1 5501001u 0 5700m 0 5700001u 1 5701m 1 5701001u 0 5900m 0 5900001u 1 5901m 1 5901001u 0 6100m 0 6100001u 1 6101m 1 6101001u 0 6300m 0 6300001u 1 6301m 1 6301001u 0 6500m 0 6500001u 1 6501m 1 6501001u 0 6700m 0 6700001u 1 6701m 1 6701001u 0 6900m 0 6900001u 1 6901m 1 6901001u 0 7100m 0 7100001u 1 7101m 1 7101001u 0 7300m 0 7300001u 1 7301m 1 7301001u 0 7500m 0 7500001u 1 7501m 1 7501001u 0 7700m 0 7700001u 1 7701m 1 7701001u 0 7900m 0 7900001u 1 7901m 1 7901001u 0)
+V8 b8 0 PWL(0 0 3300m 0 3300001u 1 3301m 1 3301001u 0 3500m 0 3500001u 1 3501m 1 3501001u 0 3700m 0 3700001u 1 3701m 1 3701001u 0 3900m 0 3900001u 1 3901m 1 3901001u 0 4100m 0 4100001u 1 4101m 1 4101001u 0)
+V9 b9 0 PWL(0 0 3300m 0 3300001u 1 3301m 1 3301001u 0 3500m 0 3500001u 1 3501m 1 3501001u 0 3700m 0 3700001u 1 3701m 1 3701001u 0 3900m 0 3900001u 1 3901m 1 3901001u 0 4100m 0 4100001u 1 4101m 1 4101001u 0 4300m 0 4300001u 1 4301m 1 4301001u 0 4500m 0 4500001u 1 4501m 1 4501001u 0)
+Bkick kick 0 V=if(V(en)<1,1,if(scenario==0,V(b0),0)+if(scenario==1,V(b1),0)+if(scenario==2,V(b2),0)+if(scenario==3,V(b3),0)+if(scenario==4,V(b4),0)+if(scenario==5,V(b5),0)+if(scenario==6,V(b6),0)+if(scenario==7,V(b7),0)+if(scenario==8,V(b8),0)+if(scenario==9,V(b9),0))
+Ctime chrono 0 1u IC=0
+Bcharge 0 chrono I=if(V(chrono)<3,1u,0)
+Srestart chrono 0 kick 0 discharge
+.model discharge SW(Ron=1 Roff=1T Vt=.5)
+Bexpire expiry 0 V=if(V(chrono)>wd & V(chrono)<wd+.14,1,0)
+Bpower v33 0 V=if(V(en)>1,3.3,0)
+Rwd2 v33 wdo 4.7k
+Swdo wdo 0 expiry 0 pull
+.model pull SW(Ron=200 Roff=1T Vt=.5)
+Bdriver sink 0 V=if(V(v33)>2.7 & V(wdo)<.8,1,0)
+Smr mr x sink 0 pulling
+.model pulling SW(Ron=45 Roff=1T Vt=.5)
+Rfil x 0 .3
+R25 sys mr 10k
+Rmr sys mr 90k
+Rwet sys mr 1T
+Cmr mr 0 200p
+Bdetect detect 0 V=if(V(mr)<.3*V(sys),1,0)
+Rdel ref del {retard*1Meg}
+Cdel del 0 1u
+Sdis del 0 detect 0 fast
+.model fast SW(Ron=1 Roff=1G Vt=.5)
+Bfault fault 0 V=if(time<attente,1,if(V(del)<.6321,1,0))
+Sreset safe 0 fault 0 key
+R13 aon safe 10k
+R8 safe 0 100k
+.param initial=if(cas==1,1,0) use=if(cas>=2,1,0) endp=if(cas==6,7,2.8)
+Vkey tap 0 PWL(0 {initial} 1 {initial} 1.0001 {max(initial,use)} {endp} {max(initial,use)} {endp+.0001} 0)
+Rf pb fin {if(version,68,1k)}
+Cfil fin 0 100p
+Skey fin 0 tap 0 humid
+.model humid SW(Ron={film} Roff=1G Vt=.5)
+.model key SW(Ron=1 Roff=1G Vt=.5)
+R1 aon pb {rappel}
+C1 pb 0 100n
+B1 down 0 V=if(V(pb)<.4*V(aon),V(aon),0)
+* U1 gate 2, U3 AND, timer measured from qualified PRESS
+B2 ntime 0 V=if(V(timer)>seuil*V(aon),0,V(aon))
+Band clear 0 V=if(min(V(ntime),V(safe))>.5*V(aon),V(aon),0)
+R10 press mid 100k
+R11 mid timer 100k
+C7 timer 0 {10u*k}
+C8 timer 0 {10u*k}
+C9 timer 0 {10u*k}
+C10 aon 0 100n
+D4 timer dt d4148
+R12 dt press 1k
+R2 aon rel 100k
+C2 rel 0 {2.2u*k}
+D1 rel dr d4148
+R3 dr pb 1k
+D2 rel ds d4148
+R4 ds clear 1k
+R5 down hold 100k
+C3 hold 0 {10u*k}
+D3 hold dh d4148
+R6 dh down 1k
+.model d4148 D(Is=2n Rs=1 N=1.75)
+B3 nrel 0 V=if(V(rel)>seuil*V(aon),0,V(aon))
+B4 release 0 V=V(aon)-V(nrel)
+* Normalized threshold switch with memory
+Bnorm norm 0 V=V(hold)/max(.01,V(aon))
+Ssch nlogic 0 norm 0 trig
+.model trig SW(Ron=1 Roff=1G Vt={seuil-hyst/2} Vh={hyst/2})
+Vref ref 0 1
+Rhigh ref nlogic 10k
+B6 press 0 V=if(V(nlogic)<.5,V(aon),0)
+Bclr clr 0 V=if(V(clear)<.5*V(aon),1,0)
+Brel pulse 0 V=if(V(release)>.5*V(aon),1,0)
+Aarm ref 0 pulse 0 clr narm arm 0 DFLOP Vhigh=1 Td=100n
+Arun nrun 0 nlogic 0 narm nrun q 0 DFLOP Vhigh=1 Td=100n
+Bq run 0 V=V(q)*V(aon)
+R7 run en 1k
+R9 en 0 5.1k
+C4 en 0 12n
+R41 en 0 5.1k
+Rparasite usb en 100k
+Cparasite usb en 100p
+Ileak 0 en .2u
+C5 aon 0 100n
+C6 aon 0 100n
+
+.tran 0 8 0 400u
+.options method=gear
+.save V(en) V(mr) V(chrono) V(v33) V(sys)
+.meas tran debut MAX V(en) FROM 0 TO 2.8
+.meas tran marche FIND V(en) AT=3.25
+.meas tran fin MAX V(en) FROM 6.95 TO 8
+.meas tran mini MIN V(en) FROM 6.95 TO 8
+.meas tran duree INTEG if(V(en)>1,1,0)
+.meas tran mrbas MIN V(mr)
+.end

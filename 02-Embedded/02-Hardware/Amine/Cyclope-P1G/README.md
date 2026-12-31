@@ -104,5 +104,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |71 · [Rappels caméra](71-rappels/README.md)|Deux cartes KiCad et 144 cas LTspice|Filtre pour comparaison IN29. Gain à 10 kΩ contre 28 mW supplémentaires en service.|
 |72 · [Retour au repos de U401](72-reset/README.md)|Trois variantes KiCad et 528 cas LTspice|R401 à 1,33 kΩ pour le banc. Une broche bloquée haute exige une autre protection.|
 |73 · [Chien de garde matériel](73-veille/README.md)|Carte de laboratoire KiCad et 186 cas LTspice|Commande de MR_N indépendante de GPIO39. Le démarrage et le signal de vie doivent être qualifiés.|
+|74 · [Signal de vie et fraîcheur](74-vigilance/README.md)|Deux compilations, deux projets KiCad et 162 cas LTspice|TP21 sur banc, envoi HTTPS daté, arrêt en cas de perte de progression. Réception Android à vérifier.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

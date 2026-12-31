@@ -1,0 +1,24 @@
+P1G F4 F7 TP21 loaded by R23 D9 and WDI
+.step param rail list 3 3.3 3.6
+.step param rout list 50 100
+.step param wet list 1Meg 10k 1k
+.step param cable list 50p 300p
+.step param vf list 1.5 2.4
+Vdrive src 0 PULSE(0 {rail} 10u 5n 5n 1m 2m)
+Bwet voisin 0 V=rail-V(src)
+Rwet voisin wdi {wet}
+Rout src tp {rout}
+R23 tp led 1500
+Bled led 0 I=max(0,(V(led)-vf)/25)
+Rwire tp wdi 1
+Cwire wdi 0 {cable}
+R1 wdi 0 2200
+Bin 0 wdi I=if(V(src)>.5,-1u,1u)
+.tran 0 1.1m 0 250n
+.save V(wdi) I(Rout) I(R23)
+.meas tran bas MAX V(wdi) FROM 1u TO 9u
+.meas tran haut MIN V(wdi) FROM 11u TO 1009u
+.meas tran fin MAX V(wdi) FROM 1012u TO 1090u
+.meas tran debit FIND I(Rout) AT=500u
+.meas tran diode FIND I(R23) AT=500u
+.end
