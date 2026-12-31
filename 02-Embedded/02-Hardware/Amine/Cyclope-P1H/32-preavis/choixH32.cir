@@ -1,0 +1,49 @@
+* SN74HCS74 + HCS08, sample A,D requests on IO rising edge, asynchronous override
+.step param test 0 11 1
+.step param corner 0 3 1
+.step param idle list 0 1
+.param vv=if(mod(corner,2),3.465,3.135)
+.param sink=if(corner>=2,300,30)
+.param time1=if(test==5,90m,50m)
+Vbus v33 0 {vv}
+Vevent event 0 PULSE(0 {if(test==0,0,1)} 20m 10n 10n {time1} 200m)
+Sint intn 0 event 0 opend
+.model opend SW(Ron={if(test==6,1T,sink)} Roff=1T Vt=.5)
+R87 v33 intn {if(test==7,1T,10100)}
+R321 intn 0 {if(test==8,1T,29700)}
+Cint intn 0 50p
+Iinput 0 intn {if(test==9,1u,-1u)}
+* 0 no INT; 1 frozen; 2 released, 3 clean restart, 4 ROM, 5 INT held low
+* 6 INT open, 7 pull-up open, 8 divider open, 9 high leakage, 10 GPIO pulse glitch, 11 stuck from boot
+Vrequest pin 0 PWL(0 {if(test==11,1,0)} 5m {if(test==11,1,0)} 5.00001m {if(test==4,0,1)} 30m {if(test==4,0,1)} 30.00001m {if(test==2,0,if(test==3,0,if(test==4,0,1)))} 80m {if(test==2,0,if(test==3,0,if(test==4,0,1)))} 80.00001m {if(test==4,0,if(test==2,0,if(test==10,0,1)))} 80.00999m {if(test==4,0,if(test==2,0,if(test==10,0,1)))} 80.01m {if(test==4,0,if(test==2,0,1))})
+Breq req 0 V=V(pin)*vv
+Rsrc req io_clk 50
+Cio io_clk 0 20p
+R151 io_clk 0 10k
+Bclk clk 0 V=if(V(io_clk)>.65*vv,1,0)
+Breset clr 0 V=if(V(intn)<.3*vv,1,0)
+Vone one 0 1
+Vset preset 0 PWL(0 {idle} 50u {idle} 51u 0)
+Bclear clear 0 V=if(V(preset)>.5,1,0)
+Binit init 0 V=if(V(clr)>.5,1,if(time<50u,1-idle,0))
+Astore1 a 0 clk init clear inva qa 0 DFLOP Vhigh=1 Td=100n Trise=5n Tfall=5n
+Astore2 d 0 clk init clear invd qd 0 DFLOP Vhigh=1 Td=120n Trise=5n Tfall=5n
+Bq q 0 V=V(inva)*V(invd)
+Bvio eio 0 V=if(V(q)*V(clk)>.5,vv,0)
+Va a 0 PWL(0 0 8m 0 8.00001m 1 29m 1 29.00001m {if(test==3,0,1)} 83m {if(test==3,0,1)} 83.00001m 1)
+Vd d 0 PWL(0 0 11m 0 11.00001m 1 28m 1 28.00001m {if(test==3,0,1)} 86m {if(test==3,0,1)} 86.00001m 1)
+Bav ea 0 V=V(eio)*V(a)
+Bdv ed 0 V=V(ea)*V(d)
+.save V(clk) V(q) V(clr) V(eio) V(ea) V(ed) V(intn)
+.tran 0 95m 0 10u
+.meas tran early max V(eio) from=1m to=4m
+.meas tran on min V(ed) from=12m to=19m
+.meas tran cutoff max V(eio) from=20.01m to=27m
+.meas tran release max V(eio) from=71m to=79m
+.meas tran newio find V(eio) at=81m
+.meas tran newa find V(ea) at=81m
+.meas tran newd find V(ed) at=84m
+.meas tran endd find V(ed) at=90m
+.meas tran intmax max V(intn) from=1m to=19m
+.meas tran intmin min V(intn) from=21m to=26m
+.end

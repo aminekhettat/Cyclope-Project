@@ -1,0 +1,11 @@
+Fonction;Mode;Conséquence;Disposition et preuve demandée;État
+F2;Premier seuil trop bref;réveil par pression involontaire;caractériser T3 en température puis valider le geste avec les porteurs;ouvert
+F2;PG défaillant pendant le masquage KILL;retour de puissance sans geste;détection mémorisée indépendante avant reset et en service;ouvert bloquant
+F7;Maintien depuis V33;réautorisation après microcoupure;H32 retire tout retour volontaire vers EN et impose les essais SYS réels de H31;ouvert
+F7;INT_N ouvert;absence de préavis et chute brutale;décharge matérielle indépendante et vérification des quinze lignes;ouvert bloquant
+F3;SYS plus faible que INT_N;sortie du domaine recommandé;vérifier avec et sans cellule perte SYS et retour externe caméra;ouvert
+F3;GPIO39 haut au démarrage ou parasite pendant CLK;activation ou impulsion avant stabilisation;forcer inhibition avant firmware et qualifier les fronts aux EN;ouvert bloquant
+F3;Demandes A ou D hautes au réarmement;activation simultanée;double échantillonnage puis mesure des aléas sur toutes les permutations;ouvert
+F7;Arrêt simultané des trois LDO;ordre de décharge non garanti;mesurer commande et tension aux broches sur erreur logicielle;ouvert
+F8;R301 ou R302 ouvert;menu muet ou touche indéterminée;essai GPIO44 en ROM et autotest après relâchement;ouvert
+F8;ESD sur bouton ou USB;déclenchement intempestif;vérifier IEC 61000-4-2 système et absence de reprise sur retour du rail;ouvert

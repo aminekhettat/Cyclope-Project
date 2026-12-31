@@ -67,3 +67,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H30 · Arrêt anticipé des alimentations caméra et risque de reprise](30-arret/README.md)
 
 [H31 · Maintien conditionnel et reprise après perte de SYS](31-maintien/README.md)
+
+[H32 · Préavis par bouton et mémorisation de la coupure caméra](32-preavis/README.md)

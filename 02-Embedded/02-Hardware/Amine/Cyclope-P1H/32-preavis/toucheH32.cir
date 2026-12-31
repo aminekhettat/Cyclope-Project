@@ -1,0 +1,30 @@
+* Button logic monitor, U83.APPUI high in SYS domain, GPIO44 in V33 domain
+.step param supply list 3.16 4.8
+.step param voltage list 0 3.135 3.465
+.step param corner 0 3 1
+.step param fault 0 2 1
+Vapp src 0 pulse(.1 {supply-.1} 10u 5n 5n 30u 100u)
+Rdrive src app {if(corner<2,50,250)}
+Capp app 0 20p
+R301 app gate {if(fault==1,1T,1010)}
+Vbus v33 0 {voltage}
+R302 v33 key {if(fault==2,1T,10100)}
+Ruart v33 key {if(mod(corner,2),45k,1T)}
+Ckey key 0 35p
+Cgs gate 0 500p
+Cgd gate key 29p
+Cds key 0 140p
+Rgate gate 0 80Meg
+M301 key gate 0 0 sw W=1u L=1u
+.model sw NMOS(Level=1 Vto={if(mod(corner,2),.30,.75)} Kp=12 Rd=.01 Rs=.01 Is=1p)
+Bclamp key v33 I=max(0,(V(key,v33)-.3)/50)
+Brev 0 key I=max(0,(-.3-V(key))/50)
+.tran 0 65u 0 2n
+.meas tran rest find V(key) at=9u
+.meas tran pressed find V(key) at=25u
+.meas tran release find V(key) at=63u
+.meas tran high max V(key,v33)
+.meas tran low min V(key)
+.meas tran peak max abs(I(R301))
+.meas tran current max -I(Vbus)
+.end

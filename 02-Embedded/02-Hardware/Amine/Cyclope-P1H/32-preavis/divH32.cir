@@ -1,0 +1,22 @@
+* INT open drain pull-up, V33 active while SYS sags
+.step param sys list 2.5 2.687 3.0 3.16 4.8
+.param rd=30000
+.step param corner 0 7 1
+.param vv=if(corner<4,3.135,3.465)
+Vbus bus 0 {vv}
+Vsys sup 0 {sys}
+R87 bus pin {10000*if(mod(corner,4)<2,.99,1.01)}
+R321 pin 0 {rd*if(mod(corner,4)<2,1.01,.99)}
+Ileak pin 0 {if(mod(corner,2),2.07u,-2.07u)}
+Cpin pin 0 50p
+Vevent pulse 0 pulse(0 1 4u 1n 1n 4u 30u)
+Sint pin 0 pulse 0 cl
+.model cl SW(Ron=300 Roff=1T Vt=.5)
+.tran 0 15u 0 5n
+.meas tran above max V(pin,sup)
+.meas tran high find V(pin) at=14u
+.meas tran hi param high-.70*vv
+.meas tran low find V(pin) at=7u
+.meas tran lo param .2*vv-low
+.meas tran load find -I(Vbus) at=14u
+.end

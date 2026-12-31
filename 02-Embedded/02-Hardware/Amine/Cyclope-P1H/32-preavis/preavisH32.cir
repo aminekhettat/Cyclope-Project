@@ -1,0 +1,65 @@
+* Camera permission. A=0 direct, A=1 SET by tri-state, A=2 AC SET.
+.step param topology 0 2 1
+.step param test 0 9 1
+.step param corner 0 3 1
+.param vv=if(mod(corner,2),3.465,3.135)
+.param vt=if(corner>=2,.70,.50)
+.param vb=if(corner>=2,.35,.20)
+.param cp=if(mod(corner,2),35p,5p)
+.param rfb=if(test==7,1T,if(topology==2,10000,1000))
+Vdd v33 0 {vv}
+* master GPIO3, pulse GPIO39, slow request outputs via V33 driver
+Vmaster master 0 PWL(0 0 9u 0 9.01u {if(test==4,0,vv)} 200u {if(test==4,0,vv)} 200.01u 0)
+Vio drive 0 PWL(0 0 12u 0 12.01u {if(test==4,0,vv)} 200u {if(test==4,0,vv)} 200.01u 0)
+Voe oe 0 PWL(0 1 17u 1 17.01u {if(test==2,1,0)} 199u {if(test==2,1,0)} 199.01u 1)
+Sio drive pin oe 0 drv
+.model drv SW(Ron=50 Roff=1T Vt=.5)
+R151 pin 0 10k
+* sustained GPIO drives master for AC option; no strap needed
+Breq req 0 V=if(topology==2,V(drive),V(master))
+R87 v33 intn 10100
+R321 intn 0 38610
+Cint intn 0 50p
+Vevent event 0 PULSE(0 {if(test==0,0,1)} 60u 2n 2n {if(test==3,100n,if(test==5,170u,if(test==6,1u,50u)))} 300u)
+Sint intn 0 event 0 opend
+.model opend SW(Ron={if(test==8,1T,300)} Roff=1T Vt=.5)
+* Scaled interrupt pulse 50us not 50ms. Detailed edge and re-arm.
+X1 req intn ok gate
+Ckick drive z {if(topology==2,330p,1f)}
+Rseries z mem 1k
+Rfb io mem {if(topology==0,1T,rfb)}
+Rpin pin mem {if(topology==1,.1,1T)}
+Rdirect drive mem {if(topology==0,50,1T)}
+Cmem mem 0 {cp}
+Bcl mem v33 I=max(0,(V(mem,v33)-.3)/50)
+Brev 0 mem I=max(0,(-.3-V(mem))/50)
+Ileak 0 mem {if(test==9,5u,0)}
+X2 ok mem io gate
+Va a 0 PULSE(0 {if(test==4,0,vv)} 22u 2n 2n 150u 1m)
+Vd d 0 PULSE(0 {if(test==4,0,vv)} 32u 2n 2n 130u 1m)
+X3 io a ana gate
+X4 ana d core gate
+.subckt gate a b y
+Sa v33local q1 a 0 input
+Sb v33local q2 b 0 input
+Vx v33local 0 {vv}
+Ra q1 0 100k
+Rb q2 0 100k
+Bdrive n 0 V=if(V(q1)>1,if(V(q2)>1,vv,0),0)
+Ro n y 80
+Co y 0 40p
+.ends
+.model input SW(Ron=1 Roff=1T Vt={vv*(vt+vb)/2} Vh={vv*(vt-vb)/2})
+.save V(v33) V(io) V(ana) V(core) V(mem) V(intn) V(ok) V(pin) I(Rfb)
+.tran 0 230u 0 20n
+.meas tran early max V(io) from=1u to=11.9u
+.meas tran on min V(core) from=40u to=59u
+.meas tran stopped max V(io) from=62u to=100u
+.meas tran restart max V(core) from=115u to=155u
+.meas tran off max V(io) from=205u to=229u
+.meas tran upper max V(mem,v33)
+.meas tran lower min V(mem)
+.meas tran feedback max abs(I(Rfb))
+.meas tran intmax max V(intn)
+.meas tran intmin min V(intn)
+.end
