@@ -64,3 +64,5 @@ IN7;F3 F4;Altération ou perte de la trame transmise à l’utilisateur;V3 V4;;;
 IN8;F3 F6 F9;Perte intermittente de la caméra ou des commandes en mouvement;V3 V6 V9;;;;;;;;Ouvert;;;;
 IN9;F7 F8;Arrêt à distance perdu ou remise en service impossible;V7 V8;;;;;;;;Ouvert;;;;
 IN10;F1 F5 F6;Courant USB non autorisé ou interruption prématurée de la charge;V1 V5 V6;;;;;;;;Ouvert;;;;
+IN11;F1 F5 F6;Autorisation de charge persistante malgré une inhibition thermique demandée;V1 V5 V6 ouvrir le rappel seul puis la piste commune sur émulateur et contrôler CE_N et le courant batterie avant et après vibration;;;;;;;;Ouvert;;;;
+IN12;F1 F8;Recharge impossible après décharge avec perte de disponibilité du produit;V1 V8 mesurer TS sous CE_N haut au branchement à froid puis vérifier la reprise et la notification sous batterie basse;;;;;;;;Ouvert;;;;

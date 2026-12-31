@@ -1,0 +1,22 @@
+P1G F2 SYS local change from via to C6. Current step on the supply side of converter.
+.step param lot list 46 47
+.step param tcu list 18 35
+.step param hot list 1 1.24
+.step param il list .5 1.5
+.step param cap list 3.5u 10u
+.step param edge list 100n 10u
+.param len={if(lot==46,7.36838,4.20061)}
+.param r={.01724*len/(.24*tcu)*hot}
+Vs src 0 3.4
+Rsource src x .1
+Rtr x y {r}
+Ltr y sys {len*.7n}
+Resr sys c .02
+C6 c 0 {cap}
+Iin sys 0 PWL(0 .05 5u .05 {5u+edge} {il} 40u {il} {40u+edge} .05)
+.tran 0 60u 0 5n
+.meas tran bas MIN V(sys)
+.meas tran haut MAX V(sys)
+.meas tran perte FIND V(x,y) AT=35u
+.meas tran diss FIND V(x,y)*I(Rtr) AT=35u
+.end

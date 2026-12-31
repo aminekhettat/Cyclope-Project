@@ -1,0 +1,48 @@
+P1G F1 F5 analog interlock. TS equivalent, comparator and Q101 simplified.
+.step param fault 0 10 1
+.step param rail list 4.4 5.25
+.step param sys list 3 4.4
+.step param th list 1 1.8 2.5
+.step param qual list .5 1.2
+* 0 normal, 1 hot, 2 cold, 3 no TS bias, 4 late TS bias, 5 hot event,
+* 6 open R120 + hot, 7 comparator open + hot, 8 Q101 short + hot,
+* 9 open R101 + hot, 10 hot event + VBUS leakage to gate
+Vcc vbus 0 PWL(0 0 1m 0 2m {rail} 450m {rail} 451m 0)
+Vs sys 0 {sys}
+.param init={if(fault==2,1.95,if(fault==3,0,if(fault==4,0,if(fault==0,.75,if(fault==5,.75,if(fault==10,.75,.32))))))}
+.param ts2={if(fault==4,.75,init)}
+Vts ts 0 PWL(0 0 2m 0 4m {init} 100m {init} 101m {ts2} 250m {ts2} 250.01m {if(fault==5,.32,if(fault==10,.32,ts2))})
+R121 vbus ref 2.2k
+Bshunt ref 0 I=max(0,(V(ref)-2.5)*10)
+R113 ref cold 10k
+R114 cold mid 10k
+R115 mid hot 10k
+R116 hot bas 5.1k
+R122 bas 0 1k
+R117 vbus gate 47k
+R118 gate ret 100k
+R119 ret 0 100k
+R120 gate block {if(fault==6,1T,2200)}
+Rwet vbus gate {if(fault==10,10000,1T)}
+C105 gate 0 {qual*2.2u+21.29447*.2p+1p}
+Cblock block 0 {7.243503*.2p+1p+10p}
+Btrip trip 0 V=if(V(vbus)<1.65,0,if(fault==7,0,if(V(ts)<V(hot),1,if(V(ts)>V(cold),1,0))))
+Scomp block 0 trip 0 cmp
+.model cmp SW(Ron=75 Roff=1G Vt=.5)
+R101 sys ce {if(fault==9,1T,10000)}
+Rint ce 0 285k
+S1 ce 0 gate 0 mos
+.model mos SW(Ron=10 Roff=1G Vt={th} Vh=.01)
+Rf ce 0 {if(fault==8,1,1G)}
+.tran 0 660m 0 100u
+.save V(ce) V(gate) V(ts) V(hot) V(cold)
+.meas tran depart MIN V(ce) FROM 0 TO 10m
+.meas tran avant FIND V(ce) AT=245m
+.meas tran apres FIND V(ce) AT=275m
+.meas tran fin FIND V(ce) AT=445m
+.meas tran grille FIND V(gate) AT=445m
+.meas tran residuel FIND V(ce) AT=650m
+.meas tran risque INTEG if(V(ce)<.4,1,0) FROM 250.01m TO 445m
+.meas tran chaud FIND V(hot) AT=245m
+.meas tran froid FIND V(cold) AT=245m
+.end

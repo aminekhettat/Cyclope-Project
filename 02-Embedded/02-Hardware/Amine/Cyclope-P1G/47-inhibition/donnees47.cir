@@ -1,0 +1,30 @@
+P1G paire USB - passage montant P descendant M
+.step param rev list 0 1
+.step param sens list 0 1
+.step param z list 35 45 60
+.step param front list 1n 4n 12n
+.step param cv list .2p .6p
+.param lp={if(sens,34.40158,35.40158)}
+.param lm={if(sens,if(rev,40.53295,40.32792),if(rev,37.50868,37.30366))}
+.param ap={5.44056} am={9.35122}
+Vp sp 0 PULSE(0 3.3 2n {front} {front} 40n 90n)
+Vm sm 0 PULSE(3.3 0 2n {front} {front} 40n 90n)
+Rp sp p 23
+Rm sm m 23
+Tap p 0 p1 0 Z0={z} Td={ap*6p}
+Tam m 0 m1 0 Z0={z} Td={am*6p}
+Cam m1 0 {1f}
+R19 p1 p2 22
+R20 m1 m2 22
+Tbp p2 0 jp 0 Z0={z} Td={lp*6p}
+Tbm m2 0 jm 0 Z0={z} Td={lm*6p}
+Cjp jp 0 {cv+.5p}
+Cjm jm 0 {cv+.5p}
+Rlp jp 0 45
+Rlm jm 0 45
+.tran 0 23n 0 3p
+.meas tran tp WHEN V(jp)=.825 RISE=1
+.meas tran tm WHEN V(jm)=.825 FALL=1
+.meas tran ecart PARAM abs(tm-tp)*1e12
+.meas tran crete MAX V(jp)
+.end
