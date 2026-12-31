@@ -1,0 +1,36 @@
+* After EN falling, converter open. Approximation with linear equivalent load.
+* Test a PG-low pulse at MR versus retained rail and old 10k/1u CHIP_PU.
+.step param corner 0 7 1
+.step param test 0 3 1
+.step param mode 0 2 1
+.param vv=if(mod(corner,2),3.365,3.215)
+.param cc=if(mod(corner,4)>1,22u,10u)
+.param rload=if(corner>3,100k,1k)
+.param off=table(test,0,40u,1,100u,2,1m,3,10m)
+.param delaypg=table(mode,0,0,1,14u,2,100m)
+.param stop=off+100u
+Vsrc src 0 {vv}
+Vcmd cmd 0 PWL(0 1 100u 1 100.01u 0 {stop} 0 {stop+10n} 1)
+Sreg src rail cmd 0 regulator
+.model regulator SW(Ron=.01 Roff=1T Vt=.5)
+Cout rail 0 {cc}
+Rload rail 0 {rload}
+Rfeedback rail 0 329.9k
+Rold v prev 10k
+Cold prev 0 1u
+* MR and legacy RC below is driven separately to avoid loading the existing rail.
+Emirror v 0 rail 0 1
+Rmr v mr 10k
+Cmr mr 0 400p
+Vpg ref 0 .4
+Vhold control 0 PWL(0 0 {100u+min(delaypg,off)} 0 {100u+min(delaypg,off)+10n} {if(delaypg<off,1,0)} {stop+20n} {if(delaypg<off,1,0)} {stop+30n} 0)
+Spg mr ref control 0 discharge
+.model discharge SW(Ron=1 Roff=1T Vt=.5)
+.save V(rail) V(mr) V(prev) V(control)
+.tran 0 {stop+20u} 0 {off/300}
+.meas tran railmin min V(rail) from=100u to={stop}
+.meas tran chipmin min V(prev) from=100u to={stop}
+.meas tran mrmin min V(mr) from=100u to={stop}
+.meas tran pulse find V(mr) at={stop-10u}
+.meas tran beginlow find V(mr) at={stop-100n}
+.end

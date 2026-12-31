@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F7;EN coupé brièvement mais V33 retenu;CPU figé non réinitialisé;Vérifier sur oscilloscope PG MR et CHIP_PU à charge faible;Bloquant
+F2;PG indéfini avec SYS en défaut;Relâchement du CPU hors plage;Surveillance indépendante V33 et contrôle de chute lente;Bloquant
+F9;TP4 mis à la masse par outil de programmation;Contention push-pull;TP4 sonde seule et TP24 drain ouvert, vérifier gabarit;Bloquant
+F3;Perte de commande pendant reset;Mauvais ordre de coupure des rails;Démontrer séquence matérielle sans firmware;Bloquant
+F2;Réaffectation prématurée de U81;Perte du contrôle SYS;Conserver surveillance tant que l’équivalence reste ouverte;Bloquant
