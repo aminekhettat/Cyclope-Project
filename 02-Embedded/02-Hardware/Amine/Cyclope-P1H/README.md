@@ -49,3 +49,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H21 · Décharge du 3,3 V et réarmement](21-extinction/README.md)
 
 [H22 · Réinitialisation et perte du 3,3 V](22-reset/README.md)
+
+[H23 · Coupure par PG et KILL, défaut précoce et retour USB](23-kill/README.md)

@@ -1,0 +1,106 @@
+* H23 H12 guard, switch and supervisor co-simulation at persistent SYS. Delays in seconds.
+.step param scene list 0 1 2 3 4
+.step param edge list 0 1 2
+.param sp=table(edge,0,.10584,1,.13926,2,.17547)
+.param lp=table(edge,0,1.5074,1,1.9834,2,2.4991)
+.param blank=table(edge,0,.495,1,.55,2,.605)
+.param ct=table(edge,0,.14,1,.30,2,.56)
+.param supply=table(edge,0,4.8,1,3.7,2,3.16)
+.param trh=table(edge,0,.35,1,.60,2,.75)
+.param eff=table(edge,0,.35,1,.47,2,.56)
+.step param bias list 0 1
+.param direct=1
+.param drive=if(bias,.8,1) ilo=if(bias,3u,0)
+.param rp=39390 capacity=1u
+Vusb usb 0 PULSE(0 1 3.52 1m 1m .2 8)
+Bsys sys 0 V=supply+V(usb)*(4.8-supply)
+Vstart start 0 PWL(0 1 {ct} 1 {ct+1u} 0)
+
+* Fault is relative to physical press at .65 or absolute times below.
+* 0 healthy, 1 no PG, 2 early, 3 boundary, 4 late, 5 stuck key, 6 UV not seen,
+* 7 stop, 8 permanent, 9 pre-held, 10 USB SYS step, 11 short PG pulse
+Vstop stop 0 PULSE(0 1 1.65 1u 1u {ct+.002} 8)
+Bbad bad 0 V=V(start)+if(scene==3,V(stop),0)
+Vjam jam 0 PWL(0 1 3.8 1 3.80001 0)
+Vshort short 0 PULSE(0 1 .65 1u 1u .30 8)
+Vheld held 0 PULSE(0 1 .65 1u 1u 3.15 8)
+Vfresh fresh 0 PULSE(0 1 4.2 1u 1u .3 8)
+Bkey key 0 V=V(fresh)+table(scene,0,0,1,V(jam),2,V(held),3,V(short),4,V(held))
+* Push-pull reset max and min levels are sensitivity conditions
+Bsafe safe 0 V=if(V(bad)>.5,bias*.30,drive*V(sys))
+Rqual safe rel 39390
+Ileak rel 0 {bias*2u}
+Crel rel 0 {capacity*eff}
+Rstop rel raw 1k
+Skey raw 0 key 0 switch
+.model switch SW(Ron=2 Roff=1e12 Vt=.5)
+Rpb sys pb 1Meg
+Rextra sys pb {rp}
+Cpb pb 0 220p
+* Two Schmitt 3-state buffers. Thresholds illustrative, no timing guarantee.
+Bbutton b1 0 V=if(V(raw)>.60*V(sys),V(sys),0)
+S1 b1 pb set 0 buffer
+.model buffer SW(Ron=75 Roff=1e12 Vt=.5)
+Boff pb 0 I=ilo*(1-V(set))
+Vone one 0 1
+Bclock clk 0 V=if(V(rel)>V(sys)*trh,1,0)
+Aarm one 0 clk 0 bad narm set 0 DFLOP Vhigh=1 Td=100n Trise=1n Tfall=1n
+Bpush push 0 V=if(V(pb)<V(sys)*.5,1,0)
+Bage 0 age I=if(V(push)>.5,1,-V(age)/50u)
+Cage age 0 1
+Rage age 0 1G
+Bsp s 0 V=if(V(age)>sp,1,0)
+Blp l 0 V=if(V(age)>lp,1,0)
+* One pulse at tSP. Keep a clock even if button releases soon.
+Bdelay sd 0 V=delay(V(s),200u)
+Bevent event 0 V=if(V(s)-V(sd)>.5,1,0)
+Btime 0 elapsed I=if(V(event)>.5,-V(elapsed)/10u,1)
+Ctime elapsed 0 1 ic=1
+Rtime elapsed 0 1G
+
+* KILL pull-up from PILOTE, TPS63802 PG low during start and faults.
+.param atfault=table(scene,0,6,1,.62,2,.95,3,1.35,4,1.65,5,1.65,6,1.65,7,6,8,1.65,9,6,10,6,11,1.65)
+.param width=if(scene==11,15u,if(scene==1,3.3,if(scene==8,2.25,10m)))
+Vfault fault 0 PULSE(0 1 {atfault} 10n 10n {width} 8)
+Bseen seen 0 V=if(scene==4,V(fault),0)
+* soft start approximation by qualification of EN
+Rsoft en soft 1k
+Csoft soft 0 1u
+Bpg pg 0 V=if(V(soft)<.95,1,if(V(en)<.5,1,V(seen)))
+Bmem mem 0 V=if(V(run)>.5,drive*V(sys),bias*.30)
+R11 series kp {if(direct,10100,50)}
+Ckill kp 0 {if(bias,220p,15p)}
+Ssink kp 0 pgctl 0 sink
+Bctl pgctl 0 V=direct*V(pg)
+.model sink SW(Ron=400 Roff=1T Vt=.5)
+Ileakk kp 0 225n
+Bkill kill 0 V=if(V(kp)>{if(bias,.7,.3)}*V(sys),1,0)
+* sensitivity only for the typical glitch rejection plus propagation
+Rgi kill gi 1k
+Cgi gi 0 790p
+Breset clear 0 V=if(V(l)>.5,1,if(V(elapsed)>blank,if(V(gi)<.5,1,0),0))
+Rpulse event tr 1k
+Cpulse tr 0 100n
+Atps one 0 tr 0 clear nr rst 0 DFLOP Vhigh=1 Td=100n Trise=1n Tfall=1n
+Arun set 0 rst 0 bad nrun run 0 DFLOP Vhigh=1 Td=100n Trise=1n Tfall=1n
+Bdem b2 0 V=V(rst)*V(sys)*drive
+S2 b2 series run 0 buffer
+Rseries series enpin 56560
+Roff enpin 0 46530
+Cen enpin 0 100p
+Bfloat 0 series I=ilo*(1-V(run))
+Ien 0 enpin 1u
+Ben en 0 V=if(V(enpin)>1.07,1,0)
+
+.tran 0 4.7 0 200u uic
+.save I(R11) V(en) V(enpin) V(kp) V(pg) V(run) V(rst) V(fault)
+.meas tran pre max V(en) from 0 to .649
+.meas tran user find V(en) at .86
+.meas tran middle find V(en) at 1.55
+.meas tran post max V(en) from 3.5 to 3.8
+.meas tran closed max V(en) from 3.81 to 4.19
+.meas tran new min V(en) from 4.5 to 4.69
+.meas tran total integ V(en) from 0 to 4.19
+.meas tran quiescent avg I(R11) from 3.81 to 4.19
+.meas tran peak max I(R11) from .65 to 4.19
+.end

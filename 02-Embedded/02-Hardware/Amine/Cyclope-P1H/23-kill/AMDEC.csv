@@ -1,0 +1,7 @@
+Mode;Effet;Observation;Action;État
+PG bref pendant masquage;Reprise sans nouvel appui possible;6 défauts précoces sur 6 ignorés;Inhibition indépendante dès le premier rail valide;Ouvert
+Seuil PG trop bas;Alimentation ESP hors plage;2,97 V typiques;Surveiller V33 avec marge de propagation;Ouvert
+PG court-circuité à SYS;KILL indisponible et contention;Défaut non couvert;Tester panne simple et maintenir arrêt indépendant;Ouvert
+R11 vers MEM;Décharge après arrêt;457 µA simulés;Écarter cette variante;Écartée
+Branchement USB après arrêt;Réveil;0 sur 20 excursions SYS et 10 témoins pour PILOTE 100k;Coupler PMIC VBUS réel et perte SYS;Ouvert
+DEM niveau incertain;Départ ou arrêt non garanti;Intersection incomplète des spécifications;Qualifier U82 U83 et U84 sur plage SYS;Ouvert
