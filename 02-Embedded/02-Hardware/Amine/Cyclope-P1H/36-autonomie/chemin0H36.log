@@ -1,0 +1,51 @@
+LTspice 26.2.1 for Windows
+Circuit: chemin0H36.cir
+Start Time: Thu Dec 31 15:18:24 2026
+Options:method=gear reltol=.002 trtol=7
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+reltol = 0.002
+trtol = 7
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+chemin0H36.cir
+TPS63802_TRANS.LIB
+
+dem: MAX(V(out))=3.37679243088 FROM 0 TO 0.00076
+creux: MIN(V(esp))=3.13601994514 FROM 0.00057 TO 0.000675
+vinbas: MIN(V(vin))=3.21988892555 FROM 0.00057 TO 0.000675
+bobine: MAX(I(L1))=1.61172997952 FROM 0 TO 0.00076
+haut: MAX(V(esp))=3.35858464241 FROM 0.000675 TO 0.00076
+fin: V(esp)=3.24682768856 at 0.000759
+pgon: V(pg)=2 AT 0.000439539054672
+pgmin: MIN(V(pg))=3.18972277641 FROM 0.00057 TO 0.000675
+entree: AVG(-V(vin)*I(Vsys))=2.98308385043 FROM 0.000625 TO 0.000675
+sortie: AVG(V(esp)*V(load))=2.74534381551 FROM 0.000625 TO 0.000675
+ipeak: MAX(-I(Vsys))=1.11234557629 FROM 0.00057 TO 0.000675
+irms: RMS(I(Vsys))=0.904474963796 FROM 0.00057 TO 0.000675
+imoy: AVG(-I(Vsys))=0.891397137333 FROM 0.00057 TO 0.000675
+
+Total elapsed time: 640.113 seconds.

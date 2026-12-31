@@ -43,18 +43,27 @@ b['v'][:,[1,4,5,7]]=saved['v']
 cuts=np.where(np.diff(abs(b['t']))<-.0001)[0]+1
 assert len(cuts)==2
 for j,part in enumerate(np.split(b,cuts)[:3]):analyse(j,'trap',part)
-for j in [3,0,4,5,6,7,8]:
- name=f'chemin{j}H36'
+for stem,j in [('chemin',i) for i in [3,0,4,5,6,7,8]]+[('gear',i) for i in [5,6,7,8]]:
+ name=f'{stem}{j}H36'
  log=Path(name+'.log')
  if not log.exists():continue
  s=log.read_text()
  assert 'Total elapsed time' in s and 'syntax error' not in s and 'failed' not in s
- method='gear' if j in [0,3] else 'trap'
+ method='gear' if j in [0,3] or stem=='gear' else 'trap'
  assert 'method='+method in s
- v=analyse(j,method,decode(cache/(name+'.raw')))
+ trace=decode(cache/(name+'.raw'))
+ assert abs(trace['t'][-1])>=759.99e-6
+ assert f'.param pathcase={j%3}' in Path(name+'.cir').read_text() and f'.param harness={j//3}' in Path(name+'.cir').read_text()
+ v=analyse(j,method,trace)
  for k,n in enumerate(('vinbas','creux','pgmin','ipeak','irms','imoy'),3):
   target=float(re.search('^'+n+r': .*?=([-0-9.e+]+)',s,re.M)[1])
   assert abs(target-v[k])<.001,(n,target,v[k])
 with open('chemins.csv','w') as f:
  w=csv.writer(f,delimiter=';',lineterminator='\n');w.writerow(cols);w.writerows(data)
-print(len(data),'cas complets')
+print(len(data),'exécutions vérifiées,',len(set(x[0] for x in data)),'configurations sur neuf')
+if '--final' in sys.argv:
+ assert {x[0] for x in data}==set(range(9))
+ assert {(0,'gear'),(0,'trap')}<=set((x[0],x[1]) for x in data)
+ assert len({x[2] for x in data})==9
+ assert all(x[4]>=3 for x in data)
+

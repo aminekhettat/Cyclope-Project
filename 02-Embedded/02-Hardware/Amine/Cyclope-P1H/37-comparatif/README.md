@@ -42,3 +42,5 @@ Le jeu synthétique n’est pas une distribution d’usage. Aucune hypothèse de
 ## 4. Reproduction
 
 Exécuter python3 comparer.py avec pcbnew de KiCad 9.0.8. Les [empreintes de contrôle](sources.csv) identifient les tableaux utilisés. Le calcul part de H28, remplace les blocs T3 et BQ testés par H32 et H35 puis mesure le rectangle du JST ACH. Les fichiers sources restent inchangés. Aucun nouveau schéma ni routage dans cette comparaison.
+
+[Grille LTspice vérifiée](../36-autonomie/chemins.csv) · Les neuf configurations ont un résultat et la première a été rejouée avec les deux solveurs.
