@@ -1,0 +1,8 @@
+ID;Fonctions;Mode;Effet;Allocation;Preuve requise;État
+H06-1;F5 F6;Pâte pompée, isolant percé ou aluminium déplacé;Court-circuit et échauffement;Mécanique, retenue positive et film qualifié indépendant de la pâte;Mesurer isolement et tenue après vibrations, chutes, sueur et cyclage;Ouvert
+H06-2;F5 F6;Retour trop proche du faisceau;Abrasion cellule ou perte de la CTN;Mécanique, arêtes rayonnées, guide et version courte;Contrôle sur pack gonflé dans ses limites, câbles et contacts aux tolérances extrêmes;Ouvert
+H06-3;F4 F6;Plaque conductrice près de l’antenne;Portée réduite et répétitions radio;HW et CAO, réserver un volume sans métal;Comparer antenne en boîtier porté gauche et droite, avec et sans plaque;Ouvert
+H06-4;F1 F5;Sonde aveugle au retour ou dysfonctionnelle;Point chaud accessible ou charge trop chaude;HW, surveiller cellule, USB et contact peau, couper indépendamment du logiciel;Comparer températures locales et signaux d’arrêt, injecter ouverture et court-circuit de chaque sonde;Ouvert
+H06-5;F2 F4 F5;Deux heures incompatibles avec seuil porté;Coupure avant fin de mission;Firmware, borner puissance et signaler avant coupure sans neutraliser la protection;Deux heures à 35 °C en acquisition au débit requis, sans image périmée;Ouvert
+H06-6;F2 F7 F9;Défaut ou USB pendant fenêtre KILL;Redémarrage involontaire;HW, mémoire de défaut et blocage EN indépendants;Observer EN et rails sur carte vierge, perte lente et appui bloqué;Ouvert
+H06-7;F1 F9;Confusion entre ILIM et autorisation USB;Surcharge ou défaut de charge;HW, admission autonome par défaut inhibée;Mesurer connexion, suspension, reprise et perte d’autorisation à chaque extrême;Ouvert

@@ -15,3 +15,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H04 · Interface caméra, nappe et alimentation](04-camera/README.md)
 
 [H05 · Plan du 31 décembre, variantes R, A et B](05-comparaison/README.md)
+
+[H06 · Aluminium, charge hors port et deux heures au porté](06-aluminium/README.md)
