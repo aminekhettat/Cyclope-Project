@@ -1,0 +1,29 @@
+* Already running, acyclic delay bounds. No firmware or system cutoff feedback.
+.step param tfall list 20u 50u 100u 500u 2m 10m
+.step param edge list 0 1 2
+.step param cp list 30p 220p
+.step param path list 0 1 2
+.param vt=3.07*(1+.015*(edge-1))
+.param sys=table(edge,0,3.16,1,3.7,2,4.8)
+.param first=100u+tfall*(3.3-vt)/.60+20u
+.param pg=100u+tfall*(3.3-2.97)/.60+14u
+.param seen=if(path==2,100u,min(first,pg))
+Vrail v 0 PWL(0 3.3 100u 3.3 {100u+tfall} 2.7)
+Vpilot pilot 0 {sys-.1}
+R11 pilot kp 101k
+Iload kp 0 2.225u
+Ck kp 0 {cp}
+Bk kp 0 I=if(time>seen,limit((V(kp)-.39)/10,0,1m),0)
+Braw raw 0 V=if(V(kp)<1.67,1,0)
+Bdel del 0 V=delay(V(raw),20u)
+Bcond ctl 0 V=if(path==1,V(raw),V(del))
+R14 v chip 10k
+Ce chip 0 {cp}
+.model rst SW(Ron=400 Roff=1T Vt=.5)
+Sreset chip 0 ctl 0 rst
+Blevel level 0 V=V(chip)-.25*V(v)
+.tran 0 {tfall+250u} 0 {min(.2u,tfall/500)}
+.meas tran tinvalid when V(v)=3 fall=1
+.meas tran tlo when V(level)=0 fall=1
+.meas tran margin param tinvalid-tlo
+.end

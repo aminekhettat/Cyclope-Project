@@ -1,0 +1,17 @@
+* TI G01 timing comparison only. SENSE stimulus scaled to 405mV at 3.07V.
+.include ti3808g01.lib
+.step param mode list 0 1 2
+Vsys sys 0 3.7
+Vmr mr 0 3.7
+Vsense sense 0 PWL(0 0 1m 0 2m .43535)
+Rpull sys out 100k
+Cout out 0 50p
+Rct sys ct {if(mode==1,100k,1T)}
+Cct ct 0 {if(mode==2,220n,1f)}
+X1 out mr sys sense ct TPS3808G01
+.options method=gear
+.tran 0 1.65 0 100u
+.save V(out) V(sense) V(ct)
+.meas tran delay trig V(sense) val=.405 rise=1 targ V(out) val=1.85 rise=1
+.meas tran reached find V(out) at 1.64
+.end

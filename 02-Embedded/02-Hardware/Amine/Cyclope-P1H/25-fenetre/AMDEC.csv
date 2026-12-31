@@ -1,0 +1,7 @@
+Défaut;Effet;Résultat;Action;État
+Masquage KILL;Démarrage trop tôt;22 sur 48 à 180 ms;Garantir délai B minimal et réarmement à froid et à chaud;Ouvert
+Creux avant premier démarrage;Départ différé sans nouvelle pression;15 sur 20 à 100 ms;Mémoriser le premier défaut après qualification;Ouvert
+V33 chute rapide;CHIP_PU haut hors plage;20 retards sur 36;Mesurer le maintien et anticiper la coupure caméra;Ouvert
+Démarrage lent;Extinction involontaire;5 sur 20 à 90 ms;Vérifier la montée sur pack froid et source USB;Ouvert
+Creux bref;Reset interne possible sans coupure mémorisée;2 µs ignorées;Combiner seuil ESP réel et mesures au module;Ouvert
+CT en court-circuit ou ouvert;Départ absent ou prématuré;Panne simple non simulée sur produit;Injection de panne et test fin de ligne;Ouvert
