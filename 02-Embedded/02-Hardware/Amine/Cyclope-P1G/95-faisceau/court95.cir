@@ -1,0 +1,32 @@
+P1G95 J4.1 to J4.2 insulation failure. Energy sensitivity, no PMIC macro.
+.step param tension list 3.2 4.4
+.step param source list .12 .45
+.step param defaut list .05 1 10 100 1k
+.step param facteur list .35 1
+.step param boucle list .04 .16
+.step param delai list 250u 2m
+Vsrc gen 0 {tension}
+Rsrc gen contact {source}
+Vcommande ctl 0 PWL(0 1 {10u+delai} 1 {10.01u+delai} 0)
+Ssource contact sys ctl 0 sw
+.model sw SW(Ron=1m Roff=100Meg Vt=.5 Vh=-.1)
+Rbulk sys c .025
+Cbulk c 0 {42.1u*facteur}
+Rfil sys fil {boucle}
+Lfil fil bout 70n
+Rcap bout cv .045
+Cverrou cv 0 {2.3u*facteur}
+Rcharge bout 0 7k
+Vdegrad deg 0 PWL(0 0 10u 0 10.1u 1)
+Scourt bout pont deg 0 sw
+Rpont pont 0 {defaut}
+.tran 0 2.2m 0 .2u
+.options plotwinsize=0
+.save I(Rfil) V(sys) I(Rpont) V(bout)
+.meas tran crete MAX I(Rfil) FROM 10u TO 2.2m
+.meas tran courant FIND I(Rfil) AT=250u
+.meas tran tensionSYS FIND V(sys) AT=250u
+.meas tran tensionV FIND V(bout) AT=250u
+.meas tran filJ INTEG (I(Rfil)*I(Rfil)*boucle) FROM 10u TO 2.2m
+.meas tran pontJ INTEG (I(Rpont)*I(Rpont)*defaut) FROM 10u TO 2.2m
+.end

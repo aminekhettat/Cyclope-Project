@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>../21-humidite/KiCad/Limite/Touches.kicad_sch</source>
+    <date>2026-12-31T08:24:45+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope F8 • banc isolé</title>
+        <company>Blind Systems</company>
+        <rev>P1G-21</rev>
+        <date/>
+        <source>Touches.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="D1">
+      <value>TPD1E10B06</value>
+      <footprint>Boutons:DPY0002</footprint>
+      <fields>
+        <field name="LCSC">C48260</field>
+        <field name="MPN">TPD1E10B06DPYR</field>
+        <field name="Footprint">Boutons:DPY0002</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F8" part="D1_F8" description=""/>
+      <property name="LCSC" value="C48260"/>
+      <property name="MPN" value="TPD1E10B06DPYR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Touches.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e2723392-863e-5322-84d6-408576dec73c</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>TPD1E10B06</value>
+      <footprint>Boutons:DPY0002</footprint>
+      <fields>
+        <field name="LCSC">C48260</field>
+        <field name="MPN">TPD1E10B06DPYR</field>
+        <field name="Footprint">Boutons:DPY0002</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F8" part="D2_F8" description=""/>
+      <property name="LCSC" value="C48260"/>
+      <property name="MPN" value="TPD1E10B06DPYR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Touches.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aa14971c-7158-5035-91a9-8695797d64bd</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>TPD1E10B06</value>
+      <footprint>Boutons:DPY0002</footprint>
+      <fields>
+        <field name="LCSC">C48260</field>
+        <field name="MPN">TPD1E10B06DPYR</field>
+        <field name="Footprint">Boutons:DPY0002</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F8" part="D3_F8" description=""/>
+      <property name="LCSC" value="C48260"/>
+      <property name="MPN" value="TPD1E10B06DPYR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Touches.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02e89b9e-3734-5f71-aef1-d473f1660c52</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>FAISCEAU</value>
+      <footprint>Boutons:Ruban6</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN">Cuivre PCB</field>
+        <field name="Footprint">Boutons:Ruban6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F8" part="J1_F8" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value="Cuivre PCB"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Touches.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f6a29dae-a612-5dd8-bfb8-baf4d80f1272</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>68</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25131</field>
+        <field name="MPN">0402WGF680JTCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F8" part="R1_F8" description=""/>
+      <property name="LCSC" value="C25131"/>
+      <property name="MPN" value="0402WGF680JTCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Touches.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>becd2736-4090-539b-97f9-5c2659904219</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C11702</field>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F8" part="R2_F8" description=""/>
+      <property name="LCSC" value="C11702"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Touches.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>90ae71f2-4ace-555d-aab5-ddd5d985215c</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C11702</field>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F8" part="R3_F8" description=""/>
+      <property name="LCSC" value="C11702"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Touches.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e9d2f7c2-dde2-5830-9054-18807c6e8c15</tstamps>
+    </comp>
+    <comp ref="SW1">
+      <value>KMR232NGULCLFS</value>
+      <footprint>Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2</footprint>
+      <fields>
+        <field name="LCSC">C221681</field>
+        <field name="MPN">KMR232NGULCLFS</field>
+        <field name="Footprint">Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F8" part="SW1_F8" description=""/>
+      <property name="LCSC" value="C221681"/>
+      <property name="MPN" value="KMR232NGULCLFS"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Touches.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>05125b8e-91fb-5fc5-8a85-cce4154f0ee2</tstamps>
+    </comp>
+    <comp ref="SW2">
+      <value>KMR232NGULCLFS</value>
+      <footprint>Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2</footprint>
+      <fields>
+        <field name="LCSC">C221681</field>
+        <field name="MPN">KMR232NGULCLFS</field>
+        <field name="Footprint">Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F8" part="SW2_F8" description=""/>
+      <property name="LCSC" value="C221681"/>
+      <property name="MPN" value="KMR232NGULCLFS"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Touches.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a0a9feee-ee90-512a-aaf7-9671b8298190</tstamps>
+    </comp>
+    <comp ref="SW3">
+      <value>KMR232NGULCLFS</value>
+      <footprint>Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2</footprint>
+      <fields>
+        <field name="LCSC">C221681</field>
+        <field name="MPN">KMR232NGULCLFS</field>
+        <field name="Footprint">Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F8" part="SW3_F8" description=""/>
+      <property name="LCSC" value="C221681"/>
+      <property name="MPN" value="KMR232NGULCLFS"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Touches.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2b96d9b9-d718-5700-905a-f5e745b8c041</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="F8" part="D1_F8">
+      <fields>
+        <field name="Reference">D1</field>
+        <field name="Value">TPD1E10B06</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F8" part="D2_F8">
+      <fields>
+        <field name="Reference">D2</field>
+        <field name="Value">TPD1E10B06</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F8" part="D3_F8">
+      <fields>
+        <field name="Reference">D3</field>
+        <field name="Value">TPD1E10B06</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F8" part="J1_F8">
+      <fields>
+        <field name="Reference">J1</field>
+        <field name="Value">FAISCEAU</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PB" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="MENU" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="SEL" type="passive"/>
+        <pin num="6" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F8" part="R1_F8">
+      <fields>
+        <field name="Reference">R1</field>
+        <field name="Value">68</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F8" part="R2_F8">
+      <fields>
+        <field name="Reference">R2</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F8" part="R3_F8">
+      <fields>
+        <field name="Reference">R3</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F8" part="SW1_F8">
+      <fields>
+        <field name="Reference">SW1</field>
+        <field name="Value">KMR232NGULCLFS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F8" part="SW2_F8">
+      <fields>
+        <field name="Reference">SW2</field>
+        <field name="Value">KMR232NGULCLFS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F8" part="SW3_F8">
+      <fields>
+        <field name="Reference">SW3</field>
+        <field name="Value">KMR232NGULCLFS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="F8">
+      <uri>../21-humidite/KiCad/Limite/F8.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/BTN2" class="Default">
+      <node ref="J1" pin="3" pinfunction="MENU" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="2" name="/BTN3" class="Default">
+      <node ref="J1" pin="5" pinfunction="SEL" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+    </net>
+    <net code="3" name="/GND" class="Default">
+      <node ref="D1" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="6" pinfunction="GND" pintype="passive"/>
+      <node ref="SW1" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="2" pintype="passive"/>
+      <node ref="SW3" pin="2" pintype="passive"/>
+    </net>
+    <net code="4" name="/KEY1" class="Default">
+      <node ref="D1" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/KEY2" class="Default">
+      <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="/KEY3" class="Default">
+      <node ref="D3" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="SW3" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/PB" class="Default">
+      <node ref="J1" pin="1" pinfunction="PB" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

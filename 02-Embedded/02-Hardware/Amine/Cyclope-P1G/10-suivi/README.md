@@ -1,12 +1,12 @@
 # 10 · Pilotage de la vérification
 
 Ouvrir [le registre hors ligne](index.html) après extraction du dossier P1G. Rechercher un identifiant ou choisir F1 à F9. Les fiches associent l’effet, la prévention, le pilote proposé et la vérification attendue. Les liens vers les journaux sont relatifs au dossier.
-Pour le banc 90, suivre le [plan du faisceau](../94-retrait/README.md) et contrôler INH avant toute alimentation.
+Pour le banc 90, suivre le [plan du faisceau](../95-faisceau/README.md) et contrôler INH avant toute alimentation.
 
 
 |Document|Utilisation|
 |---|---|
-|[AMDEC](AMDEC.csv)|26 scénarios R3, 22 compléments, 5 décharges électrostatiques, 2 défaillances de l’inhibition thermique et 52 risques d’intégration. Certaines conséquences sont communes à plusieurs causes.|
+|[AMDEC](AMDEC.csv)|26 scénarios R3, 22 compléments, 5 décharges électrostatiques, 2 défaillances de l’inhibition thermique et 53 risques d’intégration. Certaines conséquences sont communes à plusieurs causes.|
 |[Cycle en V](CycleV.csv)|Neuf fonctions et trois disciplines par fonction. Les colonnes historiques sont conservées. Scenarios_fonction élargit la revue aux modes ajoutés de la fonction entière.|
 |[Simulations](Simulations.csv)|Nombre de combinaisons par journal LTspice à partir de l’étape 02. Un cas exécuté peut révéler un défaut. Le compteur ne mesure pas un taux de réussite.|
 

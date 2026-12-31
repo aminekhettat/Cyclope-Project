@@ -4,7 +4,7 @@
 
 ## Configuration de banc à ouvrir en premier
 
-[Carte principale 90](90-fronts/KiCad/Marge/Principal.kicad_pro) · [Verrou avec surveillance 90](90-fronts/KiCad/Protege.kicad_pro) · [Deux sondes 67 de 10 kΩ](67-plages/Sonde/KiCad/Sonde.kicad_pro) · [Touches 21](21-humidite/KiCad/Limite/Touches.kicad_pro) · [Assemblage 3D](94-retrait/Banc90.blend) · [Composants](90-fronts/ensemble.csv) · [17 fils](94-retrait/cablage.csv)
+[Carte principale 90](90-fronts/KiCad/Marge/Principal.kicad_pro) · [Verrou avec surveillance 90](90-fronts/KiCad/Protege.kicad_pro) · [Deux sondes 67 de 10 kΩ](67-plages/Sonde/KiCad/Sonde.kicad_pro) · [Touches 21](21-humidite/KiCad/Limite/Touches.kicad_pro) · [Assemblage 3D](95-faisceau/Banc90.blend) · [Composants](90-fronts/ensemble.csv) · [17 fils](95-faisceau/cablage.csv)
 
 Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du faisceau et les incompatibilités de sonde](67-plages/README.md) et le [registre des preuves](10-suivi/index.html). Les versions antérieures ci-dessous documentent les arbitrages.
 
@@ -131,5 +131,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |92 · [Limitation directe de EN](92-limiteur/README.md)|2 304 cas LTspice, KiCad et Blender|Variante écartée. La polarité, les fuites et le seuil bas rendent le démarrage incertain.|
 |93 · [Protection intégrée](93-protection/README.md)|BQ24315, 1 225 cas LTspice, KiCad et Blender|Trois positions de moins. Retour vers USB, tension négative et mesure de cellule à traiter.|
 |94 · [Retrait USB et faisceau](94-retrait/README.md)|620 cas LTspice, cinq cartes par montage, 17 fils|Conserver la paire 90 pour le banc. Réserve de déplacement et blocage inverse à mesurer.|
+|95 · [Écartement des fils](95-faisceau/README.md)|160 cas LTspice, KiCad et Blender|Aucun contact entre fils dans la grille à ±0,25 mm. Vérifier les défauts résistifs et la tenue réelle.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

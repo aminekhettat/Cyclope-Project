@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>../67-plages/Sonde/KiCad/Sonde.kicad_sch</source>
+    <date>2026-12-31T08:24:46+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope • sonde passive de paroi</title>
+        <company>Blind Systems</company>
+        <rev>P1G-67</rev>
+        <date/>
+        <source>Sonde.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>TEMP</value>
+      <footprint>TestPoint:TestPoint_Pad_1.5x1.5mm</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_1.5x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F5" part="J1_F5" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Sonde.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d69a64f8-91f3-5f0b-b9c8-61167fb7f10c</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_1.5x1.5mm</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_1.5x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F5" part="J2_F5" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Sonde.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>331f95a9-660a-5ac5-8892-d26c1b4fa250</tstamps>
+    </comp>
+    <comp ref="RT1">
+      <value>CTN 10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C13564</field>
+        <field name="MPN">NCP18XH103F03RB</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F5" part="RT1_F5" description=""/>
+      <property name="LCSC" value="C13564"/>
+      <property name="MPN" value="NCP18XH103F03RB"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Sonde.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c835c634-a62a-5e2c-ada0-6addf7fc5876</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="F5" part="J1_F5">
+      <fields>
+        <field name="Reference">J1</field>
+        <field name="Value">TEMP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F5" part="J2_F5">
+      <fields>
+        <field name="Reference">J2</field>
+        <field name="Value">GND</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F5" part="RT1_F5">
+      <fields>
+        <field name="Reference">RT1</field>
+        <field name="Value">CTN 10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="F5">
+      <uri>../67-plages/Sonde/KiCad/F5.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/GND" class="Default">
+      <node ref="J2" pin="1" pintype="passive"/>
+      <node ref="RT1" pin="2" pintype="passive"/>
+    </net>
+    <net code="2" name="/TEMP" class="Default">
+      <node ref="J1" pin="1" pintype="passive"/>
+      <node ref="RT1" pin="1" pintype="passive"/>
+    </net>
+  </nets>
+</export>
