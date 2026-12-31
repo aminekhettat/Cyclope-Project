@@ -1,0 +1,32 @@
+{
+  "ON_ms": 128,
+  "OFF_s": 6,
+  "seuil_24_mV": 3000,
+  "PWROK_ms": 8,
+  "controle_PWROK": true,
+  "source_20_hex": "04",
+  "BATFET_actif_a_l_arret_sur_batterie": false,
+  "ILIM_mA": 1500,
+  "precharge_mA": 125,
+  "charge_mA": 300,
+  "terminaison_mA": 125,
+  "CV_mV": 4200,
+  "TS_uA": 50,
+  "TS_mode": 3,
+  "JEITA": false,
+  "froid_mV": 1312,
+  "chaud_mV": 176,
+  "froid_usage_mV": 1984,
+  "chaud_usage_mV": 152,
+  "alertes": [
+    "SYS non garanti à l’arrêt sur batterie seule pour un verrou alimenté par SYS",
+    "arrêt long sans redémarrage ou protection thermique non confirmé",
+    "appui natif de marche différent de 2 s",
+    "cause de marche autre que le bouton observée, voir 20h",
+    "TS sans action sur la charge",
+    "fenêtre de charge incompatible avec les bornes exploratoires MF55 H43",
+    "option RGB autonome de type A non confirmée",
+    "sorties DCDC ou LDO actives, vérifier toute la séquence"
+  ],
+  "decision": "BLOCAGE"
+}

@@ -1,0 +1,21 @@
+* SYS off, autonomous AXP TS input. Source held on conditionally. Temperature axis in degC.
+.step param corner 0 5 1
+.step param pathcase 0 3 1
+.step param age 0 2 1
+.param lot=mod(corner,2)
+.param drive=table(floor(corner/2),0,47.5u,1,50u,2,52.5u)
+.param offset=table(pathcase,0,0,1,.32,2,.8,3,1)*.035
+Vx x 0 0
+Vg batneg 0 {offset}
+* Static fault network at fixed 25C, 1nS input and hypothetical 1.8V compliance
+Vref ref 0 1.8
+Ipol 0 ts {drive}
+Rin ts 0 1G
+Sin ts ref ts ref clamp
+.model clamp SW(Ron=1 Roff=1T Vt=0 Vh=-.01)
+Rts ts batneg R=if(V(x)<.5,.1,if(V(x)<1.5,1T,10k))
+.dc Vx 0 2 1
+.meas dc court find V(ts) at=0
+.meas dc ouvert find V(ts) at=1
+.meas dc fixe find V(ts) at=2
+.end

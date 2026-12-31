@@ -1,0 +1,9 @@
+Fonction;Mode de défaillance;Effet;Détection et disposition;État
+F2;REG12 bit 3 à zéro;Verrou SYS inerte à la première pression sur batterie;Établir alimentation autonome avant EN et observer SYS au premier contact;Bloquant
+F7;Réveil sur VBUS, IRQ ou franchissement de 3,3 V;Départ intempestif;Ne jamais déduire la permission du seul PWROK, qualifier avant firmware et après décharge;Bloquant
+F2;Convertisseur DCDC activé sans inductance ou retour;Commutation ou défaut de démarrage;Identifier profil usine REG80 et traitement des dix bornes par le fabricant;Bloquant
+F2;TS configurée en entrée externe;Recharge sans protection de température;Lire 50h et mesurer interruption réelle du courant à froid et à chaud;Bloquant
+F2;Seuils usine incompatibles avec la CTN;Recharge hors plage;Confronter 54h et 55h à la spécification signée du pack, relever les quatre transitions au banc;Bloquant
+F2;CTN décollée ou résistance fixe;Température plausible mais erronée;Contrôle mécanique et essai de corrélation cellule sonde, protection indépendante;Ouvert
+F2;Injection de courant du retour BAT−;Décalage des deux seuils;Mesurer au contact et à la cellule, inclure vieillissement et fils;Ouvert
+F8;CHGLED en mode B;Interprétation erronée de la fin de charge;Confirmer 69h puis mesurer le courant et le motif selon H38;Ouvert
