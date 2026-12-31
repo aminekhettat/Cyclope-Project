@@ -1,0 +1,19 @@
+* After EN deassertion. Two pullups with injected currents, TPS63802 feedback and discharge candidates.
+.step param shunt list 1T 47000 22000 10000
+.step param leak list 0 1u 3u 5u
+.step param capacity list 20u 44u 88u
+Rtop rail fb 56.56k
+Rlow fb 0 10010
+Crail rail 0 {capacity} ic=3.3
+Rextra rail 0 {1.01*shunt}
+Ireg 0 rail .6u
+Rdata rail sda 2222
+Rclock rail scl 2222
+I1 0 sda {leak}
+I2 0 scl {leak}
+.tran 0 45 0 10m uic
+.meas tran v1 find V(rail) at=1
+.meas tran v5 find V(rail) at=5
+.meas tran v45 find V(rail) at=44.99
+.meas tran data find V(sda) at=44.99
+.end

@@ -30,6 +30,8 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 
 [H12 · Verrou compact et contrôle du réarmement](12-verrou/README.md)
 
+[H13· Jauge, bus partagé et décodeur de la variante B](13-jauge/README.md)
+
 [H14 · Caméra, ADC, coupures et séquence](14-camera/README.md)
 
 [H15 · Alimentation caméra, coupure et réserve locale](15-ldo/README.md)

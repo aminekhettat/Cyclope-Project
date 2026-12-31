@@ -1,0 +1,13 @@
+* Negative edge sensitivity to actual pull-down strength
+.step param strength list .004 .008 .016 .028
+.step param cb list 65 85 120 150
+.step param slew list 2n 60n 160n 300n
+Vcc rail 0 3.3
+Rp rail sda 2200
+Cbus sda 0 {cb*1p}
+Vctl ctl 0 PWL(0 0 1u 0 {1u+slew} 1)
+Bdriver sda 0 I=min(V(sda)/18,strength*V(ctl))
+.tran 0 2u 0 .4n
+.meas tran fall trig V(sda) val=2.31 fall=1 targ V(sda) val=.99 fall=1
+.meas tran lo find V(sda) at=1.98u
+.end

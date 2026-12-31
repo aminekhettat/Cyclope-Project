@@ -1,0 +1,23 @@
+* Shutdown with two externally biased wires, TPS63802 PG and FB. No active ESP load.
+.step param pull list 4700 10000 100000
+.step param test 0 11 1
+.step param capacity list 20u 44u 88u
+.param leak=table(mod(test,4),0,0,1,1u,2,3u,3,5u)
+.param pgmode=floor(test/4)
+Rtop rail fb 56.56k
+Rlow fb 0 10010
+Crail rail 0 {capacity} ic=3.3
+R11 rail pg {pull*1.01}
+Bpg pg 0 I=if(pgmode<.5,V(pg)/50,if(pgmode<1.5,max(0,(V(pg)-.4)/2),V(pg)/1T))
+Ireg 0 rail .6u
+Rdata rail sda 2222
+Rclock rail scl 2222
+I1 0 sda {leak}
+I2 0 scl {leak}
+.tran 0 45 0 5m uic
+.meas tran v1 find V(rail) at=1
+.meas tran v5 find V(rail) at=5
+.meas tran v45 find V(rail) at=44.99
+.meas tran data find V(sda) at=44.99
+.meas tran peak max I(R11)
+.end

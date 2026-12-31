@@ -1,0 +1,8 @@
+ID;Défaut;Effet;Allocation;Preuve requise;État
+H13-1;Bus alimenté pendant arrêt;Réveil ou consommation résiduelle;HW;Mesurer V33 CHIP_PU et fuites avec USB pack et coupures dans les deux sens;Ouvert
+H13-2;Pack absent mais BAT alimenté;Jauge fictive ou charge sans sonde;Système;Détection indépendante du pack et blocage de charge sur fil coupé court ou CTN absente;Ouvert
+H13-3;Temps entre START trop court;NACK et télémétrie erronée;FW;Captures sur les deux esclaves incluant NACK au démarrage et reprise;Ouvert
+H13-4;Front trop court ou trop lent;Perte de commande du chargeur;HW et FW;Mesurer les trois pilotes aux extrêmes de tension capacité et température;Ouvert
+H13-5;PG non défini sous UVLO;Arrêt incomplet puis redémarrage;HW;Essais de décharge et réinsertion USB avec latch et caméra raccordés;Ouvert
+H13-6;Charge inactive interprétée comme pleine;Annonce trompeuse;FW;Lecture cohérente et test vocal sur terminaison reprise courant limité et panne de bus;Ouvert
+H13-7;Jauge en sommeil ou profil inadapté;Pourcentage faux après charge seule;FW et pack;Comparer à une intégration de courant indépendante sur cycles et températures du pack final;Ouvert

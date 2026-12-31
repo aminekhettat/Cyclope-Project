@@ -1,0 +1,36 @@
+* Back-feed sensitivity: two identical conductors on switched V33. No claim that a clamp exists.
+.step param state 0 4 1
+.step param path list 1000 100000 1Meg
+.step param model 0 5 1
+.param vbat=table(state,0,4.2,1,4.2,2,0,3,0,4,2.1)
+.param vlogic=if(state<2,0,3.3)
+.param rc=if(state<2,path,1)
+.param inj=table(mod(model,3),0,0,1,1u,2,5u)
+.param clamp=if(model<3,0,1)
+Vbat input 0 {vbat}
+Rb input bat {if(state==2,path,1)}
+Cb bat 0 10u
+Vesp src 0 {vlogic}
+Rsrc src rail {rc}
+Crail rail 0 44u
+Rpull1 rail sda {if(state==1,1T,2200)}
+Rpull2 bat sda {if(state==1,2200,1T)}
+Rpull3 rail scl {if(state==1,1T,2200)}
+Rpull4 bat scl {if(state==1,2200,1T)}
+I1 0 sda {inj}
+I2 0 scl {inj}
+Bdet1 sda 0 I=.2u*limit(V(sda)/.4,0,1)
+Bdet2 scl 0 I=.2u*limit(V(scl)/.4,0,1)
+Bes1 sda rail I=max(0,(V(sda,rail)-.3)/50)
+Bes2 scl rail I=max(0,(V(scl,rail)-.3)/50)
+Bg1 sda bat I=clamp*max(0,(V(sda,bat)-.3)/50)
+Bg2 scl bat I=clamp*max(0,(V(scl,bat)-.3)/50)
+.tran 0 10 0 10m uic
+.meas tran v33 find V(rail) at=9.99
+.meas tran cell find V(bat) at=9.99
+.meas tran vbusline find V(sda) at=9.99
+.meas tran peakbat max V(bat)
+.meas tran peak33 max V(rail)
+.meas tran from33 find I(Rsrc) at=9.99
+.meas tran ibat find I(Rb) at=9.99
+.end

@@ -1,0 +1,21 @@
+* One SDA conductor. Compare pullups and slew. Open drain drivers are sensitivity models.
+.step param pull list 1500 2200 4700 10000
+.step param cb list 65 85 120 150 160 180 250 400
+.step param point 0 8 1
+.param vs=table(floor(point/3),0,3,1,3.3,2,3.6)
+.param slew=table(mod(point,3),0,2n,1,60n,2,160n)
+.param sink=table(mod(point,3),0,20,1,60,2,100)
+.param rp=pull*if(vs<3.1,1.01,if(vs>3.5,.99,1))
+Vcc rail 0 {vs}
+Rp rail sda {rp}
+Cb sda 0 {cb*1p}
+Ileak sda 0 2u
+Vctl ctl 0 PWL(0 0 1u 0 {1u+slew} 1 6u 1 6.001u 0)
+Bdriver sda 0 I=min(V(sda)/sink,4m*V(ctl))
+.tran 0 17u 0 2n
+.meas tran fall trig V(sda) val={vs*.7} fall=1 targ V(sda) val={vs*.3} fall=1
+.meas tran rise trig V(sda) val={vs*.3} rise=1 targ V(sda) val={vs*.7} rise=1
+.meas tran lo find V(sda) at=5.9u
+.meas tran hi find V(sda) at=10.9u
+.meas tran isink max I(Rp)
+.end
