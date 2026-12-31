@@ -91,3 +91,4 @@ IN34;F5 F7;Maintien de marche malgré surchauffe ou gel et impossibilité de gar
 IN35;F5 F7;Les deux demandes de coupure peuvent être masquées malgré une première bascule fonctionnelle;V5 V7 vérifier EN et le courant après gel et surchauffe avec fuite calibrée sur PERMIT et contrôle du courant de RESET;;;;;;;;Ouvert;;;;
 IN36;F5 F7 F8;Remise en marche sans nouvel appui volontaire;V5 V7 V8 balayer durée du creux et instant de relâchement sous USB puis répéter après défaut thermique. EN doit rester sous 0,4 V jusqu’au nouveau geste;;;;;;;;Ouvert;;;;
 IN37;F2 F5 F7;Démarrage involontaire ou arrêt incomplet du convertisseur;V2 V5 V7 ouvrir R28 et décaler SYS par rapport à USB puis relever EN et V33 avec ponts calibrés;;;;;;;;Ouvert;;;;
+IN38;F2 F5 F6 F7;Maintien du convertisseur après arrêt ou reprise intempestive lors de la charge;V2 V5 V6 V7 couper le fil EN sous USB à chaque phase et mesurer EN V33 et le temps de décharge avec défauts de R41;;;;;;;;Ouvert;;;;

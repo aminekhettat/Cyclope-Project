@@ -8,6 +8,8 @@
 
 Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du faisceau et les incompatibilités de sonde](67-plages/README.md) et le [registre des preuves](10-suivi/index.html). Les versions antérieures ci-dessous documentent les arbitrages.
 
+Pour examiner la sécurité à l’insertion USB, ouvrir le [comparatif 84](84-recepteur/README.md) avec le [verrou 83](83-blocage/README.md). Les essais de rupture et de mise sous tension restent bloquants.
+
 Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/README.md) au témoin 64 avec la [séquence 70](70-sequence/README.md). Pour la perte de commande GPIO39, ouvrir [Marge 72](72-reset/README.md).
 
 [Essai de montage 75](75-integration/README.md) · [Vue de dessous et coupe](75-integration/integration.svg) · [Carte de commande double face](75-integration/KiCad/Touches.kicad_pro)
@@ -116,5 +118,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |81 · [Deux voies d’arrêt](81-voies/README.md)|KiCad, Blender et LTspice|Variante écartée. Un appui maintenu pendant la surchauffe peut remettre le produit en marche au relâchement.|
 |82 · [Faisceau du verrou](82-liaison/README.md)|Blender, KiCad et 216 cas LTspice|Six fils passent dans la cloison. Vérifier le rayon de courbure et la perte de masse.|
 |83 · [Maintien à zéro](83-blocage/README.md)|KiCad, Blender et 208 cas LTspice|Q1 limite la fuite continue sur EN. Des pointes persistent au branchement.|
+|84 · [Filtre du récepteur](84-recepteur/README.md)|KiCad et 408 cas LTspice|C41 à 2,2 µF réduit les pointes mais ralentit la décharge après rupture.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

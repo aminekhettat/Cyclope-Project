@@ -1,0 +1,45 @@
+F7 activation and loss of clamp. Quiescent battery or ramp delay. No model of TPS start-up.
+.step param latence list 1u 20u 50u 100u 500u 2m
+.step param fuite list 100k 10k 1k
+.step param cv list .25 .5 1 1.38
+.param coin=1 cas=2 cgfac=3
+* 0 supplied, 1 simultaneous, 2 delayed gate, 3 R28 open, 4 wire open, 5 short DS, 6 local ground up
+.param haut=if(coin,2.7,2.9) ux=10u+latence
+Vusb usb 0 PWL(0 0 10u 0 10.02u 5.25)
+Vg g 0 {if(cas==6,.25,0)}
+Vlog run g PWL(0 0 4m 0 4.00001m {haut} 13m {haut} 13.00001m 0)
+Vnr nq g PWL(0 {if(ux>0,0,haut)} {ux+1n} {if(ux>0,0,haut)} {ux+2u} {haut} 4m {haut} 4.00001m 0 13m 0 13.00001m {haut})
+Rout nq nr 120
+R28 nr gate {if(cas==3,1G,4747)}
+R29 gate g 99k
+Cg gate g {305p*cgfac}
+Cgd gate sh {34p*cgfac}
+Csh sh g 13p
+R27 a sh 22.22
+M1 sh gate g g mcl L=1u W=1u
+.model mcl NMOS(level=1 Vto={if(coin,1.2,.6)} Kp=10 Rd=.008 Rs=.008)
+Rds sh g {if(cas==5,.1,1G)}
+R7 run a 1010
+C4 a g {10n*cv}
+R9 a g 5151
+Rligne a b {if(cas==4,1G,2)}
+Lligne b en 60n
+R41 en 0 5151
+C41 en 0 {2.2u*cv}
+Rhum usb en {fuite}
+Chum usb en 50p
+Ien 0 en .2u
+.tran 0 16m 0 2u
+.options method=gear
+.save V(en) V(a) V(gate) V(nr) I(R27) I(R28)
+.meas tran pic MAX V(en) FROM 0 TO 3.999m
+.meas tran avant FIND V(en) AT=3.995m
+.meas tran marche FIND V(en) AT=12.9m
+.meas tran fin MAX V(en) FROM 14m TO 16m
+.meas tran courant MAX abs(I(R27))
+.meas tran commande MAX abs(I(R28))
+.meas tran maintien INTEG if(V(en)>1.2,1,0) FROM 0 TO 3.999m
+.meas tran ton INTEG if(V(en)<1.2,1,0) FROM 4m TO 13m
+.meas tran toff INTEG if(V(en)>.4,1,0) FROM 13m TO 16m
+.meas tran energie INTEG I(R27)*I(R27)*22.22 FROM 13m TO 14m
+.end

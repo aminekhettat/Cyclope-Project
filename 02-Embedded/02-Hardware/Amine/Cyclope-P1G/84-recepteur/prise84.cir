@@ -1,0 +1,59 @@
+P1G84 with shunt J4-J1 wire stress. Receiver referenced to main ground. Finite conductance and capacitance.
+.step param actif list 0 1
+.step param etat list 0 1 3 4
+.step param serie list .03 .3 2
+.step param couplage list 5p 50p
+.step param k list .30 .55 1.15
+Vusb usb 0 PWL(0 0 10u 0 10.02u 5.25 260u 5.25 260.02u 0)
+Vsys source 0 PWL(0 3.2 10u 3.2 11u 4.4 260u 4.4 261u 3.2)
+Rsys source so {serie+.15}
+Lsys so sys 60n
+C12 sys g {2.2u*k}
+Rload sys g 3300
+Lg g gg 60n
+Rg gg 0 {if(etat==2,1Meg,serie)}
+Vlog run g {actif*2.7}
+R7 run a 1k
+* Equivalent off clamp. Rds(2.5V) 45m at 25C, other corners exploratory.
+Vnr nq g {2.7*(1-actif)}
+Rout nq nr 120
+R28 nr gate 4.7k
+R29 gate g 100k
+Cg gate g 305p
+Cgd gate sh 34p
+Csh sh g 13p
+R27 a sh 22
+M1 sh gate g g mcl L=1u W=1u
+.model mcl NMOS(level=1 Vto=.9 Kp=15 Rd=.003 Rs=.003)
+C4 a g {10n*k}
+R9 a g 5100
+Rligne a b {if(etat==1,1G,serie)}
+Lligne b en 60n
+R41 en 0 5100
+C41 en 0 {2.2u*k}
+Rhum usb en {if(etat==3,1k,100k)}
+Chum usb en {couplage}
+Ien 0 en .2u
+R25 sys mr 10k
+Rbias sys mr 90k
+Cmr mr g 100p
+Rstop mr m {if(etat==4,1G,serie)}
+Lstop m d 60n
+Voff commande 0 PULSE(0 1 130u 20n 20n 60u 1m)
+Boff d 0 I=V(d)*(V(commande)/25+1n)
+Cds d 0 40p
+Cgg g 0 50p
+.tran 0 450u 0 25n
+.options method=gear
+.save V(gate) I(R27) V(en) V(sys) V(g) V(mr)
+.meas tran pic MAX V(en)
+.meas tran mini MIN V(en)
+.meas tran masse MAX abs(V(g))
+.meas tran avant FIND V(en) AT=115u
+.meas tran haut MAX V(sys,g)
+.meas tran bas MIN V(sys,g)
+.meas tran arret FIND V(mr,g) AT=160u
+.meas tran final FIND V(en) AT=440u
+.meas tran picR MAX abs(I(R27))
+.meas tran vgs FIND V(gate,g) AT=115u
+.end

@@ -1,0 +1,25 @@
+P1G F2 wire open at 1 ms while running or idle; USB present or absent.
+.step param cf list 10n 2.2u
+.step param actif list 0 1
+.step param fuite list 100Meg 100k 47k 10k 1k
+.step param plug list 0 5.25
+.step param k list .30 1.15
+Vusb usb 0 {plug}
+Vrun run 0 {2.9*actif}
+R7 run a 1010
+R9 a 0 5151
+Rclamp a 0 {if(actif,1G,22.3)}
+Vwire ctl 0 PWL(0 1 1m 1 1.0001m 0)
+Swire a en ctl 0 line
+.model line SW(Ron=2 Roff=1G Vt=.5)
+R41 en 0 5151
+C41 en 0 {cf*k}
+Rf usb en {fuite}
+Ien 0 en .2u
+.tran 0 101m 0 10u
+.save V(en)
+.meas tran debut FIND V(en) AT=.9m
+.meas tran fin FIND V(en) AT=101m
+.meas tran entre INTEG if(V(en)>.4,1,0) FROM 1m TO 101m
+.meas tran haut INTEG if(V(en)>1.2,1,0) FROM 1m TO 101m
+.end

@@ -1,0 +1,586 @@
+LTspice 26.2.1 for Windows
+Circuit: rupture84.cir
+Start Time: Thu Dec 31 06:38:42 2026
+
+.step cf=1e-08 actif=0 fuite=100000000 plug=0 k=0.3
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=100000000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=100000000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=100000000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=100000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=100000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=100000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=100000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=47000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=47000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=47000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=47000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=10000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=10000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=10000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=10000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=1000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=1000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=1000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=1000 plug=0 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=100000000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=100000000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=100000000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=100000000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=100000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=100000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=100000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=100000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=47000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=47000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=47000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=47000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=10000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=10000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=10000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=10000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=1000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=1000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=1000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=1000 plug=5.25 k=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=100000000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=100000000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=100000000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=100000000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=100000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=100000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=100000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=100000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=47000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=47000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=47000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=47000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=10000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=10000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=10000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=10000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=1000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=1000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=1000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=1000 plug=0 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=100000000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=100000000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=100000000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=100000000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=100000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=100000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=100000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=100000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=47000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=47000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=47000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=47000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=10000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=10000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=10000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=10000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=0 fuite=1000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=0 fuite=1000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=1e-08 actif=1 fuite=1000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+.step cf=2.2e-06 actif=1 fuite=1000 plug=5.25 k=1.15
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+rupture84.cir
+
+
+Measurement: debut
+  step	V(en)	at
+     1	4.72349029224e-06	0.0009
+     2	4.72349029224e-06	0.0009
+     3	2.08253264427	0.0009
+     4	2.08253264427	0.0009
+     5	4.72237616123e-06	0.0009
+     6	4.72237616123e-06	0.0009
+     7	2.067517519	0.0009
+     8	2.067517519	0.0009
+     9	4.72111923955e-06	0.0009
+    10	4.72111923955e-06	0.0009
+    11	2.05082678795	0.0009
+    12	2.05082678795	0.0009
+    13	4.71236216981e-06	0.0009
+    14	4.71236216981e-06	0.0009
+    15	1.94141328335	0.0009
+    16	1.94141328335	0.0009
+    17	4.61450872535e-06	0.0009
+    18	4.61450872535e-06	0.0009
+    19	1.2058981657	0.0009
+    20	1.2058981657	0.0009
+    21	5.9634066929e-06	0.0009
+    22	5.9634066929e-06	0.0009
+    23	2.08257079124	0.0009
+    24	2.08257079124	0.0009
+    25	0.00124434614554	0.0009
+    26	0.00124434614554	0.0009
+    27	2.10540795326	0.0009
+    28	2.10540795326	0.0009
+    29	0.00264151650481	0.0009
+    30	0.00264151650481	0.0009
+    31	2.13079380989	0.0009
+    32	2.13079380989	0.0009
+    33	0.0123746627942	0.0009
+    34	0.0123746627942	0.0009
+    35	2.29720640182	0.0009
+    36	2.29720640182	0.0009
+    37	0.121135465801	0.0009
+    38	0.121135465801	0.0009
+    39	3.4158885479	0.0009
+    40	3.4158885479	0.0009
+    41	4.72349029224e-06	0.0009
+    42	4.72349029224e-06	0.0009
+    43	2.08253264427	0.0009
+    44	2.08253264427	0.0009
+    45	4.72237616123e-06	0.0009
+    46	4.72237616123e-06	0.0009
+    47	2.067517519	0.0009
+    48	2.067517519	0.0009
+    49	4.72111923955e-06	0.0009
+    50	4.72111923955e-06	0.0009
+    51	2.05082678795	0.0009
+    52	2.05082678795	0.0009
+    53	4.71236216981e-06	0.0009
+    54	4.71236216981e-06	0.0009
+    55	1.94141328335	0.0009
+    56	1.94141328335	0.0009
+    57	4.61450872535e-06	0.0009
+    58	4.61450872535e-06	0.0009
+    59	1.2058981657	0.0009
+    60	1.2058981657	0.0009
+    61	5.9634066929e-06	0.0009
+    62	5.9634066929e-06	0.0009
+    63	2.08257079124	0.0009
+    64	2.08257079124	0.0009
+    65	0.00124434614554	0.0009
+    66	0.00124434614554	0.0009
+    67	2.10540795326	0.0009
+    68	2.10540795326	0.0009
+    69	0.00264151650481	0.0009
+    70	0.00264151650481	0.0009
+    71	2.13079380989	0.0009
+    72	2.13079380989	0.0009
+    73	0.0123746627942	0.0009
+    74	0.0123746627942	0.0009
+    75	2.29720640182	0.0009
+    76	2.29720640182	0.0009
+    77	0.121135465801	0.0009
+    78	0.121135465801	0.0009
+    79	3.4158885479	0.0009
+    80	3.4158885479	0.0009
+
+Measurement: fin
+  step	V(en)	at
+     1	0.00103014160413	0.101
+     2	0.00103014160413	0.101
+     3	0.00104264239781	0.101
+     4	0.00104264239781	0.101
+     5	0.000979729113169	0.101
+     6	0.000979729113169	0.101
+     7	0.000991618144326	0.101
+     8	0.000991618144326	0.101
+     9	0.000928441935685	0.101
+    10	0.000928441935685	0.101
+    11	0.000939708610531	0.101
+    12	0.000939708610531	0.101
+    13	0.000679952790961	0.101
+    14	0.000679952790961	0.101
+    15	0.000688204076141	0.101
+    16	0.000688204076141	0.101
+    17	0.000167484817212	0.101
+    18	0.000167484817212	0.101
+    19	0.000169517254108	0.101
+    20	0.000169517254108	0.101
+    21	0.00130055379122	0.101
+    22	0.00130055379122	0.101
+    23	0.0013130545849	0.101
+    24	0.0013130545849	0.101
+    25	0.258158624172	0.101
+    26	0.258158624172	0.101
+    27	0.258170515299	0.101
+    28	0.258170515299	0.101
+    29	0.519473135471	0.101
+    30	0.519473135471	0.101
+    31	0.519484400749	0.101
+    32	0.519484400749	0.101
+    33	1.78555607796	0.101
+    34	1.78555607796	0.101
+    35	1.7855643034	0.101
+    36	1.7855643034	0.101
+    37	4.39664411545	0.101
+    38	4.39664411545	0.101
+    39	4.3966460228	0.101
+    40	4.3966460228	0.101
+    41	0.00103014160413	0.101
+    42	0.00102966499981	0.101
+    43	0.00104264239781	0.101
+    44	0.00201018643565	0.101
+    45	0.000979729113169	0.101
+    46	0.00097942375578	0.101
+    47	0.000991618144326	0.101
+    48	0.00163883680943	0.101
+    49	0.000928441935685	0.101
+    50	0.0009282566607	0.101
+    51	0.000939708610531	0.101
+    52	0.00135082844645	0.101
+    53	0.000679952790961	0.101
+    54	0.000679946795572	0.101
+    55	0.000688204076141	0.101
+    56	0.000705536280293	0.101
+    57	0.000167484817212	0.101
+    58	0.000167484817212	0.101
+    59	0.000169517254108	0.101
+    60	0.000169517254108	0.101
+    61	0.00130055379122	0.101
+    62	0.00129995204043	0.101
+    63	0.0013130545849	0.101
+    64	0.00228049047291	0.101
+    65	0.258158624172	0.101
+    66	0.258078157902	0.101
+    67	0.258170515299	0.101
+    68	0.258749037981	0.101
+    69	0.519473135471	0.101
+    70	0.519369482994	0.101
+    71	0.519484400749	0.101
+    72	0.519807577133	0.101
+    73	1.78555607796	0.101
+    74	1.78554022312	0.101
+    75	1.7855643034	0.101
+    76	1.78556883335	0.101
+    77	4.39664411545	0.101
+    78	4.39664411545	0.101
+    79	4.3966460228	0.101
+    80	4.3966460228	0.101
+
+Measurement: entre
+  step	INTEG(if(V(en)>.4,1,0))	FROM	TO
+     1	0	0.001	0.101
+     2	0	0.001	0.101
+     3	2.50381021757e-05	0.001	0.101
+     4	0.00561547609357	0.001	0.101
+     5	0	0.001	0.101
+     6	0	0.001	0.101
+     7	2.40567097064e-05	0.001	0.101
+     8	0.00531747609357	0.001	0.101
+     9	0	0.001	0.101
+    10	0	0.001	0.101
+    11	2.24651621819e-05	0.001	0.101
+    12	0.00501347609357	0.001	0.101
+    13	0	0.001	0.101
+    14	0	0.001	0.101
+    15	1.59818932516e-05	0.001	0.101
+    16	0.00354747609357	0.001	0.101
+    17	0	0.001	0.101
+    18	0	0.001	0.101
+    19	2.86518941233e-06	0.001	0.101
+    20	0.000610476093566	0.001	0.101
+    21	0	0.001	0.101
+    22	0	0.001	0.101
+    23	2.50391516621e-05	0.001	0.101
+    24	0.00561747609357	0.001	0.101
+    25	0	0.001	0.101
+    26	0	0.001	0.101
+    27	3.78490474436e-05	0.001	0.101
+    28	0.00829847609357	0.001	0.101
+    29	0.0999795118912	0.001	0.101
+    30	0.0955125239065	0.001	0.101
+    31	0.1	0.001	0.101
+    32	0.1	0.001	0.101
+    33	0.0999974582277	0.001	0.101
+    34	0.0994465239065	0.001	0.101
+    35	0.1	0.001	0.101
+    36	0.1	0.001	0.101
+    37	0.0999997901656	0.001	0.101
+    38	0.0999625239065	0.001	0.101
+    39	0.1	0.001	0.101
+    40	0.1	0.001	0.101
+    41	0	0.001	0.101
+    42	0	0.001	0.101
+    43	9.74760935661e-05	0.001	0.101
+    44	0.0215274760936	0.001	0.101
+    45	0	0.001	0.101
+    46	0	0.001	0.101
+    47	9.24760935661e-05	0.001	0.101
+    48	0.0203834760936	0.001	0.101
+    49	0	0.001	0.101
+    50	0	0.001	0.101
+    51	8.74760935661e-05	0.001	0.101
+    52	0.0192194760936	0.001	0.101
+    53	0	0.001	0.101
+    54	0	0.001	0.101
+    55	6.14760935661e-05	0.001	0.101
+    56	0.0135994760936	0.001	0.101
+    57	0	0.001	0.101
+    58	0	0.001	0.101
+    59	1.06199311865e-05	0.001	0.101
+    60	0.00233847609357	0.001	0.101
+    61	0	0.001	0.101
+    62	0	0.001	0.101
+    63	9.74760935661e-05	0.001	0.101
+    64	0.0215344760936	0.001	0.101
+    65	0	0.001	0.101
+    66	0	0.001	0.101
+    67	0.000144476093566	0.001	0.101
+    68	0.0318124760936	0.001	0.101
+    69	0.0999214575059	0.001	0.101
+    70	0.0827985239065	0.001	0.101
+    71	0.1	0.001	0.101
+    72	0.1	0.001	0.101
+    73	0.0999904951279	0.001	0.101
+    74	0.0978785239065	0.001	0.101
+    75	0.1	0.001	0.101
+    76	0.1	0.001	0.101
+    77	0.0999993203877	0.001	0.101
+    78	0.0998575239065	0.001	0.101
+    79	0.1	0.001	0.101
+    80	0.1	0.001	0.101
+
+Measurement: haut
+  step	INTEG(if(V(en)>1.2,1,0))	FROM	TO
+     1	0	0.001	0.101
+     2	0	0.001	0.101
+     3	8.28404676022e-06	0.001	0.101
+     4	0.00187547609357	0.001	0.101
+     5	0	0.001	0.101
+     6	0	0.001	0.101
+     7	7.87444441992e-06	0.001	0.101
+     8	0.00176047609357	0.001	0.101
+     9	0	0.001	0.101
+    10	0	0.001	0.101
+    11	7.46484207963e-06	0.001	0.101
+    12	0.00164347609357	0.001	0.101
+    13	0	0.001	0.101
+    14	0	0.001	0.101
+    15	5.00722803785e-06	0.001	0.101
+    16	0.00108047609357	0.001	0.101
+    17	0	0.001	0.101
+    18	0	0.001	0.101
+    19	5.40001371267e-08	0.001	0.101
+    20	2.75441516622e-06	0.001	0.101
+    21	0	0.001	0.101
+    22	0	0.001	0.101
+    23	8.28404676022e-06	0.001	0.101
+    24	0.00187547609357	0.001	0.101
+    25	0	0.001	0.101
+    26	0	0.001	0.101
+    27	9.9224561214e-06	0.001	0.101
+    28	0.00217747609357	0.001	0.101
+    29	0	0.001	0.101
+    30	0	0.001	0.101
+    31	1.23800701632e-05	0.001	0.101
+    32	0.00264047609357	0.001	0.101
+    33	0.0999885015341	0.001	0.101
+    34	0.0975135239065	0.001	0.101
+    35	0.1	0.001	0.101
+    36	0.1	0.001	0.101
+    37	0.099999196357	0.001	0.101
+    38	0.0998395239065	0.001	0.101
+    39	0.1	0.001	0.101
+    40	0.1	0.001	0.101
+    41	0	0.001	0.101
+    42	0	0.001	0.101
+    43	3.24760935661e-05	0.001	0.101
+    44	0.00718847609357	0.001	0.101
+    45	0	0.001	0.101
+    46	0	0.001	0.101
+    47	3.04760935661e-05	0.001	0.101
+    48	0.00674647609357	0.001	0.101
+    49	0	0.001	0.101
+    50	0	0.001	0.101
+    51	2.84760935661e-05	0.001	0.101
+    52	0.00629847609357	0.001	0.101
+    53	0	0.001	0.101
+    54	0	0.001	0.101
+    55	1.94760935661e-05	0.001	0.101
+    56	0.00414047609357	0.001	0.101
+    57	0	0.001	0.101
+    58	0	0.001	0.101
+    59	8.60003199624e-08	0.001	0.101
+    60	1.0741660802e-05	0.001	0.101
+    61	0	0.001	0.101
+    62	0	0.001	0.101
+    63	3.24760935661e-05	0.001	0.101
+    64	0.00719047609357	0.001	0.101
+    65	0	0.001	0.101
+    66	0	0.001	0.101
+    67	3.84760935661e-05	0.001	0.101
+    68	0.00834847609357	0.001	0.101
+    69	0	0.001	0.101
+    70	0	0.001	0.101
+    71	4.64760935661e-05	0.001	0.101
+    72	0.0101234760936	0.001	0.101
+    73	0.0999564616548	0.001	0.101
+    74	0.0904695239065	0.001	0.101
+    75	0.1	0.001	0.101
+    76	0.1	0.001	0.101
+    77	0.0999970595071	0.001	0.101
+    78	0.0993835239065	0.001	0.101
+    79	0.1	0.001	0.101
+    80	0.1	0.001	0.101
+
+Total elapsed time: 4.733 seconds.

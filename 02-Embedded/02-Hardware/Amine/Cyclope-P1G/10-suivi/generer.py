@@ -34,7 +34,7 @@ for path in ('02-esd/AMDEC-ESD.csv','09-temperature/AMDEC.csv','20-reception/AMD
  for r in lire(racine/path):
   r['Renvoi']=r['Fonctions'];ajouter(r,path,r['Responsable'],r['Prévention'],r['Essai'])
 risques.sort(key=lambda r:(-int(r['S']),-int(r['NPR']),r['ID']))
-assert len({r['ID'] for r in risques})==len(risques)==92
+assert len({r['ID'] for r in risques})==len(risques)==93
 for r in risques:
  assert r['Fonctions'] and r['Pilote'] and r['Verification'] and (racine/r['Source']).is_file(),r
  assert int(r['NPR'])==int(r['S'])*int(r['O'])*int(r['D'])
