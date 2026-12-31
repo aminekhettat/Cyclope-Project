@@ -1,0 +1,64 @@
+* Power sequencing. Four OD + 11 DVP. Behavioural clamps, no proof of silicon.
+.step param trial 0 5 1
+.step param bleed list 150 100000
+.step param pull list 2200 1500
+.step param leakage list 0 2u 2.5u
+.param fault=3
+.param bad=if(fault==1,1,if(fault==2,2,0))
+.param tcut=if(fault==3,3m,if(fault==4,3m,10m))
+.param trel=if(fault==5,3m,if(fault==6,3m,4.7m))
+Vsrc src 0 3.3
+Vldo ldo 0 2.8
+Vesp en 0 PULSE(0 1 100u 1u 1u {tcut-.1m} 20m)
+Vcam ec 0 PULSE(0 1 1m 1u 1u 8m 20m)
+Vcmd cmd 0 PULSE(0 1 200u 1u 1u 2m 20m)
+Sesp src esp en 0 ps
+Scam ldo cam ec 0 ps
+.model ps SW(Ron=.2 Roff=1T Vt=.5)
+Cesp esp 0 44u
+Resp esp 0 {bleed}
+Besp esp 0 I=if(time>tcut,if(time<6m,limit(V(esp)/5,0,.2),0),0)
+Ccam cam 0 2.2u
+Boff cam 0 I=if(V(ec)<.5,V(cam)/bleed,0)
+Boe act 0 V=if(time>2.3m,if(time<trel,1,0),0)
+Brst reset 0 V=if(time>tcut,0,if(fault==7,0,if(time<2.2m,V(cmd),if(time>trel,1,0))))
+Bpwd down 0 V=if(time>tcut,0,V(act))
+* 0 direct, 1 translated, 2 translated and all commands isolated, 3 via one failed wire
+* 4 translated with one failed IC, 5 reset driven low only
+.param num=table(trial,0,11,1,0,2,0,3,1,4,4,5,0)
+.param paths=if(trial==2,0,1)
+X1 sda cam esp 0 line
+X2 scl cam esp 0 line
+X3 rst cam esp resctrl line
+X4 pwd cam esp down line
+Rreset rst cam 45k
+Rpwd pwd 0 45k
+.subckt line pin cam esp cmd
+Rext pin cam {pull}
+Rint pin esp {if(bad==1,45k,1T)}
+Rbad pin esp {if(bad==2,50,1T)}
+S1 pin 0 cmd 0 ds
+Bcl pin esp I=paths*max(0,(V(pin,esp)-.3)/50)
+Brev pin cam I=max(0,(V(pin,cam)-.3)/50)
+Cpin pin 0 35p
+.ends
+.model ds SW(Ron=50 Roff=1T Vt=.5)
+* Equivalent 11 high DVP lines. Fault 4: outputs disabled before power loss.
+Bctrl resctrl 0 V=if(trial==5,if(time>tcut,1,V(reset)),V(reset))
+Bdvp cam esp I=num*max(0,(V(cam,esp)-.3)/100)
+* Conservative sensitivity. Leakage from each good output directed into ESP while held off.
+Boffd cam esp I=if(time>tcut,(11-num)*limit(V(cam,esp),0,1m)*1000*leakage,0)
+* Worst 10uA modelled leakage from buffer input in OFF only
+Bbuf esp cam I=if(V(ec)<.5,limit(V(esp,cam)/1000,0,10u),0)
+.save V(cam) V(esp) V(rst) V(pwd) I(Vldo) I(Vsrc)
+.tran 0 9m 0 2u
+.meas tran off find V(esp) at=8.99m
+.meas tran espback find V(esp) at=4.8m
+.meas tran early find V(rst) at=1.8m
+.meas tran idle find V(pwd) at=1.8m
+.meas tran shutdown find V(rst) at=4.95m
+.meas tran sleep find V(pwd) at=4.95m
+.meas tran onio find V(cam) at=2.7m
+.meas tran lost max -I(Vldo) from=3.6m to=4.9m
+.meas tran inject find -I(Vsrc) at=8.99m
+.end

@@ -1,0 +1,8 @@
+Mode;Effet;Disposition;Preuve requise;État
+V33 perdu avec DOVDD présent;alimentation parasite ESP et arrêt incertain;inhibition et décharge matérielles puis contrôle des quatre commandes;mesurer quinze lignes et les rails à chaud et à froid jusqu’à stabilisation;ouvert
+Perte simultanée;injection brève masquée par la vidange du rail;limiter le courant et vérifier les capacités effectives;garantie injection par broche et cumulée plus mesure sur vraie nappe;ouvert
+OE actif pendant rampe;front parasite PCLK et données instables;inhiber capture et qualifier EN_D;déclenchement sur défaut avant et après démarrage;ouvert
+Court A vers B sur un canal;perte de la fonction d’isolement;traiter comme défaut simple et vérifier maintien de l’arrêt;rejouer défauts 3 et 4 sur banc limité;ouvert
+Décalage entre boîtiers;pixels ou synchronisation erronés;qualifier PCLK et délai interboîtiers;mesures toutes lignes sur mires et conditions extrêmes;ouvert
+Modèle IBIS incohérent;inversion alimentation et OE en import;interdire association automatique RUT SCEM786 et vérifier chaque broche;confirmation TI et contrôle avant fabrication;ouvert
+Décharge ESD sur boîtier ou accès;verrouillage ou dégradation de liaison;conserver protections système et plan de retour;essais IEC 61000-4-2 système complet avec contrôle des images et de l’arrêt;ouvert

@@ -61,3 +61,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H27 · U83, fronts de touche et contrôle à 0,20 mm](27-logique/README.md)
 
 [H28 · GPIO, rappels caméra et nomenclature monocarte](28-budget/README.md)
+
+[H29 · Isolation DVP, injections et conflit du modèle TI](29-isolation/README.md)
