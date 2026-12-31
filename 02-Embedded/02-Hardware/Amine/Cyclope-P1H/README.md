@@ -1,16 +1,16 @@
 # Cyclope GEN3 · P1H monocarte
 
-[Spécification système en vigueur et essais de réception](49-specification/README.md)
-[Journal de défauts, partitions et scénarios OTA](52-maintenance/README.md)
+[Spécification H49](49-specification/README.md) · [Avancement des essais](49-specification/suivi.csv) · [Comparatif des pièces](51-interruption/budget.csv)
 
-[B1 sur PWRON et réveil par interruption AXP](51-interruption/README.md)
+**Choix à qualifier.** B1 sur PWRON, réveil RTC sur IRQ et surveillance par ESP32-S3, sans verrou dédié. Aucune modification du schéma produit ni du routage à ce stade.
 
-[Étude de la commande B1 et du secours sans verrou](50-boutons/README.md)
-
+- [H51 · Commande par interruption AXP et contrôle KiCad du témoin](51-interruption/README.md)
+- [H50 · Alternative à double diode et limites temporelles des gestes](50-boutons/README.md)
+- [H52 · Journal de défauts, partitions et scénarios OTA](52-maintenance/README.md)
 
 **Décision H48.** La veille profonde avec bref réveil technique est acceptée. Aucun démarrage fonctionnel par USB. [Étude de veille, alimentation hybride et retours](48-veille/README.md) et [contrat des états](48-veille/allocation.md). Les exigences antérieures de coupure totale restent des témoins pour l’arrêt matériel.
 
-**Cible unique du propriétaire.** Un seul circuit imprimé inclut alimentation, verrou, détection thermique, trois touches, ESP32-S3, USB et interface caméra. La CTN intégrée au pack protégé arrive par le faisceau prémonté. Aucune carte auxiliaire. P1E, P1F et les variantes P1G restent des témoins. Le développement à cinq cartes est arrêté.
+**Cible unique du propriétaire.** Un seul circuit imprimé inclut alimentation, détection thermique, trois touches, ESP32-S3, USB et interface caméra. La CTN intégrée au pack protégé arrive par le faisceau prémonté. Aucune carte auxiliaire. P1E, P1F et les variantes P1G restent des témoins. Le développement à cinq cartes est arrêté.
 
 [Premier bilan de faisabilité](01-faisabilite/README.md) · [Nomenclature de référence](01-faisabilite/base.csv) · [Allocations et risques](01-faisabilite/allocations.csv)
 

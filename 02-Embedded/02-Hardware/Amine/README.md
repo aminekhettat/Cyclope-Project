@@ -2,11 +2,11 @@
 
 [GEN3 monocarte · spécification en vigueur](Cyclope-P1H/49-specification/README.md)
 
-[Développement P1G et parcours étudiant](Cyclope-P1G/README.md)
+[Historique P1G et parcours étudiant](Cyclope-P1G/README.md)
 
 30 December 2026 | Engineering review | **Hold fabrication, power-up with camera and wear trials.**
 
-The current board is **P1E**. Open [P1A.kicad_pro](Cyclope-P1E/Dossier/P1A.kicad_pro) in KiCad 9. The original filenames and local library references remain intact. [P1F R3](Cyclope-P1F/Documents-R3/00-Lire.md) proposes the next hardware changes. [R4](Cyclope-P1F/Simulations/TPS3424/Rapport.pdf) tests the power button in simulation. Neither study changes the P1E schematic or PCB.
+The physical reference is **P1E**. The design under study is [P1H](Cyclope-P1H/README.md). Open [P1A.kicad_pro](Cyclope-P1E/Dossier/P1A.kicad_pro) in KiCad 9. The original filenames and local library references remain intact. [P1F R3](Cyclope-P1F/Documents-R3/00-Lire.md) proposes the next hardware changes. [R4](Cyclope-P1F/Simulations/TPS3424/Rapport.pdf) tests the power button in simulation. Neither study changes the P1E schematic or PCB.
 
 ## Start here
 

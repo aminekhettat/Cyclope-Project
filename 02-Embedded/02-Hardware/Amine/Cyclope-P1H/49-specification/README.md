@@ -22,3 +22,9 @@ Caméra OV3660 sans IR. Candidat [H48](../48-veille/README.md) à deux rails 2,8
 - Avant routage, présenter bilan monocarte, écarts, BOM à périmètre égal, coûts et disponibilité, valider empilage, jeux, antenne et ERC. Les 103 pièces et 45 références envisagées en H48 sont incomplètes. Comparer à 84/34 en P1E et 208/66 en P1G refusée. Aucun gain compté en retirant une protection.
 - Après routage, contrôler parité schéma et PCB, DRC sans liaison ouverte, règles JLCPCB, retours de courant, pistes, vias, RF et implantation 3D. Refaire les essais aux limites et la revue de risques sur la révision réelle. Aucun envoi en fabrication.
 - Essais système ESD selon IEC 61000-4-2, objectifs projet ±8 kV contact et ±15 kV air sur points applicables. Inclure décharges indirectes, charge, veille et flux actif, les deux polarités, surveillance rails et journaux, absence d’activation involontaire et contrôle après stress. Faire préciser le plan de conformité par le laboratoire.
+
+## Revues après établissement des exigences
+
+Consulter [le suivi des 18 essais](suivi.csv) et [les risques associés à H50–H52](risques-complementaires.csv), régénérés par python3 suivi.py. Les risques supplémentaires précisent les mécanismes de défaillance déjà recensés. Les nombres de lignes des différents registres ne s’additionnent pas pour mesurer le risque.
+
+La [voie native AXP](../51-interruption/README.md) est prioritaire pour vérification sur banc. Le [partage par diode](../50-boutons/README.md) est un comparatif. Le [journal et le repli OTA](../52-maintenance/README.md) sont des modèles de référence à porter sur la cible. Aucun de ces essais ne ferme une exigence système à lui seul.

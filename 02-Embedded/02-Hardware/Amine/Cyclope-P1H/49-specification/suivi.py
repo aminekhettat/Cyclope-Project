@@ -1,0 +1,25 @@
+"""Rattacher les essais de révision aux exigences sans modifier les registres historiques."""
+import csv
+from pathlib import Path
+src=Path('..')
+def rows(p):
+ with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
+mapping={
+ 'H50':('50-boutons','gestes.csv','statique.csv','marges.csv','avance.csv'),
+ 'H51':('51-interruption','irq.csv','bouton.csv','injections.csv','parite.csv','budget.csv','p1e-erc.rpt','p1e-drc.rpt'),
+ 'H52':('52-maintenance','bilan.txt','ota.csv','retour.csv')}
+labels={1:'H51',2:'H50 H51',3:'H52',7:'H50 H51',8:'H50 H51',9:'H51 H52',10:'H50 H51',11:'H50',12:'H51 H52',13:'H52',15:'H52',16:'H52',18:'H51 H52'}
+out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
+faults=[['Repère','Fonction','Source','Mode','État']]
+for label,(folder,*files) in mapping.items():
+ for file in files:assert (src/folder/file).stat().st_size>0
+ for n,row in enumerate(rows(src/folder/'AMDEC.csv')[1:],1):
+  faults.append([label+'-'+str(n),row[0],folder+'/AMDEC.csv',row[1],row[-1]])
+for n,row in enumerate(rows('cycleV.csv')[1:],1):
+ assert row[0]=='F'+str(n)
+ links=[mapping[label][0] for label in labels.get(n,'').split()]
+ out.append([row[0],row[4],' '.join(links) or 'Voir cycleV.csv',' '.join(r[0] for r in faults[1:] if r[1]==row[0]),'Ouvert'])
+assert set(x[1] for x in faults[1:])<=set(x[0] for x in out[1:])
+for p,data in [('suivi.csv',out),('risques-complementaires.csv',faults)]:
+ with open(p,'w') as f:csv.writer(f,delimiter=';',lineterminator='\n').writerows(data)
+print(len(out)-1,len(faults)-1)

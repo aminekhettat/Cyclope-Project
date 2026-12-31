@@ -1,0 +1,18 @@
+Repère;Fonction;Source;Mode;État
+H50-1;F7;50-boutons/AMDEC.csv;Fuite de la diode vers ESP éteint;Bloquant
+H50-2;F7;50-boutons/AMDEC.csv;Résistance interne basse GPIO;Bloquant
+H50-3;F7;50-boutons/AMDEC.csv;Profil extinction programmé en redémarrage;Bloquant
+H50-4;F7;50-boutons/AMDEC.csv;EN trop faible;Bloquant
+H50-5;F10;50-boutons/AMDEC.csv;Seuil long ou double mal traité;Ouvert
+H50-6;F11;50-boutons/AMDEC.csv;Appui commencé avant reconnexion;Ouvert
+H51-1;F7;51-interruption/AMDEC.csv;IRQ au niveau bas hors alimentation;Bloquant
+H51-2;F7;51-interruption/AMDEC.csv;Événement long ancien encore mémorisé;Bloquant
+H51-3;F7;51-interruption/AMDEC.csv;PMIC éteint après secours;Bloquant
+H51-4;F8;51-interruption/AMDEC.csv;Deux fronts accumulés;Ouvert
+H51-5;F12;51-interruption/AMDEC.csv;IRQ coincée ou I2C indisponible;Bloquant
+H51-6;F2;51-interruption/AMDEC.csv;Sortie PWROK trop faible;Bloquant
+H52-1;F13;52-maintenance/AMDEC.csv;Écriture ou effacement interrompu;Ouvert
+H52-2;F13;52-maintenance/AMDEC.csv;Rafale de défauts;Ouvert
+H52-3;F15;52-maintenance/AMDEC.csv;Taille ou version incompatible;Ouvert
+H52-4;F16;52-maintenance/AMDEC.csv;Retour à un schéma NVS incompatible;Bloquant
+H52-5;F18;52-maintenance/AMDEC.csv;Firmware historique chargé sur mauvais PCB;Bloquant
