@@ -4,7 +4,7 @@
 
 ## Configuration de banc à ouvrir en premier
 
-[Carte principale 64](64-reprise/KiCad/Reserve/Principal.kicad_pro) · [Verrou thermique 67](67-plages/KiCad/Protege.kicad_pro) · [Deux sondes 67 de 10 kΩ](67-plages/Sonde/KiCad/Sonde.kicad_pro) · [Touches 21](21-humidite/KiCad/Limite/Touches.kicad_pro) · [Assemblage 3D](66-fils/Cyclope-Fils.blend) · [Composants](67-plages/ensemble.csv)
+[Carte principale 76](76-depart/KiCad/Marge/Principal.kicad_pro) · [Verrou thermique 67](67-plages/KiCad/Protege.kicad_pro) · [Deux sondes 67 de 10 kΩ](67-plages/Sonde/KiCad/Sonde.kicad_pro) · [Touches 75](75-integration/KiCad/Touches.kicad_pro) · [Assemblage 3D](76-depart/Cyclope-Depart.blend) · [Composants](76-depart/ensemble.csv)
 
 Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du faisceau et les incompatibilités de sonde](67-plages/README.md) et le [registre des preuves](10-suivi/index.html). Les versions antérieures ci-dessous documentent les arbitrages.
 
@@ -108,5 +108,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |73 · [Chien de garde matériel](73-veille/README.md)|Carte de laboratoire KiCad et 186 cas LTspice|Commande de MR_N indépendante de GPIO39. Le démarrage et le signal de vie doivent être qualifiés.|
 |74 · [Signal de vie et fraîcheur](74-vigilance/README.md)|Deux compilations, deux projets KiCad et 162 cas LTspice|TP21 sur banc, envoi HTTPS daté, arrêt en cas de perte de progression. Réception Android à vérifier.|
 |75 · [Surveillance au verso des touches](75-integration/README.md)|KiCad, Blender et 168 cas LTspice|Carte de 34 × 8 mm conservée. Jeu de 1,05 mm à vérifier sous appui. Amortir WDI au départ.|
+|76 · [Amortissement du signal de vie](76-depart/README.md)|KiCad, Blender et 144 cas LTspice|Relier TP46 à J13. R404 de 68 Ω préserve les niveaux simulés. Vérifier la tenue du fil.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
