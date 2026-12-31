@@ -25,3 +25,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H09 · Terminaison, reprise et sonde du pack sans logiciel](09-charge/README.md)
 
 [H10 · Brochage et empreinte TI du BQ25628](10-empreinte/README.md)
+
+[H11 · Puissance, découplage et commande du BQ25628](11-puissance/README.md)

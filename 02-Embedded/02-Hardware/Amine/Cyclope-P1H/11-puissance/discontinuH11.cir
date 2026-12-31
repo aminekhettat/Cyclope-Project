@@ -1,0 +1,24 @@
+* Ideal diode-emulation approximation under fixed voltage clamp. Peak verified by charge balance.
+.step param topology 0 1 1
+.step param point 0 5 1
+.step param load list .02 .32
+.param Lval=if(topology==0,.8u,1.2u)
+.param fs=1.35Meg T=1/fs
+.param vin=table(point,0,5.25,1,5.25,2,5,3,5,4,4.75,5,4.75)
+.param vs=if(mod(point,2)==0,3.52,4.2)
+.param D=vs/vin
+.param ramp=vs*(1-D)/fs/Lval
+.param dcmon=load<ramp/2
+.param ton=T*D*min(.99995,sqrt(2*load/ramp))
+.param toff=ton*(1-D)/D
+Vsw sw 0 PWL repeat forever (0 {vs} 10p {vin} {ton-10p} {vin} {ton} 0 {ton+toff-10p} 0 {ton+toff} {vs} {T} {vs}) endrepeat
+Rnum sw vx 10u
+L1 vx dc {Lval} IC={max(0,load-ramp/2)} Rser=0
+Vdc dc 0 {vs}
+.options plotwinsize=0 trtol=1
+.tran 0 {T*4} 0 {T/4000} uic
+.meas tran peak max I(L1)
+.meas tran valley min I(L1)
+.meas tran mean avg I(L1)
+.meas tran lrms rms I(L1)
+.end

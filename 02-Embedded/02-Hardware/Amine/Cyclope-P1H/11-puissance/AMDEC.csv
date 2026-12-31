@@ -1,0 +1,6 @@
+ID;Défaillance;Effet;Mesure proposée;Preuve requise;Allocation;État
+H11-1;Autorisation CE transitoire;Charge non voulue;Inhiber VBUS en amont;Oscillogrammes à froid sur carte vierge et sans cellule;HW;Ouvert
+H11-2;Effacement EN_EXTILIM ou source rétrogradée;Surintensité USB;Admettre selon courant disponible et couper indépendamment;Essais de changement de source et suspension en charge et en débogage;HW et FW;Ouvert
+H11-3;Inductance saturée ou chemin SW trop long;Surchauffe et parasites;Qualifier DCR et courant crête puis vérifier boucles;Mesure en charge simultanée et défaut et contrôle thermique;HW et CAO;Ouvert
+H11-4;Capacité effective SYS insuffisante;Instabilité et reset;Qualifier polarisation vieillissement température;Courbes fabricant et injection de charge avec cellule absente;HW;Ouvert
+H11-5;Chute amont ou perturbation PMID;Suspension ou charge incomplète;Réduire impédance et conserver C97;Mesures différentielles locales de VBUS PMID SYS et courant batterie;HW;Ouvert

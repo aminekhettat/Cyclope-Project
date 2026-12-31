@@ -1,0 +1,218 @@
+LTspice 26.2.1 for Windows
+Circuit: ceH11.cir
+Start Time: Thu Dec 31 11:22:49 2026
+
+.step ramp=1e-05 cap=2e-11 pull=10000
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.0001 cap=2e-11 pull=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.001 cap=2e-11 pull=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.01 cap=2e-11 pull=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=1e-05 cap=1e-10 pull=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.0001 cap=1e-10 pull=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.001 cap=1e-10 pull=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.01 cap=1e-10 pull=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=1e-05 cap=1e-09 pull=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.0001 cap=1e-09 pull=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.001 cap=1e-09 pull=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.01 cap=1e-09 pull=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=1e-05 cap=2e-11 pull=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.0001 cap=2e-11 pull=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.001 cap=2e-11 pull=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.01 cap=2e-11 pull=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=1e-05 cap=1e-10 pull=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.0001 cap=1e-10 pull=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.001 cap=1e-10 pull=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.01 cap=1e-10 pull=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=1e-05 cap=1e-09 pull=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.0001 cap=1e-09 pull=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.001 cap=1e-09 pull=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step ramp=0.01 cap=1e-09 pull=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+ceH11.cir
+
+
+Measurement: whenhigh
+  step	V(ce)=.78
+     1	2.44662087646e-06
+     2	2.26482439537e-05
+     3	0.000224664457722
+     4	0.00224482703285
+     5	3.21045912847e-06
+     6	2.34562359177e-05
+     7	0.000225472454599
+     8	0.00224563483857
+     9	7.54208423581e-06
+    10	3.21045912847e-05
+    11	0.000234562358806
+    12	0.00225472450155
+    13	4.21864189174e-06
+    14	2.70504034681e-05
+    15	0.000252326286934
+    16	0.00250508542768
+    17	7.76162192257e-06
+    18	3.46249074799e-05
+    19	0.000260405473969
+    20	0.00251316386601
+    21	5.60260846454e-05
+    22	7.76162192257e-05
+    23	0.000346249074458
+    24	0.00260405474166
+
+Measurement: granted
+  step	V(ce)	at
+     1	0.0344756655395	2.9e-05
+     2	0.0344756661104	0.00029
+     3	0.0344756306274	0.0029
+     4	0.0344756581516	0.029
+     5	0.0344756655395	2.9e-05
+     6	0.0344756655395	0.00029
+     7	0.0344756596436	0.0029
+     8	0.0344756382689	0.029
+     9	0.0344756655395	2.9e-05
+    10	0.0344756655395	0.00029
+    11	0.0344756655395	0.0029
+    12	0.0344756481563	0.029
+    13	0.00347822648473	2.9e-05
+    14	0.00347822655925	0.00029
+    15	0.00347822816529	0.0029
+    16	0.00347823126272	0.029
+    17	0.00347822648473	2.9e-05
+    18	0.00347822648473	0.00029
+    19	0.00347822589263	0.0029
+    20	0.00347822968498	0.029
+    21	0.00347822648473	2.9e-05
+    22	0.00347822648473	0.00029
+    23	0.00347822648473	0.0029
+    24	0.00347822648597	0.029
+
+Measurement: restored
+  step	V(ce)	at
+     1	3.50986456871	4.9e-05
+     2	3.50986456871	0.00049
+     3	3.50986456871	0.0049
+     4	3.50986456871	0.049
+     5	3.50986456871	4.9e-05
+     6	3.50986456871	0.00049
+     7	3.50986456871	0.0049
+     8	3.50986456871	0.049
+     9	2.97939100335	4.9e-05
+    10	3.50986456871	0.00049
+    11	3.50986456871	0.0049
+    12	3.50986456871	0.049
+    13	3.41837192297	4.9e-05
+    14	3.41865444183	0.00049
+    15	3.41865444183	0.0049
+    16	3.41865444183	0.049
+    17	2.89766293524	4.9e-05
+    18	3.41865444183	0.00049
+    19	3.41865444183	0.0049
+    20	3.41865444183	0.049
+    21	0.589886254156	4.9e-05
+    22	2.89838145242	0.00049
+    23	3.41865444183	0.0049
+    24	3.41865444183	0.049
+
+Measurement: at1v
+  step	V(ce)	at
+     1	0.918787537151	2.84090909091e-06
+     2	0.98277975149	2.84090909091e-05
+     3	0.989178995123	0.000284090909091
+     4	0.989818781271	0.00284090909091
+     5	0.65679242184	2.84090909091e-06
+     6	0.954338723473	2.84090909091e-05
+     7	0.986334862335	0.000284090909091
+     8	0.989534534155	0.00284090909091
+     9	0.12722952362	2.84090909091e-06
+    10	0.65679242184	2.84090909091e-05
+    11	0.95433872478	0.000284090909091
+    12	0.986334877978	0.00284090909091
+    13	0.399831640199	2.84090909091e-06
+    14	0.827820233272	2.84090909091e-05
+    15	0.891800169078	0.000284090909091
+    16	0.898198235203	0.00284090909091
+    17	0.117701497539	2.84090909091e-06
+    18	0.57634691561	2.84090909091e-05
+    19	0.86336432021	0.000284090909091
+    20	0.895354657063	0.00284090909091
+    21	0.0138035452204	2.84090909091e-06
+    22	0.117701497539	2.84090909091e-05
+    23	0.576346916699	0.000284090909091
+    24	0.863364319515	0.00284090909091
+
+Total elapsed time: 0.886 seconds.

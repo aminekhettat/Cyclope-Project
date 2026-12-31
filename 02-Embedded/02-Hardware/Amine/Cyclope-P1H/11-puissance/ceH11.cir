@@ -1,0 +1,17 @@
+* CE inhibition on SYS rise. Test window only. No internal CE timing model.
+.step param ramp list 10u 100u 1m 10m
+.step param cap list 20p 100p 1n
+.step param pull list 10000 100000
+Vsys sys 0 PWL(0 0 {ramp} 3.52)
+Rce sys ce {pull*1.01}
+Cce ce 0 {cap}
+Bleak ce 0 I=min(1u,max(0,V(ce)/100k))
+Vctrl ctrl 0 PULSE(0 1 {ramp*2} 10n 10n {ramp} {5*ramp+500u})
+Spermit ce 0 ctrl 0 s
+.model s SW(Ron=100 Roff=1G Vt=.5)
+.tran 0 {5*ramp+500u} 0 {ramp/200}
+.meas tran whenhigh when V(ce)=.78 rise=1
+.meas tran granted find V(ce) at={ramp*2.9}
+.meas tran restored find V(ce) at={ramp*4.9}
+.meas tran at1v find V(ce) at={ramp/3.52}
+.end

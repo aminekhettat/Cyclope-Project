@@ -1,0 +1,25 @@
+* Static charge-only bound, 5 V authorized strong source ONLY. No regulation dynamics.
+.step param port 0 8 1
+.step param setting 0 8 1
+.step param operating 0 5 1
+.param vsrc=table(floor(port/3),0,4.75,1,5,2,5.25)
+.param path=table(mod(port,3),0,.15,1,.4,2,.75)
+.param res=table(floor(setting/3),0,4700,1,6190,2,2000)
+.param k=table(mod(setting,3),0,2250,1,2500,2,2750)
+.param limit=k/res/(1-.01*(mod(setting,3)-1))
+.param vd=4.6*(1+.04*(mod(operating,3)-1))
+.param eta=if(operating<3,.8,.9)
+.param aux=.0005
+.param powerout=4.2*.32+.01
+Vsrc bus 0 {vsrc}
+Rwire bus vbus {path}
+Iaux vbus 0 {aux}
+Bpmic vbus 0 I=min(powerout/eta/max(V(vbus),3),min(limit,max(0,(vsrc-vd)/path-aux)))
+Bbound ilim 0 V=limit
+Bpower available 0 V=V(vbus)*I(Bpmic)*eta
+.tran 0 1u
+.meas tran vpin find V(vbus) at=0.9u
+.meas tran current find -I(Vsrc) at=0.9u
+.meas tran ceiling find V(ilim) at=0.9u
+.meas tran watts find V(available) at=0.9u
+.end

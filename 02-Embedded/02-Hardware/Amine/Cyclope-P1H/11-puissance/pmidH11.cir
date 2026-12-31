@@ -1,0 +1,21 @@
+* PMID local switching transient sensitivity. Not cable insertion nor BQ loop.
+.step param bypass list 0 1
+.step param path list 0.6n 1.5n 3n
+.step param edge list 2n 5n 10n
+.step param bulk list 3u 6u 9u
+Vport vbus 0 5
+Rline vbus x 160m
+Lline x pmid 250n
+Lb pmid b {path}
+Rb b cb 12m
+Cb cb 0 {bulk}
+Ls pmid s 400p
+Rs s cs {if(bypass,25m,1Meg)}
+Cs cs 0 75n
+Iedge pmid 0 PULSE(0 .86 10n {edge} {edge} 250n 1u)
+.tran 0 400n 0 100p
+.meas tran vmin min V(pmid)
+.meas tran vmax max V(pmid)
+.meas tran early min V(pmid) from=10n to=60n
+.meas tran pkpk pp V(pmid)
+.end
