@@ -1,0 +1,26 @@
+P1G-56. BAT to SRX. Positive means actual cell charge, opposite to I(Rsense)
+.step param source list 0 .27
+.step param pointe list .5 1.5
+.param tx=0.005
+.step param facteur list 0.00049257 0.00082511
+.param rs=.007
+.param pack=3.2
+.step param rb list .05 .25
+Vcell cell 0 {pack}
+Rpack cell fil {rb}
+Rcu1 fil bat {11.076*facteur}
+Cbat bat 0 1u
+Rsense bat srx {rs}
+Rcu srx chargeur {9.625*facteur}
+C103 chargeur 0 10u
+Icharge 0 chargeur {source}
+Iappel chargeur 0 PULSE(0 {pointe} 100u 50u 50u {tx-50u} 100m)
+.save V(fil) I(Rsense) V(bat) V(srx) V(chargeur)
+.options method=gear reltol=0.00001
+.tran 0 1m 0 50n
+.meas tran maxmv MAX abs(V(bat,srx))*1k
+.meas tran minbat MIN V(bat)
+.meas tran minentree MIN V(chargeur)
+.meas tran chute MAX V(fil,chargeur)
+.meas tran perte MAX V(fil,chargeur)*I(Rsense)
+.end

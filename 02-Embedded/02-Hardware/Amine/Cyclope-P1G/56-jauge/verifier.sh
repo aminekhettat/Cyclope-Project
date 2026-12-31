@@ -1,0 +1,6 @@
+set -eu
+python3 schema.py
+python3 cuivre.py
+kicad-cli pcb drc --exit-code-violations --all-track-errors --schematic-parity -o drc.rpt KiCad/Jauge.kicad_pcb
+kicad-cli pcb render --width 1440 --height 1080 --quality basic -o Cuivre.png KiCad/Jauge.kicad_pcb
+python3 verifier.py

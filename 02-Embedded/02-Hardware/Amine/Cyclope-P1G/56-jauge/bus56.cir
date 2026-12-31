@@ -1,0 +1,21 @@
+I2C single wire with 1M bleed on gauge coupon and existing host 2k2 pull up
+.step param rail list 3 3.3 3.6
+.step param charge list 30p 100p 200p 400p 600p
+.step param r list 2178 2222
+.step param fuite list 1G 100k 10000
+.step param drain list 30 180
+Vcc v 0 {rail}
+Vtest test 0 PWL(0 1 1u 1 1.005u 0 6u 0 6.005u 1)
+Rpull v sda {r}
+Rdown sda 0 1Meg
+Rwet sda 0 {fuite}
+Sout sda 0 test 0 logique
+.model logique SW(Ron={drain} Roff=1G Vt=.5)
+Cbus sda 0 {charge}
+.tran 0 9u 0 3n
+.save V(sda) I(Rpull)
+.meas tran tr TRIG V(sda) VAL={rail*.3} RISE=1 TARG V(sda) VAL={rail*.7} RISE=1
+.meas tran bas FIND V(sda) AT=8.9u
+.meas tran haut FIND V(sda) AT=5.9u
+.meas tran imax MAX I(Rpull)
+.end

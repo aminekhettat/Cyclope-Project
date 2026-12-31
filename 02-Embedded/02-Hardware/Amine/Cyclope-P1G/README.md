@@ -4,6 +4,8 @@
 
 ## Parcours de lecture
 
+**Comparaison des jauges sur banc** · [Décision du lot 56](56-jauge/README.md) · [Cuivre de la carte séparée](56-jauge/Cuivre.png)
+
 **Carte d’étude P1G-55 et banc de jauge** · [Décisions et limites](55-telemetrie/README.md) · [Schéma](55-telemetrie/Schema.pdf) · [Projet KiCad](55-telemetrie/KiCad/Telemetrie/Principal.kicad_pro) · [Composants](55-telemetrie/ensemble.csv)
 
 **Variante pour la reprise de charge P1G-54** · [Résultats et limites](54-reprise/README.md) · [Schéma](54-reprise/Schema.pdf) · [Projet KiCad](54-reprise/KiCad/Reprise/Principal.kicad_pro) · [Gabarit spécifique](54-reprise/Points.html)
@@ -76,5 +78,6 @@
 |53 · [Reprise de charge et limites de commande](53-entree/README.md)|Deux tests KiCad et 192 cas LTspice|R17 à 39,2 kΩ écartée. Revoir la protection amont de U2 et U103.|
 |54 · [Reprise de charge et alimentation de U103](54-reprise/README.md)|KiCad, Blender et 848 cas LTspice|Variante à deux résistances supplémentaires. Reprise à 5,25 V simulée. Protection sous défaut à revoir.|
 |55 · [Sonde et information de charge](55-telemetrie/README.md)|KiCad, 1 680 cas LTspice et banc ESP32-S3 compilé|Rappels à 2,2 kΩ. CHG bas reste ambigu. Protection thermique indépendante à qualifier.|
+|56 · [Jauge et courant signé](56-jauge/README.md)|Carte de banc KiCad, 668 cas LTspice et lecteur compilé|BQ27421-G1A à tester sur émulateur. La carte 55 conserve sa MAX17048.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

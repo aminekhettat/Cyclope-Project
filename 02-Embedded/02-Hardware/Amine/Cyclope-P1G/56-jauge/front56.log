@@ -1,0 +1,169 @@
+LTspice 26.2.1 for Windows
+Circuit: front56.cir
+Start Time: Thu Dec 31 03:33:20 2026
+Options:method=gear reltol=0.00001
+
+.step pointe=0.5 rs=0.0056 pack=3.2 rb=0.05
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+reltol = 1e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=1.5 rs=0.0056 pack=3.2 rb=0.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=0.5 rs=0.007 pack=3.2 rb=0.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=1.5 rs=0.007 pack=3.2 rb=0.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=0.5 rs=0.0084 pack=3.2 rb=0.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=1.5 rs=0.0084 pack=3.2 rb=0.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=0.5 rs=0.0056 pack=4.1 rb=0.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=1.5 rs=0.0056 pack=4.1 rb=0.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=0.5 rs=0.007 pack=4.1 rb=0.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=1.5 rs=0.007 pack=4.1 rb=0.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=0.5 rs=0.0084 pack=4.1 rb=0.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=1.5 rs=0.0084 pack=4.1 rb=0.05
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=0.5 rs=0.0056 pack=3.2 rb=0.25
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=1.5 rs=0.0056 pack=3.2 rb=0.25
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=0.5 rs=0.007 pack=3.2 rb=0.25
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=1.5 rs=0.007 pack=3.2 rb=0.25
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=0.5 rs=0.0084 pack=3.2 rb=0.25
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=1.5 rs=0.0084 pack=3.2 rb=0.25
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=0.5 rs=0.0056 pack=4.1 rb=0.25
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=1.5 rs=0.0056 pack=4.1 rb=0.25
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=0.5 rs=0.007 pack=4.1 rb=0.25
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=1.5 rs=0.007 pack=4.1 rb=0.25
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=0.5 rs=0.0084 pack=4.1 rb=0.25
+Direct Newton iteration succeeded in finding operating point.
+
+.step pointe=1.5 rs=0.0084 pack=4.1 rb=0.25
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+front56.cir
+
+
+Measurement: maxmv
+  step	MAX(abs(V(bat,srx))*1k)	FROM	TO
+     1	2.80022621155	0	0.001
+     2	8.40020179749	0	0.001
+     3	3.50022315979	0	0.001
+     4	10.5001926422	0	0.001
+     5	4.20022010803	0	0.001
+     6	12.6001834869	0	0.001
+     7	2.80046463013	0	0.001
+     8	8.39996337891	0	0.001
+     9	3.50046157837	0	0.001
+    10	10.4999542236	0	0.001
+    11	4.20045852661	0	0.001
+    12	12.5999450684	0	0.001
+    13	2.80022621155	0	0.001
+    14	8.40020179749	0	0.001
+    15	3.50022315979	0	0.001
+    16	10.5001926422	0	0.001
+    17	4.20022010803	0	0.001
+    18	12.6001834869	0	0.001
+    19	2.80022621155	0	0.001
+    20	8.40020179749	0	0.001
+    21	3.50022315979	0	0.001
+    22	10.5001926422	0	0.001
+    23	4.20022010803	0	0.001
+    24	12.6001834869	0	0.001
+
+Measurement: minbat
+  step	MIN(V(bat))	FROM	TO
+     1	3.17499995232	0	0.001
+     2	3.125	0	0.001
+     3	3.17499995232	0	0.001
+     4	3.125	0	0.001
+     5	3.17499995232	0	0.001
+     6	3.125	0	0.001
+     7	4.07499980927	0	0.001
+     8	4.02500009537	0	0.001
+     9	4.07499980927	0	0.001
+    10	4.02500009537	0	0.001
+    11	4.07499980927	0	0.001
+    12	4.02500009537	0	0.001
+    13	3.07500004768	0	0.001
+    14	2.82500004768	0	0.001
+    15	3.07500004768	0	0.001
+    16	2.82500004768	0	0.001
+    17	3.07500004768	0	0.001
+    18	2.82500004768	0	0.001
+    19	3.97499990463	0	0.001
+    20	3.72499990463	0	0.001
+    21	3.97499990463	0	0.001
+    22	3.72499990463	0	0.001
+    23	3.97499990463	0	0.001
+    24	3.72499990463	0	0.001
+
+Measurement: minentree
+  step	MIN(V(chargeur))	FROM	TO
+     1	3.16619992256	0	0.001
+     2	3.09859991074	0	0.001
+     3	3.16549992561	0	0.001
+     4	3.09649991989	0	0.001
+     5	3.16479992867	0	0.001
+     6	3.09439992905	0	0.001
+     7	4.06619977951	0	0.001
+     8	3.9986000061	0	0.001
+     9	4.06549978256	0	0.001
+    10	3.99650001526	0	0.001
+    11	4.06479978561	0	0.001
+    12	3.99440002441	0	0.001
+    13	3.06620001793	0	0.001
+    14	2.79859995842	0	0.001
+    15	3.06550002098	0	0.001
+    16	2.79649996758	0	0.001
+    17	3.06480002403	0	0.001
+    18	2.79439997673	0	0.001
+    19	3.9662001133	0	0.001
+    20	3.69860005379	0	0.001
+    21	3.96550011635	0	0.001
+    22	3.69650006294	0	0.001
+    23	3.96479988098	0	0.001
+    24	3.6944000721	0	0.001
+
+Total elapsed time: 2.928 seconds.
