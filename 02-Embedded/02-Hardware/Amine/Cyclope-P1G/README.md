@@ -10,7 +10,7 @@ Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du fai
 
 Pour examiner la sécurité à l’insertion USB, ouvrir le [comparatif 84](84-recepteur/README.md) avec le [verrou 83](83-blocage/README.md). Les essais de rupture et de mise sous tension restent bloquants.
 
-Pour les essais de coupure et de retour USB, ouvrir la [paire 88B](88-impulsion/README.md). Garder les anciennes versions séparées. La broche 6 a changé de fonction au lot 85.
+Pour les essais de coupure et de retour USB, ouvrir la [paire 90](90-fronts/README.md), sa [figure](90-fronts/maintien.svg) et la [fiche de mesure](90-fronts/mesures.csv). Comparer au [témoin 88B](88-impulsion/README.md). La broche 6 a changé de fonction au lot 85.
 
 Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/README.md) au témoin 64 avec la [séquence 70](70-sequence/README.md). Pour la perte de commande GPIO39, ouvrir [Marge 72](72-reset/README.md).
 
@@ -126,5 +126,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |87 · [Blocage accéléré](87-marges/README.md)|Deux cartes KiCad, Blender et 856 cas LTspice|Variante écartée. Défaut C42 et charge de R27.|
 |88 · [Impulsions de commande](88-impulsion/README.md)|Deux cartes KiCad, Blender et 1 264 cas LTspice|88B est la base de mesure. Vérifier les reprises rapides et le maintien sous fuite.|
 |89 · [Double rappel](89-polarisation/README.md)|Deux cartes KiCad, Blender et 818 cas LTspice|Variante rejetée. Retour entre VBUS et SYS et échec sur montée simultanée.|
+|90 · [Fronts USB](90-fronts/README.md)|Deux cartes KiCad, Blender et 2 042 cas LTspice|Mesurer la vitesse de SYS et le maintien de V33. Le gain de Q2 change le diagnostic sur les fronts rapides.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

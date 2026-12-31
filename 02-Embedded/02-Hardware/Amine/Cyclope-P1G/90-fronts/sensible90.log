@@ -1,0 +1,3655 @@
+LTspice 26.2.1 for Windows
+Circuit: sensible90.cir
+Start Time: Thu Dec 31 07:22:23 2026
+Options:method=gear
+
+.step pont=1e-09 amort=4.7 ce=3.3e-10 lim=100
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Instance "M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "M2": Width narrower than recommended for a level 1 MOSFET.
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=3.3e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=3.3e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=3.3e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=3.3e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=3.3e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=3.3e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=3.3e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=3.3e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=3.3e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=3.3e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=3.3e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=3.3e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=3.3e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=3.3e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=4.7e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=6.8e-10 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=1e-09 lim=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=3.3e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=4.7e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=6.8e-10 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=1e-09 lim=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=3.3e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=4.7e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=6.8e-10 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=1e-09 lim=220
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=3.3e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=4.7e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=6.8e-10 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=4.7 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=4.7 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=4.7 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=4.7 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=4.7 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=10 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=10 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=10 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=10 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=10 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-09 amort=22 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=2.2e-09 amort=22 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=3.3e-09 amort=22 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=4.7e-09 amort=22 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step pont=1e-08 amort=22 ce=1e-09 lim=330
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+sensible90.cir
+
+
+Measurement: pic
+  step	MAX(V(en))	FROM	TO
+     1	4.39062261581	0	6e-05
+     2	4.39043140411	0	6e-05
+     3	4.39025592804	0	6e-05
+     4	4.39001560211	0	6e-05
+     5	4.38886928558	0	6e-05
+     6	4.39062213898	0	6e-05
+     7	4.39043092728	0	6e-05
+     8	4.3902554512	0	6e-05
+     9	4.39001512527	0	6e-05
+    10	4.38886785507	0	6e-05
+    11	4.39062166214	0	6e-05
+    12	4.3904299736	0	6e-05
+    13	4.39025449753	0	6e-05
+    14	4.39001369476	0	6e-05
+    15	4.38886547089	0	6e-05
+    16	4.38547611237	0	6e-05
+    17	4.38534784317	0	6e-05
+    18	4.38522863388	0	6e-05
+    19	4.38506364822	0	6e-05
+    20	4.38427877426	0	6e-05
+    21	4.38547611237	0	6e-05
+    22	4.38534736633	0	6e-05
+    23	4.38522815704	0	6e-05
+    24	4.38506317139	0	6e-05
+    25	4.38427829742	0	6e-05
+    26	4.38547563553	0	6e-05
+    27	4.3853468895	0	6e-05
+    28	4.38522768021	0	6e-05
+    29	4.38506221771	0	6e-05
+    30	4.38427639008	0	6e-05
+    31	4.37986516953	0	6e-05
+    32	4.37980747223	0	6e-05
+    33	4.37975311279	0	6e-05
+    34	4.37967634201	0	6e-05
+    35	4.37931728363	0	6e-05
+    36	4.37986516953	0	6e-05
+    37	4.37980747223	0	6e-05
+    38	4.37975311279	0	6e-05
+    39	4.37967634201	0	6e-05
+    40	4.37931680679	0	6e-05
+    41	4.37986516953	0	6e-05
+    42	4.37980747223	0	6e-05
+    43	4.37975311279	0	6e-05
+    44	4.37967634201	0	6e-05
+    45	4.37931632996	0	6e-05
+    46	4.3755273819	0	6e-05
+    47	4.37552642822	0	6e-05
+    48	4.37552595139	0	6e-05
+    49	4.37552452087	0	6e-05
+    50	4.37551546097	0	6e-05
+    51	4.3755273819	0	6e-05
+    52	4.37552642822	0	6e-05
+    53	4.37552595139	0	6e-05
+    54	4.37552452087	0	6e-05
+    55	4.37551546097	0	6e-05
+    56	4.3755273819	0	6e-05
+    57	4.37552642822	0	6e-05
+    58	4.37552595139	0	6e-05
+    59	4.37552452087	0	6e-05
+    60	4.37551546097	0	6e-05
+    61	4.38979768753	0	6e-05
+    62	4.38952922821	0	6e-05
+    63	4.38927507401	0	6e-05
+    64	4.3889093399	0	6e-05
+    65	4.38728761673	0	6e-05
+    66	4.38979721069	0	6e-05
+    67	4.38952875137	0	6e-05
+    68	4.38927412033	0	6e-05
+    69	4.38890838623	0	6e-05
+    70	4.38728618622	0	6e-05
+    71	4.38979625702	0	6e-05
+    72	4.3895277977	0	6e-05
+    73	4.38927268982	0	6e-05
+    74	4.38890647888	0	6e-05
+    75	4.3872833252	0	6e-05
+    76	4.38492202759	0	6e-05
+    77	4.3847413063	0	6e-05
+    78	4.38456821442	0	6e-05
+    79	4.38431739807	0	6e-05
+    80	4.38321828842	0	6e-05
+    81	4.38492202759	0	6e-05
+    82	4.38474082947	0	6e-05
+    83	4.38456773758	0	6e-05
+    84	4.38431692123	0	6e-05
+    85	4.38321733475	0	6e-05
+    86	4.38492107391	0	6e-05
+    87	4.38474035263	0	6e-05
+    88	4.38456678391	0	6e-05
+    89	4.38431549072	0	6e-05
+    90	4.3832154274	0	6e-05
+    91	4.37961673737	0	6e-05
+    92	4.37953567505	0	6e-05
+    93	4.37945604324	0	6e-05
+    94	4.37934064865	0	6e-05
+    95	4.37884426117	0	6e-05
+    96	4.37961673737	0	6e-05
+    97	4.37953519821	0	6e-05
+    98	4.37945604324	0	6e-05
+    99	4.37934017181	0	6e-05
+   100	4.37884378433	0	6e-05
+   101	4.37961673737	0	6e-05
+   102	4.37953519821	0	6e-05
+   103	4.37945556641	0	6e-05
+   104	4.37933969498	0	6e-05
+   105	4.3788433075	0	6e-05
+   106	4.37552261353	0	6e-05
+   107	4.37552070618	0	6e-05
+   108	4.37551832199	0	6e-05
+   109	4.37551498413	0	6e-05
+   110	4.37548780441	0	6e-05
+   111	4.37552261353	0	6e-05
+   112	4.37552070618	0	6e-05
+   113	4.37551832199	0	6e-05
+   114	4.37551498413	0	6e-05
+   115	4.37548732758	0	6e-05
+   116	4.37552213669	0	6e-05
+   117	4.37552070618	0	6e-05
+   118	4.37551832199	0	6e-05
+   119	4.37551498413	0	6e-05
+   120	4.37548732758	0	6e-05
+   121	4.38866376877	0	6e-05
+   122	4.38830327988	0	6e-05
+   123	4.38794946671	0	6e-05
+   124	4.38743495941	0	6e-05
+   125	4.38537836075	0	6e-05
+   126	4.38866329193	0	6e-05
+   127	4.38830280304	0	6e-05
+   128	4.38794851303	0	6e-05
+   129	4.38743400574	0	6e-05
+   130	4.38537693024	0	6e-05
+   131	4.38866186142	0	6e-05
+   132	4.38830089569	0	6e-05
+   133	4.38794612885	0	6e-05
+   134	4.38743066788	0	6e-05
+   135	4.38537406921	0	6e-05
+   136	4.38416242599	0	6e-05
+   137	4.38391923904	0	6e-05
+   138	4.38367843628	0	6e-05
+   139	4.38332796097	0	6e-05
+   140	4.38194465637	0	6e-05
+   141	4.38416194916	0	6e-05
+   142	4.38391876221	0	6e-05
+   143	4.38367795944	0	6e-05
+   144	4.38332700729	0	6e-05
+   145	4.3819437027	0	6e-05
+   146	4.38416099548	0	6e-05
+   147	4.38391780853	0	6e-05
+   148	4.38367652893	0	6e-05
+   149	4.38332509995	0	6e-05
+   150	4.38194227219	0	6e-05
+   151	4.37927770615	0	6e-05
+   152	4.3791680336	0	6e-05
+   153	4.37905836105	0	6e-05
+   154	4.37889862061	0	6e-05
+   155	4.37828111649	0	6e-05
+   156	4.37927770615	0	6e-05
+   157	4.3791680336	0	6e-05
+   158	4.37905836105	0	6e-05
+   159	4.37889814377	0	6e-05
+   160	4.37828111649	0	6e-05
+   161	4.37927722931	0	6e-05
+   162	4.37916755676	0	6e-05
+   163	4.37905740738	0	6e-05
+   164	4.37889766693	0	6e-05
+   165	4.37828016281	0	6e-05
+   166	4.37551212311	0	6e-05
+   167	4.37550783157	0	6e-05
+   168	4.37550210953	0	6e-05
+   169	4.37549161911	0	6e-05
+   170	4.37540149689	0	6e-05
+   171	4.37551212311	0	6e-05
+   172	4.37550783157	0	6e-05
+   173	4.37550210953	0	6e-05
+   174	4.37549114227	0	6e-05
+   175	4.37540102005	0	6e-05
+   176	4.37551212311	0	6e-05
+   177	4.37550735474	0	6e-05
+   178	4.37550163269	0	6e-05
+   179	4.37549114227	0	6e-05
+   180	4.37540054321	0	6e-05
+   181	4.38692998886	0	6e-05
+   182	4.38646125793	0	6e-05
+   183	4.38599157333	0	6e-05
+   184	4.38532543182	0	6e-05
+   185	4.38292980194	0	6e-05
+   186	4.38692903519	0	6e-05
+   187	4.38646030426	0	6e-05
+   188	4.38599014282	0	6e-05
+   189	4.38532400131	0	6e-05
+   190	4.38292884827	0	6e-05
+   191	4.38692760468	0	6e-05
+   192	4.38645792007	0	6e-05
+   193	4.3859872818	0	6e-05
+   194	4.38532066345	0	6e-05
+   195	4.38292646408	0	6e-05
+   196	4.38300466537	0	6e-05
+   197	4.38268947601	0	6e-05
+   198	4.38237142563	0	6e-05
+   199	4.38192129135	0	6e-05
+   200	4.3803229332	0	6e-05
+   201	4.38300418854	0	6e-05
+   202	4.38268852234	0	6e-05
+   203	4.38237047195	0	6e-05
+   204	4.38192033768	0	6e-05
+   205	4.38032245636	0	6e-05
+   206	4.38300323486	0	6e-05
+   207	4.38268709183	0	6e-05
+   208	4.38236856461	0	6e-05
+   209	4.38191795349	0	6e-05
+   210	4.38032102585	0	6e-05
+   211	4.37876367569	0	6e-05
+   212	4.37862205505	0	6e-05
+   213	4.37847852707	0	6e-05
+   214	4.37827634811	0	6e-05
+   215	4.37757110596	0	6e-05
+   216	4.37876319885	0	6e-05
+   217	4.37862157822	0	6e-05
+   218	4.37847805023	0	6e-05
+   219	4.37827587128	0	6e-05
+   220	4.37757110596	0	6e-05
+   221	4.37876272202	0	6e-05
+   222	4.37862110138	0	6e-05
+   223	4.37847757339	0	6e-05
+   224	4.3782749176	0	6e-05
+   225	4.37757062912	0	6e-05
+   226	4.37548112869	0	6e-05
+   227	4.3754658699	0	6e-05
+   228	4.37544488907	0	6e-05
+   229	4.37540245056	0	6e-05
+   230	4.37491321564	0	6e-05
+   231	4.37548112869	0	6e-05
+   232	4.3754658699	0	6e-05
+   233	4.37544488907	0	6e-05
+   234	4.37540245056	0	6e-05
+   235	4.37491130829	0	6e-05
+   236	4.37548112869	0	6e-05
+   237	4.37546539307	0	6e-05
+   238	4.37544441223	0	6e-05
+   239	4.37540149689	0	6e-05
+   240	4.37490701675	0	6e-05
+
+Measurement: mini
+  step	MIN(V(en))	FROM	TO
+     1	0.108967788517	0	6e-05
+     2	0.0982830375433	0	6e-05
+     3	0.092474617064	0	6e-05
+     4	0.088694691658	0	6e-05
+     5	0.0838707983494	0	6e-05
+     6	0.186500459909	0	6e-05
+     7	0.172071814537	0	6e-05
+     8	0.166547581553	0	6e-05
+     9	0.162956595421	0	6e-05
+    10	0.158386021852	0	6e-05
+    11	0.343468695879	0	6e-05
+    12	0.327342063189	0	6e-05
+    13	0.322380185127	0	6e-05
+    14	0.319056153297	0	6e-05
+    15	0.314767748117	0	6e-05
+    16	0.111112438142	0	6e-05
+    17	0.0983613431454	0	6e-05
+    18	0.0924568474293	0	6e-05
+    19	0.0886366292834	0	6e-05
+    20	0.0837727487087	0	6e-05
+    21	0.191949546337	0	6e-05
+    22	0.17229577899	0	6e-05
+    23	0.166676461697	0	6e-05
+    24	0.163041129708	0	6e-05
+    25	0.158426985145	0	6e-05
+    26	0.348622411489	0	6e-05
+    27	0.328092634678	0	6e-05
+    28	0.32266113162	0	6e-05
+    29	0.319178313017	0	6e-05
+    30	0.314741998911	0	6e-05
+    31	0.126785501838	0	6e-05
+    32	0.098618209362	0	6e-05
+    33	0.0925457254052	0	6e-05
+    34	0.088656373322	0	6e-05
+    35	0.0837240517139	0	6e-05
+    36	0.201018631458	0	6e-05
+    37	0.172799244523	0	6e-05
+    38	0.167020604014	0	6e-05
+    39	0.163303747773	0	6e-05
+    40	0.1586086303	0	6e-05
+    41	0.355884134769	0	6e-05
+    42	0.329339981079	0	6e-05
+    43	0.323146104813	0	6e-05
+    44	0.319532543421	0	6e-05
+    45	0.31468769908	0	6e-05
+    46	0.146377041936	0	6e-05
+    47	0.0991505980492	0	6e-05
+    48	0.092744320631	0	6e-05
+    49	0.0887563303113	0	6e-05
+    50	0.0837206840515	0	6e-05
+    51	0.21592207253	0	6e-05
+    52	0.174905523658	0	6e-05
+    53	0.167752236128	0	6e-05
+    54	0.163881883025	0	6e-05
+    55	0.158725529909	0	6e-05
+    56	0.365942835808	0	6e-05
+    57	0.333201020956	0	6e-05
+    58	0.324373543262	0	6e-05
+    59	0.319947183132	0	6e-05
+    60	0.314549893141	0	6e-05
+    61	0.103019461036	0	6e-05
+    62	0.0917398035526	0	6e-05
+    63	0.0877766311169	0	6e-05
+    64	0.0853080376983	0	6e-05
+    65	0.0822287276387	0	6e-05
+    66	0.176562070847	0	6e-05
+    67	0.165832430124	0	6e-05
+    68	0.162061750889	0	6e-05
+    69	0.159718111157	0	6e-05
+    70	0.156796738505	0	6e-05
+    71	0.331404328346	0	6e-05
+    72	0.321699261665	0	6e-05
+    73	0.318160355091	0	6e-05
+    74	0.315952003002	0	6e-05
+    75	0.313206523657	0	6e-05
+    76	0.103222727776	0	6e-05
+    77	0.0917106121778	0	6e-05
+    78	0.0877096652985	0	6e-05
+    79	0.0852220728993	0	6e-05
+    80	0.0821214616299	0	6e-05
+    81	0.176960453391	0	6e-05
+    82	0.165948539972	0	6e-05
+    83	0.162136346102	0	6e-05
+    84	0.159770146012	0	6e-05
+    85	0.156827911735	0	6e-05
+    86	0.332580894232	0	6e-05
+    87	0.321907252073	0	6e-05
+    88	0.31826800108	0	6e-05
+    89	0.31602370739	0	6e-05
+    90	0.31308427453	0	6e-05
+    91	0.103529766202	0	6e-05
+    92	0.0917822122574	0	6e-05
+    93	0.0877157822251	0	6e-05
+    94	0.0851937681437	0	6e-05
+    95	0.0820564329624	0	6e-05
+    96	0.178291469812	0	6e-05
+    97	0.166275694966	0	6e-05
+    98	0.162383183837	0	6e-05
+    99	0.159975782037	0	6e-05
+   100	0.156989023089	0	6e-05
+   101	0.335617542267	0	6e-05
+   102	0.322353124619	0	6e-05
+   103	0.31854107976	0	6e-05
+   104	0.316059559584	0	6e-05
+   105	0.312871426344	0	6e-05
+   106	0.106384582818	0	6e-05
+   107	0.0919593796134	0	6e-05
+   108	0.0877929925919	0	6e-05
+   109	0.0852184295654	0	6e-05
+   110	0.0820275768638	0	6e-05
+   111	0.182928919792	0	6e-05
+   112	0.166961476207	0	6e-05
+   113	0.162924796343	0	6e-05
+   114	0.160254627466	0	6e-05
+   115	0.156971216202	0	6e-05
+   116	0.340771108866	0	6e-05
+   117	0.323315948248	0	6e-05
+   118	0.318863034248	0	6e-05
+   119	0.316147476435	0	6e-05
+   120	0.312554657459	0	6e-05
+   121	0.0953116491437	0	6e-05
+   122	0.0872993022203	0	6e-05
+   123	0.0846704393625	0	6e-05
+   124	0.0830664858222	0	6e-05
+   125	0.0810716077685	0	6e-05
+   126	0.169224053621	0	6e-05
+   127	0.161589100957	0	6e-05
+   128	0.159088805318	0	6e-05
+   129	0.157565534115	0	6e-05
+   130	0.155673637986	0	6e-05
+   131	0.324733674526	0	6e-05
+   132	0.31767347455	0	6e-05
+   133	0.315323591232	0	6e-05
+   134	0.313898772001	0	6e-05
+   135	0.311169296503	0	6e-05
+   136	0.0953216701746	0	6e-05
+   137	0.0872263014317	0	6e-05
+   138	0.0845803245902	0	6e-05
+   139	0.0829666927457	0	6e-05
+   140	0.0809602215886	0	6e-05
+   141	0.169390484691	0	6e-05
+   142	0.161658197641	0	6e-05
+   143	0.15913772583	0	6e-05
+   144	0.157601267099	0	6e-05
+   145	0.155695736408	0	6e-05
+   146	0.325089842081	0	6e-05
+   147	0.317773282528	0	6e-05
+   148	0.315382540226	0	6e-05
+   149	0.313843429089	0	6e-05
+   150	0.311025440693	0	6e-05
+   151	0.0954572185874	0	6e-05
+   152	0.0872254818678	0	6e-05
+   153	0.0845444276929	0	6e-05
+   154	0.0829121246934	0	6e-05
+   155	0.0808847919106	0	6e-05
+   156	0.169795870781	0	6e-05
+   157	0.161896541715	0	6e-05
+   158	0.159332662821	0	6e-05
+   159	0.157776147127	0	6e-05
+   160	0.155829846859	0	6e-05
+   161	0.325735867023	0	6e-05
+   162	0.317991614342	0	6e-05
+   163	0.31537553668	0	6e-05
+   164	0.313743770123	0	6e-05
+   165	0.310807555914	0	6e-05
+   166	0.0957823693752	0	6e-05
+   167	0.0872911959887	0	6e-05
+   168	0.0845579281449	0	6e-05
+   169	0.0828983411193	0	6e-05
+   170	0.0808405503631	0	6e-05
+   171	0.170743972063	0	6e-05
+   172	0.162376642227	0	6e-05
+   173	0.159559369087	0	6e-05
+   174	0.157853648067	0	6e-05
+   175	0.155752122402	0	6e-05
+   176	0.32756587863	0	6e-05
+   177	0.318273454905	0	6e-05
+   178	0.315385252237	0	6e-05
+   179	0.313582211733	0	6e-05
+   180	0.310474932194	0	6e-05
+   181	0.0892615914345	0	6e-05
+   182	0.083981975913	0	6e-05
+   183	0.0823312625289	0	6e-05
+   184	0.081331178546	0	6e-05
+   185	0.0800797566772	0	6e-05
+   186	0.163446977735	0	6e-05
+   187	0.158415257931	0	6e-05
+   188	0.156845226884	0	6e-05
+   189	0.155893355608	0	6e-05
+   190	0.154704779387	0	6e-05
+   191	0.319364070892	0	6e-05
+   192	0.314656406641	0	6e-05
+   193	0.31257084012	0	6e-05
+   194	0.311124771833	0	6e-05
+   195	0.307136833668	0	6e-05
+   196	0.0892003178596	0	6e-05
+   197	0.0838857963681	0	6e-05
+   198	0.0822270065546	0	6e-05
+   199	0.0812211111188	0	6e-05
+   200	0.0799645185471	0	6e-05
+   201	0.163531303406	0	6e-05
+   202	0.158456400037	0	6e-05
+   203	0.15687443316	0	6e-05
+   204	0.155917719007	0	6e-05
+   205	0.154721155763	0	6e-05
+   206	0.319483548403	0	6e-05
+   207	0.314671695232	0	6e-05
+   208	0.313101679087	0	6e-05
+   209	0.311982363462	0	6e-05
+   210	0.307012170553	0	6e-05
+   211	0.0892228260636	0	6e-05
+   212	0.0838444083929	0	6e-05
+   213	0.0821674019098	0	6e-05
+   214	0.081151932478	0	6e-05
+   215	0.079881824553	0	6e-05
+   216	0.163799032569	0	6e-05
+   217	0.158643841743	0	6e-05
+   218	0.157040521502	0	6e-05
+   219	0.156070739031	0	6e-05
+   220	0.154767602682	0	6e-05
+   221	0.319801479578	0	6e-05
+   222	0.314649403095	0	6e-05
+   223	0.312953323126	0	6e-05
+   224	0.311753749847	0	6e-05
+   225	0.30682438612	0	6e-05
+   226	0.089327275753	0	6e-05
+   227	0.0838466957211	0	6e-05
+   228	0.0821438282728	0	6e-05
+   229	0.0811128914356	0	6e-05
+   230	0.0798271521926	0	6e-05
+   231	0.164389997721	0	6e-05
+   232	0.158815771341	0	6e-05
+   233	0.157076567411	0	6e-05
+   234	0.156026780605	0	6e-05
+   235	0.154595434666	0	6e-05
+   236	0.320163875818	0	6e-05
+   237	0.314576715231	0	6e-05
+   238	0.312704086304	0	6e-05
+   239	0.311403155327	0	6e-05
+   240	0.306537866592	0	6e-05
+
+Measurement: masse
+  step	MAX(abs(V(g)))	FROM	TO
+     1	0.554439723492	0	6e-05
+     2	0.546410322189	0	6e-05
+     3	0.546996772289	0	6e-05
+     4	0.547649145126	0	6e-05
+     5	0.549062252045	0	6e-05
+     6	0.547691702843	0	6e-05
+     7	0.54668289423	0	6e-05
+     8	0.547298312187	0	6e-05
+     9	0.547949671745	0	6e-05
+    10	0.549364387989	0	6e-05
+    11	0.54687833786	0	6e-05
+    12	0.54730540514	0	6e-05
+    13	0.547922253609	0	6e-05
+    14	0.548575043678	0	6e-05
+    15	0.549995243549	0	6e-05
+    16	0.562672019005	0	6e-05
+    17	0.54635488987	0	6e-05
+    18	0.546922385693	0	6e-05
+    19	0.54754948616	0	6e-05
+    20	0.548965990543	0	6e-05
+    21	0.557092964649	0	6e-05
+    22	0.546593785286	0	6e-05
+    23	0.547200739384	0	6e-05
+    24	0.547843158245	0	6e-05
+    25	0.549261569977	0	6e-05
+    26	0.547177910805	0	6e-05
+    27	0.547214269638	0	6e-05
+    28	0.547840416431	0	6e-05
+    29	0.548490464687	0	6e-05
+    30	0.549914717674	0	6e-05
+    31	0.549889922142	0	6e-05
+    32	0.546400606632	0	6e-05
+    33	0.546996235847	0	6e-05
+    34	0.547612845898	0	6e-05
+    35	0.549004614353	0	6e-05
+    36	0.546437978745	0	6e-05
+    37	0.546672224998	0	6e-05
+    38	0.547205209732	0	6e-05
+    39	0.54782140255	0	6e-05
+    40	0.549234509468	0	6e-05
+    41	0.549777984619	0	6e-05
+    42	0.5471175313	0	6e-05
+    43	0.547758340836	0	6e-05
+    44	0.548399627209	0	6e-05
+    45	0.549819946289	0	6e-05
+    46	0.542202293873	0	6e-05
+    47	0.546224355698	0	6e-05
+    48	0.546980857849	0	6e-05
+    49	0.547596871853	0	6e-05
+    50	0.548993945122	0	6e-05
+    51	0.542178034782	0	6e-05
+    52	0.546865582466	0	6e-05
+    53	0.547184824944	0	6e-05
+    54	0.547827899456	0	6e-05
+    55	0.549227654934	0	6e-05
+    56	0.542090058327	0	6e-05
+    57	0.54678016901	0	6e-05
+    58	0.547773301601	0	6e-05
+    59	0.548423230648	0	6e-05
+    60	0.549858570099	0	6e-05
+    61	0.545672476292	0	6e-05
+    62	0.546231687069	0	6e-05
+    63	0.546708703041	0	6e-05
+    64	0.547150731087	0	6e-05
+    65	0.548001348972	0	6e-05
+    66	0.545921981335	0	6e-05
+    67	0.54652184248	0	6e-05
+    68	0.546999275684	0	6e-05
+    69	0.547449350357	0	6e-05
+    70	0.548312664032	0	6e-05
+    71	0.546534478664	0	6e-05
+    72	0.547149181366	0	6e-05
+    73	0.547629952431	0	6e-05
+    74	0.548090934753	0	6e-05
+    75	0.548940598965	0	6e-05
+    76	0.545597910881	0	6e-05
+    77	0.546165525913	0	6e-05
+    78	0.546620368958	0	6e-05
+    79	0.547065019608	0	6e-05
+    80	0.547911703587	0	6e-05
+    81	0.545779287815	0	6e-05
+    82	0.546436369419	0	6e-05
+    83	0.546914100647	0	6e-05
+    84	0.547348976135	0	6e-05
+    85	0.548206329346	0	6e-05
+    86	0.546535849571	0	6e-05
+    87	0.547057211399	0	6e-05
+    88	0.547541797161	0	6e-05
+    89	0.547992110252	0	6e-05
+    90	0.548848986626	0	6e-05
+    91	0.5462012887	0	6e-05
+    92	0.546247124672	0	6e-05
+    93	0.546697616577	0	6e-05
+    94	0.547121047974	0	6e-05
+    95	0.547968864441	0	6e-05
+    96	0.545961141586	0	6e-05
+    97	0.546453475952	0	6e-05
+    98	0.546902775764	0	6e-05
+    99	0.547352612019	0	6e-05
+   100	0.548196673393	0	6e-05
+   101	0.546602964401	0	6e-05
+   102	0.547018527985	0	6e-05
+   103	0.547498345375	0	6e-05
+   104	0.547934234142	0	6e-05
+   105	0.548794031143	0	6e-05
+   106	0.551648557186	0	6e-05
+   107	0.546229124069	0	6e-05
+   108	0.546668827534	0	6e-05
+   109	0.54712677002	0	6e-05
+   110	0.54796731472	0	6e-05
+   111	0.546561598778	0	6e-05
+   112	0.546459078789	0	6e-05
+   113	0.546919584274	0	6e-05
+   114	0.547371268272	0	6e-05
+   115	0.548225045204	0	6e-05
+   116	0.545737326145	0	6e-05
+   117	0.547041594982	0	6e-05
+   118	0.54752779007	0	6e-05
+   119	0.547980606556	0	6e-05
+   120	0.548841178417	0	6e-05
+   121	0.545524060726	0	6e-05
+   122	0.546012103558	0	6e-05
+   123	0.546350955963	0	6e-05
+   124	0.546645998955	0	6e-05
+   125	0.547136962414	0	6e-05
+   126	0.545789897442	0	6e-05
+   127	0.546323955059	0	6e-05
+   128	0.546665370464	0	6e-05
+   129	0.546955227852	0	6e-05
+   130	0.54743462801	0	6e-05
+   131	0.546411812305	0	6e-05
+   132	0.546956956387	0	6e-05
+   133	0.547296822071	0	6e-05
+   134	0.547588765621	0	6e-05
+   135	0.548080563545	0	6e-05
+   136	0.545467555523	0	6e-05
+   137	0.545936703682	0	6e-05
+   138	0.546259880066	0	6e-05
+   139	0.54654699564	0	6e-05
+   140	0.547040164471	0	6e-05
+   141	0.545709192753	0	6e-05
+   142	0.546227157116	0	6e-05
+   143	0.546557664871	0	6e-05
+   144	0.546855211258	0	6e-05
+   145	0.54733645916	0	6e-05
+   146	0.546319007874	0	6e-05
+   147	0.546863436699	0	6e-05
+   148	0.547196388245	0	6e-05
+   149	0.547496080399	0	6e-05
+   150	0.547981262207	0	6e-05
+   151	0.545565545559	0	6e-05
+   152	0.546024680138	0	6e-05
+   153	0.546344459057	0	6e-05
+   154	0.546628296375	0	6e-05
+   155	0.547109246254	0	6e-05
+   156	0.545758724213	0	6e-05
+   157	0.546235263348	0	6e-05
+   158	0.54657125473	0	6e-05
+   159	0.546853125095	0	6e-05
+   160	0.547334432602	0	6e-05
+   161	0.546306848526	0	6e-05
+   162	0.546820759773	0	6e-05
+   163	0.547153890133	0	6e-05
+   164	0.547447681427	0	6e-05
+   165	0.547926664352	0	6e-05
+   166	0.545512318611	0	6e-05
+   167	0.546013653278	0	6e-05
+   168	0.54632884264	0	6e-05
+   169	0.546608388424	0	6e-05
+   170	0.547117829323	0	6e-05
+   171	0.545788764954	0	6e-05
+   172	0.546247720718	0	6e-05
+   173	0.54657292366	0	6e-05
+   174	0.546867609024	0	6e-05
+   175	0.547363102436	0	6e-05
+   176	0.546288251877	0	6e-05
+   177	0.546857595444	0	6e-05
+   178	0.547210037708	0	6e-05
+   179	0.547494292259	0	6e-05
+   180	0.547993004322	0	6e-05
+   181	0.545360684395	0	6e-05
+   182	0.54574650526	0	6e-05
+   183	0.545969605446	0	6e-05
+   184	0.54612827301	0	6e-05
+   185	0.546382546425	0	6e-05
+   186	0.545666456223	0	6e-05
+   187	0.546051263809	0	6e-05
+   188	0.546263992786	0	6e-05
+   189	0.546434342861	0	6e-05
+   190	0.546695053577	0	6e-05
+   191	0.546290397644	0	6e-05
+   192	0.546686589718	0	6e-05
+   193	0.546898007393	0	6e-05
+   194	0.547078073025	0	6e-05
+   195	0.547343313694	0	6e-05
+   196	0.545284748077	0	6e-05
+   197	0.545660912991	0	6e-05
+   198	0.545867204666	0	6e-05
+   199	0.546028494835	0	6e-05
+   200	0.546286523342	0	6e-05
+   201	0.54556787014	0	6e-05
+   202	0.545955002308	0	6e-05
+   203	0.546177923679	0	6e-05
+   204	0.546341180801	0	6e-05
+   205	0.546604275703	0	6e-05
+   206	0.546205759048	0	6e-05
+   207	0.54660820961	0	6e-05
+   208	0.546815097332	0	6e-05
+   209	0.546989262104	0	6e-05
+   210	0.547246098518	0	6e-05
+   211	0.545382082462	0	6e-05
+   212	0.545737564564	0	6e-05
+   213	0.545947015285	0	6e-05
+   214	0.54610311985	0	6e-05
+   215	0.546359300613	0	6e-05
+   216	0.545597732067	0	6e-05
+   217	0.545963704586	0	6e-05
+   218	0.546175599098	0	6e-05
+   219	0.546339333057	0	6e-05
+   220	0.546600043774	0	6e-05
+   221	0.546163797379	0	6e-05
+   222	0.546556591988	0	6e-05
+   223	0.546759963036	0	6e-05
+   224	0.546935498714	0	6e-05
+   225	0.54718953371	0	6e-05
+   226	0.545362651348	0	6e-05
+   227	0.545735538006	0	6e-05
+   228	0.545928835869	0	6e-05
+   229	0.546094655991	0	6e-05
+   230	0.546370267868	0	6e-05
+   231	0.545620799065	0	6e-05
+   232	0.545987546444	0	6e-05
+   233	0.546191334724	0	6e-05
+   234	0.546362936497	0	6e-05
+   235	0.546626150608	0	6e-05
+   236	0.546211063862	0	6e-05
+   237	0.54659640789	0	6e-05
+   238	0.546829998493	0	6e-05
+   239	0.547005534172	0	6e-05
+   240	0.547257781029	0	6e-05
+
+Measurement: avant
+  step	V(en)	at
+     1	4.38404939096	2.5e-05
+     2	4.38404834085	2.5e-05
+     3	4.38404742083	2.5e-05
+     4	4.38404637206	2.5e-05
+     5	4.38404343572	2.5e-05
+     6	4.38404964686	2.5e-05
+     7	4.38404866361	2.5e-05
+     8	4.38404798506	2.5e-05
+     9	4.38404713091	2.5e-05
+    10	4.38404449557	2.5e-05
+    11	4.38405008177	2.5e-05
+    12	4.3840493564	2.5e-05
+    13	4.38404880137	2.5e-05
+    14	4.38404832204	2.5e-05
+    15	4.38404719239	2.5e-05
+    16	4.38242210325	2.5e-05
+    17	4.38242084022	2.5e-05
+    18	4.3824195731	2.5e-05
+    19	4.38241790746	2.5e-05
+    20	4.3824068236	2.5e-05
+    21	4.38242248846	2.5e-05
+    22	4.38242096942	2.5e-05
+    23	4.38241982876	2.5e-05
+    24	4.38241819336	2.5e-05
+    25	4.38240758071	2.5e-05
+    26	4.38242283158	2.5e-05
+    27	4.38242158034	2.5e-05
+    28	4.38242086296	2.5e-05
+    29	4.38241942579	2.5e-05
+    30	4.3824095137	2.5e-05
+    31	4.37964454246	2.5e-05
+    32	4.37962459462	2.5e-05
+    33	4.37960387747	2.5e-05
+    34	4.37957054604	2.5e-05
+    35	4.37931728363	2.5e-05
+    36	4.37964449602	2.5e-05
+    37	4.37962458114	2.5e-05
+    38	4.37960401217	2.5e-05
+    39	4.37957066215	2.5e-05
+    40	4.37931680679	2.5e-05
+    41	4.37964453904	2.5e-05
+    42	4.3796247938	2.5e-05
+    43	4.37960420211	2.5e-05
+    44	4.37957091543	2.5e-05
+    45	4.37931632996	2.5e-05
+    46	4.37211800015	2.5e-05
+    47	4.37187475232	2.5e-05
+    48	4.37161598864	2.5e-05
+    49	4.37120404112	2.5e-05
+    50	4.3684927636	2.5e-05
+    51	4.37211805524	2.5e-05
+    52	4.3718744618	2.5e-05
+    53	4.37161562763	2.5e-05
+    54	4.37120346995	2.5e-05
+    55	4.36848948061	2.5e-05
+    56	4.37211774879	2.5e-05
+    57	4.37187375136	2.5e-05
+    58	4.37161467612	2.5e-05
+    59	4.37120217299	2.5e-05
+    60	4.36848295101	2.5e-05
+    61	4.38404060936	2.5e-05
+    62	4.38403766279	2.5e-05
+    63	4.38403537581	2.5e-05
+    64	4.38403182379	2.5e-05
+    65	4.3840180933	2.5e-05
+    66	4.38404117502	2.5e-05
+    67	4.38403863079	2.5e-05
+    68	4.38403619306	2.5e-05
+    69	4.38403298517	2.5e-05
+    70	4.38401995025	2.5e-05
+    71	4.38404205253	2.5e-05
+    72	4.38403959184	2.5e-05
+    73	4.38403763924	2.5e-05
+    74	4.38403489128	2.5e-05
+    75	4.38402323498	2.5e-05
+    76	4.38241187829	2.5e-05
+    77	4.38240769269	2.5e-05
+    78	4.38240382242	2.5e-05
+    79	4.38239722593	2.5e-05
+    80	4.38233912023	2.5e-05
+    81	4.38241199766	2.5e-05
+    82	4.38240841859	2.5e-05
+    83	4.38240459944	2.5e-05
+    84	4.38239813335	2.5e-05
+    85	4.38234008558	2.5e-05
+    86	4.38241292044	2.5e-05
+    87	4.38240938206	2.5e-05
+    88	4.38240575236	2.5e-05
+    89	4.38239966902	2.5e-05
+    90	4.38234243342	2.5e-05
+    91	4.37953906712	2.5e-05
+    92	4.37949165624	2.5e-05
+    93	4.37943736976	2.5e-05
+    94	4.3793400644	2.5e-05
+    95	4.37844735888	2.5e-05
+    96	4.37953921293	2.5e-05
+    97	4.37949169175	2.5e-05
+    98	4.37943763897	2.5e-05
+    99	4.37934005517	2.5e-05
+   100	4.37844493435	2.5e-05
+   101	4.37953925176	2.5e-05
+   102	4.37949206923	2.5e-05
+   103	4.37943751681	2.5e-05
+   104	4.37933922929	2.5e-05
+   105	4.37843959822	2.5e-05
+   106	4.37095387884	2.5e-05
+   107	4.37045631057	2.5e-05
+   108	4.36988838225	2.5e-05
+   109	4.36890720715	2.5e-05
+   110	4.36173450561	2.5e-05
+   111	4.37095268009	2.5e-05
+   112	4.3704544763	2.5e-05
+   113	4.36988565898	2.5e-05
+   114	4.36890328733	2.5e-05
+   115	4.36171948991	2.5e-05
+   116	4.37094979629	2.5e-05
+   117	4.37045096264	2.5e-05
+   118	4.36988036438	2.5e-05
+   119	4.36889466919	2.5e-05
+   120	4.36168765411	2.5e-05
+   121	4.38402758417	2.5e-05
+   122	4.38402257077	2.5e-05
+   123	4.38401752024	2.5e-05
+   124	4.38401002273	2.5e-05
+   125	4.38396369387	2.5e-05
+   126	4.38402862116	2.5e-05
+   127	4.38402383864	2.5e-05
+   128	4.38401882705	2.5e-05
+   129	4.38401152296	2.5e-05
+   130	4.38396595211	2.5e-05
+   131	4.38402989256	2.5e-05
+   132	4.38402587005	2.5e-05
+   133	4.3840212387	2.5e-05
+   134	4.38401432354	2.5e-05
+   135	4.38397096595	2.5e-05
+   136	4.382390856	2.5e-05
+   137	4.38238031937	2.5e-05
+   138	4.38236745421	2.5e-05
+   139	4.3823411546	2.5e-05
+   140	4.38192729084	2.5e-05
+   141	4.38239132827	2.5e-05
+   142	4.38238087264	2.5e-05
+   143	4.38236827457	2.5e-05
+   144	4.38234238036	2.5e-05
+   145	4.38192722856	2.5e-05
+   146	4.38239236556	2.5e-05
+   147	4.38238269588	2.5e-05
+   148	4.3823698821	2.5e-05
+   149	4.38234448797	2.5e-05
+   150	4.38192670352	2.5e-05
+   151	4.37927586213	2.5e-05
+   152	4.3791406246	2.5e-05
+   153	4.37896640489	2.5e-05
+   154	4.37861626178	2.5e-05
+   155	4.37440655318	2.5e-05
+   156	4.3792758177	2.5e-05
+   157	4.37914006131	2.5e-05
+   158	4.37896554819	2.5e-05
+   159	4.37861408695	2.5e-05
+   160	4.37438948813	2.5e-05
+   161	4.3792750435	2.5e-05
+   162	4.37913920524	2.5e-05
+   163	4.37896364644	2.5e-05
+   164	4.37860982047	2.5e-05
+   165	4.37435309183	2.5e-05
+   166	4.36846506144	2.5e-05
+   167	4.36730549049	2.5e-05
+   168	4.36586630026	2.5e-05
+   169	4.36319355895	2.5e-05
+   170	4.34024061865	2.5e-05
+   171	4.36846074152	2.5e-05
+   172	4.36729935115	2.5e-05
+   173	4.36585733642	2.5e-05
+   174	4.36317844517	2.5e-05
+   175	4.34017326523	2.5e-05
+   176	4.36845201629	2.5e-05
+   177	4.36728545498	2.5e-05
+   178	4.36583712866	2.5e-05
+   179	4.36314657905	2.5e-05
+   180	4.34003166807	2.5e-05
+   181	4.38400407485	2.5e-05
+   182	4.38399394266	2.5e-05
+   183	4.38398094325	2.5e-05
+   184	4.38395514255	2.5e-05
+   185	4.38256187924	2.5e-05
+   186	4.38400505553	2.5e-05
+   187	4.38399512665	2.5e-05
+   188	4.38398250949	2.5e-05
+   189	4.3839572984	2.5e-05
+   190	4.3825523876	2.5e-05
+   191	4.38400789328	2.5e-05
+   192	4.3839984683	2.5e-05
+   193	4.38398640229	2.5e-05
+   194	4.38396161517	2.5e-05
+   195	4.38253214158	2.5e-05
+   196	4.3823060137	2.5e-05
+   197	4.38224876643	2.5e-05
+   198	4.38215611011	2.5e-05
+   199	4.38190766435	2.5e-05
+   200	4.37216093865	2.5e-05
+   201	4.38230682594	2.5e-05
+   202	4.38224960058	2.5e-05
+   203	4.38215687388	2.5e-05
+   204	4.38190745934	2.5e-05
+   205	4.3720932353	2.5e-05
+   206	4.3823085101	2.5e-05
+   207	4.38225146323	2.5e-05
+   208	4.38215805799	2.5e-05
+   209	4.38190627201	2.5e-05
+   210	4.37194650994	2.5e-05
+   211	4.37818835809	2.5e-05
+   212	4.37755158529	2.5e-05
+   213	4.37660268589	2.5e-05
+   214	4.37439272691	2.5e-05
+   215	4.33117327168	2.5e-05
+   216	4.3781860278	2.5e-05
+   217	4.37754724074	2.5e-05
+   218	4.37659484915	2.5e-05
+   219	4.37437527916	2.5e-05
+   220	4.33093770663	2.5e-05
+   221	4.37818094517	2.5e-05
+   222	4.3775377576	2.5e-05
+   223	4.37657687407	2.5e-05
+   224	4.37433735351	2.5e-05
+   225	4.33043432437	2.5e-05
+   226	4.36065704515	2.5e-05
+   227	4.35682341419	2.5e-05
+   228	4.35157289725	2.5e-05
+   229	4.34087212267	2.5e-05
+   230	4.21618618674	2.5e-05
+   231	4.36063998917	2.5e-05
+   232	4.35679643711	2.5e-05
+   233	4.35153017513	2.5e-05
+   234	4.34079659713	2.5e-05
+   235	4.21569035138	2.5e-05
+   236	4.36060382456	2.5e-05
+   237	4.35673833391	2.5e-05
+   238	4.35143796275	2.5e-05
+   239	4.34063698159	2.5e-05
+   240	4.21464043919	2.5e-05
+
+Measurement: haut
+  step	MAX(V(sys,g))	FROM	TO
+     1	4.27867042273	0	6e-05
+     2	4.27868361492	0	6e-05
+     3	4.27869251836	0	6e-05
+     4	4.27870133519	0	6e-05
+     5	4.27871982567	0	6e-05
+     6	4.27866741363	0	6e-05
+     7	4.27867826261	0	6e-05
+     8	4.27868581563	0	6e-05
+     9	4.27869259566	0	6e-05
+    10	4.27870458271	0	6e-05
+    11	4.27866037004	0	6e-05
+    12	4.27866730653	0	6e-05
+    13	4.27867097687	0	6e-05
+    14	4.27867387235	0	6e-05
+    15	4.27867204696	0	6e-05
+    16	4.27867076173	0	6e-05
+    17	4.27868394274	0	6e-05
+    18	4.27869317215	0	6e-05
+    19	4.27870257758	0	6e-05
+    20	4.27872022334	0	6e-05
+    21	4.27866748907	0	6e-05
+    22	4.27867885493	0	6e-05
+    23	4.27868648991	0	6e-05
+    24	4.27869359124	0	6e-05
+    25	4.27870490961	0	6e-05
+    26	4.27866014559	0	6e-05
+    27	4.27866728976	0	6e-05
+    28	4.27867124788	0	6e-05
+    29	4.27867409308	0	6e-05
+    30	4.27867178246	0	6e-05
+    31	4.27866626345	0	6e-05
+    32	4.2786801178	0	6e-05
+    33	4.27868963592	0	6e-05
+    34	4.27869893238	0	6e-05
+    35	4.27871616744	0	6e-05
+    36	4.27866271697	0	6e-05
+    37	4.2786746975	0	6e-05
+    38	4.27868219838	0	6e-05
+    39	4.27868933231	0	6e-05
+    40	4.27869990095	0	6e-05
+    41	4.27865442634	0	6e-05
+    42	4.27866215073	0	6e-05
+    43	4.27866637334	0	6e-05
+    44	4.27866905369	0	6e-05
+    45	4.27866590954	0	6e-05
+    46	4.27866016794	0	6e-05
+    47	4.27867613081	0	6e-05
+    48	4.27868553437	0	6e-05
+    49	4.27869395167	0	6e-05
+    50	4.27870950941	0	6e-05
+    51	4.27865675557	0	6e-05
+    52	4.27866988629	0	6e-05
+    53	4.27867739089	0	6e-05
+    54	4.27868431434	0	6e-05
+    55	4.27869303338	0	6e-05
+    56	4.27864850592	0	6e-05
+    57	4.2786563579	0	6e-05
+    58	4.27865994256	0	6e-05
+    59	4.27866256144	0	6e-05
+    60	4.27865732741	0	6e-05
+    61	4.27878459636	0	6e-05
+    62	4.27881423943	0	6e-05
+    63	4.27883939911	0	6e-05
+    64	4.27887303196	0	6e-05
+    65	4.27899171133	0	6e-05
+    66	4.27877890784	0	6e-05
+    67	4.27880590688	0	6e-05
+    68	4.27882899716	0	6e-05
+    69	4.27885979321	0	6e-05
+    70	4.27896902524	0	6e-05
+    71	4.27876630239	0	6e-05
+    72	4.27878806181	0	6e-05
+    73	4.27880665101	0	6e-05
+    74	4.27883186936	0	6e-05
+    75	4.27892177179	0	6e-05
+    76	4.27878496516	0	6e-05
+    77	4.27881511301	0	6e-05
+    78	4.27884031367	0	6e-05
+    79	4.27887399867	0	6e-05
+    80	4.27899175324	0	6e-05
+    81	4.27877904754	0	6e-05
+    82	4.27880644985	0	6e-05
+    83	4.27882962488	0	6e-05
+    84	4.27886078041	0	6e-05
+    85	4.27896909975	0	6e-05
+    86	4.27876596618	0	6e-05
+    87	4.27878828347	0	6e-05
+    88	4.27880686801	0	6e-05
+    89	4.27883197367	0	6e-05
+    90	4.27892123256	0	6e-05
+    91	4.27878034115	0	6e-05
+    92	4.2788105309	0	6e-05
+    93	4.27883594483	0	6e-05
+    94	4.27886943519	0	6e-05
+    95	4.27898606658	0	6e-05
+    96	4.27877407894	0	6e-05
+    97	4.27880193107	0	6e-05
+    98	4.27882478386	0	6e-05
+    99	4.2788559217	0	6e-05
+   100	4.2789630536	0	6e-05
+   101	4.27876032516	0	6e-05
+   102	4.27878263593	0	6e-05
+   103	4.27880112827	0	6e-05
+   104	4.27882614918	0	6e-05
+   105	4.27891399153	0	6e-05
+   106	4.27877558768	0	6e-05
+   107	4.27880616207	0	6e-05
+   108	4.2788309101	0	6e-05
+   109	4.27886420209	0	6e-05
+   110	4.27897800691	0	6e-05
+   111	4.27876917366	0	6e-05
+   112	4.27879670542	0	6e-05
+   113	4.27881960105	0	6e-05
+   114	4.27884950861	0	6e-05
+   115	4.27895396203	0	6e-05
+   116	4.27875409741	0	6e-05
+   117	4.27877641656	0	6e-05
+   118	4.27879427094	0	6e-05
+   119	4.27881883271	0	6e-05
+   120	4.27890338656	0	6e-05
+   121	4.27895458508	0	6e-05
+   122	4.27900353819	0	6e-05
+   123	4.27905443031	0	6e-05
+   124	4.27912723925	0	6e-05
+   125	4.27940646	0	6e-05
+   126	4.27894500922	0	6e-05
+   127	4.27899104264	0	6e-05
+   128	4.27903877944	0	6e-05
+   129	4.27910775505	0	6e-05
+   130	4.27937363181	0	6e-05
+   131	4.27892370708	0	6e-05
+   132	4.27896387596	0	6e-05
+   133	4.27900573332	0	6e-05
+   134	4.27906691097	0	6e-05
+   135	4.27930363081	0	6e-05
+   136	4.27895486914	0	6e-05
+   137	4.27900433168	0	6e-05
+   138	4.27905516885	0	6e-05
+   139	4.27912762854	0	6e-05
+   140	4.27940626349	0	6e-05
+   141	4.27894510049	0	6e-05
+   142	4.27899160422	0	6e-05
+   143	4.27903920924	0	6e-05
+   144	4.27910848614	0	6e-05
+   145	4.27937291749	0	6e-05
+   146	4.2789234817	0	6e-05
+   147	4.27896373719	0	6e-05
+   148	4.27900565043	0	6e-05
+   149	4.27906672191	0	6e-05
+   150	4.27930240519	0	6e-05
+   151	4.27894954011	0	6e-05
+   152	4.27899895795	0	6e-05
+   153	4.27905019	0	6e-05
+   154	4.27912221663	0	6e-05
+   155	4.27939842455	0	6e-05
+   156	4.27893937938	0	6e-05
+   157	4.27898597531	0	6e-05
+   158	4.27903396077	0	6e-05
+   159	4.27910227329	0	6e-05
+   160	4.2793646995	0	6e-05
+   161	4.27891688235	0	6e-05
+   162	4.2789572645	0	6e-05
+   163	4.27899913862	0	6e-05
+   164	4.27905972302	0	6e-05
+   165	4.27929300815	0	6e-05
+   166	4.27894411515	0	6e-05
+   167	4.27899400704	0	6e-05
+   168	4.27904401906	0	6e-05
+   169	4.27911521588	0	6e-05
+   170	4.27938706335	0	6e-05
+   171	4.27893309388	0	6e-05
+   172	4.27898000181	0	6e-05
+   173	4.27902720589	0	6e-05
+   174	4.27909441385	0	6e-05
+   175	4.27935281303	0	6e-05
+   176	4.27890962642	0	6e-05
+   177	4.27894981951	0	6e-05
+   178	4.27899076045	0	6e-05
+   179	4.27905051224	0	6e-05
+   180	4.2792793205	0	6e-05
+   181	4.27924925834	0	6e-05
+   182	4.27933499124	0	6e-05
+   183	4.2794345431	0	6e-05
+   184	4.27958046366	0	6e-05
+   185	4.28018574417	0	6e-05
+   186	4.27923287358	0	6e-05
+   187	4.27931457199	0	6e-05
+   188	4.2794101974	0	6e-05
+   189	4.27955039497	0	6e-05
+   190	4.28013347834	0	6e-05
+   191	4.2791975541	0	6e-05
+   192	4.27927142475	0	6e-05
+   193	4.27935802471	0	6e-05
+   194	4.27948651649	0	6e-05
+   195	4.2800219655	0	6e-05
+   196	4.27924907487	0	6e-05
+   197	4.27933527716	0	6e-05
+   198	4.27943456452	0	6e-05
+   199	4.27958022989	0	6e-05
+   200	4.28018384799	0	6e-05
+   201	4.27923251316	0	6e-05
+   202	4.27931467025	0	6e-05
+   203	4.27940986119	0	6e-05
+   204	4.27954990044	0	6e-05
+   205	4.28013111465	0	6e-05
+   206	4.27919689007	0	6e-05
+   207	4.27927076863	0	6e-05
+   208	4.27935715159	0	6e-05
+   209	4.27948537748	0	6e-05
+   210	4.28001886187	0	6e-05
+   211	4.27924269252	0	6e-05
+   212	4.27932870388	0	6e-05
+   213	4.27942775376	0	6e-05
+   214	4.27957265079	0	6e-05
+   215	4.28017234057	0	6e-05
+   216	4.27922566608	0	6e-05
+   217	4.27930747531	0	6e-05
+   218	4.27940267883	0	6e-05
+   219	4.27954177558	0	6e-05
+   220	4.28011907265	0	6e-05
+   221	4.27918898873	0	6e-05
+   222	4.27926289104	0	6e-05
+   223	4.27934886888	0	6e-05
+   224	4.2794758901	0	6e-05
+   225	4.28000594117	0	6e-05
+   226	4.27923546825	0	6e-05
+   227	4.27932102606	0	6e-05
+   228	4.27941925731	0	6e-05
+   229	4.27956232429	0	6e-05
+   230	4.28015561309	0	6e-05
+   231	4.27921786439	0	6e-05
+   232	4.27929928433	0	6e-05
+   233	4.27939317282	0	6e-05
+   234	4.27953098994	0	6e-05
+   235	4.28010147531	0	6e-05
+   236	4.27917949203	0	6e-05
+   237	4.27925282344	0	6e-05
+   238	4.27933816984	0	6e-05
+   239	4.27946380153	0	6e-05
+   240	4.2799861785	0	6e-05
+
+Measurement: bas
+  step	MIN(V(sys,g))	FROM	TO
+     1	3.19894881546	0	6e-05
+     2	3.19894875959	0	6e-05
+     3	3.19894879498	0	6e-05
+     4	3.19894877821	0	6e-05
+     5	3.19894878566	0	6e-05
+     6	3.19894871488	0	6e-05
+     7	3.19894891232	0	6e-05
+     8	3.19894874841	0	6e-05
+     9	3.19894880056	0	6e-05
+    10	3.19894885831	0	6e-05
+    11	3.19894878939	0	6e-05
+    12	3.19894875959	0	6e-05
+    13	3.19894880801	0	6e-05
+    14	3.19894875959	0	6e-05
+    15	3.19894883223	0	6e-05
+    16	3.19894721359	0	6e-05
+    17	3.19894712046	0	6e-05
+    18	3.19894726947	0	6e-05
+    19	3.19894721918	0	6e-05
+    20	3.19894717447	0	6e-05
+    21	3.19894714653	0	6e-05
+    22	3.19894722663	0	6e-05
+    23	3.19894723594	0	6e-05
+    24	3.1989472378	0	6e-05
+    25	3.19894727692	0	6e-05
+    26	3.19894723967	0	6e-05
+    27	3.19894719124	0	6e-05
+    28	3.19894726574	0	6e-05
+    29	3.19894726761	0	6e-05
+    30	3.19894718379	0	6e-05
+    31	3.19894705154	0	6e-05
+    32	3.19894708693	0	6e-05
+    33	3.19894714467	0	6e-05
+    34	3.19894717261	0	6e-05
+    35	3.19894709438	0	6e-05
+    36	3.19894713163	0	6e-05
+    37	3.19894710556	0	6e-05
+    38	3.19894712232	0	6e-05
+    39	3.19894718751	0	6e-05
+    40	3.19894713722	0	6e-05
+    41	3.1989470385	0	6e-05
+    42	3.19894707017	0	6e-05
+    43	3.19894705713	0	6e-05
+    44	3.19894709997	0	6e-05
+    45	3.1989471782	0	6e-05
+    46	3.19894926436	0	6e-05
+    47	3.19894926809	0	6e-05
+    48	3.19894921966	0	6e-05
+    49	3.19894924294	0	6e-05
+    50	3.19894924574	0	6e-05
+    51	3.19894919265	0	6e-05
+    52	3.19894925598	0	6e-05
+    53	3.1989492327	0	6e-05
+    54	3.19894927554	0	6e-05
+    55	3.19894925319	0	6e-05
+    56	3.19894919824	0	6e-05
+    57	3.19894926064	0	6e-05
+    58	3.19894924015	0	6e-05
+    59	3.19894922338	0	6e-05
+    60	3.19894929696	0	6e-05
+    61	3.19895168021	0	6e-05
+    62	3.19895166904	0	6e-05
+    63	3.19895168021	0	6e-05
+    64	3.19895167276	0	6e-05
+    65	3.19895165041	0	6e-05
+    66	3.19895166904	0	6e-05
+    67	3.19895161688	0	6e-05
+    68	3.19895171374	0	6e-05
+    69	3.19895162061	0	6e-05
+    70	3.19895161688	0	6e-05
+    71	3.19895162806	0	6e-05
+    72	3.19895163178	0	6e-05
+    73	3.19895168394	0	6e-05
+    74	3.19895163551	0	6e-05
+    75	3.19895161688	0	6e-05
+    76	3.19895003363	0	6e-05
+    77	3.19895007089	0	6e-05
+    78	3.19895013422	0	6e-05
+    79	3.19895016402	0	6e-05
+    80	3.19895010069	0	6e-05
+    81	3.19895011932	0	6e-05
+    82	3.19895002618	0	6e-05
+    83	3.19895000011	0	6e-05
+    84	3.19895009696	0	6e-05
+    85	3.19895001501	0	6e-05
+    86	3.19894997776	0	6e-05
+    87	3.19895009696	0	6e-05
+    88	3.19895007089	0	6e-05
+    89	3.19895005599	0	6e-05
+    90	3.19895008579	0	6e-05
+    91	3.19894994423	0	6e-05
+    92	3.19894993864	0	6e-05
+    93	3.19895004295	0	6e-05
+    94	3.19894994795	0	6e-05
+    95	3.19894999266	0	6e-05
+    96	3.19894995727	0	6e-05
+    97	3.19894993491	0	6e-05
+    98	3.19895006903	0	6e-05
+    99	3.19895000197	0	6e-05
+   100	3.19894997403	0	6e-05
+   101	3.19895001128	0	6e-05
+   102	3.19894994795	0	6e-05
+   103	3.19895004481	0	6e-05
+   104	3.19895002246	0	6e-05
+   105	3.19894999079	0	6e-05
+   106	3.19895214774	0	6e-05
+   107	3.19895218126	0	6e-05
+   108	3.1989521049	0	6e-05
+   109	3.19895216078	0	6e-05
+   110	3.19895215519	0	6e-05
+   111	3.19895217381	0	6e-05
+   112	3.19895215053	0	6e-05
+   113	3.19895213377	0	6e-05
+   114	3.19895212911	0	6e-05
+   115	3.19895215146	0	6e-05
+   116	3.19895212445	0	6e-05
+   117	3.1989521347	0	6e-05
+   118	3.19895212632	0	6e-05
+   119	3.19895219244	0	6e-05
+   120	3.19895218592	0	6e-05
+   121	3.19895583019	0	6e-05
+   122	3.1989557147	0	6e-05
+   123	3.1989557147	0	6e-05
+   124	3.19895582274	0	6e-05
+   125	3.19895574078	0	6e-05
+   126	3.19895578921	0	6e-05
+   127	3.19895573333	0	6e-05
+   128	3.19895584136	0	6e-05
+   129	3.19895578176	0	6e-05
+   130	3.19895582274	0	6e-05
+   131	3.19895574823	0	6e-05
+   132	3.19895582646	0	6e-05
+   133	3.19895573705	0	6e-05
+   134	3.19895578921	0	6e-05
+   135	3.19895574823	0	6e-05
+   136	3.1989541091	0	6e-05
+   137	3.19895426929	0	6e-05
+   138	3.19895414263	0	6e-05
+   139	3.19895417243	0	6e-05
+   140	3.19895421714	0	6e-05
+   141	3.19895416498	0	6e-05
+   142	3.19895416498	0	6e-05
+   143	3.19895425066	0	6e-05
+   144	3.19895429537	0	6e-05
+   145	3.19895415753	0	6e-05
+   146	3.19895415381	0	6e-05
+   147	3.19895418733	0	6e-05
+   148	3.1989541389	0	6e-05
+   149	3.19895415381	0	6e-05
+   150	3.19895419851	0	6e-05
+   151	3.19895414077	0	6e-05
+   152	3.198954124	0	6e-05
+   153	3.19895409048	0	6e-05
+   154	3.198954124	0	6e-05
+   155	3.19895409793	0	6e-05
+   156	3.19895411283	0	6e-05
+   157	3.19895413332	0	6e-05
+   158	3.19895410165	0	6e-05
+   159	3.19895411283	0	6e-05
+   160	3.19895418733	0	6e-05
+   161	3.1989540942	0	6e-05
+   162	3.19895406067	0	6e-05
+   163	3.19895417616	0	6e-05
+   164	3.19895409048	0	6e-05
+   165	3.19895411842	0	6e-05
+   166	3.19895635452	0	6e-05
+   167	3.19895636477	0	6e-05
+   168	3.1989562707	0	6e-05
+   169	3.19895633496	0	6e-05
+   170	3.19895625208	0	6e-05
+   171	3.19895633683	0	6e-05
+   172	3.1989563629	0	6e-05
+   173	3.19895632844	0	6e-05
+   174	3.19895635266	0	6e-05
+   175	3.19895640016	0	6e-05
+   176	3.19895631913	0	6e-05
+   177	3.19895637408	0	6e-05
+   178	3.19895629212	0	6e-05
+   179	3.19895627815	0	6e-05
+   180	3.19895639736	0	6e-05
+   181	3.19896230102	0	6e-05
+   182	3.19896233827	0	6e-05
+   183	3.19896236435	0	6e-05
+   184	3.19896224886	0	6e-05
+   185	3.19896236435	0	6e-05
+   186	3.19896229729	0	6e-05
+   187	3.19896231592	0	6e-05
+   188	3.19896223769	0	6e-05
+   189	3.19896227121	0	6e-05
+   190	3.19896234944	0	6e-05
+   191	3.19896233827	0	6e-05
+   192	3.19896222278	0	6e-05
+   193	3.19896237925	0	6e-05
+   194	3.19896221906	0	6e-05
+   195	3.19896222651	0	6e-05
+   196	3.19896063209	0	6e-05
+   197	3.19896063581	0	6e-05
+   198	3.19896068797	0	6e-05
+   199	3.19896065816	0	6e-05
+   200	3.19896065816	0	6e-05
+   201	3.19896059483	0	6e-05
+   202	3.19896068051	0	6e-05
+   203	3.19896064699	0	6e-05
+   204	3.19896061718	0	6e-05
+   205	3.19896068051	0	6e-05
+   206	3.19896066189	0	6e-05
+   207	3.19896067306	0	6e-05
+   208	3.19896071032	0	6e-05
+   209	3.19896068424	0	6e-05
+   210	3.19896061718	0	6e-05
+   211	3.19896057248	0	6e-05
+   212	3.1989606265	0	6e-05
+   213	3.19896066189	0	6e-05
+   214	3.19896056689	0	6e-05
+   215	3.19896067865	0	6e-05
+   216	3.19896060601	0	6e-05
+   217	3.19896060601	0	6e-05
+   218	3.19896055572	0	6e-05
+   219	3.19896056317	0	6e-05
+   220	3.19896062277	0	6e-05
+   221	3.19896064326	0	6e-05
+   222	3.19896064326	0	6e-05
+   223	3.19896066934	0	6e-05
+   224	3.19896058738	0	6e-05
+   225	3.19896059483	0	6e-05
+   226	3.19896279648	0	6e-05
+   227	3.19896291196	0	6e-05
+   228	3.19896292128	0	6e-05
+   229	3.19896283932	0	6e-05
+   230	3.19896278623	0	6e-05
+   231	3.19896277227	0	6e-05
+   232	3.19896282069	0	6e-05
+   233	3.19896280859	0	6e-05
+   234	3.19896277133	0	6e-05
+   235	3.1989628328	0	6e-05
+   236	3.19896284863	0	6e-05
+   237	3.19896282814	0	6e-05
+   238	3.19896282442	0	6e-05
+   239	3.19896283746	0	6e-05
+   240	3.19896275643	0	6e-05
+
+Measurement: arret
+  step	V(mr,g)	at
+     1	3.99078069232	4e-05
+     2	3.99091059094	4e-05
+     3	3.99102579804	4e-05
+     4	3.99116689194	4e-05
+     5	3.99162757234	4e-05
+     6	3.99077858146	4e-05
+     7	3.9909069457	4e-05
+     8	3.9910213544	4e-05
+     9	3.99116053112	4e-05
+    10	3.99161689396	4e-05
+    11	3.9907735493	4e-05
+    12	3.99089896109	4e-05
+    13	3.991011047	4e-05
+    14	3.99114704613	4e-05
+    15	3.99159432077	4e-05
+    16	3.99076598383	4e-05
+    17	3.99089600676	4e-05
+    18	3.99101220165	4e-05
+    19	3.9911527785	4e-05
+    20	3.99161361447	4e-05
+    21	3.99076371301	4e-05
+    22	3.99089233243	4e-05
+    23	3.99100681161	4e-05
+    24	3.99114647719	4e-05
+    25	3.9916023264	4e-05
+    26	3.99075853492	4e-05
+    27	3.99088463146	4e-05
+    28	3.99099635438	4e-05
+    29	3.99113296408	4e-05
+    30	3.99157910214	4e-05
+    31	3.99074700433	4e-05
+    32	3.99087790245	4e-05
+    33	3.99099362768	4e-05
+    34	3.9911341176	4e-05
+    35	3.99159428266	4e-05
+    36	3.99074445809	4e-05
+    37	3.99087365949	4e-05
+    38	3.99098823296	4e-05
+    39	3.99112755543	4e-05
+    40	3.99158305889	4e-05
+    41	3.99073885086	4e-05
+    42	3.99086509825	4e-05
+    43	3.99097666204	4e-05
+    44	3.9911132309	4e-05
+    45	3.99155915308	4e-05
+    46	3.99072096509	4e-05
+    47	3.99085299165	4e-05
+    48	3.99096835183	4e-05
+    49	3.99110907017	4e-05
+    50	3.99156793836	4e-05
+    51	3.99071845611	4e-05
+    52	3.99084841941	4e-05
+    53	3.99096299701	4e-05
+    54	3.99110190503	4e-05
+    55	3.99155633391	4e-05
+    56	3.99071266369	4e-05
+    57	3.99083904925	4e-05
+    58	3.99095063492	4e-05
+    59	3.99108685214	4e-05
+    60	3.99153131879	4e-05
+    61	3.99086160361	4e-05
+    62	3.99100059519	4e-05
+    63	3.99112210326	4e-05
+    64	3.99126964135	4e-05
+    65	3.99173888312	4e-05
+    66	3.99085716684	4e-05
+    67	3.99099483971	4e-05
+    68	3.99111510799	4e-05
+    69	3.99126081499	4e-05
+    70	3.99172305303	4e-05
+    71	3.99084843545	4e-05
+    72	3.9909825772	4e-05
+    73	3.99109917389	4e-05
+    74	3.99124085428	4e-05
+    75	3.99169002859	4e-05
+    76	3.9908466241	4e-05
+    77	3.99098619645	4e-05
+    78	3.9911085197	4e-05
+    79	3.99125562878	4e-05
+    80	3.99172400392	4e-05
+    81	3.99084265984	4e-05
+    82	3.99098029676	4e-05
+    83	3.99110088106	4e-05
+    84	3.99124635448	4e-05
+    85	3.99170851664	4e-05
+    86	3.99083340913	4e-05
+    87	3.99096730138	4e-05
+    88	3.99108486977	4e-05
+    89	3.99122615833	4e-05
+    90	3.99167466525	4e-05
+    91	3.99082759682	4e-05
+    92	3.99096778215	4e-05
+    93	3.99108975515	4e-05
+    94	3.99123715571	4e-05
+    95	3.99170441668	4e-05
+    96	3.99082348018	4e-05
+    97	3.99096137124	4e-05
+    98	3.99108192447	4e-05
+    99	3.99122753855	4e-05
+   100	3.99168830825	4e-05
+   101	3.99081366297	4e-05
+   102	3.99094797612	4e-05
+   103	3.99106493489	4e-05
+   104	3.99120692127	4e-05
+   105	3.99165340982	4e-05
+   106	3.9908025851	4e-05
+   107	3.99094195749	4e-05
+   108	3.99106369446	4e-05
+   109	3.99121105935	4e-05
+   110	3.99167627183	4e-05
+   111	3.99079773272	4e-05
+   112	3.99093576263	4e-05
+   113	3.99105577544	4e-05
+   114	3.99120064342	4e-05
+   115	3.99165977796	4e-05
+   116	3.990787294	4e-05
+   117	3.99092129443	4e-05
+   118	3.99103818162	4e-05
+   119	3.99117939563	4e-05
+   120	3.99162400097	4e-05
+   121	3.99098079338	4e-05
+   122	3.99112943556	4e-05
+   123	3.99126118441	4e-05
+   124	3.99142198092	4e-05
+   125	3.99192980665	4e-05
+   126	3.99097432842	4e-05
+   127	3.99112051128	4e-05
+   128	3.99125018924	4e-05
+   129	3.99140850831	4e-05
+   130	3.99190652829	4e-05
+   131	3.99095940189	4e-05
+   132	3.99110141317	4e-05
+   133	3.99122658009	4e-05
+   134	3.99137955889	4e-05
+   135	3.99185763453	4e-05
+   136	3.99096641991	4e-05
+   137	3.99111485741	4e-05
+   138	3.99124679645	4e-05
+   139	3.99140704973	4e-05
+   140	3.99191447279	4e-05
+   141	3.99095917018	4e-05
+   142	3.99110597047	4e-05
+   143	3.99123562943	4e-05
+   144	3.99139360155	4e-05
+   145	3.99189115111	4e-05
+   146	3.99094452291	4e-05
+   147	3.99108647951	4e-05
+   148	3.99121176578	4e-05
+   149	3.99136458989	4e-05
+   150	3.99184166171	4e-05
+   151	3.99094698455	4e-05
+   152	3.99109583732	4e-05
+   153	3.99122749745	4e-05
+   154	3.99138790376	4e-05
+   155	3.99189354782	4e-05
+   156	3.99093996866	4e-05
+   157	3.9910865484	4e-05
+   158	3.99121616065	4e-05
+   159	3.99137388672	4e-05
+   160	3.99186988773	4e-05
+   161	3.99092435313	4e-05
+   162	3.99106653982	4e-05
+   163	3.99119180874	4e-05
+   164	3.99134365434	4e-05
+   165	3.99181961584	4e-05
+   166	3.99092047349	4e-05
+   167	3.99106975372	4e-05
+   168	3.9912008538	4e-05
+   169	3.99136069004	4e-05
+   170	3.99186311319	4e-05
+   171	3.99091337449	4e-05
+   172	3.99105996056	4e-05
+   173	3.99118914466	4e-05
+   174	3.99134613906	4e-05
+   175	3.99183903436	4e-05
+   176	3.99089683774	4e-05
+   177	3.99103890214	4e-05
+   178	3.99116378987	4e-05
+   179	3.99131534611	4e-05
+   180	3.99178764081	4e-05
+   181	3.99118751796	4e-05
+   182	3.99135261575	4e-05
+   183	3.99150672751	4e-05
+   184	3.99170030923	4e-05
+   185	3.99234704234	4e-05
+   186	3.99117623388	4e-05
+   187	3.99133906148	4e-05
+   188	3.99148929487	4e-05
+   189	3.99167928742	4e-05
+   190	3.99231081526	4e-05
+   191	3.9911514127	4e-05
+   192	3.99130860666	4e-05
+   193	3.99145326366	4e-05
+   194	3.99163428781	4e-05
+   195	3.99223213886	4e-05
+   196	3.99117274814	4e-05
+   197	3.99133832979	4e-05
+   198	3.99149208096	4e-05
+   199	3.991685026	4e-05
+   200	3.99233075718	4e-05
+   201	3.9911605708	4e-05
+   202	3.99132388019	4e-05
+   203	3.9914743058	4e-05
+   204	3.99166346173	4e-05
+   205	3.99229369704	4e-05
+   206	3.99113588369	4e-05
+   207	3.99129275287	4e-05
+   208	3.99143729139	4e-05
+   209	3.99161818597	4e-05
+   210	3.99221478509	4e-05
+   211	3.9911525263	4e-05
+   212	3.99131820669	4e-05
+   213	3.99147128549	4e-05
+   214	3.9916640529	4e-05
+   215	3.99230754768	4e-05
+   216	3.99114052139	4e-05
+   217	3.99130321543	4e-05
+   218	3.9914540651	4e-05
+   219	3.99164283491	4e-05
+   220	3.99227033588	4e-05
+   221	3.99111472983	4e-05
+   222	3.99127168501	4e-05
+   223	3.99141620178	4e-05
+   224	3.9915966727	4e-05
+   225	3.9921907139	4e-05
+   226	3.9911249286	4e-05
+   227	3.99129011775	4e-05
+   228	3.99144283908	4e-05
+   229	3.99163454271	4e-05
+   230	3.99227266166	4e-05
+   231	3.99111274002	4e-05
+   232	3.99127470602	4e-05
+   233	3.99142501401	4e-05
+   234	3.99161234167	4e-05
+   235	3.99223506308	4e-05
+   236	3.99108554139	4e-05
+   237	3.9912426084	4e-05
+   238	3.99138583545	4e-05
+   239	3.99156514983	4e-05
+   240	3.99215457777	4e-05
+
+Measurement: final
+  step	V(en)	at
+     1	1.60683244696	5.9e-05
+     2	1.60681002029	5.9e-05
+     3	1.6067890766	5.9e-05
+     4	1.60676199817	5.9e-05
+     5	1.60665452848	5.9e-05
+     6	1.60683257933	5.9e-05
+     7	1.60681020914	5.9e-05
+     8	1.60678936049	5.9e-05
+     9	1.60676241365	5.9e-05
+    10	1.60665505943	5.9e-05
+    11	1.60683287172	5.9e-05
+    12	1.60681056766	5.9e-05
+    13	1.60678991001	5.9e-05
+    14	1.60676308484	5.9e-05
+    15	1.60665626261	5.9e-05
+    16	1.60673976104	5.9e-05
+    17	1.60671730328	5.9e-05
+    18	1.60669628944	5.9e-05
+    19	1.60666919474	5.9e-05
+    20	1.6065614774	5.9e-05
+    21	1.60673987095	5.9e-05
+    22	1.6067174324	5.9e-05
+    23	1.60669661583	5.9e-05
+    24	1.60666955004	5.9e-05
+    25	1.60656209734	5.9e-05
+    26	1.60674021588	5.9e-05
+    27	1.60671785871	5.9e-05
+    28	1.60669713429	5.9e-05
+    29	1.60667022551	5.9e-05
+    30	1.60656336749	5.9e-05
+    31	1.60659846129	5.9e-05
+    32	1.6065758321	5.9e-05
+    33	1.60655486406	5.9e-05
+    34	1.60652771687	5.9e-05
+    35	1.60641975562	5.9e-05
+    36	1.60659862548	5.9e-05
+    37	1.60657610842	5.9e-05
+    38	1.60655507004	5.9e-05
+    39	1.60652805151	5.9e-05
+    40	1.6064203247	5.9e-05
+    41	1.60659884833	5.9e-05
+    42	1.6065765311	5.9e-05
+    43	1.60655576741	5.9e-05
+    44	1.60652875053	5.9e-05
+    45	1.60642159312	5.9e-05
+    46	1.60637789727	5.9e-05
+    47	1.60635510141	5.9e-05
+    48	1.60633404791	5.9e-05
+    49	1.60630680511	5.9e-05
+    50	1.60619856714	5.9e-05
+    51	1.6063780274	5.9e-05
+    52	1.60635535009	5.9e-05
+    53	1.60633437783	5.9e-05
+    54	1.60630723784	5.9e-05
+    55	1.60619919482	5.9e-05
+    56	1.60637836575	5.9e-05
+    57	1.60635590907	5.9e-05
+    58	1.60633499625	5.9e-05
+    59	1.60630799661	5.9e-05
+    60	1.60620050214	5.9e-05
+    61	1.60682597491	5.9e-05
+    62	1.60680283355	5.9e-05
+    63	1.60678107986	5.9e-05
+    64	1.60675261854	5.9e-05
+    65	1.60663618647	5.9e-05
+    66	1.60682615211	5.9e-05
+    67	1.60680309559	5.9e-05
+    68	1.60678152735	5.9e-05
+    69	1.6067530536	5.9e-05
+    70	1.60663699974	5.9e-05
+    71	1.60682667258	5.9e-05
+    72	1.60680376613	5.9e-05
+    73	1.60678237226	5.9e-05
+    74	1.60675410657	5.9e-05
+    75	1.60663880164	5.9e-05
+    76	1.60673322085	5.9e-05
+    77	1.60671007199	5.9e-05
+    78	1.60668826666	5.9e-05
+    79	1.60665976036	5.9e-05
+    80	1.60654314753	5.9e-05
+    81	1.60673353536	5.9e-05
+    82	1.60671038016	5.9e-05
+    83	1.60668869806	5.9e-05
+    84	1.60666025783	5.9e-05
+    85	1.6065439871	5.9e-05
+    86	1.60673393356	5.9e-05
+    87	1.60671110565	5.9e-05
+    88	1.60668955063	5.9e-05
+    89	1.60666128899	5.9e-05
+    90	1.60654582154	5.9e-05
+    91	1.6065918684	5.9e-05
+    92	1.60656863526	5.9e-05
+    93	1.60654683764	5.9e-05
+    94	1.60651817575	5.9e-05
+    95	1.60640143191	5.9e-05
+    96	1.60659210573	5.9e-05
+    97	1.60656898612	5.9e-05
+    98	1.60654719911	5.9e-05
+    99	1.60651877035	5.9e-05
+   100	1.60640224777	5.9e-05
+   101	1.60659269061	5.9e-05
+   102	1.60656969662	5.9e-05
+   103	1.60654813393	5.9e-05
+   104	1.60651984137	5.9e-05
+   105	1.60640411955	5.9e-05
+   106	1.60637129744	5.9e-05
+   107	1.60634795445	5.9e-05
+   108	1.60632609393	5.9e-05
+   109	1.60629732283	5.9e-05
+   110	1.60618017329	5.9e-05
+   111	1.60637164406	5.9e-05
+   112	1.60634834521	5.9e-05
+   113	1.60632656539	5.9e-05
+   114	1.60629797676	5.9e-05
+   115	1.60618110221	5.9e-05
+   116	1.60637216765	5.9e-05
+   117	1.60634909919	5.9e-05
+   118	1.60632749898	5.9e-05
+   119	1.60629907029	5.9e-05
+   120	1.60618299883	5.9e-05
+   121	1.60681651624	5.9e-05
+   122	1.60679258895	5.9e-05
+   123	1.6067696786	5.9e-05
+   124	1.60673888528	5.9e-05
+   125	1.60660880504	5.9e-05
+   126	1.6068169033	5.9e-05
+   127	1.6067931132	5.9e-05
+   128	1.60677022692	5.9e-05
+   129	1.60673962297	5.9e-05
+   130	1.60661002762	5.9e-05
+   131	1.60681771643	5.9e-05
+   132	1.60679408184	5.9e-05
+   133	1.60677151335	5.9e-05
+   134	1.60674115096	5.9e-05
+   135	1.60661269609	5.9e-05
+   136	1.6067238226	5.9e-05
+   137	1.60669985145	5.9e-05
+   138	1.60667687132	5.9e-05
+   139	1.60664612139	5.9e-05
+   140	1.60651577912	5.9e-05
+   141	1.60672418872	5.9e-05
+   142	1.60670034227	5.9e-05
+   143	1.60667745534	5.9e-05
+   144	1.60664683373	5.9e-05
+   145	1.60651700469	5.9e-05
+   146	1.60672502094	5.9e-05
+   147	1.60670140612	5.9e-05
+   148	1.60667876047	5.9e-05
+   149	1.60664838773	5.9e-05
+   150	1.60651971556	5.9e-05
+   151	1.60658250009	5.9e-05
+   152	1.60655844682	5.9e-05
+   153	1.60653536878	5.9e-05
+   154	1.6065044661	5.9e-05
+   155	1.60637400947	5.9e-05
+   156	1.60658288491	5.9e-05
+   157	1.60655891944	5.9e-05
+   158	1.60653600931	5.9e-05
+   159	1.60650530188	5.9e-05
+   160	1.60637522354	5.9e-05
+   161	1.60658366579	5.9e-05
+   162	1.60655998699	5.9e-05
+   163	1.60653729991	5.9e-05
+   164	1.60650688045	5.9e-05
+   165	1.60637794753	5.9e-05
+   166	1.60636194829	5.9e-05
+   167	1.60633777671	5.9e-05
+   168	1.60631459587	5.9e-05
+   169	1.60628365756	5.9e-05
+   170	1.60615283713	5.9e-05
+   171	1.60636231234	5.9e-05
+   172	1.60633830937	5.9e-05
+   173	1.60631527748	5.9e-05
+   174	1.60628443258	5.9e-05
+   175	1.60615412156	5.9e-05
+   176	1.60636323274	5.9e-05
+   177	1.60633943378	5.9e-05
+   178	1.60631663371	5.9e-05
+   179	1.60628616764	5.9e-05
+   180	1.60615696185	5.9e-05
+   181	1.60680083223	5.9e-05
+   182	1.60677552155	5.9e-05
+   183	1.60675019156	5.9e-05
+   184	1.6067155062	5.9e-05
+   185	1.60656008904	5.9e-05
+   186	1.60680143684	5.9e-05
+   187	1.60677623719	5.9e-05
+   188	1.60675110902	5.9e-05
+   189	1.60671658844	5.9e-05
+   190	1.60656200948	5.9e-05
+   191	1.60680273973	5.9e-05
+   192	1.60677786052	5.9e-05
+   193	1.6067530286	5.9e-05
+   194	1.6067190219	5.9e-05
+   195	1.60656625108	5.9e-05
+   196	1.60670811198	5.9e-05
+   197	1.60668268148	5.9e-05
+   198	1.60665737427	5.9e-05
+   199	1.60662269718	5.9e-05
+   200	1.60646704565	5.9e-05
+   201	1.60670879336	5.9e-05
+   202	1.60668350457	5.9e-05
+   203	1.60665838567	5.9e-05
+   204	1.60662385272	5.9e-05
+   205	1.60646903502	5.9e-05
+   206	1.60671004124	5.9e-05
+   207	1.60668518737	5.9e-05
+   208	1.60666029705	5.9e-05
+   209	1.606626192	5.9e-05
+   210	1.60647322172	5.9e-05
+   211	1.60656671234	5.9e-05
+   212	1.60654126687	5.9e-05
+   213	1.60651595225	5.9e-05
+   214	1.60648110512	5.9e-05
+   215	1.60632522543	5.9e-05
+   216	1.60656744032	5.9e-05
+   217	1.60654205184	5.9e-05
+   218	1.60651691982	5.9e-05
+   219	1.60648227228	5.9e-05
+   220	1.60632723971	5.9e-05
+   221	1.60656877396	5.9e-05
+   222	1.60654378829	5.9e-05
+   223	1.60651892571	5.9e-05
+   224	1.60648477296	5.9e-05
+   225	1.6063315677	5.9e-05
+   226	1.60634622906	5.9e-05
+   227	1.60632070678	5.9e-05
+   228	1.60629525812	5.9e-05
+   229	1.60626032594	5.9e-05
+   230	1.60610416715	5.9e-05
+   231	1.60634682343	5.9e-05
+   232	1.60632153441	5.9e-05
+   233	1.60629623118	5.9e-05
+   234	1.60626158287	5.9e-05
+   235	1.60610613837	5.9e-05
+   236	1.60634836577	5.9e-05
+   237	1.6063232488	5.9e-05
+   238	1.60629838092	5.9e-05
+   239	1.60626408386	5.9e-05
+   240	1.60611054842	5.9e-05
+
+Measurement: picr
+  step	MAX(abs(I(R43)))	FROM	TO
+     1	0.0294958353043	0	6e-05
+     2	0.0306003428996	0	6e-05
+     3	0.0324587523937	0	6e-05
+     4	0.034572917968	0	6e-05
+     5	0.0388473682106	0	6e-05
+     6	0.0281198155135	0	6e-05
+     7	0.0295434035361	0	6e-05
+     8	0.0312380809337	0	6e-05
+     9	0.0332220457494	0	6e-05
+    10	0.0370831973851	0	6e-05
+    11	0.0263354629278	0	6e-05
+    12	0.0271668117493	0	6e-05
+    13	0.0286809056997	0	6e-05
+    14	0.0303828008473	0	6e-05
+    15	0.0334633216262	0	6e-05
+    16	0.0337280705571	0	6e-05
+    17	0.0349424183369	0	6e-05
+    18	0.0370003655553	0	6e-05
+    19	0.0392772741616	0	6e-05
+    20	0.044315956533	0	6e-05
+    21	0.0321880467236	0	6e-05
+    22	0.0328929051757	0	6e-05
+    23	0.0353446304798	0	6e-05
+    24	0.0375317446887	0	6e-05
+    25	0.0418211556971	0	6e-05
+    26	0.0296311359853	0	6e-05
+    27	0.0302574932575	0	6e-05
+    28	0.0320648103952	0	6e-05
+    29	0.0337578132749	0	6e-05
+    30	0.0370830669999	0	6e-05
+    31	0.0353807806969	0	6e-05
+    32	0.0401872172952	0	6e-05
+    33	0.0416970960796	0	6e-05
+    34	0.0453089699149	0	6e-05
+    35	0.0509180985391	0	6e-05
+    36	0.0352642983198	0	6e-05
+    37	0.0381679534912	0	6e-05
+    38	0.0402288623154	0	6e-05
+    39	0.0426995381713	0	6e-05
+    40	0.0474905893207	0	6e-05
+    41	0.033243265003	0	6e-05
+    42	0.0342326536775	0	6e-05
+    43	0.0357472114265	0	6e-05
+    44	0.0375953055918	0	6e-05
+    45	0.0409840904176	0	6e-05
+    46	0.0359716042876	0	6e-05
+    47	0.0466780774295	0	6e-05
+    48	0.0489504672587	0	6e-05
+    49	0.052136618644	0	6e-05
+    50	0.0590932741761	0	6e-05
+    51	0.035849891603	0	6e-05
+    52	0.0432327836752	0	6e-05
+    53	0.0460563488305	0	6e-05
+    54	0.0488785877824	0	6e-05
+    55	0.0541464202106	0	6e-05
+    56	0.0355777069926	0	6e-05
+    57	0.0384170599282	0	6e-05
+    58	0.0398682467639	0	6e-05
+    59	0.0417746864259	0	6e-05
+    60	0.0452892631292	0	6e-05
+    61	0.029455171898	0	6e-05
+    62	0.0321719422936	0	6e-05
+    63	0.034662976861	0	6e-05
+    64	0.036791421473	0	6e-05
+    65	0.0401055626571	0	6e-05
+    66	0.0284598786384	0	6e-05
+    67	0.0309216920286	0	6e-05
+    68	0.0332564227283	0	6e-05
+    69	0.0351862572134	0	6e-05
+    70	0.0381845384836	0	6e-05
+    71	0.0263440124691	0	6e-05
+    72	0.0284840390086	0	6e-05
+    73	0.0303481239825	0	6e-05
+    74	0.031963955611	0	6e-05
+    75	0.0343498662114	0	6e-05
+    76	0.0336851477623	0	6e-05
+    77	0.0367040857673	0	6e-05
+    78	0.0395371988416	0	6e-05
+    79	0.0419620163739	0	6e-05
+    80	0.0457611940801	0	6e-05
+    81	0.0322047658265	0	6e-05
+    82	0.0350578315556	0	6e-05
+    83	0.0375745408237	0	6e-05
+    84	0.0396429337561	0	6e-05
+    85	0.0431174226105	0	6e-05
+    86	0.0294348224998	0	6e-05
+    87	0.0316745564342	0	6e-05
+    88	0.0337879396975	0	6e-05
+    89	0.0354503467679	0	6e-05
+    90	0.0379467271268	0	6e-05
+    91	0.0387593358755	0	6e-05
+    92	0.0416314862669	0	6e-05
+    93	0.0453385859728	0	6e-05
+    94	0.0482287034392	0	6e-05
+    95	0.0526299998164	0	6e-05
+    96	0.0370139591396	0	6e-05
+    97	0.0398690514266	0	6e-05
+    98	0.042710121721	0	6e-05
+    99	0.045059081167	0	6e-05
+   100	0.0488406904042	0	6e-05
+   101	0.0333220288157	0	6e-05
+   102	0.0354134589434	0	6e-05
+   103	0.0375789068639	0	6e-05
+   104	0.039291869849	0	6e-05
+   105	0.0418882742524	0	6e-05
+   106	0.0453304499388	0	6e-05
+   107	0.0490348860621	0	6e-05
+   108	0.0527582019567	0	6e-05
+   109	0.0560260638595	0	6e-05
+   110	0.0600768998265	0	6e-05
+   111	0.0425679720938	0	6e-05
+   112	0.0458533167839	0	6e-05
+   113	0.047982878983	0	6e-05
+   114	0.0511013269424	0	6e-05
+   115	0.0558338947594	0	6e-05
+   116	0.0373419001698	0	6e-05
+   117	0.0393774583936	0	6e-05
+   118	0.0412154495716	0	6e-05
+   119	0.0428076721728	0	6e-05
+   120	0.0462008602917	0	6e-05
+   121	0.0299415308982	0	6e-05
+   122	0.0341165438294	0	6e-05
+   123	0.0366048440337	0	6e-05
+   124	0.0383215881884	0	6e-05
+   125	0.040888428688	0	6e-05
+   126	0.0288656596094	0	6e-05
+   127	0.0326898433268	0	6e-05
+   128	0.0349224582314	0	6e-05
+   129	0.036557033658	0	6e-05
+   130	0.0388262532651	0	6e-05
+   131	0.0266695283353	0	6e-05
+   132	0.029921002686	0	6e-05
+   133	0.0317242071033	0	6e-05
+   134	0.0330266579986	0	6e-05
+   135	0.0347220860422	0	6e-05
+   136	0.0341990143061	0	6e-05
+   137	0.0389984585345	0	6e-05
+   138	0.0417600944638	0	6e-05
+   139	0.0437441058457	0	6e-05
+   140	0.0466433167458	0	6e-05
+   141	0.0327680371702	0	6e-05
+   142	0.0371048934758	0	6e-05
+   143	0.0395572632551	0	6e-05
+   144	0.0410620681942	0	6e-05
+   145	0.0438231229782	0	6e-05
+   146	0.0299182701856	0	6e-05
+   147	0.0331817232072	0	6e-05
+   148	0.0352412611246	0	6e-05
+   149	0.0365557931364	0	6e-05
+   150	0.0384116433561	0	6e-05
+   151	0.0395015329123	0	6e-05
+   152	0.0448608845472	0	6e-05
+   153	0.0476405844092	0	6e-05
+   154	0.0503061525524	0	6e-05
+   155	0.0533735081553	0	6e-05
+   156	0.0375196300447	0	6e-05
+   157	0.0422034487128	0	6e-05
+   158	0.04427754879	0	6e-05
+   159	0.0465953350067	0	6e-05
+   160	0.0496130026877	0	6e-05
+   161	0.0336189568043	0	6e-05
+   162	0.0371277630329	0	6e-05
+   163	0.0390385612845	0	6e-05
+   164	0.0404438525438	0	6e-05
+   165	0.0422670505941	0	6e-05
+   166	0.0460668280721	0	6e-05
+   167	0.0520185604692	0	6e-05
+   168	0.0557760968804	0	6e-05
+   169	0.0585302561522	0	6e-05
+   170	0.0618585273623	0	6e-05
+   171	0.043238338083	0	6e-05
+   172	0.0484346933663	0	6e-05
+   173	0.0513549894094	0	6e-05
+   174	0.0536453388631	0	6e-05
+   175	0.0567533187568	0	6e-05
+   176	0.0378512442112	0	6e-05
+   177	0.0414139144123	0	6e-05
+   178	0.0431644432247	0	6e-05
+   179	0.0446134395897	0	6e-05
+   180	0.0462270788848	0	6e-05
+   181	0.0312840417027	0	6e-05
+   182	0.0359754897654	0	6e-05
+   183	0.0380646213889	0	6e-05
+   184	0.0393963716924	0	6e-05
+   185	0.0411819331348	0	6e-05
+   186	0.0300930663943	0	6e-05
+   187	0.0344139225781	0	6e-05
+   188	0.0362445004284	0	6e-05
+   189	0.0373187288642	0	6e-05
+   190	0.0390180274844	0	6e-05
+   191	0.0276272762567	0	6e-05
+   192	0.0310067404062	0	6e-05
+   193	0.0326698720455	0	6e-05
+   194	0.0336274579167	0	6e-05
+   195	0.0347890034318	0	6e-05
+   196	0.0357777290046	0	6e-05
+   197	0.0411246716976	0	6e-05
+   198	0.0434169284999	0	6e-05
+   199	0.0445710383356	0	6e-05
+   200	0.0469917133451	0	6e-05
+   201	0.0341430976987	0	6e-05
+   202	0.0386560596526	0	6e-05
+   203	0.0408594235778	0	6e-05
+   204	0.0422672852874	0	6e-05
+   205	0.0440790876746	0	6e-05
+   206	0.0309626217932	0	6e-05
+   207	0.0347179025412	0	6e-05
+   208	0.0360275618732	0	6e-05
+   209	0.0370974205434	0	6e-05
+   210	0.0384813249111	0	6e-05
+   211	0.0412887632847	0	6e-05
+   212	0.0468489378691	0	6e-05
+   213	0.0500396378338	0	6e-05
+   214	0.051700733602	0	6e-05
+   215	0.053932286799	0	6e-05
+   216	0.038968231529	0	6e-05
+   217	0.0443806871772	0	6e-05
+   218	0.0465710759163	0	6e-05
+   219	0.0479083880782	0	6e-05
+   220	0.0499048680067	0	6e-05
+   221	0.0341598726809	0	6e-05
+   222	0.0378888137639	0	6e-05
+   223	0.0400905497372	0	6e-05
+   224	0.0410361886024	0	6e-05
+   225	0.0420840159059	0	6e-05
+   226	0.0482173077762	0	6e-05
+   227	0.0552315376699	0	6e-05
+   228	0.0582407899201	0	6e-05
+   229	0.060172572732	0	6e-05
+   230	0.0628365576267	0	6e-05
+   231	0.0450519025326	0	6e-05
+   232	0.0507482029498	0	6e-05
+   233	0.05330465734	0	6e-05
+   234	0.0548336729407	0	6e-05
+   235	0.0569792091846	0	6e-05
+   236	0.0387414321303	0	6e-05
+   237	0.0421895645559	0	6e-05
+   238	0.0441522076726	0	6e-05
+   239	0.0450007542968	0	6e-05
+   240	0.0465354919434	0	6e-05
+
+Measurement: vgs
+  step	V(gate,g)	at
+     1	2.57326583504	2.5e-05
+     2	2.57322119466	2.5e-05
+     3	2.57317380775	2.5e-05
+     4	2.57310056736	2.5e-05
+     5	2.57267711869	2.5e-05
+     6	2.57326769881	2.5e-05
+     7	2.57322438451	2.5e-05
+     8	2.5731779933	2.5e-05
+     9	2.57310642773	2.5e-05
+    10	2.57269172874	2.5e-05
+    11	2.57327166691	2.5e-05
+    12	2.57323114284	2.5e-05
+    13	2.57318741541	2.5e-05
+    14	2.57311951809	2.5e-05
+    15	2.57272287262	2.5e-05
+    16	2.57325435296	2.5e-05
+    17	2.57320817146	2.5e-05
+    18	2.57315893499	2.5e-05
+    19	2.57308300122	2.5e-05
+    20	2.57264482583	2.5e-05
+    21	2.57325632852	2.5e-05
+    22	2.57321153579	2.5e-05
+    23	2.57316349115	2.5e-05
+    24	2.57308948879	2.5e-05
+    25	2.572659952	2.5e-05
+    26	2.57326076615	2.5e-05
+    27	2.5732188409	2.5e-05
+    28	2.57317356607	2.5e-05
+    29	2.57310325516	2.5e-05
+    30	2.57269264893	2.5e-05
+    31	2.57323638588	2.5e-05
+    32	2.57318770148	2.5e-05
+    33	2.57313580422	2.5e-05
+    34	2.57305600832	2.5e-05
+    35	2.57259546397	2.5e-05
+    36	2.57323848149	2.5e-05
+    37	2.57319142828	2.5e-05
+    38	2.57314086319	2.5e-05
+    39	2.573063032	2.5e-05
+    40	2.57261197106	2.5e-05
+    41	2.57324371584	2.5e-05
+    42	2.57319959107	2.5e-05
+    43	2.57315193959	2.5e-05
+    44	2.57307803241	2.5e-05
+    45	2.57264718046	2.5e-05
+    46	2.57320821693	2.5e-05
+    47	2.57315526	2.5e-05
+    48	2.57309956613	2.5e-05
+    49	2.57301389343	2.5e-05
+    50	2.5725195857	2.5e-05
+    51	2.57321072533	2.5e-05
+    52	2.57315954705	2.5e-05
+    53	2.57310545615	2.5e-05
+    54	2.57302201057	2.5e-05
+    55	2.57253792557	2.5e-05
+    56	2.57321680817	2.5e-05
+    57	2.57316943164	2.5e-05
+    58	2.57311839717	2.5e-05
+    59	2.57303927054	2.5e-05
+    60	2.57257723936	2.5e-05
+    61	2.57314152444	2.5e-05
+    62	2.5730644475	2.5e-05
+    63	2.57297137796	2.5e-05
+    64	2.57281317964	2.5e-05
+    65	2.57173921341	2.5e-05
+    66	2.57314505183	2.5e-05
+    67	2.57306998061	2.5e-05
+    68	2.57297904848	2.5e-05
+    69	2.57282398395	2.5e-05
+    70	2.57176991353	2.5e-05
+    71	2.57315304119	2.5e-05
+    72	2.57308222805	2.5e-05
+    73	2.57299576998	2.5e-05
+    74	2.5728477901	2.5e-05
+    75	2.57183657727	2.5e-05
+    76	2.57312549156	2.5e-05
+    77	2.57304579415	2.5e-05
+    78	2.572949139	2.5e-05
+    79	2.5727852477	2.5e-05
+    80	2.57167212365	2.5e-05
+    81	2.57312929382	2.5e-05
+    82	2.57305155569	2.5e-05
+    83	2.57295726932	2.5e-05
+    84	2.57279666247	2.5e-05
+    85	2.57170439836	2.5e-05
+    86	2.57313800302	2.5e-05
+    87	2.57306442271	2.5e-05
+    88	2.57297483277	2.5e-05
+    89	2.57282152941	2.5e-05
+    90	2.57177387841	2.5e-05
+    91	2.57310024826	2.5e-05
+    92	2.57301641061	2.5e-05
+    93	2.57291464689	2.5e-05
+    94	2.57274202782	2.5e-05
+    95	2.57157041302	2.5e-05
+    96	2.57310461895	2.5e-05
+    97	2.57302280271	2.5e-05
+    98	2.57292344096	2.5e-05
+    99	2.5727544582	2.5e-05
+   100	2.57160486447	2.5e-05
+   101	2.57311421077	2.5e-05
+   102	2.57303694569	2.5e-05
+   103	2.57294250352	2.5e-05
+   104	2.57278130227	2.5e-05
+   105	2.57167922478	2.5e-05
+   106	2.57306019014	2.5e-05
+   107	2.57296995703	2.5e-05
+   108	2.57286033799	2.5e-05
+   109	2.57267481159	2.5e-05
+   110	2.57141294994	2.5e-05
+   111	2.57306531055	2.5e-05
+   112	2.57297738871	2.5e-05
+   113	2.57287034701	2.5e-05
+   114	2.57268881286	2.5e-05
+   115	2.57145126922	2.5e-05
+   116	2.57307690177	2.5e-05
+   117	2.57299371824	2.5e-05
+   118	2.57289212985	2.5e-05
+   119	2.57271912189	2.5e-05
+   120	2.57153384684	2.5e-05
+   121	2.5728864768	2.5e-05
+   122	2.57272931493	2.5e-05
+   123	2.57251146817	2.5e-05
+   124	2.57210811079	2.5e-05
+   125	2.56870003375	2.5e-05
+   126	2.57289359781	2.5e-05
+   127	2.57273954092	2.5e-05
+   128	2.57252618766	2.5e-05
+   129	2.57213039352	2.5e-05
+   130	2.56877944627	2.5e-05
+   131	2.57290956303	2.5e-05
+   132	2.57276228032	2.5e-05
+   133	2.57255820148	2.5e-05
+   134	2.57217833032	2.5e-05
+   135	2.56895220488	2.5e-05
+   136	2.57286091602	2.5e-05
+   137	2.5726979928	2.5e-05
+   138	2.57247199737	2.5e-05
+   139	2.57205387931	2.5e-05
+   140	2.56851887258	2.5e-05
+   141	2.57286847041	2.5e-05
+   142	2.572708808	2.5e-05
+   143	2.57248751899	2.5e-05
+   144	2.57207694473	2.5e-05
+   145	2.56860166414	2.5e-05
+   146	2.57288531787	2.5e-05
+   147	2.57273274234	2.5e-05
+   148	2.57252101636	2.5e-05
+   149	2.57212723976	2.5e-05
+   150	2.56878184069	2.5e-05
+   151	2.57282123495	2.5e-05
+   152	2.57264920168	2.5e-05
+   153	2.57241097785	2.5e-05
+   154	2.57197031153	2.5e-05
+   155	2.5682425512	2.5e-05
+   156	2.57282939055	2.5e-05
+   157	2.57266100675	2.5e-05
+   158	2.57242755292	2.5e-05
+   159	2.571995104	2.5e-05
+   160	2.56833098715	2.5e-05
+   161	2.57284777221	2.5e-05
+   162	2.57268686902	2.5e-05
+   163	2.57246372267	2.5e-05
+   164	2.57204912886	2.5e-05
+   165	2.56852327946	2.5e-05
+   166	2.57275813229	2.5e-05
+   167	2.57257203658	2.5e-05
+   168	2.57231487662	2.5e-05
+   169	2.57183954861	2.5e-05
+   170	2.56781090056	2.5e-05
+   171	2.57276752485	2.5e-05
+   172	2.57258539282	2.5e-05
+   173	2.57233357947	2.5e-05
+   174	2.57186741234	2.5e-05
+   175	2.56790888239	2.5e-05
+   176	2.57278867245	2.5e-05
+   177	2.5726147352	2.5e-05
+   178	2.57237417826	2.5e-05
+   179	2.5719275518	2.5e-05
+   180	2.56812197903	2.5e-05
+   181	2.57212504708	2.5e-05
+   182	2.5716503125	2.5e-05
+   183	2.57091068396	2.5e-05
+   184	2.56937361251	2.5e-05
+   185	2.55061014829	2.5e-05
+   186	2.57214170936	2.5e-05
+   187	2.5716745133	2.5e-05
+   188	2.57094732798	2.5e-05
+   189	2.56943459881	2.5e-05
+   190	2.55093890901	2.5e-05
+   191	2.57217859724	2.5e-05
+   192	2.57172791302	2.5e-05
+   193	2.57102722959	2.5e-05
+   194	2.56956761684	2.5e-05
+   195	2.55166381466	2.5e-05
+   196	2.57207093811	2.5e-05
+   197	2.57157809208	2.5e-05
+   198	2.57081048361	2.5e-05
+   199	2.56921553819	2.5e-05
+   200	2.54973290782	2.5e-05
+   201	2.57208838763	2.5e-05
+   202	2.57160361661	2.5e-05
+   203	2.57084872549	2.5e-05
+   204	2.5692790506	2.5e-05
+   205	2.55007623019	2.5e-05
+   206	2.57212697765	2.5e-05
+   207	2.57165936743	2.5e-05
+   208	2.57093226939	2.5e-05
+   209	2.56941767432	2.5e-05
+   210	2.55083106574	2.5e-05
+   211	2.57198688386	2.5e-05
+   212	2.57146598015	2.5e-05
+   213	2.57065545116	2.5e-05
+   214	2.5689714687	2.5e-05
+   215	2.54837947753	2.5e-05
+   216	2.57200569128	2.5e-05
+   217	2.5714932455	2.5e-05
+   218	2.57069617195	2.5e-05
+   219	2.56903916297	2.5e-05
+   220	2.54874575961	2.5e-05
+   221	2.57204719099	2.5e-05
+   222	2.57155325448	2.5e-05
+   223	2.57078568332	2.5e-05
+   224	2.56918748055	2.5e-05
+   225	2.54955200918	2.5e-05
+   226	2.5718524048	2.5e-05
+   227	2.57128679634	2.5e-05
+   228	2.5704084903	2.5e-05
+   229	2.56858441792	2.5e-05
+   230	2.54623324194	2.5e-05
+   231	2.57187360975	2.5e-05
+   232	2.57131738319	2.5e-05
+   233	2.57045397985	2.5e-05
+   234	2.56865975263	2.5e-05
+   235	2.54664035408	2.5e-05
+   236	2.5719206415	2.5e-05
+   237	2.57138457559	2.5e-05
+   238	2.57055373736	2.5e-05
+   239	2.56882459934	2.5e-05
+   240	2.5475360198	2.5e-05
+
+Measurement: inhmax
+  step	MAX(V(inh))	FROM	TO
+     1	0.642258644104	0	6e-05
+     2	0.729429960251	0	6e-05
+     3	0.795335948467	0	6e-05
+     4	0.861479341984	0	6e-05
+     5	1.00157904625	0	6e-05
+     6	0.642562270164	0	6e-05
+     7	0.729698061943	0	6e-05
+     8	0.795556902885	0	6e-05
+     9	0.861665070057	0	6e-05
+    10	1.00169539452	0	6e-05
+    11	0.643753170967	0	6e-05
+    12	0.73025727272	0	6e-05
+    13	0.796019077301	0	6e-05
+    14	0.862055420876	0	6e-05
+    15	1.0019415617	0	6e-05
+    16	0.63854432106	0	6e-05
+    17	0.728936612606	0	6e-05
+    18	0.795023918152	0	6e-05
+    19	0.861233592033	0	6e-05
+    20	1.00141191483	0	6e-05
+    21	0.639746427536	0	6e-05
+    22	0.72923707962	0	6e-05
+    23	0.795262038708	0	6e-05
+    24	0.861431241035	0	6e-05
+    25	1.00153589249	0	6e-05
+    26	0.64213937521	0	6e-05
+    27	0.729865729809	0	6e-05
+    28	0.795765399933	0	6e-05
+    29	0.861851036549	0	6e-05
+    30	1.00179886818	0	6e-05
+    31	0.639960646629	0	6e-05
+    32	0.728055953979	0	6e-05
+    33	0.794459044933	0	6e-05
+    34	0.860790014267	0	6e-05
+    35	1.00112140179	0	6e-05
+    36	0.639667570591	0	6e-05
+    37	0.728409826756	0	6e-05
+    38	0.794729113579	0	6e-05
+    39	0.861011266708	0	6e-05
+    40	1.00125825405	0	6e-05
+    41	0.639752328396	0	6e-05
+    42	0.729151785374	0	6e-05
+    43	0.795296013355	0	6e-05
+    44	0.861480414867	0	6e-05
+    45	1.00155031681	0	6e-05
+    46	0.641445457935	0	6e-05
+    47	0.726437628269	0	6e-05
+    48	0.79344022274	0	6e-05
+    49	0.860013008118	0	6e-05
+    50	1.00063717365	0	6e-05
+    51	0.641141414642	0	6e-05
+    52	0.726866602898	0	6e-05
+    53	0.79376333952	0	6e-05
+    54	0.860269546509	0	6e-05
+    55	1.00079464912	0	6e-05
+    56	0.640459835529	0	6e-05
+    57	0.727861523628	0	6e-05
+    58	0.794438064098	0	6e-05
+    59	0.860813975334	0	6e-05
+    60	1.00113260746	0	6e-05
+    61	0.692804813385	0	6e-05
+    62	0.805807471275	0	6e-05
+    63	0.881381392479	0	6e-05
+    64	0.949193358421	0	6e-05
+    65	1.0744279623	0	6e-05
+    66	0.693188130856	0	6e-05
+    67	0.806042253971	0	6e-05
+    68	0.881572067738	0	6e-05
+    69	0.949347496033	0	6e-05
+    70	1.07451677322	0	6e-05
+    71	0.693977117538	0	6e-05
+    72	0.80653232336	0	6e-05
+    73	0.88196927309	0	6e-05
+    74	0.949670910835	0	6e-05
+    75	1.07470488548	0	6e-05
+    76	0.691921055317	0	6e-05
+    77	0.805524289608	0	6e-05
+    78	0.881162881851	0	6e-05
+    79	0.949005782604	0	6e-05
+    80	1.07430195808	0	6e-05
+    81	0.692385017872	0	6e-05
+    82	0.805777907372	0	6e-05
+    83	0.881366431713	0	6e-05
+    84	0.949170410633	0	6e-05
+    85	1.07439672947	0	6e-05
+    86	0.693312466145	0	6e-05
+    87	0.806313335896	0	6e-05
+    88	0.881794154644	0	6e-05
+    89	0.949516832829	0	6e-05
+    90	1.07459747791	0	6e-05
+    91	0.690364301205	0	6e-05
+    92	0.804991960526	0	6e-05
+    93	0.880755603313	0	6e-05
+    94	0.948666751385	0	6e-05
+    95	1.07408332825	0	6e-05
+    96	0.690977275372	0	6e-05
+    97	0.805281400681	0	6e-05
+    98	0.88098192215	0	6e-05
+    99	0.948848187923	0	6e-05
+   100	1.07418763638	0	6e-05
+   101	0.692162573338	0	6e-05
+   102	0.805886030197	0	6e-05
+   103	0.88145840168	0	6e-05
+   104	0.949231982231	0	6e-05
+   105	1.07441055775	0	6e-05
+   106	0.68752270937	0	6e-05
+   107	0.804010212421	0	6e-05
+   108	0.88002550602	0	6e-05
+   109	0.948077738285	0	6e-05
+   110	1.07372176647	0	6e-05
+   111	0.688350081444	0	6e-05
+   112	0.804358005524	0	6e-05
+   113	0.88029062748	0	6e-05
+   114	0.948286771774	0	6e-05
+   115	1.07384204865	0	6e-05
+   116	0.690284073353	0	6e-05
+   117	0.805074453354	0	6e-05
+   118	0.880844473839	0	6e-05
+   119	0.948731303215	0	6e-05
+   120	1.07410037518	0	6e-05
+   121	0.757855892181	0	6e-05
+   122	0.892363250256	0	6e-05
+   123	0.969912290573	0	6e-05
+   124	1.03325200081	0	6e-05
+   125	1.13907849789	0	6e-05
+   126	0.758168697357	0	6e-05
+   127	0.892566740513	0	6e-05
+   128	0.970070898533	0	6e-05
+   129	1.03337597847	0	6e-05
+   130	1.13914561272	0	6e-05
+   131	0.75882178545	0	6e-05
+   132	0.892991483212	0	6e-05
+   133	0.970404148102	0	6e-05
+   134	1.03363656998	0	6e-05
+   135	1.13928771019	0	6e-05
+   136	0.757447481155	0	6e-05
+   137	0.892165958881	0	6e-05
+   138	0.96974503994	0	6e-05
+   139	1.0331069231	0	6e-05
+   140	1.13898396492	0	6e-05
+   141	0.757803976536	0	6e-05
+   142	0.89238601923	0	6e-05
+   143	0.969914734364	0	6e-05
+   144	1.03323936462	0	6e-05
+   145	1.13905596733	0	6e-05
+   146	0.758539021015	0	6e-05
+   147	0.892844498158	0	6e-05
+   148	0.970271229744	0	6e-05
+   149	1.03351771832	0	6e-05
+   150	1.13920783997	0	6e-05
+   151	0.756693661213	0	6e-05
+   152	0.891784489155	0	6e-05
+   153	0.969428896904	0	6e-05
+   154	1.03284215927	0	6e-05
+   155	1.13882040977	0	6e-05
+   156	0.757118582726	0	6e-05
+   157	0.892027318478	0	6e-05
+   158	0.969616293907	0	6e-05
+   159	1.03298723698	0	6e-05
+   160	1.13889920712	0	6e-05
+   161	0.757979810238	0	6e-05
+   162	0.892538249493	0	6e-05
+   163	0.970010697842	0	6e-05
+   164	1.0332955122	0	6e-05
+   165	1.13906812668	0	6e-05
+   166	0.755277812481	0	6e-05
+   167	0.891076147556	0	6e-05
+   168	0.968869388103	0	6e-05
+   169	1.03238785267	0	6e-05
+   170	1.13855433464	0	6e-05
+   171	0.755809605122	0	6e-05
+   172	0.891360759735	0	6e-05
+   173	0.969085693359	0	6e-05
+   174	1.03255498409	0	6e-05
+   175	1.13864517212	0	6e-05
+   176	0.756882727146	0	6e-05
+   177	0.891953527927	0	6e-05
+   178	0.969540834427	0	6e-05
+   179	1.03291082382	0	6e-05
+   180	1.13884055614	0	6e-05
+   181	0.847831904888	0	6e-05
+   182	0.994565784931	0	6e-05
+   183	1.06726109982	0	6e-05
+   184	1.12213051319	0	6e-05
+   185	1.20693695545	0	6e-05
+   186	0.848102033138	0	6e-05
+   187	0.99473375082	0	6e-05
+   188	1.06738710403	0	6e-05
+   189	1.12222588062	0	6e-05
+   190	1.2069863081	0	6e-05
+   191	0.848659813404	0	6e-05
+   192	0.995087206364	0	6e-05
+   193	1.06765198708	0	6e-05
+   194	1.12242627144	0	6e-05
+   195	1.20709073544	0	6e-05
+   196	0.847624123096	0	6e-05
+   197	0.994418561459	0	6e-05
+   198	1.06713247299	0	6e-05
+   199	1.1220202446	0	6e-05
+   200	1.20686876774	0	6e-05
+   201	0.847920119762	0	6e-05
+   202	0.994599997997	0	6e-05
+   203	1.06726789474	0	6e-05
+   204	1.1221216917	0	6e-05
+   205	1.20692121983	0	6e-05
+   206	0.848532557487	0	6e-05
+   207	0.994978189468	0	6e-05
+   208	1.06755065918	0	6e-05
+   209	1.12233603001	0	6e-05
+   210	1.20703279972	0	6e-05
+   211	0.847189962864	0	6e-05
+   212	0.994126200676	0	6e-05
+   213	1.06688809395	0	6e-05
+   214	1.12182021141	0	6e-05
+   215	1.20675110817	0	6e-05
+   216	0.847526371479	0	6e-05
+   217	0.994325339794	0	6e-05
+   218	1.06703650951	0	6e-05
+   219	1.12193191051	0	6e-05
+   220	1.20680880547	0	6e-05
+   221	0.848218739033	0	6e-05
+   222	0.994744479656	0	6e-05
+   223	1.06734895706	0	6e-05
+   224	1.12216877937	0	6e-05
+   225	1.2069324255	0	6e-05
+   226	0.846337020397	0	6e-05
+   227	0.993592202663	0	6e-05
+   228	1.06646537781	0	6e-05
+   229	1.12148296833	0	6e-05
+   230	1.20656168461	0	6e-05
+   231	0.846738934517	0	6e-05
+   232	0.993822813034	0	6e-05
+   233	1.06663537025	0	6e-05
+   234	1.12161111832	0	6e-05
+   235	1.2066283226	0	6e-05
+   236	0.847554326057	0	6e-05
+   237	0.994304120541	0	6e-05
+   238	1.06699502468	0	6e-05
+   239	1.12188374996	0	6e-05
+   240	1.20677065849	0	6e-05
+
+Measurement: inhmin
+  step	MIN(V(inh))	FROM	TO
+     1	-0.527956008911	0	6e-05
+     2	-0.609124243259	0	6e-05
+     3	-0.672948002815	0	6e-05
+     4	-0.737053394318	0	6e-05
+     5	-0.8711591959	0	6e-05
+     6	-0.527954697609	0	6e-05
+     7	-0.609122097492	0	6e-05
+     8	-0.672945141792	0	6e-05
+     9	-0.737049460411	0	6e-05
+    10	-0.871151804924	0	6e-05
+    11	-0.527951717377	0	6e-05
+    12	-0.609117209911	0	6e-05
+    13	-0.672938406467	0	6e-05
+    14	-0.737040936947	0	6e-05
+    15	-0.871135890484	0	6e-05
+    16	-0.528018534184	0	6e-05
+    17	-0.609173834324	0	6e-05
+    18	-0.672967195511	0	6e-05
+    19	-0.737043619156	0	6e-05
+    20	-0.871116280556	0	6e-05
+    21	-0.528017222881	0	6e-05
+    22	-0.609171450138	0	6e-05
+    23	-0.672964394093	0	6e-05
+    24	-0.737039923668	0	6e-05
+    25	-0.871108710766	0	6e-05
+    26	-0.52801412344	0	6e-05
+    27	-0.609166562557	0	6e-05
+    28	-0.672957539558	0	6e-05
+    29	-0.737030684948	0	6e-05
+    30	-0.871092617512	0	6e-05
+    31	-0.528021335602	0	6e-05
+    32	-0.609151124954	0	6e-05
+    33	-0.672918021679	0	6e-05
+    34	-0.736974000931	0	6e-05
+    35	-0.871035635471	0	6e-05
+    36	-0.528019845486	0	6e-05
+    37	-0.609148681164	0	6e-05
+    38	-0.672914624214	0	6e-05
+    39	-0.736969590187	0	6e-05
+    40	-0.871027827263	0	6e-05
+    41	-0.528016448021	0	6e-05
+    42	-0.609143257141	0	6e-05
+    43	-0.672907412052	0	6e-05
+    44	-0.736960232258	0	6e-05
+    45	-0.871011018753	0	6e-05
+    46	-0.528058171272	0	6e-05
+    47	-0.609141528606	0	6e-05
+    48	-0.67287260294	0	6e-05
+    49	-0.736903071404	0	6e-05
+    50	-0.87095028162	0	6e-05
+    51	-0.528056621552	0	6e-05
+    52	-0.609138607979	0	6e-05
+    53	-0.672868847847	0	6e-05
+    54	-0.736898481846	0	6e-05
+    55	-0.870942294598	0	6e-05
+    56	-0.528052985668	0	6e-05
+    57	-0.6091324687	0	6e-05
+    58	-0.672860920429	0	6e-05
+    59	-0.736888468266	0	6e-05
+    60	-0.870924711227	0	6e-05
+    61	-0.53952473402	0	6e-05
+    62	-0.647854030132	0	6e-05
+    63	-0.720973551273	0	6e-05
+    64	-0.786158561707	0	6e-05
+    65	-0.903418421745	0	6e-05
+    66	-0.53952229023	0	6e-05
+    67	-0.647850394249	0	6e-05
+    68	-0.720968604088	0	6e-05
+    69	-0.78615218401	0	6e-05
+    70	-0.903406918049	0	6e-05
+    71	-0.539516925812	0	6e-05
+    72	-0.647842824459	0	6e-05
+    73	-0.720958828926	0	6e-05
+    74	-0.78613948822	0	6e-05
+    75	-0.903382539749	0	6e-05
+    76	-0.539721131325	0	6e-05
+    77	-0.647968173027	0	6e-05
+    78	-0.721022248268	0	6e-05
+    79	-0.786162614822	0	6e-05
+    80	-0.903382182121	0	6e-05
+    81	-0.539718687534	0	6e-05
+    82	-0.647964298725	0	6e-05
+    83	-0.721017897129	0	6e-05
+    84	-0.786156475544	0	6e-05
+    85	-0.903370499611	0	6e-05
+    86	-0.539713203907	0	6e-05
+    87	-0.647956430912	0	6e-05
+    88	-0.721007466316	0	6e-05
+    89	-0.786143183708	0	6e-05
+    90	-0.903345644474	0	6e-05
+    91	-0.539848029613	0	6e-05
+    92	-0.64796936512	0	6e-05
+    93	-0.720965087414	0	6e-05
+    94	-0.786074519157	0	6e-05
+    95	-0.903289139271	0	6e-05
+    96	-0.539845347404	0	6e-05
+    97	-0.647966146469	0	6e-05
+    98	-0.72095990181	0	6e-05
+    99	-0.78606814146	0	6e-05
+   100	-0.903277337551	0	6e-05
+   101	-0.539839327335	0	6e-05
+   102	-0.647957324982	0	6e-05
+   103	-0.720949172974	0	6e-05
+   104	-0.786054372787	0	6e-05
+   105	-0.903252005577	0	6e-05
+   106	-0.539814591408	0	6e-05
+   107	-0.647846698761	0	6e-05
+   108	-0.720809102058	0	6e-05
+   109	-0.78590965271	0	6e-05
+   110	-0.903154313564	0	6e-05
+   111	-0.539811611176	0	6e-05
+   112	-0.647842407227	0	6e-05
+   113	-0.720803499222	0	6e-05
+   114	-0.785903215408	0	6e-05
+   115	-0.903142035007	0	6e-05
+   116	-0.53980499506	0	6e-05
+   117	-0.647833168507	0	6e-05
+   118	-0.720792233944	0	6e-05
+   119	-0.785888552666	0	6e-05
+   120	-0.903115928173	0	6e-05
+   121	-0.552746713161	0	6e-05
+   122	-0.682646274567	0	6e-05
+   123	-0.757068395615	0	6e-05
+   124	-0.817005157471	0	6e-05
+   125	-0.911754846573	0	6e-05
+   126	-0.552742421627	0	6e-05
+   127	-0.68264067173	0	6e-05
+   128	-0.757061123848	0	6e-05
+   129	-0.816995799541	0	6e-05
+   130	-0.911736428738	0	6e-05
+   131	-0.55273360014	0	6e-05
+   132	-0.682628512383	0	6e-05
+   133	-0.75704574585	0	6e-05
+   134	-0.816976308823	0	6e-05
+   135	-0.911697387695	0	6e-05
+   136	-0.55308163166	0	6e-05
+   137	-0.682786047459	0	6e-05
+   138	-0.757118344307	0	6e-05
+   139	-0.817005634308	0	6e-05
+   140	-0.911719083786	0	6e-05
+   141	-0.553077399731	0	6e-05
+   142	-0.682780265808	0	6e-05
+   143	-0.757111012936	0	6e-05
+   144	-0.81699603796	0	6e-05
+   145	-0.911700487137	0	6e-05
+   146	-0.553068518639	0	6e-05
+   147	-0.682767689228	0	6e-05
+   148	-0.757095336914	0	6e-05
+   149	-0.816976070404	0	6e-05
+   150	-0.911661028862	0	6e-05
+   151	-0.553276896477	0	6e-05
+   152	-0.682752549648	0	6e-05
+   153	-0.757018208504	0	6e-05
+   154	-0.816882193089	0	6e-05
+   155	-0.911611557007	0	6e-05
+   156	-0.553272545338	0	6e-05
+   157	-0.682746529579	0	6e-05
+   158	-0.7570104599	0	6e-05
+   159	-0.816872537136	0	6e-05
+   160	-0.911592721939	0	6e-05
+   161	-0.553262889385	0	6e-05
+   162	-0.682733714581	0	6e-05
+   163	-0.756994366646	0	6e-05
+   164	-0.81685179472	0	6e-05
+   165	-0.911552608013	0	6e-05
+   166	-0.553108096123	0	6e-05
+   167	-0.682483315468	0	6e-05
+   168	-0.756744086742	0	6e-05
+   169	-0.816629350185	0	6e-05
+   170	-0.911435961723	0	6e-05
+   171	-0.553103387356	0	6e-05
+   172	-0.68247705698	0	6e-05
+   173	-0.756736278534	0	6e-05
+   174	-0.816619455814	0	6e-05
+   175	-0.911416709423	0	6e-05
+   176	-0.553093075752	0	6e-05
+   177	-0.68246358633	0	6e-05
+   178	-0.756719172001	0	6e-05
+   179	-0.816597938538	0	6e-05
+   180	-0.911375641823	0	6e-05
+   181	-0.563910722733	0	6e-05
+   182	-0.705049157143	0	6e-05
+   183	-0.773594558239	0	6e-05
+   184	-0.823851644993	0	6e-05
+   185	-0.891140699387	0	6e-05
+   186	-0.563904047012	0	6e-05
+   187	-0.705039978027	0	6e-05
+   188	-0.773582935333	0	6e-05
+   189	-0.823836326599	0	6e-05
+   190	-0.891106367111	0	6e-05
+   191	-0.563888728619	0	6e-05
+   192	-0.705020010471	0	6e-05
+   193	-0.773557960987	0	6e-05
+   194	-0.823803961277	0	6e-05
+   195	-0.891033411026	0	6e-05
+   196	-0.564343333244	0	6e-05
+   197	-0.705173492432	0	6e-05
+   198	-0.773624718189	0	6e-05
+   199	-0.82383787632	0	6e-05
+   200	-0.891100585461	0	6e-05
+   201	-0.564336180687	0	6e-05
+   202	-0.705164074898	0	6e-05
+   203	-0.773613035679	0	6e-05
+   204	-0.823822379112	0	6e-05
+   205	-0.891066014767	0	6e-05
+   206	-0.564320743084	0	6e-05
+   207	-0.705143928528	0	6e-05
+   208	-0.773587584496	0	6e-05
+   209	-0.823789596558	0	6e-05
+   210	-0.890992641449	0	6e-05
+   211	-0.564508259296	0	6e-05
+   212	-0.705056190491	0	6e-05
+   213	-0.77346009016	0	6e-05
+   214	-0.823670744896	0	6e-05
+   215	-0.890974104404	0	6e-05
+   216	-0.564500749111	0	6e-05
+   217	-0.705046772957	0	6e-05
+   218	-0.773447751999	0	6e-05
+   219	-0.823655128479	0	6e-05
+   220	-0.890939176083	0	6e-05
+   221	-0.564484655857	0	6e-05
+   222	-0.705025792122	0	6e-05
+   223	-0.773421883583	0	6e-05
+   224	-0.823621630669	0	6e-05
+   225	-0.890865027905	0	6e-05
+   226	-0.564106702805	0	6e-05
+   227	-0.704612493515	0	6e-05
+   228	-0.773063480854	0	6e-05
+   229	-0.823334276676	0	6e-05
+   230	-0.890755414963	0	6e-05
+   231	-0.564098954201	0	6e-05
+   232	-0.704602539539	0	6e-05
+   233	-0.773051083088	0	6e-05
+   234	-0.823318243027	0	6e-05
+   235	-0.890720009804	0	6e-05
+   236	-0.564081966877	0	6e-05
+   237	-0.704580903053	0	6e-05
+   238	-0.773024380207	0	6e-05
+   239	-0.823283910751	0	6e-05
+   240	-0.890644669533	0	6e-05
+
+Total elapsed time: 37.561 seconds.
