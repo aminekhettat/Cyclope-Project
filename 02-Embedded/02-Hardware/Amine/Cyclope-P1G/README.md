@@ -1,7 +1,7 @@
 # Cyclope GEN3 · Développement P1G
 
 **Contraintes obligatoires dès le lot 108** — [Quatre couches de cuivre maximum et formats impériaux de 0402 à 1206 inclus](108-contraintes/README.md). Les cartes principales 90 et 107 à huit couches sont exclues de la fabrication. Les conserver uniquement pour comparaison.
-[Base principale quatre couches 111](111-commandes/README.md) · [Projet KiCad](111-commandes/KiCad/Quatre/Principal.kicad_pro) · [Réseaux à reprendre](111-commandes/reprise.csv). Routage incomplet, fabrication interdite.
+[Base principale quatre couches 112](112-arret/README.md) · [Projet KiCad](112-arret/KiCad/Quatre/Principal.kicad_pro) · [Réseaux à reprendre](112-arret/reprise.csv). Routage incomplet, fabrication interdite.
 
 
 **Banc uniquement.** Ne pas commander cette carte, brancher le capteur ou effectuer d’essais portés. Le travail de conception et la qualification se poursuivent. La référence de départ reste [P1E](../Cyclope-P1E/Dossier/LISEZ-MOI.md).
@@ -154,5 +154,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |109 · [Reprise quatre couches](109-quatre-couches/README.md)|164 empreintes et 72 cas BAT|Format et couches conformes. 101 liaisons et 150 vias à reprendre.|
 |110 · [Distribution](110-distribution/README.md)|KiCad et 216 cas LTspice|BAT, V33 et VIO continus. 90 liaisons et 150 vias à reprendre.|
 |111 · [Commandes et arrêt](111-commandes/README.md)|KiCad et 584 cas LTspice|STOP, ISET et BLOCK continus. 69 liaisons ouvertes. Revoir la chute V33.|
+|112 · [Arrêt et démarrage à froid](112-arret/README.md)|KiCad et 1 004 cas LTspice|Commandes continues. 51 liaisons ouvertes. Risque USB et chute V33 à traiter.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

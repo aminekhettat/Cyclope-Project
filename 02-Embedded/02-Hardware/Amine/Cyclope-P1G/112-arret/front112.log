@@ -1,0 +1,145 @@
+LTspice 26.2.1 for Windows
+Circuit: front112.cir
+Start Time: Thu Dec 31 10:00:59 2026
+Options:plotwinsize=0 method=gear
+
+.step fuite=100 pas=1e-10 coin=0 cgfac=1
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Instance "M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "M2": Width narrower than recommended for a level 1 MOSFET.
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=1000 pas=1e-10 coin=0 cgfac=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=10000 pas=1e-10 coin=0 cgfac=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=100 pas=2.5e-11 coin=0 cgfac=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=1000 pas=2.5e-11 coin=0 cgfac=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=10000 pas=2.5e-11 coin=0 cgfac=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=100 pas=1e-10 coin=1 cgfac=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=1000 pas=1e-10 coin=1 cgfac=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=10000 pas=1e-10 coin=1 cgfac=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=100 pas=2.5e-11 coin=1 cgfac=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=1000 pas=2.5e-11 coin=1 cgfac=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=10000 pas=2.5e-11 coin=1 cgfac=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=100 pas=1e-10 coin=0 cgfac=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=1000 pas=1e-10 coin=0 cgfac=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=10000 pas=1e-10 coin=0 cgfac=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=100 pas=2.5e-11 coin=0 cgfac=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=1000 pas=2.5e-11 coin=0 cgfac=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=10000 pas=2.5e-11 coin=0 cgfac=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=100 pas=1e-10 coin=1 cgfac=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=1000 pas=1e-10 coin=1 cgfac=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=10000 pas=1e-10 coin=1 cgfac=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=100 pas=2.5e-11 coin=1 cgfac=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=1000 pas=2.5e-11 coin=1 cgfac=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step fuite=10000 pas=2.5e-11 coin=1 cgfac=3
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+front112.cir
+
+
+Measurement: viable
+  step	MAX(if(V(sys)>=1.6,V(en),0))	FROM	TO
+     1	4.36203026772	9e-08	3e-07
+     2	3.67782057524	9e-08	3e-07
+     3	1.44284309149	9e-08	3e-07
+     4	4.36450965405	9e-08	3e-07
+     5	3.68206384182	9e-08	3e-07
+     6	1.44500637054	9e-08	3e-07
+     7	4.98045420647	9e-08	3e-07
+     8	4.21545686722	9e-08	3e-07
+     9	1.65516626835	9e-08	3e-07
+    10	4.9833739996	9e-08	3e-07
+    11	4.21808767319	9e-08	3e-07
+    12	1.6570304513	9e-08	3e-07
+    13	4.47151010036	9e-08	3e-07
+    14	3.7761515379	9e-08	3e-07
+    15	1.48108657598	9e-08	3e-07
+    16	4.47644810677	9e-08	3e-07
+    17	3.77824449539	9e-08	3e-07
+    18	1.48244806528	9e-08	3e-07
+    19	5.09777171612	9e-08	3e-07
+    20	4.33315196037	9e-08	3e-07
+    21	1.72002058625	9e-08	3e-07
+    22	5.1000493288	9e-08	3e-07
+    23	4.33547029495	9e-08	3e-07
+    24	1.72213164568	9e-08	3e-07
+
+Measurement: duree
+  step	INTEG(if(V(sys)>=1.6,if(V(en)>=1.07,1,0),0))	FROM	TO
+     1	4.28944022657e-08	9e-08	3e-07
+     2	2.11441492894e-08	9e-08	3e-07
+     3	4.46e-09	9e-08	3e-07
+     4	4.2891119698e-08	9e-08	3e-07
+     5	2.11504311923e-08	9e-08	3e-07
+     6	4.47e-09	9e-08	3e-07
+     7	4.42393638188e-08	9e-08	3e-07
+     8	2.24684649336e-08	9e-08	3e-07
+     9	5.78e-09	9e-08	3e-07
+    10	4.42337562452e-08	9e-08	3e-07
+    11	2.2467578517e-08	9e-08	3e-07
+    12	5.7825e-09	9e-08	3e-07
+    13	4.31529694032e-08	9e-08	3e-07
+    14	2.14087977837e-08	9e-08	3e-07
+    15	4.72e-09	9e-08	3e-07
+    16	4.31591825202e-08	9e-08	3e-07
+    17	2.14065371728e-08	9e-08	3e-07
+    18	4.725e-09	9e-08	3e-07
+    19	4.52940930224e-08	9e-08	3e-07
+    20	2.2788511675e-08	9e-08	3e-07
+    21	6.09033618822e-09	9e-08	3e-07
+    22	4.53410935224e-08	9e-08	3e-07
+    23	2.27890545974e-08	9e-08	3e-07
+    24	6.105e-09	9e-08	3e-07
+
+Total elapsed time: 1.972 seconds.
