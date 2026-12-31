@@ -1,0 +1,11 @@
+J4 ['SYS', 'GND', 'MR_N', 'PB', 'RUN_EN', 'INH']
+J1 ['SYS', 'GND', 'MR_N', 'PB', 'EN', 'INH']
+J1 ['SYS']
+J3 ['SYS_V']
+R42 ['SYS', 'INH']
+R7 ['RUN', 'EMIT']
+Q2 ['INH', 'GND', 'DRAIN']
+R43 ['RUN_EN', 'DRAIN']
+U3 ['RUN_EN', 'GND', 'GND', 'FB', 'DCDC_PG', 'V33', 'LX2', 'GND', 'LX1', 'SYS']
+U1 ['PLUS', 'MOINS', 'LIM', 'SYS', 'ALERTE', 'RAZ', 'SYS', 'GND', 'SYS', 'GND']
+Intercaler le coupon uniquement sur le conducteur 1. Pas de pont direct P.J4.1 vers V.J1.1.

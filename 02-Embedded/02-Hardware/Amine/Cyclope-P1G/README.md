@@ -137,5 +137,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |98 · [Filtrage du courant](98-filtrage/README.md)|640 cas et coupon KiCad|128 démarrages sans coupure. C4 en court-circuit masque le défaut.|
 |99 · [Filtres](99-redondance/README.md)|336 cas LTspice et deux cartes KiCad|Double détecte les fuites après court-circuit mais une ouverture peut bloquer le démarrage.|
 |100 · [Réarmement](100-rearmement/README.md)|128 cas et coupon KiCad|Deux contacts distincts pour le banc. RAZ maintenu bas expose à des réinjections.|
+|101 · [Retour du verrou](101-retour/README.md)|80 cas et trois cartes KiCad|Aucun redémarrage simulé pendant la reprise. Nouvel appui efficace après disparition du défaut.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
