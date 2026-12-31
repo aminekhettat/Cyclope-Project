@@ -1,0 +1,19 @@
+P1G F9 CC sensitivity to loop inductance. No gun or device qualification.
+.step param cc list 1 2
+.step param pol list -1 1
+.step param ng list .3n .8n 1.5n 3n
+.step param nmm list .3n .7n
+.step param amp list 10 20 30
+.param mm={if(cc==1,5.23137,3.04350)} rd={if(pol>0,.32,.38)}
+Istrike 0 j PWL(0 0 1n 0 2n {amp*pol} 5n {amp*pol*.667} 31n {amp*pol*.533} 61n {amp*pol*.267} 201n 0)
+Lsig j a {mm*nmm}
+Vsense a pin 0
+Btvs pin local V=6*tanh(I(Vsense)/.02)+rd*I(Vsense)
+Lg local 0 {ng}
+.tran 0 70n 0 10p
+.options plotwinsize=0
+.save V(j) V(local) V(pin)
+.meas tran peak MAX abs(V(j)) FROM 1.02n TO 1.99n
+.meas tran pinmax MAX abs(V(pin)) FROM 1.02n TO 1.99n
+.meas tran bounce MAX abs(V(local)) FROM 1.05n TO 1.95n
+.end

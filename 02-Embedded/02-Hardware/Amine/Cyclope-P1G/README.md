@@ -60,5 +60,6 @@
 |43 · [Rappels USB500 et STOP](43-rappels/README.md)|Trois variantes KiCad et 576 cas LTspice|680 Ω retenus pour essais. Fuite de 1 kΩ et rupture du chemin d’arrêt non couvertes.|
 |44 · [Bouton et mesure du convertisseur](44-commutation/README.md)|KiCad, Blender et 96 cas LTspice|BTN3 et TP42 reliés. 23 connexions ouvertes. Utiliser une sonde de 10 MΩ.|
 |45 · [Alimentation USB-C](45-entree/README.md)|KiCad, Blender et 216 cas LTspice|USB5, RC et VBUS reliés. 17 connexions ouvertes. Charge réduite possible et défaut 20 V non couvert.|
+|46 · [USB-C et retour ESD](46-configuration/README.md)|KiCad, Blender et 408 cas LTspice|CC2 reliée. 15 connexions ouvertes. Vérifier la dissymétrie USB et les fuites sur prise humide.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

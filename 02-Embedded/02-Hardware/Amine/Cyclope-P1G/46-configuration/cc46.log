@@ -1,0 +1,1703 @@
+LTspice 26.2.1 for Windows
+Circuit: cc46.cir
+Start Time: Thu Dec 31 02:07:44 2026
+
+.step rp=10000 rev=0 vin=4.75 err=-1 tol=0.99 fault=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=-1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=-1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=-1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=-1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=-1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=-1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=-1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=-1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=-1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=-1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=-1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=1 tol=0.99 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=-1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=-1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=-1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=-1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=-1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=-1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=-1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=-1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=-1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=-1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=-1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=-1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=1 tol=1.01 fault=0
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=-1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=-1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=-1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=-1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=-1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=-1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=-1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=-1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=-1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=-1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=-1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=-1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=1 tol=0.99 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=-1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=-1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=-1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=-1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=-1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=-1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=-1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=-1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=-1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=-1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=-1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=-1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=1 tol=1.01 fault=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=-1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=-1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=-1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=-1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=-1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=-1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=-1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=-1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=-1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=-1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=-1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=-1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=1 tol=0.99 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=-1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=-1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=-1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=-1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=-1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=-1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=-1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=-1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=-1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=-1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=-1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=-1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=1 tol=1.01 fault=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=-1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=-1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=-1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=-1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=-1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=-1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=-1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=-1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=-1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=-1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=-1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=-1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=1 tol=0.99 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=-1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=-1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=-1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=-1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=-1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=-1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=-1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=-1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=-1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=-1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=-1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=-1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=1 tol=1.01 fault=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=-1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=-1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=-1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=-1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=-1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=-1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=-1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=-1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=-1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=-1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=-1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=-1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=1 tol=0.99 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=-1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=-1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=-1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=-1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=-1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=-1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=-1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=-1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=-1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=-1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=-1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=-1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=4.75 err=1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=4.75 err=1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=4.75 err=1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=4.75 err=1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=4.75 err=1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=4.75 err=1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=0 vin=5.5 err=1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=0 vin=5.5 err=1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=0 vin=5.5 err=1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=10000 rev=1 vin=5.5 err=1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=22000 rev=1 vin=5.5 err=1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step rp=56000 rev=1 vin=5.5 err=1 tol=1.01 fault=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+cc46.cir
+
+
+Measurement: active
+  step	V(act)	at
+     1	1.64831209183	0.000119
+     2	0.924157083035	0.000119
+     3	0.481067717075	0.000119
+     4	1.64831209183	0.000119
+     5	0.924157083035	0.000119
+     6	0.481067717075	0.000119
+     7	1.90857195854	0.000119
+     8	1.07007670403	0.000119
+     9	0.557025790215	0.000119
+    10	1.90857195854	0.000119
+    11	1.07007670403	0.000119
+    12	0.557025790215	0.000119
+    13	1.54230129719	0.000119
+    14	0.851927936077	0.000119
+    15	0.331917047501	0.000119
+    16	1.54230129719	0.000119
+    17	0.851927936077	0.000119
+    18	0.331917047501	0.000119
+    19	1.78582251072	0.000119
+    20	0.986442863941	0.000119
+    21	0.384325027466	0.000119
+    22	1.78582251072	0.000119
+    23	0.986442863941	0.000119
+    24	0.384325027466	0.000119
+    25	1.66990232468	0.000119
+    26	0.939134001732	0.000119
+    27	0.489783197641	0.000119
+    28	1.66990232468	0.000119
+    29	0.939134001732	0.000119
+    30	0.489783197641	0.000119
+    31	1.93357110023	0.000119
+    32	1.08741831779	0.000119
+    33	0.567117393017	0.000119
+    34	1.93357110023	0.000119
+    35	1.08741831779	0.000119
+    36	0.567117393017	0.000119
+    37	1.56320273876	0.000119
+    38	0.865999221802	0.000119
+    39	0.338144421577	0.000119
+    40	1.56320273876	0.000119
+    41	0.865999221802	0.000119
+    42	0.338144421577	0.000119
+    43	1.81002426147	0.000119
+    44	1.0027359724	0.000119
+    45	0.391535639763	0.000119
+    46	1.81002426147	0.000119
+    47	1.0027359724	0.000119
+    48	0.391535639763	0.000119
+    49	4.74909734726	0.000119
+    50	4.74801492691	0.000119
+    51	4.74572535368	0.000119
+    52	4.74909734726	0.000119
+    53	4.74801492691	0.000119
+    54	4.74572726392	0.000119
+    55	5.49895477295	0.000119
+    56	5.4977016449	0.000119
+    57	5.4950504303	0.000119
+    58	5.49895477295	0.000119
+    59	5.4977016449	0.000119
+    60	5.49505261682	0.000119
+    61	4.74900245667	0.000119
+    62	4.74780607224	0.000119
+    63	4.74232491292	0.000119
+    64	4.74900245667	0.000119
+    65	4.74780607224	0.000119
+    66	4.74240457319	0.000119
+    67	5.4988451004	0.000119
+    68	5.49745988846	0.000119
+    69	5.49111335832	0.000119
+    70	5.4988451004	0.000119
+    71	5.49745988846	0.000119
+    72	5.49120526453	0.000119
+    73	4.74909734726	0.000119
+    74	4.74801492691	0.000119
+    75	4.74572535368	0.000119
+    76	4.74909734726	0.000119
+    77	4.74801492691	0.000119
+    78	4.74572726392	0.000119
+    79	5.49895477295	0.000119
+    80	5.4977016449	0.000119
+    81	5.4950504303	0.000119
+    82	5.49895477295	0.000119
+    83	5.4977016449	0.000119
+    84	5.49505261682	0.000119
+    85	4.74900245667	0.000119
+    86	4.74780607224	0.000119
+    87	4.74232491292	0.000119
+    88	4.74900245667	0.000119
+    89	4.74780607224	0.000119
+    90	4.74240457319	0.000119
+    91	5.4988451004	0.000119
+    92	5.49745988846	0.000119
+    93	5.49111335832	0.000119
+    94	5.4988451004	0.000119
+    95	5.49745988846	0.000119
+    96	5.49120526453	0.000119
+    97	1.23964703083	0.000119
+    98	0.657001256943	0.000119
+    99	0.3309212327	0.000119
+   100	1.23964703083	0.000119
+   101	0.657001256943	0.000119
+   102	0.3309212327	0.000119
+   103	1.43538081646	0.000119
+   104	0.760738313198	0.000119
+   105	0.38317194581	0.000119
+   106	1.43538081646	0.000119
+   107	0.760738313198	0.000119
+   108	0.38317194581	0.000119
+   109	1.15017306805	0.000119
+   110	0.602364659309	0.000119
+   111	0.225859180093	0.000119
+   112	1.15017306805	0.000119
+   113	0.602364659309	0.000119
+   114	0.225859180093	0.000119
+   115	1.33177936077	0.000119
+   116	0.697474837303	0.000119
+   117	0.261521160603	0.000119
+   118	1.33177936077	0.000119
+   119	0.697474837303	0.000119
+   120	0.261521160603	0.000119
+   121	1.25181913376	0.000119
+   122	0.664535403252	0.000119
+   123	0.335022121668	0.000119
+   124	1.25181913376	0.000119
+   125	0.664535403252	0.000119
+   126	0.335022121668	0.000119
+   127	1.44947481155	0.000119
+   128	0.769462049007	0.000119
+   129	0.387920349836	0.000119
+   130	1.44947481155	0.000119
+   131	0.769462049007	0.000119
+   132	0.387920349836	0.000119
+   133	1.16175734997	0.000119
+   134	0.609365522861	0.000119
+   135	0.228725492954	0.000119
+   136	1.16175734997	0.000119
+   137	0.609365522861	0.000119
+   138	0.228725492954	0.000119
+   139	1.34519279003	0.000119
+   140	0.705581128597	0.000119
+   141	0.264840036631	0.000119
+   142	1.34519279003	0.000119
+   143	0.705581128597	0.000119
+   144	0.264840036631	0.000119
+   145	1.06685459614	0.000119
+   146	0.552637338638	0.000119
+   147	0.274876147509	0.000119
+   148	1.06685459614	0.000119
+   149	0.552637338638	0.000119
+   150	0.274876147509	0.000119
+   151	1.2353054285	0.000119
+   152	0.63989585638	0.000119
+   153	0.318277657032	0.000119
+   154	1.2353054285	0.000119
+   155	0.63989585638	0.000119
+   156	0.318277657032	0.000119
+   157	0.986347973347	0.000119
+   158	0.505607545376	0.000119
+   159	0.186855122447	0.000119
+   160	0.986347973347	0.000119
+   161	0.505607545376	0.000119
+   162	0.186855122447	0.000119
+   163	1.14208710194	0.000119
+   164	0.585440337658	0.000119
+   165	0.216358557343	0.000119
+   166	1.14208710194	0.000119
+   167	0.585440337658	0.000119
+   168	0.216358557343	0.000119
+   169	1.08224093914	0.000119
+   170	0.561738550663	0.000119
+   171	0.279707849026	0.000119
+   172	1.08224093914	0.000119
+   173	0.561738550663	0.000119
+   174	0.279707849026	0.000119
+   175	1.25312101841	0.000119
+   176	0.650434136391	0.000119
+   177	0.323872238398	0.000119
+   178	1.25312101841	0.000119
+   179	0.650434136391	0.000119
+   180	0.323872238398	0.000119
+   181	1.00088870525	0.000119
+   182	0.514029145241	0.000119
+   183	0.190205380321	0.000119
+   184	1.00088870525	0.000119
+   185	0.514029145241	0.000119
+   186	0.190205380321	0.000119
+   187	1.15892374516	0.000119
+   188	0.595191657543	0.000119
+   189	0.220237806439	0.000119
+   190	1.15892374516	0.000119
+   191	0.595191657543	0.000119
+   192	0.220237806439	0.000119
+   193	2.4173116684	0.000119
+   194	2.03013396263	0.000119
+   195	1.81344819069	0.000119
+   196	2.4173116684	0.000119
+   197	2.03013396263	0.000119
+   198	1.81344819069	0.000119
+   199	2.79899263382	0.000119
+   200	2.35068130493	0.000119
+   201	2.09978222847	0.000119
+   202	2.79899263382	0.000119
+   203	2.35068130493	0.000119
+   204	2.09978222847	0.000119
+   205	2.35785484314	0.000119
+   206	1.99382686615	0.000119
+   207	1.74363279343	0.000119
+   208	2.35785484314	0.000119
+   209	1.99382686615	0.000119
+   210	1.74363279343	0.000119
+   211	2.73014760017	0.000119
+   212	2.30864167213	0.000119
+   213	2.01894307137	0.000119
+   214	2.73014760017	0.000119
+   215	2.30864167213	0.000119
+   216	2.01894307137	0.000119
+   217	2.44104743004	0.000119
+   218	2.05341434479	0.000119
+   219	1.83592116833	0.000119
+   220	2.44104743004	0.000119
+   221	2.05341434479	0.000119
+   222	1.83592116833	0.000119
+   223	2.82647585869	0.000119
+   224	2.37763762474	0.000119
+   225	2.12580347061	0.000119
+   226	2.82647585869	0.000119
+   227	2.37763762474	0.000119
+   228	2.12580347061	0.000119
+   229	2.38160276413	0.000119
+   230	2.01699972153	0.000119
+   231	1.76576066017	0.000119
+   232	2.38160276413	0.000119
+   233	2.01699972153	0.000119
+   234	1.76576066017	0.000119
+   235	2.75764513016	0.000119
+   236	2.33547353745	0.000119
+   237	2.04456496239	0.000119
+   238	2.75764513016	0.000119
+   239	2.33547353745	0.000119
+   240	2.04456496239	0.000119
+
+Measurement: cc1
+  step	V(a)	at
+     1	1.64829909801	0.000119
+     2	0.924149811268	0.000119
+     3	0.481063902378	0.000119
+     4	1.66429092729e-08	0.000119
+     5	9.33115895663e-09	0.000119
+     6	4.85731233013e-09	0.000119
+     7	1.90855681896	0.000119
+     8	1.07006812096	0.000119
+     9	0.557021379471	0.000119
+    10	1.9270736118e-08	0.000119
+    11	1.08045004055e-08	0.000119
+    12	5.6242561719e-09	0.000119
+    13	1.54228913784	0.000119
+    14	0.851921141148	0.000119
+    15	0.331914424896	0.000119
+    16	1.55725246032e-08	0.000119
+    17	8.60186499807e-09	0.000119
+    18	3.35134675566e-09	0.000119
+    19	1.78580844402	0.000119
+    20	0.986435055733	0.000119
+    21	0.384321957827	0.000119
+    22	1.80313435294e-08	0.000119
+    23	9.9600541148e-09	0.000119
+    24	3.88050658273e-09	0.000119
+    25	1.66988933086	0.000119
+    26	0.939126729965	0.000119
+    27	0.489779382944	0.000119
+    28	1.72014953392e-08	0.000119
+    29	9.67392477236e-09	0.000119
+    30	5.04520691891e-09	0.000119
+    31	1.93355607986	0.000119
+    32	1.08740985394	0.000119
+    33	0.567112982273	0.000119
+    34	1.99175200777e-08	0.000119
+    35	1.1201386485e-08	0.000119
+    36	5.84181858443e-09	0.000119
+    37	1.56319057941	0.000119
+    38	0.865992546082	0.000119
+    39	0.338141798973	0.000119
+    40	1.61023940848e-08	0.000119
+    41	8.92057006041e-09	0.000119
+    42	3.48319129095e-09	0.000119
+    43	1.81001019478	0.000119
+    44	1.0027282238	0.000119
+    45	0.391532599926	0.000119
+    46	1.86448758654e-08	0.000119
+    47	1.032908159e-08	0.000119
+    48	4.03316890996e-09	0.000119
+    49	4.74909734726	0.000119
+    50	4.74801492691	0.000119
+    51	4.74572535368	0.000119
+    52	4.7951544957e-08	0.000119
+    53	4.7940613257e-08	0.000119
+    54	4.79175135126e-08	0.000119
+    55	5.49895477295	0.000119
+    56	5.4977016449	0.000119
+    57	5.4950504303	0.000119
+    58	5.55228396593e-08	0.000119
+    59	5.55101848931e-08	0.000119
+    60	5.54834365118e-08	0.000119
+    61	4.74900245667	0.000119
+    62	4.74780607224	0.000119
+    63	4.74232491292	0.000119
+    64	4.79505857243e-08	0.000119
+    65	4.7938502945e-08	0.000119
+    66	4.78839035882e-08	0.000119
+    67	5.4988451004	0.000119
+    68	5.49745988846	0.000119
+    69	5.49111335832	0.000119
+    70	5.55217312126e-08	0.000119
+    71	5.55077406261e-08	0.000119
+    72	5.5444519177e-08	0.000119
+    73	4.74909734726	0.000119
+    74	4.74801492691	0.000119
+    75	4.74572535368	0.000119
+    76	4.89201603671e-08	0.000119
+    77	4.89090119515e-08	0.000119
+    78	4.88854447517e-08	0.000119
+    79	5.49895477295	0.000119
+    80	5.4977016449	0.000119
+    81	5.4950504303	0.000119
+    82	5.66443993932e-08	0.000119
+    83	5.6631485279e-08	0.000119
+    84	5.66041989652e-08	0.000119
+    85	4.74900245667	0.000119
+    86	4.74780607224	0.000119
+    87	4.74232491292	0.000119
+    88	4.89191833708e-08	0.000119
+    89	4.8906859007e-08	0.000119
+    90	4.88511547562e-08	0.000119
+    91	5.4988451004	0.000119
+    92	5.49745988846	0.000119
+    93	5.49111335832	0.000119
+    94	5.66432660776e-08	0.000119
+    95	5.66289948267e-08	0.000119
+    96	5.65644944007e-08	0.000119
+    97	1.23963725567	0.000119
+    98	0.656996071339	0.000119
+    99	0.330918610096	0.000119
+   100	1.25166419451e-08	0.000119
+   101	6.63370247622e-09	0.000119
+   102	3.34129190982e-09	0.000119
+   103	1.43536949158	0.000119
+   104	0.760732293129	0.000119
+   105	0.383168905973	0.000119
+   106	1.44929543922e-08	0.000119
+   107	7.68112951022e-09	0.000119
+   108	3.86886434001e-09	0.000119
+   109	1.15016400814	0.000119
+   110	0.602359890938	0.000119
+   111	0.225857391953	0.000119
+   112	1.1613228601e-08	0.000119
+   113	6.08203976071e-09	0.000119
+   114	2.28048668838e-09	0.000119
+   115	1.33176875114	0.000119
+   116	0.697469294071	0.000119
+   117	0.26151907444	0.000119
+   118	1.34468969293e-08	0.000119
+   119	7.04236180482e-09	0.000119
+   120	2.6405635456e-09	0.000119
+   121	1.25180947781	0.000119
+   122	0.664530217648	0.000119
+   123	0.335019528866	0.000119
+   124	1.2894862067e-08	0.000119
+   125	6.84531187289e-09	0.000119
+   126	3.45102901811e-09	0.000119
+   127	1.44946360588	0.000119
+   128	0.769456088543	0.000119
+   129	0.387917339802	0.000119
+   130	1.49308938546e-08	0.000119
+   131	7.92615040268e-09	0.000119
+   132	3.99592803291e-09	0.000119
+   133	1.16174840927	0.000119
+   134	0.60936075449	0.000119
+   135	0.228723719716	0.000119
+   136	1.19671454968e-08	0.000119
+   137	6.27701224332e-09	0.000119
+   138	2.35607822141e-09	0.000119
+   139	1.34518229961	0.000119
+   140	0.70557564497	0.000119
+   141	0.26483798027	0.000119
+   142	1.38566944585e-08	0.000119
+   143	7.26811943963e-09	0.000119
+   144	2.72809042023e-09	0.000119
+   145	1.06683909893	0.000119
+   146	0.552629292011	0.000119
+   147	0.274872153997	0.000119
+   148	0.89045804739	0.000119
+   149	0.461262792349	0.000119
+   150	0.229427397251	0.000119
+   151	1.2352874279	0.000119
+   152	0.639886558056	0.000119
+   153	0.31827300787	0.000119
+   154	1.03105676174	0.000119
+   155	0.534093797207	0.000119
+   156	0.265652775764	0.000119
+   157	0.986333668232	0.000119
+   158	0.505600214005	0.000119
+   159	0.186852410436	0.000119
+   160	0.823262572289	0.000119
+   161	0.422009050846	0.000119
+   162	0.155959993601	0.000119
+   163	1.14207053185	0.000119
+   164	0.585431814194	0.000119
+   165	0.216355413198	0.000119
+   166	0.953251421452	0.000119
+   167	0.488642066717	0.000119
+   168	0.18058526516	0.000119
+   169	1.08222544193	0.000119
+   170	0.561730563641	0.000119
+   171	0.279703855515	0.000119
+   172	0.906267285347	0.000119
+   173	0.470399230719	0.000119
+   174	0.234227031469	0.000119
+   175	1.25310313702	0.000119
+   176	0.650424838066	0.000119
+   177	0.323867619038	0.000119
+   178	1.04936206341	0.000119
+   179	0.544672787189	0.000119
+   180	0.271210253239	0.000119
+   181	1.00087440014	0.000119
+   182	0.514021813869	0.000119
+   183	0.190202653408	0.000119
+   184	0.838143050671	0.000119
+   185	0.430447399616	0.000119
+   186	0.159277752042	0.000119
+   187	1.15890717506	0.000119
+   188	0.595183134079	0.000119
+   189	0.220234662294	0.000119
+   190	0.970481395721	0.000119
+   191	0.498412787914	0.000119
+   192	0.184426873922	0.000119
+   193	2.41729259491	0.000119
+   194	2.03011775017	0.000119
+   195	1.81343388557	0.000119
+   196	2.44074520594e-08	0.000119
+   197	2.04981400742e-08	0.000119
+   198	1.83102777385e-08	0.000119
+   199	2.79897046089	0.000119
+   200	2.35066270828	0.000119
+   201	2.09976553917	0.000119
+   202	2.82612599989e-08	0.000119
+   203	2.37346888809e-08	0.000119
+   204	2.12013748779e-08	0.000119
+   205	2.35783600807	0.000119
+   206	1.99381113052	0.000119
+   207	1.74361896515	0.000119
+   208	2.38071198311e-08	0.000119
+   209	2.01315515369e-08	0.000119
+   210	1.76053553957e-08	0.000119
+   211	2.73012590408	0.000119
+   212	2.3086233139	0.000119
+   213	2.01892709732	0.000119
+   214	2.75661378168e-08	0.000119
+   215	2.3310217756e-08	0.000119
+   216	2.0385147792e-08	0.000119
+   217	2.44102835655	0.000119
+   218	2.05339837074	0.000119
+   219	1.83590686321	0.000119
+   220	2.51449812083e-08	0.000119
+   221	2.11520134741e-08	0.000119
+   222	1.89116384774e-08	0.000119
+   223	2.82645392418	0.000119
+   224	2.37761926651	0.000119
+   225	2.12578701973	0.000119
+   226	2.91152417731e-08	0.000119
+   227	2.44918041403e-08	0.000119
+   228	2.18976854427e-08	0.000119
+   229	2.38158416748	0.000119
+   230	2.01698422432	0.000119
+   231	1.7657469511	0.000119
+   232	2.45326479131e-08	0.000119
+   233	2.07769108584e-08	0.000119
+   234	1.81889223683e-08	0.000119
+   235	2.75762367249	0.000119
+   236	2.33545541763	0.000119
+   237	2.04454922676	0.000119
+   238	2.84062231515e-08	0.000119
+   239	2.40574760113e-08	0.000119
+   240	2.10608579465e-08	0.000119
+
+Measurement: cc2
+  step	V(b)	at
+     1	1.66429092729e-08	0.000119
+     2	9.33115895663e-09	0.000119
+     3	4.85731233013e-09	0.000119
+     4	1.64829909801	0.000119
+     5	0.924149811268	0.000119
+     6	0.481063902378	0.000119
+     7	1.9270736118e-08	0.000119
+     8	1.08045004055e-08	0.000119
+     9	5.6242561719e-09	0.000119
+    10	1.90855681896	0.000119
+    11	1.07006812096	0.000119
+    12	0.557021379471	0.000119
+    13	1.55725246032e-08	0.000119
+    14	8.60186499807e-09	0.000119
+    15	3.35134675566e-09	0.000119
+    16	1.54228913784	0.000119
+    17	0.851921141148	0.000119
+    18	0.331914424896	0.000119
+    19	1.80313435294e-08	0.000119
+    20	9.9600541148e-09	0.000119
+    21	3.88050658273e-09	0.000119
+    22	1.78580844402	0.000119
+    23	0.986435055733	0.000119
+    24	0.384321957827	0.000119
+    25	1.72014953392e-08	0.000119
+    26	9.67392477236e-09	0.000119
+    27	5.04520691891e-09	0.000119
+    28	1.66988933086	0.000119
+    29	0.939126729965	0.000119
+    30	0.489779382944	0.000119
+    31	1.99175200777e-08	0.000119
+    32	1.1201386485e-08	0.000119
+    33	5.84181858443e-09	0.000119
+    34	1.93355607986	0.000119
+    35	1.08740985394	0.000119
+    36	0.567112982273	0.000119
+    37	1.61023940848e-08	0.000119
+    38	8.92057006041e-09	0.000119
+    39	3.48319129095e-09	0.000119
+    40	1.56319057941	0.000119
+    41	0.865992546082	0.000119
+    42	0.338141798973	0.000119
+    43	1.86448758654e-08	0.000119
+    44	1.032908159e-08	0.000119
+    45	4.03316890996e-09	0.000119
+    46	1.81001019478	0.000119
+    47	1.0027282238	0.000119
+    48	0.391532599926	0.000119
+    49	4.7951544957e-08	0.000119
+    50	4.7940613257e-08	0.000119
+    51	4.79174936776e-08	0.000119
+    52	4.74909734726	0.000119
+    53	4.74801492691	0.000119
+    54	4.74572726392	0.000119
+    55	5.55228396593e-08	0.000119
+    56	5.55101848931e-08	0.000119
+    57	5.54834141036e-08	0.000119
+    58	5.49895477295	0.000119
+    59	5.4977016449	0.000119
+    60	5.49505261682	0.000119
+    61	4.79505857243e-08	0.000119
+    62	4.7938502945e-08	0.000119
+    63	4.78831040914e-08	0.000119
+    64	4.74900245667	0.000119
+    65	4.74780607224	0.000119
+    66	4.74240457319	0.000119
+    67	5.55217312126e-08	0.000119
+    68	5.55077406261e-08	0.000119
+    69	5.54435961948e-08	0.000119
+    70	5.4988451004	0.000119
+    71	5.49745988846	0.000119
+    72	5.49120526453	0.000119
+    73	4.89201603671e-08	0.000119
+    74	4.89090119515e-08	0.000119
+    75	4.88854234139e-08	0.000119
+    76	4.74909734726	0.000119
+    77	4.74801492691	0.000119
+    78	4.74572726392	0.000119
+    79	5.66443993932e-08	0.000119
+    80	5.6631485279e-08	0.000119
+    81	5.6604174477e-08	0.000119
+    82	5.49895477295	0.000119
+    83	5.4977016449	0.000119
+    84	5.49505261682	0.000119
+    85	4.89191833708e-08	0.000119
+    86	4.8906859007e-08	0.000119
+    87	4.88503410486e-08	0.000119
+    88	4.74900245667	0.000119
+    89	4.74780607224	0.000119
+    90	4.74240457319	0.000119
+    91	5.66432660776e-08	0.000119
+    92	5.66289948267e-08	0.000119
+    93	5.65635508065e-08	0.000119
+    94	5.4988451004	0.000119
+    95	5.49745988846	0.000119
+    96	5.49120526453	0.000119
+    97	1.25166419451e-08	0.000119
+    98	6.63370247622e-09	0.000119
+    99	3.34129190982e-09	0.000119
+   100	1.23963725567	0.000119
+   101	0.656996071339	0.000119
+   102	0.330918610096	0.000119
+   103	1.44929543922e-08	0.000119
+   104	7.68112951022e-09	0.000119
+   105	3.86886434001e-09	0.000119
+   106	1.43536949158	0.000119
+   107	0.760732293129	0.000119
+   108	0.383168905973	0.000119
+   109	1.1613228601e-08	0.000119
+   110	6.08203976071e-09	0.000119
+   111	2.28048668838e-09	0.000119
+   112	1.15016400814	0.000119
+   113	0.602359890938	0.000119
+   114	0.225857391953	0.000119
+   115	1.34468969293e-08	0.000119
+   116	7.04236180482e-09	0.000119
+   117	2.6405635456e-09	0.000119
+   118	1.33176875114	0.000119
+   119	0.697469294071	0.000119
+   120	0.26151907444	0.000119
+   121	1.2894862067e-08	0.000119
+   122	6.84531187289e-09	0.000119
+   123	3.45102901811e-09	0.000119
+   124	1.25180947781	0.000119
+   125	0.664530217648	0.000119
+   126	0.335019528866	0.000119
+   127	1.49308938546e-08	0.000119
+   128	7.92615040268e-09	0.000119
+   129	3.99592803291e-09	0.000119
+   130	1.44946360588	0.000119
+   131	0.769456088543	0.000119
+   132	0.387917339802	0.000119
+   133	1.19671454968e-08	0.000119
+   134	6.27701224332e-09	0.000119
+   135	2.35607822141e-09	0.000119
+   136	1.16174840927	0.000119
+   137	0.60936075449	0.000119
+   138	0.228723719716	0.000119
+   139	1.38566944585e-08	0.000119
+   140	7.26811943963e-09	0.000119
+   141	2.72809042023e-09	0.000119
+   142	1.34518229961	0.000119
+   143	0.70557564497	0.000119
+   144	0.26483798027	0.000119
+   145	0.89045804739	0.000119
+   146	0.461262792349	0.000119
+   147	0.229427397251	0.000119
+   148	1.06683909893	0.000119
+   149	0.552629292011	0.000119
+   150	0.274872153997	0.000119
+   151	1.03105676174	0.000119
+   152	0.534093797207	0.000119
+   153	0.265652775764	0.000119
+   154	1.2352874279	0.000119
+   155	0.639886558056	0.000119
+   156	0.31827300787	0.000119
+   157	0.823262572289	0.000119
+   158	0.422009050846	0.000119
+   159	0.155959993601	0.000119
+   160	0.986333668232	0.000119
+   161	0.505600214005	0.000119
+   162	0.186852410436	0.000119
+   163	0.953251421452	0.000119
+   164	0.488642066717	0.000119
+   165	0.18058526516	0.000119
+   166	1.14207053185	0.000119
+   167	0.585431814194	0.000119
+   168	0.216355413198	0.000119
+   169	0.906267285347	0.000119
+   170	0.470399230719	0.000119
+   171	0.234227031469	0.000119
+   172	1.08222544193	0.000119
+   173	0.561730563641	0.000119
+   174	0.279703855515	0.000119
+   175	1.04936206341	0.000119
+   176	0.544672787189	0.000119
+   177	0.271210253239	0.000119
+   178	1.25310313702	0.000119
+   179	0.650424838066	0.000119
+   180	0.323867619038	0.000119
+   181	0.838143050671	0.000119
+   182	0.430447399616	0.000119
+   183	0.159277752042	0.000119
+   184	1.00087440014	0.000119
+   185	0.514021813869	0.000119
+   186	0.190202653408	0.000119
+   187	0.970481395721	0.000119
+   188	0.498412787914	0.000119
+   189	0.184426873922	0.000119
+   190	1.15890717506	0.000119
+   191	0.595183134079	0.000119
+   192	0.220234662294	0.000119
+   193	2.44074520594e-08	0.000119
+   194	2.04981400742e-08	0.000119
+   195	1.83102777385e-08	0.000119
+   196	2.41729259491	0.000119
+   197	2.03011775017	0.000119
+   198	1.81343388557	0.000119
+   199	2.82612599989e-08	0.000119
+   200	2.37346888809e-08	0.000119
+   201	2.12013748779e-08	0.000119
+   202	2.79897046089	0.000119
+   203	2.35066270828	0.000119
+   204	2.09976553917	0.000119
+   205	2.38071198311e-08	0.000119
+   206	2.01315515369e-08	0.000119
+   207	1.76053553957e-08	0.000119
+   208	2.35783600807	0.000119
+   209	1.99381113052	0.000119
+   210	1.74361896515	0.000119
+   211	2.75661378168e-08	0.000119
+   212	2.3310217756e-08	0.000119
+   213	2.0385147792e-08	0.000119
+   214	2.73012590408	0.000119
+   215	2.3086233139	0.000119
+   216	2.01892709732	0.000119
+   217	2.51449812083e-08	0.000119
+   218	2.11520134741e-08	0.000119
+   219	1.89116384774e-08	0.000119
+   220	2.44102835655	0.000119
+   221	2.05339837074	0.000119
+   222	1.83590686321	0.000119
+   223	2.91152417731e-08	0.000119
+   224	2.44918041403e-08	0.000119
+   225	2.18976854427e-08	0.000119
+   226	2.82645392418	0.000119
+   227	2.37761926651	0.000119
+   228	2.12578701973	0.000119
+   229	2.45326479131e-08	0.000119
+   230	2.07769108584e-08	0.000119
+   231	1.81889223683e-08	0.000119
+   232	2.38158416748	0.000119
+   233	2.01698422432	0.000119
+   234	1.7657469511	0.000119
+   235	2.84062231515e-08	0.000119
+   236	2.40574760113e-08	0.000119
+   237	2.10608579465e-08	0.000119
+   238	2.75762367249	0.000119
+   239	2.33545541763	0.000119
+   240	2.04454922676	0.000119
+
+Total elapsed time: 7.043 seconds.

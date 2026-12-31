@@ -1,0 +1,26 @@
+P1G F1 F9 CC1 CC2. Only one source pull-up present. Faults 1 open active Rd, 2 wet, 3 bridge, 4 wet VBUS
+.step param rp list 56k 22k 10k
+.step param rev list 0 1
+.step param vin list 4.75 5.5
+.step param err list -1 1
+.step param tol list .99 1.01
+.step param fault 0 4 1
+Vgen s 0 PWL(0 0 1u 0 1.1u {vin})
+Rp s act {rp*(1+err*if(rp>30k,.2,.05))}
+Rplug act a {if(rev,1T,.04)}
+Rflip act b {if(rev,.04,1T)}
+R1 a 0 {if(fault==1,if(rev,5100*tol,1T),5100*tol)}
+R2 b 0 {if(fault==1,if(rev,1T,5100*tol),5100*tol)}
+C1 a 0 {12p+6.22132*.2p+1p}
+C2 b 0 {12p+3.043503*.2p}
+Ca act 0 200p
+Rwet act 0 {if(fault==2,10k,1T)}
+Rbridge a b {if(fault==3,1k,1T)}
+Rwet5 act s {if(fault==4,10k,1T)}
+Rleak1 a 0 50Meg
+Rleak2 b 0 50Meg
+.tran 0 120u 0 100n
+.meas tran active FIND V(act) AT=119u
+.meas tran cc1 FIND V(a) AT=119u
+.meas tran cc2 FIND V(b) AT=119u
+.end
