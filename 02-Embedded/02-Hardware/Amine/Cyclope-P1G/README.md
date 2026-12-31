@@ -6,7 +6,7 @@
 
 [Carte principale 90](90-fronts/KiCad/Marge/Principal.kicad_pro) · [Verrou avec surveillance 90](90-fronts/KiCad/Protege.kicad_pro) · [Deux sondes 67 de 10 kΩ](67-plages/Sonde/KiCad/Sonde.kicad_pro) · [Touches 21](21-humidite/KiCad/Limite/Touches.kicad_pro) · [Assemblage 3D](95-faisceau/Banc90.blend) · [Composants](90-fronts/ensemble.csv) · [17 fils](95-faisceau/cablage.csv)
 
-Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du faisceau et les incompatibilités de sonde](67-plages/README.md) et le [registre des preuves](10-suivi/index.html). Les versions antérieures ci-dessous documentent les arbitrages.
+Commencer par le [budget thermique actualisé](104-ailettes/README.md), les [limites thermiques](65-tempe/README.md), les [défauts du faisceau et les incompatibilités de sonde](67-plages/README.md) et le [registre des preuves](10-suivi/index.html). Les versions antérieures ci-dessous documentent les arbitrages.
 
 **Ne pas mélanger les révisions.** Depuis le lot 85, J4.6 et J1.6 portent INH. Le montage 77 avec verrou 80 et maquette 82 est historique. Consulter le [contrôle de compatibilité et le retrait USB](94-retrait/README.md).
 
@@ -142,5 +142,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |101 · [Retour du verrou](101-retour/README.md)|80 cas et trois cartes KiCad|Aucun redémarrage simulé pendant la reprise. Nouvel appui efficace après disparition du défaut.|
 |102 · [Point milieu commun](102-milieu/README.md)|744 cas et coupon KiCad|Une ouverture bloque encore un démarrage. Tenue impulsionnelle de R1 à qualifier.|
 |103 · [Charge du verrou](103-regulateur/README.md)|608 simulations, quatre cartes KiCad et 48 configurations de mesure|Branches séparées à essayer. Décharge de AON à vérifier.|
+|104 · [Nervures et bilan thermique](104-ailettes/README.md)|Deux maquettes Blender, quatre contrôles KiCad et 240 cas|Conserver la coque lisse. Budget de capture à vérifier sur mannequin.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
