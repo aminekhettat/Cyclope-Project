@@ -1,0 +1,9 @@
+Mode;Effet;Disposition à vérifier;Critère et preuve;État
+Microcoupure non détectée;retour de EN par V33 restant;effacement indépendant du maintien;aucun front EN ni nouvelle montée 3,3 V sans geste sur recharge et batterie;ouvert bloquant
+R311 ouvert après chargement et injection par caméra;temporisation encore haute au retour de SAFE;décharge indépendante et suppression de l’injection;rejouer à chaud et à froid avec module et nappe;ouvert bloquant
+V33 s’effondre plus vite que TEMPO;entrée 4A au-dessus du rail et injection vers U301;revoir temporisation et limiter le courant;respect des tensions recommandées et de l’injection aux broches;ouvert
+Perte SYS ou arrêt demandé sur MR;SAFE bas annule le maintien;extinction logicielle avant MR et traitement distinct du défaut;chronogramme avec LDO et ESP sous charge;ouvert
+Armement de la caméra avant délai disponible;maintien incomplet;interdire la mise en service précoce;vérifier le délai réel et la décharge avant activation;ouvert
+Fuite inverse de D311 à chaud;EN insuffisant au lancement ou oscillation;mesurer température humidité et tension;EN haut au moins 1,2 V pendant départ;ouvert
+D311 en court-circuit ou Q311 passant;liaison entre sources et perte de blocage;essais limités en courant;aucune réactivation après défaut simple;ouvert
+Coupure thermique du convertisseur ou ESD;reprise autonome ou perte de la mémoire;rejouer défauts PG y compris fenêtre initiale et IEC 61000-4-2;pas de reprise sans réarmement;ouvert

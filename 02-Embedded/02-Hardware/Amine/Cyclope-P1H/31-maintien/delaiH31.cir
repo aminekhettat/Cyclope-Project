@@ -1,0 +1,41 @@
+* H30 VALID high via R302, delayed fall held on 4A. 4B held high for forced stop.
+.step param run list 5m 20m 50m 100m 200m 500m
+.step param cap list .6u 1.2u
+.step param corner 0 7 1
+.param vv=if(mod(corner,2),3.135,3.465)
+.param factor=if(mod(corner,4)<2,.99,1.01)
+.param low=if(corner<4,.4,.2)
+.param high=if(corner<4,.7,.5)
+.param bias=if(corner<4,1u,-1u)
+.param trip=2m+run
+Vbus bus 0 {vv}
+Vpulse command 0 pulse(0 1 2m 10n 10n {run} 2)
+Bdrive drive 0 V=if(V(command)>.5,3.06,.1)
+R89 drive en 161600
+R85 en 0 135630
+Ileak en 0 1u
+Cen en 0 100p
+Bstop stop 0 V=1-V(command)
+R302 bus valid 10100
+Svalid valid 0 stop 0 mos
+.model mos SW(Ron=1 Roff=1T Vt=.5)
+R311 valid timer {39000*factor}
+C302 timer 0 {cap}
+R312 timer a 10k
+Iinput a 0 {bias}
+Ca a 0 10p
+Sdelay bus q a 0 sch
+.model sch SW(Ron=1 Roff=1T Vt={vv*(high+low)/2} Vh={vv*(high-low)/2})
+Rq q 0 100k
+Bhold out 0 V=if(V(q)>1,vv-.1,0)
+Rout out y 100
+Bdiode y en I=max((V(y,en)-.9)/40,0)
+.tran 0 {trip+150m} 0 20u
+.meas tran ton find V(en) at={trip-50u}
+.meas tran validmin min V(valid) from=2.001m to={trip-50u}
+.meas tran reserve find V(en) at={trip+10m}
+.meas tran armed find V(q) at={trip-50u}
+.meas tran duration trig V(command) val=.5 fall=1 targ V(en) val=1.03 fall=1
+.meas tran off find V(en) at={trip+149m}
+.meas tran load max I(Rout) from={trip} to={trip+100m}
+.end

@@ -1,0 +1,21 @@
+* cold start V33 absent, hold output at 0. D311 leakage returns via R313
+.step param supply list 3.16 3.7 4.8
+.step param ir list 0 5n 300n 500n 1u 2u 5u 10u 20u
+.step param scenario 0 3 1
+Vdrive drive 0 pulse(.1 {supply-.1} .1m 10n 10n 1m 4m)
+R89 drive en 161600
+R85 en 0 135630
+Ileak en 0 {if(scenario<2,1u,-1u)}
+Cen en 0 100p
+Cj base en 2.5p
+R313 base 0 100k
+Bdiode base en I=max((V(base,en)-.12)/40,0)-ir*limit(V(en,base)/.1,0,1)
+* Off gate output and Q311 body diode represented by alternative sinks
+Rpath base 0 {if(mod(scenario,2),1T,100)}
+Cbase base 0 640p
+.tran 0 2m 0 500n
+.meas tran high min V(en) from=.2m to=1m
+.meas tran pre max V(en) from=1u to=90u
+.meas tran after max V(en) from=1.5m to=2m
+.meas tran phantom max V(base) from=.2m to=1m
+.end

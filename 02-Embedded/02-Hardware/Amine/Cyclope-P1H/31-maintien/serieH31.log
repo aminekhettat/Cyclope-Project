@@ -1,0 +1,1759 @@
+LTspice 26.2.1 for Windows
+Circuit: serieH31.cir
+Start Time: Thu Dec 31 14:23:59 2026
+
+.step waitoff=0.0001 mode=0 fall=2e-05 corner=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Instance "M311": Length shorter than recommended for a level 1 MOSFET.
+Instance "M311": Width narrower than recommended for a level 1 MOSFET.
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=0 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=0 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=0 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=0 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=0 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=1 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=1 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=1 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=1 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=1 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=1 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=2 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=2 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=2 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=2 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=2 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=2 fall=2e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=0 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=0 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=0 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=0 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=0 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=0 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=1 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=1 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=1 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=1 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=1 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=1 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=2 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=2 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=2 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=2 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=2 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=2 fall=0.002 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=0 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=0 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=0 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=0 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=0 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=0 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=1 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=1 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=1 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=1 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=1 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=1 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=2 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=2 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=2 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=2 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=2 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=2 fall=0.04 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=0 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=0 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=0 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=0 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=0 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=0 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=1 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=1 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=1 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=1 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=1 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=1 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=2 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=2 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=2 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=2 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=2 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=2 fall=2e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=0 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=0 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=0 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=0 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=0 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=0 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=1 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=1 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=1 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=1 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=1 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=1 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=2 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=2 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=2 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=2 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=2 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=2 fall=0.002 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=0 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=0 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=0 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=0 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=0 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=0 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=1 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=1 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=1 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=1 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=1 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=1 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=2 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=2 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=2 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=2 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=2 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=2 fall=0.04 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=0 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=0 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=0 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=0 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=0 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=0 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=1 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=1 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=1 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=1 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=1 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=1 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=2 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=2 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=2 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=2 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=2 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=2 fall=2e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=0 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=0 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=0 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=0 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=0 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=0 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=1 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=1 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=1 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=1 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=1 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=1 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=2 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=2 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=2 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=2 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=2 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=2 fall=0.002 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=0 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=0 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=0 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=0 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=0 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=0 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=1 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=1 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=1 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=1 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=1 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=1 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=2 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=2 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=2 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=2 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=2 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=2 fall=0.04 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=0 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=0 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=0 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=0 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=0 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=0 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=1 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=1 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=1 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=1 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=1 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=1 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=2 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=2 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=2 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=2 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=2 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=2 fall=2e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=0 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=0 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=0 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=0 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=0 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=0 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=1 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=1 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=1 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=1 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=1 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=1 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=2 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=2 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=2 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=2 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=2 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=2 fall=0.002 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=0 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=0 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=0 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=0 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=0 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=0 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=1 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=1 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=1 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=1 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=1 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=1 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.0001 mode=2 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.001 mode=2 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.005 mode=2 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.02 mode=2 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.05 mode=2 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step waitoff=0.2 mode=2 fall=0.04 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+serieH31.cir
+
+
+Measurement: peak
+  step	MAX(V(en))	FROM	TO
+     1	0.23685248355	0.00210379746835	0.005105
+     2	0.239487438205	0.00300379746835	0.006005
+     3	0.239695511957	0.00700379746835	0.010005
+     4	0.24007607468	0.0220037974684	0.025005
+     5	0.240070903429	0.0520037974684	0.055005
+     6	0.240056586041	0.202003797468	0.205005
+     7	0.235365763712	0.00210379746835	0.005105
+     8	0.237343289952	0.00300379746835	0.006005
+     9	0.237343960109	0.00700379746835	0.010005
+    10	0.237345394525	0.0220037974684	0.025005
+    11	0.237347901034	0.0520037974684	0.055005
+    12	0.23735533899	0.202003797468	0.205005
+    13	0.236378266044	0.00210379746835	0.005105
+    14	0.221022662834	0.00300379746835	0.006005
+    15	0.260363605203	0.00700379746835	0.010005
+    16	0.221165914644	0.0220037974684	0.025005
+    17	0.221206893709	0.0520037974684	0.055005
+    18	0.221321616858	0.202003797468	0.205005
+    19	0.28579624014	0.00210379746835	0.005105
+    20	0.220008526869	0.00300379746835	0.006005
+    21	0.238315909357	0.00700379746835	0.010005
+    22	0.241416721622	0.0220037974684	0.025005
+    23	0.2414167402	0.0520037974684	0.055005
+    24	0.241416750584	0.202003797468	0.205005
+    25	0.223877531451	0.00210379746835	0.005105
+    26	0.242619561759	0.00300379746835	0.006005
+    27	0.237811681767	0.00700379746835	0.010005
+    28	0.237811680033	0.0220037974684	0.025005
+    29	0.237811662005	0.0520037974684	0.055005
+    30	0.237811637537	0.202003797468	0.205005
+    31	2.42155480385	0.00210379746835	0.005105
+    32	1.32126820087	0.00300379746835	0.006005
+    33	0.241575101491	0.00700379746835	0.010005
+    34	0.224636611687	0.0220037974684	0.025005
+    35	0.224638696564	0.0520037974684	0.055005
+    36	0.224719588178	0.202003797468	0.205005
+    37	0.282307789112	0.00210379746835	0.005105
+    38	0.245436673171	0.00300379746835	0.006005
+    39	0.249385476178	0.00700379746835	0.010005
+    40	0.254730031258	0.0220037974684	0.025005
+    41	0.235551723073	0.0520037974684	0.055005
+    42	0.235551700766	0.202003797468	0.205005
+    43	0.236204414437	0.00210379746835	0.005105
+    44	0.235374954507	0.00300379746835	0.006005
+    45	0.235373113188	0.00700379746835	0.010005
+    46	0.235368572481	0.0220037974684	0.025005
+    47	0.24217727365	0.0520037974684	0.055005
+    48	0.242177276979	0.202003797468	0.205005
+    49	2.41544437408	0.00210379746835	0.005105
+    50	2.42059659958	0.00300379746835	0.006005
+    51	2.41977334023	0.00700379746835	0.010005
+    52	1.32896792889	0.0220037974684	0.025005
+    53	0.226444322773	0.0520037974684	0.055005
+    54	0.226327624119	0.202003797468	0.205005
+    55	0.174118152798	0.0021025	0.005105
+    56	0.194131526748	0.0030025	0.006005
+    57	0.184237546023	0.0070025	0.010005
+    58	0.182761333675	0.0220025	0.025005
+    59	0.182763399803	0.0520025	0.055005
+    60	0.182769113136	0.2020025	0.205005
+    61	0.192828016938	0.0021025	0.005105
+    62	0.181473740589	0.0030025	0.006005
+    63	0.181473789509	0.0070025	0.010005
+    64	0.181473747848	0.0220025	0.025005
+    65	0.18147367307	0.0520025	0.055005
+    66	0.18147345072	0.2020025	0.205005
+    67	0.180481312244	0.0021025	0.005105
+    68	0.195536882382	0.0030025	0.006005
+    69	0.181325165263	0.0070025	0.010005
+    70	0.18811157116	0.0220025	0.025005
+    71	0.188002029563	0.0520025	0.055005
+    72	0.187695567706	0.2020025	0.205005
+    73	0.274444818226	0.0021025	0.005105
+    74	0.198553625837	0.0030025	0.006005
+    75	0.180945656506	0.0070025	0.010005
+    76	0.182696849092	0.0220025	0.025005
+    77	0.182696848897	0.0520025	0.055005
+    78	0.182696848347	0.2020025	0.205005
+    79	0.192733273759	0.0021025	0.005105
+    80	0.191428107636	0.0030025	0.006005
+    81	0.195888101998	0.0070025	0.010005
+    82	0.19588809919	0.0220025	0.025005
+    83	0.195888098611	0.0520025	0.055005
+    84	0.195888067261	0.2020025	0.205005
+    85	2.8169465065	0.0021025	0.005105
+    86	1.34006214142	0.0030025	0.006005
+    87	0.196005483226	0.0070025	0.010005
+    88	0.184625576286	0.0220025	0.025005
+    89	0.184625575251	0.0520025	0.055005
+    90	0.184625526679	0.2020025	0.205005
+    91	0.333073697907	0.0021025	0.005105
+    92	0.196880421622	0.0030025	0.006005
+    93	0.192204049645	0.0070025	0.010005
+    94	0.191987313291	0.0220025	0.025005
+    95	0.182185462101	0.0520025	0.055005
+    96	0.182185472801	0.2020025	0.205005
+    97	0.191543673509	0.0021025	0.005105
+    98	0.187815826017	0.0030025	0.006005
+    99	0.187815694904	0.0070025	0.010005
+   100	0.187815527453	0.0220025	0.025005
+   101	0.191877541684	0.0520025	0.055005
+   102	0.191877535137	0.2020025	0.205005
+   103	2.97931671143	0.0021025	0.005105
+   104	2.90612816811	0.0030025	0.006005
+   105	2.57970166206	0.0070025	0.010005
+   106	1.34757840633	0.0220025	0.025005
+   107	0.194416380283	0.0520025	0.055005
+   108	0.194423396702	0.2020025	0.205005
+   109	0.120479867634	0.00285949367089	0.0061
+   110	0.120479777455	0.00375949367089	0.007
+   111	0.120479747653	0.00775949367089	0.011
+   112	0.120479747653	0.0227594936709	0.026
+   113	0.120479747653	0.0527594936709	0.056
+   114	0.120479747653	0.202759493671	0.206
+   115	0.120479867784	0.00285949367089	0.0061
+   116	0.120479866862	0.00375949367089	0.007
+   117	0.120479866862	0.00775949367089	0.011
+   118	0.120479866862	0.0227594936709	0.026
+   119	0.120479866862	0.0527594936709	0.056
+   120	0.120479866862	0.202759493671	0.206
+   121	0.120479926467	0.00285949367089	0.0061
+   122	0.120479948819	0.00375949367089	0.007
+   123	0.120479926467	0.00775949367089	0.011
+   124	0.120479926467	0.0227594936709	0.026
+   125	0.120479926467	0.0527594936709	0.056
+   126	0.120479865724	0.202759493671	0.206
+   127	0.120483271778	0.00285949367089	0.0061
+   128	0.120483271778	0.00375949367089	0.007
+   129	0.120479747653	0.00775949367089	0.011
+   130	0.120479747653	0.0227594936709	0.026
+   131	0.120479747653	0.0527594936709	0.056
+   132	0.120479747653	0.202759493671	0.206
+   133	0.120483264327	0.00285949367089	0.0061
+   134	0.120483264327	0.00375949367089	0.007
+   135	0.120479874313	0.00775949367089	0.011
+   136	0.120479874313	0.0227594936709	0.026
+   137	0.120479874313	0.0527594936709	0.056
+   138	0.120479874313	0.202759493671	0.206
+   139	1.52924512258	0.00285949367089	0.0061
+   140	0.120479919016	0.00375949367089	0.007
+   141	0.120479926467	0.00775949367089	0.011
+   142	0.120479926467	0.0227594936709	0.026
+   143	0.120479926467	0.0527594936709	0.056
+   144	0.120479926467	0.202759493671	0.206
+   145	0.120479866862	0.00285949367089	0.0061
+   146	0.120479889214	0.00375949367089	0.007
+   147	0.120479904115	0.00775949367089	0.011
+   148	0.120479896665	0.0227594936709	0.026
+   149	0.120479747653	0.0527594936709	0.056
+   150	0.120479747653	0.202759493671	0.206
+   151	0.120479904115	0.00285949367089	0.0061
+   152	0.120479919016	0.00375949367089	0.007
+   153	0.120479889214	0.00775949367089	0.011
+   154	0.120479911566	0.0227594936709	0.026
+   155	0.120479866862	0.0527594936709	0.056
+   156	0.120479866862	0.202759493671	0.206
+   157	2.40669775009	0.00285949367089	0.0061
+   158	2.40669751167	0.00375949367089	0.007
+   159	2.40669417381	0.00775949367089	0.011
+   160	1.23523939321	0.0227594936709	0.026
+   161	0.120479926467	0.0527594936709	0.056
+   162	0.120479926467	0.202759493671	0.206
+   163	0.120483323233	0.0026	0.0061
+   164	0.120479770005	0.0035	0.007
+   165	0.120479747653	0.0075	0.011
+   166	0.120479747653	0.0225	0.026
+   167	0.120479747653	0.0525	0.056
+   168	0.120479747653	0.2025	0.206
+   169	0.120485032512	0.0026	0.0061
+   170	0.120484941357	0.0035	0.007
+   171	0.120484976551	0.0075	0.011
+   172	0.120484823746	0.0225	0.026
+   173	0.120483571554	0.0525	0.056
+   174	0.120483680561	0.2025	0.206
+   175	0.120484820485	0.0026	0.0061
+   176	0.12048473679	0.0035	0.007
+   177	0.120484154519	0.0075	0.011
+   178	0.120484477769	0.0225	0.026
+   179	0.120484188735	0.0525	0.056
+   180	0.12048433625	0.2025	0.206
+   181	0.120483271778	0.0026	0.0061
+   182	0.120484468629	0.0035	0.007
+   183	0.120479747653	0.0075	0.011
+   184	0.120479747653	0.0225	0.026
+   185	0.120479747653	0.0525	0.056
+   186	0.120479747653	0.2025	0.206
+   187	0.120484781421	0.0026	0.0061
+   188	0.120484334561	0.0035	0.007
+   189	0.120484582837	0.0075	0.011
+   190	0.120484582837	0.0225	0.026
+   191	0.120484582837	0.0525	0.056
+   192	0.120484582838	0.2025	0.206
+   193	1.8740067482	0.0026	0.0061
+   194	0.477058616536	0.0035	0.007
+   195	0.120484865389	0.0075	0.011
+   196	0.120484807534	0.0225	0.026
+   197	0.120484806742	0.0525	0.056
+   198	0.120484804681	0.2025	0.206
+   199	0.120479889214	0.0026	0.0061
+   200	0.120479904115	0.0035	0.007
+   201	0.120479881763	0.0075	0.011
+   202	0.120479874313	0.0225	0.026
+   203	0.120479747653	0.0525	0.056
+   204	0.120479747653	0.2025	0.206
+   205	0.12048473153	0.0026	0.0061
+   206	0.120484852298	0.0035	0.007
+   207	0.120483950214	0.0075	0.011
+   208	0.120484773116	0.0225	0.026
+   209	0.120483845053	0.0525	0.056
+   210	0.120483845059	0.2025	0.206
+   211	2.8736846447	0.0026	0.0061
+   212	2.80072569847	0.0035	0.007
+   213	2.47690296173	0.0075	0.011
+   214	1.25669038898	0.0225	0.026
+   215	0.120484606322	0.0525	0.056
+   216	0.120483877881	0.2025	0.206
+
+Measurement: later
+  step	V(en)	at
+     1	0.120479859412	0.003105
+     2	0.120471560891	0.004005
+     3	0.120468547056	0.008005
+     4	0.120468538274	0.023005
+     5	0.120468538305	0.053005
+     6	0.120468538388	0.203005
+     7	0.120479859412	0.003105
+     8	0.120479859412	0.004005
+     9	0.120479859412	0.008005
+    10	0.120479859412	0.023005
+    11	0.120479859412	0.053005
+    12	0.120479859412	0.203005
+    13	0.120479859412	0.003105
+    14	0.120479859412	0.004005
+    15	0.120479859412	0.008005
+    16	0.120479859412	0.023005
+    17	0.120479859412	0.053005
+    18	0.120479859412	0.203005
+    19	0.120479434257	0.003105
+    20	0.120482337102	0.004005
+    21	0.120468626939	0.008005
+    22	0.120468541366	0.023005
+    23	0.120468541366	0.053005
+    24	0.120468541365	0.203005
+    25	0.120479859412	0.003105
+    26	0.120482320887	0.004005
+    27	0.120479859412	0.008005
+    28	0.120479859412	0.023005
+    29	0.120479859412	0.053005
+    30	0.120479859412	0.203005
+    31	1.12480796655	0.003105
+    32	0.120349772608	0.004005
+    33	0.120479859412	0.008005
+    34	0.120479859412	0.023005
+    35	0.120479859412	0.053005
+    36	0.120479859412	0.203005
+    37	0.120454187748	0.003105
+    38	0.120464598914	0.004005
+    39	0.120468471179	0.008005
+    40	0.120468482459	0.023005
+    41	0.120468542829	0.053005
+    42	0.120468542829	0.203005
+    43	0.120479859412	0.003105
+    44	0.120479859412	0.004005
+    45	0.120479859412	0.008005
+    46	0.120479859412	0.023005
+    47	0.120479859412	0.053005
+    48	0.120479859412	0.203005
+    49	2.40647960892	0.003105
+    50	2.40634471626	0.004005
+    51	2.40636605252	0.008005
+    52	1.21486047118	0.023005
+    53	0.120479859412	0.053005
+    54	0.120479859412	0.203005
+    55	0.120479176316	0.003105
+    56	0.120471115773	0.004005
+    57	0.120468546276	0.008005
+    58	0.120468539945	0.023005
+    59	0.120468539955	0.053005
+    60	0.120468539981	0.203005
+    61	0.120479859412	0.003105
+    62	0.120479859412	0.004005
+    63	0.120479859412	0.008005
+    64	0.120479859412	0.023005
+    65	0.120479859412	0.053005
+    66	0.120479859412	0.203005
+    67	0.120479859412	0.003105
+    68	0.120479859412	0.004005
+    69	0.120479859412	0.008005
+    70	0.120479856969	0.023005
+    71	0.120479856735	0.053005
+    72	0.120479856057	0.203005
+    73	0.120479247236	0.003105
+    74	0.120482327676	0.004005
+    75	0.120468627587	0.008005
+    76	0.120468543135	0.023005
+    77	0.120468543135	0.053005
+    78	0.120468543135	0.203005
+    79	0.120479859412	0.003105
+    80	0.120482323794	0.004005
+    81	0.120479859412	0.008005
+    82	0.120479859412	0.023005
+    83	0.120479859412	0.053005
+    84	0.120479859412	0.203005
+    85	1.12481072004	0.003105
+    86	0.12035099763	0.004005
+    87	0.120479859479	0.008005
+    88	0.120479859412	0.023005
+    89	0.120479859412	0.053005
+    90	0.120479859412	0.203005
+    91	0.120453068072	0.003105
+    92	0.120463550302	0.004005
+    93	0.12046847341	0.008005
+    94	0.12046848338	0.023005
+    95	0.12046853862	0.053005
+    96	0.12046853862	0.203005
+    97	0.120479859412	0.003105
+    98	0.120479859412	0.004005
+    99	0.120479859412	0.008005
+   100	0.120479859412	0.023005
+   101	0.120479859412	0.053005
+   102	0.120479859412	0.203005
+   103	2.85334137971	0.003105
+   104	2.77923870376	0.004005
+   105	2.44989740354	0.008005
+   106	1.21488682511	0.023005
+   107	0.120479861956	0.053005
+   108	0.120479861949	0.203005
+   109	0.120479859412	0.0041
+   110	0.120477944613	0.005
+   111	0.120477292687	0.009
+   112	0.120477292687	0.024
+   113	0.120477292687	0.054
+   114	0.120477292687	0.204
+   115	0.120479859412	0.0041
+   116	0.120479859412	0.005
+   117	0.120479859412	0.009
+   118	0.120479859412	0.024
+   119	0.120479859412	0.054
+   120	0.120479859412	0.204
+   121	0.120479859412	0.0041
+   122	0.120479859412	0.005
+   123	0.120479859412	0.009
+   124	0.120479859412	0.024
+   125	0.120479859412	0.054
+   126	0.120479859412	0.204
+   127	0.120479859412	0.0041
+   128	0.120479859412	0.005
+   129	0.120477311313	0.009
+   130	0.120477292687	0.024
+   131	0.120477292687	0.054
+   132	0.120477292687	0.204
+   133	0.120479859412	0.0041
+   134	0.120479859412	0.005
+   135	0.120479859412	0.009
+   136	0.120479859412	0.024
+   137	0.120479859412	0.054
+   138	0.120479859412	0.204
+   139	0.120479860468	0.0041
+   140	0.120479859412	0.005
+   141	0.120479859412	0.009
+   142	0.120479859412	0.024
+   143	0.120479859412	0.054
+   144	0.120479859412	0.204
+   145	0.120473943651	0.0041
+   146	0.120476458222	0.005
+   147	0.120479795337	0.009
+   148	0.120479798317	0.024
+   149	0.120477292687	0.054
+   150	0.120477292687	0.204
+   151	0.120479859412	0.0041
+   152	0.120479859412	0.005
+   153	0.120479859412	0.009
+   154	0.120479859412	0.024
+   155	0.120479859412	0.054
+   156	0.120479859412	0.204
+   157	2.40638887314	0.0041
+   158	2.40638788843	0.005
+   159	2.36790520612	0.009
+   160	1.13293665648	0.024
+   161	0.120479859412	0.054
+   162	0.120479859412	0.204
+   163	0.12047977373	0.0041
+   164	0.120477885008	0.005
+   165	0.120477352291	0.009
+   166	0.120477344841	0.024
+   167	0.120477344841	0.054
+   168	0.120477344841	0.204
+   169	0.120479859412	0.0041
+   170	0.120479859412	0.005
+   171	0.120479859412	0.009
+   172	0.120479859412	0.024
+   173	0.120479859412	0.054
+   174	0.120479859412	0.204
+   175	0.120479859412	0.0041
+   176	0.120479859412	0.005
+   177	0.120479859412	0.009
+   178	0.120479859412	0.024
+   179	0.120479859412	0.054
+   180	0.120479859412	0.204
+   181	0.120479859412	0.0041
+   182	0.120479859412	0.005
+   183	0.120477367193	0.009
+   184	0.120477344841	0.024
+   185	0.120477344841	0.054
+   186	0.120477344841	0.204
+   187	0.120479859412	0.0041
+   188	0.120479859412	0.005
+   189	0.120479859412	0.009
+   190	0.120479859412	0.024
+   191	0.120479859412	0.054
+   192	0.120479859412	0.204
+   193	0.120479860468	0.0041
+   194	0.120479859412	0.005
+   195	0.120479859412	0.009
+   196	0.120479859412	0.024
+   197	0.120479859412	0.054
+   198	0.120479859412	0.204
+   199	0.120473280549	0.0041
+   200	0.120476283133	0.005
+   201	0.12047983706	0.009
+   202	0.12047983855	0.024
+   203	0.120477344841	0.054
+   204	0.120477344841	0.204
+   205	0.120479859412	0.0041
+   206	0.120479859412	0.005
+   207	0.120479859412	0.009
+   208	0.120479859412	0.024
+   209	0.120479859412	0.054
+   210	0.120479859412	0.204
+   211	2.77141494362	0.0041
+   212	2.69731283188	0.005
+   213	2.36797094345	0.009
+   214	1.13293719292	0.024
+   215	0.120479859412	0.054
+   216	0.120479859412	0.204
+
+Measurement: clamp
+  step	MAX(I(R312))	FROM	TO
+     1	0.000298146595014	0.002	0.005105
+     2	0.000298146595014	0.002	0.006005
+     3	0.000298146595014	0.002	0.010005
+     4	0.000298146595014	0.002	0.025005
+     5	0.000298146595014	0.002	0.055005
+     6	0.000298146595014	0.002	0.205005
+     7	0.000298145634588	0.002	0.005105
+     8	0.000298145634588	0.002	0.006005
+     9	0.000298145634588	0.002	0.010005
+    10	0.000298145634588	0.002	0.025005
+    11	0.000298145634588	0.002	0.055005
+    12	0.000298145634588	0.002	0.205005
+    13	0.000298146973364	0.002	0.005105
+    14	0.000298146973364	0.002	0.006005
+    15	0.000298146973364	0.002	0.010005
+    16	0.000298146973364	0.002	0.025005
+    17	0.000298146973364	0.002	0.055005
+    18	0.000298146973364	0.002	0.205005
+    19	0.000264810078079	0.002	0.005105
+    20	0.000264810078079	0.002	0.006005
+    21	0.000264810078079	0.002	0.010005
+    22	0.000264810078079	0.002	0.025005
+    23	0.000264810078079	0.002	0.055005
+    24	0.000264810078079	0.002	0.205005
+    25	0.000264810048975	0.002	0.005105
+    26	0.000264810078079	0.002	0.006005
+    27	0.000264810078079	0.002	0.010005
+    28	0.000264810078079	0.002	0.025005
+    29	0.000264810078079	0.002	0.055005
+    30	0.000264810078079	0.002	0.205005
+    31	0.00026481031091	0.002	0.005105
+    32	0.000264810078079	0.002	0.006005
+    33	0.000264810107183	0.002	0.010005
+    34	0.000264810107183	0.002	0.025005
+    35	0.000264810107183	0.002	0.055005
+    36	0.000264810107183	0.002	0.205005
+    37	-8.88178397263e-20	0.002	0.005105
+    38	-8.88178397263e-20	0.002	0.006005
+    39	-8.88178397263e-20	0.002	0.010005
+    40	2.35251518461e-05	0.002	0.025005
+    41	5.59415602766e-05	0.002	0.055005
+    42	5.59415602766e-05	0.002	0.205005
+    43	-4.44089198631e-20	0.002	0.005105
+    44	-4.44089198631e-20	0.002	0.006005
+    45	-4.44089198631e-20	0.002	0.010005
+    46	2.35251518461e-05	0.002	0.025005
+    47	5.59415602766e-05	0.002	0.055005
+    48	5.59415602766e-05	0.002	0.205005
+    49	-8.88178397263e-20	0.002	0.005105
+    50	-8.88178397263e-20	0.002	0.006005
+    51	-8.88178397263e-20	0.002	0.010005
+    52	2.35251518461e-05	0.002	0.025005
+    53	5.59415602766e-05	0.002	0.055005
+    54	5.59415602766e-05	0.002	0.205005
+    55	0.000298143248074	0.002	0.005105
+    56	0.000298143248074	0.002	0.006005
+    57	0.000298143248074	0.002	0.010005
+    58	0.000298143248074	0.002	0.025005
+    59	0.000298143248074	0.002	0.055005
+    60	0.000298143248074	0.002	0.205005
+    61	0.000298143189866	0.002	0.005105
+    62	0.000298143189866	0.002	0.006005
+    63	0.000298143189866	0.002	0.010005
+    64	0.000298143189866	0.002	0.025005
+    65	0.000298143189866	0.002	0.055005
+    66	0.000298143189866	0.002	0.205005
+    67	0.000298144848784	0.002	0.005105
+    68	0.000298144848784	0.002	0.006005
+    69	0.000298144848784	0.002	0.010005
+    70	0.000298144848784	0.002	0.025005
+    71	0.000298144848784	0.002	0.055005
+    72	0.000298144848784	0.002	0.205005
+    73	0.000264810078079	0.002	0.005105
+    74	0.000264810194494	0.002	0.006005
+    75	0.00026481031091	0.002	0.010005
+    76	0.00026481031091	0.002	0.025005
+    77	0.00026481031091	0.002	0.055005
+    78	0.00026481031091	0.002	0.205005
+    79	0.000264810107183	0.002	0.005105
+    80	0.000264810136287	0.002	0.006005
+    81	0.000264810048975	0.002	0.010005
+    82	0.000264810048975	0.002	0.025005
+    83	0.000264810048975	0.002	0.055005
+    84	0.000264810048975	0.002	0.205005
+    85	0.000264810048975	0.002	0.005105
+    86	0.000264810107183	0.002	0.006005
+    87	0.000264810136287	0.002	0.010005
+    88	0.000264810136287	0.002	0.025005
+    89	0.000264810136287	0.002	0.055005
+    90	0.000264810136287	0.002	0.205005
+    91	-4.44089198631e-20	0.002	0.005105
+    92	-4.44089198631e-20	0.002	0.006005
+    93	-4.44089198631e-20	0.002	0.010005
+    94	2.35251518461e-05	0.002	0.025005
+    95	5.59415602766e-05	0.002	0.055005
+    96	5.59415602766e-05	0.002	0.205005
+    97	-4.44089198631e-20	0.002	0.005105
+    98	-4.44089198631e-20	0.002	0.006005
+    99	-4.44089198631e-20	0.002	0.010005
+   100	2.35251518461e-05	0.002	0.025005
+   101	5.59415602766e-05	0.002	0.055005
+   102	5.59415602766e-05	0.002	0.205005
+   103	-4.44089198631e-20	0.002	0.005105
+   104	-4.44089198631e-20	0.002	0.006005
+   105	-4.44089198631e-20	0.002	0.010005
+   106	2.35251518461e-05	0.002	0.025005
+   107	5.59415602766e-05	0.002	0.055005
+   108	5.59415602766e-05	0.002	0.205005
+   109	0.000298146973364	0.002	0.0061
+   110	0.000298146973364	0.002	0.007
+   111	0.000298146973364	0.002	0.011
+   112	0.000298146973364	0.002	0.026
+   113	0.000298146973364	0.002	0.056
+   114	0.000298146973364	0.002	0.206
+   115	0.00029814458685	0.002	0.0061
+   116	0.00029814458685	0.002	0.007
+   117	0.00029814458685	0.002	0.011
+   118	0.00029814458685	0.002	0.026
+   119	0.00029814458685	0.002	0.056
+   120	0.00029814458685	0.002	0.206
+   121	0.000298146973364	0.002	0.0061
+   122	0.000298146973364	0.002	0.007
+   123	0.000298146973364	0.002	0.011
+   124	0.000298146973364	0.002	0.026
+   125	0.000298146973364	0.002	0.056
+   126	0.000298146973364	0.002	0.206
+   127	0.000264810048975	0.002	0.0061
+   128	0.000264810252702	0.002	0.007
+   129	0.00026481016539	0.002	0.011
+   130	0.00026481016539	0.002	0.026
+   131	0.00026481016539	0.002	0.056
+   132	0.00026481016539	0.002	0.206
+   133	0.000264810194494	0.002	0.0061
+   134	0.000264810107183	0.002	0.007
+   135	0.000264810048975	0.002	0.011
+   136	0.000264810048975	0.002	0.026
+   137	0.000264810048975	0.002	0.056
+   138	0.000264810048975	0.002	0.206
+   139	0.000264810048975	0.002	0.0061
+   140	0.000264810194494	0.002	0.007
+   141	0.00026481016539	0.002	0.011
+   142	0.00026481016539	0.002	0.026
+   143	0.00026481016539	0.002	0.056
+   144	0.00026481016539	0.002	0.206
+   145	-8.88178397263e-20	0.002	0.0061
+   146	-8.88178397263e-20	0.002	0.007
+   147	-8.88178397263e-20	0.002	0.011
+   148	2.56668645306e-05	0.002	0.026
+   149	5.59415602766e-05	0.002	0.056
+   150	5.59415602766e-05	0.002	0.206
+   151	-4.44089198631e-20	0.002	0.0061
+   152	-4.44089198631e-20	0.002	0.007
+   153	-4.44089198631e-20	0.002	0.011
+   154	2.56668645306e-05	0.002	0.026
+   155	5.59415602766e-05	0.002	0.056
+   156	5.59415602766e-05	0.002	0.206
+   157	-8.88178397263e-20	0.002	0.0061
+   158	-8.88178397263e-20	0.002	0.007
+   159	-8.88178397263e-20	0.002	0.011
+   160	2.56668645306e-05	0.002	0.026
+   161	5.59415602766e-05	0.002	0.056
+   162	5.59415602766e-05	0.002	0.206
+   163	0.000298145547276	0.002	0.0061
+   164	0.000298145547276	0.002	0.007
+   165	0.000298145547276	0.002	0.011
+   166	0.000298145547276	0.002	0.026
+   167	0.000298145547276	0.002	0.056
+   168	0.000298145547276	0.002	0.206
+   169	0.000298143335385	0.002	0.0061
+   170	0.000298143335385	0.002	0.007
+   171	0.000298143335385	0.002	0.011
+   172	0.000298143335385	0.002	0.026
+   173	0.000298143335385	0.002	0.056
+   174	0.000298143335385	0.002	0.206
+   175	0.000298145547276	0.002	0.0061
+   176	0.000298145547276	0.002	0.007
+   177	0.000298145547276	0.002	0.011
+   178	0.000298145547276	0.002	0.026
+   179	0.000298145547276	0.002	0.056
+   180	0.000298145547276	0.002	0.206
+   181	0.000264810078079	0.002	0.0061
+   182	0.000264810194494	0.002	0.007
+   183	0.000264810223598	0.002	0.011
+   184	0.000264810223598	0.002	0.026
+   185	0.000264810223598	0.002	0.056
+   186	0.000264810223598	0.002	0.206
+   187	0.000264810078079	0.002	0.0061
+   188	0.000264810078079	0.002	0.007
+   189	0.000264810107183	0.002	0.011
+   190	0.000264810107183	0.002	0.026
+   191	0.000264810107183	0.002	0.056
+   192	0.000264810107183	0.002	0.206
+   193	0.000264810048975	0.002	0.0061
+   194	0.000264810194494	0.002	0.007
+   195	0.000264810223598	0.002	0.011
+   196	0.000264810223598	0.002	0.026
+   197	0.000264810223598	0.002	0.056
+   198	0.000264810223598	0.002	0.206
+   199	-4.44089198631e-20	0.002	0.0061
+   200	-4.44089198631e-20	0.002	0.007
+   201	-4.44089198631e-20	0.002	0.011
+   202	2.56668645306e-05	0.002	0.026
+   203	5.59415566386e-05	0.002	0.056
+   204	5.59415566386e-05	0.002	0.206
+   205	-4.44089198631e-20	0.002	0.0061
+   206	-4.44089198631e-20	0.002	0.007
+   207	-4.44089198631e-20	0.002	0.011
+   208	2.56668645306e-05	0.002	0.026
+   209	5.59415602766e-05	0.002	0.056
+   210	5.59415602766e-05	0.002	0.206
+   211	-4.44089198631e-20	0.002	0.0061
+   212	-4.44089198631e-20	0.002	0.007
+   213	-4.44089198631e-20	0.002	0.011
+   214	2.56668645306e-05	0.002	0.026
+   215	5.59415566386e-05	0.002	0.056
+   216	5.59415566386e-05	0.002	0.206
+
+Measurement: beyond
+  step	MAX(V(a,bus))	FROM	TO
+     1	0.315211236477	0.002	0.005105
+     2	0.315211236477	0.002	0.006005
+     3	0.315211236477	0.002	0.010005
+     4	0.315211236477	0.002	0.025005
+     5	0.315211236477	0.002	0.055005
+     6	0.315211236477	0.002	0.205005
+     7	0.315207272768	0.002	0.005105
+     8	0.315207272768	0.002	0.006005
+     9	0.315207272768	0.002	0.010005
+    10	0.315207272768	0.002	0.025005
+    11	0.315207272768	0.002	0.055005
+    12	0.315207272768	0.002	0.205005
+    13	0.315181702375	0.002	0.005105
+    14	0.315181702375	0.002	0.006005
+    15	0.315181702375	0.002	0.010005
+    16	0.315181702375	0.002	0.025005
+    17	0.315181702375	0.002	0.055005
+    18	0.315181702375	0.002	0.205005
+    19	0.313242197037	0.002	0.005105
+    20	0.313242137432	0.002	0.006005
+    21	0.31324198842	0.002	0.010005
+    22	0.31324198842	0.002	0.025005
+    23	0.31324198842	0.002	0.055005
+    24	0.31324198842	0.002	0.205005
+    25	0.313242435455	0.002	0.005105
+    26	0.313242137432	0.002	0.006005
+    27	0.313241958618	0.002	0.010005
+    28	0.313241958618	0.002	0.025005
+    29	0.313241958618	0.002	0.055005
+    30	0.313241958618	0.002	0.205005
+    31	0.313240915537	0.002	0.005105
+    32	0.313242137432	0.002	0.006005
+    33	0.313241958618	0.002	0.010005
+    34	0.313241958618	0.002	0.025005
+    35	0.313241958618	0.002	0.055005
+    36	0.313241958618	0.002	0.205005
+    37	0.0463960170746	0.002	0.005105
+    38	0.0623717308044	0.002	0.006005
+    39	0.146384716034	0.002	0.010005
+    40	0.301176428795	0.002	0.025005
+    41	0.302797168493	0.002	0.055005
+    42	0.302797168493	0.002	0.205005
+    43	0.0463960170746	0.002	0.005105
+    44	0.0623717308044	0.002	0.006005
+    45	0.146384716034	0.002	0.010005
+    46	0.301176428795	0.002	0.025005
+    47	0.302797168493	0.002	0.055005
+    48	0.302797168493	0.002	0.205005
+    49	0.0463960170746	0.002	0.005105
+    50	0.0623717308044	0.002	0.006005
+    51	0.146384716034	0.002	0.010005
+    52	0.301176428795	0.002	0.025005
+    53	0.302797168493	0.002	0.055005
+    54	0.302797168493	0.002	0.205005
+    55	0.314926832914	0.002	0.005105
+    56	0.314926832914	0.002	0.006005
+    57	0.314926832914	0.002	0.010005
+    58	0.314926832914	0.002	0.025005
+    59	0.314926832914	0.002	0.055005
+    60	0.314926832914	0.002	0.205005
+    61	0.314940601587	0.002	0.005105
+    62	0.314940601587	0.002	0.006005
+    63	0.314940601587	0.002	0.010005
+    64	0.314940601587	0.002	0.025005
+    65	0.314940601587	0.002	0.055005
+    66	0.314940601587	0.002	0.205005
+    67	0.315066768788	0.002	0.005105
+    68	0.315066768788	0.002	0.006005
+    69	0.315066768788	0.002	0.010005
+    70	0.315066768788	0.002	0.025005
+    71	0.315066768788	0.002	0.055005
+    72	0.315066768788	0.002	0.205005
+    73	0.313241958618	0.002	0.005105
+    74	0.313242167234	0.002	0.006005
+    75	0.31324121356	0.002	0.010005
+    76	0.31324121356	0.002	0.025005
+    77	0.31324121356	0.002	0.055005
+    78	0.31324121356	0.002	0.205005
+    79	0.313241809607	0.002	0.005105
+    80	0.313242137432	0.002	0.006005
+    81	0.313243031502	0.002	0.010005
+    82	0.313243031502	0.002	0.025005
+    83	0.313243031502	0.002	0.055005
+    84	0.313243031502	0.002	0.205005
+    85	0.313243180513	0.002	0.005105
+    86	0.313242137432	0.002	0.006005
+    87	0.31324160099	0.002	0.010005
+    88	0.31324160099	0.002	0.025005
+    89	0.31324160099	0.002	0.055005
+    90	0.31324160099	0.002	0.205005
+    91	0.0463960170746	0.002	0.005105
+    92	0.0623717308044	0.002	0.006005
+    93	0.146384716034	0.002	0.010005
+    94	0.301176428795	0.002	0.025005
+    95	0.302797168493	0.002	0.055005
+    96	0.302797168493	0.002	0.205005
+    97	0.0463960170746	0.002	0.005105
+    98	0.0623717308044	0.002	0.006005
+    99	0.146384716034	0.002	0.010005
+   100	0.301176428795	0.002	0.025005
+   101	0.302797168493	0.002	0.055005
+   102	0.302797168493	0.002	0.205005
+   103	0.0463960170746	0.002	0.005105
+   104	0.0623717308044	0.002	0.006005
+   105	0.146384716034	0.002	0.010005
+   106	0.301176428795	0.002	0.025005
+   107	0.302797168493	0.002	0.055005
+   108	0.302797168493	0.002	0.205005
+   109	0.315183758736	0.002	0.0061
+   110	0.315183758736	0.002	0.007
+   111	0.315183758736	0.002	0.011
+   112	0.315183758736	0.002	0.026
+   113	0.315183758736	0.002	0.056
+   114	0.315183758736	0.002	0.206
+   115	0.315012872219	0.002	0.0061
+   116	0.315012872219	0.002	0.007
+   117	0.315012872219	0.002	0.011
+   118	0.315012872219	0.002	0.026
+   119	0.315012872219	0.002	0.056
+   120	0.315012872219	0.002	0.206
+   121	0.315183758736	0.002	0.0061
+   122	0.315183758736	0.002	0.007
+   123	0.315183758736	0.002	0.011
+   124	0.315183758736	0.002	0.026
+   125	0.315183758736	0.002	0.056
+   126	0.315183758736	0.002	0.206
+   127	0.313242137432	0.002	0.0061
+   128	0.313242167234	0.002	0.007
+   129	0.313242554665	0.002	0.011
+   130	0.313242554665	0.002	0.026
+   131	0.313242554665	0.002	0.056
+   132	0.313242554665	0.002	0.206
+   133	0.313242137432	0.002	0.0061
+   134	0.313242137432	0.002	0.007
+   135	0.313242942095	0.002	0.011
+   136	0.313242942095	0.002	0.026
+   137	0.313242942095	0.002	0.056
+   138	0.313242942095	0.002	0.206
+   139	0.313242137432	0.002	0.0061
+   140	0.313242167234	0.002	0.007
+   141	0.313242554665	0.002	0.011
+   142	0.313242554665	0.002	0.026
+   143	0.313242554665	0.002	0.056
+   144	0.313242554665	0.002	0.206
+   145	0.0641224384308	0.002	0.0061
+   146	0.0813117027283	0.002	0.007
+   147	0.170447826385	0.002	0.011
+   148	0.301283359528	0.002	0.026
+   149	0.302797168493	0.002	0.056
+   150	0.302797168493	0.002	0.206
+   151	0.0641224384308	0.002	0.0061
+   152	0.0813117027283	0.002	0.007
+   153	0.170447826385	0.002	0.011
+   154	0.301283359528	0.002	0.026
+   155	0.302797168493	0.002	0.056
+   156	0.302797168493	0.002	0.206
+   157	0.0641224384308	0.002	0.0061
+   158	0.0813117027283	0.002	0.007
+   159	0.170447826385	0.002	0.011
+   160	0.301283359528	0.002	0.026
+   161	0.302797168493	0.002	0.056
+   162	0.302797168493	0.002	0.206
+   163	0.315067738295	0.002	0.0061
+   164	0.315067738295	0.002	0.007
+   165	0.315067738295	0.002	0.011
+   166	0.315067738295	0.002	0.026
+   167	0.315067738295	0.002	0.056
+   168	0.315067738295	0.002	0.206
+   169	0.314992666245	0.002	0.0061
+   170	0.314992666245	0.002	0.007
+   171	0.314992666245	0.002	0.011
+   172	0.314992666245	0.002	0.026
+   173	0.314992666245	0.002	0.056
+   174	0.314992666245	0.002	0.206
+   175	0.315067738295	0.002	0.0061
+   176	0.315067738295	0.002	0.007
+   177	0.315067738295	0.002	0.011
+   178	0.315067738295	0.002	0.026
+   179	0.315067738295	0.002	0.056
+   180	0.315067738295	0.002	0.206
+   181	0.313242137432	0.002	0.0061
+   182	0.313242167234	0.002	0.007
+   183	0.31324338913	0.002	0.011
+   184	0.31324338913	0.002	0.026
+   185	0.31324338913	0.002	0.056
+   186	0.31324338913	0.002	0.206
+   187	0.313242137432	0.002	0.0061
+   188	0.313242137432	0.002	0.007
+   189	0.313242375851	0.002	0.011
+   190	0.313242375851	0.002	0.026
+   191	0.313242375851	0.002	0.056
+   192	0.313242375851	0.002	0.206
+   193	0.313242137432	0.002	0.0061
+   194	0.313242137432	0.002	0.007
+   195	0.31324338913	0.002	0.011
+   196	0.31324338913	0.002	0.026
+   197	0.31324338913	0.002	0.056
+   198	0.31324338913	0.002	0.206
+   199	0.0641224384308	0.002	0.0061
+   200	0.0813117027283	0.002	0.007
+   201	0.170447826385	0.002	0.011
+   202	0.301283359528	0.002	0.026
+   203	0.302797168493	0.002	0.056
+   204	0.302797168493	0.002	0.206
+   205	0.0641224384308	0.002	0.0061
+   206	0.0813117027283	0.002	0.007
+   207	0.170447826385	0.002	0.011
+   208	0.301283359528	0.002	0.026
+   209	0.302797168493	0.002	0.056
+   210	0.302797168493	0.002	0.206
+   211	0.0641224384308	0.002	0.0061
+   212	0.0813117027283	0.002	0.007
+   213	0.170447826385	0.002	0.011
+   214	0.301283359528	0.002	0.026
+   215	0.302797168493	0.002	0.056
+   216	0.302797168493	0.002	0.206
+
+Measurement: residual
+  step	V(bus)	at
+     1	0	0.0021
+     2	0	0.003
+     3	0	0.007
+     4	0	0.022
+     5	0	0.052
+     6	0	0.202
+     7	0	0.0021
+     8	0	0.003
+     9	0	0.007
+    10	0	0.022
+    11	0	0.052
+    12	0	0.202
+    13	0	0.0021
+    14	0	0.003
+    15	0	0.007
+    16	0	0.022
+    17	0	0.052
+    18	0	0.202
+    19	3.13499999046	0.0021
+    20	1.64999997616	0.003
+    21	0	0.007
+    22	0	0.022
+    23	0	0.052
+    24	0	0.202
+    25	3.13499999046	0.0021
+    26	1.64999997616	0.003
+    27	0	0.007
+    28	0	0.022
+    29	0	0.052
+    30	0	0.202
+    31	3.13499999046	0.0021
+    32	1.64999997616	0.003
+    33	0	0.007
+    34	0	0.022
+    35	0	0.052
+    36	0	0.202
+    37	3.29174995422	0.0021
+    38	3.21749997139	0.003
+    39	2.88750004768	0.007
+    40	1.64999997616	0.022
+    41	0	0.052
+    42	0	0.202
+    43	3.29174995422	0.0021
+    44	3.21749997139	0.003
+    45	2.88750004768	0.007
+    46	1.64999997616	0.022
+    47	0	0.052
+    48	0	0.202
+    49	3.29174995422	0.0021
+    50	3.21749997139	0.003
+    51	2.88750004768	0.007
+    52	1.64999997616	0.022
+    53	0	0.052
+    54	0	0.202
+    55	0	0.0021
+    56	0	0.003
+    57	0	0.007
+    58	0	0.022
+    59	0	0.052
+    60	0	0.202
+    61	0	0.0021
+    62	0	0.003
+    63	0	0.007
+    64	0	0.022
+    65	0	0.052
+    66	0	0.202
+    67	0	0.0021
+    68	0	0.003
+    69	0	0.007
+    70	0	0.022
+    71	0	0.052
+    72	0	0.202
+    73	3.13499999046	0.0021
+    74	1.64999997616	0.003
+    75	0	0.007
+    76	0	0.022
+    77	0	0.052
+    78	0	0.202
+    79	3.13499999046	0.0021
+    80	1.64999997616	0.003
+    81	0	0.007
+    82	0	0.022
+    83	0	0.052
+    84	0	0.202
+    85	3.13499999046	0.0021
+    86	1.64999997616	0.003
+    87	0	0.007
+    88	0	0.022
+    89	0	0.052
+    90	0	0.202
+    91	3.29174995422	0.0021
+    92	3.21749997139	0.003
+    93	2.88750004768	0.007
+    94	1.64999997616	0.022
+    95	0	0.052
+    96	0	0.202
+    97	3.29174995422	0.0021
+    98	3.21749997139	0.003
+    99	2.88750004768	0.007
+   100	1.64999997616	0.022
+   101	0	0.052
+   102	0	0.202
+   103	3.29174995422	0.0021
+   104	3.21749997139	0.003
+   105	2.88750004768	0.007
+   106	1.64999997616	0.022
+   107	0	0.052
+   108	0	0.202
+   109	0	0.0021
+   110	0	0.003
+   111	0	0.007
+   112	0	0.022
+   113	0	0.052
+   114	0	0.202
+   115	0	0.0021
+   116	0	0.003
+   117	0	0.007
+   118	0	0.022
+   119	0	0.052
+   120	0	0.202
+   121	0	0.0021
+   122	0	0.003
+   123	0	0.007
+   124	0	0.022
+   125	0	0.052
+   126	0	0.202
+   127	3.13499999046	0.0021
+   128	1.64999997616	0.003
+   129	0	0.007
+   130	0	0.022
+   131	0	0.052
+   132	0	0.202
+   133	3.13499999046	0.0021
+   134	1.64999997616	0.003
+   135	0	0.007
+   136	0	0.022
+   137	0	0.052
+   138	0	0.202
+   139	3.13499999046	0.0021
+   140	1.64999997616	0.003
+   141	0	0.007
+   142	0	0.022
+   143	0	0.052
+   144	0	0.202
+   145	3.29174995422	0.0021
+   146	3.21749997139	0.003
+   147	2.88750004768	0.007
+   148	1.64999997616	0.022
+   149	0	0.052
+   150	0	0.202
+   151	3.29174995422	0.0021
+   152	3.21749997139	0.003
+   153	2.88750004768	0.007
+   154	1.64999997616	0.022
+   155	0	0.052
+   156	0	0.202
+   157	3.29174995422	0.0021
+   158	3.21749997139	0.003
+   159	2.88750004768	0.007
+   160	1.64999997616	0.022
+   161	0	0.052
+   162	0	0.202
+   163	0	0.0021
+   164	0	0.003
+   165	0	0.007
+   166	0	0.022
+   167	0	0.052
+   168	0	0.202
+   169	0	0.0021
+   170	0	0.003
+   171	0	0.007
+   172	0	0.022
+   173	0	0.052
+   174	0	0.202
+   175	0	0.0021
+   176	0	0.003
+   177	0	0.007
+   178	0	0.022
+   179	0	0.052
+   180	0	0.202
+   181	3.13499999046	0.0021
+   182	1.64999997616	0.003
+   183	0	0.007
+   184	0	0.022
+   185	0	0.052
+   186	0	0.202
+   187	3.13499999046	0.0021
+   188	1.64999997616	0.003
+   189	0	0.007
+   190	0	0.022
+   191	0	0.052
+   192	0	0.202
+   193	3.13499999046	0.0021
+   194	1.64999997616	0.003
+   195	0	0.007
+   196	0	0.022
+   197	0	0.052
+   198	0	0.202
+   199	3.29174995422	0.0021
+   200	3.21749997139	0.003
+   201	2.88750004768	0.007
+   202	1.64999997616	0.022
+   203	0	0.052
+   204	0	0.202
+   205	3.29174995422	0.0021
+   206	3.21749997139	0.003
+   207	2.88750004768	0.007
+   208	1.64999997616	0.022
+   209	0	0.052
+   210	0	0.202
+   211	3.29174995422	0.0021
+   212	3.21749997139	0.003
+   213	2.88750004768	0.007
+   214	1.64999997616	0.022
+   215	0	0.052
+   216	0	0.202
+
+Total elapsed time: 16.221 seconds.

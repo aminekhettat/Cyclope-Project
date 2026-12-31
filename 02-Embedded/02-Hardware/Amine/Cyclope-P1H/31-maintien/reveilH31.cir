@@ -1,0 +1,44 @@
+* U301 4Y = timer AND armed, BAS116H approximated. Whole latch off for return
+.step param ghost list 0 .31 1.5 2.5
+.step param hold list .14 .56
+.step param vf list .12 .28 .37
+.step param rc list .6 1.2
+.step param condition list 0 1 2
+.param s=4.8 rise=5u resume=3m lat=20u
+Vsys sys 0 PWL(0 4.8 2m 4.8 2.001m 0 3m 0 3.005m 4.8)
+Vbus bus 0 PWL(0 3.3 2m 3.3 4m {ghost})
+Bdrive drive 0 V=if(time<2m,V(sys)-.1,if(V(sys)<2,V(sys),.1))
+Vsafe nr 0 PWL(0 4.7 2m 4.7 2.001m .3 {resume+hold} .3 {resume+hold+1u} 4.7)
+Vstop stop 0 pulse(0 1 2m 1n 1n 2 4)
+R89 drive en 158400
+R85 en 0 138370
+Ileak 0 en 1u
+Cen en 0 100p
+R302 bus valid 10k
+Svalid valid 0 stop 0 mos
+R311 valid timer {if(condition==1,1T,39390)}
+C302 timer 0 {rc*1u}
+R312 timer a 10k
+Bclamp a bus I=max((V(a,bus)-.3)/50,0)
+R314 nr gate 1k
+Ileak2 0 a {if(condition==2,1u,0)}
+R313 base 0 100k
+.model mos SW(Ron=1 Roff=1T Vt=.75)
+Cgs gate base 500p
+Cgd gate y 29p
+Cds y base 140p
+M311 y gate base 0 block W=1u L=1u
+.model block NMOS(Level=1 Vto=.30 Kp=12 Rd=.01 Rs=.01 Is=1p)
+Dbody base y body
+.model body D(Is=1p Rs=2)
+Ca a 0 20p
+Bhold out 0 V=if(V(a)>.20*V(bus),V(bus),0)
+Rout out y 100
+Bdiode base en I=max((V(base,en)-vf)/40,0)
+Cj base en 2.5p
+.save V(en) V(a) V(bus) V(base) V(gate) I(R312)
+.tran 0 {resume+hold+5m} 0 20u
+.meas tran peak max V(en) from={resume+hold-10u} to={resume+hold+5m}
+.meas tran later find V(en) at={resume+hold+1m}
+.meas tran timer find V(a) at={resume+hold}
+.end

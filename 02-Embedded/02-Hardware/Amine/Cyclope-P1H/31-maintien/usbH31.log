@@ -1,0 +1,457 @@
+LTspice 26.2.1 for Windows
+Circuit: usbH31.cir
+Start Time: Thu Dec 31 14:24:50 2026
+
+.step ghost=0 hold=0.1 rc=0.6 condition=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Instance "M311": Length shorter than recommended for a level 1 MOSFET.
+Instance "M311": Width narrower than recommended for a level 1 MOSFET.
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.1 rc=0.6 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.1 rc=0.6 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.1 rc=0.6 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.14 rc=0.6 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.14 rc=0.6 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.14 rc=0.6 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.14 rc=0.6 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.56 rc=0.6 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.56 rc=0.6 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.56 rc=0.6 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.56 rc=0.6 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.1 rc=1.2 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.1 rc=1.2 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.1 rc=1.2 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.1 rc=1.2 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.14 rc=1.2 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.14 rc=1.2 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.14 rc=1.2 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.14 rc=1.2 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.56 rc=1.2 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.56 rc=1.2 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.56 rc=1.2 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.56 rc=1.2 condition=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.1 rc=0.6 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.1 rc=0.6 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.1 rc=0.6 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.1 rc=0.6 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.14 rc=0.6 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.14 rc=0.6 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.14 rc=0.6 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.14 rc=0.6 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.56 rc=0.6 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.56 rc=0.6 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.56 rc=0.6 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.56 rc=0.6 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.1 rc=1.2 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.1 rc=1.2 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.1 rc=1.2 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.1 rc=1.2 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.14 rc=1.2 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.14 rc=1.2 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.14 rc=1.2 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.14 rc=1.2 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.56 rc=1.2 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.56 rc=1.2 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.56 rc=1.2 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.56 rc=1.2 condition=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.1 rc=0.6 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.1 rc=0.6 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.1 rc=0.6 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.1 rc=0.6 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.14 rc=0.6 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.14 rc=0.6 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.14 rc=0.6 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.14 rc=0.6 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.56 rc=0.6 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.56 rc=0.6 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.56 rc=0.6 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.56 rc=0.6 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.1 rc=1.2 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.1 rc=1.2 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.1 rc=1.2 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.1 rc=1.2 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.14 rc=1.2 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.14 rc=1.2 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.14 rc=1.2 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.14 rc=1.2 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0 hold=0.56 rc=1.2 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=0.31 hold=0.56 rc=1.2 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=1.5 hold=0.56 rc=1.2 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step ghost=2.5 hold=0.56 rc=1.2 condition=2
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+usbH31.cir
+
+
+Measurement: peak
+  step	MAX(V(en))	FROM	TO
+     1	0.123926922679	0.10299	0.108
+     2	0.123928233981	0.10299	0.108
+     3	0.123929426074	0.10299	0.108
+     4	0.123925566673	0.10299	0.108
+     5	0.123926922679	0.14299	0.148
+     6	0.123928233981	0.14299	0.148
+     7	0.123929426074	0.14299	0.148
+     8	0.123925566673	0.14299	0.148
+     9	0.123926922679	0.56299	0.568
+    10	0.123928233981	0.56299	0.568
+    11	0.123929426074	0.56299	0.568
+    12	0.123925566673	0.56299	0.568
+    13	0.123926922679	0.10299	0.108
+    14	0.144300043583	0.10299	0.108
+    15	1.30201220512	0.10299	0.108
+    16	0.123929738998	0.10299	0.108
+    17	0.123926922679	0.14299	0.148
+    18	0.123931050301	0.14299	0.148
+    19	0.123927436769	0.14299	0.148
+    20	0.123929738998	0.14299	0.148
+    21	0.123926922679	0.56299	0.568
+    22	0.123931050301	0.56299	0.568
+    23	0.123927436769	0.56299	0.568
+    24	0.123929738998	0.56299	0.568
+    25	0.123926922679	0.10299	0.108
+    26	0.144300043583	0.10299	0.108
+    27	1.30201220512	0.10299	0.108
+    28	2.262560606	0.10299	0.108
+    29	0.123926922679	0.14299	0.148
+    30	0.144300043583	0.14299	0.148
+    31	1.30201220512	0.14299	0.148
+    32	2.262560606	0.14299	0.148
+    33	0.123926922679	0.56299	0.568
+    34	0.144300043583	0.56299	0.568
+    35	1.30201220512	0.56299	0.568
+    36	2.262560606	0.56299	0.568
+    37	0.123926922679	0.10299	0.108
+    38	0.144300043583	0.10299	0.108
+    39	1.30201220512	0.10299	0.108
+    40	2.262560606	0.10299	0.108
+    41	0.123926922679	0.14299	0.148
+    42	0.144300043583	0.14299	0.148
+    43	1.30201220512	0.14299	0.148
+    44	2.262560606	0.14299	0.148
+    45	0.123926922679	0.56299	0.568
+    46	0.144300043583	0.56299	0.568
+    47	1.30201220512	0.56299	0.568
+    48	2.262560606	0.56299	0.568
+    49	0.123926922679	0.10299	0.108
+    50	0.144300043583	0.10299	0.108
+    51	0.123927086592	0.10299	0.108
+    52	0.12392681092	0.10299	0.108
+    53	0.123926922679	0.14299	0.148
+    54	0.123926974833	0.14299	0.148
+    55	0.123927086592	0.14299	0.148
+    56	0.12392681092	0.14299	0.148
+    57	0.123926922679	0.56299	0.568
+    58	0.123926974833	0.56299	0.568
+    59	0.123927086592	0.56299	0.568
+    60	0.12392681092	0.56299	0.568
+    61	0.123926922679	0.10299	0.108
+    62	0.144300043583	0.10299	0.108
+    63	1.30201220512	0.10299	0.108
+    64	0.123929448426	0.10299	0.108
+    65	0.123926922679	0.14299	0.148
+    66	0.144300043583	0.14299	0.148
+    67	0.123928934336	0.14299	0.148
+    68	0.123929448426	0.14299	0.148
+    69	0.123926922679	0.56299	0.568
+    70	0.123929664493	0.56299	0.568
+    71	0.123928934336	0.56299	0.568
+    72	0.123929448426	0.56299	0.568
+
+Measurement: later
+  step	V(en)	at
+     1	0.1204798485	0.104
+     2	0.120479832756	0.104
+     3	0.120479910825	0.104
+     4	0.120479860367	0.104
+     5	0.1204798485	0.144
+     6	0.120479832756	0.144
+     7	0.120479910825	0.144
+     8	0.120479860367	0.144
+     9	0.1204798485	0.564
+    10	0.120479832757	0.564
+    11	0.120479910824	0.564
+    12	0.120479860367	0.564
+    13	0.1204798485	0.104
+    14	0.12047987278	0.104
+    15	0.120443930041	0.104
+    16	0.120479872338	0.104
+    17	0.1204798485	0.144
+    18	0.120479829307	0.144
+    19	0.120479861757	0.144
+    20	0.120479872338	0.144
+    21	0.1204798485	0.564
+    22	0.120479829312	0.564
+    23	0.120479861757	0.564
+    24	0.120479872338	0.564
+    25	0.1204798485	0.104
+    26	0.120479872779	0.104
+    27	1.1465547897	0.104
+    28	2.14366661118	0.104
+    29	0.1204798485	0.144
+    30	0.12047987278	0.144
+    31	1.14655478969	0.144
+    32	2.14366661118	0.144
+    33	0.1204798485	0.564
+    34	0.120479872778	0.564
+    35	1.14655484912	0.564
+    36	2.14366661124	0.564
+    37	0.1204798485	0.104
+    38	0.120479872779	0.104
+    39	1.1465547897	0.104
+    40	2.14366661118	0.104
+    41	0.1204798485	0.144
+    42	0.120479872779	0.144
+    43	1.1465547897	0.144
+    44	2.14366661118	0.144
+    45	0.1204798485	0.564
+    46	0.120479872778	0.564
+    47	1.14655484912	0.564
+    48	2.14366661124	0.564
+    49	0.1204798485	0.104
+    50	0.12047987278	0.104
+    51	0.120479866181	0.104
+    52	0.12047990795	0.104
+    53	0.1204798485	0.144
+    54	0.120479922777	0.144
+    55	0.120479866181	0.144
+    56	0.12047990795	0.144
+    57	0.1204798485	0.564
+    58	0.120479922777	0.564
+    59	0.120479866181	0.564
+    60	0.12047990795	0.564
+    61	0.1204798485	0.104
+    62	0.12047987278	0.104
+    63	1.1465547897	0.104
+    64	0.120479891343	0.104
+    65	0.1204798485	0.144
+    66	0.12047987278	0.144
+    67	0.120479850194	0.144
+    68	0.120479891343	0.144
+    69	0.1204798485	0.564
+    70	0.120479864863	0.564
+    71	0.120479850194	0.564
+    72	0.120479891343	0.564
+
+Measurement: timer
+  step	V(a)	at
+     1	0.00962510891259	0.103
+     2	0.0166757609695	0.103
+     3	0.0362719856203	0.103
+     4	0.0455917343497	0.103
+     5	0.00177180278115	0.143
+     6	0.00309498701245	0.143
+     7	0.00679937098175	0.143
+     8	0.00859654601663	0.143
+     9	3.39638872582e-11	0.563
+    10	3.09969582304e-05	0.563
+    11	0.000149985135067	0.563
+    12	0.000249975157203	0.563
+    13	0.0799647420645	0.103
+    14	0.138352185488	0.103
+    15	0.300892919302	0.103
+    16	0.380111247301	0.103
+    17	0.0343081504107	0.143
+    18	0.0593764483929	0.143
+    19	0.129181027412	0.143
+    20	0.163226023316	0.143
+    21	4.74935040984e-06	0.563
+    22	3.92122165067e-05	0.563
+    23	0.000167847043485	0.563
+    24	0.000272536126431	0.563
+    25	0.299999982119	0.103
+    26	0.610000014305	0.103
+    27	1.79999995232	0.103
+    28	2.79999995232	0.103
+    29	0.300000011921	0.143
+    30	0.610000014305	0.143
+    31	1.79999995232	0.143
+    32	2.7999997139	0.143
+    33	0.299999803305	0.563
+    34	0.6099999547	0.563
+    35	1.79999876022	0.563
+    36	2.79999780655	0.563
+    37	0.300003767014	0.103
+    38	0.610003352165	0.103
+    39	1.80000185966	0.103
+    40	2.80000066757	0.103
+    41	0.30000013113	0.143
+    42	0.610000133514	0.143
+    43	1.80000007153	0.143
+    44	2.79999995232	0.143
+    45	0.299999922514	0.563
+    46	0.6099999547	0.563
+    47	1.79999947548	0.563
+    48	2.79999923706	0.563
+    49	0.0577542856336	0.103
+    50	0.0650315582752	0.103
+    51	0.0850422605872	0.103
+    52	0.0947972610593	0.103
+    53	0.0509305261075	0.143
+    54	0.0522954240441	0.143
+    55	0.056076105684	0.143
+    56	0.0579534024	0.143
+    57	0.0493910014629	0.563
+    58	0.0494219958782	0.563
+    59	0.0495409853756	0.563
+    60	0.0496409758925	0.563
+    61	0.118888057768	0.103
+    62	0.17917047441	0.103
+    63	0.345182925463	0.103
+    64	0.427698761225	0.103
+    65	0.0792080834508	0.143
+    66	0.105089403689	0.143
+    67	0.17638348043	0.143
+    68	0.211843252182	0.143
+    69	0.0493951290846	0.563
+    70	0.0494297035038	0.563
+    71	0.0495585426688	0.563
+    72	0.0496634282172	0.563
+
+Total elapsed time: 9.806 seconds.

@@ -1,0 +1,31 @@
+* Forced shutdown after long run. SAFE stays high until reset or loss of SYS
+.step param sys list 3.16 3.7 4.8
+.step param safe list .8 .9 .97
+.step param drop list .35 .6 .9
+.step param c 0 3 1
+Vbus bus 0 3.135
+Vsafe nr 0 {sys*safe}
+Vpilot drive 0 pulse({sys-.1} .1 1m 10n 10n 20m 50m)
+Vgate out 0 pulse(3.035 0 13m 10n 10n 20m 50m)
+R314 nr gate 1k
+R313 y 0 1T
+Cgs gate en 500p
+Cgd gate y 29p
+Cds y en 140p
+M311 y gate en 0 block W=1u L=1u
+.model block NMOS(Level=1 Vto={if(c<2,.30,.75)} Kp=12 Rd=.01 Rs=.01 Is=1p)
+Dbody en y body
+.model body D(Is=1p Rs=2)
+Rout out drive_y 250
+Bdiode drive_y y I=max((V(drive_y,y)-drop)/40,0)
+Cj drive_y y 2p
+R89 drive en 158400
+R85 en 0 135630
+Ileak en 0 {if(mod(c,2),1u,-1u)}
+Cen en 0 100p
+.tran 0 16m 0 10u
+.meas tran reserve min V(en) from=1.1m to=12.99m
+.meas tran load max I(Rout) from=1.1m to=12.99m
+.meas tran low max V(en) from=14m to=15.99m
+.meas tran vgs min V(gate,en) from=1.1m to=12.99m
+.end

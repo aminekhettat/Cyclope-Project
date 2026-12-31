@@ -65,3 +65,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H29 · Isolation DVP, injections et conflit du modèle TI](29-isolation/README.md)
 
 [H30 · Arrêt anticipé des alimentations caméra et risque de reprise](30-arret/README.md)
+
+[H31 · Maintien conditionnel et reprise après perte de SYS](31-maintien/README.md)

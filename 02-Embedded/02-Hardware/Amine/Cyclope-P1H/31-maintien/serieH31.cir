@@ -1,0 +1,50 @@
+* U301 4Y = timer AND armed, BAS116H approximated. Whole latch off for return
+.step param waitoff list 100u 1m 5m 20m 50m 200m
+.step param mode list 0 1 2
+.step param fall list 20u 2m 40m
+.step param corner list 0 1 2 3
+.param s=if(mod(corner,2),4.8,3.16)
+.param rise=if(corner>=2,1m,5u)
+.param resume=2m+waitoff
+.param lat=if(corner>=2,20u,.2u)
+Vsys sys 0 PWL(0 {s} 2m {s} 2.001m 0 {resume} 0 {resume+rise} {s})
+Vbus bus 0 PWL(0 3.3 2m 3.3 {2m+fall} 0)
+* Unqualified gate may follow SYS below 2V. Clear ARM after latency above 2V
+Bdrive drive 0 V=if(time<2m,V(sys)-.1,if(V(sys)<2,V(sys),.1))
+* SAFE held low after brownout. Mode 2: short loss not detected by supervisor.
+Vclear flag 0 PWL(0 1 2m 1 {2m+lat} {if(mode==2,1,0)})
+Bsafe nr 0 V=if(V(flag)>.5,max(V(sys)-.1,0),min(V(sys),.3))
+Vstop stop 0 pulse(0 1 2m 1n 1n 500m 1)
+R89 drive en 158400
+R85 en 0 138370
+Ileak 0 en 1u
+Cen en 0 100p
+R302 bus valid 10k
+Svalid valid 0 stop 0 mos
+R311 valid timer 39390
+C302 timer 0 1.2u
+R312 timer a 10k
+Bclamp a bus I=max((V(a,bus)-.3)/50,0)
+R314 nr gate 1k
+R313 base 0 {if(mode==1,100k,1Meg)}
+.model mos SW(Ron=1 Roff=1T Vt=.75)
+Cgs gate base 500p
+Cgd gate y 29p
+Cds y base 140p
+M311 y gate base 0 block W=1u L=1u
+.model block NMOS(Level=1 Vto=.30 Kp=12 Rd=.01 Rs=.01 Is=1p)
+Dbody base y body
+.model body D(Is=1p Rs=2)
+Ca a 0 20p
+Bhold out 0 V=if(V(a)>.25*V(bus),V(bus),0)
+Rout out y 100
+Bdiode base en I=max((V(base,en)-.35)/40,0)
+Cj base en 2p
+.save V(en) V(a) V(bus) V(base) V(gate) I(R312)
+.tran 0 {resume+rise+3m} 0 10u
+.meas tran peak max V(en) from={resume+rise*2.4/s} to={resume+rise+3m}
+.meas tran later find V(en) at={resume+rise+1m}
+.meas tran clamp max I(R312) from=2m to={resume+rise+3m}
+.meas tran beyond max V(a,bus) from=2m to={resume+rise+3m}
+.meas tran residual find V(bus) at={resume}
+.end
