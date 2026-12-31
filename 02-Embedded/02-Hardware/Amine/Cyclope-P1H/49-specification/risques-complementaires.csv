@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H61-1;F2;61-surveillance-camera/AMDEC.csv;Seuil de surveillance sous la tension de service;Ouvert
+H61-2;F3;61-surveillance-camera/AMDEC.csv;PWDN remonte après le second front;Ouvert
+H61-3;F7;61-surveillance-camera/AMDEC.csv;Retard cumulé des deux effacements;Ouvert
+H61-4;F18;61-surveillance-camera/AMDEC.csv;Impulsion de défaut courte;Ouvert
+H61-5;F3;61-surveillance-camera/AMDEC.csv;Séquence incomplète après ordre anticipé;Ouvert
 H60-1;F3;60-autorisation/AMDEC.csv;GPIO12 ouvert ou relâché prématurément;Ouvert
 H60-2;F7;60-autorisation/AMDEC.csv;GPIO38 reste haut au retour de EN;Ouvert
 H60-3;F18;60-autorisation/AMDEC.csv;Deux fronts rapprochés avec reset non piloté;Ouvert

@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F2;Seuil de surveillance sous la tension de service;Creux à 2,68 V non détecté;Réduire la dispersion de source et vérifier les seuils en charge et en température;Ouvert
+F3;PWDN remonte après le second front;Reset laissé haut;Relier le contrôle temporel à CLR2 et vérifier le retour du capteur par mesure physique;Ouvert
+F7;Retard cumulé des deux effacements;Horloge ou RESETB actif après sortie de plage;Mesurer la capacité de chaque nœud et tester coupure simultanée avec perte physique des sources;Ouvert
+F18;Impulsion de défaut courte;Autorisation conservée;Injecter des impulsions de largeur et amplitude variables et mesurer la latence sans créditer une durée de réaction garantie;Ouvert
+F3;Séquence incomplète après ordre anticipé;Horloge autorisée avec capture inhibée;Déclencher un abandon borné et remettre le cœur hors tension sur absence de validation;Ouvert

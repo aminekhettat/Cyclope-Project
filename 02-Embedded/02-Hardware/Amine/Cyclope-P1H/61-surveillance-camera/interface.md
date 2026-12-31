@@ -1,0 +1,7 @@
+# Contrat de vérification H61
+
+Pour les feuilles 07 à 09 de CYCLOPE_GEN3_HW, conserver les vérifications ADC avant et après commutation. Dissocier la réaction rapide sur ordre de coupure et la détection d’une chute physique non commandée. Les rapports de défaut vers CYCLOPE_GEN3_ESP32CAMSW doivent identifier la cause quand elle est observable. Un regroupement des sorties à drain ouvert indique seulement qu’au moins une tension est invalide. Ne pas attribuer une cause précise sans échantillon ou drapeau correspondant.
+
+Lors de la mise au point de la variante surveillée, attendre les trois tensions valides et la libération effective de CLR1. Avec CT ouvertes, prévoir le maximum de 24 ms après la dernière stabilisation, plus la marge du banc. Précharger GPIO12 bas et commander GPIO13 en drain ouvert. Après le premier front de GPIO38, mesurer PWDN côté capteur. N’émettre le deuxième front qu’après le délai complet du canal 4 et la libération de CLR2, avec marge de récupération. Toute absence de confirmation provoque l’arrêt séquencé. Lors du relâchement du reset, conserver les attentes de 20 ms et d’horloge de H60.
+
+Un ordre reçu trop tôt peut laisser RUN haut sans libération du capteur. Imposer une durée maximale à cet état. En cas de retour de tension après défaut, interdire les nouveaux fronts et rester en sécurité jusqu’à la nouvelle séquence autorisée. Enregistrer dans le journal H52 les tensions mesurées disponibles, l’étape, la cause observée et le compteur de redémarrages. Une mesure ADC ou le téléphone ne remplacent pas la coupure matérielle.

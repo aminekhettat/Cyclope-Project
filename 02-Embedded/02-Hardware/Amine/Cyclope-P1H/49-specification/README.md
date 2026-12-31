@@ -46,3 +46,5 @@ Pour V9, appliquer le [contrôle H58](../58-marquage/README.md) à la carte rout
 Pour V2, V3, V7 et V18, [H59](../59-inhibition/README.md) évalue un repli matériel. Garantir aussi la tenue de RESETB pendant la montée et vérifier les ouvertures de circuit avant qualification.
 
 Pour V2, V3, V7 et V18, [H60](../60-autorisation/README.md) distingue la perte de commande de celle du rail physique. Toute perte de validité doit annuler les autorisations de capture. Exiger une nouvelle séquence complète après rétablissement des tensions. Le [contrat des deux fronts](../60-autorisation/interface.md) demeure expérimental.
+
+Pour V2, V3, V7 et V18, [H61](../61-surveillance-camera/README.md) impose de démontrer que la détection précède la sortie de plage tout en permettant le démarrage au minimum en charge. La détection des pertes franches ne suffit pas. Le [contrat des temporisations](../61-surveillance-camera/interface.md) est une hypothèse de banc.

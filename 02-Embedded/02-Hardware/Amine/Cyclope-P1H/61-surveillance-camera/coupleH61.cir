@@ -1,0 +1,41 @@
+* Camera core + logic. Analog and I/O kept alive, controls initially reset, open drains released.
+.include TLV75515P_TRANS.lib
+.step param corner list 0 7
+.step param fault 0 1 1
+.step param option list 0 1 2
+.step param load list 18.75 68k
+.param rp=1515 rg=1000 cf=60p
+.include couple61.inc
+Vdd v 0 {vv}
+Vlogic src 0 3.3
+Vrun live 0 PWL(0 0 1u 0 1.002u 1 600u 1 600.002u 0)
+Bendn de 0 V=if(fault,0,1-V(live))
+Se src en live 0 pin
+Seo en 0 de 0 pin
+Vstart go 0 PWL(0 0 400u 0 400.002u 3.3 410u 3.3 410.002u 0 450u 0 450.002u 3.3)
+V12 g12 0 0
+V13 g13 0 1
+Rsrc src bus .12
+D481 bus local diode
+.model diode D(Is=90n N=1 Rs=.18 Eg=.69)
+C155 local 0 1u Rser=30m
+Ileak local 0 10u
+Rdelay en ed {if(option,4700,.01)}
+Cdelay ed 0 {table(option,0,1p,1,600p,2,1100p)}
+X4 ed 0 local ldo nc TLV75515P_TRANS
+C4 ldo 0 1u Rser=20m
+R4 ldo l .08
+Rd l 0 {load}
+.tran 0 650u 0 100n
+.save V(en) V(ed) V(l) V(rst) V(pwd) V(clk) V(run) V(kill) V(clr)
+.meas tran ir FIND V(rst) at=599u
+.meas tran ip FIND V(pwd) at=599u
+.meas tran ic FIND V(clk) at=599u
+.meas tran iv FIND V(l) at=599u
+.meas tran tr WHEN V(rst)={.2*vv} FALL=last TD=599u
+.meas tran tp WHEN V(pwd)={.8*vv} RISE=last TD=599u
+.meas tran tc WHEN V(clk)={.2*vv} FALL=last TD=599u
+.meas tran td WHEN V(l)=1.425 FALL=1 TD=599u
+.meas tran stopv find V(l) at=649u
+.meas tran stopen find V(ed) at=649u
+.end

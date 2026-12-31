@@ -1,0 +1,30 @@
+* Three methods. 0 direct Q1, 1 filtered Q1, 2 UV plus PWDN release.
+.step param corner 0 7 1
+.step param test 0 9 1
+.param mode=2
+.param rp=1515 rg=1000
+.include asynchrone61.inc
+.param pulse1=if(test==3,5m,30m)
+.param pulse2=table(test,0,57m,1,30.1m,2,57m,3,7m,4,57m,5,57m,6,57m,7,57m,8,57m,9,57m)
+.param vi=if(test==4,0,if(test==7,2.68,vv))
+.param av=if(test==5,0,2.71)
+.param dv=if(test==6,0,1.45)
+Vv v 0 PWL(0 0 1m {vv} 60m {vv} 60.01m {vi} 62m {vi} 62.01m {vv})
+Va va 0 PWL(0 0 1m 0 2m 2.71 60m 2.71 60.01m {av} 62m {av} 62.01m 2.71)
+Vd vd 0 PWL(0 0 3m 0 4m 1.45 60m 1.45 60.01m {dv} 62m {dv} 62.01m 1.45)
+Ven en 0 PWL(0 0 3m 0 3.00001m 3.3 60m 3.3 60.00001m {if(test==8,0,3.3)} 62m {if(test==8,0,3.3)} 62.00001m 3.3)
+Vgo go 0 PWL(0 0 {pulse1} 0 {pulse1+10n} 3.3 {pulse1+20u} 3.3 {pulse1+20.01u} 0 {pulse2} 0 {pulse2+10n} 3.3 {pulse2+20u} 3.3 {pulse2+20.01u} 0)
+V12 g12 0 0
+V13 g13 0 PWL(0 {if(test==2,0,1)} 60m {if(test==2,0,1)} 60.00001m {if(test==2,0,if(test==9,0,1))})
+.tran 0 90m 0 25u
+.save V(rst) V(pwd) V(run) V(clk) V(v) V(clr) V(qual)
+.meas tran startup MAX V(clk) from=4.1m to=8.99m
+.meas tran early MAX V(rst) from=30.01m to=31m
+.meas tran run0 FIND V(run) at=59m
+.meas tran r0 FIND V(rst) at=59m
+.meas tran p0 FIND V(pwd) at=59m
+.meas tran r1 MAX V(rst) from=63m to=89m
+.meas tran c1 MAX V(clk) from=63m to=89m
+.meas tran p1 MIN V(pwd) from=63m to=89m
+.meas tran f1 FIND V(rst) at=89m
+.end
