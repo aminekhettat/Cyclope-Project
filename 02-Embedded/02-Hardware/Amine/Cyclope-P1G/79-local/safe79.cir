@@ -1,0 +1,25 @@
+P1G F7 wired reset from U4 and U8 pull-down. 10us minimum fault pulse and SAFE filter.
+.step param aon list 2.7 2.9
+.step param leak list -10u 10u
+.step param cap list 50p 300p 1n
+.step param film list 100Meg 100k 47k 10k 1k 100
+.step param vers list 0 1
+Vrail a 0 {aon}
+R13 a safe 10k
+R8 safe 0 100k
+Ipin safe 0 {leak}
+Vwet wet 0 {aon*vers}
+Rwet safe wet {film}
+Cpin safe 0 {cap}
+Ven cmd 0 PULSE(0 1 50u 1n 1n 10u 100u)
+Swd safe drain cmd 0 pu
+.model pu SW(Ron=250 Roff=1T Vt=.5)
+Vsense drain 0 0
+.tran 0 110u 0 10n
+.save V(safe) I(Vsense)
+.meas tran repos FIND V(safe) AT=45u
+.meas tran arret FIND V(safe) AT=59u
+.meas tran maintien INTEG if(V(safe)<.8,1,0) FROM 50u TO 60u
+.meas tran retour FIND V(safe) AT=109u
+.meas tran courant FIND I(Vsense) AT=59u
+.end

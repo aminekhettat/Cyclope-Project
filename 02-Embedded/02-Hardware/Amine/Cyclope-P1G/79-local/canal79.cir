@@ -1,0 +1,33 @@
+P1G F7 screen common failure of Schmitt output versus inhibit and watchdog. Forced thermal, expiry or no request.
+.step param demande list 0 1 2
+.step param panne list 0 1 2 3
+.step param aon list 2.7 2.9
+.step param c list 50p 300p
+Va a 0 {aon}
+R13 a safe 10k
+R8 safe 0 100k
+Cbus safe 0 {c}
+Vt cmd 0 PULSE(0 1 20u 1n 1n 10u 100u)
+Btemp t 0 V=if(demande==1,V(cmd),0)
+Bwd w 0 V=if(demande==2,V(cmd),0)
+St safe 0 t 0 th
+Sw safe 0 w 0 wd
+.model th SW(Ron=400 Roff=1T Vt=.5)
+.model wd SW(Ron=250 Roff=1T Vt=.5)
+Ssch bit 0 safe 0 trig
+.model trig SW(Ron=1 Roff=1T Vt=1.2 Vh=.8)
+Rup a bit 10k
+By out 0 V=if(panne==1,V(a),if(panne==2,0,if(V(bit)<1,V(a),0)))
+Ry out valid {if(panne==3,1T,80)}
+Ierr 0 valid 1u
+Cval valid 0 15p
+Rlim valid 0 10Meg
+Dinput valid a clamp
+.model clamp D(Is=10n)
+.tran 0 60u 0 10n
+.save V(valid) V(safe)
+.meas tran repos FIND V(valid) AT=19u
+.meas tran bus FIND V(safe) AT=29u
+.meas tran entree FIND V(valid) AT=29u
+.meas tran retour FIND V(valid) AT=59u
+.end

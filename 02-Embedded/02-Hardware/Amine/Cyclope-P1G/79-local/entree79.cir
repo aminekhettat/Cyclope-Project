@@ -1,0 +1,38 @@
+P1G F7 WDI TP46 to local Schmitt J6. Compare screening levels 0.56 and 1.92 V.
+.step param rail list 3 3.6
+.step param fil list 60n 150n 260n
+.step param offset list -.2 0 .2
+.step param cf list 3.135n 3.465n
+.param edge=2n
+.step param source list 326.7 333.3
+Voff masse 0 {offset}
+Vdrive src 0 PULSE(0 {rail} 50n {edge} {edge} 16u 40u)
+Rout src tp 25
+.meas tran pic MAX abs(I(Rout))
+Cboard tp 0 12p
+R23 tp led 1500
+Bled led 0 I=max(0,(V(led)-1.5)/25)
+Rser tp a {source+.2}
+L0 a n1 {fil/6}
+C0 n1 masse 7p
+L1 n1 n2 {fil/6}
+C1 n2 masse 7p
+L2 n2 n3 {fil/6}
+C2 n3 masse 7p
+L3 n3 n4 {fil/6}
+C3 n4 masse 7p
+L4 n4 n5 {fil/6}
+C4 n5 masse 7p
+L5 n5 n6 {fil/6}
+C5 n6 masse 7p
+Rend n6 wdi .05
+Cwire n6 masse 15p
+Cin wdi masse {cf}
+R26 wdi masse 2200
+.tran 0 32u 0 2n
+.save V(wdi) V(masse) I(Rout)
+.meas tran bas MAX V(wdi,masse) FROM 29u TO 32u
+.meas tran haut MIN V(wdi,masse) FROM 13u TO 16u
+.meas tran maxi MAX V(wdi,masse)
+.meas tran mini MIN V(wdi,masse)
+.end
