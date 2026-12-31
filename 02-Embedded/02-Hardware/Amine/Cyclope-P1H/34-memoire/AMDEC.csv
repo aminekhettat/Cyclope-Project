@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Preuve;Action;État
+F7;Défaut avant armement;ESP en tension incertaine;stress 160k à 100 µs 8 échecs sur 12;Détection indépendante du rail et blocage caméra;Ouvert
+F7;PG absent;MEM haut après coupure;retenu scène 8;Tester réarmement et rebond DEM;Ouvert
+F7;Injection de grille;Dépassement KILL;stress 39k 9 cas sur 36;Mesure sur prototype avant adoption;Ouvert
+F7;PG bloqué haut;Défaut invisible;Non couvert;Surveillance aval indépendante;Ouvert
+F7;ESP coupé avant isolation DVP;Réalimentation;H16;Chronométrer les rails et les broches;Ouvert

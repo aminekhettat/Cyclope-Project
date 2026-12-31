@@ -1,0 +1,59 @@
+* Single DEM edge at 5ms. Independent latch, no additional KILL action.
+.step param option 1 3 1
+.step param edge 0 2 1
+.param evt=5
+.step param stress 0 11 1
+.param direct=1 bias=1 drive=.8
+.param supply=table(edge,0,4.8,1,3.7,2,3.16)
+.param delaypg=table(edge,0,1.5m,1,3m,2,15m)
+.param startfault=table(evt,0,1,1,0,2,2m,3,5m,4,10m,5,20m,6,40m,7,80m,8,100m)
+Vsys sys 0 {supply}
+Vsafe safe 0 PWL(0 .3 2m .3 2.001m {drive*supply})
+Vclk rst 0 pulse(0 1 5m 10n 10n .4 1)
+Vone one 0 1
+Arun one 0 rst 0 faultclr nrun run 0 DFLOP Vhigh=1 Td=100n Trise=1n Tfall=1n
+Bdrive series 0 V=if(V(run)>.5,supply-.1,.1)
+Vready ready 0 pulse(0 1 {5m+delaypg} 10n 10n .4 1)
+Vloss loss 0 pulse(0 1 {5m+delaypg+table(floor(stress/4),0,100u,1,500u,2,3m)} 10n 10n {100u} 1)
+Bpg pg 0 V=if(V(run)*V(ready)>.5,V(loss),1)
+Bmem mem 0 V=if(V(run)>.5,drive*V(sys),table(edge,0,.1,1,.2,2,.30))
+R11 buffer kp 323200
+Ckill kp 0 {if(mod(stress,4)>1,220p,15p)}
+Ssink kp 0 pgctl 0 sink
+Bctl pgctl 0 V=direct*V(pg)
+.model sink SW(Ron=400 Roff=1T Vt=.5)
+Ileakk kp 0 {if(mod(stress,2),1.225u,-1.225u)}
+* H34 PG memory, representative discrete model
+.param weak=if(edge==2,1,0)
+.param vt=table(edge,0,.3,1,.525,2,.75)
+* H34 NAND1, NAND2, NAND3, NAND4. A-device NAND output on pin 6
+.param vref=table(edge,0,.4,1,.5,2,.6)*supply
+A1 kp series 0 0 0 sn 0 0 AND Vhigh={supply-.1} Vlow=.1 Ref={vref} Td=15n Trise=5n Tfall=5n
+A2 sn qn 0 0 0 vu 0 0 AND Vhigh={supply-.1} Vlow=.1 Ref={vref} Td=15n Trise=5n Tfall=5n
+A3 vu dem34 0 0 0 qn 0 0 AND Vhigh={supply-.1} Vlow=.1 Ref={vref} Td=15n Trise=5n Tfall=5n
+Bdem34 dem34 0 V=if(V(rst)>.5,.8*supply,.1)
+Bbuf buffer 0 V=V(series)
+R341 vu gate {table(option,1,39k,2,160k,3,1.6Meg)}
+R332 safe clr 39390
+Cclr clr 0 25p
+Iclr clr 0 1u
+M331 clr gate kp kp qmos W=1u L=1u
+.model qmos NMOS(Level=1 Vto={vt} Kp=12 Rd=.01 Rs=.01 Is=1p)
+Cgs gate kp 500p
+Cgd gate clr 29p
+Cds clr kp 140p
+Rgate gate kp 80Meg
+Bdelta high34 0 V=V(kp)-V(sys)
+Bclr faultclr 0 V=if(V(clr)<.26*V(sys),1,0)
+Bover over 0 V=V(kp)-V(sys)
+.tran 0 .027 0 2u
+.save V(high34) V(vu) V(run) V(kp) V(gate) V(clr)
+.meas tran init max V(run) from=5m to=6m
+.meas tran fin find V(run) at=.026
+.meas tran duree integ V(run)
+.meas tran pic max V(kp)
+.meas tran haut max V(high34)
+.meas tran bas min V(kp)
+.meas tran arme max V(vu)
+.meas tran avant find V(kp) at={5m+delaypg+table(floor(stress/4),0,99u,1,499u,2,2.999m)}
+.end

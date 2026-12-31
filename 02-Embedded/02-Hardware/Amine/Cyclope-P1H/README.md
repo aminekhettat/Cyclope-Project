@@ -71,3 +71,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H32 · Préavis par bouton et mémorisation de la coupure caméra](32-preavis/README.md)
 
 [H33 · Perte précoce de PG et rejet du délai MOS](33-defaut/README.md)
+
+[H34 · Mémoire PG et défauts de 100 µs](34-memoire/README.md)
