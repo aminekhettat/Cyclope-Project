@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="460" viewBox="0 0 1060 460">
+<title>Deux conducteurs distincts pour démarrer la carte et maintenir son arrêt</title>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path fill="#18374e" d="M0 0L6 3L0 6Z"/></marker></defs>
+<rect width="1060" height="460" fill="#fafbfa"/>
+<rect x="18" y="58" width="323" height="302" rx="14" fill="#e2eff1"/>
+<rect x="509" y="58" width="532" height="302" rx="14" fill="#e9eef8"/>
+<g font-family="sans-serif" font-size="17" fill="#18374e">
+<text x="28" y="34" font-size="23" font-weight="bold">85   /   Une coupure locale quand la commande RUN disparaît</text>
+<text x="38" y="89" font-size="20" font-weight="bold">Verrou</text>
+<text x="531" y="89" font-size="20" font-weight="bold">Carte caméra</text>
+<text x="370" y="90">Faisceau</text>
+<g stroke="#18374e" stroke-width="2.5" fill="none">
+<path d="M88 146H820" marker-end="url(#arr)"/>
+<path d="M142 146V259H202" marker-end="url(#arr)"/>
+<path d="M269 259H625" marker-start="url(#arr)"/>
+<path d="M620 197V259H719" marker-end="url(#arr)"/>
+<path d="M764 146V220"/>
+<path d="M764 294V326M745 326H783M751 332H777M758 338H770"/>
+<path d="M235 295V326M216 326H254M222 332H248M229 338H241"/>
+<path d="M914 146H994" marker-end="url(#arr)"/>
+</g>
+<g fill="#18374e"><circle cx="142" cy="146" r="4"/><circle cx="764" cy="146" r="4"/><circle cx="620" cy="259" r="4"/></g>
+<g fill="#fff" stroke="#688593">
+<rect x="204" y="128" width="92" height="36" rx="4"/>
+<rect x="201" y="224" width="68" height="71" rx="6"/>
+<rect x="275" y="241" width="59" height="36" rx="4"/>
+<rect x="719" y="220" width="90" height="74" rx="6"/>
+<rect x="725" y="166" width="78" height="35" rx="4"/>
+<rect x="820" y="121" width="94" height="50" rx="6"/>
+<rect x="580" y="183" width="80" height="36" rx="4"/>
+</g>
+<g text-anchor="middle">
+<text x="65" y="152" font-weight="bold">RUN</text>
+<text x="250" y="151">R7  1 kΩ</text>
+<text x="425" y="133" font-weight="bold">5   EN</text>
+<text x="425" y="246" font-weight="bold">6   INH</text>
+<text x="235" y="253" font-weight="bold">Q1</text><text x="235" y="275">NMOS</text>
+<text x="305" y="264">R27</text>
+<text x="620" y="178">SYS</text><text x="620" y="207">R42</text>
+<text x="764" y="190">R43</text><text x="764" y="253" font-weight="bold">Q2</text><text x="764" y="275">NMOS</text>
+<text x="867" y="151" font-weight="bold">U3</text>
+<text x="956" y="133">V33</text>
+</g>
+<text x="36" y="395" fill="#006956" font-weight="bold">Arrêt</text><text x="133" y="395">Q1 est ouvert. R42 remonte INH vers SYS. Q2 décharge C41 à travers R43.</text>
+<text x="36" y="427" fill="#006956" font-weight="bold">Marche</text><text x="133" y="427">Q1 abaisse INH. Q2 se bloque. La broche 5 peut commander le convertisseur.</text>
+</g></svg>

@@ -1,0 +1,1320 @@
+LTspice 26.2.1 for Windows
+Circuit: batterie85.cir
+Start Time: Thu Dec 31 06:48:30 2026
+Options:method=gear
+
+.step lag=0 pente=5e-06 fuite=100000000 coin=0 diodes=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Instance "M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "M2": Width narrower than recommended for a level 1 MOSFET.
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=100000000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=100000000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=100000000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=100000000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=100000000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=100000000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=100000000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=10000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=10000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=10000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=10000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=10000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=10000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=10000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=10000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=1000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=1000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=1000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=1000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=1000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=1000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=1000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=1000 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=100 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=100 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=100 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=100 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=100 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=100 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=100 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=100 coin=0 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=100000000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=100000000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=100000000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=100000000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=100000000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=100000000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=100000000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=100000000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=10000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=10000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=10000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=10000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=10000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=10000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=10000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=10000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=1000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=1000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=1000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=1000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=1000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=1000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=1000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=1000 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=100 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=100 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=100 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=100 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=100 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=100 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=100 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=100 coin=1 diodes=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=100000000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=100000000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=100000000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=100000000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=100000000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=100000000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=100000000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=100000000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=10000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=10000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=10000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=10000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=10000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=10000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=10000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=10000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=1000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=1000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=1000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=1000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=1000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=1000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=1000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=1000 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=100 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=100 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=100 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=100 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=100 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=100 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=100 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=100 coin=0 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=100000000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=100000000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=100000000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=100000000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=100000000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=100000000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=100000000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=100000000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=10000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=10000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=10000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=10000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=10000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=10000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=10000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=10000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=1000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=1000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=1000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=1000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=1000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=1000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=1000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=1000 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=5e-06 fuite=100 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=5e-06 fuite=100 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=5e-06 fuite=100 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=5e-06 fuite=100 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 pente=0.001 fuite=100 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0001 pente=0.001 fuite=100 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0005 pente=0.001 fuite=100 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 pente=0.001 fuite=100 coin=1 diodes=1
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+batterie85.cir
+
+
+Measurement: pic
+  step	MAX(V(en))	FROM	TO
+     1	0.000592373718973	0	0.00499990980838
+     2	0.000593345379457	0	0.005
+     3	0.000595485616941	0	0.005
+     4	0.000603342137765	0	0.005
+     5	0.000605095177889	0	0.005
+     6	0.000605783134233	0	0.005
+     7	0.000608050148003	0	0.005
+     8	0.000615572964307	0	0.005
+     9	0.0114270998165	0	0.005
+    10	0.0179186463356	0	0.005
+    11	0.0834428369999	0	0.005
+    12	0.294383317232	0	0.005
+    13	0.0192384477705	0	0.005
+    14	0.0358872264624	0	0.005
+    15	0.10026331991	0	0.005
+    16	0.307517528534	0	0.005
+    17	0.112037934363	0	0.005
+    18	0.172016769648	0	0.005
+    19	0.776279687881	0	0.005
+    20	2.25702500343	0	0.005
+    21	0.195330128074	0	0.005
+    22	0.354434609413	0	0.005
+    23	1.42260718346	0	0.005
+    24	2.58074688911	0	0.005
+    25	0.939841866493	0	0.005
+    26	1.56729924679	0	0.005
+    27	4.17023801804	0	0.005
+    28	5.0437374115	0	0.005
+    29	4.25854969025	0	0.005
+    30	4.48146533966	0	0.005
+    31	4.90114736557	0	0.005
+    32	5.04830217361	0	0.005
+    33	0.00102904217783	0	0.005
+    34	0.00100312428549	0	0.005
+    35	0.000979291042313	0	0.005
+    36	0.000979291042313	0	0.005
+    37	0.00110846315511	0	0.005
+    38	0.00108858640306	0	0.005
+    39	0.00102121720556	0	0.005
+    40	0.000979291042313	0	0.005
+    41	0.0114372223616	0	0.005
+    42	0.0943866893649	0	0.005
+    43	0.384487897158	0	0.005
+    44	0.881148517132	0	0.005
+    45	0.200927749276	0	0.005
+    46	0.274311840534	0	0.005
+    47	0.510059833527	0	0.005
+    48	0.913676738739	0	0.005
+    49	0.112135313451	0	0.005
+    50	0.862784266472	0	0.005
+    51	2.70150876045	0	0.005
+    52	3.73232865334	0	0.005
+    53	2.78255677223	0	0.005
+    54	2.99985074997	0	0.005
+    55	3.48076272011	0	0.005
+    56	3.74997186661	0	0.005
+    57	0.940528988838	0	0.005
+    58	4.37064838409	0	0.005
+    59	5.04879713058	0	0.005
+    60	5.04919576645	0	0.005
+    61	5.04897403717	0	0.005
+    62	5.04916000366	0	0.005
+    63	5.0491938591	0	0.005
+    64	5.0491938591	0	0.005
+    65	0.0005924529396	0	0.005
+    66	0.000592983909883	0	0.005
+    67	0.000595121178776	0	0.005
+    68	0.000603024091106	0	0.005
+    69	0.000604947155807	0	0.005
+    70	0.000605537381489	0	0.005
+    71	0.00060783670051	0	0.005
+    72	0.000615345372353	0	0.005
+    73	0.011427115649	0	0.005
+    74	0.0179182756692	0	0.005
+    75	0.0834398716688	0	0.005
+    76	0.292462617159	0	0.005
+    77	0.0192393343896	0	0.005
+    78	0.0358836948872	0	0.005
+    79	0.100261464715	0	0.005
+    80	0.305350869894	0	0.005
+    81	0.112037949264	0	0.005
+    82	0.172018155456	0	0.00499956620719
+    83	0.75467979908	0	0.005
+    84	1.94493079185	0	0.005
+    85	0.195329815149	0	0.005
+    86	0.354385703802	0	0.005
+    87	1.39781618118	0	0.005
+    88	2.24900197983	0	0.005
+    89	0.939841926098	0	0.005
+    90	1.51441645622	0	0.005
+    91	3.97610163689	0	0.005
+    92	4.78551769257	0	0.005
+    93	4.14923429489	0	0.005
+    94	4.33844327927	0	0.005
+    95	4.66477918625	0	0.005
+    96	4.823097229	0	0.005
+    97	0.00102874042932	0	0.005
+    98	0.00100454257336	0	0.005
+    99	0.000978949130513	0	0.005
+   100	0.000978949130513	0	0.005
+   101	0.00111110997386	0	0.005
+   102	0.00109091075137	0	0.005
+   103	0.00102337880526	0	0.005
+   104	0.000978949130513	0	0.005
+   105	0.0114372391254	0	0.005
+   106	0.0943827852607	0	0.005
+   107	0.375092148781	0	0.005
+   108	0.716558396816	0	0.005
+   109	0.200899869204	0	0.005
+   110	0.27429792285	0	0.005
+   111	0.49780574441	0	0.005
+   112	0.760730743408	0	0.005
+   113	0.112135328352	0	0.005
+   114	0.839591860771	0	0.005
+   115	2.25171017647	0	0.005
+   116	3.21051001549	0	0.005
+   117	2.65809345245	0	0.005
+   118	2.75261998177	0	0.005
+   119	2.94334673882	0	0.005
+   120	3.21051001549	0	0.005
+   121	0.940529048443	0	0.005
+   122	4.11869764328	0	0.005
+   123	4.82936096191	0	0.005
+   124	4.82936096191	0	0.005
+   125	4.82937192917	0	0.005
+   126	4.82936096191	0	0.005
+   127	4.82936096191	0	0.005
+   128	4.82936096191	0	0.005
+
+Measurement: expose
+  step	MAX(if(V(sys)>1.8,V(en),0))	FROM	TO
+     1	0.0005923300836	0	0.00499990980838
+     2	0.000593345379457	0	0.005
+     3	0.000595485616941	0	0.005
+     4	0.000603342137765	0	0.005
+     5	2.43593102823e-05	0	0.005
+     6	2.43677034632e-05	0	0.005
+     7	2.43934248829e-05	0	0.005
+     8	2.45093216108e-05	0	0.005
+     9	0.0114270998165	0	0.005
+    10	0.0179186463356	0	0.005
+    11	0.0834428369999	0	0.005
+    12	0.294383317232	0	0.005
+    13	0.0119958729483	0	0.005
+    14	0.012257060688	0	0.005
+    15	0.013303870149	0	0.005
+    16	0.0170243947767	0	0.005
+    17	0.112037934363	0	0.005
+    18	0.172016769648	0	0.005
+    19	0.776279687881	0	0.005
+    20	2.25702500343	0	0.005
+    21	0.117514153942	0	0.005
+    22	0.12026582621	0	0.005
+    23	1.42260718346	0	0.005
+    24	2.58074688911	0	0.005
+    25	0.939841866493	0	0.005
+    26	1.56729924679	0	0.005
+    27	4.17023801804	0	0.005
+    28	5.0437374115	0	0.005
+    29	4.25854969025	0	0.005
+    30	4.48146533966	0	0.005
+    31	4.90114736557	0	0.005
+    32	5.04830217361	0	0.005
+    33	0.00102904217783	0	0.005
+    34	0.00100312428549	0	0.005
+    35	0.000925480446313	0	0.005
+    36	0.000768362893723	0	0.005
+    37	1.55034766067e-05	0	0.005
+    38	1.55034069394e-05	0	0.005
+    39	1.5503249324e-05	0	0.005
+    40	1.55031993017e-05	0	0.005
+    41	0.0114372223616	0	0.005
+    42	0.0943866893649	0	0.005
+    43	0.384487897158	0	0.005
+    44	0.881148517132	0	0.005
+    45	0.0119486608077	0	0.005
+    46	0.01194913988	0	0.005
+    47	0.0119507694151	0	0.005
+    48	0.0119564789347	0	0.005
+    49	0.112135313451	0	0.005
+    50	0.862784266472	0	0.005
+    51	2.70150876045	0	0.005
+    52	3.73232865334	0	0.005
+    53	2.78255677223	0	0.005
+    54	2.99985074997	0	0.005
+    55	3.48076272011	0	0.005
+    56	3.74997186661	0	0.005
+    57	0.940528988838	0	0.005
+    58	4.37064838409	0	0.005
+    59	5.04879713058	0	0.005
+    60	5.04919576645	0	0.005
+    61	5.04897403717	0	0.005
+    62	5.04916000366	0	0.005
+    63	5.0491938591	0	0.005
+    64	5.0491938591	0	0.005
+    65	0.0005924529396	0	0.005
+    66	0.000592983909883	0	0.005
+    67	0.000595121178776	0	0.005
+    68	0.000603024091106	0	0.005
+    69	2.45478192483e-05	0	0.005
+    70	2.45592099418e-05	0	0.005
+    71	2.45909495789e-05	0	0.005
+    72	2.46972826972e-05	0	0.005
+    73	0.011427115649	0	0.005
+    74	0.0179182756692	0	0.005
+    75	0.0834398716688	0	0.005
+    76	0.292462617159	0	0.005
+    77	0.0119960071985	0	0.005
+    78	0.0122571898159	0	0.005
+    79	0.0133028789423	0	0.005
+    80	0.0169783734716	0	0.005
+    81	0.112037949264	0	0.005
+    82	0.172018155456	0	0.00499956620719
+    83	0.75467979908	0	0.005
+    84	1.94493079185	0	0.005
+    85	0.117514220998	0	0.005
+    86	0.120265587047	0	0.005
+    87	1.39781618118	0	0.005
+    88	2.24900197983	0	0.005
+    89	0.939841926098	0	0.005
+    90	1.51441645622	0	0.005
+    91	3.97610163689	0	0.005
+    92	4.78551769257	0	0.005
+    93	4.14923429489	0	0.005
+    94	4.33844327927	0	0.005
+    95	4.66477918625	0	0.005
+    96	4.823097229	0	0.005
+    97	0.00102874042932	0	0.005
+    98	0.00100454257336	0	0.005
+    99	0.000925108965021	0	0.005
+   100	0.000767887744587	0	0.005
+   101	1.5693557998e-05	0	0.005
+   102	1.56933851031e-05	0	0.005
+   103	1.56932705977e-05	0	0.005
+   104	1.5693070236e-05	0	0.005
+   105	0.0114372391254	0	0.005
+   106	0.0943827852607	0	0.005
+   107	0.375092148781	0	0.005
+   108	0.716558396816	0	0.005
+   109	0.0119488944765	0	0.005
+   110	0.0119491775054	0	0.005
+   111	0.0119508464821	0	0.005
+   112	0.0119541849941	0	0.005
+   113	0.112135328352	0	0.005
+   114	0.839591860771	0	0.005
+   115	2.25171017647	0	0.005
+   116	2.61247395277	0	0.005
+   117	2.65809345245	0	0.005
+   118	2.75261998177	0	0.005
+   119	2.94334673882	0	0.005
+   120	2.71515369415	0	0.005
+   121	0.940529048443	0	0.005
+   122	4.11869764328	0	0.005
+   123	4.76555378437	0	0.005
+   124	4.65809392929	0	0.005
+   125	4.82937192917	0	0.005
+   126	1.57790731788	0	0.005
+   127	0.958762216568	0	0.005
+   128	0.958758798242	0	0.005
+
+Measurement: incertain
+  step	INTEG(if(V(sys)>1.8 & V(en)>.4,1,0))	FROM	TO
+     1	0	0	0.00499990980838
+     2	0	0	0.005
+     3	0	0	0.005
+     4	0	0	0.005
+     5	0	0	0.005
+     6	0	0	0.005
+     7	0	0	0.005
+     8	0	0	0.005
+     9	0	0	0.005
+    10	0	0	0.005
+    11	0	0	0.005
+    12	0	0	0.005
+    13	0	0	0.005
+    14	0	0	0.005
+    15	0	0	0.005
+    16	0	0	0.005
+    17	0	0	0.005
+    18	0	0	0.005
+    19	5.79261450472e-05	0	0.005
+    20	0.000141026531123	0	0.005
+    21	0	0	0.005
+    22	0	0	0.005
+    23	0.000231365571233	0	0.005
+    24	0.000276883819511	0	0.005
+    25	0.00495980602117	0	0.005
+    26	0.00488795454364	0	0.005
+    27	0.00448794220582	0	0.005
+    28	0.00298796618361	0	0.005
+    29	0.00458090694883	0	0.005
+    30	0.00448090750937	0	0.005
+    31	0.00408095751426	0	0.005
+    32	0.00258088938937	0	0.005
+    33	0	0	0.005
+    34	0	0	0.005
+    35	0	0	0.005
+    36	0	0	0.005
+    37	0	0	0.005
+    38	0	0	0.005
+    39	0	0	0.005
+    40	0	0	0.005
+    41	0	0	0.005
+    42	0	0	0.005
+    43	0	0	0.005
+    44	1.1261844992e-05	0	0.005
+    45	0	0	0.005
+    46	0	0	0.005
+    47	0	0	0.005
+    48	0	0	0.005
+    49	0	0	0.005
+    50	1.29951913291e-05	0	0.005
+    51	3.21369908309e-05	0	0.005
+    52	3.81250843144e-05	0	0.005
+    53	0.000159345511016	0	0.005
+    54	0.000160684034893	0	0.005
+    55	0.000163452785575	0	0.005
+    56	0.000164843808948	0	0.005
+    57	0.00498514245314	0	0.005
+    58	0.00488798638778	0	0.005
+    59	0.00448798223096	0	0.005
+    60	0.00298793747685	0	0.005
+    61	0.00458094445235	0	0.005
+    62	0.0044808889108	0	0.005
+    63	0.0040808596136	0	0.005
+    64	0.00258092710426	0	0.005
+    65	0	0	0.005
+    66	0	0	0.005
+    67	0	0	0.005
+    68	0	0	0.005
+    69	0	0	0.005
+    70	0	0	0.005
+    71	0	0	0.005
+    72	0	0	0.005
+    73	0	0	0.005
+    74	0	0	0.005
+    75	0	0	0.005
+    76	0	0	0.005
+    77	0	0	0.005
+    78	0	0	0.005
+    79	0	0	0.005
+    80	0	0	0.005
+    81	0	0	0.005
+    82	0	0	0.00499956620719
+    83	5.27923281054e-05	0	0.005
+    84	0.000126884144445	0	0.005
+    85	0	0	0.005
+    86	0	0	0.005
+    87	0.000229930426321	0	0.005
+    88	0.00026647355853	0	0.005
+    89	0.004959761956	0	0.005
+    90	0.00488795968471	0	0.005
+    91	0.0044879647697	0	0.005
+    92	0.00298796001427	0	0.005
+    93	0.00458095014475	0	0.005
+    94	0.00448092797732	0	0.005
+    95	0.00408090512042	0	0.005
+    96	0.00258095805638	0	0.005
+    97	0	0	0.005
+    98	0	0	0.005
+    99	0	0	0.005
+   100	0	0	0.005
+   101	0	0	0.005
+   102	0	0	0.005
+   103	0	0	0.005
+   104	0	0	0.005
+   105	0	0	0.005
+   106	0	0	0.005
+   107	0	0	0.005
+   108	8.79011466341e-06	0	0.005
+   109	0	0	0.005
+   110	0	0	0.005
+   111	0	0	0.005
+   112	0	0	0.005
+   113	0	0	0.005
+   114	1.25206186629e-05	0	0.005
+   115	2.62972971011e-05	0	0.005
+   116	2.71874525678e-05	0	0.005
+   117	0.000158236411024	0	0.005
+   118	0.000158726236304	0	0.005
+   119	0.000159652827815	0	0.005
+   120	0.000158529978809	0	0.005
+   121	0.00498514895925	0	0.005
+   122	0.00488794913001	0	0.005
+   123	0.00448795166729	0	0.005
+   124	0.00298792940664	0	0.005
+   125	0.00458095431934	0	0.005
+   126	0.00448094799147	0	0.005
+   127	0.00408092840833	0	0.005
+   128	0.00258089033909	0	0.005
+
+Measurement: risque
+  step	INTEG(if(V(sys)>1.8 & V(en)>1.2,1,0))	FROM	TO
+     1	0	0	0.00499990980838
+     2	0	0	0.005
+     3	0	0	0.005
+     4	0	0	0.005
+     5	0	0	0.005
+     6	0	0	0.005
+     7	0	0	0.005
+     8	0	0	0.005
+     9	0	0	0.005
+    10	0	0	0.005
+    11	0	0	0.005
+    12	0	0	0.005
+    13	0	0	0.005
+    14	0	0	0.005
+    15	0	0	0.005
+    16	0	0	0.005
+    17	0	0	0.005
+    18	0	0	0.005
+    19	0	0	0.005
+    20	5.45265311233e-05	0	0.005
+    21	0	0	0.005
+    22	0	0	0.005
+    23	0.000144365571233	0	0.005
+    24	0.000189983819511	0	0.005
+    25	0	0	0.005
+    26	5.55134385149e-05	0	0.005
+    27	0.000154859418057	0	0.005
+    28	0.000172904155404	0	0.005
+    29	0.000282662778543	0	0.005
+    30	0.000287363992006	0	0.005
+    31	0.00029601034419	0	0.005
+    32	0.000298960591227	0	0.005
+    33	0	0	0.005
+    34	0	0	0.005
+    35	0	0	0.005
+    36	0	0	0.005
+    37	0	0	0.005
+    38	0	0	0.005
+    39	0	0	0.005
+    40	0	0	0.005
+    41	0	0	0.005
+    42	0	0	0.005
+    43	0	0	0.005
+    44	0	0	0.005
+    45	0	0	0.005
+    46	0	0	0.005
+    47	0	0	0.005
+    48	0	0	0.005
+    49	0	0	0.005
+    50	0	0	0.005
+    51	1.64369908309e-05	0	0.005
+    52	2.25250843144e-05	0	0.005
+    53	0.000143445511016	0	0.005
+    54	0.000144884034893	0	0.005
+    55	0.000147652785575	0	0.005
+    56	0.000149043808948	0	0.005
+    57	0	0	0.005
+    58	3.50175239302e-05	0	0.005
+    59	3.78545058948e-05	0	0.005
+    60	3.78731782848e-05	0	0.005
+    61	0.000164781221221	0	0.005
+    62	0.000164734545791	0	0.005
+    63	0.000164705708918	0	0.005
+    64	0.000164773883064	0	0.005
+    65	0	0	0.005
+    66	0	0	0.005
+    67	0	0	0.005
+    68	0	0	0.005
+    69	0	0	0.005
+    70	0	0	0.005
+    71	0	0	0.005
+    72	0	0	0.005
+    73	0	0	0.005
+    74	0	0	0.005
+    75	0	0	0.005
+    76	0	0	0.005
+    77	0	0	0.005
+    78	0	0	0.005
+    79	0	0	0.005
+    80	0	0	0.005
+    81	0	0	0.005
+    82	0	0	0.00499956620719
+    83	0	0	0.005
+    84	4.03841444454e-05	0	0.005
+    85	0	0	0.005
+    86	0	0	0.005
+    87	0.000142930426321	0	0.005
+    88	0.00017957355853	0	0.005
+    89	0	0	0.005
+    90	4.73893196979e-05	0	0.005
+    91	0.000144176921327	0	0.005
+    92	0.000163075272977	0	0.005
+    93	0.000277848140557	0	0.005
+    94	0.000281569677456	0	0.005
+    95	0.000287980198133	0	0.005
+    96	0.000291038528803	0	0.005
+    97	0	0	0.005
+    98	0	0	0.005
+    99	0	0	0.005
+   100	0	0	0.005
+   101	0	0	0.005
+   102	0	0	0.005
+   103	0	0	0.005
+   104	0	0	0.005
+   105	0	0	0.005
+   106	0	0	0.005
+   107	0	0	0.005
+   108	0	0	0.005
+   109	0	0	0.005
+   110	0	0	0.005
+   111	0	0	0.005
+   112	0	0	0.005
+   113	0	0	0.005
+   114	0	0	0.005
+   115	1.06972971011e-05	0	0.005
+   116	1.15874525678e-05	0	0.005
+   117	0.000142436411024	0	0.005
+   118	0.000142926236304	0	0.005
+   119	0.000143852827815	0	0.005
+   120	0.000142729978809	0	0.005
+   121	0	0	0.005
+   122	2.66814967822e-05	0	0.005
+   123	2.85098937813e-05	0	0.005
+   124	2.81926295897e-05	0	0.005
+   125	0.000106389822111	0	0.005
+   126	9.5e-06	0	0.005
+   127	0	0	0.005
+   128	0	0	0.005
+
+Measurement: retour
+  step	MAX(I(Rhi))	FROM	TO
+     1	6.17071443856e-13	0	0.00499990980838
+     2	6.26165026947e-13	0	0.005
+     3	6.2855721062e-13	0	0.005
+     4	6.36493841574e-13	0	0.005
+     5	1.01002268615e-12	0	0.005
+     6	1.01071765974e-12	0	0.005
+     7	1.01298060651e-12	0	0.005
+     8	1.02048935708e-12	0	0.005
+     9	5.36985007241e-13	0	0.005
+    10	1.72324116782e-11	0	0.005
+    11	8.19024431609e-11	0	0.005
+    12	2.90086871191e-10	0	0.005
+    13	6.56002856203e-12	0	0.005
+    14	2.33035084285e-11	0	0.005
+    15	8.76093919633e-11	0	0.005
+    16	2.94637869658e-10	0	0.005
+    17	4.57954095652e-13	0	0.005
+    18	1.64903646294e-10	0	0.005
+    19	7.57761242642e-10	0	0.005
+    20	2.22340279521e-09	0	0.005
+    21	5.72595929005e-11	0	0.005
+    22	2.20639909121e-10	0	0.005
+    23	8.03796751381e-10	0	0.005
+    24	2.24649165936e-09	0	0.005
+    25	2.22303664192e-12	0	0.005
+    26	1.42914691192e-09	0	0.005
+    27	4.07421563153e-09	0	0.005
+    28	4.97834129476e-09	0	0.005
+    29	2.10503658948e-09	0	0.005
+    30	2.54372767294e-09	0	0.005
+    31	4.17552792342e-09	0	0.005
+    32	4.97894259155e-09	0	0.005
+    33	1.0672800534e-12	0	0.005
+    34	1.06472111943e-12	0	0.005
+    35	1.06472111943e-12	0	0.005
+    36	1.06472111943e-12	0	0.005
+    37	1.40259125928e-12	0	0.005
+    38	1.37988362056e-12	0	0.005
+    39	1.30325188575e-12	0	0.005
+    40	1.15145805217e-12	0	0.005
+    41	9.9462799108e-13	0	0.005
+    42	8.96967639052e-11	0	0.005
+    43	3.77087611136e-10	0	0.005
+    44	8.68711269586e-10	0	0.005
+    45	3.20733578585e-11	0	0.005
+    46	1.18877019339e-10	0	0.005
+    47	3.97571836563e-10	0	0.005
+    48	8.7431306639e-10	0	0.005
+    49	1.79543077454e-12	0	0.005
+    50	8.21853862742e-10	0	0.005
+    51	2.65609556571e-09	0	0.005
+    52	3.68324415412e-09	0	0.005
+    53	8.0061907104e-10	0	0.005
+    54	1.23917653916e-09	0	0.005
+    55	2.74310840709e-09	0	0.005
+    56	3.68521013705e-09	0	0.005
+    57	1.34911318228e-11	0	0.005
+    58	4.20955004188e-09	0	0.005
+    59	4.98339591815e-09	0	0.005
+    60	4.98381469427e-09	0	0.005
+    61	4.1821799357e-09	0	0.005
+    62	4.62105598231e-09	0	0.005
+    63	4.9835953142e-09	0	0.005
+    64	4.98381469427e-09	0	0.005
+    65	1.71920547243e-10	0	0.005
+    66	1.74527711727e-10	0	0.005
+    67	1.75200354224e-10	0	0.005
+    68	1.77431708215e-10	0	0.005
+    69	2.83326112571e-10	0	0.005
+    70	2.83523760025e-10	0	0.005
+    71	2.84166856712e-10	0	0.005
+    72	2.86300261276e-10	0	0.005
+    73	1.49528167626e-10	0	0.005
+    74	6.11878014922e-09	0	0.005
+    75	8.65317133503e-08	0	0.005
+    76	1.72444015334e-05	0	0.005
+    77	1.99223793018e-09	0	0.005
+    78	9.07092623237e-09	0	0.005
+    79	1.03010933117e-07	0	0.005
+    80	1.86382567335e-05	0	0.005
+    81	1.27520716209e-10	0	0.005
+    82	9.31556144224e-07	0	0.00499956620719
+    83	0.000345569365891	0	0.005
+    84	0.0010797547875	0	0.005
+    85	3.88389551631e-08	0	0.005
+    86	4.04259117204e-06	0	0.005
+    87	0.000385469931643	0	0.005
+    88	0.00109511346091	0	0.005
+    89	6.35250740899e-10	0	0.005
+    90	0.000997277908027	0	0.005
+    91	0.00310954125598	0	0.005
+    92	0.00329455616884	0	0.005
+    93	0.0015836332459	0	0.005
+    94	0.00198868545704	0	0.005
+    95	0.00326074403711	0	0.005
+    96	0.00329455616884	0	0.005
+    97	2.99661601089e-10	0	0.005
+    98	2.98931268627e-10	0	0.005
+    99	2.98931268627e-10	0	0.005
+   100	2.98931268627e-10	0	0.005
+   101	3.95785682006e-10	0	0.005
+   102	3.89224569242e-10	0	0.005
+   103	3.67145175373e-10	0	0.005
+   104	3.23578525085e-10	0	0.005
+   105	2.79062439823e-10	0	0.005
+   106	1.09727800179e-07	0	0.005
+   107	5.03414412378e-05	0	0.005
+   108	0.000119707787235	0	0.005
+   109	1.4312464991e-08	0	0.005
+   110	2.57568132156e-07	0	0.005
+   111	5.95730671193e-05	0	0.005
+   112	0.000119707787235	0	0.005
+   113	5.09911501911e-10	0	0.005
+   114	0.000397857947974	0	0.005
+   115	0.00111578335054	0	0.005
+   116	0.00111523945816	0	0.005
+   117	0.000334744807333	0	0.005
+   118	0.000672673690133	0	0.005
+   119	0.00111523945816	0	0.005
+   120	0.00111523945816	0	0.005
+   121	4.5289265671e-09	0	0.005
+   122	0.00318407057784	0	0.005
+   123	0.0032912127208	0	0.005
+   124	0.0032912127208	0	0.005
+   125	0.00329155800864	0	0.005
+   126	0.00329160154797	0	0.005
+   127	0.0032912127208	0	0.005
+   128	0.0032912127208	0	0.005
+
+Measurement: avant
+  step	MAX(if(V(sys)<.1,V(aon),0))	FROM	TO
+     1	4.95970919889e-09	0	0.00499990980838
+     2	4.96248444559e-09	0	0.005
+     3	4.97378347397e-09	0	0.005
+     4	5.01728771862e-09	0	0.005
+     5	4.96225309732e-09	0	0.005
+     6	4.96505336844e-09	0	0.005
+     7	4.97636065688e-09	0	0.005
+     8	5.01990471413e-09	0	0.005
+     9	3.9633637039e-09	0	0.005
+    10	4.23941057814e-09	0	0.005
+    11	1.07194381815e-08	0	0.005
+    12	1.02293799031e-07	0	0.005
+    13	3.97927610862e-09	0	0.005
+    14	4.37965679279e-09	0	0.005
+    15	1.13339455599e-08	0	0.005
+    16	1.04384174548e-07	0	0.005
+    17	1.41136954901e-09	0	0.005
+    18	4.12076646139e-09	0	0.005
+    19	6.57034711082e-08	0	0.005
+    20	8.24074160732e-07	0	0.005
+    21	1.54837920263e-09	0	0.005
+    22	5.4768826141e-09	0	0.005
+    23	7.13866576518e-08	0	0.005
+    24	8.4005886265e-07	0	0.005
+    25	1.89739269435e-10	0	0.005
+    26	2.48171825312e-08	0	0.005
+    27	4.23117268156e-07	0	0.005
+    28	2.72127072094e-06	0	0.005
+    29	1.50853275982e-09	0	0.005
+    30	3.64190769986e-08	0	0.005
+    31	4.53355809782e-07	0	0.005
+    32	2.75617982197e-06	0	0.005
+    33	4.95977749981e-09	0	0.005
+    34	5.04120201139e-09	0	0.005
+    35	5.31814503546e-09	0	0.005
+    36	5.87966564325e-09	0	0.005
+    37	4.98890317946e-09	0	0.005
+    38	5.06977124726e-09	0	0.005
+    39	5.34240747196e-09	0	0.005
+    40	5.89535795736e-09	0	0.005
+    41	3.9634379112e-09	0	0.005
+    42	1.2124706128e-08	0	0.005
+    43	1.82172409069e-07	0	0.005
+    44	1.77915855488e-06	0	0.005
+    45	4.39967426935e-09	0	0.005
+    46	1.61515272268e-08	0	0.005
+    47	1.97175896943e-07	0	0.005
+    48	1.80756550776e-06	0	0.005
+    49	1.41150271471e-09	0	0.005
+    50	7.81799638361e-08	0	0.005
+    51	1.40642941915e-06	0	0.005
+    52	9.31699532885e-06	0	0.005
+    53	5.4728523935e-09	0	0.005
+    54	1.14757058611e-07	0	0.005
+    55	1.51073232928e-06	0	0.005
+    56	9.42989213399e-06	0	0.005
+    57	1.90474127443e-10	0	0.005
+    58	4.88074661575e-07	0	0.005
+    59	3.87935440358e-06	0	0.005
+    60	1.48496388647e-05	0	0.005
+    61	3.61174778973e-08	0	0.005
+    62	6.64346507051e-07	0	0.005
+    63	4.06713454595e-06	0	0.005
+    64	1.49926029735e-05	0	0.005
+    65	1.37894656405e-06	0	0.005
+    66	1.37972696166e-06	0	0.005
+    67	1.38290460541e-06	0	0.005
+    68	1.39513800832e-06	0	0.005
+    69	1.37966511602e-06	0	0.005
+    70	1.38045263043e-06	0	0.005
+    71	1.38363262181e-06	0	0.005
+    72	1.39587732519e-06	0	0.005
+    73	1.10057165443e-06	0	0.005
+    74	1.19142753192e-06	0	0.005
+    75	5.80563839776e-06	0	0.005
+    76	0.00203532255255	0	0.005
+    77	1.10520902012e-06	0	0.005
+    78	1.24314771028e-06	0	0.005
+    79	6.48380319035e-06	0	0.005
+    80	0.00216523099225	0	0.005
+    81	3.90678884798e-07	0	0.005
+    82	6.8834798185e-06	0	0.00499956620719
+    83	0.0185331044719	0	0.005
+    84	0.416463413835	0	0.005
+    85	4.4614958199e-07	0	0.005
+    86	1.86695874618e-05	0	0.005
+    87	0.0211729657836	0	0.005
+    88	0.424192242324	0	0.005
+    89	5.24418961589e-08	0	0.005
+    90	0.0135995039251	0	0.005
+    91	0.322190518677	0	0.005
+    92	1.75266873837	0	0.005
+    93	6.66832416755e-05	0	0.005
+    94	0.0218844469637	0	0.005
+    95	0.345152622461	0	0.005
+    96	1.77004547119	0	0.005
+    97	1.37896577144e-06	0	0.005
+    98	1.4019807054e-06	0	0.005
+    99	1.4801873931e-06	0	0.005
+   100	1.63826868516e-06	0	0.005
+   101	1.38723318628e-06	0	0.005
+   102	1.41011894925e-06	0	0.005
+   103	1.48708789425e-06	0	0.005
+   104	1.64269668517e-06	0	0.005
+   105	1.10059266945e-06	0	0.005
+   106	7.40562859392e-06	0	0.005
+   107	0.0101845590398	0	0.005
+   108	0.266286748648	0	0.005
+   109	1.25070402532e-06	0	0.005
+   110	1.3469589021e-05	0	0.005
+   111	0.0123258804902	0	0.005
+   112	0.269536806643	0	0.005
+   113	3.9071639435e-07	0	0.005
+   114	0.0247471965849	0	0.005
+   115	0.679072085023	0	0.005
+   116	2.19999146461	0	0.005
+   117	1.81700816029e-05	0	0.005
+   118	0.0433628764004	0	0.005
+   119	0.721888303757	0	0.005
+   120	2.19999146461	0	0.005
+   121	5.26627742303e-08	0	0.005
+   122	0.375105929375	0	0.005
+   123	2.19986724854	0	0.005
+   124	2.20000004768	0	0.005
+   125	0.0224985375069	0	0.005
+   126	0.505934742093	0	0.005
+   127	2.19986724854	0	0.005
+   128	2.20000004768	0	0.005
+
+Measurement: fin
+  step	V(en)	at
+     1	5.51220546186e-06	0.0049
+     2	5.51220546186e-06	0.0049
+     3	5.51220546186e-06	0.0049
+     4	5.51220546186e-06	0.0049
+     5	5.51220546186e-06	0.0049
+     6	5.51220546186e-06	0.0049
+     7	5.51220546186e-06	0.0049
+     8	5.51220546186e-06	0.0049
+     9	0.0114270998165	0.0049
+    10	0.0114270998165	0.0049
+    11	0.0114270998165	0.0049
+    12	0.0114270998165	0.0049
+    13	0.0114270998165	0.0049
+    14	0.0114270998165	0.0049
+    15	0.0114270998165	0.0049
+    16	0.0114270998165	0.0049
+    17	0.112037934363	0.0049
+    18	0.112037934363	0.0049
+    19	0.112037934363	0.0049
+    20	0.112037934363	0.0049
+    21	0.112037934363	0.0049
+    22	0.112037934363	0.0049
+    23	0.112037934363	0.0049
+    24	0.112037934363	0.0049
+    25	0.939841866493	0.0049
+    26	0.939841866493	0.0049
+    27	0.939841866493	0.0049
+    28	0.939841866493	0.0049
+    29	0.939841866493	0.0049
+    30	0.939841866493	0.0049
+    31	0.939841866493	0.0049
+    32	0.939841866493	0.0049
+    33	5.5170989981e-06	0.0049
+    34	5.5170989981e-06	0.0049
+    35	5.5170989981e-06	0.0049
+    36	5.5170989981e-06	0.0049
+    37	5.5170989981e-06	0.0049
+    38	5.5170989981e-06	0.0049
+    39	5.5170989981e-06	0.0049
+    40	5.5170989981e-06	0.0049
+    41	0.0114372223616	0.0049
+    42	0.0114372223616	0.0049
+    43	0.0114372223616	0.0049
+    44	0.0114372223616	0.0049
+    45	0.0114372223616	0.0049
+    46	0.0114372223616	0.0049
+    47	0.0114372223616	0.0049
+    48	0.0114372223616	0.0049
+    49	0.112135313451	0.0049
+    50	0.112135313451	0.0049
+    51	0.112135313451	0.0049
+    52	0.112135313451	0.0049
+    53	0.112135313451	0.0049
+    54	0.112135313451	0.0049
+    55	0.112135313451	0.0049
+    56	0.112135313451	0.0049
+    57	0.940528988838	0.0049
+    58	0.940528988838	0.0049
+    59	0.940528988838	0.0049
+    60	0.940528988838	0.0049
+    61	0.940528988838	0.0049
+    62	0.940528988838	0.0049
+    63	0.940528988838	0.0049
+    64	0.940528988838	0.0049
+    65	5.52886103833e-06	0.0049
+    66	5.52886103833e-06	0.0049
+    67	5.52886103833e-06	0.0049
+    68	5.52886103833e-06	0.0049
+    69	5.52886103833e-06	0.0049
+    70	5.52886103833e-06	0.0049
+    71	5.52886103833e-06	0.0049
+    72	5.52886103833e-06	0.0049
+    73	0.011427115649	0.0049
+    74	0.011427115649	0.0049
+    75	0.011427115649	0.0049
+    76	0.011427115649	0.0049
+    77	0.011427115649	0.0049
+    78	0.011427115649	0.0049
+    79	0.011427115649	0.0049
+    80	0.011427115649	0.0049
+    81	0.112037949264	0.0049
+    82	0.112037949264	0.0049
+    83	0.112037949264	0.0049
+    84	0.112037949264	0.0049
+    85	0.112037949264	0.0049
+    86	0.112037949264	0.0049
+    87	0.112037949264	0.0049
+    88	0.112037949264	0.0049
+    89	0.939841926098	0.0049
+    90	0.939841926098	0.0049
+    91	0.939841926098	0.0049
+    92	0.939841926098	0.0049
+    93	0.939841926098	0.0049
+    94	0.939841926098	0.0049
+    95	0.939841926098	0.0049
+    96	0.939841926098	0.0049
+    97	5.53376912649e-06	0.0049
+    98	5.53376912649e-06	0.0049
+    99	5.53376912649e-06	0.0049
+   100	5.53376912649e-06	0.0049
+   101	5.53376912649e-06	0.0049
+   102	5.53376912649e-06	0.0049
+   103	5.53376912649e-06	0.0049
+   104	5.53376912649e-06	0.0049
+   105	0.0114372391254	0.0049
+   106	0.0114372391254	0.0049
+   107	0.0114372391254	0.0049
+   108	0.0114372391254	0.0049
+   109	0.0114372391254	0.0049
+   110	0.0114372391254	0.0049
+   111	0.0114372391254	0.0049
+   112	0.0114372391254	0.0049
+   113	0.112135328352	0.0049
+   114	0.112135328352	0.0049
+   115	0.112135328352	0.0049
+   116	0.112135328352	0.0049
+   117	0.112135328352	0.0049
+   118	0.112135328352	0.0049
+   119	0.112135328352	0.0049
+   120	0.112135328352	0.0049
+   121	0.940529048443	0.0049
+   122	0.940529048443	0.0049
+   123	0.940529048443	0.0049
+   124	0.940529048443	0.0049
+   125	0.940529048443	0.0049
+   126	0.940529048443	0.0049
+   127	0.940529048443	0.0049
+   128	0.940529048443	0.0049
+
+Total elapsed time: 9.511 seconds.
