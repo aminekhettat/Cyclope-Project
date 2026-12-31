@@ -1,0 +1,47 @@
+P1G96 limited branch sensitivity. Late fault or power-up with fault. No vendor macro.
+.step param alim list 3.2 4.4
+.step param rp list .05 1 10 47 100 150 1k
+.step param choix list 0 1 2 3
+.step param initial list 0 1
+.step param coin list 0 1
+* 0 wire, 1 float 28, 2 float 60, 3 CL misread high 230
+.param lim=table(choix,0,100,1,.028,2,.060,3,.230)
+.param rs=if(coin,.45,.12) rw=if(coin,.16,.04) ron=if(choix==0,.001,if(coin,.55,.3))
+.param cf=if(coin,.35,1) fault=1m
+.param ishort=if(rp+rw<2*ron,1,0) iload=alim/(rs+ron+rw+rp+.001)
+.param delay=if(initial,8m,if(ishort,295u,65.5m))
+.param duration=if(coin,7m,15m) pause=if(coin,50m,95m)
+.param detects=if(iload>lim,1,0)
+Vsource gen 0 {alim}
+Rsrc gen sys {rs}
+Rcap sys c .025
+Cbulk c 0 {cf*if(choix==0,42.1u,44.3u)}
+* One imposed off interval. Investigate both re-enable and first opening.
+Bstate act 0 V=if(time<fault,1-initial,if(detects & time>fault+delay+duration & time<fault+delay+duration+pause,0,1))
+Bmax vmax 0 V=if(time<fault+delay,if(initial & choix>0,if(coin,.375,.685),100),lim)
+Bpass sys out I=limit(V(sys,out)/ron,0,V(vmax))*V(act)
+Roff sys out 100Meg
+Cpkg out 0 100p
+Rfil out fil {rw}
+Lfil fil local 70n
+Rdec local cv .045
+Cverrou cv 0 {cf*2.3u}
+Rusage local 0 7k
+Vdeg deg 0 PWL(0 {initial} 1m {initial} 1.0001m 1)
+Scourt local pont deg 0 sw
+.model sw SW(Ron=1m Roff=100Meg Vt=.5 Vh=-.1)
+Rpont pont 0 {rp}
+.nodeset V(sys)={alim} V(out)={alim*(1-initial)} V(local)={alim*(1-initial)} V(fil)={alim*(1-initial)}
+.options method=gear plotwinsize=0
+.tran 0 190m 0 15u
+.save V(sys) V(local) I(Rfil) V(act) I(Rpont)
+.meas tran pic MAX I(Rfil) FROM 1m TO 1.5m
+.meas tran charge FIND I(Rfil) AT 1.25m
+.meas tran coupe FIND V(act) AT 82m
+.meas tran chute MIN V(sys) FROM 1m TO 81m
+.meas tran tension FIND V(local) AT 70m
+.meas tran courant FIND I(Rfil) AT 70m
+.meas tran final FIND V(local) AT 189m
+.meas tran filj INTEG (I(Rfil)*I(Rfil)*rw) FROM 1m TO 81m
+.meas tran pontj INTEG (I(Rpont)*I(Rpont)*rp) FROM 1m TO 81m
+.end
