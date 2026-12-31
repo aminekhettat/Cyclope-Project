@@ -1,0 +1,15 @@
+P1G F9 UART RX maintenance at TP1
+.step param probe list 5p 20p 100p
+.step param edge list 1n 10n
+.step param z list 40 60
+.step param r list 20 50 100
+Vext d 0 PULSE(0 3.3 2n {edge} {edge} 120n 300n)
+Rsrc d p {r}
+Cp p 0 {probe}
+Tcu p 0 rx 0 Z0={z} Td={(16.990307+2)*6p}
+Crx rx 0 8.8p
+.meas tran delay TRIG V(d) VAL=1.65 RISE=1 TARG V(rx) VAL=2.475 RISE=1
+.meas tran haut MAX V(rx)
+.meas tran bas MIN V(rx)
+.tran 0 200n 0 20p
+.end

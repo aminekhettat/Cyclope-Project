@@ -1,0 +1,15 @@
+P1G F9 ground bounce sensitivity, forced current through one TVS return at a time
+.step param site 16 23 1
+.step param pol list -1 1
+.step param slope list .3n .7n
+.step param barrel list .3n 1.5n
+.step param amp list 10 20 30
+.param mm=table(site,0,1.09945,1,0.8361,2,0.3,3,0.0,4,1.62,5,0.96,6,0.315,7,1.37886,8,0.0,9,0.8361,10,0.3,11,0.0,12,0.91243,13,0.54,14,0.0,15,0.45,16,0.88004,17,0.8361,18,0.3,19,0.0,20,0.91243,21,0.54,22,0.0,23,0.45)
+.param rsheet=table(site,0,0.88635,1,0.53253,2,0.39497,3,0.0,4,0.68465,5,0.493,6,0.28117,7,0.56858,8,0.0,9,0.51434,10,0.39497,11,0.0,12,0.37112,13,0.27859,14,0.0,15,0.26598,16,0.80217,17,0.51434,18,0.39497,19,0.0,20,0.37112,21,0.27859,22,0.0,23,0.26598)
+Iimp 0 pad PWL(0 0 1n 0 2n {pol*amp} 5n {pol*amp*.667} 31n {pol*amp*.533} 61n {pol*amp*.267} 201n 0)
+Rcu pad ret {(rsheet+1.5)*1m}
+Lret ret 0 {barrel+slope*mm}
+.tran 0 65n 0 20p
+.meas tran rebond MAX abs(V(pad)) FROM 1.1n TO 1.95n
+.meas tran ohm MAX abs(V(pad,ret)) FROM 1.1n TO 2.0n
+.end

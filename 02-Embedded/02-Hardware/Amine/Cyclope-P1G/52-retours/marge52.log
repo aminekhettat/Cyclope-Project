@@ -1,0 +1,236 @@
+LTspice 26.2.1 for Windows
+Circuit: marge52.cir
+Start Time: Thu Dec 31 02:56:52 2026
+
+.step corner=0 frac=0.5 lg=3e-10 rg=0.001
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 frac=0.5 lg=3e-10 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 frac=0.5 lg=3e-10 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 frac=1 lg=3e-10 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 frac=1 lg=3e-10 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 frac=1 lg=3e-10 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 frac=0.5 lg=1.5e-09 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 frac=0.5 lg=1.5e-09 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 frac=0.5 lg=1.5e-09 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 frac=1 lg=1.5e-09 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 frac=1 lg=1.5e-09 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 frac=1 lg=1.5e-09 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 frac=0.5 lg=3e-09 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 frac=0.5 lg=3e-09 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 frac=0.5 lg=3e-09 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 frac=1 lg=3e-09 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 frac=1 lg=3e-09 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 frac=1 lg=3e-09 rg=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 frac=0.5 lg=3e-10 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 frac=0.5 lg=3e-10 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 frac=0.5 lg=3e-10 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 frac=1 lg=3e-10 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 frac=1 lg=3e-10 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 frac=1 lg=3e-10 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 frac=0.5 lg=1.5e-09 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 frac=0.5 lg=1.5e-09 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 frac=0.5 lg=1.5e-09 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 frac=1 lg=1.5e-09 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 frac=1 lg=1.5e-09 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 frac=1 lg=1.5e-09 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 frac=0.5 lg=3e-09 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 frac=0.5 lg=3e-09 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 frac=0.5 lg=3e-09 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 frac=1 lg=3e-09 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 frac=1 lg=3e-09 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 frac=1 lg=3e-09 rg=0.01
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+marge52.cir
+
+
+Measurement: vmax
+  step	MAX(V(input))	FROM	TO
+     1	27.0407619476	8.95e-06	9e-06
+     2	27.4407615662	8.95e-06	9e-06
+     3	27.860666275	8.95e-06	9e-06
+     4	27.6815223694	8.95e-06	9e-06
+     5	28.0815219879	8.95e-06	9e-06
+     6	28.4213314056	8.95e-06	9e-06
+     7	27.043806076	8.95e-06	9e-06
+     8	27.4438076019	8.95e-06	9e-06
+     9	27.8633308411	8.95e-06	9e-06
+    10	27.6876144409	8.95e-06	9e-06
+    11	28.0876140594	8.95e-06	9e-06
+    12	28.4266624451	8.95e-06	9e-06
+    13	27.0476131439	8.95e-06	9e-06
+    14	27.4476146698	8.95e-06	9e-06
+    15	27.8666629791	8.95e-06	9e-06
+    16	27.6952285767	8.95e-06	9e-06
+    17	28.0952281952	8.95e-06	9e-06
+    18	28.4333248138	8.95e-06	9e-06
+    19	27.2207622528	8.95e-06	9e-06
+    20	27.6207618713	8.95e-06	9e-06
+    21	28.0181655884	8.95e-06	9e-06
+    22	28.0415229797	8.95e-06	9e-06
+    23	28.4415225983	8.95e-06	9e-06
+    24	28.7363319397	8.95e-06	9e-06
+    25	27.2238063812	8.95e-06	9e-06
+    26	27.6238079071	8.95e-06	9e-06
+    27	28.0208320618	8.95e-06	9e-06
+    28	28.0476131439	8.95e-06	9e-06
+    29	28.4476146698	8.95e-06	9e-06
+    30	28.7416629791	8.95e-06	9e-06
+    31	27.2276134491	8.95e-06	9e-06
+    32	27.6276130676	8.95e-06	9e-06
+    33	28.0241622925	8.95e-06	9e-06
+    34	28.0552272797	8.95e-06	9e-06
+    35	28.4552288055	8.95e-06	9e-06
+    36	28.7483253479	8.95e-06	9e-06
+
+Measurement: marge
+  step	28-vmax
+     1	0.959238052368
+     2	0.559238433838
+     3	0.139333724976
+     4	0.318477630615
+     5	-0.081521987915
+     6	-0.42133140564
+     7	0.95619392395
+     8	0.556192398071
+     9	0.136669158936
+    10	0.312385559082
+    11	-0.0876140594482
+    12	-0.426662445068
+    13	0.952386856079
+    14	0.5523853302
+    15	0.133337020874
+    16	0.30477142334
+    17	-0.0952281951904
+    18	-0.433324813843
+    19	0.779237747192
+    20	0.379238128662
+    21	-0.0181655883789
+    22	-0.0415229797363
+    23	-0.441522598267
+    24	-0.736331939697
+    25	0.776193618774
+    26	0.376192092896
+    27	-0.0208320617676
+    28	-0.0476131439209
+    29	-0.4476146698
+    30	-0.741662979126
+    31	0.772386550903
+    32	0.372386932373
+    33	-0.0241622924805
+    34	-0.0552272796631
+    35	-0.455228805542
+    36	-0.7483253479
+
+Total elapsed time: 1.252 seconds.
