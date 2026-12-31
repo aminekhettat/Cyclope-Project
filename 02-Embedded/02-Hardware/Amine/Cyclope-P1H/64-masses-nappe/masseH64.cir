@@ -1,0 +1,47 @@
+* DCM3M120M7 pin 2 AGND / 15 DGND. R per conductor incl contact and board.
+.step param r list .04 .075 .147106 .25
+.step param mode list 0 1 2 3
+.step param profile list 0 1 2
+.step param profil_paras list 0 1
+.step param high list 0 1
+.param ll=if(profil_paras,25n,5n) cc=if(profil_paras,100n,1u)
+.param io=table(profile,0,.006,1,.0128,2,.016)
+.param a=if(profile,35m,28m) d=if(profile,80m,64m)
+.param s=if(high,1,-1)
+Vio i 0 {2.8+.084*s}
+Va a0 0 {2.8+.084*s}
+Vd d0 0 {1.5+.02724*s}
+Ri i i1 {r+.175}
+Ra a0 a1 {r+.175}
+Rd d0 d1 {r}
+Li i1 io11 {ll} Rser=0
+La a1 av4 {ll} Rser=0
+Ld d1 dv10 {ll} Rser=0
+Rg dg1 0 {if(mode==2,1,r)}
+Rga ag1 0 {if(mode==3,1,r)}
+Lg dg15 dg1 {ll} Rser=0
+Lga ag2 ag1 {ll} Rser=0
+Rjoin ag2 dg15 {if(mode==1,.01,1Meg)}
+Ci io11 dg15 {cc} Rser=.02
+Ca av4 ag2 {cc} Rser=.02
+Cd dv10 dg15 {cc} Rser=.02
+Ii io11 dg15 PULSE(1m {io} 1u 100n 100n 6u 20u)
+Ia av4 ag2 PULSE(1m {a} 1u 100n 100n 6u 20u)
+Id dv10 dg15 PULSE(1m {d} 1u 100n 100n 6u 20u)
+.options plotwinsize=0
+.tran 0 12u 0 5n
+.save V(io11) V(av4) V(dv10) V(dg15) V(ag2) V(d1) V(i1)
+.meas tran imin MIN V(io11,dg15)
+.meas tran imax MAX V(io11,dg15)
+.meas tran amin MIN V(av4,ag2)
+.meas tran amax MAX V(av4,ag2)
+.meas tran dmin MIN V(dv10,dg15)
+.meas tran dmax MAX V(dv10,dg15)
+.meas tran iss FIND V(io11,dg15) at=7u
+.meas tran assv FIND V(av4,ag2) at=7u
+.meas tran dss FIND V(dv10,dg15) at=7u
+.meas tran gd FIND V(dg15) at=7u
+.meas tran ga FIND V(ag2) at=7u
+.meas tran peakg MAX V(dg15)
+.meas tran diff MAX abs(V(dg15,ag2))
+.end

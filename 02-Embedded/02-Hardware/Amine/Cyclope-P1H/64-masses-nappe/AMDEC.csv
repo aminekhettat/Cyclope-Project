@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F2;Chemin de cuivre long malgré un placement proche;Chute excessive ou découplage inefficace;Contrôler la longueur électrique des pistes jusqu’à J2 et mesurer les chutes avec cuivre fini et vias;Ouvert
+F3;Retour numérique commun au cœur et aux E/S;DOVDD hors plage pendant une demande simultanée;Mesurer 11–15 et 10–15 au module et qualifier la capacité réellement embarquée;Ouvert
+F3;Résistance de contact variable sous vibration;Dérive de la masse ou réinjection par les signaux;Contrôler retenue et continuité sous vibration et cycles thermiques avec charge factice;Ouvert
+F7;Contact qui se rétablit après perte;Reprise sans nouvel appui;Injecter le défaut sur émulateur et contrôler inhibition jusqu’à réarmement valide;Ouvert
+F18;Tension normale au point carte et insuffisante au module;Autotest faussement positif;Comparer les deux extrémités, rejeter la capture sans excitation suffisante et caractériser la détection embarquée;Ouvert

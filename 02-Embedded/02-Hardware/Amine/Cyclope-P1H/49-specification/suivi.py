@@ -5,6 +5,7 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
+ 'H64':('64-masses-nappe','mesures.csv','bilan.csv','sensibilite.csv','cuivre.csv','pistes.csv','temoin.rpt','banc.md','essais.csv'),
  'H63':('63-protection-retour','unites.csv','partiels.csv','commun.csv','marges.csv','budget.csv','serigraphie.csv','erc.rpt','drc.rpt','verification.txt'),
  'H62':('62-mesure-camera','bilan.csv','fenetres.csv','rails.csv','reprise.csv','inverse.csv','polarite.csv','budget.csv','interface.md'),
  'H61':('61-surveillance-camera','bilan.csv','seuils.csv','delais.csv','temps.csv','ordre.csv','budget.csv','interface.md'),
@@ -24,8 +25,8 @@ for n in range(1,19):
  labels[n]=(labels.get(n,'')+' H53').strip()
  if n in (3,8,9,10):labels[n]+=' H54'
  if n in (2,3,7,9,18):labels[n]+=' H55 H56'
- if n in (2,3,7,18):labels[n]+=' H57 H59 H60 H61 H62 H63'
- if n==9:labels[n]+=' H58'
+ if n in (2,3,7,18):labels[n]+=' H57 H59 H60 H61 H62 H63 H64'
+ if n==9:labels[n]+=' H58 H64'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]
 for label,(folder,*files) in mapping.items():

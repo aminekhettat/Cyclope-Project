@@ -1,6 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
 [Spécification H49](49-specification/README.md) · [Avancement des essais](49-specification/suivi.csv) · [Comparatif des pièces](51-interruption/budget.csv)
+[H64 · Nappe, masses et placement des rails caméra](64-masses-nappe/README.md)
 [H63 · Protection inverse et veille du cœur caméra](63-protection-retour/README.md)
 [H62 · Régulation caméra, nappe et surveillance programmable](62-mesure-camera/README.md)
 
