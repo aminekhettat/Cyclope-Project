@@ -1,0 +1,18 @@
+P1G F2 F3 comparison of power planes only, 100um mesh, no access losses
+.step param lot list 49 50
+.step param ep list 15 18
+.step param tempcu list 20 70
+.step param ipeak list .5 1 1.5
+.step param iv list .05 .14
+.param factor=17.24m*(1+.00393*(tempcu-20))/ep
+Vbat b 0 3.5
+Vio i 0 1.8
+Rb b bo {if(lot==49,26.50077,26.51218)*factor}
+Ri i io {if(lot==49,8.20336,8.43273)*factor}
+Ib bo 0 PWL(0 .05 2u .05 4u {ipeak})
+Ii io 0 PWL(0 .01 2u .01 4u {iv})
+.meas tran pertebat FIND V(b,bo) AT=8u
+.meas tran perteio FIND V(i,io) AT=8u
+.meas tran pbat FIND (V(b,bo)*I(Rb)) AT=8u
+.tran 0 10u 0 100n
+.end

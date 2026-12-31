@@ -1,0 +1,1053 @@
+LTspice 26.2.1 for Windows
+Circuit: repos50.cir
+Start Time: Thu Dec 31 02:40:17 2026
+
+.step pull=144000 k=0.99 wet=1000000000 stray=0 c=1e-11 ext=10000
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=1000000000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=1000000000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=1000000000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=100000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=100000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=100000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=100000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=22000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=22000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=22000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=22000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=10000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=10000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=10000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=10000 stray=0 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=1000000000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=1000000000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=1000000000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=1000000000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=100000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=100000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=100000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=100000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=22000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=22000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=22000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=22000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=10000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=10000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=10000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=10000 stray=1e-05 c=1e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=1000000000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=1000000000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=1000000000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=1000000000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=100000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=100000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=100000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=100000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=22000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=22000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=22000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=22000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=10000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=10000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=10000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=10000 stray=0 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=1000000000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=1000000000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=1000000000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=1000000000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=100000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=100000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=100000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=100000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=22000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=22000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=22000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=22000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=10000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=10000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=10000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=10000 stray=1e-05 c=6e-11 ext=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=1000000000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=1000000000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=1000000000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=1000000000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=100000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=100000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=100000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=100000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=22000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=22000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=22000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=22000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=10000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=10000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=10000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=10000 stray=0 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=1000000000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=1000000000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=1000000000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=1000000000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=100000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=100000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=100000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=100000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=22000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=22000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=22000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=22000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=10000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=10000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=10000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=10000 stray=1e-05 c=1e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=1000000000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=1000000000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=1000000000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=1000000000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=100000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=100000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=100000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=100000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=22000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=22000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=22000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=22000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=10000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=10000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=10000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=10000 stray=0 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=1000000000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=1000000000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=1000000000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=1000000000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=100000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=100000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=100000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=100000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=22000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=22000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=22000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=22000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=0.99 wet=10000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=0.99 wet=10000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=144000 k=1.01 wet=10000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step pull=288000 k=1.01 wet=10000 stray=1e-05 c=6e-11 ext=2200
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+repos50.cir
+
+
+Measurement: imax
+  step	MAX(abs(I(Vio)))	FROM	TO
+     1	0.000686567567755	0	9e-07
+     2	0.000675210612826	0	9e-07
+     3	0.00067348027369	0	9e-07
+     4	0.000662121397909	0	9e-07
+     5	0.000686568848323	0	9e-07
+     6	0.000675211835187	0	9e-07
+     7	0.000673481496051	0	9e-07
+     8	0.000662122562062	0	9e-07
+     9	0.000686573330313	0	9e-07
+    10	0.000675216142554	0	9e-07
+    11	0.00067348574521	0	9e-07
+    12	0.000662126694806	0	9e-07
+    13	0.000686580140609	0	9e-07
+    14	0.000675222778227	0	9e-07
+    15	0.000673492322676	0	9e-07
+    16	0.000662133039441	0	9e-07
+    17	0.000686654937454	0	9e-07
+    18	0.000675296527334	0	9e-07
+    19	0.000673565955367	0	9e-07
+    20	0.000662205682602	0	9e-07
+    21	0.000686656159814	0	9e-07
+    22	0.000675297749694	0	9e-07
+    23	0.00067356711952	0	9e-07
+    24	0.000662206788547	0	9e-07
+    25	0.000686660525389	0	9e-07
+    26	0.000675301882438	0	9e-07
+    27	0.000673571310472	0	9e-07
+    28	0.000662210804876	0	9e-07
+    29	0.000686667161062	0	9e-07
+    30	0.000675308343489	0	9e-07
+    31	0.000673577713314	0	9e-07
+    32	0.000662216974888	0	9e-07
+    33	0.000686567567755	0	9e-07
+    34	0.000675210612826	0	9e-07
+    35	0.00067348027369	0	9e-07
+    36	0.000662121397909	0	9e-07
+    37	0.000686568848323	0	9e-07
+    38	0.000675211835187	0	9e-07
+    39	0.000673481496051	0	9e-07
+    40	0.000662122562062	0	9e-07
+    41	0.000686573330313	0	9e-07
+    42	0.000675216142554	0	9e-07
+    43	0.00067348574521	0	9e-07
+    44	0.000662126694806	0	9e-07
+    45	0.000686580140609	0	9e-07
+    46	0.000675222778227	0	9e-07
+    47	0.000673492322676	0	9e-07
+    48	0.000662133039441	0	9e-07
+    49	0.000686654937454	0	9e-07
+    50	0.000675296527334	0	9e-07
+    51	0.000673565955367	0	9e-07
+    52	0.000662205682602	0	9e-07
+    53	0.000686656159814	0	9e-07
+    54	0.000675297749694	0	9e-07
+    55	0.00067356711952	0	9e-07
+    56	0.000662206788547	0	9e-07
+    57	0.000686660525389	0	9e-07
+    58	0.000675301882438	0	9e-07
+    59	0.000673571310472	0	9e-07
+    60	0.000662210804876	0	9e-07
+    61	0.000686667161062	0	9e-07
+    62	0.000675308343489	0	9e-07
+    63	0.000673577713314	0	9e-07
+    64	0.000662216974888	0	9e-07
+    65	0.00299503258429	0	9e-07
+    66	0.00298400432803	0	9e-07
+    67	0.00293727009557	0	9e-07
+    68	0.00292623392306	0	9e-07
+    69	0.00299505656585	0	9e-07
+    70	0.00298402807675	0	9e-07
+    71	0.00293729314581	0	9e-07
+    72	0.00292625674047	0	9e-07
+    73	0.00299514131621	0	9e-07
+    74	0.00298411236145	0	9e-07
+    75	0.00293737486936	0	9e-07
+    76	0.00292633776553	0	9e-07
+    77	0.0029952712357	0	9e-07
+    78	0.00298424134962	0	9e-07
+    79	0.00293749989942	0	9e-07
+    80	0.00292646163143	0	9e-07
+    81	0.00299541372806	0	9e-07
+    82	0.00298438407481	0	9e-07
+    83	0.00293764402159	0	9e-07
+    84	0.00292660621926	0	9e-07
+    85	0.00299543747678	0	9e-07
+    86	0.00298440782353	0	9e-07
+    87	0.00293766683899	0	9e-07
+    88	0.00292662903666	0	9e-07
+    89	0.00299552176148	0	9e-07
+    90	0.00298449140973	0	9e-07
+    91	0.00293774786405	0	9e-07
+    92	0.00292670936324	0	9e-07
+    93	0.00299565098248	0	9e-07
+    94	0.00298461946659	0	9e-07
+    95	0.00293787196279	0	9e-07
+    96	0.00292683253065	0	9e-07
+    97	0.00299503258429	0	9e-07
+    98	0.00298400432803	0	9e-07
+    99	0.00293727009557	0	9e-07
+   100	0.00292623392306	0	9e-07
+   101	0.00299505656585	0	9e-07
+   102	0.00298402807675	0	9e-07
+   103	0.00293729314581	0	9e-07
+   104	0.00292625674047	0	9e-07
+   105	0.00299514131621	0	9e-07
+   106	0.00298411236145	0	9e-07
+   107	0.00293737486936	0	9e-07
+   108	0.00292633776553	0	9e-07
+   109	0.0029952712357	0	9e-07
+   110	0.00298424134962	0	9e-07
+   111	0.00293749989942	0	9e-07
+   112	0.00292646163143	0	9e-07
+   113	0.00299541372806	0	9e-07
+   114	0.00298438407481	0	9e-07
+   115	0.00293764402159	0	9e-07
+   116	0.00292660621926	0	9e-07
+   117	0.00299543747678	0	9e-07
+   118	0.00298440782353	0	9e-07
+   119	0.00293766683899	0	9e-07
+   120	0.00292662903666	0	9e-07
+   121	0.00299552176148	0	9e-07
+   122	0.00298449140973	0	9e-07
+   123	0.00293774786405	0	9e-07
+   124	0.00292670936324	0	9e-07
+   125	0.00299565098248	0	9e-07
+   126	0.00298461946659	0	9e-07
+   127	0.00293787196279	0	9e-07
+   128	0.00292683253065	0	9e-07
+
+Measurement: p1
+  step	V(p)	at
+     1	3.07571610557	2e-06
+     2	3.17551006115	2e-06
+     3	3.07042791396	2e-06
+     4	3.17177718084	2e-06
+     5	2.81939445731	2e-06
+     6	2.90358586617	2e-06
+     7	2.81052804701	2e-06
+     8	2.8958266634	2e-06
+     9	2.17202607479	2e-06
+    10	2.22216294393	2e-06
+    11	2.1570537	2e-06
+    12	2.20750271644	2e-06
+    13	1.6028780189	2e-06
+    14	1.63008859147	2e-06
+    15	1.58639266479	2e-06
+    16	1.61358869383	2e-06
+    17	2.98344462271	2e-06
+    18	3.08024478102	2e-06
+    19	2.97645420476	2e-06
+    20	3.07470167073	2e-06
+    21	2.73481268037	2e-06
+    22	2.81647822533	2e-06
+    23	2.72450888562	2e-06
+    24	2.80719690089	2e-06
+    25	2.10686540598	2e-06
+    26	2.15549809229	2e-06
+    27	2.09103482287	2e-06
+    28	2.13993974201	2e-06
+    29	1.55479173331	2e-06
+    30	1.58118596066	2e-06
+    31	1.53783945709	2e-06
+    32	1.56420309692	2e-06
+    33	2.437654907	2e-06
+    34	2.48414679567	2e-06
+    35	2.41547584212	2e-06
+    36	2.46181012064	2e-06
+    37	2.31096650799	2e-06
+    38	2.35378877216	2e-06
+    39	2.28923904652	2e-06
+    40	2.33190489658	2e-06
+    41	1.93547485682	2e-06
+    42	1.96781517658	2e-06
+    43	1.91530633755	2e-06
+    44	1.94749775712	2e-06
+    45	1.52322659419	2e-06
+    46	1.54492691135	2e-06
+    47	1.50525405495	2e-06
+    48	1.52682305807	2e-06
+    49	2.36452534096	2e-06
+    50	2.40962241634	2e-06
+    51	2.34154772338	2e-06
+    52	2.38646382354	2e-06
+    53	2.24163743488	2e-06
+    54	2.28317502713	2e-06
+    55	2.21917448048	2e-06
+    56	2.26053455649	2e-06
+    57	1.87741064314	2e-06
+    58	1.90878068643	2e-06
+    59	1.85668626729	2e-06
+    60	1.88789256984	2e-06
+    61	1.47752981272	2e-06
+    62	1.49857907967	2e-06
+    63	1.45918415457	2e-06
+    64	1.48009298901	2e-06
+    65	3.25082421303	2e-06
+    66	3.27522397041	2e-06
+    67	3.24984574318	2e-06
+    68	3.27472710609	2e-06
+    69	3.18254804611	2e-06
+    70	3.20592999458	2e-06
+    71	3.18026137352	2e-06
+    72	3.2040848732	2e-06
+    73	2.96196556091	2e-06
+    74	2.98220825195	2e-06
+    75	2.95584869385	2e-06
+    76	2.97641777992	2e-06
+    77	2.67656183243	2e-06
+    78	2.69308066368	2e-06
+    79	2.66638541222	2e-06
+    80	2.68311166763	2e-06
+    81	3.22936868668	2e-06
+    82	3.25360751152	2e-06
+    83	3.22796344757	2e-06
+    84	3.25267744064	2e-06
+    85	3.16154313087	2e-06
+    86	3.18477082253	2e-06
+    87	3.15884757042	2e-06
+    88	3.1825106144	2e-06
+    89	2.94241666794	2e-06
+    90	2.96252584457	2e-06
+    91	2.9359459877	2e-06
+    92	2.95637655258	2e-06
+    93	2.65889644623	2e-06
+    94	2.67530632019	2e-06
+    95	2.64843153954	2e-06
+    96	2.66504526138	2e-06
+    97	3.24693023163	2e-06
+    98	3.27109915219	2e-06
+    99	3.24540722281	2e-06
+   100	3.27002472151	2e-06
+   101	3.17924821258	2e-06
+   102	3.20243497422	2e-06
+   103	3.17650153535	2e-06
+   104	3.20010206598	2e-06
+   105	2.96012470324	2e-06
+   106	2.98025972428	2e-06
+   107	2.95375410219	2e-06
+   108	2.97420013372	2e-06
+   109	2.67580485937	2e-06
+   110	2.69227981282	2e-06
+   111	2.66552553738	2e-06
+   112	2.68220195009	2e-06
+   113	3.22550046327	2e-06
+   114	3.24950988179	2e-06
+   115	3.22355473829	2e-06
+   116	3.24800653607	2e-06
+   117	3.15826511924	2e-06
+   118	3.18129905457	2e-06
+   119	3.15511313041	2e-06
+   120	3.17855475725	2e-06
+   121	2.94058797404	2e-06
+   122	2.96058995751	2e-06
+   123	2.93386546716	2e-06
+   124	2.95417381417	2e-06
+   125	2.65814460141	2e-06
+   126	2.67451071453	2e-06
+   127	2.64757762516	2e-06
+   128	2.66414174272	2e-06
+
+Measurement: r1
+  step	V(r)	at
+     1	0.00110296950171	2e-06
+     2	0.0014200700653	2e-06
+     3	0.00127560631104	2e-06
+     4	0.00164346903182	2e-06
+     5	0.280235301064	2e-06
+     6	0.288856395175	2e-06
+     7	0.285135249194	2e-06
+     8	0.294077676102	2e-06
+     9	0.977803571869	2e-06
+    10	1.00045407275	2e-06
+    11	0.990724533216	2e-06
+    12	1.01398542062	2e-06
+    13	1.58688569069	2e-06
+    14	1.61383194765	2e-06
+    15	1.60229730606	2e-06
+    16	1.62977409363	2e-06
+    17	0.0937035900408	2e-06
+    18	0.0970888503439	2e-06
+    19	0.0956193989227	2e-06
+    20	0.0991728643523	2e-06
+    21	0.365000634521	2e-06
+    22	0.37618865197	2e-06
+    23	0.371360640556	2e-06
+    24	0.382960065749	2e-06
+    25	1.04298804586	2e-06
+    26	1.06714785556	2e-06
+    27	1.05677002095	2e-06
+    28	1.08158083257	2e-06
+    29	1.63497304916	2e-06
+    30	1.66273593903	2e-06
+    31	1.65085172653	2e-06
+    32	1.67916114172	2e-06
+    33	0.599709115158	2e-06
+    34	0.633519419546	2e-06
+    35	0.618959055152	2e-06
+    36	0.653854687607	2e-06
+    37	0.748424816949	2e-06
+    38	0.781941816185	2e-06
+    39	0.767521658711	2e-06
+    40	0.802047663871	2e-06
+    41	1.18360094937	2e-06
+    42	1.21572840555	2e-06
+    43	1.20194318408	2e-06
+    44	1.23485890621	2e-06
+    45	1.6510334452	2e-06
+    46	1.68053045285	2e-06
+    47	1.66790862566	2e-06
+    48	1.6979626961	2e-06
+    49	0.675506730378	2e-06
+    50	0.710855435607	2e-06
+    51	0.695637060227	2e-06
+    52	0.732098807677	2e-06
+    53	0.820047984948	2e-06
+    54	0.854973097275	2e-06
+    55	0.839950744037	2e-06
+    56	0.875909834619	2e-06
+    57	1.24300865109	2e-06
+    58	1.27617856803	2e-06
+    59	1.26194787164	2e-06
+    60	1.2959232772	2e-06
+    61	1.69732023735	2e-06
+    62	1.72749994629	2e-06
+    63	1.71458659795	2e-06
+    64	1.74533350039	2e-06
+    65	7.1581780503e-06	2e-06
+    66	7.21190554032e-06	2e-06
+    67	7.30058991394e-06	2e-06
+    68	7.35648472983e-06	2e-06
+    69	0.069315969944	2e-06
+    70	0.069825232029	2e-06
+    71	0.0706654861569	2e-06
+    72	0.0711948424578	2e-06
+    73	0.293234676123	2e-06
+    74	0.295238703489	2e-06
+    75	0.29854080081	2e-06
+    76	0.300618261099	2e-06
+    77	0.582955241203	2e-06
+    78	0.586553037167	2e-06
+    79	0.592470884323	2e-06
+    80	0.596187472343	2e-06
+    81	0.0214625969529	2e-06
+    82	0.0216236896813	2e-06
+    83	0.0218895953149	2e-06
+    84	0.0220571868122	2e-06
+    85	0.0903207883239	2e-06
+    86	0.0909843668342	2e-06
+    87	0.092079244554	2e-06
+    88	0.0927690118551	2e-06
+    89	0.312783628702	2e-06
+    90	0.31492125988	2e-06
+    91	0.318443506956	2e-06
+    92	0.32065948844	2e-06
+    93	0.600620508194	2e-06
+    94	0.604327321053	2e-06
+    95	0.610424518585	2e-06
+    96	0.614253759384	2e-06
+    97	0.00210127250002	2e-06
+    98	0.00221940806771	2e-06
+    99	0.00242487644818	2e-06
+   100	0.00256125248241	2e-06
+   101	0.0710665325515	2e-06
+   102	0.0716742101825	2e-06
+   103	0.0726855992595	2e-06
+   104	0.0733285136229	2e-06
+   105	0.294165174348	2e-06
+   106	0.296221026424	2e-06
+   107	0.299613149661	2e-06
+   108	0.301750304083	2e-06
+   109	0.583310395307	2e-06
+   110	0.586927747105	2e-06
+   111	0.59287948886	2e-06
+   112	0.596618525194	2e-06
+   113	0.0235430963326	2e-06
+   114	0.0238213949912	2e-06
+   115	0.0242911406893	2e-06
+   116	0.0245940184509	2e-06
+   117	0.0920599707337	2e-06
+   118	0.0928212381543	2e-06
+   119	0.0940859616018	2e-06
+   120	0.0948884336706	2e-06
+   121	0.313708105198	2e-06
+   122	0.315897158479	2e-06
+   123	0.31950874602	2e-06
+   124	0.321783944801	2e-06
+   125	0.600973396204	2e-06
+   126	0.604699616444	2e-06
+   127	0.610830470158	2e-06
+   128	0.614681919737	2e-06
+
+Measurement: p8
+  step	V(p)	at
+     1	3.08769035339	9e-06
+     2	3.1903014183	9e-06
+     3	3.08368253708	9e-06
+     4	3.18816041946	9e-06
+     5	2.82594704628	9e-06
+     6	2.91165733337	9e-06
+     7	2.81776976585	9e-06
+     8	2.90475177765	9e-06
+     9	2.17283940315	9e-06
+    10	2.22315764427	9e-06
+    11	2.15794897079	9e-06
+    12	2.2085981369	9e-06
+    13	1.60291433334	9e-06
+    14	1.63013267517	9e-06
+    15	1.58643245697	9e-06
+    16	1.61363708973	9e-06
+    17	2.99505972862	9e-06
+    18	3.09459233284	9e-06
+    19	2.98930311203	9e-06
+    20	3.09058332443	9e-06
+    21	2.74116873741	9e-06
+    22	2.82430768013	9e-06
+    23	2.73152899742	9e-06
+    24	2.81584882736	9e-06
+    25	2.1076540947	9e-06
+    26	2.15646290779	9e-06
+    27	2.09190249443	9e-06
+    28	2.14100170135	9e-06
+    29	1.55482685566	9e-06
+    30	1.58122873306	9e-06
+    31	1.5378780365	9e-06
+    32	1.56424999237	9e-06
+    33	3.08767819405	9e-06
+    34	3.19028258324	9e-06
+    35	3.08366703987	9e-06
+    36	3.18813669477	9e-06
+    37	2.82594347	9e-06
+    38	2.91165184975	9e-06
+    39	2.8177652359	9e-06
+    40	2.90474486351	9e-06
+    41	2.17283940315	9e-06
+    42	2.22315764427	9e-06
+    43	2.15794873238	9e-06
+    44	2.2085981369	9e-06
+    45	1.60291433334	9e-06
+    46	1.63013267517	9e-06
+    47	1.58643245697	9e-06
+    48	1.61363708973	9e-06
+    49	2.99504780769	9e-06
+    50	3.09457409177	9e-06
+    51	2.98928820882	9e-06
+    52	3.09056043625	9e-06
+    53	2.74116516113	9e-06
+    54	2.82430243492	9e-06
+    55	2.73152458462	9e-06
+    56	2.81584215164	9e-06
+    57	2.1076540947	9e-06
+    58	2.15646290779	9e-06
+    59	2.09190249443	9e-06
+    60	2.14100146294	9e-06
+    61	1.55482685566	9e-06
+    62	1.58122873306	9e-06
+    63	1.5378780365	9e-06
+    64	1.56424999237	9e-06
+    65	3.25082421303	9e-06
+    66	3.27522397041	9e-06
+    67	3.24984574318	9e-06
+    68	3.27472710609	9e-06
+    69	3.18254804611	9e-06
+    70	3.20592999458	9e-06
+    71	3.18026137352	9e-06
+    72	3.2040848732	9e-06
+    73	2.96196556091	9e-06
+    74	2.98220825195	9e-06
+    75	2.95584869385	9e-06
+    76	2.97641777992	9e-06
+    77	2.67656183243	9e-06
+    78	2.69308066368	9e-06
+    79	2.66638541222	9e-06
+    80	2.68311166763	9e-06
+    81	3.22936868668	9e-06
+    82	3.25360751152	9e-06
+    83	3.22796344757	9e-06
+    84	3.25267744064	9e-06
+    85	3.16154313087	9e-06
+    86	3.18477082253	9e-06
+    87	3.15884757042	9e-06
+    88	3.1825106144	9e-06
+    89	2.94241666794	9e-06
+    90	2.96252584457	9e-06
+    91	2.9359459877	9e-06
+    92	2.95637655258	9e-06
+    93	2.65889644623	9e-06
+    94	2.67530632019	9e-06
+    95	2.64843153954	9e-06
+    96	2.66504526138	9e-06
+    97	3.25082421303	9e-06
+    98	3.27522397041	9e-06
+    99	3.24984574318	9e-06
+   100	3.27472710609	9e-06
+   101	3.18254804611	9e-06
+   102	3.20592999458	9e-06
+   103	3.18026137352	9e-06
+   104	3.2040848732	9e-06
+   105	2.96196556091	9e-06
+   106	2.98220825195	9e-06
+   107	2.95584869385	9e-06
+   108	2.97641777992	9e-06
+   109	2.67656183243	9e-06
+   110	2.69308066368	9e-06
+   111	2.66638541222	9e-06
+   112	2.68311166763	9e-06
+   113	3.22936868668	9e-06
+   114	3.25360751152	9e-06
+   115	3.22796344757	9e-06
+   116	3.25267744064	9e-06
+   117	3.16154313087	9e-06
+   118	3.18477082253	9e-06
+   119	3.15884757042	9e-06
+   120	3.1825106144	9e-06
+   121	2.94241666794	9e-06
+   122	2.96252584457	9e-06
+   123	2.9359459877	9e-06
+   124	2.95637655258	9e-06
+   125	2.65889644623	9e-06
+   126	2.67530632019	9e-06
+   127	2.64843153954	9e-06
+   128	2.66504526138	9e-06
+
+Measurement: r8
+  step	V(r)	at
+     1	3.09043825837e-05	9e-06
+     2	3.19314094668e-05	9e-06
+     3	3.14877906931e-05	9e-06
+     4	3.25546243403e-05	9e-06
+     5	0.279769062996	9e-06
+     6	0.288254410028	9e-06
+     7	0.284595042467	9e-06
+     8	0.293380260468	9e-06
+     9	0.977777957916	9e-06
+    10	1.00042116642	9e-06
+    11	0.99069494009	9e-06
+    12	1.01394760609	9e-06
+    13	1.58688533306	9e-06
+    14	1.61383152008	9e-06
+    15	1.60229694843	9e-06
+    16	1.62977361679	9e-06
+    17	0.0926616191864	9e-06
+    18	0.0957409739494	9e-06
+    19	0.0944108590484	9e-06
+    20	0.0976095870137	9e-06
+    21	0.364547491074	9e-06
+    22	0.375604122877	9e-06
+    23	0.370835870504	9e-06
+    24	0.382283240557	9e-06
+    25	1.04296314716	9e-06
+    26	1.0671159029	9e-06
+    27	1.05674123764	9e-06
+    28	1.08154404163	9e-06
+    29	1.63497281075	9e-06
+    30	1.66273546219	9e-06
+    31	1.6508513689	9e-06
+    32	1.67916071415	9e-06
+    33	3.49308621709e-05	9e-06
+    34	3.8170592539e-05	9e-06
+    35	3.66697360498e-05	9e-06
+    36	4.05842474994e-05	9e-06
+    37	0.279770106077	9e-06
+    38	0.288256019354	9e-06
+    39	0.284596398729	9e-06
+    40	0.293382316828	9e-06
+    41	0.977777957916	9e-06
+    42	1.00042128563	9e-06
+    43	0.990694999695	9e-06
+    44	1.01394760609	9e-06
+    45	1.58688533306	9e-06
+    46	1.61383152008	9e-06
+    47	1.60229694843	9e-06
+    48	1.62977361679	9e-06
+    49	0.0926655309975	9e-06
+    50	0.0957470353169	9e-06
+    51	0.0944158922358	9e-06
+    52	0.0976173770438	9e-06
+    53	0.364548504353	9e-06
+    54	0.375605687756	9e-06
+    55	0.370837181807	9e-06
+    56	0.382285267115	9e-06
+    57	1.04296314716	9e-06
+    58	1.06711602211	9e-06
+    59	1.05674123764	9e-06
+    60	1.08154404163	9e-06
+    61	1.63497281075	9e-06
+    62	1.66273546219	9e-06
+    63	1.6508513689	9e-06
+    64	1.67916071415	9e-06
+    65	7.1581780503e-06	9e-06
+    66	7.21190554032e-06	9e-06
+    67	7.30058991394e-06	9e-06
+    68	7.35648472983e-06	9e-06
+    69	0.069315969944	9e-06
+    70	0.069825232029	9e-06
+    71	0.0706654861569	9e-06
+    72	0.0711948424578	9e-06
+    73	0.293234676123	9e-06
+    74	0.295238703489	9e-06
+    75	0.29854080081	9e-06
+    76	0.300618261099	9e-06
+    77	0.582955241203	9e-06
+    78	0.586553037167	9e-06
+    79	0.592470884323	9e-06
+    80	0.596187472343	9e-06
+    81	0.0214625969529	9e-06
+    82	0.0216236896813	9e-06
+    83	0.0218895953149	9e-06
+    84	0.0220571868122	9e-06
+    85	0.0903207883239	9e-06
+    86	0.0909843668342	9e-06
+    87	0.092079244554	9e-06
+    88	0.0927690118551	9e-06
+    89	0.312783628702	9e-06
+    90	0.31492125988	9e-06
+    91	0.318443506956	9e-06
+    92	0.32065948844	9e-06
+    93	0.600620508194	9e-06
+    94	0.604327321053	9e-06
+    95	0.610424518585	9e-06
+    96	0.614253759384	9e-06
+    97	7.1581780503e-06	9e-06
+    98	7.21190554032e-06	9e-06
+    99	7.30058991394e-06	9e-06
+   100	7.35648472983e-06	9e-06
+   101	0.069315969944	9e-06
+   102	0.069825232029	9e-06
+   103	0.0706654861569	9e-06
+   104	0.0711948424578	9e-06
+   105	0.293234676123	9e-06
+   106	0.295238703489	9e-06
+   107	0.29854080081	9e-06
+   108	0.300618261099	9e-06
+   109	0.582955241203	9e-06
+   110	0.586553037167	9e-06
+   111	0.592470884323	9e-06
+   112	0.596187472343	9e-06
+   113	0.0214625969529	9e-06
+   114	0.0216236896813	9e-06
+   115	0.0218895953149	9e-06
+   116	0.0220571868122	9e-06
+   117	0.0903207883239	9e-06
+   118	0.0909843668342	9e-06
+   119	0.092079244554	9e-06
+   120	0.0927690118551	9e-06
+   121	0.312783628702	9e-06
+   122	0.31492125988	9e-06
+   123	0.318443506956	9e-06
+   124	0.32065948844	9e-06
+   125	0.600620508194	9e-06
+   126	0.604327321053	9e-06
+   127	0.610424518585	9e-06
+   128	0.614253759384	9e-06
+
+Total elapsed time: 17.726 seconds.

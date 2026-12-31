@@ -1,0 +1,29 @@
+P1G F3 U302 MCU side released, 3.3V rail already stable
+.step param pull list 144k 288k
+.step param k list .99 1.01
+.step param wet list 1G 100k 22k 10k
+.step param stray list 0 10u
+.step param c list 10p 60p
+.step param ext list 10000 2200
+Vio d 0 3.3
+Vctl en 0 PWL(0 1 1u 1 1.001u 0)
+Sp p 0 en 0 tri
+Sr r d en 0 tri
+.model tri SW(Ron=42 Roff=100G Vt=.5)
+R303 d p {ext*k}
+R304 r 0 {ext*k}
+Rp p 0 {pull}
+Rr r 0 {pull}
+Rwp p 0 {wet}
+Rwr r d {wet}
+Ip p 0 {stray}
+Ir d r {stray}
+Cp p 0 {c+33.005487*.25p+3*.4p}
+Cr r 0 {c+10.574012*.25p+2*.4p}
+.meas tran imax MAX abs(I(Vio)) FROM 0 TO .9u
+.meas tran p1 FIND V(p) AT=2u
+.meas tran r1 FIND V(r) AT=2u
+.meas tran p8 FIND V(p) AT=9u
+.meas tran r8 FIND V(r) AT=9u
+.tran 0 10u 0 4n
+.end

@@ -64,5 +64,6 @@
 |47 · [Inhibition de charge](47-inhibition/README.md)|KiCad, Blender et 400 cas LTspice|GATE reliée. 14 connexions ouvertes. Vérifier la rupture de R101 et la polarisation de TS.|
 |48 · [Synchronisation caméra](48-references/README.md)|KiCad, Blender et 592 cas LTspice|HREF et VSYNC reliés. R313 et R314 supprimées. 10 connexions ouvertes et fronts caméra à caractériser.|
 |49 · [Repos du capteur](49-capteur/README.md)|KiCad, Blender et 776 cas LTspice|R305 et R306 à 2,2 kΩ. Six connexions ouvertes dont les deux commandes côté ESP32.|
+|50 · [Commandes et configuration](50-pilotage/README.md)|KiCad, Blender et 744 cas LTspice|Seize signaux caméra reliés. Deux ouvertures sur BAT et INT_N. R303 et R304 à 2,2 kΩ.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

@@ -1,0 +1,31 @@
+P1G F3 SCCB released, pass element open; driver pulls both sides at low level
+.step param ligne list 0 1
+.step param load list 25p 50p 100p 200p 400p
+.step param k list .99 1.01
+.step param drv list 45 150
+.step param rint list 8k 12k
+.step param acc list 0 1
+.param la=if(ligne,17.612489,12.287615) lb=if(ligne,13.600967,13.464823)
+Vb vb 0 3.3
+Va va 0 1.8
+Ven en 0 PWL(0 1 1u 1 1.001u 0)
+Vs os 0 PULSE(0 {acc} 1.003u .2n .2n 30n 20u)
+Ra va a {4700*k}
+Rb vb b {4700*k}
+Ria va a {rint}
+Rib vb b {rint}
+Sa va a os 0 boost
+Sb vb b os 0 boost
+.model boost SW(Ron=60 Roff=100G Vt=.5)
+Ca a 0 {load+la*.25p+3*.4p}
+Cb b 0 {load+lb*.25p+3*.4p}
+Sl a b en 0 pass
+.model pass SW(Ron=50 Roff=100G Vt=.5)
+Sd b 0 en 0 drain
+.model drain SW(Ron={drv} Roff=100G Vt=.5)
+.meas tran vol_a FIND V(a) AT=.9u
+.meas tran vol_b FIND V(b) AT=.9u
+.meas tran ta TRIG V(a) VAL=.54 RISE=1 TARG V(a) VAL=1.26 RISE=1
+.meas tran tb TRIG V(b) VAL=.99 RISE=1 TARG V(b) VAL=2.31 RISE=1
+.tran 0 7u 0 2n
+.end

@@ -1,0 +1,21 @@
+P1G F3 Serie 0402 sur U302
+.step param rev 0 2 1
+.step param rs list .001 21.78 22.22 33
+.step param edge list .5n 2n
+.step param charge list 4p 12p
+.step param impedance list 40 60
+.step param drive list 18 42
+.param a_mm={table(rev,0,1.365685,1,1.61066,2,1.362132)} b_mm={table(rev,0,7.333452,1,9.531118,2,12.836396)}
+V1 a 0 PULSE(0 3.3 1n {edge} {edge} 10n 30n)
+R1 a b {drive}
+T1 b 0 x 0 Z0={impedance} Td={a_mm*6p}
+Rserie x y {rs}
+T2 y 0 c 0 Z0={impedance} Td={b_mm*6p}
+.meas tran tx_max MAX V(b)
+.meas tran tx_min MIN V(b) FROM 11n TO 18n
+C1 c 0 {charge}
+.tran 0 18n 0 5p
+.meas tran high MAX V(c)
+.meas tran low MIN V(c) FROM 11n TO 18n
+.meas tran delay TRIG V(a) VAL=1.65 RISE=1 TARG V(c) VAL=1.65 RISE=1
+.end
