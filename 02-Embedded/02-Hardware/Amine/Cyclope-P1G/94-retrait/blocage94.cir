@@ -1,0 +1,39 @@
+P1G94 transient before TPS25947 reverse blocking. Initially powered. Forced collapse at source end. Single reverse event.
+.step param delai list .05u .5u 1u 2u
+.step param seuil list 22.3m 36.45m
+.step param lc list .1u 2u
+.step param rs list .1 .5
+.step param der list .35 1
+.step param tr list .1u 5u
+.step param courant list .1 .5
+Vsrc gen 0 PWL(0 5 5u 5 {5u+tr} 0)
+Rsrc gen a {rs+.02}
+Lcord a jack {lc}
+Rperte a jack 90
+Rin jack hdr .015
+R40 hdr res 1.031
+C40 res 0 {4.7u*der}
+Rbus hdr usb .023
+Rcap usb cap .03
+C36 cap 0 {der*1u}
+Dtv 0 jack neg
+.model neg D(Is=4n N=1.55 Rs=.08 Cjo=105p)
+* Integral of time over 1.3x reverse comparator threshold. No rearm.
+Bdetect 0 detect I=limit((V(bus,usb)-1.3*seuil)/.001,0,1)*limit((1.1-V(detect))/.02,0,1)
+Ctime detect 0 {delai}
+Rbleed detect 0 1G
+Bpass usb bus I=V(usb,bus)/.045*limit((1.01-V(detect))/.02,0,1)
+Rdiv bus 0 6100
+Rout bus store .028
+Cout store 0 {der*10u}
+Bload bus 0 I=courant*limit((V(bus)-3.4)/.2,0,1)
+.nodeset V(usb)=4.9 V(bus)=4.88 V(detect)=0
+.save V(usb) V(bus) V(detect) I(Rout)
+.tran 0 21u 0 4n
+.meas tran debut FIND V(bus) AT=4u
+.meas tran mini MIN V(usb) FROM 5u TO 20u
+.meas tran chute MIN V(bus) FROM 5u TO 20u
+.meas tran inverse MIN I(Rout) FROM 5u TO 20u
+.meas tran perte INTEG max(0,-I(Rout)) FROM 5u TO 20u
+.meas tran fin FIND V(detect) AT=19u
+.end

@@ -4,11 +4,11 @@
 
 ## Configuration de banc à ouvrir en premier
 
-[Carte principale 77](77-parasites/KiCad/Marge/Principal.kicad_pro) · [Verrou avec surveillance 80](80-effacement/KiCad/Protege.kicad_pro) · [Deux sondes 67 de 10 kΩ](67-plages/Sonde/KiCad/Sonde.kicad_pro) · [Touches 21](21-humidite/KiCad/Limite/Touches.kicad_pro) · [Assemblage 3D](82-liaison/Cyclope-Liaison.blend) · [Composants](80-effacement/ensemble.csv)
+[Carte principale 90](90-fronts/KiCad/Marge/Principal.kicad_pro) · [Verrou avec surveillance 90](90-fronts/KiCad/Protege.kicad_pro) · [Deux sondes 67 de 10 kΩ](67-plages/Sonde/KiCad/Sonde.kicad_pro) · [Touches 21](21-humidite/KiCad/Limite/Touches.kicad_pro) · [Assemblage 3D](94-retrait/Banc90.blend) · [Composants](90-fronts/ensemble.csv) · [17 fils](94-retrait/cablage.csv)
 
 Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du faisceau et les incompatibilités de sonde](67-plages/README.md) et le [registre des preuves](10-suivi/index.html). Les versions antérieures ci-dessous documentent les arbitrages.
 
-Pour examiner la sécurité à l’insertion USB, ouvrir le [comparatif 84](84-recepteur/README.md) avec le [verrou 83](83-blocage/README.md). Les essais de rupture et de mise sous tension restent bloquants.
+**Ne pas mélanger les révisions.** Depuis le lot 85, J4.6 et J1.6 portent INH. Le montage 77 avec verrou 80 et maquette 82 est historique. Consulter le [contrôle de compatibilité et le retrait USB](94-retrait/README.md).
 
 Pour les essais de coupure et de retour USB, ouvrir la [paire 90](90-fronts/README.md), sa [figure](90-fronts/maintien.svg) et la [fiche de mesure](90-fronts/mesures.csv). Comparer au [témoin 88B](88-impulsion/README.md). La broche 6 a changé de fonction au lot 85.
 
@@ -130,5 +130,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |91 · [Commande du fusible](91-uvlo/README.md)|592 cas LTspice, KiCad et Blender|Filtre efficace sur insertion, insuffisant en défaut prolongé ou sous contamination.|
 |92 · [Limitation directe de EN](92-limiteur/README.md)|2 304 cas LTspice, KiCad et Blender|Variante écartée. La polarité, les fuites et le seuil bas rendent le démarrage incertain.|
 |93 · [Protection intégrée](93-protection/README.md)|BQ24315, 1 225 cas LTspice, KiCad et Blender|Trois positions de moins. Retour vers USB, tension négative et mesure de cellule à traiter.|
+|94 · [Retrait USB et faisceau](94-retrait/README.md)|512 cas LTspice, cinq cartes par montage, 17 fils|Conserver la paire 90 pour le banc. Réserve de déplacement et blocage inverse à mesurer.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

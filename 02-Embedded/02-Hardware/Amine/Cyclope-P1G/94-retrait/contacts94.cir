@@ -1,0 +1,84 @@
+P1G94 powered removal at J1. Verified initial bias; no vendor macromodel.
+.step param lot list 90 93
+.step param cas list 0 1 2 3
+.step param courant list .10 .50
+.step param lc list .1u 2u
+.step param rs list .1 .5
+.step param der list .35 1
+.step param fin list 4.75 5.25
+.param tc=5u
+* 0 unplug, 1 two bounces and unplug, 2 source driven down, 3 short at cable end
+Vbloc gen 0 PWL(0 {fin} {tc} {fin} {tc+.1u} {if(cas==2,0,fin)})
+Rsrc gen a {rs}
+Lcord a fiche {lc}
+Rperte a fiche 90
+Cfiche fiche 0 180p
+Vsimple off 0 PWL(0 1 {tc} 1 {tc+.05u} 0)
+Vreb reb 0 PWL(0 1 5u 1 5.05u 0 10u 0 10.05u 1 14u 1 14.05u 0 30u 0 30.05u 1 32u 1 32.05u 0)
+Bcontact ctrl 0 V=if(cas==1,V(reb),if(cas==2,1,V(off)))
+Scontact fiche jack ctrl 0 connect
+.model connect SW(Ron=.02 Roff=100Meg Vt=.5 Vh=-.15)
+Bcourt court 0 V=if(cas==3,1-V(off),0)
+Scc jack 0 court 0 cc
+.model cc SW(Ron=.12 Roff=100Meg Vt=.5 Vh=-.15)
+Rin jack x .015
+Lin x hdr 4n
+R5 jack t1 .016
+L5 t1 tvs 3n
+Bav tvs 0 I=max(0,(V(tvs)-27.6)/.02)
+Dtv 0 tvs neg
+.model neg D(Is=4n N=1.55 Rs=.08 Cjo=105p)
+R40 hdr damp 1
+Rrc damp t3 .031
+Lrc t3 res 6n
+C40 res 0 {4.7u*der}
+Rbus hdr t4 .023
+Lbus t4 filt 6n
+Rcap filt cap .03
+C36 cap 0 {der*if(lot==90,1u,2.2u)}
+Rp filt t5 .023
+Lp t5 usb 5n
+Cpin usb 0 30p
+R4 usb uv {if(lot==90,24.9k,1T)}
+R16 uv 0 10k
+R17 usb ov {if(lot==90,39.2k,1T)}
+R18 ov 0 10k
+Cuv uv 0 3p
+Cov ov 0 3p
+* TPS ideal reverse blocking; BQ allows reverse conduction until output collapses.
+Bpass usb bus I=if(lot==90,limit(V(usb,bus)/.045,0,.9)*limit((V(uv)-1.08)/.03,0,1)*limit((1.22-V(ov))/.03,0,1),min(V(usb,bus)/.17,1.1)*limit((max(V(bus),V(usb))-2.4)/.1,0,1))
+Db bus usb body
+.model body D(Is={if(lot==93,1n,1e-100)} N=1.5 Rs=.1)
+Rout bus store .028
+Cout store 0 {der*if(lot==90,10u,14.7u)}
+Bload bus 0 I=courant*limit((V(bus)-3.4)/.2,0,1)
+Rdiv bus 0 6100
+.param vdebut=fin-courant*(rs+.081)
+.nodeset V(usb)={vdebut} V(bus)={vdebut-if(lot==90,.045,.17)*courant} V(uv)={if(lot==90,vdebut/3.49,0)} V(ov)={if(lot==90,vdebut/4.92,0)}
+.meas tran debut FIND V(usb) AT=4u
+.meas tran initial FIND V(bus) AT=4u
+.meas tran amperes FIND I(Rp) AT=4u
+.options plotwinsize=0
+Ecopy copie 0 usb 0 1
+Rfil copie r100 1k
+Cfil r100 0 100p
+Rlent copie r1000 1k
+Clent r1000 0 1n
+Bslope pente 0 V=ddt(V(usb))*1u
+.save V(r100) V(r1000) V(pente) V(usb) V(bus) V(uv) V(ov) I(Rp) I(R40) I(Rin)
+.tran 0 61u 0 5n
+.meas tran mini MIN V(usb) FROM 5u TO 60u
+.meas tran maxi MAX V(usb) FROM 5u TO 60u
+.meas tran uvmin MIN V(uv) FROM 5u TO 60u
+.meas tran ovmin MIN V(ov) FROM 5u TO 60u
+.meas tran aval MIN V(bus) FROM 5u TO 60u
+.meas tran reprise MAX V(bus) FROM 5u TO 60u
+.meas tran retour MIN I(Rp) FROM 5u TO 60u
+.meas tran versprise MIN I(Rin) FROM 5u TO 60u
+.meas tran charge INTEG max(0,-I(Rp)) FROM 5u TO 60u
+.meas tran energie INTEG (I(R40)*I(R40)) FROM 5u TO 60u
+.meas tran descente MIN V(pente) FROM 5u TO 60u
+.meas tran duree INTEG if(V(usb)<-.3,1,0) FROM 5u TO 60u
+.meas tran cent MIN (10*V(usb,r100)) FROM 5u TO 60u
+.meas tran mille MIN V(usb,r1000) FROM 5u TO 60u
+.end
