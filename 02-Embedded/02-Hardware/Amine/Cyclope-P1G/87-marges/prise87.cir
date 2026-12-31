@@ -1,0 +1,76 @@
+P1G87 with shunt J4-J1 wire stress. Receiver referenced to main ground. Finite conductance and capacitance.
+.step param actif list 0 1
+.step param etat list 0 1 3 4
+.step param serie list .03 .3 2
+.step param couplage list 5p 50p
+.step param k list .30 .55 1.15
+Vusb usb 0 PWL(0 0 10u 0 10.02u 5.25 260u 5.25 260.02u 0)
+Vsys source 0 PWL(0 3.2 10u 3.2 11u 4.4 260u 4.4 261u 3.2)
+Rsys source so {serie+.15}
+Lsys so sys 60n
+C12 sys g {2.2u*k}
+Rload sys g 3300
+Lg g gg 60n
+Rg gg 0 {if(etat==2,1Meg,serie)}
+Vlog run g {actif*2.7}
+.param mode=0 cgfac=1 coin=1
+Rout run r 120
+R28 r gate {if(mode==9,1G,4747)}
+R29 gate g 99k
+Cg gate g {305p*cgfac}
+Cgd gate sh {34p*cgfac}
+Csh sh g 13p
+R27 sh fil 68.68
+Rwire fil f {serie}
+Lwire f inh 60n
+Cwire inh 0 60p
+M1 sh gate g g mcl L=1u W=1u
+.model mcl NMOS(level=1 Vto={if(coin,1.2,.6)} Kp=10 Rd=.008 Rs=.008)
+Rds sh g {if(mode==5,.1,1G)}
+R42 source inh {if(mode==4,1G,4747)}
+Cp source inh {10n*k}
+Rfail inh 0 {if(mode==8,1000,1G)}
+Cin inh 0 {55.3p*cgfac}
+Cback inh dr {5.37p*cgfac}
+Cdr dr 0 4.31p
+M2 dr inh 0 0 petit L=1u W=1u
+.model petit NMOS(level=1 Vto={if(coin,1,.45)} Kp=2 Rd=.04 Rs=.04)
+Rstuck dr 0 {if(mode==6,.1,1G)}
+R43 en dr 22.22
+R7 r x 333.3
+D5 x a isolement
+.model isolement D(Is=5n Rs=3 N=1.5 Cjo=3p)
+C4 a g 3.465n
+R9 a g 10000
+Rligne a b {if(etat==1,1G,serie)}
+Lligne b en 60n
+R41 en 0 10000
+C41 en 0 3.465n
+Rhum usb en {if(etat==3,1k,100k)}
+Chum usb en {couplage}
+Ien 0 en .2u
+R25 sys mr 10k
+Rbias sys mr 90k
+Cmr mr g 100p
+Rstop mr m {if(etat==4,1G,serie)}
+Lstop m d 60n
+Voff commande 0 PULSE(0 1 130u 20n 20n 60u 1m)
+Boff d 0 I=V(d)*(V(commande)/25+1n)
+Cds d 0 40p
+Cgg g 0 50p
+.tran 0 450u 0 25n
+.options method=gear
+.save V(inh) V(gate) I(R43) V(en) V(sys) V(g) V(mr)
+.meas tran pic MAX V(en)
+.meas tran mini MIN V(en)
+.meas tran masse MAX abs(V(g))
+.meas tran avant FIND V(en) AT=115u
+.meas tran haut MAX V(sys,g)
+.meas tran bas MIN V(sys,g)
+.meas tran arret FIND V(mr,g) AT=160u
+.meas tran final FIND V(en) AT=440u
+.meas tran picR MAX abs(I(R43))
+.meas tran vgs FIND V(gate,g) AT=115u
+.meas tran inhmax MAX V(inh)
+.meas tran inhmin MIN V(inh)
+.end

@@ -96,3 +96,4 @@ IN39;F2 F5 F6 F7;Inhibition permanente ou perte du blocage local avec risque de 
 IN40;F2 F5 F7;Décharge de EN perdue et risque de maintien en marche après extinction;V2 V5 V7 ouvrir R42 puis simuler un pont sur INH et contrôler EN avec SYS batterie et chargeur;;;;;;;;Ouvert;;;;
 IN41;F1 F2 F5 F7;Réveil transitoire et alimentation parasite de la logique de verrouillage;V1 V2 V5 V7 mesurer SYS AON RUN EN et V33 avec batterie déchargée simulée puis insertion USB sous fuite calibrée;;;;;;;;Ouvert;;;;
 IN42;F2 F5 F7;Démarrage volontaire incertain ou retour de courant vers RUN;V2 V5 V7 tester démarrage à sec et injection sous USB avec vérification de EN et V33 aux coins de tension et température;;;;;;;;Ouvert;;;;
+IN43;F1 F2 F5 F7;Échauffement de R27 et impossibilité de démarrer;V1 V2 V5 V7 vérifier la limitation sur charge fictive et la température des résistances et de la coque en défaut;;;;;;;;Ouvert;;;;
