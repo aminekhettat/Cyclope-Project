@@ -58,5 +58,6 @@
 |41 · [Arrêt et télémétrie](41-arret/README.md)|KiCad et 216 cas LTspice|STOP et BAT_SCL reliés. 30 connexions ouvertes. Tester la perte de R402 et du faisceau.|
 |42 · [Charge et retours](42-charge/README.md)|KiCad, Blender et 306 cas LTspice|Trois résistances supprimées. 25 connexions ouvertes. Tester la fuite vers USB500.|
 |43 · [Rappels USB500 et STOP](43-rappels/README.md)|Trois variantes KiCad et 576 cas LTspice|680 Ω retenus pour essais. Fuite de 1 kΩ et rupture du chemin d’arrêt non couvertes.|
+|44 · [Bouton et mesure du convertisseur](44-commutation/README.md)|KiCad, Blender et 96 cas LTspice|BTN3 et TP42 reliés. 23 connexions ouvertes. Utiliser une sonde de 10 MΩ.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
