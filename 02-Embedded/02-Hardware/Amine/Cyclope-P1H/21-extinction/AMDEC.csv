@@ -1,0 +1,7 @@
+ID;Défaut;Effet;Allocation;Résultat;Condition de clôture;État
+H21-1;PG haute impédance en perte SYS;V33 maintenu par les fuites;HW;Mode 5 à 0,071 V après 10 s sous 10,6 µA et 1,33 V sous 200 µA;Mesurer fuites de tous les ports et exclure redémarrage pendant connexions USB et pack;Ouvert
+H21-2;MEM reste haute après appui long;Décharge active inhibée;HW;Mode 2 rejeté même si les 48 états logiques passent;Invalider le reset sur toutes les causes de coupure dont touche coincée;Ouvert
+H21-3;CHIP_PU chargé pendant chute rapide;Injection et état indéterminé;HW;Excès simulé de 0,504 V sans clamp à 1 µF;Tracer tension et courant aux chutes réelles avec caméra et radio puis protéger si nécessaire;Ouvert
+H21-4;C12 trop faible ou redémarrage avant décharge;Relâchement avant stabilisation;HW et FW;Échecs du RC seul en reprise courte;Vérifier au moins 50 µs de bas et de stabilisation incluant carte vierge et bootloader;Ouvert
+H21-5;Pont FB ouvert ou en court-circuit;Perte de régulation et du chemin de décharge;HW;La décharge par le pont est une fonction partagée sans indépendance;Protéger sur défaut unique et injecter les défauts de R9 et R10 au banc isolé;Ouvert
+H21-6;Retour fort par caméra ou USB;Plateau ou nouveau départ sans appui;HW et FW;Les 200 µA ne couvrent pas les retours actifs;Tester toutes alimentations relatives et garantir haute impédance ou isolation matérielle;Ouvert

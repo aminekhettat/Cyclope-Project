@@ -12,7 +12,7 @@ with open('cout.csv','w') as f:
     for name in ['Ac','B']:
         stock={i['repère']:i['code'] for i in read('../19-monocarte/nomenclature') if i['variante']==name}
         for var,patch in variants.items():
-            for cap in (['C52923','C326836','C1525'] if var=='FB' else ['C52923']):
+            for cap in (['C52923','C326836','C1525'] if var=='FB' else ['C326836'] if var=='FB1' else ['C52923']):
                 bom=stock|patch|{'C12':cap}
                 assert all(codes[c]['verdict']=='catalogue' for c in bom.values())
                 w.writerow([name,var,*[bom.get(r,'') for r in ('R9','R10','R11','R211','C12')],len(set(bom.values())),len(bom),price(bom,'min_USD'),price(bom,'max_USD')])

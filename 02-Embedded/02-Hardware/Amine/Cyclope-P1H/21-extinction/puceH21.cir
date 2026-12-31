@@ -1,0 +1,28 @@
+* P1H - weak SYS, autonomous EN, simultaneous radio and camera surrogate
+.include TPS63802_TRANS.LIB
+Vsys src 0 3.32
+Rin src vin .19
+Cin vin 0 10u Rser=8m
+Ven en 0 PWL(0 0 5u 0 5.2u 3)
+Xreg 0 en fb 0 sw1 sw2 0 pg vin out TPS63802_TRANS
+L1 sw1 sw2 470n Rser=40m
+Rtop out fb {if(i==0,56k,5.6k)}
+Rbot fb 0 {if(i==0,10k,1k)}
+Rpg out pg 4700
+.step param i list 0 1
+Cout out 0 24u Rser=15m
+Bcpu out 0 I=V(load)*limit(V(out)/2.8,0,1)
+Vload load 0 PWL(0 0 520u 0 525u .065 570u .065 575u .858 675u .858 680u .065 760u .065)
+.options method=trap reltol=.002 trtol=7
+.tran 0 760u 0 25n
+.save V(vin) V(en) V(out) V(pg) I(L1) I(Vsys) V(load)
+.meas tran dem MAX V(out)
+.meas tran creux MIN V(out) FROM 570u TO 675u
+.meas tran vinbas MIN V(vin) FROM 570u TO 675u
+.meas tran bobine MAX I(L1)
+.meas tran haut MAX V(out) FROM 675u TO 760u
+.meas tran fin FIND V(out) AT 759u
+.meas tran pgon WHEN V(pg)=2 RISE=1
+.meas tran entree AVG (-V(vin)*I(Vsys)) FROM 625u TO 675u
+.meas tran sortie AVG (V(out)*V(load)) FROM 625u TO 675u
+.end
