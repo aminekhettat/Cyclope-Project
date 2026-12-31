@@ -1,0 +1,9 @@
+# Cyclope GEN3 · P1H monocarte
+
+**Cible unique du propriétaire.** Un seul circuit imprimé inclut alimentation, verrou, détection thermique, trois touches, ESP32-S3, USB et interface caméra. La CTN intégrée au pack protégé arrive par le faisceau prémonté. Aucune carte auxiliaire. P1E, P1F et les variantes P1G restent des témoins. Le développement à cinq cartes est arrêté.
+
+[Premier bilan de faisabilité](01-faisabilite/README.md) · [Nomenclature de référence](01-faisabilite/base.csv) · [Allocations et risques](01-faisabilite/allocations.csv)
+
+Le boîtier du 30 décembre reste inchangé à 100 × 29 × 16 mm hors pince. Étudier un rectangle de 42 × 19 mm, quatre couches de cuivre au maximum, formats impériaux de 0402 à 1206 inclus lorsqu’ils s’appliquent. Aucun élargissement ni retrait de sécurité autorisé. Toute dérogation demande un arbitrage préalable du propriétaire.
+
+Avant routage, présenter les jeux, les écarts et la nomenclature complète réduite avec les preuves par fonction. Simuler avant toute modification du schéma. Après modification, vérifier ERC, DRC, parité, dégagements, retour de masse et règles JLCPCB. Garder les risques ouverts jusqu’à la preuve de maîtrise.
