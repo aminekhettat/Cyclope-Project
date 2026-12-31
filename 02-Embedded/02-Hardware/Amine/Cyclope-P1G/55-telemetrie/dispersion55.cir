@@ -1,0 +1,24 @@
+P1G54 PG_N CHG_N propagation to MCU GPIO41 and TCA9538 P7. R leakage toward ground
+.step param rv list 3 3.3 3.6
+.step param cable list 0 1
+.step param charge list 0 1
+.step param fuite list 1G 100k 22k 10k 2200 1000
+.step param cpad list 10p 50p
+.step param ron list 25 80
+.step param coin list -1 1
+V33 v33 0 {rv}
+R111 v33 chg {10000*(1+.01*coin)}
+R112 v33 pg {10000*(1+.01*coin)}
+Rpg pg 0 R=if(time<5u,ron,if(cable,ron,1G))
+Rch chg 0 R=if(time<5u,ron,if(charge,ron,1G))
+RwetP pg 0 {fuite}
+RwetC chg 0 {fuite}
+Cp pg 0 {cpad+20.295332*.2p+2*1p}
+Cc chg 0 {cpad+9.808936*.2p+2*1p}
+.save V(pg) V(chg)
+.tran 0 15u 0 5n
+.meas tran pgfin FIND V(pg) AT 14u
+.meas tran chgfin FIND V(chg) AT 14u
+.meas tran pgtot FIND V(pg) AT 5.5u
+.meas tran chgtot FIND V(chg) AT 5.5u
+.end

@@ -1,0 +1,4058 @@
+LTspice 26.2.1 for Windows
+Circuit: rappels55.cir
+Start Time: Thu Dec 31 03:23:29 2026
+
+.step rv=3 cable=0 charge=0 fuite=1000000000 cpad=1e-11 ron=25 coin=-1
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000000000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000000000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000000000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000000000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000000000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000000000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000000000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000000000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000000000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000000000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000000000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=100000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=100000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=100000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=100000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=100000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=100000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=100000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=100000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=100000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=100000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=100000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=100000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=22000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=22000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=22000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=22000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=22000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=22000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=22000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=22000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=22000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=22000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=22000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=22000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=10000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=10000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=10000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=10000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=10000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=10000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=10000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=10000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=10000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=10000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=10000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=10000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=2200 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=2200 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=2200 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=2200 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=2200 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=2200 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=2200 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=2200 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=2200 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=2200 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=2200 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=2200 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000 cpad=1e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000000000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000000000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000000000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000000000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000000000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000000000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000000000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000000000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000000000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000000000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000000000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000000000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=100000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=100000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=100000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=100000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=100000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=100000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=100000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=100000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=100000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=100000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=100000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=100000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=22000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=22000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=22000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=22000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=22000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=22000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=22000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=22000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=22000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=22000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=22000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=22000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=10000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=10000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=10000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=10000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=10000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=10000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=10000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=10000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=10000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=10000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=10000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=10000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=2200 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=2200 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=2200 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=2200 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=2200 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=2200 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=2200 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=2200 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=2200 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=2200 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=2200 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=2200 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000 cpad=5e-11 ron=25 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000000000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000000000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000000000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000000000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000000000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000000000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000000000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000000000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000000000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000000000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000000000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000000000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=100000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=100000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=100000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=100000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=100000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=100000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=100000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=100000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=100000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=100000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=100000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=100000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=22000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=22000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=22000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=22000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=22000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=22000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=22000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=22000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=22000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=22000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=22000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=22000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=10000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=10000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=10000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=10000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=10000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=10000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=10000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=10000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=10000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=10000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=10000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=10000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=2200 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=2200 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=2200 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=2200 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=2200 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=2200 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=2200 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=2200 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=2200 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=2200 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=2200 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=2200 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000 cpad=1e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000000000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000000000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000000000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000000000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000000000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000000000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000000000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000000000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000000000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000000000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000000000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000000000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=100000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=100000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=100000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=100000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=100000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=100000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=100000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=100000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=100000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=100000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=100000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=100000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=22000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=22000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=22000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=22000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=22000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=22000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=22000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=22000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=22000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=22000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=22000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=22000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=10000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=10000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=10000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=10000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=10000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=10000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=10000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=10000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=10000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=10000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=10000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=10000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=2200 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=2200 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=2200 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=2200 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=2200 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=2200 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=2200 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=2200 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=2200 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=2200 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=2200 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=2200 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000 cpad=5e-11 ron=80 coin=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000000000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000000000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000000000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000000000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000000000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000000000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000000000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000000000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000000000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000000000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000000000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000000000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=100000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=100000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=100000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=100000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=100000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=100000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=100000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=100000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=100000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=100000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=100000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=100000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=22000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=22000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=22000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=22000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=22000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=22000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=22000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=22000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=22000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=22000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=22000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=22000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=10000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=10000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=10000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=10000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=10000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=10000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=10000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=10000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=10000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=10000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=10000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=10000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=2200 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=2200 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=2200 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=2200 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=2200 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=2200 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=2200 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=2200 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=2200 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=2200 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=2200 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=2200 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000 cpad=1e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000000000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000000000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000000000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000000000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000000000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000000000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000000000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000000000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000000000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000000000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000000000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000000000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=100000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=100000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=100000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=100000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=100000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=100000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=100000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=100000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=100000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=100000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=100000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=100000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=22000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=22000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=22000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=22000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=22000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=22000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=22000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=22000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=22000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=22000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=22000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=22000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=10000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=10000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=10000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=10000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=10000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=10000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=10000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=10000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=10000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=10000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=10000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=10000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=2200 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=2200 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=2200 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=2200 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=2200 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=2200 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=2200 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=2200 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=2200 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=2200 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=2200 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=2200 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000 cpad=5e-11 ron=25 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000000000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000000000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000000000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000000000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000000000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000000000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000000000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000000000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000000000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000000000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000000000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000000000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=100000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=100000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=100000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=100000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=100000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=100000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=100000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=100000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=100000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=100000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=100000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=100000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=22000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=22000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=22000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=22000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=22000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=22000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=22000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=22000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=22000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=22000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=22000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=22000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=10000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=10000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=10000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=10000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=10000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=10000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=10000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=10000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=10000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=10000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=10000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=10000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=2200 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=2200 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=2200 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=2200 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=2200 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=2200 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=2200 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=2200 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=2200 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=2200 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=2200 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=2200 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000 cpad=1e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000000000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000000000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000000000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000000000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000000000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000000000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000000000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000000000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000000000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000000000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000000000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000000000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=100000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=100000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=100000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=100000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=100000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=100000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=100000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=100000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=100000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=100000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=100000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=100000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=22000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=22000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=22000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=22000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=22000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=22000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=22000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=22000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=22000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=22000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=22000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=22000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=10000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=10000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=10000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=10000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=10000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=10000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=10000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=10000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=10000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=10000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=10000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=10000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=2200 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=2200 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=2200 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=2200 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=2200 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=2200 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=2200 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=2200 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=2200 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=2200 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=2200 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=2200 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=0 fuite=1000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=0 fuite=1000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=0 fuite=1000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=0 fuite=1000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=0 fuite=1000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=0 fuite=1000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=0 charge=1 fuite=1000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=0 charge=1 fuite=1000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=0 charge=1 fuite=1000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3 cable=1 charge=1 fuite=1000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.3 cable=1 charge=1 fuite=1000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step rv=3.6 cable=1 charge=1 fuite=1000 cpad=5e-11 ron=80 coin=1
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+rappels55.cir
+
+
+Measurement: pgfin
+  step	V(pg)	at
+     1	2.99998688698	1.4e-05
+     2	3.2999856472	1.4e-05
+     3	3.59998440742	1.4e-05
+     4	0.0340444855392	1.4e-05
+     5	0.0374489314854	1.4e-05
+     6	0.0408533811569	1.4e-05
+     7	2.99998688698	1.4e-05
+     8	3.2999856472	1.4e-05
+     9	3.59998440742	1.4e-05
+    10	0.0340444855392	1.4e-05
+    11	0.0374489314854	1.4e-05
+    12	0.0408533811569	1.4e-05
+    13	2.93604660034	1.4e-05
+    14	3.22965121269	1.4e-05
+    15	3.52325582504	1.4e-05
+    16	0.0340360738337	1.4e-05
+    17	0.0374396778643	1.4e-05
+    18	0.0408432856202	1.4e-05
+    19	2.93604660034	1.4e-05
+    20	3.22965121269	1.4e-05
+    21	3.52325582504	1.4e-05
+    22	0.0340360738337	1.4e-05
+    23	0.0374396778643	1.4e-05
+    24	0.0408432856202	1.4e-05
+    25	2.72974896431	1.4e-05
+    26	3.00272369385	1.4e-05
+    27	3.2756986618	1.4e-05
+    28	0.0340062789619	1.4e-05
+    29	0.0374069064856	1.4e-05
+    30	0.0408075340092	1.4e-05
+    31	2.72974896431	1.4e-05
+    32	3.00272369385	1.4e-05
+    33	3.2756986618	1.4e-05
+    34	0.0340062789619	1.4e-05
+    35	0.0374069064856	1.4e-05
+    36	0.0408075340092	1.4e-05
+    37	2.46345424652	1.4e-05
+    38	2.70979976654	1.4e-05
+    39	2.95614504814	1.4e-05
+    40	0.0339605472982	1.4e-05
+    41	0.0373566001654	1.4e-05
+    42	0.0407526567578	1.4e-05
+    43	2.46345424652	1.4e-05
+    44	2.70979976654	1.4e-05
+    45	2.95614504814	1.4e-05
+    46	0.0339605472982	1.4e-05
+    47	0.0373566001654	1.4e-05
+    48	0.0407526567578	1.4e-05
+    49	1.50753605366	1.4e-05
+    50	1.65828967094	1.4e-05
+    51	1.80904328823	1.4e-05
+    52	0.0336662568152	1.4e-05
+    53	0.037032879889	1.4e-05
+    54	0.0403995066881	1.4e-05
+    55	1.50753605366	1.4e-05
+    56	1.65828967094	1.4e-05
+    57	1.80904328823	1.4e-05
+    58	0.0336662568152	1.4e-05
+    59	0.037032879889	1.4e-05
+    60	0.0403995066881	1.4e-05
+    61	0.943989276886	1.4e-05
+    62	1.03838825226	1.4e-05
+    63	1.13278710842	1.4e-05
+    64	0.0332233272493	1.4e-05
+    65	0.0365456603467	1.4e-05
+    66	0.0398679934442	1.4e-05
+    67	0.943989276886	1.4e-05
+    68	1.03838825226	1.4e-05
+    69	1.13278710842	1.4e-05
+    70	0.0332233272493	1.4e-05
+    71	0.0365456603467	1.4e-05
+    72	0.0398679934442	1.4e-05
+    73	2.99998688698	1.4e-05
+    74	3.2999856472	1.4e-05
+    75	3.59998440742	1.4e-05
+    76	0.0340444855392	1.4e-05
+    77	0.0374489314854	1.4e-05
+    78	0.0408533811569	1.4e-05
+    79	2.99998688698	1.4e-05
+    80	3.2999856472	1.4e-05
+    81	3.59998440742	1.4e-05
+    82	0.0340444855392	1.4e-05
+    83	0.0374489314854	1.4e-05
+    84	0.0408533811569	1.4e-05
+    85	2.93604660034	1.4e-05
+    86	3.22965121269	1.4e-05
+    87	3.52325582504	1.4e-05
+    88	0.0340360738337	1.4e-05
+    89	0.0374396778643	1.4e-05
+    90	0.0408432856202	1.4e-05
+    91	2.93604660034	1.4e-05
+    92	3.22965121269	1.4e-05
+    93	3.52325582504	1.4e-05
+    94	0.0340360738337	1.4e-05
+    95	0.0374396778643	1.4e-05
+    96	0.0408432856202	1.4e-05
+    97	2.72974896431	1.4e-05
+    98	3.00272369385	1.4e-05
+    99	3.2756986618	1.4e-05
+   100	0.0340062789619	1.4e-05
+   101	0.0374069064856	1.4e-05
+   102	0.0408075340092	1.4e-05
+   103	2.72974896431	1.4e-05
+   104	3.00272369385	1.4e-05
+   105	3.2756986618	1.4e-05
+   106	0.0340062789619	1.4e-05
+   107	0.0374069064856	1.4e-05
+   108	0.0408075340092	1.4e-05
+   109	2.46345424652	1.4e-05
+   110	2.70979976654	1.4e-05
+   111	2.95614504814	1.4e-05
+   112	0.0339605472982	1.4e-05
+   113	0.0373566001654	1.4e-05
+   114	0.0407526567578	1.4e-05
+   115	2.46345424652	1.4e-05
+   116	2.70979976654	1.4e-05
+   117	2.95614504814	1.4e-05
+   118	0.0339605472982	1.4e-05
+   119	0.0373566001654	1.4e-05
+   120	0.0407526567578	1.4e-05
+   121	1.50753605366	1.4e-05
+   122	1.65828967094	1.4e-05
+   123	1.80904328823	1.4e-05
+   124	0.0336662568152	1.4e-05
+   125	0.037032879889	1.4e-05
+   126	0.0403995066881	1.4e-05
+   127	1.50753605366	1.4e-05
+   128	1.65828967094	1.4e-05
+   129	1.80904328823	1.4e-05
+   130	0.0336662568152	1.4e-05
+   131	0.037032879889	1.4e-05
+   132	0.0403995066881	1.4e-05
+   133	0.943989276886	1.4e-05
+   134	1.03838825226	1.4e-05
+   135	1.13278710842	1.4e-05
+   136	0.0332233272493	1.4e-05
+   137	0.0365456603467	1.4e-05
+   138	0.0398679934442	1.4e-05
+   139	0.943989276886	1.4e-05
+   140	1.03838825226	1.4e-05
+   141	1.13278710842	1.4e-05
+   142	0.0332233272493	1.4e-05
+   143	0.0365456603467	1.4e-05
+   144	0.0398679934442	1.4e-05
+   145	2.99998688698	1.4e-05
+   146	3.2999856472	1.4e-05
+   147	3.59998440742	1.4e-05
+   148	0.106288745999	1.4e-05
+   149	0.116917617619	1.4e-05
+   150	0.127546489239	1.4e-05
+   151	2.99998688698	1.4e-05
+   152	3.2999856472	1.4e-05
+   153	3.59998440742	1.4e-05
+   154	0.106288745999	1.4e-05
+   155	0.116917617619	1.4e-05
+   156	0.127546489239	1.4e-05
+   157	2.93604660034	1.4e-05
+   158	3.22965121269	1.4e-05
+   159	3.52325582504	1.4e-05
+   160	0.106206797063	1.4e-05
+   161	0.116827473044	1.4e-05
+   162	0.127448156476	1.4e-05
+   163	2.93604660034	1.4e-05
+   164	3.22965121269	1.4e-05
+   165	3.52325582504	1.4e-05
+   166	0.106206797063	1.4e-05
+   167	0.116827473044	1.4e-05
+   168	0.127448156476	1.4e-05
+   169	2.72974896431	1.4e-05
+   170	3.00272369385	1.4e-05
+   171	3.2756986618	1.4e-05
+   172	0.10591724515	1.4e-05
+   173	0.116508968174	1.4e-05
+   174	0.127100691199	1.4e-05
+   175	2.72974896431	1.4e-05
+   176	3.00272369385	1.4e-05
+   177	3.2756986618	1.4e-05
+   178	0.10591724515	1.4e-05
+   179	0.116508968174	1.4e-05
+   180	0.127100691199	1.4e-05
+   181	2.46345424652	1.4e-05
+   182	2.70979976654	1.4e-05
+   183	2.95614504814	1.4e-05
+   184	0.105474844575	1.4e-05
+   185	0.116022333503	1.4e-05
+   186	0.126569822431	1.4e-05
+   187	2.46345424652	1.4e-05
+   188	2.70979976654	1.4e-05
+   189	2.95614504814	1.4e-05
+   190	0.105474844575	1.4e-05
+   191	0.116022333503	1.4e-05
+   192	0.126569822431	1.4e-05
+   193	1.50753605366	1.4e-05
+   194	1.65828967094	1.4e-05
+   195	1.80904328823	1.4e-05
+   196	0.102686978877	1.4e-05
+   197	0.112955674529	1.4e-05
+   198	0.123224370182	1.4e-05
+   199	1.50753605366	1.4e-05
+   200	1.65828967094	1.4e-05
+   201	1.80904328823	1.4e-05
+   202	0.102686978877	1.4e-05
+   203	0.112955674529	1.4e-05
+   204	0.123224370182	1.4e-05
+   205	0.943989276886	1.4e-05
+   206	1.03838825226	1.4e-05
+   207	1.13278710842	1.4e-05
+   208	0.0986744761467	1.4e-05
+   209	0.108541920781	1.4e-05
+   210	0.118409365416	1.4e-05
+   211	0.943989276886	1.4e-05
+   212	1.03838825226	1.4e-05
+   213	1.13278710842	1.4e-05
+   214	0.0986744761467	1.4e-05
+   215	0.108541920781	1.4e-05
+   216	0.118409365416	1.4e-05
+   217	2.99998688698	1.4e-05
+   218	3.2999856472	1.4e-05
+   219	3.59998440742	1.4e-05
+   220	0.106288745999	1.4e-05
+   221	0.116917617619	1.4e-05
+   222	0.127546489239	1.4e-05
+   223	2.99998688698	1.4e-05
+   224	3.2999856472	1.4e-05
+   225	3.59998440742	1.4e-05
+   226	0.106288745999	1.4e-05
+   227	0.116917617619	1.4e-05
+   228	0.127546489239	1.4e-05
+   229	2.93604660034	1.4e-05
+   230	3.22965121269	1.4e-05
+   231	3.52325582504	1.4e-05
+   232	0.106206797063	1.4e-05
+   233	0.116827473044	1.4e-05
+   234	0.127448156476	1.4e-05
+   235	2.93604660034	1.4e-05
+   236	3.22965121269	1.4e-05
+   237	3.52325582504	1.4e-05
+   238	0.106206797063	1.4e-05
+   239	0.116827473044	1.4e-05
+   240	0.127448156476	1.4e-05
+   241	2.72974896431	1.4e-05
+   242	3.00272369385	1.4e-05
+   243	3.2756986618	1.4e-05
+   244	0.10591724515	1.4e-05
+   245	0.116508968174	1.4e-05
+   246	0.127100691199	1.4e-05
+   247	2.72974896431	1.4e-05
+   248	3.00272369385	1.4e-05
+   249	3.2756986618	1.4e-05
+   250	0.10591724515	1.4e-05
+   251	0.116508968174	1.4e-05
+   252	0.127100691199	1.4e-05
+   253	2.46345424652	1.4e-05
+   254	2.70979976654	1.4e-05
+   255	2.95614504814	1.4e-05
+   256	0.105474844575	1.4e-05
+   257	0.116022333503	1.4e-05
+   258	0.126569822431	1.4e-05
+   259	2.46345424652	1.4e-05
+   260	2.70979976654	1.4e-05
+   261	2.95614504814	1.4e-05
+   262	0.105474844575	1.4e-05
+   263	0.116022333503	1.4e-05
+   264	0.126569822431	1.4e-05
+   265	1.50753605366	1.4e-05
+   266	1.65828967094	1.4e-05
+   267	1.80904328823	1.4e-05
+   268	0.102686978877	1.4e-05
+   269	0.112955674529	1.4e-05
+   270	0.123224370182	1.4e-05
+   271	1.50753605366	1.4e-05
+   272	1.65828967094	1.4e-05
+   273	1.80904328823	1.4e-05
+   274	0.102686978877	1.4e-05
+   275	0.112955674529	1.4e-05
+   276	0.123224370182	1.4e-05
+   277	0.943989276886	1.4e-05
+   278	1.03838825226	1.4e-05
+   279	1.13278710842	1.4e-05
+   280	0.0986744761467	1.4e-05
+   281	0.108541920781	1.4e-05
+   282	0.118409365416	1.4e-05
+   283	0.943989276886	1.4e-05
+   284	1.03838825226	1.4e-05
+   285	1.13278710842	1.4e-05
+   286	0.0986744761467	1.4e-05
+   287	0.108541920781	1.4e-05
+   288	0.118409365416	1.4e-05
+   289	2.99998664856	1.4e-05
+   290	3.29998540878	1.4e-05
+   291	3.59998393059	1.4e-05
+   292	0.0333778373897	1.4e-05
+   293	0.036715619266	1.4e-05
+   294	0.0400534048676	1.4e-05
+   295	2.99998664856	1.4e-05
+   296	3.29998540878	1.4e-05
+   297	3.59998393059	1.4e-05
+   298	0.0333778373897	1.4e-05
+   299	0.036715619266	1.4e-05
+   300	0.0400534048676	1.4e-05
+   301	2.93478250504	1.4e-05
+   302	3.22826075554	1.4e-05
+   303	3.52173900604	1.4e-05
+   304	0.0333695858717	1.4e-05
+   305	0.0367065444589	1.4e-05
+   306	0.0400435067713	1.4e-05
+   307	2.93478250504	1.4e-05
+   308	3.22826075554	1.4e-05
+   309	3.52173900604	1.4e-05
+   310	0.0333695858717	1.4e-05
+   311	0.0367065444589	1.4e-05
+   312	0.0400435067713	1.4e-05
+   313	2.72479009628	1.4e-05
+   314	2.99726915359	1.4e-05
+   315	3.26974821091	1.4e-05
+   316	0.0333403721452	1.4e-05
+   317	0.0366744101048	1.4e-05
+   318	0.0400084480643	1.4e-05
+   319	2.72479009628	1.4e-05
+   320	2.99726915359	1.4e-05
+   321	3.26974821091	1.4e-05
+   322	0.0333403721452	1.4e-05
+   323	0.0366744101048	1.4e-05
+   324	0.0400084480643	1.4e-05
+   325	2.45458555222	1.4e-05
+   326	2.70004415512	1.4e-05
+   327	2.94550275803	1.4e-05
+   328	0.0332955233753	1.4e-05
+   329	0.0366250760853	1.4e-05
+   330	0.0399546287954	1.4e-05
+   331	2.45458555222	1.4e-05
+   332	2.70004415512	1.4e-05
+   333	2.94550275803	1.4e-05
+   334	0.0332955233753	1.4e-05
+   335	0.0366250760853	1.4e-05
+   336	0.0399546287954	1.4e-05
+   337	1.49253571033	1.4e-05
+   338	1.64178919792	1.4e-05
+   339	1.79104280472	1.4e-05
+   340	0.0330069325864	1.4e-05
+   341	0.0363076254725	1.4e-05
+   342	0.0396083183587	1.4e-05
+   343	1.49253571033	1.4e-05
+   344	1.64178919792	1.4e-05
+   345	1.79104280472	1.4e-05
+   346	0.0330069325864	1.4e-05
+   347	0.0363076254725	1.4e-05
+   348	0.0396083183587	1.4e-05
+   349	0.931098043919	1.4e-05
+   350	1.02420783043	1.4e-05
+   351	1.11731767654	1.4e-05
+   352	0.0325725823641	1.4e-05
+   353	0.0358298420906	1.4e-05
+   354	0.0390870980918	1.4e-05
+   355	0.931098043919	1.4e-05
+   356	1.02420783043	1.4e-05
+   357	1.11731767654	1.4e-05
+   358	0.0325725823641	1.4e-05
+   359	0.0358298420906	1.4e-05
+   360	0.0390870980918	1.4e-05
+   361	2.99998664856	1.4e-05
+   362	3.29998540878	1.4e-05
+   363	3.59998393059	1.4e-05
+   364	0.0333778373897	1.4e-05
+   365	0.036715619266	1.4e-05
+   366	0.0400534048676	1.4e-05
+   367	2.99998664856	1.4e-05
+   368	3.29998540878	1.4e-05
+   369	3.59998393059	1.4e-05
+   370	0.0333778373897	1.4e-05
+   371	0.036715619266	1.4e-05
+   372	0.0400534048676	1.4e-05
+   373	2.93478250504	1.4e-05
+   374	3.22826075554	1.4e-05
+   375	3.52173900604	1.4e-05
+   376	0.0333695858717	1.4e-05
+   377	0.0367065444589	1.4e-05
+   378	0.0400435067713	1.4e-05
+   379	2.93478250504	1.4e-05
+   380	3.22826075554	1.4e-05
+   381	3.52173900604	1.4e-05
+   382	0.0333695858717	1.4e-05
+   383	0.0367065444589	1.4e-05
+   384	0.0400435067713	1.4e-05
+   385	2.72479009628	1.4e-05
+   386	2.99726915359	1.4e-05
+   387	3.26974821091	1.4e-05
+   388	0.0333403721452	1.4e-05
+   389	0.0366744101048	1.4e-05
+   390	0.0400084480643	1.4e-05
+   391	2.72479009628	1.4e-05
+   392	2.99726915359	1.4e-05
+   393	3.26974821091	1.4e-05
+   394	0.0333403721452	1.4e-05
+   395	0.0366744101048	1.4e-05
+   396	0.0400084480643	1.4e-05
+   397	2.45458555222	1.4e-05
+   398	2.70004415512	1.4e-05
+   399	2.94550275803	1.4e-05
+   400	0.0332955233753	1.4e-05
+   401	0.0366250760853	1.4e-05
+   402	0.0399546287954	1.4e-05
+   403	2.45458555222	1.4e-05
+   404	2.70004415512	1.4e-05
+   405	2.94550275803	1.4e-05
+   406	0.0332955233753	1.4e-05
+   407	0.0366250760853	1.4e-05
+   408	0.0399546287954	1.4e-05
+   409	1.49253571033	1.4e-05
+   410	1.64178919792	1.4e-05
+   411	1.79104280472	1.4e-05
+   412	0.0330069325864	1.4e-05
+   413	0.0363076254725	1.4e-05
+   414	0.0396083183587	1.4e-05
+   415	1.49253571033	1.4e-05
+   416	1.64178919792	1.4e-05
+   417	1.79104280472	1.4e-05
+   418	0.0330069325864	1.4e-05
+   419	0.0363076254725	1.4e-05
+   420	0.0396083183587	1.4e-05
+   421	0.931098043919	1.4e-05
+   422	1.02420783043	1.4e-05
+   423	1.11731767654	1.4e-05
+   424	0.0325725823641	1.4e-05
+   425	0.0358298420906	1.4e-05
+   426	0.0390870980918	1.4e-05
+   427	0.931098043919	1.4e-05
+   428	1.02420783043	1.4e-05
+   429	1.11731767654	1.4e-05
+   430	0.0325725823641	1.4e-05
+   431	0.0358298420906	1.4e-05
+   432	0.0390870980918	1.4e-05
+   433	2.99998664856	1.4e-05
+   434	3.29998540878	1.4e-05
+   435	3.59998393059	1.4e-05
+   436	0.104257158935	1.4e-05
+   437	0.114682875574	1.4e-05
+   438	0.125108584762	1.4e-05
+   439	2.99998664856	1.4e-05
+   440	3.29998540878	1.4e-05
+   441	3.59998393059	1.4e-05
+   442	0.104257158935	1.4e-05
+   443	0.114682875574	1.4e-05
+   444	0.125108584762	1.4e-05
+   445	2.93478250504	1.4e-05
+   446	3.22826075554	1.4e-05
+   447	3.52173900604	1.4e-05
+   448	0.104176722467	1.4e-05
+   449	0.114594392478	1.4e-05
+   450	0.125012069941	1.4e-05
+   451	2.93478250504	1.4e-05
+   452	3.22826075554	1.4e-05
+   453	3.52173900604	1.4e-05
+   454	0.104176722467	1.4e-05
+   455	0.114594392478	1.4e-05
+   456	0.125012069941	1.4e-05
+   457	2.72479009628	1.4e-05
+   458	2.99726915359	1.4e-05
+   459	3.26974821091	1.4e-05
+   460	0.103892505169	1.4e-05
+   461	0.114281758666	1.4e-05
+   462	0.124671004713	1.4e-05
+   463	2.72479009628	1.4e-05
+   464	2.99726915359	1.4e-05
+   465	3.26974821091	1.4e-05
+   466	0.103892505169	1.4e-05
+   467	0.114281758666	1.4e-05
+   468	0.124671004713	1.4e-05
+   469	2.45458555222	1.4e-05
+   470	2.70004415512	1.4e-05
+   471	2.94550275803	1.4e-05
+   472	0.10345826298	1.4e-05
+   473	0.113804094493	1.4e-05
+   474	0.124149918556	1.4e-05
+   475	2.45458555222	1.4e-05
+   476	2.70004415512	1.4e-05
+   477	2.94550275803	1.4e-05
+   478	0.10345826298	1.4e-05
+   479	0.113804094493	1.4e-05
+   480	0.124149918556	1.4e-05
+   481	1.49253571033	1.4e-05
+   482	1.64178919792	1.4e-05
+   483	1.79104280472	1.4e-05
+   484	0.100721843541	1.4e-05
+   485	0.110794022679	1.4e-05
+   486	0.120866209269	1.4e-05
+   487	1.49253571033	1.4e-05
+   488	1.64178919792	1.4e-05
+   489	1.79104280472	1.4e-05
+   490	0.100721843541	1.4e-05
+   491	0.110794022679	1.4e-05
+   492	0.120866209269	1.4e-05
+   493	0.931098043919	1.4e-05
+   494	1.02420783043	1.4e-05
+   495	1.11731767654	1.4e-05
+   496	0.0967835560441	1.4e-05
+   497	0.106461912394	1.4e-05
+   498	0.116140268743	1.4e-05
+   499	0.931098043919	1.4e-05
+   500	1.02420783043	1.4e-05
+   501	1.11731767654	1.4e-05
+   502	0.0967835560441	1.4e-05
+   503	0.106461912394	1.4e-05
+   504	0.116140268743	1.4e-05
+   505	2.99998664856	1.4e-05
+   506	3.29998540878	1.4e-05
+   507	3.59998393059	1.4e-05
+   508	0.104257158935	1.4e-05
+   509	0.114682875574	1.4e-05
+   510	0.125108584762	1.4e-05
+   511	2.99998664856	1.4e-05
+   512	3.29998540878	1.4e-05
+   513	3.59998393059	1.4e-05
+   514	0.104257158935	1.4e-05
+   515	0.114682875574	1.4e-05
+   516	0.125108584762	1.4e-05
+   517	2.93478250504	1.4e-05
+   518	3.22826075554	1.4e-05
+   519	3.52173900604	1.4e-05
+   520	0.104176722467	1.4e-05
+   521	0.114594392478	1.4e-05
+   522	0.125012069941	1.4e-05
+   523	2.93478250504	1.4e-05
+   524	3.22826075554	1.4e-05
+   525	3.52173900604	1.4e-05
+   526	0.104176722467	1.4e-05
+   527	0.114594392478	1.4e-05
+   528	0.125012069941	1.4e-05
+   529	2.72479009628	1.4e-05
+   530	2.99726915359	1.4e-05
+   531	3.26974821091	1.4e-05
+   532	0.103892505169	1.4e-05
+   533	0.114281758666	1.4e-05
+   534	0.124671004713	1.4e-05
+   535	2.72479009628	1.4e-05
+   536	2.99726915359	1.4e-05
+   537	3.26974821091	1.4e-05
+   538	0.103892505169	1.4e-05
+   539	0.114281758666	1.4e-05
+   540	0.124671004713	1.4e-05
+   541	2.45458555222	1.4e-05
+   542	2.70004415512	1.4e-05
+   543	2.94550275803	1.4e-05
+   544	0.10345826298	1.4e-05
+   545	0.113804094493	1.4e-05
+   546	0.124149918556	1.4e-05
+   547	2.45458555222	1.4e-05
+   548	2.70004415512	1.4e-05
+   549	2.94550275803	1.4e-05
+   550	0.10345826298	1.4e-05
+   551	0.113804094493	1.4e-05
+   552	0.124149918556	1.4e-05
+   553	1.49253571033	1.4e-05
+   554	1.64178919792	1.4e-05
+   555	1.79104280472	1.4e-05
+   556	0.100721843541	1.4e-05
+   557	0.110794022679	1.4e-05
+   558	0.120866209269	1.4e-05
+   559	1.49253571033	1.4e-05
+   560	1.64178919792	1.4e-05
+   561	1.79104280472	1.4e-05
+   562	0.100721843541	1.4e-05
+   563	0.110794022679	1.4e-05
+   564	0.120866209269	1.4e-05
+   565	0.931098043919	1.4e-05
+   566	1.02420783043	1.4e-05
+   567	1.11731767654	1.4e-05
+   568	0.0967835560441	1.4e-05
+   569	0.106461912394	1.4e-05
+   570	0.116140268743	1.4e-05
+   571	0.931098043919	1.4e-05
+   572	1.02420783043	1.4e-05
+   573	1.11731767654	1.4e-05
+   574	0.0967835560441	1.4e-05
+   575	0.106461912394	1.4e-05
+   576	0.116140268743	1.4e-05
+
+Measurement: chgfin
+  step	V(chg)	at
+     1	2.99998688698	1.4e-05
+     2	3.2999856472	1.4e-05
+     3	3.59998440742	1.4e-05
+     4	2.99998688698	1.4e-05
+     5	3.2999856472	1.4e-05
+     6	3.59998440742	1.4e-05
+     7	0.0340444855392	1.4e-05
+     8	0.0374489314854	1.4e-05
+     9	0.0408533811569	1.4e-05
+    10	0.0340444855392	1.4e-05
+    11	0.0374489314854	1.4e-05
+    12	0.0408533811569	1.4e-05
+    13	2.93604660034	1.4e-05
+    14	3.22965121269	1.4e-05
+    15	3.52325582504	1.4e-05
+    16	2.93604660034	1.4e-05
+    17	3.22965121269	1.4e-05
+    18	3.52325582504	1.4e-05
+    19	0.0340360738337	1.4e-05
+    20	0.0374396778643	1.4e-05
+    21	0.0408432856202	1.4e-05
+    22	0.0340360738337	1.4e-05
+    23	0.0374396778643	1.4e-05
+    24	0.0408432856202	1.4e-05
+    25	2.72974896431	1.4e-05
+    26	3.00272369385	1.4e-05
+    27	3.2756986618	1.4e-05
+    28	2.72974896431	1.4e-05
+    29	3.00272369385	1.4e-05
+    30	3.2756986618	1.4e-05
+    31	0.0340062789619	1.4e-05
+    32	0.0374069064856	1.4e-05
+    33	0.0408075340092	1.4e-05
+    34	0.0340062789619	1.4e-05
+    35	0.0374069064856	1.4e-05
+    36	0.0408075340092	1.4e-05
+    37	2.46345424652	1.4e-05
+    38	2.70979976654	1.4e-05
+    39	2.95614504814	1.4e-05
+    40	2.46345424652	1.4e-05
+    41	2.70979976654	1.4e-05
+    42	2.95614504814	1.4e-05
+    43	0.0339605472982	1.4e-05
+    44	0.0373566001654	1.4e-05
+    45	0.0407526567578	1.4e-05
+    46	0.0339605472982	1.4e-05
+    47	0.0373566001654	1.4e-05
+    48	0.0407526567578	1.4e-05
+    49	1.50753605366	1.4e-05
+    50	1.65828967094	1.4e-05
+    51	1.80904328823	1.4e-05
+    52	1.50753605366	1.4e-05
+    53	1.65828967094	1.4e-05
+    54	1.80904328823	1.4e-05
+    55	0.0336662568152	1.4e-05
+    56	0.037032879889	1.4e-05
+    57	0.0403995066881	1.4e-05
+    58	0.0336662568152	1.4e-05
+    59	0.037032879889	1.4e-05
+    60	0.0403995066881	1.4e-05
+    61	0.943989276886	1.4e-05
+    62	1.03838825226	1.4e-05
+    63	1.13278710842	1.4e-05
+    64	0.943989276886	1.4e-05
+    65	1.03838825226	1.4e-05
+    66	1.13278710842	1.4e-05
+    67	0.0332233272493	1.4e-05
+    68	0.0365456603467	1.4e-05
+    69	0.0398679934442	1.4e-05
+    70	0.0332233272493	1.4e-05
+    71	0.0365456603467	1.4e-05
+    72	0.0398679934442	1.4e-05
+    73	2.99998688698	1.4e-05
+    74	3.2999856472	1.4e-05
+    75	3.59998440742	1.4e-05
+    76	2.99998688698	1.4e-05
+    77	3.2999856472	1.4e-05
+    78	3.59998440742	1.4e-05
+    79	0.0340444855392	1.4e-05
+    80	0.0374489314854	1.4e-05
+    81	0.0408533811569	1.4e-05
+    82	0.0340444855392	1.4e-05
+    83	0.0374489314854	1.4e-05
+    84	0.0408533811569	1.4e-05
+    85	2.93604660034	1.4e-05
+    86	3.22965121269	1.4e-05
+    87	3.52325582504	1.4e-05
+    88	2.93604660034	1.4e-05
+    89	3.22965121269	1.4e-05
+    90	3.52325582504	1.4e-05
+    91	0.0340360738337	1.4e-05
+    92	0.0374396778643	1.4e-05
+    93	0.0408432856202	1.4e-05
+    94	0.0340360738337	1.4e-05
+    95	0.0374396778643	1.4e-05
+    96	0.0408432856202	1.4e-05
+    97	2.72974896431	1.4e-05
+    98	3.00272369385	1.4e-05
+    99	3.2756986618	1.4e-05
+   100	2.72974896431	1.4e-05
+   101	3.00272369385	1.4e-05
+   102	3.2756986618	1.4e-05
+   103	0.0340062789619	1.4e-05
+   104	0.0374069064856	1.4e-05
+   105	0.0408075340092	1.4e-05
+   106	0.0340062789619	1.4e-05
+   107	0.0374069064856	1.4e-05
+   108	0.0408075340092	1.4e-05
+   109	2.46345424652	1.4e-05
+   110	2.70979976654	1.4e-05
+   111	2.95614504814	1.4e-05
+   112	2.46345424652	1.4e-05
+   113	2.70979976654	1.4e-05
+   114	2.95614504814	1.4e-05
+   115	0.0339605472982	1.4e-05
+   116	0.0373566001654	1.4e-05
+   117	0.0407526567578	1.4e-05
+   118	0.0339605472982	1.4e-05
+   119	0.0373566001654	1.4e-05
+   120	0.0407526567578	1.4e-05
+   121	1.50753605366	1.4e-05
+   122	1.65828967094	1.4e-05
+   123	1.80904328823	1.4e-05
+   124	1.50753605366	1.4e-05
+   125	1.65828967094	1.4e-05
+   126	1.80904328823	1.4e-05
+   127	0.0336662568152	1.4e-05
+   128	0.037032879889	1.4e-05
+   129	0.0403995066881	1.4e-05
+   130	0.0336662568152	1.4e-05
+   131	0.037032879889	1.4e-05
+   132	0.0403995066881	1.4e-05
+   133	0.943989276886	1.4e-05
+   134	1.03838825226	1.4e-05
+   135	1.13278710842	1.4e-05
+   136	0.943989276886	1.4e-05
+   137	1.03838825226	1.4e-05
+   138	1.13278710842	1.4e-05
+   139	0.0332233272493	1.4e-05
+   140	0.0365456603467	1.4e-05
+   141	0.0398679934442	1.4e-05
+   142	0.0332233272493	1.4e-05
+   143	0.0365456603467	1.4e-05
+   144	0.0398679934442	1.4e-05
+   145	2.99998688698	1.4e-05
+   146	3.2999856472	1.4e-05
+   147	3.59998440742	1.4e-05
+   148	2.99998688698	1.4e-05
+   149	3.2999856472	1.4e-05
+   150	3.59998440742	1.4e-05
+   151	0.106288745999	1.4e-05
+   152	0.116917617619	1.4e-05
+   153	0.127546489239	1.4e-05
+   154	0.106288745999	1.4e-05
+   155	0.116917617619	1.4e-05
+   156	0.127546489239	1.4e-05
+   157	2.93604660034	1.4e-05
+   158	3.22965121269	1.4e-05
+   159	3.52325582504	1.4e-05
+   160	2.93604660034	1.4e-05
+   161	3.22965121269	1.4e-05
+   162	3.52325582504	1.4e-05
+   163	0.106206797063	1.4e-05
+   164	0.116827473044	1.4e-05
+   165	0.127448156476	1.4e-05
+   166	0.106206797063	1.4e-05
+   167	0.116827473044	1.4e-05
+   168	0.127448156476	1.4e-05
+   169	2.72974896431	1.4e-05
+   170	3.00272369385	1.4e-05
+   171	3.2756986618	1.4e-05
+   172	2.72974896431	1.4e-05
+   173	3.00272369385	1.4e-05
+   174	3.2756986618	1.4e-05
+   175	0.10591724515	1.4e-05
+   176	0.116508968174	1.4e-05
+   177	0.127100691199	1.4e-05
+   178	0.10591724515	1.4e-05
+   179	0.116508968174	1.4e-05
+   180	0.127100691199	1.4e-05
+   181	2.46345424652	1.4e-05
+   182	2.70979976654	1.4e-05
+   183	2.95614504814	1.4e-05
+   184	2.46345424652	1.4e-05
+   185	2.70979976654	1.4e-05
+   186	2.95614504814	1.4e-05
+   187	0.105474844575	1.4e-05
+   188	0.116022333503	1.4e-05
+   189	0.126569822431	1.4e-05
+   190	0.105474844575	1.4e-05
+   191	0.116022333503	1.4e-05
+   192	0.126569822431	1.4e-05
+   193	1.50753605366	1.4e-05
+   194	1.65828967094	1.4e-05
+   195	1.80904328823	1.4e-05
+   196	1.50753605366	1.4e-05
+   197	1.65828967094	1.4e-05
+   198	1.80904328823	1.4e-05
+   199	0.102686978877	1.4e-05
+   200	0.112955674529	1.4e-05
+   201	0.123224370182	1.4e-05
+   202	0.102686978877	1.4e-05
+   203	0.112955674529	1.4e-05
+   204	0.123224370182	1.4e-05
+   205	0.943989276886	1.4e-05
+   206	1.03838825226	1.4e-05
+   207	1.13278710842	1.4e-05
+   208	0.943989276886	1.4e-05
+   209	1.03838825226	1.4e-05
+   210	1.13278710842	1.4e-05
+   211	0.0986744761467	1.4e-05
+   212	0.108541920781	1.4e-05
+   213	0.118409365416	1.4e-05
+   214	0.0986744761467	1.4e-05
+   215	0.108541920781	1.4e-05
+   216	0.118409365416	1.4e-05
+   217	2.99998688698	1.4e-05
+   218	3.2999856472	1.4e-05
+   219	3.59998440742	1.4e-05
+   220	2.99998688698	1.4e-05
+   221	3.2999856472	1.4e-05
+   222	3.59998440742	1.4e-05
+   223	0.106288745999	1.4e-05
+   224	0.116917617619	1.4e-05
+   225	0.127546489239	1.4e-05
+   226	0.106288745999	1.4e-05
+   227	0.116917617619	1.4e-05
+   228	0.127546489239	1.4e-05
+   229	2.93604660034	1.4e-05
+   230	3.22965121269	1.4e-05
+   231	3.52325582504	1.4e-05
+   232	2.93604660034	1.4e-05
+   233	3.22965121269	1.4e-05
+   234	3.52325582504	1.4e-05
+   235	0.106206797063	1.4e-05
+   236	0.116827473044	1.4e-05
+   237	0.127448156476	1.4e-05
+   238	0.106206797063	1.4e-05
+   239	0.116827473044	1.4e-05
+   240	0.127448156476	1.4e-05
+   241	2.72974896431	1.4e-05
+   242	3.00272369385	1.4e-05
+   243	3.2756986618	1.4e-05
+   244	2.72974896431	1.4e-05
+   245	3.00272369385	1.4e-05
+   246	3.2756986618	1.4e-05
+   247	0.10591724515	1.4e-05
+   248	0.116508968174	1.4e-05
+   249	0.127100691199	1.4e-05
+   250	0.10591724515	1.4e-05
+   251	0.116508968174	1.4e-05
+   252	0.127100691199	1.4e-05
+   253	2.46345424652	1.4e-05
+   254	2.70979976654	1.4e-05
+   255	2.95614504814	1.4e-05
+   256	2.46345424652	1.4e-05
+   257	2.70979976654	1.4e-05
+   258	2.95614504814	1.4e-05
+   259	0.105474844575	1.4e-05
+   260	0.116022333503	1.4e-05
+   261	0.126569822431	1.4e-05
+   262	0.105474844575	1.4e-05
+   263	0.116022333503	1.4e-05
+   264	0.126569822431	1.4e-05
+   265	1.50753605366	1.4e-05
+   266	1.65828967094	1.4e-05
+   267	1.80904328823	1.4e-05
+   268	1.50753605366	1.4e-05
+   269	1.65828967094	1.4e-05
+   270	1.80904328823	1.4e-05
+   271	0.102686978877	1.4e-05
+   272	0.112955674529	1.4e-05
+   273	0.123224370182	1.4e-05
+   274	0.102686978877	1.4e-05
+   275	0.112955674529	1.4e-05
+   276	0.123224370182	1.4e-05
+   277	0.943989276886	1.4e-05
+   278	1.03838825226	1.4e-05
+   279	1.13278710842	1.4e-05
+   280	0.943989276886	1.4e-05
+   281	1.03838825226	1.4e-05
+   282	1.13278710842	1.4e-05
+   283	0.0986744761467	1.4e-05
+   284	0.108541920781	1.4e-05
+   285	0.118409365416	1.4e-05
+   286	0.0986744761467	1.4e-05
+   287	0.108541920781	1.4e-05
+   288	0.118409365416	1.4e-05
+   289	2.99998664856	1.4e-05
+   290	3.29998540878	1.4e-05
+   291	3.59998393059	1.4e-05
+   292	2.99998664856	1.4e-05
+   293	3.29998540878	1.4e-05
+   294	3.59998393059	1.4e-05
+   295	0.0333778373897	1.4e-05
+   296	0.036715619266	1.4e-05
+   297	0.0400534048676	1.4e-05
+   298	0.0333778373897	1.4e-05
+   299	0.036715619266	1.4e-05
+   300	0.0400534048676	1.4e-05
+   301	2.93478250504	1.4e-05
+   302	3.22826075554	1.4e-05
+   303	3.52173900604	1.4e-05
+   304	2.93478250504	1.4e-05
+   305	3.22826075554	1.4e-05
+   306	3.52173900604	1.4e-05
+   307	0.0333695858717	1.4e-05
+   308	0.0367065444589	1.4e-05
+   309	0.0400435067713	1.4e-05
+   310	0.0333695858717	1.4e-05
+   311	0.0367065444589	1.4e-05
+   312	0.0400435067713	1.4e-05
+   313	2.72479009628	1.4e-05
+   314	2.99726915359	1.4e-05
+   315	3.26974821091	1.4e-05
+   316	2.72479009628	1.4e-05
+   317	2.99726915359	1.4e-05
+   318	3.26974821091	1.4e-05
+   319	0.0333403721452	1.4e-05
+   320	0.0366744101048	1.4e-05
+   321	0.0400084480643	1.4e-05
+   322	0.0333403721452	1.4e-05
+   323	0.0366744101048	1.4e-05
+   324	0.0400084480643	1.4e-05
+   325	2.45458555222	1.4e-05
+   326	2.70004415512	1.4e-05
+   327	2.94550275803	1.4e-05
+   328	2.45458555222	1.4e-05
+   329	2.70004415512	1.4e-05
+   330	2.94550275803	1.4e-05
+   331	0.0332955233753	1.4e-05
+   332	0.0366250760853	1.4e-05
+   333	0.0399546287954	1.4e-05
+   334	0.0332955233753	1.4e-05
+   335	0.0366250760853	1.4e-05
+   336	0.0399546287954	1.4e-05
+   337	1.49253571033	1.4e-05
+   338	1.64178919792	1.4e-05
+   339	1.79104280472	1.4e-05
+   340	1.49253571033	1.4e-05
+   341	1.64178919792	1.4e-05
+   342	1.79104280472	1.4e-05
+   343	0.0330069325864	1.4e-05
+   344	0.0363076254725	1.4e-05
+   345	0.0396083183587	1.4e-05
+   346	0.0330069325864	1.4e-05
+   347	0.0363076254725	1.4e-05
+   348	0.0396083183587	1.4e-05
+   349	0.931098043919	1.4e-05
+   350	1.02420783043	1.4e-05
+   351	1.11731767654	1.4e-05
+   352	0.931098043919	1.4e-05
+   353	1.02420783043	1.4e-05
+   354	1.11731767654	1.4e-05
+   355	0.0325725823641	1.4e-05
+   356	0.0358298420906	1.4e-05
+   357	0.0390870980918	1.4e-05
+   358	0.0325725823641	1.4e-05
+   359	0.0358298420906	1.4e-05
+   360	0.0390870980918	1.4e-05
+   361	2.99998664856	1.4e-05
+   362	3.29998540878	1.4e-05
+   363	3.59998393059	1.4e-05
+   364	2.99998664856	1.4e-05
+   365	3.29998540878	1.4e-05
+   366	3.59998393059	1.4e-05
+   367	0.0333778373897	1.4e-05
+   368	0.036715619266	1.4e-05
+   369	0.0400534048676	1.4e-05
+   370	0.0333778373897	1.4e-05
+   371	0.036715619266	1.4e-05
+   372	0.0400534048676	1.4e-05
+   373	2.93478250504	1.4e-05
+   374	3.22826075554	1.4e-05
+   375	3.52173900604	1.4e-05
+   376	2.93478250504	1.4e-05
+   377	3.22826075554	1.4e-05
+   378	3.52173900604	1.4e-05
+   379	0.0333695858717	1.4e-05
+   380	0.0367065444589	1.4e-05
+   381	0.0400435067713	1.4e-05
+   382	0.0333695858717	1.4e-05
+   383	0.0367065444589	1.4e-05
+   384	0.0400435067713	1.4e-05
+   385	2.72479009628	1.4e-05
+   386	2.99726915359	1.4e-05
+   387	3.26974821091	1.4e-05
+   388	2.72479009628	1.4e-05
+   389	2.99726915359	1.4e-05
+   390	3.26974821091	1.4e-05
+   391	0.0333403721452	1.4e-05
+   392	0.0366744101048	1.4e-05
+   393	0.0400084480643	1.4e-05
+   394	0.0333403721452	1.4e-05
+   395	0.0366744101048	1.4e-05
+   396	0.0400084480643	1.4e-05
+   397	2.45458555222	1.4e-05
+   398	2.70004415512	1.4e-05
+   399	2.94550275803	1.4e-05
+   400	2.45458555222	1.4e-05
+   401	2.70004415512	1.4e-05
+   402	2.94550275803	1.4e-05
+   403	0.0332955233753	1.4e-05
+   404	0.0366250760853	1.4e-05
+   405	0.0399546287954	1.4e-05
+   406	0.0332955233753	1.4e-05
+   407	0.0366250760853	1.4e-05
+   408	0.0399546287954	1.4e-05
+   409	1.49253571033	1.4e-05
+   410	1.64178919792	1.4e-05
+   411	1.79104280472	1.4e-05
+   412	1.49253571033	1.4e-05
+   413	1.64178919792	1.4e-05
+   414	1.79104280472	1.4e-05
+   415	0.0330069325864	1.4e-05
+   416	0.0363076254725	1.4e-05
+   417	0.0396083183587	1.4e-05
+   418	0.0330069325864	1.4e-05
+   419	0.0363076254725	1.4e-05
+   420	0.0396083183587	1.4e-05
+   421	0.931098043919	1.4e-05
+   422	1.02420783043	1.4e-05
+   423	1.11731767654	1.4e-05
+   424	0.931098043919	1.4e-05
+   425	1.02420783043	1.4e-05
+   426	1.11731767654	1.4e-05
+   427	0.0325725823641	1.4e-05
+   428	0.0358298420906	1.4e-05
+   429	0.0390870980918	1.4e-05
+   430	0.0325725823641	1.4e-05
+   431	0.0358298420906	1.4e-05
+   432	0.0390870980918	1.4e-05
+   433	2.99998664856	1.4e-05
+   434	3.29998540878	1.4e-05
+   435	3.59998393059	1.4e-05
+   436	2.99998664856	1.4e-05
+   437	3.29998540878	1.4e-05
+   438	3.59998393059	1.4e-05
+   439	0.104257158935	1.4e-05
+   440	0.114682875574	1.4e-05
+   441	0.125108584762	1.4e-05
+   442	0.104257158935	1.4e-05
+   443	0.114682875574	1.4e-05
+   444	0.125108584762	1.4e-05
+   445	2.93478250504	1.4e-05
+   446	3.22826075554	1.4e-05
+   447	3.52173900604	1.4e-05
+   448	2.93478250504	1.4e-05
+   449	3.22826075554	1.4e-05
+   450	3.52173900604	1.4e-05
+   451	0.104176722467	1.4e-05
+   452	0.114594392478	1.4e-05
+   453	0.125012069941	1.4e-05
+   454	0.104176722467	1.4e-05
+   455	0.114594392478	1.4e-05
+   456	0.125012069941	1.4e-05
+   457	2.72479009628	1.4e-05
+   458	2.99726915359	1.4e-05
+   459	3.26974821091	1.4e-05
+   460	2.72479009628	1.4e-05
+   461	2.99726915359	1.4e-05
+   462	3.26974821091	1.4e-05
+   463	0.103892505169	1.4e-05
+   464	0.114281758666	1.4e-05
+   465	0.124671004713	1.4e-05
+   466	0.103892505169	1.4e-05
+   467	0.114281758666	1.4e-05
+   468	0.124671004713	1.4e-05
+   469	2.45458555222	1.4e-05
+   470	2.70004415512	1.4e-05
+   471	2.94550275803	1.4e-05
+   472	2.45458555222	1.4e-05
+   473	2.70004415512	1.4e-05
+   474	2.94550275803	1.4e-05
+   475	0.10345826298	1.4e-05
+   476	0.113804094493	1.4e-05
+   477	0.124149918556	1.4e-05
+   478	0.10345826298	1.4e-05
+   479	0.113804094493	1.4e-05
+   480	0.124149918556	1.4e-05
+   481	1.49253571033	1.4e-05
+   482	1.64178919792	1.4e-05
+   483	1.79104280472	1.4e-05
+   484	1.49253571033	1.4e-05
+   485	1.64178919792	1.4e-05
+   486	1.79104280472	1.4e-05
+   487	0.100721843541	1.4e-05
+   488	0.110794022679	1.4e-05
+   489	0.120866209269	1.4e-05
+   490	0.100721843541	1.4e-05
+   491	0.110794022679	1.4e-05
+   492	0.120866209269	1.4e-05
+   493	0.931098043919	1.4e-05
+   494	1.02420783043	1.4e-05
+   495	1.11731767654	1.4e-05
+   496	0.931098043919	1.4e-05
+   497	1.02420783043	1.4e-05
+   498	1.11731767654	1.4e-05
+   499	0.0967835560441	1.4e-05
+   500	0.106461912394	1.4e-05
+   501	0.116140268743	1.4e-05
+   502	0.0967835560441	1.4e-05
+   503	0.106461912394	1.4e-05
+   504	0.116140268743	1.4e-05
+   505	2.99998664856	1.4e-05
+   506	3.29998540878	1.4e-05
+   507	3.59998393059	1.4e-05
+   508	2.99998664856	1.4e-05
+   509	3.29998540878	1.4e-05
+   510	3.59998393059	1.4e-05
+   511	0.104257158935	1.4e-05
+   512	0.114682875574	1.4e-05
+   513	0.125108584762	1.4e-05
+   514	0.104257158935	1.4e-05
+   515	0.114682875574	1.4e-05
+   516	0.125108584762	1.4e-05
+   517	2.93478250504	1.4e-05
+   518	3.22826075554	1.4e-05
+   519	3.52173900604	1.4e-05
+   520	2.93478250504	1.4e-05
+   521	3.22826075554	1.4e-05
+   522	3.52173900604	1.4e-05
+   523	0.104176722467	1.4e-05
+   524	0.114594392478	1.4e-05
+   525	0.125012069941	1.4e-05
+   526	0.104176722467	1.4e-05
+   527	0.114594392478	1.4e-05
+   528	0.125012069941	1.4e-05
+   529	2.72479009628	1.4e-05
+   530	2.99726915359	1.4e-05
+   531	3.26974821091	1.4e-05
+   532	2.72479009628	1.4e-05
+   533	2.99726915359	1.4e-05
+   534	3.26974821091	1.4e-05
+   535	0.103892505169	1.4e-05
+   536	0.114281758666	1.4e-05
+   537	0.124671004713	1.4e-05
+   538	0.103892505169	1.4e-05
+   539	0.114281758666	1.4e-05
+   540	0.124671004713	1.4e-05
+   541	2.45458555222	1.4e-05
+   542	2.70004415512	1.4e-05
+   543	2.94550275803	1.4e-05
+   544	2.45458555222	1.4e-05
+   545	2.70004415512	1.4e-05
+   546	2.94550275803	1.4e-05
+   547	0.10345826298	1.4e-05
+   548	0.113804094493	1.4e-05
+   549	0.124149918556	1.4e-05
+   550	0.10345826298	1.4e-05
+   551	0.113804094493	1.4e-05
+   552	0.124149918556	1.4e-05
+   553	1.49253571033	1.4e-05
+   554	1.64178919792	1.4e-05
+   555	1.79104280472	1.4e-05
+   556	1.49253571033	1.4e-05
+   557	1.64178919792	1.4e-05
+   558	1.79104280472	1.4e-05
+   559	0.100721843541	1.4e-05
+   560	0.110794022679	1.4e-05
+   561	0.120866209269	1.4e-05
+   562	0.100721843541	1.4e-05
+   563	0.110794022679	1.4e-05
+   564	0.120866209269	1.4e-05
+   565	0.931098043919	1.4e-05
+   566	1.02420783043	1.4e-05
+   567	1.11731767654	1.4e-05
+   568	0.931098043919	1.4e-05
+   569	1.02420783043	1.4e-05
+   570	1.11731767654	1.4e-05
+   571	0.0967835560441	1.4e-05
+   572	0.106461912394	1.4e-05
+   573	0.116140268743	1.4e-05
+   574	0.0967835560441	1.4e-05
+   575	0.106461912394	1.4e-05
+   576	0.116140268743	1.4e-05
+
+Measurement: pgtot
+  step	V(pg)	at
+     1	2.99998515101	5.5e-06
+     2	3.29998367281	5.5e-06
+     3	3.59998219462	5.5e-06
+     4	0.0340444855392	5.5e-06
+     5	0.0374489314854	5.5e-06
+     6	0.0408533811569	5.5e-06
+     7	2.99998514651	5.5e-06
+     8	3.29998366832	5.5e-06
+     9	3.59998219012	5.5e-06
+    10	0.0340444855392	5.5e-06
+    11	0.0374489314854	5.5e-06
+    12	0.0408533811569	5.5e-06
+    13	2.93604516983	5.5e-06
+    14	3.22964971539	5.5e-06
+    15	3.52325432774	5.5e-06
+    16	0.0340360738337	5.5e-06
+    17	0.0374396778643	5.5e-06
+    18	0.0408432856202	5.5e-06
+    19	2.93604516983	5.5e-06
+    20	3.22964971086	5.5e-06
+    21	3.52325432321	5.5e-06
+    22	0.0340360738337	5.5e-06
+    23	0.0374396778643	5.5e-06
+    24	0.0408432856202	5.5e-06
+    25	2.72974848747	5.5e-06
+    26	3.00272338951	5.5e-06
+    27	3.27569818497	5.5e-06
+    28	0.0340062789619	5.5e-06
+    29	0.0374069064856	5.5e-06
+    30	0.0408075340092	5.5e-06
+    31	2.72974848747	5.5e-06
+    32	3.00272338488	5.5e-06
+    33	3.27569818497	5.5e-06
+    34	0.0340062789619	5.5e-06
+    35	0.0374069064856	5.5e-06
+    36	0.0408075340092	5.5e-06
+    37	2.46345424652	5.5e-06
+    38	2.70979970194	5.5e-06
+    39	2.95614504814	5.5e-06
+    40	0.0339605472982	5.5e-06
+    41	0.0373566001654	5.5e-06
+    42	0.0407526567578	5.5e-06
+    43	2.46345424652	5.5e-06
+    44	2.70979969716	5.5e-06
+    45	2.95614504814	5.5e-06
+    46	0.0339605472982	5.5e-06
+    47	0.0373566001654	5.5e-06
+    48	0.0407526567578	5.5e-06
+    49	1.50753605366	5.5e-06
+    50	1.65828967094	5.5e-06
+    51	1.80904328823	5.5e-06
+    52	0.0336662568152	5.5e-06
+    53	0.037032879889	5.5e-06
+    54	0.0403995066881	5.5e-06
+    55	1.50753605366	5.5e-06
+    56	1.65828967094	5.5e-06
+    57	1.80904328823	5.5e-06
+    58	0.0336662568152	5.5e-06
+    59	0.037032879889	5.5e-06
+    60	0.0403995066881	5.5e-06
+    61	0.943989276886	5.5e-06
+    62	1.03838825226	5.5e-06
+    63	1.13278710842	5.5e-06
+    64	0.0332233272493	5.5e-06
+    65	0.0365456603467	5.5e-06
+    66	0.0398679934442	5.5e-06
+    67	0.943989276886	5.5e-06
+    68	1.03838825226	5.5e-06
+    69	1.13278710842	5.5e-06
+    70	0.0332233272493	5.5e-06
+    71	0.0365456603467	5.5e-06
+    72	0.0398679934442	5.5e-06
+    73	2.950595739	5.5e-06
+    74	3.24565534172	5.5e-06
+    75	3.54071494445	5.5e-06
+    76	0.0340444855392	5.5e-06
+    77	0.0374489314854	5.5e-06
+    78	0.0408533811569	5.5e-06
+    79	2.950592797	5.5e-06
+    80	3.24565215882	5.5e-06
+    81	3.54071128223	5.5e-06
+    82	0.0340444855392	5.5e-06
+    83	0.0374489314854	5.5e-06
+    84	0.0408533811569	5.5e-06
+    85	2.89184419789	5.5e-06
+    86	3.18102863094	5.5e-06
+    87	3.47021312721	5.5e-06
+    88	0.0340360738337	5.5e-06
+    89	0.0374396778643	5.5e-06
+    90	0.0408432856202	5.5e-06
+    91	2.89184154825	5.5e-06
+    92	3.18102569838	5.5e-06
+    93	3.4702098485	5.5e-06
+    94	0.0340360738337	5.5e-06
+    95	0.0374396778643	5.5e-06
+    96	0.0408432856202	5.5e-06
+    97	2.69982272297	5.5e-06
+    98	2.96980501099	5.5e-06
+    99	3.23978741074	5.5e-06
+   100	0.0340062789619	5.5e-06
+   101	0.0374069064856	5.5e-06
+   102	0.0408075340092	5.5e-06
+   103	2.69982079325	5.5e-06
+   104	2.96980296317	5.5e-06
+   105	3.23978495204	5.5e-06
+   106	0.0340062789619	5.5e-06
+   107	0.0374069064856	5.5e-06
+   108	0.0408075340092	5.5e-06
+   109	2.44687653475	5.5e-06
+   110	2.69156418349	5.5e-06
+   111	2.93625183222	5.5e-06
+   112	0.0339605472982	5.5e-06
+   113	0.0373566001654	5.5e-06
+   114	0.0407526567578	5.5e-06
+   115	2.44687521467	5.5e-06
+   116	2.6915629039	5.5e-06
+   117	2.9362503547	5.5e-06
+   118	0.0339605472982	5.5e-06
+   119	0.0373566001654	5.5e-06
+   120	0.0407526567578	5.5e-06
+   121	1.5071114576	5.5e-06
+   122	1.65782258721	5.5e-06
+   123	1.80853374913	5.5e-06
+   124	0.0336662568152	5.5e-06
+   125	0.037032879889	5.5e-06
+   126	0.0403995066881	5.5e-06
+   127	1.50711140892	5.5e-06
+   128	1.65782257386	5.5e-06
+   129	1.8085336782	5.5e-06
+   130	0.0336662568152	5.5e-06
+   131	0.037032879889	5.5e-06
+   132	0.0403995066881	5.5e-06
+   133	0.943987273408	5.5e-06
+   134	1.03838605343	5.5e-06
+   135	1.13278470425	5.5e-06
+   136	0.0332233272493	5.5e-06
+   137	0.0365456603467	5.5e-06
+   138	0.0398679934442	5.5e-06
+   139	0.943987265873	5.5e-06
+   140	1.0383860474	5.5e-06
+   141	1.13278469521	5.5e-06
+   142	0.0332233272493	5.5e-06
+   143	0.0365456603467	5.5e-06
+   144	0.0398679934442	5.5e-06
+   145	2.9999850735	5.5e-06
+   146	3.2999835953	5.5e-06
+   147	3.59998221098	5.5e-06
+   148	0.106288745999	5.5e-06
+   149	0.116917617619	5.5e-06
+   150	0.127546489239	5.5e-06
+   151	2.99998512698	5.5e-06
+   152	3.29998364878	5.5e-06
+   153	3.59998217059	5.5e-06
+   154	0.106288745999	5.5e-06
+   155	0.116917617619	5.5e-06
+   156	0.127546489239	5.5e-06
+   157	2.93604526379	5.5e-06
+   158	3.22964978218	5.5e-06
+   159	3.52325425008	5.5e-06
+   160	0.106206797063	5.5e-06
+   161	0.116827473044	5.5e-06
+   162	0.127448156476	5.5e-06
+   163	2.93604524359	5.5e-06
+   164	3.22964985594	5.5e-06
+   165	3.52325422987	5.5e-06
+   166	0.106206797063	5.5e-06
+   167	0.116827473044	5.5e-06
+   168	0.127448156476	5.5e-06
+   169	2.72974848747	5.5e-06
+   170	3.00272345543	5.5e-06
+   171	3.27569818497	5.5e-06
+   172	0.10591724515	5.5e-06
+   173	0.116508968174	5.5e-06
+   174	0.127100691199	5.5e-06
+   175	2.72974848747	5.5e-06
+   176	3.00272345543	5.5e-06
+   177	3.27569818497	5.5e-06
+   178	0.10591724515	5.5e-06
+   179	0.116508968174	5.5e-06
+   180	0.127100691199	5.5e-06
+   181	2.46345424652	5.5e-06
+   182	2.7097996229	5.5e-06
+   183	2.95614504814	5.5e-06
+   184	0.105474844575	5.5e-06
+   185	0.116022333503	5.5e-06
+   186	0.126569822431	5.5e-06
+   187	2.46345424652	5.5e-06
+   188	2.70979960264	5.5e-06
+   189	2.95614504814	5.5e-06
+   190	0.105474844575	5.5e-06
+   191	0.116022333503	5.5e-06
+   192	0.126569822431	5.5e-06
+   193	1.50753605366	5.5e-06
+   194	1.65828967094	5.5e-06
+   195	1.80904328823	5.5e-06
+   196	0.102686978877	5.5e-06
+   197	0.112955674529	5.5e-06
+   198	0.123224370182	5.5e-06
+   199	1.50753605366	5.5e-06
+   200	1.65828967094	5.5e-06
+   201	1.80904328823	5.5e-06
+   202	0.102686978877	5.5e-06
+   203	0.112955674529	5.5e-06
+   204	0.123224370182	5.5e-06
+   205	0.943989276886	5.5e-06
+   206	1.03838825226	5.5e-06
+   207	1.13278710842	5.5e-06
+   208	0.0986744761467	5.5e-06
+   209	0.108541920781	5.5e-06
+   210	0.118409365416	5.5e-06
+   211	0.943989276886	5.5e-06
+   212	1.03838825226	5.5e-06
+   213	1.13278710842	5.5e-06
+   214	0.0986744761467	5.5e-06
+   215	0.108541920781	5.5e-06
+   216	0.118409365416	5.5e-06
+   217	2.95140621255	5.5e-06
+   218	3.24654679842	5.5e-06
+   219	3.54168737062	5.5e-06
+   220	0.106288745999	5.5e-06
+   221	0.116917617619	5.5e-06
+   222	0.127546489239	5.5e-06
+   223	2.95138076366	5.5e-06
+   224	3.24651897035	5.5e-06
+   225	3.54165696408	5.5e-06
+   226	0.106288745999	5.5e-06
+   227	0.116917617619	5.5e-06
+   228	0.127546489239	5.5e-06
+   229	2.89258447395	5.5e-06
+   230	3.18184281857	5.5e-06
+   231	3.47110137422	5.5e-06
+   232	0.106206797063	5.5e-06
+   233	0.116827473044	5.5e-06
+   234	0.127448156476	5.5e-06
+   235	2.89256113315	5.5e-06
+   236	3.18181724391	5.5e-06
+   237	3.47107356761	5.5e-06
+   238	0.106206797063	5.5e-06
+   239	0.116827473044	5.5e-06
+   240	0.127448156476	5.5e-06
+   241	2.70035969448	5.5e-06
+   242	2.9703955122	5.5e-06
+   243	3.24043154076	5.5e-06
+   244	0.10591724515	5.5e-06
+   245	0.116508968174	5.5e-06
+   246	0.127100691199	5.5e-06
+   247	2.70034256785	5.5e-06
+   248	2.97037697025	5.5e-06
+   249	3.24041113422	5.5e-06
+   250	0.10591724515	5.5e-06
+   251	0.116508968174	5.5e-06
+   252	0.127100691199	5.5e-06
+   253	2.44720401125	5.5e-06
+   254	2.69192438295	5.5e-06
+   255	2.9366447686	5.5e-06
+   256	0.105474844575	5.5e-06
+   257	0.116022333503	5.5e-06
+   258	0.126569822431	5.5e-06
+   259	2.4471934942	5.5e-06
+   260	2.69191265031	5.5e-06
+   261	2.93663204484	5.5e-06
+   262	0.105474844575	5.5e-06
+   263	0.116022333503	5.5e-06
+   264	0.126569822431	5.5e-06
+   265	1.50712460794	5.5e-06
+   266	1.65783711793	5.5e-06
+   267	1.8085495087	5.5e-06
+   268	0.102686978877	5.5e-06
+   269	0.112955674529	5.5e-06
+   270	0.123224370182	5.5e-06
+   271	1.50712410627	5.5e-06
+   272	1.65783655116	5.5e-06
+   273	1.80854900947	5.5e-06
+   274	0.102686978877	5.5e-06
+   275	0.112955674529	5.5e-06
+   276	0.123224370182	5.5e-06
+   277	0.943987352481	5.5e-06
+   278	1.03838608944	5.5e-06
+   279	1.13278482639	5.5e-06
+   280	0.0986744761467	5.5e-06
+   281	0.108541920781	5.5e-06
+   282	0.118409365416	5.5e-06
+   283	0.943987393105	5.5e-06
+   284	1.03838607766	5.5e-06
+   285	1.13278481461	5.5e-06
+   286	0.0986744761467	5.5e-06
+   287	0.108541920781	5.5e-06
+   288	0.118409365416	5.5e-06
+   289	2.99998419711	5.5e-06
+   290	3.29998271891	5.5e-06
+   291	3.59998117345	5.5e-06
+   292	0.0333778373897	5.5e-06
+   293	0.036715619266	5.5e-06
+   294	0.0400534048676	5.5e-06
+   295	2.99998419264	5.5e-06
+   296	3.29998271444	5.5e-06
+   297	3.59998116451	5.5e-06
+   298	0.0333778373897	5.5e-06
+   299	0.036715619266	5.5e-06
+   300	0.0400534048676	5.5e-06
+   301	2.93478100751	5.5e-06
+   302	3.22825901959	5.5e-06
+   303	3.52173703168	5.5e-06
+   304	0.0333695858717	5.5e-06
+   305	0.0367065444589	5.5e-06
+   306	0.0400435067713	5.5e-06
+   307	2.93478100301	5.5e-06
+   308	3.22825901509	5.5e-06
+   309	3.52173702718	5.5e-06
+   310	0.0333695858717	5.5e-06
+   311	0.0367065444589	5.5e-06
+   312	0.0400435067713	5.5e-06
+   313	2.72478961945	5.5e-06
+   314	2.99726861061	5.5e-06
+   315	3.26974749565	5.5e-06
+   316	0.0333403721452	5.5e-06
+   317	0.0366744101048	5.5e-06
+   318	0.0400084480643	5.5e-06
+   319	2.72478961945	5.5e-06
+   320	2.99726860601	5.5e-06
+   321	3.26974749565	5.5e-06
+   322	0.0333403721452	5.5e-06
+   323	0.0366744101048	5.5e-06
+   324	0.0400084480643	5.5e-06
+   325	2.45458555222	5.5e-06
+   326	2.70004415512	5.5e-06
+   327	2.9455026932	5.5e-06
+   328	0.0332955233753	5.5e-06
+   329	0.0366250760853	5.5e-06
+   330	0.0399546287954	5.5e-06
+   331	2.45458555222	5.5e-06
+   332	2.70004415512	5.5e-06
+   333	2.94550268845	5.5e-06
+   334	0.0332955233753	5.5e-06
+   335	0.0366250760853	5.5e-06
+   336	0.0399546287954	5.5e-06
+   337	1.49253571033	5.5e-06
+   338	1.64178919792	5.5e-06
+   339	1.79104280472	5.5e-06
+   340	0.0330069325864	5.5e-06
+   341	0.0363076254725	5.5e-06
+   342	0.0396083183587	5.5e-06
+   343	1.49253571033	5.5e-06
+   344	1.64178919792	5.5e-06
+   345	1.79104280472	5.5e-06
+   346	0.0330069325864	5.5e-06
+   347	0.0363076254725	5.5e-06
+   348	0.0396083183587	5.5e-06
+   349	0.931098043919	5.5e-06
+   350	1.02420783043	5.5e-06
+   351	1.11731767654	5.5e-06
+   352	0.0325725823641	5.5e-06
+   353	0.0358298420906	5.5e-06
+   354	0.0390870980918	5.5e-06
+   355	0.931098043919	5.5e-06
+   356	1.02420783043	5.5e-06
+   357	1.11731767654	5.5e-06
+   358	0.0325725823641	5.5e-06
+   359	0.0358298420906	5.5e-06
+   360	0.0390870980918	5.5e-06
+   361	2.94641034644	5.5e-06
+   362	3.24105151018	5.5e-06
+   363	3.53569249868	5.5e-06
+   364	0.0333778373897	5.5e-06
+   365	0.036715619266	5.5e-06
+   366	0.0400534048676	5.5e-06
+   367	2.94640714991	5.5e-06
+   368	3.24104793845	5.5e-06
+   369	3.53568854578	5.5e-06
+   370	0.0333778373897	5.5e-06
+   371	0.036715619266	5.5e-06
+   372	0.0400534048676	5.5e-06
+   373	2.88685550228	5.5e-06
+   374	3.17554102676	5.5e-06
+   375	3.46422666326	5.5e-06
+   376	0.0333695858717	5.5e-06
+   377	0.0367065444589	5.5e-06
+   378	0.0400435067713	5.5e-06
+   379	2.88685263916	5.5e-06
+   380	3.17553793941	5.5e-06
+   381	3.46422305848	5.5e-06
+   382	0.0333695858717	5.5e-06
+   383	0.0367065444589	5.5e-06
+   384	0.0400435067713	5.5e-06
+   385	2.6923870667	5.5e-06
+   386	2.96162571794	5.5e-06
+   387	3.2308644325	5.5e-06
+   388	0.0333403721452	5.5e-06
+   389	0.0366744101048	5.5e-06
+   390	0.0400084480643	5.5e-06
+   391	2.69238487263	5.5e-06
+   392	2.96162349908	5.5e-06
+   393	3.23086194447	5.5e-06
+   394	0.0333403721452	5.5e-06
+   395	0.0366744101048	5.5e-06
+   396	0.0400084480643	5.5e-06
+   397	2.43666760385	5.5e-06
+   398	2.68033430066	5.5e-06
+   399	2.92400117239	5.5e-06
+   400	0.0332955233753	5.5e-06
+   401	0.0366250760853	5.5e-06
+   402	0.0399546287954	5.5e-06
+   403	2.43666635754	5.5e-06
+   404	2.68033296374	5.5e-06
+   405	2.92399956995	5.5e-06
+   406	0.0332955233753	5.5e-06
+   407	0.0366250760853	5.5e-06
+   408	0.0399546287954	5.5e-06
+   409	1.49207962436	5.5e-06
+   410	1.64128758903	5.5e-06
+   411	1.79049558599	5.5e-06
+   412	0.0330069325864	5.5e-06
+   413	0.0363076254725	5.5e-06
+   414	0.0396083183587	5.5e-06
+   415	1.49207964105	5.5e-06
+   416	1.64128754515	5.5e-06
+   417	1.79049553916	5.5e-06
+   418	0.0330069325864	5.5e-06
+   419	0.0363076254725	5.5e-06
+   420	0.0396083183587	5.5e-06
+   421	0.931095921201	5.5e-06
+   422	1.02420551237	5.5e-06
+   423	1.11731512006	5.5e-06
+   424	0.0325725823641	5.5e-06
+   425	0.0358298420906	5.5e-06
+   426	0.0390870980918	5.5e-06
+   427	0.931095913667	5.5e-06
+   428	1.02420550634	5.5e-06
+   429	1.11731511404	5.5e-06
+   430	0.0325725823641	5.5e-06
+   431	0.0358298420906	5.5e-06
+   432	0.0390870980918	5.5e-06
+   433	2.99998435816	5.5e-06
+   434	3.29998273533	5.5e-06
+   435	3.59998125713	5.5e-06
+   436	0.104257158935	5.5e-06
+   437	0.114682875574	5.5e-06
+   438	0.125108584762	5.5e-06
+   439	2.99998433797	5.5e-06
+   440	3.29998269495	5.5e-06
+   441	3.59998121675	5.5e-06
+   442	0.104257158935	5.5e-06
+   443	0.114682875574	5.5e-06
+   444	0.125108584762	5.5e-06
+   445	2.93478092998	5.5e-06
+   446	3.22825894207	5.5e-06
+   447	3.52173719257	5.5e-06
+   448	0.104176722467	5.5e-06
+   449	0.114594392478	5.5e-06
+   450	0.125012069941	5.5e-06
+   451	2.93478090979	5.5e-06
+   452	3.22825892187	5.5e-06
+   453	3.52173717237	5.5e-06
+   454	0.104176722467	5.5e-06
+   455	0.114594392478	5.5e-06
+   456	0.125012069941	5.5e-06
+   457	2.72478961945	5.5e-06
+   458	2.99726853255	5.5e-06
+   459	3.26974749565	5.5e-06
+   460	0.103892505169	5.5e-06
+   461	0.114281758666	5.5e-06
+   462	0.124671004713	5.5e-06
+   463	2.72478961945	5.5e-06
+   464	2.99726867676	5.5e-06
+   465	3.26974756964	5.5e-06
+   466	0.103892505169	5.5e-06
+   467	0.114281758666	5.5e-06
+   468	0.124671004713	5.5e-06
+   469	2.45458555222	5.5e-06
+   470	2.70004415512	5.5e-06
+   471	2.94550261431	5.5e-06
+   472	0.10345826298	5.5e-06
+   473	0.113804094493	5.5e-06
+   474	0.124149918556	5.5e-06
+   475	2.45458555222	5.5e-06
+   476	2.70004415512	5.5e-06
+   477	2.94550259405	5.5e-06
+   478	0.10345826298	5.5e-06
+   479	0.113804094493	5.5e-06
+   480	0.124149918556	5.5e-06
+   481	1.49253571033	5.5e-06
+   482	1.64178919792	5.5e-06
+   483	1.79104280472	5.5e-06
+   484	0.100721843541	5.5e-06
+   485	0.110794022679	5.5e-06
+   486	0.120866209269	5.5e-06
+   487	1.49253571033	5.5e-06
+   488	1.64178919792	5.5e-06
+   489	1.79104280472	5.5e-06
+   490	0.100721843541	5.5e-06
+   491	0.110794022679	5.5e-06
+   492	0.120866209269	5.5e-06
+   493	0.931098043919	5.5e-06
+   494	1.02420783043	5.5e-06
+   495	1.11731767654	5.5e-06
+   496	0.0967835560441	5.5e-06
+   497	0.106461912394	5.5e-06
+   498	0.116140268743	5.5e-06
+   499	0.931098043919	5.5e-06
+   500	1.02420783043	5.5e-06
+   501	1.11731767654	5.5e-06
+   502	0.0967835560441	5.5e-06
+   503	0.106461912394	5.5e-06
+   504	0.116140268743	5.5e-06
+   505	2.9472730338	5.5e-06
+   506	3.24200020231	5.5e-06
+   507	3.5367275956	5.5e-06
+   508	0.104257158935	5.5e-06
+   509	0.114682875574	5.5e-06
+   510	0.125108584762	5.5e-06
+   511	2.94724602232	5.5e-06
+   512	3.24197067732	5.5e-06
+   513	3.53669530689	5.5e-06
+   514	0.104257158935	5.5e-06
+   515	0.114682875574	5.5e-06
+   516	0.125108584762	5.5e-06
+   517	2.88764341366	5.5e-06
+   518	3.17640779314	5.5e-06
+   519	3.46517196154	5.5e-06
+   520	0.104176722467	5.5e-06
+   521	0.114594392478	5.5e-06
+   522	0.125012069941	5.5e-06
+   523	2.88761857572	5.5e-06
+   524	3.17638062241	5.5e-06
+   525	3.4651424816	5.5e-06
+   526	0.104176722467	5.5e-06
+   527	0.114594392478	5.5e-06
+   528	0.125012069941	5.5e-06
+   529	2.69295846738	5.5e-06
+   530	2.962254216	5.5e-06
+   531	3.23154997838	5.5e-06
+   532	0.103892505169	5.5e-06
+   533	0.114281758666	5.5e-06
+   534	0.124671004713	5.5e-06
+   535	2.69294044414	5.5e-06
+   536	2.96223439235	5.5e-06
+   537	3.23152834055	5.5e-06
+   538	0.103892505169	5.5e-06
+   539	0.114281758666	5.5e-06
+   540	0.124671004713	5.5e-06
+   541	2.43701605092	5.5e-06
+   542	2.68071783979	5.5e-06
+   543	2.92441939023	5.5e-06
+   544	0.10345826298	5.5e-06
+   545	0.113804094493	5.5e-06
+   546	0.124149918556	5.5e-06
+   547	2.43700507194	5.5e-06
+   548	2.68070541154	5.5e-06
+   549	2.92440596385	5.5e-06
+   550	0.10345826298	5.5e-06
+   551	0.113804094493	5.5e-06
+   552	0.124149918556	5.5e-06
+   553	1.49209361613	5.5e-06
+   554	1.64130300158	5.5e-06
+   555	1.79051238704	5.5e-06
+   556	0.100721843541	5.5e-06
+   557	0.110794022679	5.5e-06
+   558	0.120866209269	5.5e-06
+   559	1.49209311414	5.5e-06
+   560	1.64130243613	5.5e-06
+   561	1.79051175813	5.5e-06
+   562	0.100721843541	5.5e-06
+   563	0.110794022679	5.5e-06
+   564	0.120866209269	5.5e-06
+   565	0.93109600034	5.5e-06
+   566	1.02420565913	5.5e-06
+   567	1.11731526683	5.5e-06
+   568	0.0967835560441	5.5e-06
+   569	0.106461912394	5.5e-06
+   570	0.116140268743	5.5e-06
+   571	0.931095988566	5.5e-06
+   572	1.02420564147	5.5e-06
+   573	1.11731524917	5.5e-06
+   574	0.0967835560441	5.5e-06
+   575	0.106461912394	5.5e-06
+   576	0.116140268743	5.5e-06
+
+Measurement: chgtot
+  step	V(chg)	at
+     1	2.99998664856	5.5e-06
+     2	3.29998540878	5.5e-06
+     3	3.59998410197	5.5e-06
+     4	2.99998664856	5.5e-06
+     5	3.29998540878	5.5e-06
+     6	3.59998410197	5.5e-06
+     7	0.0340444855392	5.5e-06
+     8	0.0374489314854	5.5e-06
+     9	0.0408533811569	5.5e-06
+    10	0.0340444855392	5.5e-06
+    11	0.0374489314854	5.5e-06
+    12	0.0408533811569	5.5e-06
+    13	2.93604636192	5.5e-06
+    14	3.22965097427	5.5e-06
+    15	3.52325558662	5.5e-06
+    16	2.93604636192	5.5e-06
+    17	3.22965097427	5.5e-06
+    18	3.52325558662	5.5e-06
+    19	0.0340360738337	5.5e-06
+    20	0.0374396778643	5.5e-06
+    21	0.0408432856202	5.5e-06
+    22	0.0340360738337	5.5e-06
+    23	0.0374396778643	5.5e-06
+    24	0.0408432856202	5.5e-06
+    25	2.72974896431	5.5e-06
+    26	3.00272369385	5.5e-06
+    27	3.2756986618	5.5e-06
+    28	2.72974896431	5.5e-06
+    29	3.00272369385	5.5e-06
+    30	3.2756986618	5.5e-06
+    31	0.0340062789619	5.5e-06
+    32	0.0374069064856	5.5e-06
+    33	0.0408075340092	5.5e-06
+    34	0.0340062789619	5.5e-06
+    35	0.0374069064856	5.5e-06
+    36	0.0408075340092	5.5e-06
+    37	2.46345424652	5.5e-06
+    38	2.70979976654	5.5e-06
+    39	2.95614504814	5.5e-06
+    40	2.46345424652	5.5e-06
+    41	2.70979976654	5.5e-06
+    42	2.95614504814	5.5e-06
+    43	0.0339605472982	5.5e-06
+    44	0.0373566001654	5.5e-06
+    45	0.0407526567578	5.5e-06
+    46	0.0339605472982	5.5e-06
+    47	0.0373566001654	5.5e-06
+    48	0.0407526567578	5.5e-06
+    49	1.50753605366	5.5e-06
+    50	1.65828967094	5.5e-06
+    51	1.80904328823	5.5e-06
+    52	1.50753605366	5.5e-06
+    53	1.65828967094	5.5e-06
+    54	1.80904328823	5.5e-06
+    55	0.0336662568152	5.5e-06
+    56	0.037032879889	5.5e-06
+    57	0.0403995066881	5.5e-06
+    58	0.0336662568152	5.5e-06
+    59	0.037032879889	5.5e-06
+    60	0.0403995066881	5.5e-06
+    61	0.943989276886	5.5e-06
+    62	1.03838825226	5.5e-06
+    63	1.13278710842	5.5e-06
+    64	0.943989276886	5.5e-06
+    65	1.03838825226	5.5e-06
+    66	1.13278710842	5.5e-06
+    67	0.0332233272493	5.5e-06
+    68	0.0365456603467	5.5e-06
+    69	0.0398679934442	5.5e-06
+    70	0.0332233272493	5.5e-06
+    71	0.0365456603467	5.5e-06
+    72	0.0398679934442	5.5e-06
+    73	2.95786494342	5.5e-06
+    74	3.25365137753	5.5e-06
+    75	3.54943805005	5.5e-06
+    76	2.95786494342	5.5e-06
+    77	3.25365137753	5.5e-06
+    78	3.54943805005	5.5e-06
+    79	0.0340444855392	5.5e-06
+    80	0.0374489314854	5.5e-06
+    81	0.0408533811569	5.5e-06
+    82	0.0340444855392	5.5e-06
+    83	0.0374489314854	5.5e-06
+    84	0.0408533811569	5.5e-06
+    85	2.89848028612	5.5e-06
+    86	3.1883282691	5.5e-06
+    87	3.47817631531	5.5e-06
+    88	2.89848028612	5.5e-06
+    89	3.1883282691	5.5e-06
+    90	3.47817631531	5.5e-06
+    91	0.0340360738337	5.5e-06
+    92	0.0374396778643	5.5e-06
+    93	0.0408432856202	5.5e-06
+    94	0.0340360738337	5.5e-06
+    95	0.0374396778643	5.5e-06
+    96	0.0408432856202	5.5e-06
+    97	2.70462673699	5.5e-06
+    98	2.97508934406	5.5e-06
+    99	3.24555201448	5.5e-06
+   100	2.70462673699	5.5e-06
+   101	2.97508934406	5.5e-06
+   102	3.24555201448	5.5e-06
+   103	0.0340062789619	5.5e-06
+   104	0.0374069064856	5.5e-06
+   105	0.0408075340092	5.5e-06
+   106	0.0340062789619	5.5e-06
+   107	0.0374069064856	5.5e-06
+   108	0.0408075340092	5.5e-06
+   109	2.44979862142	5.5e-06
+   110	2.69477849474	5.5e-06
+   111	2.93975836806	5.5e-06
+   112	2.44979862142	5.5e-06
+   113	2.69477849474	5.5e-06
+   114	2.93975836805	5.5e-06
+   115	0.0339605472982	5.5e-06
+   116	0.0373566001654	5.5e-06
+   117	0.0407526567578	5.5e-06
+   118	0.0339605472982	5.5e-06
+   119	0.0373566001654	5.5e-06
+   120	0.0407526567578	5.5e-06
+   121	1.50722685591	5.5e-06
+   122	1.65794959342	5.5e-06
+   123	1.80867221172	5.5e-06
+   124	1.50722685591	5.5e-06
+   125	1.65794959342	5.5e-06
+   126	1.80867221172	5.5e-06
+   127	0.0336662568152	5.5e-06
+   128	0.037032879889	5.5e-06
+   129	0.0403995066881	5.5e-06
+   130	0.0336662568152	5.5e-06
+   131	0.037032879889	5.5e-06
+   132	0.0403995066881	5.5e-06
+   133	0.943988074799	5.5e-06
+   134	1.03838688789	5.5e-06
+   135	1.13278571098	5.5e-06
+   136	0.943988074799	5.5e-06
+   137	1.03838688789	5.5e-06
+   138	1.13278571098	5.5e-06
+   139	0.0332233272493	5.5e-06
+   140	0.0365456603467	5.5e-06
+   141	0.0398679934442	5.5e-06
+   142	0.0332233272493	5.5e-06
+   143	0.0365456603467	5.5e-06
+   144	0.0398679934442	5.5e-06
+   145	2.99998664856	5.5e-06
+   146	3.29998540878	5.5e-06
+   147	3.59998416901	5.5e-06
+   148	2.99998664856	5.5e-06
+   149	3.29998540878	5.5e-06
+   150	3.59998416901	5.5e-06
+   151	0.106288745999	5.5e-06
+   152	0.116917617619	5.5e-06
+   153	0.127546489239	5.5e-06
+   154	0.106288745999	5.5e-06
+   155	0.116917617619	5.5e-06
+   156	0.127546489239	5.5e-06
+   157	2.93604636192	5.5e-06
+   158	3.22965097427	5.5e-06
+   159	3.52325558662	5.5e-06
+   160	2.93604636192	5.5e-06
+   161	3.22965097427	5.5e-06
+   162	3.52325558662	5.5e-06
+   163	0.106206797063	5.5e-06
+   164	0.116827473044	5.5e-06
+   165	0.127448156476	5.5e-06
+   166	0.106206797063	5.5e-06
+   167	0.116827473044	5.5e-06
+   168	0.127448156476	5.5e-06
+   169	2.72974896431	5.5e-06
+   170	3.00272369385	5.5e-06
+   171	3.2756986618	5.5e-06
+   172	2.72974896431	5.5e-06
+   173	3.00272369385	5.5e-06
+   174	3.2756986618	5.5e-06
+   175	0.10591724515	5.5e-06
+   176	0.116508968174	5.5e-06
+   177	0.127100691199	5.5e-06
+   178	0.10591724515	5.5e-06
+   179	0.116508968174	5.5e-06
+   180	0.127100691199	5.5e-06
+   181	2.46345424652	5.5e-06
+   182	2.70979976654	5.5e-06
+   183	2.95614504814	5.5e-06
+   184	2.46345424652	5.5e-06
+   185	2.70979976654	5.5e-06
+   186	2.95614504814	5.5e-06
+   187	0.105474844575	5.5e-06
+   188	0.116022333503	5.5e-06
+   189	0.126569822431	5.5e-06
+   190	0.105474844575	5.5e-06
+   191	0.116022333503	5.5e-06
+   192	0.126569822431	5.5e-06
+   193	1.50753605366	5.5e-06
+   194	1.65828967094	5.5e-06
+   195	1.80904328823	5.5e-06
+   196	1.50753605366	5.5e-06
+   197	1.65828967094	5.5e-06
+   198	1.80904328823	5.5e-06
+   199	0.102686978877	5.5e-06
+   200	0.112955674529	5.5e-06
+   201	0.123224370182	5.5e-06
+   202	0.102686978877	5.5e-06
+   203	0.112955674529	5.5e-06
+   204	0.123224370182	5.5e-06
+   205	0.943989276886	5.5e-06
+   206	1.03838825226	5.5e-06
+   207	1.13278710842	5.5e-06
+   208	0.943989276886	5.5e-06
+   209	1.03838825226	5.5e-06
+   210	1.13278710842	5.5e-06
+   211	0.0986744761467	5.5e-06
+   212	0.108541920781	5.5e-06
+   213	0.118409365416	5.5e-06
+   214	0.0986744761467	5.5e-06
+   215	0.108541920781	5.5e-06
+   216	0.118409365416	5.5e-06
+   217	2.95854306688	5.5e-06
+   218	3.25439758405	5.5e-06
+   219	3.55025186279	5.5e-06
+   220	2.95854306688	5.5e-06
+   221	3.25439758405	5.5e-06
+   222	3.55025186279	5.5e-06
+   223	0.106288745999	5.5e-06
+   224	0.116917617619	5.5e-06
+   225	0.127546489239	5.5e-06
+   226	0.106288745999	5.5e-06
+   227	0.116917617619	5.5e-06
+   228	0.127546489239	5.5e-06
+   229	2.89909757352	5.5e-06
+   230	3.18900730429	5.5e-06
+   231	3.47891725979	5.5e-06
+   232	2.89909757352	5.5e-06
+   233	3.18900730429	5.5e-06
+   234	3.47891725979	5.5e-06
+   235	0.106206797063	5.5e-06
+   236	0.116827473044	5.5e-06
+   237	0.127448156476	5.5e-06
+   238	0.106206797063	5.5e-06
+   239	0.116827473044	5.5e-06
+   240	0.127448156476	5.5e-06
+   241	2.7050688428	5.5e-06
+   242	2.97557556294	5.5e-06
+   243	3.2460825215	5.5e-06
+   244	2.7050688428	5.5e-06
+   245	2.97557556294	5.5e-06
+   246	3.2460825215	5.5e-06
+   247	0.10591724515	5.5e-06
+   248	0.116508968174	5.5e-06
+   249	0.127100691199	5.5e-06
+   250	0.10591724515	5.5e-06
+   251	0.116508968174	5.5e-06
+   252	0.127100691199	5.5e-06
+   253	2.45006316132	5.5e-06
+   254	2.69506961771	5.5e-06
+   255	2.94007584964	5.5e-06
+   256	2.45006316132	5.5e-06
+   257	2.69506961771	5.5e-06
+   258	2.94007584964	5.5e-06
+   259	0.105474844575	5.5e-06
+   260	0.116022333503	5.5e-06
+   261	0.126569822431	5.5e-06
+   262	0.105474844575	5.5e-06
+   263	0.116022333503	5.5e-06
+   264	0.126569822431	5.5e-06
+   265	1.50723624599	5.5e-06
+   266	1.65795989518	5.5e-06
+   267	1.80868353684	5.5e-06
+   268	1.50723624599	5.5e-06
+   269	1.65795989518	5.5e-06
+   270	1.80868353684	5.5e-06
+   271	0.102686978877	5.5e-06
+   272	0.112955674529	5.5e-06
+   273	0.123224370182	5.5e-06
+   274	0.102686978877	5.5e-06
+   275	0.112955674529	5.5e-06
+   276	0.123224370182	5.5e-06
+   277	0.943988131606	5.5e-06
+   278	1.03838693243	5.5e-06
+   279	1.13278578006	5.5e-06
+   280	0.943988131606	5.5e-06
+   281	1.03838693243	5.5e-06
+   282	1.13278578006	5.5e-06
+   283	0.0986744761467	5.5e-06
+   284	0.108541920781	5.5e-06
+   285	0.118409365416	5.5e-06
+   286	0.0986744761467	5.5e-06
+   287	0.108541920781	5.5e-06
+   288	0.118409365416	5.5e-06
+   289	2.99998641014	5.5e-06
+   290	3.29998493195	5.5e-06
+   291	3.59998369217	5.5e-06
+   292	2.99998641014	5.5e-06
+   293	3.29998493195	5.5e-06
+   294	3.59998369217	5.5e-06
+   295	0.0333778373897	5.5e-06
+   296	0.036715619266	5.5e-06
+   297	0.0400534048676	5.5e-06
+   298	0.0333778373897	5.5e-06
+   299	0.036715619266	5.5e-06
+   300	0.0400534048676	5.5e-06
+   301	2.93478243802	5.5e-06
+   302	3.22826068852	5.5e-06
+   303	3.52173893902	5.5e-06
+   304	2.93478243802	5.5e-06
+   305	3.22826068852	5.5e-06
+   306	3.52173893902	5.5e-06
+   307	0.0333695858717	5.5e-06
+   308	0.0367065444589	5.5e-06
+   309	0.0400435067713	5.5e-06
+   310	0.0333695858717	5.5e-06
+   311	0.0367065444589	5.5e-06
+   312	0.0400435067713	5.5e-06
+   313	2.72479009628	5.5e-06
+   314	2.99726915359	5.5e-06
+   315	3.26974821091	5.5e-06
+   316	2.72479009628	5.5e-06
+   317	2.99726915359	5.5e-06
+   318	3.26974821091	5.5e-06
+   319	0.0333403721452	5.5e-06
+   320	0.0366744101048	5.5e-06
+   321	0.0400084480643	5.5e-06
+   322	0.0333403721452	5.5e-06
+   323	0.0366744101048	5.5e-06
+   324	0.0400084480643	5.5e-06
+   325	2.45458555222	5.5e-06
+   326	2.70004415512	5.5e-06
+   327	2.94550275803	5.5e-06
+   328	2.45458555222	5.5e-06
+   329	2.70004415512	5.5e-06
+   330	2.94550275803	5.5e-06
+   331	0.0332955233753	5.5e-06
+   332	0.0366250760853	5.5e-06
+   333	0.0399546287954	5.5e-06
+   334	0.0332955233753	5.5e-06
+   335	0.0366250760853	5.5e-06
+   336	0.0399546287954	5.5e-06
+   337	1.49253571033	5.5e-06
+   338	1.64178919792	5.5e-06
+   339	1.79104280472	5.5e-06
+   340	1.49253571033	5.5e-06
+   341	1.64178919792	5.5e-06
+   342	1.79104280472	5.5e-06
+   343	0.0330069325864	5.5e-06
+   344	0.0363076254725	5.5e-06
+   345	0.0396083183587	5.5e-06
+   346	0.0330069325864	5.5e-06
+   347	0.0363076254725	5.5e-06
+   348	0.0396083183587	5.5e-06
+   349	0.931098043919	5.5e-06
+   350	1.02420783043	5.5e-06
+   351	1.11731767654	5.5e-06
+   352	0.931098043919	5.5e-06
+   353	1.02420783043	5.5e-06
+   354	1.11731767654	5.5e-06
+   355	0.0325725823641	5.5e-06
+   356	0.0358298420906	5.5e-06
+   357	0.0390870980918	5.5e-06
+   358	0.0325725823641	5.5e-06
+   359	0.0358298420906	5.5e-06
+   360	0.0390870980918	5.5e-06
+   361	2.95415128099	5.5e-06
+   362	3.24956629629	5.5e-06
+   363	3.5449813116	5.5e-06
+   364	2.95415128099	5.5e-06
+   365	3.24956629629	5.5e-06
+   366	3.5449813116	5.5e-06
+   367	0.0333778373897	5.5e-06
+   368	0.036715619266	5.5e-06
+   369	0.0400534048676	5.5e-06
+   370	0.0333778373897	5.5e-06
+   371	0.036715619266	5.5e-06
+   372	0.0400534048676	5.5e-06
+   373	2.89392219769	5.5e-06
+   374	3.1833143509	5.5e-06
+   375	3.47270650411	5.5e-06
+   376	2.89392219769	5.5e-06
+   377	3.1833143509	5.5e-06
+   378	3.47270650411	5.5e-06
+   379	0.0333695858717	5.5e-06
+   380	0.0367065444589	5.5e-06
+   381	0.0400435067713	5.5e-06
+   382	0.0333695858717	5.5e-06
+   383	0.0367065444589	5.5e-06
+   384	0.0400435067713	5.5e-06
+   385	2.69750254737	5.5e-06
+   386	2.96725268929	5.5e-06
+   387	3.23700306964	5.5e-06
+   388	2.69750254737	5.5e-06
+   389	2.96725268929	5.5e-06
+   390	3.23700306964	5.5e-06
+   391	0.0333403721452	5.5e-06
+   392	0.0366744101048	5.5e-06
+   393	0.0400084480643	5.5e-06
+   394	0.0333403721452	5.5e-06
+   395	0.0366744101048	5.5e-06
+   396	0.0400084480643	5.5e-06
+   397	2.43977928124	5.5e-06
+   398	2.6837573255	5.5e-06
+   399	2.92773519483	5.5e-06
+   400	2.43977928124	5.5e-06
+   401	2.6837573255	5.5e-06
+   402	2.92773519483	5.5e-06
+   403	0.0332955233753	5.5e-06
+   404	0.0366250760853	5.5e-06
+   405	0.0399546287954	5.5e-06
+   406	0.0332955233753	5.5e-06
+   407	0.0366250760853	5.5e-06
+   408	0.0399546287954	5.5e-06
+   409	1.49220255614	5.5e-06
+   410	1.64142281175	5.5e-06
+   411	1.79064306737	5.5e-06
+   412	1.49220255614	5.5e-06
+   413	1.64142281175	5.5e-06
+   414	1.79064306737	5.5e-06
+   415	0.0330069325864	5.5e-06
+   416	0.0363076254725	5.5e-06
+   417	0.0396083183587	5.5e-06
+   418	0.0330069325864	5.5e-06
+   419	0.0363076254725	5.5e-06
+   420	0.0396083183587	5.5e-06
+   421	0.931096782209	5.5e-06
+   422	1.02420643298	5.5e-06
+   423	1.11731607374	5.5e-06
+   424	0.931096782209	5.5e-06
+   425	1.02420643298	5.5e-06
+   426	1.11731607374	5.5e-06
+   427	0.0325725823641	5.5e-06
+   428	0.0358298420906	5.5e-06
+   429	0.0390870980918	5.5e-06
+   430	0.0325725823641	5.5e-06
+   431	0.0358298420906	5.5e-06
+   432	0.0390870980918	5.5e-06
+   433	2.99998641014	5.5e-06
+   434	3.29998493195	5.5e-06
+   435	3.59998369217	5.5e-06
+   436	2.99998641014	5.5e-06
+   437	3.29998493195	5.5e-06
+   438	3.59998369217	5.5e-06
+   439	0.104257158935	5.5e-06
+   440	0.114682875574	5.5e-06
+   441	0.125108584762	5.5e-06
+   442	0.104257158935	5.5e-06
+   443	0.114682875574	5.5e-06
+   444	0.125108584762	5.5e-06
+   445	2.93478250504	5.5e-06
+   446	3.22826075554	5.5e-06
+   447	3.5217388615	5.5e-06
+   448	2.93478250504	5.5e-06
+   449	3.22826075554	5.5e-06
+   450	3.5217388615	5.5e-06
+   451	0.104176722467	5.5e-06
+   452	0.114594392478	5.5e-06
+   453	0.125012069941	5.5e-06
+   454	0.104176722467	5.5e-06
+   455	0.114594392478	5.5e-06
+   456	0.125012069941	5.5e-06
+   457	2.72479009628	5.5e-06
+   458	2.99726915359	5.5e-06
+   459	3.26974821091	5.5e-06
+   460	2.72479009628	5.5e-06
+   461	2.99726915359	5.5e-06
+   462	3.26974821091	5.5e-06
+   463	0.103892505169	5.5e-06
+   464	0.114281758666	5.5e-06
+   465	0.124671004713	5.5e-06
+   466	0.103892505169	5.5e-06
+   467	0.114281758666	5.5e-06
+   468	0.124671004713	5.5e-06
+   469	2.45458555222	5.5e-06
+   470	2.70004415512	5.5e-06
+   471	2.94550275803	5.5e-06
+   472	2.45458555222	5.5e-06
+   473	2.70004415512	5.5e-06
+   474	2.94550275803	5.5e-06
+   475	0.10345826298	5.5e-06
+   476	0.113804094493	5.5e-06
+   477	0.124149918556	5.5e-06
+   478	0.10345826298	5.5e-06
+   479	0.113804094493	5.5e-06
+   480	0.124149918556	5.5e-06
+   481	1.49253571033	5.5e-06
+   482	1.64178919792	5.5e-06
+   483	1.79104280472	5.5e-06
+   484	1.49253571033	5.5e-06
+   485	1.64178919792	5.5e-06
+   486	1.79104280472	5.5e-06
+   487	0.100721843541	5.5e-06
+   488	0.110794022679	5.5e-06
+   489	0.120866209269	5.5e-06
+   490	0.100721843541	5.5e-06
+   491	0.110794022679	5.5e-06
+   492	0.120866209269	5.5e-06
+   493	0.931098043919	5.5e-06
+   494	1.02420783043	5.5e-06
+   495	1.11731767654	5.5e-06
+   496	0.931098043919	5.5e-06
+   497	1.02420783043	5.5e-06
+   498	1.11731767654	5.5e-06
+   499	0.0967835560441	5.5e-06
+   500	0.106461912394	5.5e-06
+   501	0.116140268743	5.5e-06
+   502	0.0967835560441	5.5e-06
+   503	0.106461912394	5.5e-06
+   504	0.116140268743	5.5e-06
+   505	2.95487527076	5.5e-06
+   506	3.25036290067	5.5e-06
+   507	3.54585031945	5.5e-06
+   508	2.95487527076	5.5e-06
+   509	3.25036290067	5.5e-06
+   510	3.54585031945	5.5e-06
+   511	0.104257158935	5.5e-06
+   512	0.114682875574	5.5e-06
+   513	0.125108584762	5.5e-06
+   514	0.104257158935	5.5e-06
+   515	0.114682875574	5.5e-06
+   516	0.125108584762	5.5e-06
+   517	2.89458132609	5.5e-06
+   518	3.18403935787	5.5e-06
+   519	3.47349740331	5.5e-06
+   520	2.89458132609	5.5e-06
+   521	3.18403935787	5.5e-06
+   522	3.47349740331	5.5e-06
+   523	0.104176722467	5.5e-06
+   524	0.114594392478	5.5e-06
+   525	0.125012069941	5.5e-06
+   526	0.104176722467	5.5e-06
+   527	0.114594392478	5.5e-06
+   528	0.125012069941	5.5e-06
+   529	2.69797458874	5.5e-06
+   530	2.96777204899	5.5e-06
+   531	3.23756950924	5.5e-06
+   532	2.69797458874	5.5e-06
+   533	2.96777204899	5.5e-06
+   534	3.23756950924	5.5e-06
+   535	0.103892505169	5.5e-06
+   536	0.114281758666	5.5e-06
+   537	0.124671004713	5.5e-06
+   538	0.103892505169	5.5e-06
+   539	0.114281758666	5.5e-06
+   540	0.124671004713	5.5e-06
+   541	2.44006192348	5.5e-06
+   542	2.68406818178	5.5e-06
+   543	2.92807421559	5.5e-06
+   544	2.44006192348	5.5e-06
+   545	2.68406818178	5.5e-06
+   546	2.92807421559	5.5e-06
+   547	0.10345826298	5.5e-06
+   548	0.113804094493	5.5e-06
+   549	0.124149918556	5.5e-06
+   550	0.10345826298	5.5e-06
+   551	0.113804094493	5.5e-06
+   552	0.124149918556	5.5e-06
+   553	1.49221254742	5.5e-06
+   554	1.64143379475	5.5e-06
+   555	1.79065503456	5.5e-06
+   556	1.49221254742	5.5e-06
+   557	1.64143379475	5.5e-06
+   558	1.79065503456	5.5e-06
+   559	0.100721843541	5.5e-06
+   560	0.110794022679	5.5e-06
+   561	0.120866209269	5.5e-06
+   562	0.100721843541	5.5e-06
+   563	0.110794022679	5.5e-06
+   564	0.120866209269	5.5e-06
+   565	0.93109683906	5.5e-06
+   566	1.02420650211	5.5e-06
+   567	1.11731622901	5.5e-06
+   568	0.93109683906	5.5e-06
+   569	1.02420650211	5.5e-06
+   570	1.11731622901	5.5e-06
+   571	0.0967835560441	5.5e-06
+   572	0.106461912394	5.5e-06
+   573	0.116140268743	5.5e-06
+   574	0.0967835560441	5.5e-06
+   575	0.106461912394	5.5e-06
+   576	0.116140268743	5.5e-06
+
+Total elapsed time: 21.871 seconds.

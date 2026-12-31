@@ -1,0 +1,33 @@
+P1G54 thermal window sensitivity. Faults only after initial charging. Approximate TS compliance.
+.step param beta list 3380 3435 3950
+.step param ib list 72u 78u
+.step param r25 list 9900 10100
+.step param seuil list -1 1
+.step param cas list 0 1 2 3 4 5 6 7 8 9
+* 25 C, 45 C, 50 C, 60 C, 0 C, -10 C, short, open, hot detached probe, hot + series 2k
+.param tc=table(cas,0,25,1,45,2,50,3,60,4,0,5,-10,6,25,7,25,8,25,9,60)
+.param ntc=r25*exp(beta*(1/(tc+273.15)-1/298.15))
+.param rf=if(cas==6,1,if(cas==7,1G,if(cas==9,ntc+2000,ntc)))
+Ib 0 ts {ib}
+Bcap ts 0 I=max(0,(V(ts)-3.3)/10)
+Rntc ts 0 R=if(time<10m,r25,rf)
+Cts ts 0 100p
+.param vh=if(seuil>0,.33,.27) vf=if(seuil>0,2,2.2)
+Bnative native 0 V=if(V(ts)<vh,1,if(V(ts)>vf,1,0))
+Bext ex 0 V=if(V(ts)<2.5*6.1/36.1,1,if(V(ts)>2.5*26.1/36.1,1,0))
+* impose a nominal 50ms qualification for the sustained faults. CHG remains asserted during TS suspension
+Bactive active 0 V=if(time<60m,1,1-V(native))
+V33 v33 0 3.3
+R111 v33 chg 10k
+R112 v33 pg 10k
+Rch chg 0 50
+Rpg pg 0 50
+.save V(ts) V(native) V(ex) V(active) V(chg) V(pg)
+.tran 0 90m 0 50u
+.meas tran tsfin FIND V(ts) AT 80m
+.meas tran interne FIND V(native) AT 80m
+.meas tran externe FIND V(ex) AT 80m
+.meas tran activefin FIND V(active) AT 80m
+.meas tran chgfin FIND V(chg) AT 80m
+.meas tran pgfin FIND V(pg) AT 80m
+.end
