@@ -1,0 +1,6 @@
+ID;Fonctions;Défaillance;Effet;Mesure proposée;Preuve de clôture requise;État
+H02-1;F1 F9;Limite entrée 0x16 trop élevée avant logiciel;Surcharge ou cycles de démarrage USB;Limite autonome et autorisation liée à la source;Mesures courant et tension dès connexion avec carte vierge pack faible plein et absent;Ouvert
+H02-2;F2 F7;Événement VBUS ou recharge réactive les sorties AXP;Allumage ou rails caméra actifs après arrêt;Mémoire matérielle indépendante à mise à zéro prioritaire;Cycles avec bouton coincé et défauts en observant VSYS EN V33 et rails caméra;Ouvert
+H02-3;F2 F8;Rappel SDA ou SCK hors domaine;Injection ou télémétrie indisponible;Qualifier le bus direct ou isoler les domaines;Seuils et fuites documentés puis mesures sur chaque domaine seul et ensemble;Ouvert
+H02-4;F1 F5;Profil de charge usine incompatible avec le pack;Charge incorrecte sans processeur;Bloquer charge avant identification du profil et de la sonde;Fiche lot et essais tension courant terminaison reprise coupure thermique;Ouvert
+H02-5;F2 F3;Alimentation du traducteur dépendante d'une commande via ce même bus;Démarrage circulaire ou perte de communication caméra éteinte;Prévoir un domaine autonome après autorisation;Démarrage sans écriture AXP et jauge lisible caméra hors tension;Ouvert

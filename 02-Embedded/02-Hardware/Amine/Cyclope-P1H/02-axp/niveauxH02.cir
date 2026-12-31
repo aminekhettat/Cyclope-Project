@@ -1,0 +1,28 @@
+P1H F2 F8 TWI passive sensitivity only. No edge accelerators.
+.step param vdd list 3 3.3 3.6
+.step param rp list 1G 2200
+.step param charge list 30p 100p 150p 250p
+.step param pu list 8000 10000 12000
+.step param cote list 0 1
+Vlo va 0 1.8
+Vhi vb 0 {vdd}
+RintA va a {pu}
+RintB vb b {pu}
+RextA va a 2200
+RextB vb b {rp}
+Ca a 0 {charge}
+Cb b 0 {charge}
+Vclk en 0 PWL(0 1 1u 1 1.001u 0)
+Slink a b en 0 lien
+.model lien SW(Ron=30 Roff=10G Vt=.5)
+RselA a d {if(cote,1G,.01)}
+RselB b d {if(cote,.01,1G)}
+Ssink d 0 en 0 drain
+.model drain SW(Ron=80 Roff=10G Vt=.5)
+.tran 0 7u 0 2n
+.meas tran tra TRIG V(a) VAL=.54 RISE=1 TARG V(a) VAL=1.26 RISE=1
+.meas tran trb TRIG V(b) VAL={vdd*.3} RISE=1 TARG V(b) VAL={vdd*.7} RISE=1
+.meas tran basA FIND V(a) AT=.9u
+.meas tran basB FIND V(b) AT=.9u
+.meas tran puits FIND (V(d)/80) AT=.9u
+.end
