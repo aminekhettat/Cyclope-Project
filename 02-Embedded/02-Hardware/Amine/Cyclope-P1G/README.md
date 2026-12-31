@@ -115,5 +115,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |80 · [Effacement direct](80-effacement/README.md)|KiCad, Blender et 318 cas LTspice|VALID ne peut plus bloquer les arrêts simulés en marche. Un pont sur SAFE peut encore les empêcher.|
 |81 · [Deux voies d’arrêt](81-voies/README.md)|KiCad, Blender et LTspice|Variante écartée. Un appui maintenu pendant la surchauffe peut remettre le produit en marche au relâchement.|
 |82 · [Faisceau du verrou](82-liaison/README.md)|Blender, KiCad et 216 cas LTspice|Six fils passent dans la cloison. Vérifier le rayon de courbure et la perte de masse.|
+|83 · [Maintien à zéro](83-blocage/README.md)|KiCad, Blender et 208 cas LTspice|Q1 limite la fuite continue sur EN. Des pointes persistent au branchement.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
