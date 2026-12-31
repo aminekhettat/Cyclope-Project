@@ -55,5 +55,6 @@
 |38 · [Huit bits et intégration](38-dvp/README.md)|KiCad, Blender et 216 cas LTspice|40 connexions ouvertes. Vérifier la fiche de J3 et la synchronisation.|
 |39 · [Synchronisation côté ESP32](39-commandes/README.md)|KiCad et 520 cas LTspice|33 connexions ouvertes. Amortissement des fronts à étudier sur la carte.|
 |40 · [Amortissement à la source](40-amortissement/README.md)|KiCad, Blender et 440 cas LTspice|22 Ω sur trois sorties de U302. 34 connexions ouvertes dont TP12. Reprendre C203.|
+|41 · [Arrêt et télémétrie](41-arret/README.md)|KiCad et 216 cas LTspice|STOP et BAT_SCL reliés. 30 connexions ouvertes. Tester la perte de R402 et du faisceau.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
