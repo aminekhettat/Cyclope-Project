@@ -1,0 +1,275 @@
+LTspice 26.2.1 for Windows
+Circuit: serie51.cir
+Start Time: Thu Dec 31 02:47:21 2026
+
+.step probe=5e-12 edge=1e-09 z=40 r=20
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=2e-11 edge=1e-09 z=40 r=20
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=1e-10 edge=1e-09 z=40 r=20
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=5e-12 edge=1e-08 z=40 r=20
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=2e-11 edge=1e-08 z=40 r=20
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=1e-10 edge=1e-08 z=40 r=20
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=5e-12 edge=1e-09 z=60 r=20
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=2e-11 edge=1e-09 z=60 r=20
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=1e-10 edge=1e-09 z=60 r=20
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=5e-12 edge=1e-08 z=60 r=20
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=2e-11 edge=1e-08 z=60 r=20
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=1e-10 edge=1e-08 z=60 r=20
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=5e-12 edge=1e-09 z=40 r=50
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=2e-11 edge=1e-09 z=40 r=50
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=1e-10 edge=1e-09 z=40 r=50
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=5e-12 edge=1e-08 z=40 r=50
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=2e-11 edge=1e-08 z=40 r=50
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=1e-10 edge=1e-08 z=40 r=50
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=5e-12 edge=1e-09 z=60 r=50
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=2e-11 edge=1e-09 z=60 r=50
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=1e-10 edge=1e-09 z=60 r=50
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=5e-12 edge=1e-08 z=60 r=50
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=2e-11 edge=1e-08 z=60 r=50
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=1e-10 edge=1e-08 z=60 r=50
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=5e-12 edge=1e-09 z=40 r=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=2e-11 edge=1e-09 z=40 r=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=1e-10 edge=1e-09 z=40 r=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=5e-12 edge=1e-08 z=40 r=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=2e-11 edge=1e-08 z=40 r=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=1e-10 edge=1e-08 z=40 r=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=5e-12 edge=1e-09 z=60 r=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=2e-11 edge=1e-09 z=60 r=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=1e-10 edge=1e-09 z=60 r=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=5e-12 edge=1e-08 z=60 r=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=2e-11 edge=1e-08 z=60 r=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step probe=1e-10 edge=1e-08 z=60 r=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+serie51.cir
+
+
+Measurement: delay
+  step	delay	FROM	TO
+     1	5.70358700071e-10	2.49999999641e-09	3.07035869648e-09
+     2	8.29211060444e-10	2.50000000417e-09	3.32921106461e-09
+     3	3.11334782716e-09	2.49999999008e-09	5.61334781725e-09
+     4	2.83274176031e-09	6.99999996067e-09	9.83274172098e-09
+     5	3.13485969247e-09	6.99999992143e-09	1.01348596139e-08
+     6	4.70650967508e-09	6.99999996337e-09	1.17065096385e-08
+     7	5.54040652758e-10	2.50000000792e-09	3.05404066068e-09
+     8	7.57187244976e-10	2.49999999093e-09	3.25718723591e-09
+     9	2.70510533778e-09	2.49999999611e-09	5.20510533389e-09
+    10	2.81382941166e-09	7.00000013362e-09	9.81382954528e-09
+    11	3.10951667643e-09	6.99999989308e-09	1.01095165695e-08
+    12	4.70443825215e-09	7.00000002485e-09	1.1704438277e-08
+    13	1.16214292148e-09	2.4999999983e-09	3.66214291977e-09
+    14	2.19015560541e-09	2.49999999387e-09	4.69015559928e-09
+    15	7.91861336792e-09	2.49999999661e-09	1.04186133645e-08
+    16	3.33173444377e-09	6.99999989694e-09	1.03317343407e-08
+    17	4.081024817e-09	7.00000002172e-09	1.10810248387e-08
+    18	8.46229191611e-09	7.00000007966e-09	1.54622919958e-08
+    19	1.0483252869e-09	2.49999999905e-09	3.54832528595e-09
+    20	2.05484579298e-09	2.50000001177e-09	4.55484580474e-09
+    21	7.33942873347e-09	2.50000000519e-09	9.83942873866e-09
+    22	3.2844799671e-09	7.000000175e-09	1.02844801421e-08
+    23	4.02510552858e-09	7.00000010298e-09	1.10251056316e-08
+    24	8.38780272482e-09	7.00000010743e-09	1.53878028322e-08
+    25	2.32501261831e-09	2.4999999988e-09	4.8250126171e-09
+    26	4.40069042889e-09	2.50000000399e-09	6.90069043288e-09
+    27	1.5590754864e-08	2.49999999983e-09	1.80907548638e-08
+    28	4.15730454983e-09	7.00000007225e-09	1.11573046221e-08
+    29	5.58343640186e-09	7.00000007225e-09	1.25834364741e-08
+    30	1.58451763983e-08	7.00000007225e-09	2.28451764706e-08
+    31	2.16456914057e-09	2.50000001288e-09	4.66456915346e-09
+    32	4.39061235745e-09	2.50000000326e-09	6.89061236071e-09
+    33	1.56908728673e-08	2.49999999728e-09	1.81908728646e-08
+    34	4.06482905291e-09	7.00000007225e-09	1.10648291252e-08
+    35	5.47458891432e-09	7.00000007225e-09	1.24745889866e-08
+    36	1.57452313551e-08	7.00000007225e-09	2.27452314273e-08
+
+Measurement: haut
+  step	MAX(V(rx))	FROM	TO
+     1	3.31986427307	0	2e-07
+     2	3.32160210609	0	2e-07
+     3	3.3488047123	0	2e-07
+     4	3.30287384987	0	2e-07
+     5	3.30390429497	0	2e-07
+     6	3.30137777328	0	2e-07
+     7	3.53901934624	0	2e-07
+     8	3.40865969658	0	2e-07
+     9	3.40908455849	0	2e-07
+    10	3.32225823402	0	2e-07
+    11	3.30773806572	0	2e-07
+    12	3.31040620804	0	2e-07
+    13	3.30017328262	0	2e-07
+    14	3.30349087715	0	2e-07
+    15	3.3184838295	0	2e-07
+    16	3.30001759529	0	2e-07
+    17	3.30077219009	0	2e-07
+    18	3.30044198036	0	2e-07
+    19	3.30035376549	0	2e-07
+    20	3.32425808907	0	2e-07
+    21	3.34161424637	0	2e-07
+    22	3.30002403259	0	2e-07
+    23	3.30165910721	0	2e-07
+    24	3.30406856537	0	2e-07
+    25	3.30006122589	0	2e-07
+    26	3.30135202408	0	2e-07
+    27	3.30889201164	0	2e-07
+    28	3.30000543594	0	2e-07
+    29	3.30027413368	0	2e-07
+    30	3.30016946793	0	2e-07
+    31	3.30017900467	0	2e-07
+    32	3.30922579765	0	2e-07
+    33	3.320135355	0	2e-07
+    34	3.30000805855	0	2e-07
+    35	3.30062651634	0	2e-07
+    36	3.3019657135	0	2e-07
+
+Measurement: bas
+  step	MIN(V(rx))	FROM	TO
+     1	-0.0196788106114	0	2e-07
+     2	-0.0211348757148	0	2e-07
+     3	-0.0470524542034	0	2e-07
+     4	-0.00287388497964	0	2e-07
+     5	-0.00388693343848	0	2e-07
+     6	-0.00135462521575	0	2e-07
+     7	-0.239012494683	0	2e-07
+     8	-0.108653515577	0	2e-07
+     9	-0.11524168402	0	2e-07
+    10	-0.0222579985857	0	2e-07
+    11	-0.00774142239243	0	2e-07
+    12	-0.0110228573903	0	2e-07
+    13	-0.000175544555532	0	2e-07
+    14	-0.00340147665702	0	2e-07
+    15	-0.0171083584428	0	2e-07
+    16	-1.51283866217e-05	0	2e-07
+    17	-0.000756624620408	0	2e-07
+    18	-0.000490426493343	0	2e-07
+    19	-0.000307675858494	0	2e-07
+    20	-0.024235021323	0	2e-07
+    21	-0.0510801486671	0	2e-07
+    22	-2.13038129004e-05	0	2e-07
+    23	-0.00169178715441	0	2e-07
+    24	-0.00523908017203	0	2e-07
+    25	-6.19214770268e-05	0	2e-07
+    26	-0.00121148210019	0	2e-07
+    27	-0.00639621121809	0	2e-07
+    28	-5.47284753338e-06	0	2e-07
+    29	-0.000274382065982	0	2e-07
+    30	0	0	2e-07
+    31	-0.000114437469165	0	2e-07
+    32	-0.0091460486874	0	2e-07
+    33	-0.027517741546	0	2e-07
+    34	-8.16103602119e-06	0	2e-07
+    35	-0.000627446977887	0	2e-07
+    36	0	0	2e-07
+
+Total elapsed time: 3.923 seconds.

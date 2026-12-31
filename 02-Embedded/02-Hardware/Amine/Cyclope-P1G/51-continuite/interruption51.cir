@@ -1,0 +1,22 @@
+P1G F8 U401 INT_N monitor. Open drain, passive probe; no GPIO
+.step param wet list 1G 100k 22k 10k
+.step param probe list 10p 100p
+.step param ron list 30 180
+.step param k list .99 1.01
+.step param supply list 3 3.3 3.6
+Vdd d 0 {supply}
+R403 d p {10k*k}
+Vcmd en 0 PWL(0 1 1u 1 1.002u 0)
+Si p 0 en 0 od
+.model od SW(Ron={ron} Roff=1G Vt=.5)
+Rline p tp .22
+Rwet tp 0 {wet}
+Rscope tp 0 10Meg
+Cint p 0 8p
+Cprobe tp 0 {probe+22.567262*.25p+2*.4p}
+.meas tran bas FIND V(tp) AT=.9u
+.meas tran haut FIND V(tp) AT=10u
+.meas tran tot FIND I(R403) AT=.9u
+.meas tran deux FIND V(tp) AT=3u
+.tran 0 11u 0 5n
+.end

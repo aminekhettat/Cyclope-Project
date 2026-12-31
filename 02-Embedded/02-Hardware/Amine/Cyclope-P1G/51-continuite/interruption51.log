@@ -1,0 +1,698 @@
+LTspice 26.2.1 for Windows
+Circuit: interruption51.cir
+Start Time: Thu Dec 31 02:47:12 2026
+
+.step wet=10000 probe=1e-11 ron=30 k=0.99 supply=3
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-11 ron=30 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-11 ron=30 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-11 ron=30 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-10 ron=30 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-10 ron=30 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-10 ron=30 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-10 ron=30 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-11 ron=180 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-11 ron=180 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-11 ron=180 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-11 ron=180 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-10 ron=180 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-10 ron=180 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-10 ron=180 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-10 ron=180 k=0.99 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-11 ron=30 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-11 ron=30 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-11 ron=30 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-11 ron=30 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-10 ron=30 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-10 ron=30 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-10 ron=30 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-10 ron=30 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-11 ron=180 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-11 ron=180 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-11 ron=180 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-11 ron=180 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-10 ron=180 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-10 ron=180 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-10 ron=180 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-10 ron=180 k=1.01 supply=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-11 ron=30 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-11 ron=30 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-11 ron=30 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-11 ron=30 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-10 ron=30 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-10 ron=30 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-10 ron=30 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-10 ron=30 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-11 ron=180 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-11 ron=180 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-11 ron=180 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-11 ron=180 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-10 ron=180 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-10 ron=180 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-10 ron=180 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-10 ron=180 k=0.99 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-11 ron=30 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-11 ron=30 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-11 ron=30 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-11 ron=30 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-10 ron=30 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-10 ron=30 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-10 ron=30 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-10 ron=30 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-11 ron=180 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-11 ron=180 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-11 ron=180 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-11 ron=180 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-10 ron=180 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-10 ron=180 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-10 ron=180 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-10 ron=180 k=1.01 supply=3.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-11 ron=30 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-11 ron=30 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-11 ron=30 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-11 ron=30 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-10 ron=30 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-10 ron=30 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-10 ron=30 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-10 ron=30 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-11 ron=180 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-11 ron=180 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-11 ron=180 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-11 ron=180 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-10 ron=180 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-10 ron=180 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-10 ron=180 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-10 ron=180 k=0.99 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-11 ron=30 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-11 ron=30 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-11 ron=30 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-11 ron=30 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-10 ron=30 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-10 ron=30 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-10 ron=30 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-10 ron=30 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-11 ron=180 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-11 ron=180 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-11 ron=180 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-11 ron=180 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=10000 probe=1e-10 ron=180 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=22000 probe=1e-10 ron=180 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=100000 probe=1e-10 ron=180 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step wet=1000000000 probe=1e-10 ron=180 k=1.01 supply=3.6
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+interruption51.cir
+
+
+Measurement: bas
+  step	V(tp)	at
+     1	0.00903619173914	9e-07
+     2	0.0090510211885	9e-07
+     3	0.00906068645418	9e-07
+     4	0.00906341616064	9e-07
+     5	0.00903619173914	9e-07
+     6	0.0090510211885	9e-07
+     7	0.00906068645418	9e-07
+     8	0.00906341616064	9e-07
+     9	0.0526387616992	9e-07
+    10	0.0531429164112	9e-07
+    11	0.0534758269787	9e-07
+    12	0.053570471704	9e-07
+    13	0.0526387616992	9e-07
+    14	0.0531429164112	9e-07
+    15	0.0534758269787	9e-07
+    16	0.053570471704	9e-07
+    17	0.0088577857241	9e-07
+    18	0.00887232366949	9e-07
+    19	0.00888179894537	9e-07
+    20	0.00888447463512	9e-07
+    21	0.0088577857241	9e-07
+    22	0.00887232366949	9e-07
+    23	0.00888179894537	9e-07
+    24	0.00888447463512	9e-07
+    25	0.05161434412	9e-07
+    26	0.0521088577807	9e-07
+    27	0.0524354092777	9e-07
+    28	0.0525282435119	9e-07
+    29	0.05161434412	9e-07
+    30	0.0521088577807	9e-07
+    31	0.0524354092777	9e-07
+    32	0.0525282435119	9e-07
+    33	0.00993981026113	9e-07
+    34	0.00995612330735	9e-07
+    35	0.00996675528586	9e-07
+    36	0.00996975786984	9e-07
+    37	0.00993981026113	9e-07
+    38	0.00995612330735	9e-07
+    39	0.00996675528586	9e-07
+    40	0.00996975786984	9e-07
+    41	0.0579026378691	9e-07
+    42	0.0584572069347	9e-07
+    43	0.0588234104216	9e-07
+    44	0.0589275173843	9e-07
+    45	0.0579026378691	9e-07
+    46	0.0584572069347	9e-07
+    47	0.0588234104216	9e-07
+    48	0.0589275173843	9e-07
+    49	0.00974356383085	9e-07
+    50	0.00975955557078	9e-07
+    51	0.00976997800171	9e-07
+    52	0.00977292191237	9e-07
+    53	0.00974356383085	9e-07
+    54	0.00975955557078	9e-07
+    55	0.00976997800171	9e-07
+    56	0.00977292191237	9e-07
+    57	0.056775778532	9e-07
+    58	0.0573197454214	9e-07
+    59	0.0576789490879	9e-07
+    60	0.0577810667455	9e-07
+    61	0.056775778532	9e-07
+    62	0.0573197454214	9e-07
+    63	0.0576789490879	9e-07
+    64	0.0577810667455	9e-07
+    65	0.0108434297144	9e-07
+    66	0.0108612254262	9e-07
+    67	0.0108728241175	9e-07
+    68	0.010876099579	9e-07
+    69	0.0108434297144	9e-07
+    70	0.0108612254262	9e-07
+    71	0.0108728241175	9e-07
+    72	0.010876099579	9e-07
+    73	0.063166514039	9e-07
+    74	0.0637715011835	9e-07
+    75	0.0641709938645	9e-07
+    76	0.0642845630646	9e-07
+    77	0.063166514039	9e-07
+    78	0.0637715011835	9e-07
+    79	0.0641709938645	9e-07
+    80	0.0642845630646	9e-07
+    81	0.0106293419376	9e-07
+    82	0.0106467874721	9e-07
+    83	0.0106581579894	9e-07
+    84	0.0106613691896	9e-07
+    85	0.0106293419376	9e-07
+    86	0.0106467874721	9e-07
+    87	0.0106581579894	9e-07
+    88	0.0106613691896	9e-07
+    89	0.061937212944	9e-07
+    90	0.0625306293368	9e-07
+    91	0.0629224926233	9e-07
+    92	0.0630338937044	9e-07
+    93	0.061937212944	9e-07
+    94	0.0625306293368	9e-07
+    95	0.0629224926233	9e-07
+    96	0.0630338937044	9e-07
+
+Measurement: haut
+  step	V(tp)	at
+     1	1.50676393509	1e-05
+     2	2.06752538681	1e-05
+     3	2.72726750374	1e-05
+     4	2.99697351456	1e-05
+     5	1.50676369667	1e-05
+     6	2.06750515375	1e-05
+     7	2.72683101368	1e-05
+     8	2.99592059358	1e-05
+     9	1.50676393509	1e-05
+    10	2.06752538681	1e-05
+    11	2.72726750374	1e-05
+    12	2.99697351456	1e-05
+    13	1.50676369667	1e-05
+    14	2.06750555353	1e-05
+    15	2.72683818813	1e-05
+    16	2.99593626344	1e-05
+    17	1.49176383018	1e-05
+    18	2.05462408066	1e-05
+    19	2.72226786613	1e-05
+    20	2.9969124794	1e-05
+    21	1.49176359177	1e-05
+    22	2.05460050973	1e-05
+    23	2.72175821412	1e-05
+    24	2.99568012686	1e-05
+    25	1.49176383018	1e-05
+    26	2.05462408066	1e-05
+    27	2.72226786613	1e-05
+    28	2.9969124794	1e-05
+    29	1.49176359177	1e-05
+    30	2.05460095406	1e-05
+    31	2.7217662652	1e-05
+    32	2.99569818822	1e-05
+    33	1.65744030476	1e-05
+    34	2.27427792549	1e-05
+    35	2.99999427795	1e-05
+    36	3.2966709137	1e-05
+    37	1.65744006634	1e-05
+    38	2.27425554666	1e-05
+    39	2.99951418983	1e-05
+    40	3.29551267677	1e-05
+    41	1.65744030476	1e-05
+    42	2.27427792549	1e-05
+    43	2.99999427795	1e-05
+    44	3.2966709137	1e-05
+    45	1.65744006634	1e-05
+    46	2.27425618487	1e-05
+    47	2.99952200249	1e-05
+    48	3.29552986149	1e-05
+    49	1.64094030857	1e-05
+    50	2.26008653641	1e-05
+    51	2.99449467659	1e-05
+    52	3.29660367966	1e-05
+    53	1.64093995094	1e-05
+    54	2.2600605813	1e-05
+    55	2.99393403553	1e-05
+    56	3.29524812979	1e-05
+    57	1.64094030857	1e-05
+    58	2.26008653641	1e-05
+    59	2.99449467659	1e-05
+    60	3.29660367966	1e-05
+    61	1.64093995094	1e-05
+    62	2.26006121951	1e-05
+    63	2.99394296324	1e-05
+    64	3.29526794442	1e-05
+    65	1.80811667442	1e-05
+    66	2.48103046417	1e-05
+    67	3.27272081375	1e-05
+    68	3.59636831284	1e-05
+    69	1.808116436	1e-05
+    70	2.48100617799	1e-05
+    71	3.27219733345	1e-05
+    72	3.59510475997	1e-05
+    73	1.80811667442	1e-05
+    74	2.48103046417	1e-05
+    75	3.27272081375	1e-05
+    76	3.59636831284	1e-05
+    77	1.808116436	1e-05
+    78	2.48100662231	1e-05
+    79	3.27220581685	1e-05
+    80	3.59512345954	1e-05
+    81	1.79011666775	1e-05
+    82	2.46554899216	1e-05
+    83	3.26672148705	1e-05
+    84	3.59629487991	1e-05
+    85	1.79011631012	1e-05
+    86	2.46552065286	1e-05
+    87	3.26610985694	1e-05
+    88	3.59481613271	1e-05
+    89	1.79011666775	1e-05
+    90	2.46554899216	1e-05
+    91	3.26672148705	1e-05
+    92	3.59629487991	1e-05
+    93	1.79011642933	1e-05
+    94	2.46552129107	1e-05
+    95	3.26611942287	1e-05
+    96	3.59483770061	1e-05
+
+Measurement: tot
+  step	I(R403)	at
+     1	0.000302117550746	9e-07
+     2	0.000302116037346	9e-07
+     3	0.00030211507692	9e-07
+     4	0.000302114814986	9e-07
+     5	0.000302117550746	9e-07
+     6	0.000302116037346	9e-07
+     7	0.00030211507692	9e-07
+     8	0.000302114814986	9e-07
+     9	0.000297713151667	9e-07
+    10	0.000297662278172	9e-07
+    11	0.000297628692351	9e-07
+    12	0.000297619146295	9e-07
+    13	0.000297713151667	9e-07
+    14	0.000297662278172	9e-07
+    15	0.000297628692351	9e-07
+    16	0.000297619146295	9e-07
+    17	0.000296152662486	9e-07
+    18	0.000296151236398	9e-07
+    19	0.000296150305076	9e-07
+    20	0.000296150043141	9e-07
+    21	0.000296152662486	9e-07
+    22	0.000296151236398	9e-07
+    23	0.000296150305076	9e-07
+    24	0.000296150043141	9e-07
+    25	0.000291919248411	9e-07
+    26	0.000291870353976	9e-07
+    27	0.000291838077828	9e-07
+    28	0.000291828881018	9e-07
+    29	0.000291919248411	9e-07
+    30	0.000291870353976	9e-07
+    31	0.000291838077828	9e-07
+    32	0.000291828881018	9e-07
+    33	0.000332329276716	9e-07
+    34	0.000332327646902	9e-07
+    35	0.000332326599164	9e-07
+    36	0.000332326279022	9e-07
+    37	0.000332329276716	9e-07
+    38	0.000332327646902	9e-07
+    39	0.000332326599164	9e-07
+    40	0.000332326279022	9e-07
+    41	0.000327484449372	9e-07
+    42	0.00032742851181	9e-07
+    43	0.000327391549945	9e-07
+    44	0.000327381072566	9e-07
+    45	0.000327484449372	9e-07
+    46	0.00032742851181	9e-07
+    47	0.000327391549945	9e-07
+    48	0.000327381072566	9e-07
+    49	0.000325767934555	9e-07
+    50	0.000325766362948	9e-07
+    51	0.000325765344314	9e-07
+    52	0.000325765053276	9e-07
+    53	0.000325767934555	9e-07
+    54	0.000325766362948	9e-07
+    55	0.000325765344314	9e-07
+    56	0.000325765053276	9e-07
+    57	0.000321111176163	9e-07
+    58	0.000321057392284	9e-07
+    59	0.000321021885611	9e-07
+    60	0.000321011786582	9e-07
+    61	0.000321111176163	9e-07
+    62	0.000321057392284	9e-07
+    63	0.000321021885611	9e-07
+    64	0.000321011786582	9e-07
+    65	0.000362541031791	9e-07
+    66	0.000362539256457	9e-07
+    67	0.000362538092304	9e-07
+    68	0.000362537772162	9e-07
+    69	0.000362541031791	9e-07
+    70	0.000362539256457	9e-07
+    71	0.000362538092304	9e-07
+    72	0.000362537772162	9e-07
+    73	0.00035725577618	9e-07
+    74	0.000357194745447	9e-07
+    75	0.000357154436642	9e-07
+    76	0.000357142969733	9e-07
+    77	0.00035725577618	9e-07
+    78	0.000357194745447	9e-07
+    79	0.000357154436642	9e-07
+    80	0.000357142969733	9e-07
+    81	0.000355383206625	9e-07
+    82	0.000355381489499	9e-07
+    83	0.000355380383553	9e-07
+    84	0.000355380063411	9e-07
+    85	0.000355383206625	9e-07
+    86	0.000355381489499	9e-07
+    87	0.000355380383553	9e-07
+    88	0.000355380063411	9e-07
+    89	0.000350303103914	9e-07
+    90	0.000350244430592	9e-07
+    91	0.000350205693394	9e-07
+    92	0.000350194663042	9e-07
+    93	0.000350303103914	9e-07
+    94	0.000350244430592	9e-07
+    95	0.000350205693394	9e-07
+    96	0.000350194663042	9e-07
+
+Measurement: deux
+  step	V(tp)	at
+     1	1.50676381588	3e-06
+     2	2.06751263227	3e-06
+     3	2.72695989567	3e-06
+     4	2.99620779971	3e-06
+     5	1.46212243818	3e-06
+     6	1.9084299526	3e-06
+     7	2.33699475093	3e-06
+     8	2.48610442596	3e-06
+     9	1.50676381588	3e-06
+    10	2.06751289864	3e-06
+    11	2.72696523151	3e-06
+    12	2.9962197899	3e-06
+    13	1.46341467179	3e-06
+    14	1.91181834967	3e-06
+    15	2.34333572922	3e-06
+    16	2.49367117392	3e-06
+    17	1.49176371098	3e-06
+    18	2.05460918035	3e-06
+    19	2.7219063178	3e-06
+    20	2.99601075052	3e-06
+    21	1.44599256638	3e-06
+    22	1.8908900498	3e-06
+    23	2.31883542643	3e-06
+    24	2.46785790804	3e-06
+    25	1.49176371098	3e-06
+    26	2.05460944622	3e-06
+    27	2.72191252805	3e-06
+    28	2.99602447504	3e-06
+    29	1.44730483099	3e-06
+    30	1.89433091579	3e-06
+    31	2.32527424602	3e-06
+    32	2.47554163021	3e-06
+    33	1.65744018555	3e-06
+    34	2.27426397886	3e-06
+    35	2.99965597468	3e-06
+    36	3.29582872881	3e-06
+    37	1.6083347416	3e-06
+    38	2.09927287526	3e-06
+    39	2.57069432678	3e-06
+    40	2.73471491299	3e-06
+    41	1.65744018555	3e-06
+    42	2.27426424523	3e-06
+    43	2.9996617667	3e-06
+    44	3.29584178237	3e-06
+    45	1.60975613596	3e-06
+    46	2.10300018464	3e-06
+    47	2.57766920233	3e-06
+    48	2.7430383301	3e-06
+    49	1.64094007015	3e-06
+    50	2.26007020558	3e-06
+    51	2.99409712863	3e-06
+    52	3.29561183165	3e-06
+    53	1.5905918111	3e-06
+    54	2.07997898705	3e-06
+    55	2.55071891489	3e-06
+    56	2.71464375736	3e-06
+    57	1.64094007015	3e-06
+    58	2.26007047146	3e-06
+    59	2.99410378388	3e-06
+    60	3.29562681358	3e-06
+    61	1.59203528657	3e-06
+    62	2.08376399702	3e-06
+    63	2.55780183624	3e-06
+    64	2.72309594518	3e-06
+    65	1.80811655521	3e-06
+    66	2.48101508703	3e-06
+    67	3.27235199449	3e-06
+    68	3.59544947871	3e-06
+    69	1.75454692581	3e-06
+    70	2.2901159713	3e-06
+    71	2.80439372928	3e-06
+    72	2.98332540002	3e-06
+    73	1.80811655521	3e-06
+    74	2.48101559182	3e-06
+    75	3.27235823226	3e-06
+    76	3.59546367323	3e-06
+    77	1.75609760013	3e-06
+    78	2.2941820196	3e-06
+    79	2.81200291385	3e-06
+    80	2.99240548627	3e-06
+    81	1.79011654854	3e-06
+    82	2.4655309924	3e-06
+    83	3.26628776025	3e-06
+    84	3.59521273358	3e-06
+    85	1.73519115878	3e-06
+    86	2.26906805976	3e-06
+    87	2.78260243587	3e-06
+    88	2.96142960667	3e-06
+    89	1.79011654854	3e-06
+    90	2.46553149669	3e-06
+    91	3.26629487068	3e-06
+    92	3.59522932237	3e-06
+    93	1.73676576443	3e-06
+    94	2.27319700358	3e-06
+    95	2.79032923255	3e-06
+    96	2.97065002173	3e-06
+
+Total elapsed time: 3.883 seconds.

@@ -4,7 +4,9 @@
 
 ## Parcours de lecture
 
-**Point d’entrée pour les élèves** · [Maquette actuelle](24-detrompage/Cyclope-Verrou.blend) · [Schéma intégré](28-placement/Principal.pdf) · [Inventaire actuel](28-placement/achats.csv) · [Décisions et limites](20-reception/README.md) · [Registre interactif hors ligne](10-suivi/index.html) · [Guide de vérification](10-suivi/README.md) · [AMDEC consolidée](10-suivi/AMDEC.csv)
+**Carte principale P1G-51** · [Projet KiCad](51-continuite/KiCad/Continuite/Principal.kicad_pro) · [Rapport de continuité](51-continuite/README.md) · [24 points de test](51-continuite/Points.html)
+
+**Point d’entrée pour les élèves** · [Maquette actuelle](51-continuite/Cyclope-Continuite.blend) · [Schéma intégré](51-continuite/Schema.pdf) · [Inventaire actuel](51-continuite/ensemble.csv) · [Décisions et limites](20-reception/README.md) · [Registre interactif hors ligne](10-suivi/index.html) · [Guide de vérification](10-suivi/README.md) · [AMDEC consolidée](10-suivi/AMDEC.csv)
 
 1. Lire les [besoins système](../Cyclope-P1F/Documents-R3/01-Systeme.md) puis le [rapport initial](01-validation/Cyclope-P1G.pdf). Il explique les arbitrages et les blocages.
 2. Choisir une fonction dans la [matrice du cycle en V](01-validation/Mesures/CycleV.csv). Identifier le critère associé et les [modes de défaillance](01-validation/AMDEC.pdf).
@@ -65,5 +67,6 @@
 |48 · [Synchronisation caméra](48-references/README.md)|KiCad, Blender et 592 cas LTspice|HREF et VSYNC reliés. R313 et R314 supprimées. 10 connexions ouvertes et fronts caméra à caractériser.|
 |49 · [Repos du capteur](49-capteur/README.md)|KiCad, Blender et 776 cas LTspice|R305 et R306 à 2,2 kΩ. Six connexions ouvertes dont les deux commandes côté ESP32.|
 |50 · [Commandes et configuration](50-pilotage/README.md)|KiCad, Blender et 744 cas LTspice|Seize signaux caméra reliés. Deux ouvertures sur BAT et INT_N. R303 et R304 à 2,2 kΩ.|
+|51 · [Continuité et sondage](51-continuite/README.md)|KiCad, Blender et 276 cas LTspice|Zéro connexion ouverte. TP12 et INT_N reliés. Fabrication suspendue.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

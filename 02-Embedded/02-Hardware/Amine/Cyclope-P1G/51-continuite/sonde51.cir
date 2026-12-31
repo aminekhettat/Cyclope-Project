@@ -1,0 +1,20 @@
+P1G F1 F2 TP12 branch at U102. Constant pack voltage, illustrative copper and branch.
+.step param vbat list 3 4.2
+.step param draw list .1 .5 1.5
+.step param meter list 10Meg 100k 1k
+.step param hot list 1 1.1965
+.step param ep list 25 35
+Vpack pack 0 {vbat}
+Rcommon pack mid {hot*.01724*2.7/(.24*ep)}
+Rpower mid load {hot*(.0254+.01724*2.3/(.24*ep)+2*.01724/(pi*.20*18))}
+Rfeed mid gauge {hot*.01724*7/(.24*ep)}
+Rprobe gauge tp {hot*.01724*.8/(.18*ep)}
+Cprobe tp 0 100p
+Rmeter tp 0 {meter}
+Igauge gauge 0 .0001
+Iload load 0 PWL(0 .05 2u .05 4u {draw})
+.meas tran erreur FIND V(pack,tp) AT=8u
+.meas tran ecart FIND V(tp,load) AT=8u
+.meas tran fuite FIND I(Rmeter) AT=8u
+.tran 0 10u 0 50n
+.end
