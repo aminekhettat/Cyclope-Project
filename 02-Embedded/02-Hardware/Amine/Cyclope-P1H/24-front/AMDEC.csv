@@ -1,0 +1,6 @@
+Mode;Effet;Observation;Action;État
+Grille non chargée;Défaut initial ignoré;Durée basse nulle sur certains profils à 200 µs;Supervision V33 indépendante et maintien du reset;Ouvert
+Variation SYS;Dépassement absolu MR et KILL;1,224 V et 0,718 V au-dessus de SYS sur la variante 7;Écarter le montage et mesurer les deux PMIC;Ouvert
+Diode interne Q241;Injection sur arrêt volontaire;VDS minimal −0,611 V simulé;Caractériser les courants de retour et les pannes simples;Ouvert
+Décharge électrostatique;Dégradation de Q241;HBM classe 0 du composant;Poste protégé et qualification du produit selon IEC 61000-4-2;Ouvert
+PG non activé;Défaut V33 non détecté;Limite H23 inchangée;Détection indépendante sur la charge et inhibition caméra;Ouvert

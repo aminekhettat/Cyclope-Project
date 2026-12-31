@@ -51,3 +51,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H22 · Réinitialisation et perte du 3,3 V](22-reset/README.md)
 
 [H23 · Coupure par PG et KILL, défaut précoce et retour USB](23-kill/README.md)
+
+[H24 · Détection de chute de PG et surtensions sur STOP_N](24-front/README.md)
