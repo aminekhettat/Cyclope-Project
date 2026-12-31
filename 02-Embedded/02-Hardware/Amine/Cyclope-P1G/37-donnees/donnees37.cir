@@ -1,0 +1,17 @@
+P1G F3 - assumed data changes on falling clock and sampled at subsequent rising edge
+.step param rev 0 3 1
+.step param mhz list 10 20 40
+.step param skew list -1 0 1
+.step param cap list 10p 25p 50p
+.param period=1u/mhz dtclk=table(skew,-1,.5n,0,2.5n,1,5n) dtdata=table(skew,-1,5n,0,2.5n,1,.5n)
+.param routeclk={6p*(table(rev,0,7.214823,1,7.214823,2,7.214823,3,7.214823)+table(rev,0,5.388478,1,5.388478,2,5.388478,3,5.388478))} routedat={6p*(table(rev,0,3.693503,1,3.876346,2,3.876346,3,8.366905)+table(rev,0,3.019239,1,4.547056,2,5.852082,3,11.374012))}
+Vclk cl 0 PULSE(0 3.3 {15n+period/2+dtclk+routeclk} .5n .5n {period/2-.5n} {period})
+Vdat da 0 PULSE(0 3.3 {15n+dtdata+routedat} .5n .5n {period-.5n} {period*2})
+Rclk cl clk 40
+Rdat da data 40
+Cclk clk 0 {cap}
+Cdat data 0 {cap}
+.tran 0 300n 0 .1n
+.meas tran setup TRIG V(data) VAL=2.475 RISE=1 TARG V(clk) VAL=1.65 RISE=1
+.meas tran hold TRIG V(clk) VAL=1.65 RISE=1 TARG V(data) VAL=2.475 FALL=1
+.end
