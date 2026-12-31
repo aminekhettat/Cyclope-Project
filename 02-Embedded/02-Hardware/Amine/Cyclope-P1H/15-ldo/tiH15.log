@@ -1,0 +1,97 @@
+LTspice 26.2.1 for Windows
+Circuit: tiH15.cir
+Start Time: Thu Dec 31 12:06:24 2026
+
+.step v_out=1.5 cap=1e-06
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+.step v_out=2.8 cap=1e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step v_out=1.5 cap=4.7e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step v_out=2.8 cap=4.7e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step v_out=1.5 cap=1e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step v_out=2.8 cap=1e-05
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+tiH15.cir
+ti15.lib
+
+
+Measurement: run
+  step	V(out)	at
+     1	1.49090742012	0.0014
+     2	2.78257936666	0.0014
+     3	1.4908976031	0.0014
+     4	2.78256084894	0.0014
+     5	1.4908834527	0.0014
+     6	2.78253459352	0.0014
+
+Measurement: t90
+  step	V(out)={V_out*.9}
+     1	0.000705236736076
+     2	0.000705641368677
+     3	0.000705500071644
+     4	0.000705904813618
+     5	0.000705878075
+     6	0.000706282717396
+
+Measurement: dip
+  step	MIN(V(out))	FROM	TO
+     1	1.4819085598	0.0015	0.0019
+     2	2.78317642212	0.0015	0.0019
+     3	1.48362541199	0.0015	0.0019
+     4	2.78394174576	0.0015	0.0019
+     5	1.4849421978	0.0015	0.0019
+     6	2.78453063965	0.0015	0.0019
+
+Measurement: peak
+  step	MAX(V(out))	FROM	TO
+     1	1.50582456589	0.002	0.0025
+     2	2.80119228363	0.002	0.0025
+     3	1.50412845612	0.002	0.0025
+     4	2.80046582222	0.002	0.0025
+     5	1.50282919407	0.002	0.0025
+     6	2.79991030693	0.002	0.0025
+
+Measurement: active
+  step	V(out)	at
+     1	1.49351763725	0.00195
+     2	2.79561424255	0.00195
+     3	1.49351656437	0.00195
+     4	2.79561233521	0.00195
+     5	1.49351501465	0.00195
+     6	2.79560947418	0.00195
+
+Measurement: off
+  step	V(out)	at
+     1	0.000116470187081	0.00499
+     2	0.000389011076027	0.00499
+     3	0.200030414325	0.00499
+     4	0.422761134767	0.00499
+     5	0.581920745616	0.00499
+     6	1.15144424911	0.00499
+
+Measurement: iin
+  step	-I(Vbus)	at
+     1	0.0800015628338	0.00195
+     2	0.0350096561015	0.00195
+     3	0.0800169706345	0.00195
+     4	0.0350384302437	0.00195
+     5	0.0800391212106	0.00195
+     6	0.0350797660649	0.00195
+
+Total elapsed time: 1.780 seconds.

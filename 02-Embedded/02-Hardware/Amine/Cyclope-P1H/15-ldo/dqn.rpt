@@ -1,0 +1,123 @@
+** Drc report for Camera.kicad_pcb **
+** Created on 2026-12-31T12:08:50+0100 **
+** Report includes: Erreurs, Avertissements **
+
+** Found 9 DRC violations **
+[clearance]: Violation d'isolation ( isolation 0.2000 mm; réel 0.1196 mm)
+    Forçage local; error
+    @(100.5700 mm, 68.6750 mm): Pad 1 [/AVDD] de U152 sur F.Cu
+    @(101.0000 mm, 69.0000 mm): Pad 5 [/GND] de U152 sur F.Cu
+[clearance]: Violation d'isolation ( isolation 0.2000 mm; réel 0.1196 mm)
+    Forçage local; error
+    @(101.4300 mm, 69.3250 mm): Pad 3 [/EN_A] de U152 sur F.Cu
+    @(101.0000 mm, 69.0000 mm): Pad 5 [/GND] de U152 sur F.Cu
+[clearance]: Violation d'isolation ( isolation 0.2000 mm; réel 0.1196 mm)
+    Forçage local; error
+    @(101.4300 mm, 68.6750 mm): Pad 4 [/V33] de U152 sur F.Cu
+    @(101.0000 mm, 69.0000 mm): Pad 5 [/GND] de U152 sur F.Cu
+[clearance]: Violation d'isolation ( isolation 0.2000 mm; réel 0.1196 mm)
+    Forçage local; error
+    @(100.5700 mm, 65.6750 mm): Pad 1 [/DOVDD] de U151 sur F.Cu
+    @(101.0000 mm, 66.0000 mm): Pad 5 [/GND] de U151 sur F.Cu
+[clearance]: Violation d'isolation ( isolation 0.2000 mm; réel 0.1196 mm)
+    Forçage local; error
+    @(101.4300 mm, 66.3250 mm): Pad 3 [/EN_IO] de U151 sur F.Cu
+    @(101.0000 mm, 66.0000 mm): Pad 5 [/GND] de U151 sur F.Cu
+[clearance]: Violation d'isolation ( isolation 0.2000 mm; réel 0.1196 mm)
+    Forçage local; error
+    @(101.4300 mm, 65.6750 mm): Pad 4 [/V33] de U151 sur F.Cu
+    @(101.0000 mm, 66.0000 mm): Pad 5 [/GND] de U151 sur F.Cu
+[clearance]: Violation d'isolation ( isolation 0.2000 mm; réel 0.1196 mm)
+    Forçage local; error
+    @(100.5700 mm, 71.6750 mm): Pad 1 [/DVDD] de U153 sur F.Cu
+    @(101.0000 mm, 72.0000 mm): Pad 5 [/GND] de U153 sur F.Cu
+[clearance]: Violation d'isolation ( isolation 0.2000 mm; réel 0.1196 mm)
+    Forçage local; error
+    @(101.4300 mm, 72.3250 mm): Pad 3 [/EN_D] de U153 sur F.Cu
+    @(101.0000 mm, 72.0000 mm): Pad 5 [/GND] de U153 sur F.Cu
+[clearance]: Violation d'isolation ( isolation 0.2000 mm; réel 0.1196 mm)
+    Forçage local; error
+    @(101.4300 mm, 71.6750 mm): Pad 4 [/V33] de U153 sur F.Cu
+    @(101.0000 mm, 72.0000 mm): Pad 5 [/GND] de U153 sur F.Cu
+
+** Found 19 unconnected pads **
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99.4800 mm, 68.6750 mm): Pad 1 [/AVDD] de C154 sur F.Cu
+    @(100.5700 mm, 68.6750 mm): Pad 1 [/AVDD] de U152 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99.4800 mm, 65.6750 mm): Pad 1 [/DOVDD] de C152 sur F.Cu
+    @(100.5700 mm, 65.6750 mm): Pad 1 [/DOVDD] de U151 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99.4800 mm, 71.6750 mm): Pad 1 [/DVDD] de C156 sur F.Cu
+    @(100.5700 mm, 71.6750 mm): Pad 1 [/DVDD] de U153 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(98.5200 mm, 65.6750 mm): Pad 2 [/GND] de C152 sur F.Cu
+    @(100.5700 mm, 66.3250 mm): Pad 2 [/GND] de U151 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(98.5200 mm, 71.6750 mm): Pad 2 [/GND] de C156 sur F.Cu
+    @(100.5700 mm, 72.3250 mm): Pad 2 [/GND] de U153 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100.5700 mm, 69.3250 mm): Pad 2 [/GND] de U152 sur F.Cu
+    @(101.0000 mm, 69.0000 mm): Pad 5 [/GND] de U152 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100.5700 mm, 69.3250 mm): Pad 2 [/GND] de U152 sur F.Cu
+    @(98.5200 mm, 68.6750 mm): Pad 2 [/GND] de C154 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100.5700 mm, 69.3250 mm): Pad 2 [/GND] de U152 sur F.Cu
+    @(101.0000 mm, 72.0000 mm): Pad 5 [/GND] de U153 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101.0000 mm, 66.0000 mm): Pad 5 [/GND] de U151 sur F.Cu
+    @(100.5700 mm, 66.3250 mm): Pad 2 [/GND] de U151 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101.0000 mm, 66.0000 mm): Pad 5 [/GND] de U151 sur F.Cu
+    @(103.4800 mm, 65.6750 mm): Pad 2 [/GND] de C151 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101.0000 mm, 69.0000 mm): Pad 5 [/GND] de U152 sur F.Cu
+    @(100.5700 mm, 66.3250 mm): Pad 2 [/GND] de U151 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101.0000 mm, 72.0000 mm): Pad 5 [/GND] de U153 sur F.Cu
+    @(100.5700 mm, 72.3250 mm): Pad 2 [/GND] de U153 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101.0000 mm, 72.0000 mm): Pad 5 [/GND] de U153 sur F.Cu
+    @(103.4800 mm, 71.6750 mm): Pad 2 [/GND] de C155 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103.4800 mm, 68.6750 mm): Pad 2 [/GND] de C153 sur F.Cu
+    @(101.0000 mm, 69.0000 mm): Pad 5 [/GND] de U152 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101.4300 mm, 65.6750 mm): Pad 4 [/V33] de U151 sur F.Cu
+    @(101.4300 mm, 68.6750 mm): Pad 4 [/V33] de U152 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101.4300 mm, 68.6750 mm): Pad 4 [/V33] de U152 sur F.Cu
+    @(102.5200 mm, 68.6750 mm): Pad 1 [/V33] de C153 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101.4300 mm, 68.6750 mm): Pad 4 [/V33] de U152 sur F.Cu
+    @(101.4300 mm, 71.6750 mm): Pad 4 [/V33] de U153 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101.4300 mm, 71.6750 mm): Pad 4 [/V33] de U153 sur F.Cu
+    @(102.5200 mm, 71.6750 mm): Pad 1 [/V33] de C155 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(102.5200 mm, 65.6750 mm): Pad 1 [/V33] de C151 sur F.Cu
+    @(101.4300 mm, 65.6750 mm): Pad 4 [/V33] de U151 sur F.Cu
+
+** Found 0 Footprint errors **
+
+** End of Report **

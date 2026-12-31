@@ -1,0 +1,8 @@
+ID;Cause;Effet;Allocation;Vérification exigée;État
+H15-1;EN reste actif;Réalimentation après défaut;HW;Réarmement manuel après perte V33 sur batterie puis USB;Ouvert
+H15-2;Effondrement VIN;Courant inverse LDO;HW;Courant et tension locaux sous retrait et court-circuit avec blocage réel;Ouvert
+H15-3;Réserve DOVDD;Alimentation parasite ESP;HW et FW;Tester simultanément les 15 signaux et le tampon MCLK hors tension;Ouvert
+H15-4;Capacité déclassée;Instabilité de boucle;HW;Capacité effective et amortissement à chaud et à froid au connecteur;Ouvert
+H15-5;Dissipation locale;Échauffement peau et cellule;CAO;Répéter H06 avec LDO et contact réel en boîtier fermé;Ouvert
+H15-6;Jeu cuivre DQN insuffisant;Défaut de fabrication;CAO électronique;Exclure cette empreinte du produit et vérifier le placement complet DBV;Ouvert
+H15-7;Seuil de coupure excessif;Extinction lors des pointes radio;HW;Mesurer le creux brasé et le délai de détection au pire cas;Ouvert

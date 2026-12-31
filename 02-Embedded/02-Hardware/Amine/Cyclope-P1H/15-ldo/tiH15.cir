@@ -1,0 +1,22 @@
+* TPS7A20 TI SBVM961. nominal load, startup, step, shutdown
+.include ti15.lib
+.step param V_out list 1.5 2.8
+.step param cap list 1u 4.7u 10u
+.param amp=if(V_out<2,80m,35m)
+Vbus bus 0 3.3
+Ven en 0 pulse(0 3.3 100u 1u 1u 3m 10m)
+Xldo bus 0 en nc out TPS7A20_ADJ_TRANS
+Rnc nc 0 1T
+Cout out 0 {cap} Rser=10m
+Rload out 0 {V_out/1m}
+Istep out 0 pulse(0 {amp-1m} 1.5m 1u 1u 500u 10m)
+.save V(out) V(en) I(Vbus)
+.tran 0 5m 0 250n
+.meas tran run find V(out) at=1.4m
+.meas tran t90 when V(out)={V_out*.9} rise=1
+.meas tran dip min V(out) from=1.5m to=1.9m
+.meas tran peak max V(out) from=2m to=2.5m
+.meas tran active find V(out) at=1.95m
+.meas tran off find V(out) at=4.99m
+.meas tran iin find -I(Vbus) at=1.95m
+.end
