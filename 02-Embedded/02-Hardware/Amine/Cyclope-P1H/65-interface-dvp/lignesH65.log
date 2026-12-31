@@ -1,0 +1,122 @@
+LTspice 26.2.1 for Windows
+Circuit: lignesH65.cir
+Start Time: Thu Dec 31 23:16:54 2026
+Options:plotwinsize=0
+
+.step corner=0 mode=0 rs=0.1
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 mode=0 rs=0.1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 mode=0 rs=0.1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 mode=1 rs=0.1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 mode=1 rs=0.1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 mode=1 rs=0.1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 mode=2 rs=0.1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 mode=2 rs=0.1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 mode=2 rs=0.1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 mode=0 rs=22
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 mode=0 rs=22
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 mode=0 rs=22
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 mode=1 rs=22
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 mode=1 rs=22
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 mode=1 rs=22
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 mode=2 rs=22
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 mode=2 rs=22
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 mode=2 rs=22
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 mode=0 rs=47
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 mode=0 rs=47
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 mode=0 rs=47
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 mode=1 rs=47
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 mode=1 rs=47
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 mode=1 rs=47
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=0 mode=2 rs=47
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 mode=2 rs=47
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=2 mode=2 rs=47
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+lignesH65.cir
+
+Total elapsed time: 73.895 seconds.

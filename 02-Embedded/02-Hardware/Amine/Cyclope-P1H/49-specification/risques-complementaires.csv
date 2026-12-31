@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H65-1;F3;65-interface-dvp/AMDEC.csv;Niveau haut caméra insuffisant malgré VIO correct côté carte;Ouvert
+H65-2;F4;65-interface-dvp/AMDEC.csv;Délai différentiel entre PCLK et données sur plusieurs circuits;Ouvert
+H65-3;F7;65-interface-dvp/AMDEC.csv;Sorties réactivées quand les rails reviennent et OE reste haut;Ouvert
+H65-4;F9;65-interface-dvp/AMDEC.csv;Numérotation du boîtier RUT incohérente entre IBIS et fiche;Ouvert
+H65-5;F18;65-interface-dvp/AMDEC.csv;Oscillations franchissant plusieurs fois un seuil;Ouvert
 H64-1;F2;64-masses-nappe/AMDEC.csv;Chemin de cuivre long malgré un placement proche;Ouvert
 H64-2;F3;64-masses-nappe/AMDEC.csv;Retour numérique commun au cœur et aux E/S;Ouvert
 H64-3;F3;64-masses-nappe/AMDEC.csv;Résistance de contact variable sous vibration;Ouvert

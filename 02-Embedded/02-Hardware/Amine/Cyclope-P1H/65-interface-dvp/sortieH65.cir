@@ -1,0 +1,26 @@
+* PW pin 13, linearized IBIS slope and local resistance, package and lossless trace
+.step param coin list 0 1 2
+.step param rs list .1 22 47
+.step param charge list 8p 25p
+.param v=table(coin,0,3.3,1,3,2,3.6)
+.param ru=table(coin,0,13.1175674,1,18.2108192,2,8.73730521) rd=table(coin,0,11.9300219,1,17.7626654,2,7.46762252)
+.param tr=table(coin,0,1.1e-09,1,1.58333333e-09,2,1.41833333e-09) tf=table(coin,0,1.25333333e-09,1,2e-09,2,1.01166667e-09)
+Vrise a 0 PWL(0 0 1n 0 {1n+tr} {v})
+Vfall b 0 PWL(0 {v} 1n {v} {1n+tf} 0)
+Ru a u {ru+rs+0.042}
+Rd b d {rd+rs+0.042}
+Lu u tu 2.648e-09
+Ld d td 2.648e-09
+Cu tu 0 2.82e-13
+Cd td 0 2.82e-13
+Tu tu 0 rxu 0 Z0=55 TD=126p
+Td td 0 rxd 0 Z0=55 TD=126p
+C1 rxu 0 {charge}
+C2 rxd 0 {charge}
+.tran 0 16n 0 15p
+.save V(rxu) V(rxd)
+.meas tran hi MAX V(rxu)
+.meas tran lo MIN V(rxd)
+.meas tran haut WHEN V(rxu)={.75*v} RISE=LAST
+.meas tran bas WHEN V(rxd)={.25*v} FALL=LAST
+.end

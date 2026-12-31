@@ -54,3 +54,5 @@ Pour V2, V3, V7 et V18, [H62](../62-mesure-camera/README.md) exige de distinguer
 Pour V2, V3, V7 et V18, [H63](../63-protection-retour/README.md) distingue les retours vers la source de ceux entre régulateurs. Vérifier le courant des rappels en veille et la validité de PG sur toute la chute de VIN.
 
 Pour V2, V3, V7, V9 et V18, [H64](../64-masses-nappe/README.md) distingue la tension carte de celle au module. Qualifier les retours communs, la capacité effective et la retenue de la nappe. Mesurer la longueur des chemins de cuivre après routage. Voir le [protocole de charge](../64-masses-nappe/banc.md).
+
+Pour V3, V4, V7, V9 et V18, [H65](../65-interface-dvp/README.md) exige de distinguer la marge de chaque ligne au GPIO de la mesure de tension carte. Contrôler les affectations du modèle constructeur contre le boîtier avant import et vérifier la reprise après perte des deux alimentations.

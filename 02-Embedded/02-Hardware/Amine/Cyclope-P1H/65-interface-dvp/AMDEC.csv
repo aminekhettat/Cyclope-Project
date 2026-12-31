@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;Niveau haut caméra insuffisant malgré VIO correct côté carte;Bits incohérents ou absence de synchronisation;Vérifier VOH et VOL au module puis à chaque GPIO avec charge, masse et température réelles;Ouvert
+F4;Délai différentiel entre PCLK et données sur plusieurs circuits;Capture erronée ou débit insuffisant;Mesurer fenêtre LCD_CAM avec mire connue et fréquences de pixel réelles;Ouvert
+F7;Sorties réactivées quand les rails reviennent et OE reste haut;Capture sans réarmement;Observer les deux alimentations, RUN et toutes les sorties sous perte et reprise et bloquer OE avant coupure;Ouvert
+F9;Numérotation du boîtier RUT incohérente entre IBIS et fiche;Risque de confondre alimentation et signal;Bloquer import du modèle RUT puis obtenir confirmation fabricant et contrôler table de broches et orientation;Ouvert
+F18;Oscillations franchissant plusieurs fois un seuil;Mire de démarrage faussement acceptable;Relever fronts et amplitudes sur chaque ligne et compter erreurs sur plusieurs motifs et températures;Ouvert

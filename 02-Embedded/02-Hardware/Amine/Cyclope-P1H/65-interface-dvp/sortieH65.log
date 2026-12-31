@@ -1,0 +1,152 @@
+LTspice 26.2.1 for Windows
+Circuit: sortieH65.cir
+Start Time: Thu Dec 31 23:18:32 2026
+
+.step coin=0 rs=0.1 charge=8e-12
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=1 rs=0.1 charge=8e-12
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=2 rs=0.1 charge=8e-12
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=0 rs=22 charge=8e-12
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=1 rs=22 charge=8e-12
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=2 rs=22 charge=8e-12
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=0 rs=47 charge=8e-12
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=1 rs=47 charge=8e-12
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=2 rs=47 charge=8e-12
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=0 rs=0.1 charge=2.5e-11
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=1 rs=0.1 charge=2.5e-11
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=2 rs=0.1 charge=2.5e-11
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=0 rs=22 charge=2.5e-11
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=1 rs=22 charge=2.5e-11
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=2 rs=22 charge=2.5e-11
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=0 rs=47 charge=2.5e-11
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=1 rs=47 charge=2.5e-11
+Direct Newton iteration succeeded in finding operating point.
+
+.step coin=2 rs=47 charge=2.5e-11
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+sortieH65.cir
+
+
+Measurement: hi
+  step	MAX(V(rxu))	FROM	TO
+     1	4.17326116562	0	1.6e-08
+     2	3.31091022491	0	1.6e-08
+     3	4.3060631752	0	1.6e-08
+     4	3.46103930473	0	1.6e-08
+     5	3.04845070839	0	1.6e-08
+     6	3.80920314789	0	1.6e-08
+     7	3.30002093315	0	1.6e-08
+     8	3.00000071526	0	1.6e-08
+     9	3.6000187397	0	1.6e-08
+    10	4.10949850082	0	1.6e-08
+    11	3.32547831535	0	1.6e-08
+    12	4.78137588501	0	1.6e-08
+    13	3.3000023365	0	1.6e-08
+    14	3	0	1.6e-08
+    15	3.61455082893	0	1.6e-08
+    16	3.29976034164	0	1.6e-08
+    17	2.99937534332	0	1.6e-08
+    18	3.59988379478	0	1.6e-08
+
+Measurement: lo
+  step	MIN(V(rxd))	FROM	TO
+     1	-0.746522188187	0	1.6e-08
+     2	-0.220892935991	0	1.6e-08
+     3	-1.45942866802	0	1.6e-08
+     4	-0.161142975092	0	1.6e-08
+     5	-0.0405559837818	0	1.6e-08
+     6	-0.344404011965	0	1.6e-08
+     7	-2.13629773498e-05	0	1.6e-08
+     8	-6.0204536112e-07	0	1.6e-08
+     9	-3.32263516611e-05	0	1.6e-08
+    10	-0.857893824577	0	1.6e-08
+    11	-0.272486269474	0	1.6e-08
+    12	-1.58907878399	0	1.6e-08
+    13	-0.000153875327669	0	1.6e-08
+    14	9.40075537414e-08	0	1.6e-08
+    15	-0.0347088798881	0	1.6e-08
+    16	0.00020076490182	0	1.6e-08
+    17	0.000677198579069	0	1.6e-08
+    18	7.12261899025e-05	0	1.6e-08
+
+Measurement: haut
+  step	V(rxu)={.75*v}
+     1	2.00400710207e-09
+     2	2.34096581111e-09
+     3	2.10818898684e-09
+     4	2.22044895469e-09
+     5	2.61781873355e-09
+     6	2.39431796598e-09
+     7	2.47946116563e-09
+     8	2.87216799705e-09
+     9	2.6506527936e-09
+    10	2.38936879356e-09
+    11	2.77918202545e-09
+    12	2.48181258699e-09
+    13	2.91014546865e-09
+    14	3.37954735376e-09
+    15	2.98208185527e-09
+    16	3.82297468808e-09
+    17	4.29253219295e-09
+    18	3.83848979037e-09
+
+Measurement: bas
+  step	V(rxd)={.25*v}
+     1	2.067290782e-09
+     2	2.63221230794e-09
+     3	3.53052540242e-09
+     4	2.31536287134e-09
+     5	2.920673073e-09
+     6	2.10891012077e-09
+     7	2.56889049894e-09
+     8	3.17416049449e-09
+     9	2.35237517205e-09
+    10	2.45296534577e-09
+    11	3.03615433825e-09
+    12	2.24952865221e-09
+    13	2.9688009568e-09
+    14	3.6390415105e-09
+    15	2.68968989119e-09
+    16	3.86436671377e-09
+    17	4.52119327175e-09
+    18	3.55663750732e-09
+
+Total elapsed time: 24.385 seconds.

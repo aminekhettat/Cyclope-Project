@@ -1,0 +1,57 @@
+* 11 routes P1E, response to an isolated unit transition, lossless FPC
+.step param corner list 0 1 2
+.step param mode list 0 1 2
+.step param rs list .1 22 47
+.param ro=table(corner,0,35,1,65,2,20)
+.param cap=table(corner,0,10p,1,25p,2,8p)
+.param tf=table(corner,0,126p,1,468p,2,126p)
+.param zc=table(corner,0,55,1,40,2,70)
+.param edge=table(corner,0,1n,1,2n,2,.6n)
+Vin src 0 PWL(0 0 1n 0 {1n+edge} 1)
+.options plotwinsize=0
+.tran 0 30n 0 15p
+RVSYNC src tVSYNC {if(mode==2,30+rs,ro+rs)}
+TVSYNC tVSYNC 0 VSYNC 0 Z0={zc} TD={if(mode==2,0,tf)+20.9468*6p}
+CVSYNC VSYNC 0 {if(mode==1,5p,cap)}
+.save V(VSYNC)
+RHREF src tHREF {if(mode==2,30+rs,ro+rs)}
+THREF tHREF 0 HREF 0 Z0={zc} TD={if(mode==2,0,tf)+15.8154*6p}
+CHREF HREF 0 {if(mode==1,5p,cap)}
+.save V(HREF)
+RD7 src tD7 {if(mode==2,30+rs,ro+rs)}
+TD7 tD7 0 D7 0 Z0={zc} TD={if(mode==2,0,tf)+7.1012*6p}
+CD7 D7 0 {if(mode==1,5p,cap)}
+.save V(D7)
+RD6 src tD6 {if(mode==2,30+rs,ro+rs)}
+TD6 tD6 0 D6 0 Z0={zc} TD={if(mode==2,0,tf)+6.6083*6p}
+CD6 D6 0 {if(mode==1,5p,cap)}
+.save V(D6)
+RD5 src tD5 {if(mode==2,30+rs,ro+rs)}
+TD5 tD5 0 D5 0 Z0={zc} TD={if(mode==2,0,tf)+6.3083*6p}
+CD5 D5 0 {if(mode==1,5p,cap)}
+.save V(D5)
+RPCLK src tPCLK {if(mode==2,30+rs,ro+rs)}
+TPCLK tPCLK 0 PCLK 0 Z0={zc} TD={if(mode==2,0,tf)+15.8125*6p}
+CPCLK PCLK 0 {if(mode==1,5p,cap)}
+.save V(PCLK)
+RD4 src tD4 {if(mode==2,30+rs,ro+rs)}
+TD4 tD4 0 D4 0 Z0={zc} TD={if(mode==2,0,tf)+6.2669*6p}
+CD4 D4 0 {if(mode==1,5p,cap)}
+.save V(D4)
+RD0 src tD0 {if(mode==2,30+rs,ro+rs)}
+TD0 tD0 0 D0 0 Z0={zc} TD={if(mode==2,0,tf)+11.2983*6p}
+CD0 D0 0 {if(mode==1,5p,cap)}
+.save V(D0)
+RD3 src tD3 {if(mode==2,30+rs,ro+rs)}
+TD3 tD3 0 D3 0 Z0={zc} TD={if(mode==2,0,tf)+6.1598*6p}
+CD3 D3 0 {if(mode==1,5p,cap)}
+.save V(D3)
+RD1 src tD1 {if(mode==2,30+rs,ro+rs)}
+TD1 tD1 0 D1 0 Z0={zc} TD={if(mode==2,0,tf)+8.8539*6p}
+CD1 D1 0 {if(mode==1,5p,cap)}
+.save V(D1)
+RD2 src tD2 {if(mode==2,30+rs,ro+rs)}
+TD2 tD2 0 D2 0 Z0={zc} TD={if(mode==2,0,tf)+6.787*6p}
+CD2 D2 0 {if(mode==1,5p,cap)}
+.save V(D2)
+.end
