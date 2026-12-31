@@ -10,6 +10,8 @@ Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du fai
 
 Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/README.md) au témoin 64 avec la [séquence 70](70-sequence/README.md). Pour la perte de commande GPIO39, ouvrir [Marge 72](72-reset/README.md).
 
+[Essai de montage 75](75-integration/README.md) · [Vue de dessous et coupe](75-integration/integration.svg) · [Carte de commande double face](75-integration/KiCad/Touches.kicad_pro)
+
 ## Parcours de lecture
 
 **Comparaison des jauges sur banc** · [Décision du lot 56](56-jauge/README.md) · [Cuivre de la carte séparée](56-jauge/Cuivre.png)
@@ -105,5 +107,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |72 · [Retour au repos de U401](72-reset/README.md)|Trois variantes KiCad et 528 cas LTspice|R401 à 1,33 kΩ pour le banc. Une broche bloquée haute exige une autre protection.|
 |73 · [Chien de garde matériel](73-veille/README.md)|Carte de laboratoire KiCad et 186 cas LTspice|Commande de MR_N indépendante de GPIO39. Le démarrage et le signal de vie doivent être qualifiés.|
 |74 · [Signal de vie et fraîcheur](74-vigilance/README.md)|Deux compilations, deux projets KiCad et 162 cas LTspice|TP21 sur banc, envoi HTTPS daté, arrêt en cas de perte de progression. Réception Android à vérifier.|
+|75 · [Surveillance au verso des touches](75-integration/README.md)|KiCad, Blender et 168 cas LTspice|Carte de 34 × 8 mm conservée. Jeu de 1,05 mm à vérifier sous appui. Amortir WDI au départ.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

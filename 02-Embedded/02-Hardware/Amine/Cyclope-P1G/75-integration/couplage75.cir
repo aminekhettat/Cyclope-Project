@@ -1,0 +1,28 @@
+P1G F7 F8 exploratory coupling of backside V33, WDI, MR into PB.
+.step param cc list 1p 5p 20p
+.step param edge list 5n 100n
+.step param film list 1Meg 10k 1k 100
+.step param etat list 0 1
+.step param cap list 60n 100n
+Vaon aon 0 2.8
+Rref aon pb 330
+Cpb pb 0 {cap}
+Lfil carte pb 100n Rser=.3
+R1 carte key 68
+Rbutton key 0 {if(etat==1,2,1G)}
+Ckey key 0 15p
+Vled led 0 PULSE(0 3.6 10u {edge} {edge} 20u 500u)
+Vreset mr 0 PULSE(4.4 0 30u {edge} {edge} 100u 500u)
+Vpower rail 0 PULSE(3.6 0 30u {edge} {edge} 100u 500u)
+Cled carte led {cc}
+Creset carte mr {cc}
+Cpower carte rail {cc}
+Rwet carte rail {film}
+.tran 0 220u 0 50n
+.save V(carte) V(pb)
+.meas tran mini MIN V(pb)
+.meas tran maxi MAX V(pb)
+.meas tran localmin MIN V(carte)
+.meas tran localmax MAX V(carte)
+.meas tran arret FIND V(pb) AT=125u
+.end
