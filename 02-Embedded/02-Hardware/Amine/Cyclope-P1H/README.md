@@ -95,3 +95,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H44 · Seconde sonde et inhibition autonome de charge](44-temperature/README.md)
 
 [H45 · Effet de PWROK sur le convertisseur et protocole de capture](45-pwrok/README.md)
+
+[H46 · LED autonome sur VRTC et visibilité en charge](46-vrtc/README.md)
