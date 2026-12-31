@@ -1,0 +1,16 @@
+P1G93 F1 guard band at USB5. Approximation around datasheet 8/20us peak, distinct from IEC ESD.
+.step param corner list 0 1 2
+.step param frac list .5 1
+.step param lg list .3n 1.5n 3n
+.step param rg list .001 .01
+.param im=if(corner==2,35,40)
+.param vc=table(corner,0,27.6,1,28,2,28.35)
+Iimp 0 input PWL(0 0 1u 0 9u {im*frac} 21u {im*frac*.5} 61u 0)
+Vsense input x 0
+Bclamp x ret V=(vc-.03*im)*tanh(I(Vsense)/.05)+.03*I(Vsense)
+Rreturn ret n {rg}
+Lreturn n 0 {lg}
+.tran 0 61u 0 20n
+.meas tran vmax MAX V(input) FROM 8.95u TO 9u
+.meas tran marge PARAM 30-vmax
+.end

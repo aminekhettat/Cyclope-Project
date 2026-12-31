@@ -129,5 +129,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |90 · [Fronts USB](90-fronts/README.md)|Deux cartes KiCad, Blender et 2 042 cas LTspice|Mesurer la vitesse de SYS et le maintien de V33. Le gain de Q2 change le diagnostic sur les fronts rapides.|
 |91 · [Commande du fusible](91-uvlo/README.md)|592 cas LTspice, KiCad et Blender|Filtre efficace sur insertion, insuffisant en défaut prolongé ou sous contamination.|
 |92 · [Limitation directe de EN](92-limiteur/README.md)|2 304 cas LTspice, KiCad et Blender|Variante écartée. La polarité, les fuites et le seuil bas rendent le démarrage incertain.|
+|93 · [Protection intégrée](93-protection/README.md)|BQ24315, 1 225 cas LTspice, KiCad et Blender|Trois positions de moins. Retour vers USB, tension négative et mesure de cellule à traiter.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

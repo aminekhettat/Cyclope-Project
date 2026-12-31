@@ -1,0 +1,9 @@
+Essai;Configuration;Méthode;Critère attendu;Statut
+V1a;Carte isolée sans cellule;Vérifier les pastilles 1 à 9 et le retour 2 au plan puis inspecter la brasure EP;Aucun court-circuit ou circuit ouvert et remplissage du via conforme au procédé validé;À réaliser
+V1b;Émulateur protégé et analyseur USB;Relever USB5 VBUS et courant sur branchement retrait rebonds et rampes lentes;Aucun franchissement des limites absolues et aucun dépassement du budget de la source qualifiée;À réaliser
+V1c;Charge fictive et résistances câble 0,1 à 0,5 ohm;Tester les trois tensions 4,75 5 et 5,25 V aux deux modes de charge;Tracer la réduction du courant et mesurer le temps de charge réel avant de valider la spécification;À réaliser
+V5a;Coupon de protection isolé alimenté sur source limitée;Contrôler la coupure après 15 surcharges et le réarmement au retrait de la source;Pas de réessai après verrouillage et aucune température excessive selon limites approuvées;À réaliser
+V5b;Simulateur de cellule sans lithium;Tester le seuil 4,30 à 4,40 V avec R126 et résistance parasite puis mesurer la temporisation;Coupure effective et indépendante du microcontrôleur dans le domaine qualifié;À réaliser
+V7;Verrou 90 et charge fictive;Répéter insertion et retrait à arrêt puis en marche en observant INH EN V33 et SYS;Aucun réveil sans commande et aucune coupure intempestive;À réaliser
+V9a;Coupon sans hôte USB ni cellule;Tester une injection aval à énergie limitée et relever la tension côté prise;Absence de rétroalimentation selon limite approuvée pour le port avant intégration;À réaliser
+V9b;Prototype qualifié au préalable sur émulateur;Appliquer le protocole ESD des deux polarités puis répéter après humidité et vibrations;Respect des critères des cinq scénarios du lot 02;À réaliser

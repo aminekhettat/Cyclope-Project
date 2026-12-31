@@ -1,0 +1,38 @@
+P1G93 BQ24315, C36 1 vs 2.2u, source impedance only, U2 off
+.step param capin list 1u 2.2u
+.step param vin list 5.25 9 20
+.step param lc list 100n 500n 2u
+.step param rs list .1 .5
+.step param der list .35 1
+.step param tr list 50n 5u
+.step param kpcb list 0.5 1.5
+Vgen a 0 PWL(0 0 .1u 0 {.1u+tr} {vin})
+Rsource a b {rs}
+Lcable b jack {lc}
+R5 jack t1 {0.016*kpcb}
+L5 t1 tvs {3n*kpcb}
+Bprotect tvs 0 I={max(0,(V(tvs)-27.6)/.02)}
+Rin jack t2 {0.015*kpcb}
+Lin t2 hdr {4n*kpcb}
+Rdamp hdr damp 1
+Rrc damp t3 {0.031*kpcb}
+Lrc t3 res {6n*kpcb}
+Cdamp res 0 {4.7u*der}
+Rbus hdr t4 {0.023*kpcb}
+Lbus t4 filt {6n*kpcb}
+Rcap filt cap .03
+C36 cap 0 {der*capin}
+Rp filt t5 {0.023*kpcb}
+Lp t5 usb {5n*kpcb}
+Cpin usb 0 30p
+Bslope pente 0 V={ddt(V(usb))*1u}
+.save V(usb) V(pente) I(Lcable) V(hdr) V(damp) V(tvs)
+.tran 0 30u 0 3n
+.meas tran crete MAX V(usb)
+.meas tran mini MIN V(usb)
+.meas tran montee MAX V(pente)
+.meas tran descente MIN V(pente)
+.meas tran courant MAX I(Lcable)
+.meas tran tvsmax MAX V(tvs)
+.meas tran energie INTEG V(hdr,damp)*V(hdr,damp)
+.end

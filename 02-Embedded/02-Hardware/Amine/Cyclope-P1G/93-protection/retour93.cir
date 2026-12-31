@@ -1,0 +1,22 @@
+P1G93 BQ24315 reverse current, OUT forced by independent fault on downstream rail. Not an internal charger model.
+.step param alim list 4.2 5
+.step param source list .3 2 100 10000
+.step param aval list 10 1000 100000
+.step param ron list .17 .28
+.step param voie list 0 1
+Vdef s 0 {alim}
+Rf s out {source}
+Cout out 0 14.7u
+Rcharge out 0 6100
+Dcorps out pin corps
+.model corps D(Is={if(voie,1n,1e-100)} N=1.5 Rs=.1)
+Sfet out pin out 0 retour
+.model retour sw(Ron={ron} Roff=1G Vt={if(voie,3,100)} Vh=.5)
+Rpcb pin usb .061
+Cbus usb 0 6.9u
+Rext usb 0 {aval}
+.tran 0 5m 0 1u
+.meas tran entree FIND V(usb) AT=4m
+.meas tran sortie FIND V(out) AT=4m
+.meas tran courant FIND I(Rext) AT=4m
+.end

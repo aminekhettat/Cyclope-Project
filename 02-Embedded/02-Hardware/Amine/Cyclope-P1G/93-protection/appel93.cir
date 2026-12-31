@@ -1,0 +1,19 @@
+P1G93 controlled output ramp after PGOOD, independent of input hotplug. Slew hypotheses.
+.step param tmontee list 10u 50u 100u 500u 1m
+.step param cap list 4.41u 14.7u 16.17u
+.step param seuil list .9 1.1
+.step param charge list .003 .103 .503
+.step param vin list 4.75 5.25
+.step param ron list .17 .28
+Vbus a 0 {vin}
+Vref cible 0 PWL(0 0 1u 0 {1u+tmontee} {vin})
+Bfet a out I={limit(V(cible,out)/ron,0,seuil)}
+Cout out 0 {cap} ic=0
+Bload out 0 I={charge*limit((V(out)-3.4)/.2,0,1)}
+.save V(a) I(Vbus) V(out)
+.tran 0 1.6m 0 200n uic
+.meas tran appel MAX (-I(Vbus))
+.meas tran limitation INTEG if((-I(Vbus))>.999*seuil,1,0)
+.meas tran final FIND V(out) AT=1.5m
+.meas tran energie INTEG (V(a,out)*(-I(Vbus)))
+.end

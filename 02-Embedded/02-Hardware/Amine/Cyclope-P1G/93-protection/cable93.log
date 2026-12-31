@@ -1,0 +1,3203 @@
+LTspice 26.2.1 for Windows
+Circuit: cable93.cir
+Start Time: Thu Dec 31 07:54:52 2026
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=5.25 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=5.25 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=9 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=9 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=1e-06 vin=20 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step capin=2.2e-06 vin=20 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+cable93.cir
+
+
+Measurement: crete
+  step	MAX(V(usb))	FROM	TO
+     1	6.40653133392	0	3e-05
+     2	6.5134510994	0	3e-05
+     3	10.9826250076	0	3e-05
+     4	11.1659145355	0	3e-05
+     5	24.4058322906	0	3e-05
+     6	24.8131484985	0	3e-05
+     7	6.34420728683	0	3e-05
+     8	6.91868925095	0	3e-05
+     9	10.8757839203	0	3e-05
+    10	11.8606100082	0	3e-05
+    11	24.1684093475	0	3e-05
+    12	26.3569126129	0	3e-05
+    13	7.15966558456	0	3e-05
+    14	7.63503217697	0	3e-05
+    15	12.2737131119	0	3e-05
+    16	13.0886259079	0	3e-05
+    17	27.2749176025	0	3e-05
+    18	27.6841144562	0	3e-05
+    19	5.24998807907	0	3e-05
+    20	5.24998092651	0	3e-05
+    21	8.99997997284	0	3e-05
+    22	8.99996757507	0	3e-05
+    23	19.9999542236	0	3e-05
+    24	19.9999275208	0	3e-05
+    25	5.24999856949	0	3e-05
+    26	5.24999809265	0	3e-05
+    27	8.99999809265	0	3e-05
+    28	8.99999713898	0	3e-05
+    29	19.999994278	0	3e-05
+    30	19.9999923706	0	3e-05
+    31	6.00191640854	0	3e-05
+    32	6.17790079117	0	3e-05
+    33	10.2889995575	0	3e-05
+    34	10.5906877518	0	3e-05
+    35	22.8644428253	0	3e-05
+    36	23.534860611	0	3e-05
+    37	6.25773477554	0	3e-05
+    38	5.96420860291	0	3e-05
+    39	10.7275485992	0	3e-05
+    40	10.224357605	0	3e-05
+    41	23.8389930725	0	3e-05
+    42	22.7207946777	0	3e-05
+    43	6.33338308334	0	3e-05
+    44	6.65160942078	0	3e-05
+    45	10.8572282791	0	3e-05
+    46	11.4027585983	0	3e-05
+    47	24.1271743774	0	3e-05
+    48	25.3394641876	0	3e-05
+    49	6.46449184418	0	3e-05
+    50	7.03621244431	0	3e-05
+    51	11.0819854736	0	3e-05
+    52	12.062078476	0	3e-05
+    53	24.6266345978	0	3e-05
+    54	26.8046188354	0	3e-05
+    55	5.2185125351	0	3e-05
+    56	5.21000003815	0	3e-05
+    57	8.94602108002	0	3e-05
+    58	8.9314289093	0	3e-05
+    59	19.8800468445	0	3e-05
+    60	19.8476200104	0	3e-05
+    61	5.22481679916	0	3e-05
+    62	5.21818590164	0	3e-05
+    63	8.95682907104	0	3e-05
+    64	8.94546127319	0	3e-05
+    65	19.9040641785	0	3e-05
+    66	19.8788032532	0	3e-05
+    67	5.24568557739	0	3e-05
+    68	5.24517059326	0	3e-05
+    69	8.992603302	0	3e-05
+    70	8.99172115326	0	3e-05
+    71	19.9835643768	0	3e-05
+    72	19.9816036224	0	3e-05
+    73	5.26130342484	0	3e-05
+    74	5.31256151199	0	3e-05
+    75	9.01937770844	0	3e-05
+    76	9.10724830627	0	3e-05
+    77	20.0430603027	0	3e-05
+    78	20.2383308411	0	3e-05
+    79	5.61496114731	0	3e-05
+    80	5.75658226013	0	3e-05
+    81	9.62564754486	0	3e-05
+    82	9.86842632294	0	3e-05
+    83	21.390329361	0	3e-05
+    84	21.9298362732	0	3e-05
+    85	6.66888141632	0	3e-05
+    86	7.09738731384	0	3e-05
+    87	11.4323682785	0	3e-05
+    88	12.1669502258	0	3e-05
+    89	25.4052639008	0	3e-05
+    90	27.0376663208	0	3e-05
+    91	5.24996232986	0	3e-05
+    92	5.2499423027	0	3e-05
+    93	8.99993515015	0	3e-05
+    94	8.99990081787	0	3e-05
+    95	19.9998569489	0	3e-05
+    96	19.9997806549	0	3e-05
+    97	5.24999475479	0	3e-05
+    98	5.24999284744	0	3e-05
+    99	8.99999141693	0	3e-05
+   100	8.99998760223	0	3e-05
+   101	19.9999790192	0	3e-05
+   102	19.9999713898	0	3e-05
+   103	5.8162150383	0	3e-05
+   104	5.97255182266	0	3e-05
+   105	9.97065448761	0	3e-05
+   106	10.2386598587	0	3e-05
+   107	22.1570091248	0	3e-05
+   108	22.752576828	0	3e-05
+   109	5.24758005142	0	3e-05
+   110	5.24744749069	0	3e-05
+   111	8.99585151672	0	3e-05
+   112	8.99562358856	0	3e-05
+   113	19.9907817841	0	3e-05
+   114	19.9902763367	0	3e-05
+   115	5.50071144104	0	3e-05
+   116	5.8037686348	0	3e-05
+   117	9.4297914505	0	3e-05
+   118	9.94931793213	0	3e-05
+   119	20.9550914764	0	3e-05
+   120	22.1095962524	0	3e-05
+   121	6.29673147202	0	3e-05
+   122	6.82928705215	0	3e-05
+   123	10.7943964005	0	3e-05
+   124	11.7073497772	0	3e-05
+   125	23.9875469208	0	3e-05
+   126	26.0163326263	0	3e-05
+   127	5.20487785339	0	3e-05
+   128	5.19334936142	0	3e-05
+   129	8.9226474762	0	3e-05
+   130	8.90288448334	0	3e-05
+   131	19.8281059265	0	3e-05
+   132	19.7841873169	0	3e-05
+   133	5.213306427	0	3e-05
+   134	5.20414924622	0	3e-05
+   135	8.93709659576	0	3e-05
+   136	8.92139911652	0	3e-05
+   137	19.8602142334	0	3e-05
+   138	19.8253307343	0	3e-05
+   139	5.24297618866	0	3e-05
+   140	5.24212694168	0	3e-05
+   141	8.98795986176	0	3e-05
+   142	8.98650360107	0	3e-05
+   143	19.9732437134	0	3e-05
+   144	19.9700069427	0	3e-05
+   145	6.30590724945	0	3e-05
+   146	6.31739521027	0	3e-05
+   147	10.810128212	0	3e-05
+   148	10.829823494	0	3e-05
+   149	24.0225048065	0	3e-05
+   150	24.0662727356	0	3e-05
+   151	6.25852584839	0	3e-05
+   152	6.7881975174	0	3e-05
+   153	10.7288990021	0	3e-05
+   154	11.6369104385	0	3e-05
+   155	23.8420009613	0	3e-05
+   156	25.8598079681	0	3e-05
+   157	7.06789922714	0	3e-05
+   158	7.52772045135	0	3e-05
+   159	12.1163988113	0	3e-05
+   160	12.9046640396	0	3e-05
+   161	26.9253311157	0	3e-05
+   162	27.6536750793	0	3e-05
+   163	5.2499833107	0	3e-05
+   164	5.24997329712	0	3e-05
+   165	8.99997138977	0	3e-05
+   166	8.99995422363	0	3e-05
+   167	19.9999351501	0	3e-05
+   168	19.9998989105	0	3e-05
+   169	5.24999761581	0	3e-05
+   170	5.24999666214	0	3e-05
+   171	8.9999961853	0	3e-05
+   172	8.99999427795	0	3e-05
+   173	19.9999904633	0	3e-05
+   174	19.9999866486	0	3e-05
+   175	5.94571065903	0	3e-05
+   176	6.11642885208	0	3e-05
+   177	10.1926469803	0	3e-05
+   178	10.4853067398	0	3e-05
+   179	22.6503257751	0	3e-05
+   180	23.3006820679	0	3e-05
+   181	6.0373005867	0	3e-05
+   182	5.67312860489	0	3e-05
+   183	10.3496599197	0	3e-05
+   184	9.72536277771	0	3e-05
+   185	22.9992446899	0	3e-05
+   186	21.6119174957	0	3e-05
+   187	6.21514701843	0	3e-05
+   188	6.44076347351	0	3e-05
+   189	10.6545381546	0	3e-05
+   190	11.0413093567	0	3e-05
+   191	23.6767520905	0	3e-05
+   192	24.5362415314	0	3e-05
+   193	6.3764295578	0	3e-05
+   194	6.90936803818	0	3e-05
+   195	10.9310216904	0	3e-05
+   196	11.8446311951	0	3e-05
+   197	24.2911586761	0	3e-05
+   198	26.3214015961	0	3e-05
+   199	5.21439695358	0	3e-05
+   200	5.20470714569	0	3e-05
+   201	8.93896579742	0	3e-05
+   202	8.92235565186	0	3e-05
+   203	19.8643703461	0	3e-05
+   204	19.827457428	0	3e-05
+   205	5.22097730637	0	3e-05
+   206	5.21324920654	0	3e-05
+   207	8.95024681091	0	3e-05
+   208	8.93699836731	0	3e-05
+   209	19.8894386292	0	3e-05
+   210	19.8599967957	0	3e-05
+   211	5.24345731735	0	3e-05
+   212	5.24243879318	0	3e-05
+   213	8.98878383636	0	3e-05
+   214	8.98703765869	0	3e-05
+   215	19.9750747681	0	3e-05
+   216	19.9711952209	0	3e-05
+   217	5.25	0	3e-05
+   218	5.28681373596	0	3e-05
+   219	9	0	3e-05
+   220	9.06310939789	0	3e-05
+   221	20	0	3e-05
+   222	20.1402416229	0	3e-05
+   223	5.58356142044	0	3e-05
+   224	5.72121858597	0	3e-05
+   225	9.57181930542	0	3e-05
+   226	9.80780315399	0	3e-05
+   227	21.2707099915	0	3e-05
+   228	21.7951183319	0	3e-05
+   229	6.60121154785	0	3e-05
+   230	7.01368522644	0	3e-05
+   231	11.316362381	0	3e-05
+   232	12.0234603882	0	3e-05
+   233	25.1474723816	0	3e-05
+   234	26.7188014984	0	3e-05
+   235	5.24994850159	0	3e-05
+   236	5.24992132187	0	3e-05
+   237	8.99991226196	0	3e-05
+   238	8.99986553192	0	3e-05
+   239	19.9998035431	0	3e-05
+   240	19.9997005463	0	3e-05
+   241	5.24999141693	0	3e-05
+   242	5.24998760223	0	3e-05
+   243	8.99998474121	0	3e-05
+   244	8.99997901917	0	3e-05
+   245	19.9999675751	0	3e-05
+   246	19.9999542236	0	3e-05
+   247	5.77416706085	0	3e-05
+   248	5.92420530319	0	3e-05
+   249	9.89857196808	0	3e-05
+   250	10.1557798386	0	3e-05
+   251	21.9968261719	0	3e-05
+   252	22.5684013367	0	3e-05
+   253	5.24664306641	0	3e-05
+   254	5.24641561508	0	3e-05
+   255	8.9942445755	0	3e-05
+   256	8.99385547638	0	3e-05
+   257	19.9872112274	0	3e-05
+   258	19.9863452911	0	3e-05
+   259	5.44356632233	0	3e-05
+   260	5.71170949936	0	3e-05
+   261	9.33182811737	0	3e-05
+   262	9.7915019989	0	3e-05
+   263	20.7373962402	0	3e-05
+   264	21.7588939667	0	3e-05
+   265	6.21471834183	0	3e-05
+   266	6.71368646622	0	3e-05
+   267	10.6538028717	0	3e-05
+   268	11.5091772079	0	3e-05
+   269	23.6751174927	0	3e-05
+   270	25.5759487152	0	3e-05
+   271	5.1995382309	0	3e-05
+   272	5.18653774261	0	3e-05
+   273	8.91349411011	0	3e-05
+   274	8.89120769501	0	3e-05
+   275	19.8077659607	0	3e-05
+   276	19.7582397461	0	3e-05
+   277	5.20823812485	0	3e-05
+   278	5.19768381119	0	3e-05
+   279	8.92840862274	0	3e-05
+   280	8.91031551361	0	3e-05
+   281	19.8409080505	0	3e-05
+   282	19.8007011414	0	3e-05
+   283	5.23964071274	0	3e-05
+   284	5.23807907104	0	3e-05
+   285	8.98224067688	0	3e-05
+   286	8.97956466675	0	3e-05
+   287	19.9605350494	0	3e-05
+   288	19.9545879364	0	3e-05
+
+Measurement: mini
+  step	MIN(V(usb))	FROM	TO
+     1	0	0	3e-05
+     2	0	0	3e-05
+     3	0	0	3e-05
+     4	0	0	3e-05
+     5	0	0	3e-05
+     6	0	0	3e-05
+     7	0	0	3e-05
+     8	0	0	3e-05
+     9	0	0	3e-05
+    10	0	0	3e-05
+    11	0	0	3e-05
+    12	0	0	3e-05
+    13	0	0	3e-05
+    14	0	0	3e-05
+    15	0	0	3e-05
+    16	0	0	3e-05
+    17	0	0	3e-05
+    18	0	0	3e-05
+    19	0	0	3e-05
+    20	0	0	3e-05
+    21	0	0	3e-05
+    22	0	0	3e-05
+    23	0	0	3e-05
+    24	0	0	3e-05
+    25	0	0	3e-05
+    26	0	0	3e-05
+    27	0	0	3e-05
+    28	0	0	3e-05
+    29	0	0	3e-05
+    30	0	0	3e-05
+    31	0	0	3e-05
+    32	0	0	3e-05
+    33	0	0	3e-05
+    34	0	0	3e-05
+    35	0	0	3e-05
+    36	0	0	3e-05
+    37	0	0	3e-05
+    38	0	0	3e-05
+    39	0	0	3e-05
+    40	0	0	3e-05
+    41	0	0	3e-05
+    42	0	0	3e-05
+    43	0	0	3e-05
+    44	0	0	3e-05
+    45	0	0	3e-05
+    46	0	0	3e-05
+    47	0	0	3e-05
+    48	0	0	3e-05
+    49	0	0	3e-05
+    50	0	0	3e-05
+    51	0	0	3e-05
+    52	0	0	3e-05
+    53	0	0	3e-05
+    54	0	0	3e-05
+    55	0	0	3e-05
+    56	0	0	3e-05
+    57	0	0	3e-05
+    58	0	0	3e-05
+    59	0	0	3e-05
+    60	0	0	3e-05
+    61	0	0	3e-05
+    62	0	0	3e-05
+    63	0	0	3e-05
+    64	0	0	3e-05
+    65	0	0	3e-05
+    66	0	0	3e-05
+    67	0	0	3e-05
+    68	0	0	3e-05
+    69	0	0	3e-05
+    70	0	0	3e-05
+    71	0	0	3e-05
+    72	0	0	3e-05
+    73	0	0	3e-05
+    74	0	0	3e-05
+    75	0	0	3e-05
+    76	0	0	3e-05
+    77	0	0	3e-05
+    78	0	0	3e-05
+    79	0	0	3e-05
+    80	0	0	3e-05
+    81	0	0	3e-05
+    82	0	0	3e-05
+    83	0	0	3e-05
+    84	0	0	3e-05
+    85	0	0	3e-05
+    86	0	0	3e-05
+    87	0	0	3e-05
+    88	0	0	3e-05
+    89	0	0	3e-05
+    90	0	0	3e-05
+    91	0	0	3e-05
+    92	0	0	3e-05
+    93	0	0	3e-05
+    94	0	0	3e-05
+    95	0	0	3e-05
+    96	0	0	3e-05
+    97	0	0	3e-05
+    98	0	0	3e-05
+    99	0	0	3e-05
+   100	0	0	3e-05
+   101	0	0	3e-05
+   102	0	0	3e-05
+   103	0	0	3e-05
+   104	0	0	3e-05
+   105	0	0	3e-05
+   106	0	0	3e-05
+   107	0	0	3e-05
+   108	0	0	3e-05
+   109	0	0	3e-05
+   110	0	0	3e-05
+   111	0	0	3e-05
+   112	0	0	3e-05
+   113	0	0	3e-05
+   114	0	0	3e-05
+   115	0	0	3e-05
+   116	0	0	3e-05
+   117	0	0	3e-05
+   118	0	0	3e-05
+   119	0	0	3e-05
+   120	0	0	3e-05
+   121	0	0	3e-05
+   122	0	0	3e-05
+   123	0	0	3e-05
+   124	0	0	3e-05
+   125	0	0	3e-05
+   126	0	0	3e-05
+   127	0	0	3e-05
+   128	0	0	3e-05
+   129	0	0	3e-05
+   130	0	0	3e-05
+   131	0	0	3e-05
+   132	0	0	3e-05
+   133	0	0	3e-05
+   134	0	0	3e-05
+   135	0	0	3e-05
+   136	0	0	3e-05
+   137	0	0	3e-05
+   138	0	0	3e-05
+   139	0	0	3e-05
+   140	0	0	3e-05
+   141	0	0	3e-05
+   142	0	0	3e-05
+   143	0	0	3e-05
+   144	0	0	3e-05
+   145	0	0	3e-05
+   146	0	0	3e-05
+   147	0	0	3e-05
+   148	0	0	3e-05
+   149	0	0	3e-05
+   150	0	0	3e-05
+   151	0	0	3e-05
+   152	0	0	3e-05
+   153	0	0	3e-05
+   154	0	0	3e-05
+   155	0	0	3e-05
+   156	0	0	3e-05
+   157	0	0	3e-05
+   158	0	0	3e-05
+   159	0	0	3e-05
+   160	0	0	3e-05
+   161	0	0	3e-05
+   162	0	0	3e-05
+   163	0	0	3e-05
+   164	0	0	3e-05
+   165	0	0	3e-05
+   166	0	0	3e-05
+   167	0	0	3e-05
+   168	0	0	3e-05
+   169	0	0	3e-05
+   170	0	0	3e-05
+   171	0	0	3e-05
+   172	0	0	3e-05
+   173	0	0	3e-05
+   174	0	0	3e-05
+   175	0	0	3e-05
+   176	0	0	3e-05
+   177	0	0	3e-05
+   178	0	0	3e-05
+   179	0	0	3e-05
+   180	0	0	3e-05
+   181	0	0	3e-05
+   182	0	0	3e-05
+   183	0	0	3e-05
+   184	0	0	3e-05
+   185	0	0	3e-05
+   186	0	0	3e-05
+   187	0	0	3e-05
+   188	0	0	3e-05
+   189	0	0	3e-05
+   190	0	0	3e-05
+   191	0	0	3e-05
+   192	0	0	3e-05
+   193	0	0	3e-05
+   194	0	0	3e-05
+   195	0	0	3e-05
+   196	0	0	3e-05
+   197	0	0	3e-05
+   198	0	0	3e-05
+   199	0	0	3e-05
+   200	0	0	3e-05
+   201	0	0	3e-05
+   202	0	0	3e-05
+   203	0	0	3e-05
+   204	0	0	3e-05
+   205	0	0	3e-05
+   206	0	0	3e-05
+   207	0	0	3e-05
+   208	0	0	3e-05
+   209	0	0	3e-05
+   210	0	0	3e-05
+   211	0	0	3e-05
+   212	0	0	3e-05
+   213	0	0	3e-05
+   214	0	0	3e-05
+   215	0	0	3e-05
+   216	0	0	3e-05
+   217	0	0	3e-05
+   218	0	0	3e-05
+   219	0	0	3e-05
+   220	0	0	3e-05
+   221	0	0	3e-05
+   222	0	0	3e-05
+   223	0	0	3e-05
+   224	0	0	3e-05
+   225	0	0	3e-05
+   226	0	0	3e-05
+   227	0	0	3e-05
+   228	0	0	3e-05
+   229	0	0	3e-05
+   230	0	0	3e-05
+   231	0	0	3e-05
+   232	0	0	3e-05
+   233	0	0	3e-05
+   234	0	0	3e-05
+   235	0	0	3e-05
+   236	0	0	3e-05
+   237	0	0	3e-05
+   238	0	0	3e-05
+   239	0	0	3e-05
+   240	0	0	3e-05
+   241	0	0	3e-05
+   242	0	0	3e-05
+   243	0	0	3e-05
+   244	0	0	3e-05
+   245	0	0	3e-05
+   246	0	0	3e-05
+   247	0	0	3e-05
+   248	0	0	3e-05
+   249	0	0	3e-05
+   250	0	0	3e-05
+   251	0	0	3e-05
+   252	0	0	3e-05
+   253	0	0	3e-05
+   254	0	0	3e-05
+   255	0	0	3e-05
+   256	0	0	3e-05
+   257	0	0	3e-05
+   258	0	0	3e-05
+   259	0	0	3e-05
+   260	0	0	3e-05
+   261	0	0	3e-05
+   262	0	0	3e-05
+   263	0	0	3e-05
+   264	0	0	3e-05
+   265	0	0	3e-05
+   266	0	0	3e-05
+   267	0	0	3e-05
+   268	0	0	3e-05
+   269	0	0	3e-05
+   270	0	0	3e-05
+   271	0	0	3e-05
+   272	0	0	3e-05
+   273	0	0	3e-05
+   274	0	0	3e-05
+   275	0	0	3e-05
+   276	0	0	3e-05
+   277	0	0	3e-05
+   278	0	0	3e-05
+   279	0	0	3e-05
+   280	0	0	3e-05
+   281	0	0	3e-05
+   282	0	0	3e-05
+   283	0	0	3e-05
+   284	0	0	3e-05
+   285	0	0	3e-05
+   286	0	0	3e-05
+   287	0	0	3e-05
+   288	0	0	3e-05
+
+Measurement: montee
+  step	MAX(V(pente))	FROM	TO
+     1	16.243013382	0	3e-05
+     2	11.136639595	0	3e-05
+     3	27.8461399078	0	3e-05
+     4	19.0915393829	0	3e-05
+     5	61.8807220459	0	3e-05
+     6	42.4249992371	0	3e-05
+     7	6.20597553253	0	3e-05
+     8	4.84930276871	0	3e-05
+     9	10.6388864517	0	3e-05
+    10	8.31315994263	0	3e-05
+    11	23.6418418884	0	3e-05
+    12	18.4735298157	0	3e-05
+    13	2.41289710999	0	3e-05
+    14	2.14408278465	0	3e-05
+    15	4.13640260696	0	3e-05
+    16	3.67557668686	0	3e-05
+    17	9.19199752808	0	3e-05
+    18	8.16794204712	0	3e-05
+    19	10.9365921021	0	3e-05
+    20	6.61164331436	0	3e-05
+    21	18.7476005554	0	3e-05
+    22	11.3346214294	0	3e-05
+    23	41.6612739563	0	3e-05
+    24	25.1876831055	0	3e-05
+    25	5.02258062363	0	3e-05
+    26	3.58619427681	0	3e-05
+    27	8.61014652252	0	3e-05
+    28	6.1478228569	0	3e-05
+    29	19.1336784363	0	3e-05
+    30	13.6613464355	0	3e-05
+    31	2.11327934265	0	3e-05
+    32	1.77167165279	0	3e-05
+    33	3.62277388573	0	3e-05
+    34	3.03715872765	0	3e-05
+    35	8.05059909821	0	3e-05
+    36	6.74923372269	0	3e-05
+    37	9.56891155243	0	3e-05
+    38	6.081199646	0	3e-05
+    39	16.4045200348	0	3e-05
+    40	10.4252233505	0	3e-05
+    41	36.4545326233	0	3e-05
+    42	23.1671161652	0	3e-05
+    43	4.18128871918	0	3e-05
+    44	2.99663448334	0	3e-05
+    45	7.1679058075	0	3e-05
+    46	5.13709306717	0	3e-05
+    47	15.9284448624	0	3e-05
+    48	11.4156570435	0	3e-05
+    49	1.73452043533	0	3e-05
+    50	1.39753174782	0	3e-05
+    51	2.97347021103	0	3e-05
+    52	2.39577198029	0	3e-05
+    53	6.6077041626	0	3e-05
+    54	5.32393407822	0	3e-05
+    55	5.45799255371	0	3e-05
+    56	3.02795004845	0	3e-05
+    57	9.35718536377	0	3e-05
+    58	5.19142532349	0	3e-05
+    59	20.7926521301	0	3e-05
+    60	11.536529541	0	3e-05
+    61	3.02703690529	0	3e-05
+    62	1.93334281445	0	3e-05
+    63	5.18918466568	0	3e-05
+    64	3.31427431107	0	3e-05
+    65	11.5312824249	0	3e-05
+    66	7.36493492126	0	3e-05
+    67	1.44030034542	0	3e-05
+    68	1.06893122196	0	3e-05
+    69	2.46909332275	0	3e-05
+    70	1.832457304	0	3e-05
+    71	5.48686647415	0	3e-05
+    72	4.07212352753	0	3e-05
+    73	1.28208422661	0	3e-05
+    74	1.3030591011	0	3e-05
+    75	2.19785475731	0	3e-05
+    76	2.23381543159	0	3e-05
+    77	4.88414287567	0	3e-05
+    78	4.96402215958	0	3e-05
+    79	1.26889550686	0	3e-05
+    80	1.38379406929	0	3e-05
+    81	2.17525005341	0	3e-05
+    82	2.37221765518	0	3e-05
+    83	4.83388614655	0	3e-05
+    84	5.27159452438	0	3e-05
+    85	1.43194437027	0	3e-05
+    86	1.50031113625	0	3e-05
+    87	2.45476150513	0	3e-05
+    88	2.57196259499	0	3e-05
+    89	5.45502614975	0	3e-05
+    90	5.71547222137	0	3e-05
+    91	0.999337673187	0	3e-05
+    92	0.989796280861	0	3e-05
+    93	1.71314179897	0	3e-05
+    94	1.69679176807	0	3e-05
+    95	3.80702900887	0	3e-05
+    96	3.77068591118	0	3e-05
+    97	1.0208697319	0	3e-05
+    98	1.01377022266	0	3e-05
+    99	1.75006258488	0	3e-05
+   100	1.73789191246	0	3e-05
+   101	3.88902926445	0	3e-05
+   102	3.86198353767	0	3e-05
+   103	1.19383335114	0	3e-05
+   104	1.19711494446	0	3e-05
+   105	2.04656982422	0	3e-05
+   106	2.05219697952	0	3e-05
+   107	4.54793310165	0	3e-05
+   108	4.56043767929	0	3e-05
+   109	1.25183188915	0	3e-05
+   110	1.19293999672	0	3e-05
+   111	2.14599967003	0	3e-05
+   112	2.04503917694	0	3e-05
+   113	4.7688703537	0	3e-05
+   114	4.54452991486	0	3e-05
+   115	1.26672041416	0	3e-05
+   116	1.33034718037	0	3e-05
+   117	2.17152118683	0	3e-05
+   118	2.28059506416	0	3e-05
+   119	4.82560062408	0	3e-05
+   120	5.06798934937	0	3e-05
+   121	1.2204117775	0	3e-05
+   122	1.16455626488	0	3e-05
+   123	2.09213423729	0	3e-05
+   124	1.99638187885	0	3e-05
+   125	4.64918708801	0	3e-05
+   126	4.43640422821	0	3e-05
+   127	0.857671678066	0	3e-05
+   128	0.829933524132	0	3e-05
+   129	1.47029280663	0	3e-05
+   130	1.42274177074	0	3e-05
+   131	3.26734733582	0	3e-05
+   132	3.1616692543	0	3e-05
+   133	0.867069542408	0	3e-05
+   134	0.862171292305	0	3e-05
+   135	1.4864051342	0	3e-05
+   136	1.47800815105	0	3e-05
+   137	3.30312395096	0	3e-05
+   138	3.28446412086	0	3e-05
+   139	0.93376237154	0	3e-05
+   140	0.852416396141	0	3e-05
+   141	1.60073459148	0	3e-05
+   142	1.46128547192	0	3e-05
+   143	3.55718803406	0	3e-05
+   144	3.24730110168	0	3e-05
+   145	15.399643898	0	3e-05
+   146	10.3028097153	0	3e-05
+   147	26.3993816376	0	3e-05
+   148	17.6618843079	0	3e-05
+   149	58.6651382446	0	3e-05
+   150	39.2484664917	0	3e-05
+   151	6.16232633591	0	3e-05
+   152	4.7333779335	0	3e-05
+   153	10.5641851425	0	3e-05
+   154	8.11424636841	0	3e-05
+   155	23.4754161835	0	3e-05
+   156	18.0312595367	0	3e-05
+   157	2.41827654839	0	3e-05
+   158	2.12780189514	0	3e-05
+   159	4.14560365677	0	3e-05
+   160	3.64765310287	0	3e-05
+   161	9.21253204346	0	3e-05
+   162	8.10597419739	0	3e-05
+   163	10.5448846817	0	3e-05
+   164	6.28299045563	0	3e-05
+   165	18.0770797729	0	3e-05
+   166	10.7686891556	0	3e-05
+   167	40.1713790894	0	3e-05
+   168	23.9305076599	0	3e-05
+   169	5.00918722153	0	3e-05
+   170	3.52414751053	0	3e-05
+   171	8.5875453949	0	3e-05
+   172	6.04144144058	0	3e-05
+   173	19.0833320618	0	3e-05
+   174	13.4255094528	0	3e-05
+   175	2.12564277649	0	3e-05
+   176	1.76453876495	0	3e-05
+   177	3.64394164085	0	3e-05
+   178	3.02490949631	0	3e-05
+   179	8.09771442413	0	3e-05
+   180	6.72215127945	0	3e-05
+   181	8.77949810028	0	3e-05
+   182	5.44388437271	0	3e-05
+   183	15.0486736298	0	3e-05
+   184	9.33271026611	0	3e-05
+   185	33.4415359497	0	3e-05
+   186	20.7394580841	0	3e-05
+   187	4.06578779221	0	3e-05
+   188	2.85738921165	0	3e-05
+   189	6.96993398666	0	3e-05
+   190	4.8983502388	0	3e-05
+   191	15.4874572754	0	3e-05
+   192	10.8842983246	0	3e-05
+   193	1.72762107849	0	3e-05
+   194	1.37299335003	0	3e-05
+   195	2.96162390709	0	3e-05
+   196	2.35369920731	0	3e-05
+   197	6.58148193359	0	3e-05
+   198	5.23050880432	0	3e-05
+   199	5.16133737564	0	3e-05
+   200	2.83312129974	0	3e-05
+   201	8.84597206116	0	3e-05
+   202	4.85731649399	0	3e-05
+   203	19.6577205658	0	3e-05
+   204	10.7942113876	0	3e-05
+   205	2.96374154091	0	3e-05
+   206	1.86804974079	0	3e-05
+   207	5.08068704605	0	3e-05
+   208	3.20215439796	0	3e-05
+   209	11.2895326614	0	3e-05
+   210	7.11506080627	0	3e-05
+   211	1.43738007545	0	3e-05
+   212	1.05448710918	0	3e-05
+   213	2.46406626701	0	3e-05
+   214	1.80768561363	0	3e-05
+   215	5.47583723068	0	3e-05
+   216	4.01716756821	0	3e-05
+   217	1.26188576221	0	3e-05
+   218	1.26378881931	0	3e-05
+   219	2.163210392	0	3e-05
+   220	2.16648864746	0	3e-05
+   221	4.80718755722	0	3e-05
+   222	4.81445026398	0	3e-05
+   223	1.25175881386	0	3e-05
+   224	1.35769224167	0	3e-05
+   225	2.14587211609	0	3e-05
+   226	2.32747149467	0	3e-05
+   227	4.76860570908	0	3e-05
+   228	5.17216253281	0	3e-05
+   229	1.41359043121	0	3e-05
+   230	1.47981095314	0	3e-05
+   231	2.4232981205	0	3e-05
+   232	2.53681874275	0	3e-05
+   233	5.38510656357	0	3e-05
+   234	5.63737535477	0	3e-05
+   235	0.996058106422	0	3e-05
+   236	0.985719501972	0	3e-05
+   237	1.70752298832	0	3e-05
+   238	1.68980360031	0	3e-05
+   239	3.79450201988	0	3e-05
+   240	3.75512552261	0	3e-05
+   241	1.01713609695	0	3e-05
+   242	1.00913786888	0	3e-05
+   243	1.74366116524	0	3e-05
+   244	1.72994983196	0	3e-05
+   245	3.87480354309	0	3e-05
+   246	3.8443338871	0	3e-05
+   247	1.18254363537	0	3e-05
+   248	1.18504166603	0	3e-05
+   249	2.02721762657	0	3e-05
+   250	2.03149986267	0	3e-05
+   251	4.50492763519	0	3e-05
+   252	4.5144443512	0	3e-05
+   253	1.20769524574	0	3e-05
+   254	1.13470005989	0	3e-05
+   255	2.07032871246	0	3e-05
+   256	1.94519996643	0	3e-05
+   257	4.6007361412	0	3e-05
+   258	4.32265281677	0	3e-05
+   259	1.24307072163	0	3e-05
+   260	1.28817522526	0	3e-05
+   261	2.13097929955	0	3e-05
+   262	2.20829987526	0	3e-05
+   263	4.73550605774	0	3e-05
+   264	4.9073343277	0	3e-05
+   265	1.20771729946	0	3e-05
+   266	1.143014431	0	3e-05
+   267	2.07037258148	0	3e-05
+   268	1.95945322514	0	3e-05
+   269	4.60082817078	0	3e-05
+   270	4.35434055328	0	3e-05
+   271	0.85310202837	0	3e-05
+   272	0.823610782623	0	3e-05
+   273	1.46245980263	0	3e-05
+   274	1.41190350056	0	3e-05
+   275	3.24991726875	0	3e-05
+   276	3.13756990433	0	3e-05
+   277	0.86196398735	0	3e-05
+   278	0.855253398418	0	3e-05
+   279	1.47765183449	0	3e-05
+   280	1.46614789963	0	3e-05
+   281	3.28367137909	0	3e-05
+   282	3.25810742378	0	3e-05
+   283	0.928323805332	0	3e-05
+   284	0.841704845428	0	3e-05
+   285	1.59141218662	0	3e-05
+   286	1.44292259216	0	3e-05
+   287	3.5364716053	0	3e-05
+   288	3.20649456978	0	3e-05
+
+Measurement: descente
+  step	MIN(V(pente))	FROM	TO
+     1	-4.27451324463	0	3e-05
+     2	-3.08442950249	0	3e-05
+     3	-7.32739877701	0	3e-05
+     4	-5.28795194626	0	3e-05
+     5	-16.2833156586	0	3e-05
+     6	-11.7512607574	0	3e-05
+     7	-0.723948359489	0	3e-05
+     8	-1.16024112701	0	3e-05
+     9	-1.24106526375	0	3e-05
+    10	-1.98897314072	0	3e-05
+    11	-2.75786089897	0	3e-05
+    12	-4.41990804672	0	3e-05
+    13	-0.60189807415	0	3e-05
+    14	-0.761481881142	0	3e-05
+    15	-1.03182542324	0	3e-05
+    16	-1.30539774895	0	3e-05
+    17	-2.29294538498	0	3e-05
+    18	-2.61932587624	0	3e-05
+    19	-0.222146347165	0	3e-05
+    20	0	0	3e-05
+    21	-0.380767434835	0	3e-05
+    22	0	0	3e-05
+    23	-0.846210837364	0	3e-05
+    24	0	0	3e-05
+    25	0	0	3e-05
+    26	0	0	3e-05
+    27	0	0	3e-05
+    28	0	0	3e-05
+    29	0	0	3e-05
+    30	0	0	3e-05
+    31	-0.195184722543	0	3e-05
+    32	-0.236690238118	0	3e-05
+    33	-0.33460265398	0	3e-05
+    34	-0.405754894018	0	3e-05
+    35	-0.743561148643	0	3e-05
+    36	-0.901677310467	0	3e-05
+    37	-2.64691376686	0	3e-05
+    38	-1.26128613949	0	3e-05
+    39	-4.53776073456	0	3e-05
+    40	-2.16242527962	0	3e-05
+    41	-10.0834522247	0	3e-05
+    42	-4.80547952652	0	3e-05
+    43	-0.876339614391	0	3e-05
+    44	-0.807249307632	0	3e-05
+    45	-1.50229310989	0	3e-05
+    46	-1.3838647604	0	3e-05
+    47	-3.33835172653	0	3e-05
+    48	-3.07520127296	0	3e-05
+    49	-0.208125069737	0	3e-05
+    50	-0.339255809784	0	3e-05
+    51	-0.356785953045	0	3e-05
+    52	-0.581581354141	0	3e-05
+    53	-0.792857527733	0	3e-05
+    54	-1.29240310192	0	3e-05
+    55	0	0	3e-05
+    56	0	0	3e-05
+    57	0	0	3e-05
+    58	0	0	3e-05
+    59	0	0	3e-05
+    60	0	0	3e-05
+    61	-0.0572533980012	0	3e-05
+    62	0	0	3e-05
+    63	-0.0981529578567	0	3e-05
+    64	0	0	3e-05
+    65	-0.218024358153	0	3e-05
+    66	0	0	3e-05
+    67	0	0	3e-05
+    68	-0.0105812745169	0	3e-05
+    69	0	0	3e-05
+    70	-0.0181393269449	0	3e-05
+    71	0	0	3e-05
+    72	-0.0403096191585	0	3e-05
+    73	-0.234290719032	0	3e-05
+    74	-0.255371779203	0	3e-05
+    75	-0.401641100645	0	3e-05
+    76	-0.437780320644	0	3e-05
+    77	-0.892536282539	0	3e-05
+    78	-0.972844421864	0	3e-05
+    79	-0.216403082013	0	3e-05
+    80	-0.324506491423	0	3e-05
+    81	-0.37097671628	0	3e-05
+    82	-0.556296825409	0	3e-05
+    83	-0.824392676353	0	3e-05
+    84	-1.2362152338	0	3e-05
+    85	-0.447208017111	0	3e-05
+    86	-0.589728474617	0	3e-05
+    87	-0.766642451286	0	3e-05
+    88	-1.0109629631	0	3e-05
+    89	-1.7036498785	0	3e-05
+    90	-2.24658441544	0	3e-05
+    91	0	0	3e-05
+    92	0	0	3e-05
+    93	0	0	3e-05
+    94	0	0	3e-05
+    95	0	0	3e-05
+    96	0	0	3e-05
+    97	0	0	3e-05
+    98	0	0	3e-05
+    99	0	0	3e-05
+   100	0	0	3e-05
+   101	0	0	3e-05
+   102	0	0	3e-05
+   103	-0.146979153156	0	3e-05
+   104	-0.18428067863	0	3e-05
+   105	-0.251964271069	0	3e-05
+   106	-0.3159096241	0	3e-05
+   107	-0.559920608997	0	3e-05
+   108	-0.702021360397	0	3e-05
+   109	-0.230198904872	0	3e-05
+   110	-0.171782374382	0	3e-05
+   111	-0.394626587629	0	3e-05
+   112	-0.294484019279	0	3e-05
+   113	-0.876948595047	0	3e-05
+   114	-0.654409050941	0	3e-05
+   115	-0.208174854517	0	3e-05
+   116	-0.321481734514	0	3e-05
+   117	-0.356871187687	0	3e-05
+   118	-0.551111578941	0	3e-05
+   119	-0.793047130108	0	3e-05
+   120	-1.22469246387	0	3e-05
+   121	-0.177970260382	0	3e-05
+   122	-0.297988504171	0	3e-05
+   123	-0.30509185791	0	3e-05
+   124	-0.510837495327	0	3e-05
+   125	-0.67798191309	0	3e-05
+   126	-1.13519442081	0	3e-05
+   127	0	0	3e-05
+   128	0	0	3e-05
+   129	0	0	3e-05
+   130	0	0	3e-05
+   131	0	0	3e-05
+   132	0	0	3e-05
+   133	0	0	3e-05
+   134	0	0	3e-05
+   135	0	0	3e-05
+   136	0	0	3e-05
+   137	0	0	3e-05
+   138	0	0	3e-05
+   139	0	0	3e-05
+   140	-0.00546821113676	0	3e-05
+   141	0	0	3e-05
+   142	-0.00937407556921	0	3e-05
+   143	0	0	3e-05
+   144	-0.020831277594	0	3e-05
+   145	-3.92269158363	0	3e-05
+   146	-2.55106854439	0	3e-05
+   147	-6.72594499588	0	3e-05
+   148	-4.37302398682	0	3e-05
+   149	-14.9432277679	0	3e-05
+   150	-9.71750259399	0	3e-05
+   151	-0.682467997074	0	3e-05
+   152	-1.06346833706	0	3e-05
+   153	-1.17003965378	0	3e-05
+   154	-1.82311356068	0	3e-05
+   155	-2.60009241104	0	3e-05
+   156	-4.05128955841	0	3e-05
+   157	-0.562840998173	0	3e-05
+   158	-0.715039670467	0	3e-05
+   159	-0.96486979723	0	3e-05
+   160	-1.22578203678	0	3e-05
+   161	-2.14415979385	0	3e-05
+   162	-2.52611446381	0	3e-05
+   163	-0.25824841857	0	3e-05
+   164	0	0	3e-05
+   165	-0.442594259977	0	3e-05
+   166	0	0	3e-05
+   167	-0.984532833099	0	3e-05
+   168	0	0	3e-05
+   169	0	0	3e-05
+   170	0	0	3e-05
+   171	0	0	3e-05
+   172	0	0	3e-05
+   173	0	0	3e-05
+   174	0	0	3e-05
+   175	-0.177945777774	0	3e-05
+   176	-0.218270003796	0	3e-05
+   177	-0.305049568415	0	3e-05
+   178	-0.37417703867	0	3e-05
+   179	-0.67788952589	0	3e-05
+   180	-0.831506490707	0	3e-05
+   181	-2.12851643562	0	3e-05
+   182	-0.85360699892	0	3e-05
+   183	-3.64820766449	0	3e-05
+   184	-1.46358823776	0	3e-05
+   185	-8.10708427429	0	3e-05
+   186	-3.25253510475	0	3e-05
+   187	-0.811810195446	0	3e-05
+   188	-0.685423254967	0	3e-05
+   189	-1.39165592194	0	3e-05
+   190	-1.17500162125	0	3e-05
+   191	-3.09235811234	0	3e-05
+   192	-2.61103868484	0	3e-05
+   193	-0.193631023169	0	3e-05
+   194	-0.313205033541	0	3e-05
+   195	-0.331938773394	0	3e-05
+   196	-0.536922872066	0	3e-05
+   197	-0.737641632557	0	3e-05
+   198	-1.19316208363	0	3e-05
+   199	0	0	3e-05
+   200	0	0	3e-05
+   201	0	0	3e-05
+   202	0	0	3e-05
+   203	0	0	3e-05
+   204	0	0	3e-05
+   205	-0.0473145991564	0	3e-05
+   206	0	0	3e-05
+   207	-0.0810819789767	0	3e-05
+   208	0	0	3e-05
+   209	-0.179908633232	0	3e-05
+   210	0	0	3e-05
+   211	0	0	3e-05
+   212	-0.00561850517988	0	3e-05
+   213	0	0	3e-05
+   214	-0.00963170733303	0	3e-05
+   215	0	0	3e-05
+   216	-0.0214039720595	0	3e-05
+   217	-0.214958548546	0	3e-05
+   218	-0.216786727309	0	3e-05
+   219	-0.368500500917	0	3e-05
+   220	-0.371634483337	0	3e-05
+   221	-0.818888664246	0	3e-05
+   222	-0.825853645802	0	3e-05
+   223	-0.19881144166	0	3e-05
+   224	-0.299345582724	0	3e-05
+   225	-0.340819597244	0	3e-05
+   226	-0.513163805008	0	3e-05
+   227	-0.757376849651	0	3e-05
+   228	-1.14036405087	0	3e-05
+   229	-0.418346375227	0	3e-05
+   230	-0.553545951843	0	3e-05
+   231	-0.717165231705	0	3e-05
+   232	-0.948935866356	0	3e-05
+   233	-1.59370052814	0	3e-05
+   234	-2.10874629021	0	3e-05
+   235	0	0	3e-05
+   236	0	0	3e-05
+   237	0	0	3e-05
+   238	0	0	3e-05
+   239	0	0	3e-05
+   240	0	0	3e-05
+   241	0	0	3e-05
+   242	0	0	3e-05
+   243	0	0	3e-05
+   244	0	0	3e-05
+   245	0	0	3e-05
+   246	0	0	3e-05
+   247	-0.134068235755	0	3e-05
+   248	-0.16980804503	0	3e-05
+   249	-0.229831248522	0	3e-05
+   250	-0.291099518538	0	3e-05
+   251	-0.510736107826	0	3e-05
+   252	-0.64688783884	0	3e-05
+   253	-0.190291747451	0	3e-05
+   254	-0.116515256464	0	3e-05
+   255	-0.326214343309	0	3e-05
+   256	-0.199740499258	0	3e-05
+   257	-0.724921703339	0	3e-05
+   258	-0.443867236376	0	3e-05
+   259	-0.190341711044	0	3e-05
+   260	-0.277908146381	0	3e-05
+   261	-0.326300114393	0	3e-05
+   262	-0.476413965225	0	3e-05
+   263	-0.725111305714	0	3e-05
+   264	-1.0586977005	0	3e-05
+   265	-0.163986042142	0	3e-05
+   266	-0.274197906256	0	3e-05
+   267	-0.281118929386	0	3e-05
+   268	-0.470053553581	0	3e-05
+   269	-0.624708712101	0	3e-05
+   270	-1.04456353188	0	3e-05
+   271	0	0	3e-05
+   272	0	0	3e-05
+   273	0	0	3e-05
+   274	0	0	3e-05
+   275	0	0	3e-05
+   276	0	0	3e-05
+   277	0	0	3e-05
+   278	0	0	3e-05
+   279	0	0	3e-05
+   280	0	0	3e-05
+   281	0	0	3e-05
+   282	0	0	3e-05
+   283	0	0	3e-05
+   284	-0.000805214920547	0	3e-05
+   285	0	0	3e-05
+   286	-0.00138036848512	0	3e-05
+   287	0	0	3e-05
+   288	-0.00306748552248	0	3e-05
+
+Measurement: courant
+  step	MAX(I(Lcable))	FROM	TO
+     1	8.94305324554	0	3e-05
+     2	11.6647081375	0	3e-05
+     3	15.3309488297	0	3e-05
+     4	19.9966449738	0	3e-05
+     5	34.0687713623	0	3e-05
+     6	44.4369850159	0	3e-05
+     7	5.16798400879	0	3e-05
+     8	6.6554107666	0	3e-05
+     9	8.85940170288	0	3e-05
+    10	11.4092750549	0	3e-05
+    11	19.6875591278	0	3e-05
+    12	25.3539466858	0	3e-05
+    13	3.28869271278	0	3e-05
+    14	3.99738669395	0	3e-05
+    15	5.63775920868	0	3e-05
+    16	6.85266304016	0	3e-05
+    17	12.5283536911	0	3e-05
+    18	15.2281398773	0	3e-05
+    19	5.62557172775	0	3e-05
+    20	6.56199121475	0	3e-05
+    21	9.6438369751	0	3e-05
+    22	11.2491283417	0	3e-05
+    23	21.4307479858	0	3e-05
+    24	24.9980583191	0	3e-05
+    25	3.85551071167	0	3e-05
+    26	4.64186573029	0	3e-05
+    27	6.60944700241	0	3e-05
+    28	7.9574842453	0	3e-05
+    29	14.6876602173	0	3e-05
+    30	17.683298111	0	3e-05
+    31	2.70647740364	0	3e-05
+    32	3.17900466919	0	3e-05
+    33	4.63967561722	0	3e-05
+    34	5.44972229004	0	3e-05
+    35	10.3103895187	0	3e-05
+    36	12.11049366	0	3e-05
+    37	12.7511844635	0	3e-05
+    38	16.2109279633	0	3e-05
+    39	21.859172821	0	3e-05
+    40	27.7901649475	0	3e-05
+    41	48.5759391785	0	3e-05
+    42	61.7559165955	0	3e-05
+    43	7.41077566147	0	3e-05
+    44	9.70489501953	0	3e-05
+    45	12.7041873932	0	3e-05
+    46	16.6369628906	0	3e-05
+    47	28.2315273285	0	3e-05
+    48	36.9710273743	0	3e-05
+    49	4.63320636749	0	3e-05
+    50	5.89399051666	0	3e-05
+    51	7.94263982773	0	3e-05
+    52	10.1039838791	0	3e-05
+    53	17.6503105164	0	3e-05
+    54	22.4532966614	0	3e-05
+    55	6.87113571167	0	3e-05
+    56	7.68581533432	0	3e-05
+    57	11.7790908813	0	3e-05
+    58	13.1756839752	0	3e-05
+    59	26.1757545471	0	3e-05
+    60	29.2792949677	0	3e-05
+    61	4.98413562775	0	3e-05
+    62	5.91541290283	0	3e-05
+    63	8.54423236847	0	3e-05
+    64	10.1407089233	0	3e-05
+    65	18.9871845245	0	3e-05
+    66	22.5349082947	0	3e-05
+    67	3.54856967926	0	3e-05
+    68	4.260866642	0	3e-05
+    69	6.08326244354	0	3e-05
+    70	7.3043422699	0	3e-05
+    71	13.5183601379	0	3e-05
+    72	16.2318725586	0	3e-05
+    73	1.98675858974	0	3e-05
+    74	2.42584967613	0	3e-05
+    75	3.40587186813	0	3e-05
+    76	4.15859937668	0	3e-05
+    77	7.5686044693	0	3e-05
+    78	9.24133205414	0	3e-05
+    79	2.0530295372	0	3e-05
+    80	2.59138965607	0	3e-05
+    81	3.51947927475	0	3e-05
+    82	4.44238233566	0	3e-05
+    83	7.82106494904	0	3e-05
+    84	9.87196063995	0	3e-05
+    85	2.44600176811	0	3e-05
+    86	3.10670280457	0	3e-05
+    87	4.19314670563	0	3e-05
+    88	5.325776577	0	3e-05
+    89	9.31810379028	0	3e-05
+    90	11.835059166	0	3e-05
+    91	1.82608652115	0	3e-05
+    92	2.20832967758	0	3e-05
+    93	3.13043403625	0	3e-05
+    94	3.78570795059	0	3e-05
+    95	6.95652008057	0	3e-05
+    96	8.41268444061	0	3e-05
+    97	1.87090206146	0	3e-05
+    98	2.27326655388	0	3e-05
+    99	3.20726084709	0	3e-05
+   100	3.89702820778	0	3e-05
+   101	7.12724590302	0	3e-05
+   102	8.66006278992	0	3e-05
+   103	2.04107451439	0	3e-05
+   104	2.49080824852	0	3e-05
+   105	3.49898481369	0	3e-05
+   106	4.26995754242	0	3e-05
+   107	7.77552175522	0	3e-05
+   108	9.48879432678	0	3e-05
+   109	4.00192070007	0	3e-05
+   110	5.19259309769	0	3e-05
+   111	6.86043548584	0	3e-05
+   112	8.90158843994	0	3e-05
+   113	15.2454118729	0	3e-05
+   114	19.7813072205	0	3e-05
+   115	4.05248069763	0	3e-05
+   116	5.72519540787	0	3e-05
+   117	6.94711017609	0	3e-05
+   118	9.81462001801	0	3e-05
+   119	15.4380216599	0	3e-05
+   120	21.8102664948	0	3e-05
+   121	4.07014274597	0	3e-05
+   122	5.30396795273	0	3e-05
+   123	6.97738695145	0	3e-05
+   124	9.09251594543	0	3e-05
+   125	15.5053043365	0	3e-05
+   126	20.2055912018	0	3e-05
+   127	3.17386031151	0	3e-05
+   128	3.94021558762	0	3e-05
+   129	5.4409031868	0	3e-05
+   130	6.75465536118	0	3e-05
+   131	12.0908956528	0	3e-05
+   132	15.0103445053	0	3e-05
+   133	3.18327832222	0	3e-05
+   134	4.0041975975	0	3e-05
+   135	5.45704841614	0	3e-05
+   136	6.86433839798	0	3e-05
+   137	12.1267738342	0	3e-05
+   138	15.2540855408	0	3e-05
+   139	3.12358522415	0	3e-05
+   140	3.83486676216	0	3e-05
+   141	5.35471820831	0	3e-05
+   142	6.57405757904	0	3e-05
+   143	11.8993730545	0	3e-05
+   144	14.6090164185	0	3e-05
+   145	8.46850395203	0	3e-05
+   146	10.856139183	0	3e-05
+   147	14.5174360275	0	3e-05
+   148	18.6105213165	0	3e-05
+   149	32.2609672546	0	3e-05
+   150	41.356716156	0	3e-05
+   151	5.03302574158	0	3e-05
+   152	6.44658470154	0	3e-05
+   153	8.62804412842	0	3e-05
+   154	11.0512886047	0	3e-05
+   155	19.1734313965	0	3e-05
+   156	24.5584163666	0	3e-05
+   157	3.22904968262	0	3e-05
+   158	3.92344450951	0	3e-05
+   159	5.53551387787	0	3e-05
+   160	6.72590494156	0	3e-05
+   161	12.3011417389	0	3e-05
+   162	14.9464550018	0	3e-05
+   163	5.43327665329	0	3e-05
+   164	6.29065799713	0	3e-05
+   165	9.31418800354	0	3e-05
+   166	10.7839860916	0	3e-05
+   167	20.6981964111	0	3e-05
+   168	23.9644145966	0	3e-05
+   169	3.77976846695	0	3e-05
+   170	4.53664159775	0	3e-05
+   171	6.47960329056	0	3e-05
+   172	7.77710008621	0	3e-05
+   173	14.3991184235	0	3e-05
+   174	17.2824420929	0	3e-05
+   175	2.66522502899	0	3e-05
+   176	3.13109183311	0	3e-05
+   177	4.5689573288	0	3e-05
+   178	5.36758613586	0	3e-05
+   179	10.1532382965	0	3e-05
+   180	11.9279689789	0	3e-05
+   181	11.8073883057	0	3e-05
+   182	14.6955137253	0	3e-05
+   183	20.2412395477	0	3e-05
+   184	25.1923103333	0	3e-05
+   185	44.9805297852	0	3e-05
+   186	55.9829139709	0	3e-05
+   187	7.15975189209	0	3e-05
+   188	9.25806713104	0	3e-05
+   189	12.273859024	0	3e-05
+   190	15.8709659576	0	3e-05
+   191	27.2752342224	0	3e-05
+   192	35.2688064575	0	3e-05
+   193	4.53231716156	0	3e-05
+   194	5.74351596832	0	3e-05
+   195	7.76968622208	0	3e-05
+   196	9.84602737427	0	3e-05
+   197	17.2659702301	0	3e-05
+   198	21.8800621033	0	3e-05
+   199	6.57721853256	0	3e-05
+   200	7.3105764389	0	3e-05
+   201	11.2752332687	0	3e-05
+   202	12.5324172974	0	3e-05
+   203	25.0560741425	0	3e-05
+   204	27.849817276	0	3e-05
+   205	4.86570835114	0	3e-05
+   206	5.73684406281	0	3e-05
+   207	8.34121608734	0	3e-05
+   208	9.83458518982	0	3e-05
+   209	18.5360393524	0	3e-05
+   210	21.854631424	0	3e-05
+   211	3.48852992058	0	3e-05
+   212	4.17907142639	0	3e-05
+   213	5.98033714294	0	3e-05
+   214	7.16412210464	0	3e-05
+   215	13.2896385193	0	3e-05
+   216	15.9202709198	0	3e-05
+   217	1.97343730927	0	3e-05
+   218	2.41071343422	0	3e-05
+   219	3.38303542137	0	3e-05
+   220	4.13265180588	0	3e-05
+   221	7.5178565979	0	3e-05
+   222	9.18367099762	0	3e-05
+   223	2.03846335411	0	3e-05
+   224	2.54366970062	0	3e-05
+   225	3.49450850487	0	3e-05
+   226	4.36057662964	0	3e-05
+   227	7.76557445526	0	3e-05
+   228	9.69017028809	0	3e-05
+   229	2.40297341347	0	3e-05
+   230	3.05013084412	0	3e-05
+   231	4.11938285828	0	3e-05
+   232	5.22879552841	0	3e-05
+   233	9.15418434143	0	3e-05
+   234	11.6195459366	0	3e-05
+   235	1.80996632576	0	3e-05
+   236	2.18870854378	0	3e-05
+   237	3.10279941559	0	3e-05
+   238	3.75207185745	0	3e-05
+   239	6.89510965347	0	3e-05
+   240	8.33793735504	0	3e-05
+   241	1.85242676735	0	3e-05
+   242	2.2504119873	0	3e-05
+   243	3.17558860779	0	3e-05
+   244	3.85784912109	0	3e-05
+   245	7.05686378479	0	3e-05
+   246	8.57299804688	0	3e-05
+   247	2.01153254509	0	3e-05
+   248	2.45440840721	0	3e-05
+   249	3.44834136963	0	3e-05
+   250	4.20755720139	0	3e-05
+   251	7.66298103333	0	3e-05
+   252	9.35012722015	0	3e-05
+   253	3.91516876221	0	3e-05
+   254	5.07705020905	0	3e-05
+   255	6.71171808243	0	3e-05
+   256	8.70351409912	0	3e-05
+   257	14.9149284363	0	3e-05
+   258	19.3411426544	0	3e-05
+   259	3.96163845062	0	3e-05
+   260	5.57709026337	0	3e-05
+   261	6.79138040543	0	3e-05
+   262	9.56072616577	0	3e-05
+   263	15.0919561386	0	3e-05
+   264	21.2460575104	0	3e-05
+   265	3.97628855705	0	3e-05
+   266	5.16893386841	0	3e-05
+   267	6.81649446487	0	3e-05
+   268	8.86102962494	0	3e-05
+   269	15.1477661133	0	3e-05
+   270	19.6911773682	0	3e-05
+   271	3.1159362793	0	3e-05
+   272	3.87016987801	0	3e-05
+   273	5.34160518646	0	3e-05
+   274	6.63457727432	0	3e-05
+   275	11.8702335358	0	3e-05
+   276	14.7435045242	0	3e-05
+   277	3.12364721298	0	3e-05
+   278	3.92955493927	0	3e-05
+   279	5.35482358932	0	3e-05
+   280	6.73638010025	0	3e-05
+   281	11.8996086121	0	3e-05
+   282	14.9697332382	0	3e-05
+   283	3.06699919701	0	3e-05
+   284	3.76214790344	0	3e-05
+   285	5.25771284103	0	3e-05
+   286	6.44939661026	0	3e-05
+   287	11.6838064194	0	3e-05
+   288	14.3319921494	0	3e-05
+
+Measurement: tvsmax
+  step	MAX(V(tvs))	FROM	TO
+     1	6.37881994247	0	3e-05
+     2	6.48265266418	0	3e-05
+     3	10.9351196289	0	3e-05
+     4	11.1131191254	0	3e-05
+     5	24.3002662659	0	3e-05
+     6	24.6958198547	0	3e-05
+     7	6.36381053925	0	3e-05
+     8	6.93253612518	0	3e-05
+     9	10.9093894958	0	3e-05
+    10	11.8843479156	0	3e-05
+    11	24.2430896759	0	3e-05
+    12	26.4096622467	0	3e-05
+    13	7.16911888123	0	3e-05
+    14	7.64326190948	0	3e-05
+    15	12.2899179459	0	3e-05
+    16	13.1027345657	0	3e-05
+    17	27.3109302521	0	3e-05
+    18	27.6534614563	0	3e-05
+    19	5.24998855591	0	3e-05
+    20	5.24998140335	0	3e-05
+    21	8.99997997284	0	3e-05
+    22	8.99996852875	0	3e-05
+    23	19.999956131	0	3e-05
+    24	19.9999294281	0	3e-05
+    25	5.24999856949	0	3e-05
+    26	5.24999809265	0	3e-05
+    27	8.99999809265	0	3e-05
+    28	8.99999713898	0	3e-05
+    29	19.999994278	0	3e-05
+    30	19.9999923706	0	3e-05
+    31	6.00798845291	0	3e-05
+    32	6.1832690239	0	3e-05
+    33	10.299407959	0	3e-05
+    34	10.5998897552	0	3e-05
+    35	22.8875751495	0	3e-05
+    36	23.555311203	0	3e-05
+    37	6.23886966705	0	3e-05
+    38	5.9639134407	0	3e-05
+    39	10.6952056885	0	3e-05
+    40	10.2238521576	0	3e-05
+    41	23.7671222687	0	3e-05
+    42	22.7196712494	0	3e-05
+    43	6.36159563065	0	3e-05
+    44	6.67752599716	0	3e-05
+    45	10.9055929184	0	3e-05
+    46	11.4471874237	0	3e-05
+    47	24.2346496582	0	3e-05
+    48	25.4381942749	0	3e-05
+    49	6.48588609695	0	3e-05
+    50	7.05653858185	0	3e-05
+    51	11.1186618805	0	3e-05
+    52	12.0969228745	0	3e-05
+    53	24.7081375122	0	3e-05
+    54	26.8820514679	0	3e-05
+    55	5.21908664703	0	3e-05
+    56	5.21080493927	0	3e-05
+    57	8.94700527191	0	3e-05
+    58	8.93280887604	0	3e-05
+    59	19.8822345734	0	3e-05
+    60	19.8506851196	0	3e-05
+    61	5.22533273697	0	3e-05
+    62	5.21889781952	0	3e-05
+    63	8.95771312714	0	3e-05
+    64	8.94668197632	0	3e-05
+    65	19.9060287476	0	3e-05
+    66	19.8815155029	0	3e-05
+    67	5.24593925476	0	3e-05
+    68	5.24546909332	0	3e-05
+    69	8.99303913116	0	3e-05
+    70	8.99223232269	0	3e-05
+    71	19.9845314026	0	3e-05
+    72	19.9827384949	0	3e-05
+    73	5.26820755005	0	3e-05
+    74	5.31712150574	0	3e-05
+    75	9.0312128067	0	3e-05
+    76	9.11506557465	0	3e-05
+    77	20.0693626404	0	3e-05
+    78	20.2557010651	0	3e-05
+    79	5.62304401398	0	3e-05
+    80	5.76303339005	0	3e-05
+    81	9.639503479	0	3e-05
+    82	9.87948608398	0	3e-05
+    83	21.4211196899	0	3e-05
+    84	21.9544124603	0	3e-05
+    85	6.67590618134	0	3e-05
+    86	7.10377264023	0	3e-05
+    87	11.4444093704	0	3e-05
+    88	12.1778964996	0	3e-05
+    89	25.4320220947	0	3e-05
+    90	27.0619907379	0	3e-05
+    91	5.2499628067	0	3e-05
+    92	5.24994325638	0	3e-05
+    93	8.9999370575	0	3e-05
+    94	8.99990272522	0	3e-05
+    95	19.9998588562	0	3e-05
+    96	19.9997844696	0	3e-05
+    97	5.24999475479	0	3e-05
+    98	5.24999284744	0	3e-05
+    99	8.99999141693	0	3e-05
+   100	8.99998760223	0	3e-05
+   101	19.9999809265	0	3e-05
+   102	19.9999732971	0	3e-05
+   103	5.82078742981	0	3e-05
+   104	5.97673654556	0	3e-05
+   105	9.97849273682	0	3e-05
+   106	10.2458343506	0	3e-05
+   107	22.1744289398	0	3e-05
+   108	22.7685203552	0	3e-05
+   109	5.24780368805	0	3e-05
+   110	5.24768972397	0	3e-05
+   111	8.9962348938	0	3e-05
+   112	8.99603939056	0	3e-05
+   113	19.9916324615	0	3e-05
+   114	19.9911975861	0	3e-05
+   115	5.52155351639	0	3e-05
+   116	5.824239254	0	3e-05
+   117	9.46551990509	0	3e-05
+   118	9.98441028595	0	3e-05
+   119	21.034488678	0	3e-05
+   120	22.1875782013	0	3e-05
+   121	6.31542253494	0	3e-05
+   122	6.84764051437	0	3e-05
+   123	10.8264389038	0	3e-05
+   124	11.7388124466	0	3e-05
+   125	24.0587520599	0	3e-05
+   126	26.0862503052	0	3e-05
+   127	5.20570087433	0	3e-05
+   128	5.19448900223	0	3e-05
+   129	8.92405891418	0	3e-05
+   130	8.90483856201	0	3e-05
+   131	19.8312416077	0	3e-05
+   132	19.7885303497	0	3e-05
+   133	5.21405792236	0	3e-05
+   134	5.20517539978	0	3e-05
+   135	8.93838500977	0	3e-05
+   136	8.92315769196	0	3e-05
+   137	19.8630771637	0	3e-05
+   138	19.8292388916	0	3e-05
+   139	5.24338960648	0	3e-05
+   140	5.24261617661	0	3e-05
+   141	8.98866844177	0	3e-05
+   142	8.9873418808	0	3e-05
+   143	19.974817276	0	3e-05
+   144	19.9718704224	0	3e-05
+   145	6.22848987579	0	3e-05
+   146	6.24520254135	0	3e-05
+   147	10.6774110794	0	3e-05
+   148	10.7060604095	0	3e-05
+   149	23.7275810242	0	3e-05
+   150	23.7912464142	0	3e-05
+   151	6.31047773361	0	3e-05
+   152	6.82462453842	0	3e-05
+   153	10.8179616928	0	3e-05
+   154	11.6993560791	0	3e-05
+   155	24.0399150848	0	3e-05
+   156	25.9985675812	0	3e-05
+   157	7.09387254715	0	3e-05
+   158	7.55045890808	0	3e-05
+   159	12.1609239578	0	3e-05
+   160	12.9436445236	0	3e-05
+   161	27.0242767334	0	3e-05
+   162	27.6441192627	0	3e-05
+   163	5.24998378754	0	3e-05
+   164	5.24997472763	0	3e-05
+   165	8.99997234344	0	3e-05
+   166	8.99995613098	0	3e-05
+   167	19.9999389648	0	3e-05
+   168	19.9999027252	0	3e-05
+   169	5.24999761581	0	3e-05
+   170	5.24999666214	0	3e-05
+   171	8.9999961853	0	3e-05
+   172	8.99999427795	0	3e-05
+   173	19.9999923706	0	3e-05
+   174	19.9999885559	0	3e-05
+   175	5.96241521835	0	3e-05
+   176	6.13130521774	0	3e-05
+   177	10.221282959	0	3e-05
+   178	10.5108089447	0	3e-05
+   179	22.7139625549	0	3e-05
+   180	23.3573532104	0	3e-05
+   181	6.00059270859	0	3e-05
+   182	5.6947593689	0	3e-05
+   183	10.2867307663	0	3e-05
+   184	9.76244449615	0	3e-05
+   185	22.8594017029	0	3e-05
+   186	21.6943206787	0	3e-05
+   187	6.2893242836	0	3e-05
+   188	6.51226806641	0	3e-05
+   189	10.7816991806	0	3e-05
+   190	11.1638879776	0	3e-05
+   191	23.9593315125	0	3e-05
+   192	24.8086395264	0	3e-05
+   193	6.43501281738	0	3e-05
+   194	6.96512556076	0	3e-05
+   195	11.0314512253	0	3e-05
+   196	11.9402151108	0	3e-05
+   197	24.5143356323	0	3e-05
+   198	26.5338115692	0	3e-05
+   199	5.21613693237	0	3e-05
+   200	5.20714855194	0	3e-05
+   201	8.94194889069	0	3e-05
+   202	8.92654037476	0	3e-05
+   203	19.8709983826	0	3e-05
+   204	19.8367557526	0	3e-05
+   205	5.22255754471	0	3e-05
+   206	5.21543598175	0	3e-05
+   207	8.95295619965	0	3e-05
+   208	8.94074726105	0	3e-05
+   209	19.8954582214	0	3e-05
+   210	19.8683280945	0	3e-05
+   211	5.24432039261	0	3e-05
+   212	5.2434797287	0	3e-05
+   213	8.9902639389	0	3e-05
+   214	8.98882198334	0	3e-05
+   215	19.9783649445	0	3e-05
+   216	19.9751605988	0	3e-05
+   217	5.25897026062	0	3e-05
+   218	5.2997879982	0	3e-05
+   219	9.01537704468	0	3e-05
+   220	9.0853509903	0	3e-05
+   221	20.0341720581	0	3e-05
+   222	20.1896686554	0	3e-05
+   223	5.60570478439	0	3e-05
+   224	5.73901557922	0	3e-05
+   225	9.60977935791	0	3e-05
+   226	9.83831310272	0	3e-05
+   227	21.3550643921	0	3e-05
+   228	21.8629169464	0	3e-05
+   229	6.62051820755	0	3e-05
+   230	7.03133153915	0	3e-05
+   231	11.3494596481	0	3e-05
+   232	12.0537109375	0	3e-05
+   233	25.2210216522	0	3e-05
+   234	26.786026001	0	3e-05
+   235	5.24995136261	0	3e-05
+   236	5.2499256134	0	3e-05
+   237	8.99991607666	0	3e-05
+   238	8.99987220764	0	3e-05
+   239	19.9998130798	0	3e-05
+   240	19.9997158051	0	3e-05
+   241	5.24999189377	0	3e-05
+   242	5.24998855591	0	3e-05
+   243	8.99998569489	0	3e-05
+   244	8.99998092651	0	3e-05
+   245	19.9999694824	0	3e-05
+   246	19.999956131	0	3e-05
+   247	5.78675270081	0	3e-05
+   248	5.93579959869	0	3e-05
+   249	9.92014694214	0	3e-05
+   250	10.1756563187	0	3e-05
+   251	22.0447711945	0	3e-05
+   252	22.612569809	0	3e-05
+   253	5.24737596512	0	3e-05
+   254	5.24721956253	0	3e-05
+   255	8.99550151825	0	3e-05
+   256	8.99523353577	0	3e-05
+   257	19.9900035858	0	3e-05
+   258	19.989408493	0	3e-05
+   259	5.49977302551	0	3e-05
+   260	5.76795053482	0	3e-05
+   261	9.42818260193	0	3e-05
+   262	9.88791561127	0	3e-05
+   263	20.9515151978	0	3e-05
+   264	21.9731445312	0	3e-05
+   265	6.26583337784	0	3e-05
+   266	6.76407337189	0	3e-05
+   267	10.7414283752	0	3e-05
+   268	11.5955543518	0	3e-05
+   269	23.8698425293	0	3e-05
+   270	25.7678985596	0	3e-05
+   271	5.20200443268	0	3e-05
+   272	5.18995857239	0	3e-05
+   273	8.91772174835	0	3e-05
+   274	8.89707183838	0	3e-05
+   275	19.8171596527	0	3e-05
+   276	19.771270752	0	3e-05
+   277	5.21051168442	0	3e-05
+   278	5.20079708099	0	3e-05
+   279	8.93230628967	0	3e-05
+   280	8.91565227509	0	3e-05
+   281	19.8495693207	0	3e-05
+   282	19.8125610352	0	3e-05
+   283	5.24100732803	0	3e-05
+   284	5.2397351265	0	3e-05
+   285	8.98458385468	0	3e-05
+   286	8.98240280151	0	3e-05
+   287	19.9657421112	0	3e-05
+   288	19.9608955383	0	3e-05
+
+Measurement: energie
+  step	INTEG(V(hdr,damp)*V(hdr,damp))	FROM	TO
+     1	2.1991799239e-05	0	3e-05
+     2	2.24091353999e-05	0	3e-05
+     3	6.46289601484e-05	0	3e-05
+     4	6.58554219741e-05	0	3e-05
+     5	0.000319155349079	0	3e-05
+     6	0.000325211936612	0	3e-05
+     7	2.29448905214e-05	0	3e-05
+     8	2.49903807541e-05	0	3e-05
+     9	6.74298833456e-05	0	3e-05
+    10	7.34411200146e-05	0	3e-05
+    11	0.000332987093304	0	3e-05
+    12	0.000362672220937	0	3e-05
+    13	2.32117279303e-05	0	3e-05
+    14	2.59699120105e-05	0	3e-05
+    15	6.82140578701e-05	0	3e-05
+    16	7.63197418811e-05	0	3e-05
+    17	0.000336859544569	0	3e-05
+    18	0.000356515997052	0	3e-05
+    19	1.4402200345e-05	0	3e-05
+    20	1.33308113076e-05	0	3e-05
+    21	4.23248337129e-05	0	3e-05
+    22	3.91762623003e-05	0	3e-05
+    23	0.000209011519313	0	3e-05
+    24	0.000193463017114	0	3e-05
+    25	1.50729727426e-05	0	3e-05
+    26	1.44022072838e-05	0	3e-05
+    27	4.42960837055e-05	0	3e-05
+    28	4.23248543543e-05	0	3e-05
+    29	0.000218746100285	0	3e-05
+    30	0.000209011636911	0	3e-05
+    31	1.54020635144e-05	0	3e-05
+    32	1.52035696682e-05	0	3e-05
+    33	4.5263207259e-05	0	3e-05
+    34	4.46798784273e-05	0	3e-05
+    35	0.000223522011905	0	3e-05
+    36	0.000220641373648	0	3e-05
+    37	6.01466152644e-05	0	3e-05
+    38	5.92042733586e-05	0	3e-05
+    39	0.000176757400339	0	3e-05
+    40	0.000173988070521	0	3e-05
+    41	0.000872876043722	0	3e-05
+    42	0.000859200341393	0	3e-05
+    43	6.40882958229e-05	0	3e-05
+    44	6.69835731211e-05	0	3e-05
+    45	0.00018834111468	0	3e-05
+    46	0.000196849684897	0	3e-05
+    47	0.000930079606771	0	3e-05
+    48	0.000972097224437	0	3e-05
+    49	6.58370140307e-05	0	3e-05
+    50	7.23730671033e-05	0	3e-05
+    51	0.000193480204747	0	3e-05
+    52	0.000212688196405	0	3e-05
+    53	0.000955457802623	0	3e-05
+    54	0.00105031208065	0	3e-05
+    55	4.0196592865e-05	0	3e-05
+    56	3.70364363287e-05	0	3e-05
+    57	0.000118128763401	0	3e-05
+    58	0.000108841772774	0	3e-05
+    59	0.000583351914824	0	3e-05
+    60	0.000537490232485	0	3e-05
+    61	4.18275409436e-05	0	3e-05
+    62	3.90017153993e-05	0	3e-05
+    63	0.000122921753081	0	3e-05
+    64	0.000114617286242	0	3e-05
+    65	0.000607021015866	0	3e-05
+    66	0.000566011299149	0	3e-05
+    67	4.33708750072e-05	0	3e-05
+    68	4.18222039632e-05	0	3e-05
+    69	0.000127457265772	0	3e-05
+    70	0.000122906069557	0	3e-05
+    71	0.000629418592974	0	3e-05
+    72	0.000606943549882	0	3e-05
+    73	1.00584545351e-05	0	3e-05
+    74	1.0147944142e-05	0	3e-05
+    75	2.95595395942e-05	0	3e-05
+    76	2.98225299157e-05	0	3e-05
+    77	0.000145973035621	0	3e-05
+    78	0.000147271751565	0	3e-05
+    79	1.13017898533e-05	0	3e-05
+    80	1.19493596831e-05	0	3e-05
+    81	3.32134233933e-05	0	3e-05
+    82	3.5116485384e-05	0	3e-05
+    83	0.000164016906179	0	3e-05
+    84	0.000173414742662	0	3e-05
+    85	1.57422306119e-05	0	3e-05
+    86	1.82528653439e-05	0	3e-05
+    87	4.62628817163e-05	0	3e-05
+    88	5.3641072915e-05	0	3e-05
+    89	0.000228458675059	0	3e-05
+    90	0.000264894185821	0	3e-05
+    91	8.48172123301e-06	0	3e-05
+    92	8.31820057713e-06	0	3e-05
+    93	2.49258746405e-05	0	3e-05
+    94	2.44453243066e-05	0	3e-05
+    95	0.000123090738065	0	3e-05
+    96	0.000120717650624	0	3e-05
+    97	9.09395335157e-06	0	3e-05
+    98	9.06078440618e-06	0	3e-05
+    99	2.67250872268e-05	0	3e-05
+   100	2.66276112053e-05	0	3e-05
+   101	0.000131975740466	0	3e-05
+   102	0.000131494377024	0	3e-05
+   103	1.11287074677e-05	0	3e-05
+   104	1.14265754952e-05	0	3e-05
+   105	3.27047726916e-05	0	3e-05
+   106	3.35801397808e-05	0	3e-05
+   107	0.000161505049997	0	3e-05
+   108	0.000165827850401	0	3e-05
+   109	4.39038656651e-05	0	3e-05
+   110	4.41528236673e-05	0	3e-05
+   111	0.000129023605554	0	3e-05
+   112	0.000129755236571	0	3e-05
+   113	0.000637153606582	0	3e-05
+   114	0.000640766599381	0	3e-05
+   115	4.7867668896e-05	0	3e-05
+   116	5.08269001707e-05	0	3e-05
+   117	0.00014067233355	0	3e-05
+   118	0.000149368849306	0	3e-05
+   119	0.000694678187709	0	3e-05
+   120	0.000737623950726	0	3e-05
+   121	5.71267575676e-05	0	3e-05
+   122	6.40217411502e-05	0	3e-05
+   123	0.000167882716094	0	3e-05
+   124	0.000188145523439	0	3e-05
+   125	0.000829050445386	0	3e-05
+   126	0.00092911369869	0	3e-05
+   127	3.35810114528e-05	0	3e-05
+   128	3.22242249752e-05	0	3e-05
+   129	9.86870546771e-05	0	3e-05
+   130	9.46997631069e-05	0	3e-05
+   131	0.000487343479332	0	3e-05
+   132	0.000467653148088	0	3e-05
+   133	3.50138233302e-05	0	3e-05
+   134	3.39411636587e-05	0	3e-05
+   135	0.000102897765931	0	3e-05
+   136	9.97454602094e-05	0	3e-05
+   137	0.000508137117612	0	3e-05
+   138	0.000492570174492	0	3e-05
+   139	3.87325238349e-05	0	3e-05
+   140	3.82237147658e-05	0	3e-05
+   141	0.000113826191937	0	3e-05
+   142	0.000112330916477	0	3e-05
+   143	0.000562104650231	0	3e-05
+   144	0.000554720575694	0	3e-05
+   145	2.08235182939e-05	0	3e-05
+   146	2.08551572532e-05	0	3e-05
+   147	6.11956453464e-05	0	3e-05
+   148	6.12886225548e-05	0	3e-05
+   149	0.000302200716494	0	3e-05
+   150	0.000302659866757	0	3e-05
+   151	2.18555770563e-05	0	3e-05
+   152	2.34289963809e-05	0	3e-05
+   153	6.42286362213e-05	0	3e-05
+   154	6.88525632347e-05	0	3e-05
+   155	0.000317178448797	0	3e-05
+   156	0.000340012659727	0	3e-05
+   157	2.21693037726e-05	0	3e-05
+   158	2.45392774756e-05	0	3e-05
+   159	6.51506068541e-05	0	3e-05
+   160	7.21154281116e-05	0	3e-05
+   161	0.000321731400501	0	3e-05
+   162	0.00034281118001	0	3e-05
+   163	1.39205926888e-05	0	3e-05
+   164	1.28358733674e-05	0	3e-05
+   165	4.0909496418e-05	0	3e-05
+   166	3.77217510427e-05	0	3e-05
+   167	0.000202022204459	0	3e-05
+   168	0.00018628025101	0	3e-05
+   169	1.45861897333e-05	0	3e-05
+   170	1.38615365439e-05	0	3e-05
+   171	4.28655377761e-05	0	3e-05
+   172	4.07359454134e-05	0	3e-05
+   173	0.000211681670442	0	3e-05
+   174	0.000201165164128	0	3e-05
+   175	1.49299717727e-05	0	3e-05
+   176	1.46823406138e-05	0	3e-05
+   177	4.38758352687e-05	0	3e-05
+   178	4.31481032352e-05	0	3e-05
+   179	0.000216670797693	0	3e-05
+   180	0.000213077057683	0	3e-05
+   181	5.69322354049e-05	0	3e-05
+   182	5.54854254768e-05	0	3e-05
+   183	0.00016731106299	0	3e-05
+   184	0.000163059210548	0	3e-05
+   185	0.000826227471276	0	3e-05
+   186	0.000805230672597	0	3e-05
+   187	6.07866095041e-05	0	3e-05
+   188	6.23776481876e-05	0	3e-05
+   189	0.000178638201254	0	3e-05
+   190	0.00018331390456	0	3e-05
+   191	0.000882163967167	0	3e-05
+   192	0.000905253860031	0	3e-05
+   193	6.27598087945e-05	0	3e-05
+   194	6.80062858447e-05	0	3e-05
+   195	0.00018443698951	0	3e-05
+   196	0.000199855206239	0	3e-05
+   197	0.000910799960897	0	3e-05
+   198	0.000986939300885	0	3e-05
+   199	3.88771201398e-05	0	3e-05
+   200	3.57347860812e-05	0	3e-05
+   201	0.000114251129913	0	3e-05
+   202	0.000105016514925	0	3e-05
+   203	0.000564203111688	0	3e-05
+   204	0.000518600072526	0	3e-05
+   205	4.04164441987e-05	0	3e-05
+   206	3.75276086441e-05	0	3e-05
+   207	0.000118774857452	0	3e-05
+   208	0.000110285217046	0	3e-05
+   209	0.000586542510698	0	3e-05
+   210	0.00054461835608	0	3e-05
+   211	4.19777359529e-05	0	3e-05
+   212	4.02747008124e-05	0	3e-05
+   213	0.000123363142883	0	3e-05
+   214	0.000118358304542	0	3e-05
+   215	0.00060920071422	0	3e-05
+   216	0.000584485460317	0	3e-05
+   217	9.88966907377e-06	0	3e-05
+   218	9.96448843191e-06	0	3e-05
+   219	2.90635175666e-05	0	3e-05
+   220	2.92833941493e-05	0	3e-05
+   221	0.00014352354247	0	3e-05
+   222	0.000144609354408	0	3e-05
+   223	1.10471743639e-05	0	3e-05
+   224	1.16286649611e-05	0	3e-05
+   225	3.24651655008e-05	0	3e-05
+   226	3.41740354367e-05	0	3e-05
+   227	0.000160321804248	0	3e-05
+   228	0.000168760668461	0	3e-05
+   229	1.51394524413e-05	0	3e-05
+   230	1.73724040286e-05	0	3e-05
+   231	4.44914524053e-05	0	3e-05
+   232	5.10535953914e-05	0	3e-05
+   233	0.000219710875369	0	3e-05
+   234	0.000252116521484	0	3e-05
+   235	8.35117789567e-06	0	3e-05
+   236	8.1792295369e-06	0	3e-05
+   237	2.45422371085e-05	0	3e-05
+   238	2.40369195645e-05	0	3e-05
+   239	0.000121196232047	0	3e-05
+   240	0.00011870083728	0	3e-05
+   241	8.92882795105e-06	0	3e-05
+   242	8.87691767811e-06	0	3e-05
+   243	2.62398207431e-05	0	3e-05
+   244	2.60872682221e-05	0	3e-05
+   245	0.00012957936292	0	3e-05
+   246	0.000128826015927	0	3e-05
+   247	1.08439246956e-05	0	3e-05
+   248	1.10970017144e-05	0	3e-05
+   249	3.18678600528e-05	0	3e-05
+   250	3.26115970525e-05	0	3e-05
+   251	0.00015737214866	0	3e-05
+   252	0.000161044923977	0	3e-05
+   253	4.25895761344e-05	0	3e-05
+   254	4.27035491919e-05	0	3e-05
+   255	0.000125161202813	0	3e-05
+   256	0.000125496144659	0	3e-05
+   257	0.000618080013147	0	3e-05
+   258	0.000619734046744	0	3e-05
+   259	4.61695067378e-05	0	3e-05
+   260	4.85331220735e-05	0	3e-05
+   261	0.00013568181532	0	3e-05
+   262	0.00014262795095	0	3e-05
+   263	0.000670033657514	0	3e-05
+   264	0.000704335559979	0	3e-05
+   265	5.46361883527e-05	0	3e-05
+   266	6.04218551803e-05	0	3e-05
+   267	0.000160563492826	0	3e-05
+   268	0.000177566268366	0	3e-05
+   269	0.000792906137461	0	3e-05
+   270	0.000876870459846	0	3e-05
+   271	3.27684501954e-05	0	3e-05
+   272	3.13626303526e-05	0	3e-05
+   273	9.62991192669e-05	0	3e-05
+   274	9.21677298657e-05	0	3e-05
+   275	0.000475551206098	0	3e-05
+   276	0.000455149285037	0	3e-05
+   277	3.40987965572e-05	0	3e-05
+   278	3.29353725147e-05	0	3e-05
+   279	0.000100208709195	0	3e-05
+   280	9.67896662712e-05	0	3e-05
+   281	0.000494857823257	0	3e-05
+   282	0.00047797365903	0	3e-05
+   283	3.75866247155e-05	0	3e-05
+   284	3.69246578337e-05	0	3e-05
+   285	0.000110458652901	0	3e-05
+   286	0.000108513280416	0	3e-05
+   287	0.000545474825469	0	3e-05
+   288	0.000535868051781	0	3e-05
+
+Total elapsed time: 34.369 seconds.

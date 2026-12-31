@@ -1,0 +1,21 @@
+P1G93 sudden live input fault. Independent delayed cut and optional current limit. No LDO regulation, no reverse current
+.step param fin list 9 20
+.step param riseus list 0.1 1 10
+.step param delai list 200n 1u
+.step param plafond list 1.1 2 5
+.step param cout list 4.41u 14.7u
+.step param charge list .003 .503
+.param tr=riseus*1u
+Vin in 0 PWL(0 5 1u 5 {1u+tr} {fin})
+Bpass in out I=if(time<(1u+tr/(fin-5)+delai),limit(V(in,out)/.17,0,plafond),0)
+C1 out 0 {cout}
+Icharge out 0 {charge}
+R123 out comp 1.01k
+R124 comp 0 5.151k
+C106 comp 0 100n
+.save V(in) V(out) V(comp) I(Vin)
+.tran 0 50u 0 3n
+.meas tran pic MAX V(out)
+.meas tran controle MAX V(comp)
+.meas tran courant MAX (-I(Vin))
+.end

@@ -1,0 +1,20 @@
+P1G93 prescribed OCP restart attempts into persistent short, no thermal feedback or cutoff dynamics
+.step param vin list 4.75 5.25
+.step param io list .9 1.1
+.step param cc list .05 2
+.step param rs list .1 .5
+.step param blanc list 100u 176u 300u
+.param cycle=64m+blanc
+Vusb s 0 {vin}
+Rsource s a {rs}
+Vgate g 0 PULSE(0 1 1m 100n 100n {blanc} {cycle} 15)
+Bpass a out I={V(g)*limit(V(a,out)/.17,0,io)}
+Rcc out 0 {cc}
+.tran 0 1 0 100u
+.save V(a) V(g) V(out) I(Vusb)
+.meas tran energie INTEG (V(a,out)*(-I(Vusb)))
+.meas tran coulombs INTEG (-I(Vusb))
+.meas tran duree INTEG V(g)
+.meas tran crete MAX (V(a,out)*(-I(Vusb)))
+.meas tran fin FIND V(g) AT=.995
+.end

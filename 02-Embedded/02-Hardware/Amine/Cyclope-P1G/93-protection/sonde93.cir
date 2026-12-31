@@ -1,0 +1,18 @@
+P1G93 BQ24315 VBAT monitor. Quasi DC threshold under contamination
+.step param haut list 4.30 4.40
+.step param rappel list 99k 101k
+.step param fuite list -10n 10n
+.step param pont list 1G 10Meg 1Meg 100k
+.step param voisin list 0 5.25
+Vpack pack 0 PWL(0 4 100u 4.2 200u 4.3 300u 4.45 400u 4.6)
+R126 pack cap {rappel}
+Vautre ext 0 {voisin}
+Rpar ext cap {pont}
+Ibat cap 0 {fuite}
+Cpar cap 0 10p
+.tran 0 400u 0 100n
+.meas tran normal FIND V(cap) AT=100u
+.meas tran critique FIND V(cap) AT=300u
+.meas tran courant FIND I(R126) AT=100u
+.meas tran detection INTEG if(V(cap)>haut,1,0) FROM 0 TO 400u
+.end

@@ -1,0 +1,17 @@
+P1G93 static hysteresis, output command only; delay handled separately
+.step param haut list 5.71 5.85 6
+.step param hys list .02 .06 .11
+.step param stable list 4.75 5 5.25 5.5 5.65
+Vgen usb 0 PWL(0 0 100u {stable} 200u {stable} 300u 6.3 400u 6.3 500u {stable} 600u {stable} 700u 0 800u {stable})
+Vone un 0 1
+Sov un bloque usb 0 hyst
+.model hyst sw(Ron=1 Roff=1G Vt={haut-hys/2} Vh={hys/2})
+Rload bloque 0 10k
+.save V(usb) V(bloque)
+.tran 0 900u 0 100n
+.meas tran debut find V(bloque) at 150u
+.meas tran defaut find V(bloque) at 350u
+.meas tran retour find V(bloque) at 550u
+.meas tran coupure find V(usb) when V(bloque)=.5 rise=1
+.meas tran liberation find V(usb) when V(bloque)=.5 fall=1
+.end

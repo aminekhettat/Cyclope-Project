@@ -1,0 +1,2187 @@
+LTspice 26.2.1 for Windows
+Circuit: appel93.cir
+Start Time: Thu Dec 31 08:00:39 2026
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Per .tran options, skipping operating point for transient analysis.
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=4.41e-06 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=1.47e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=1.617e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=4.41e-06 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=1.47e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=1.617e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=4.41e-06 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=1.47e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=1.617e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=4.41e-06 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=1.47e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=1.617e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=4.41e-06 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=1.47e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=1.617e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=4.41e-06 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=1.47e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=0.001 cap=1.617e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.17
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=4.41e-06 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=1.47e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=1.617e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=4.41e-06 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=1.47e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=1.617e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=4.41e-06 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=1.47e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=1.617e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=4.41e-06 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=1.47e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=1.617e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=4.41e-06 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=1.47e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=1.617e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=4.41e-06 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=1.47e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=0.001 cap=1.617e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.17
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=4.41e-06 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=1.47e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=1.617e-05 seuil=0.9 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=4.41e-06 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=1.47e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=1.617e-05 seuil=1.1 charge=0.003 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=4.41e-06 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=1.47e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=1.617e-05 seuil=0.9 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=4.41e-06 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=1.47e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=1.617e-05 seuil=1.1 charge=0.103 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=4.41e-06 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=1.47e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=1.617e-05 seuil=0.9 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=4.41e-06 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=1.47e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=0.001 cap=1.617e-05 seuil=1.1 charge=0.503 vin=4.75 ron=0.28
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=4.41e-06 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=1.47e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=1.617e-05 seuil=0.9 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=4.41e-06 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=1.47e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=1.617e-05 seuil=1.1 charge=0.003 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=4.41e-06 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=1.47e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=1.617e-05 seuil=0.9 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=4.41e-06 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=1.47e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=1.617e-05 seuil=1.1 charge=0.103 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=4.41e-06 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=1.47e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=1.617e-05 seuil=0.9 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=4.41e-06 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=4.41e-06 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=4.41e-06 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=4.41e-06 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=4.41e-06 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=1.47e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=1.47e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=1.47e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=1.47e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=1.47e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=1e-05 cap=1.617e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=5e-05 cap=1.617e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.0001 cap=1.617e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.0005 cap=1.617e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+.step tmontee=0.001 cap=1.617e-05 seuil=1.1 charge=0.503 vin=5.25 ron=0.28
+
+Files loaded:
+appel93.cir
+
+
+Measurement: appel
+  step	MAX(-I(Vbus))	FROM	TO
+     1	0.899999976158	0	0.0016
+     2	0.421950012445	0	0.0016
+     3	0.212475001812	0	0.0016
+     4	0.0448950007558	0	0.0016
+     5	0.0239474996924	0	0.0016
+     6	0.899999976158	0	0.0016
+     7	0.899999976158	0	0.0016
+     8	0.701249778271	0	0.0016
+     9	0.1426499933	0	0.0016
+    10	0.0728249996901	0	0.0016
+    11	0.899999976158	0	0.0016
+    12	0.899999976158	0	0.0016
+    13	0.771074354649	0	0.0016
+    14	0.156615003943	0	0.0016
+    15	0.079807497561	0	0.0016
+    16	1.10000002384	0	0.0016
+    17	0.421950012445	0	0.0016
+    18	0.212475001812	0	0.0016
+    19	0.0448950007558	0	0.0016
+    20	0.0239474996924	0	0.0016
+    21	1.10000002384	0	0.0016
+    22	1.10000002384	0	0.0016
+    23	0.701249778271	0	0.0016
+    24	0.1426499933	0	0.0016
+    25	0.0728249996901	0	0.0016
+    26	1.10000002384	0	0.0016
+    27	1.10000002384	0	0.0016
+    28	0.771074354649	0	0.0016
+    29	0.156615003943	0	0.0016
+    30	0.079807497561	0	0.0016
+    31	0.899999976158	0	0.0016
+    32	0.521950006485	0	0.0016
+    33	0.312474995852	0	0.0016
+    34	0.144895002246	0	0.0016
+    35	0.123947501183	0	0.0016
+    36	0.899999976158	0	0.0016
+    37	0.899999976158	0	0.0016
+    38	0.801241278648	0	0.0016
+    39	0.242650002241	0	0.0016
+    40	0.17282499373	0	0.0016
+    41	0.899999976158	0	0.0016
+    42	0.899999976158	0	0.0016
+    43	0.871053040028	0	0.0016
+    44	0.256615012884	0	0.0016
+    45	0.179807499051	0	0.0016
+    46	1.10000002384	0	0.0016
+    47	0.521950006485	0	0.0016
+    48	0.312474995852	0	0.0016
+    49	0.144895002246	0	0.0016
+    50	0.123947501183	0	0.0016
+    51	1.10000002384	0	0.0016
+    52	1.10000002384	0	0.0016
+    53	0.801241278648	0	0.0016
+    54	0.242650002241	0	0.0016
+    55	0.17282499373	0	0.0016
+    56	1.10000002384	0	0.0016
+    57	1.10000002384	0	0.0016
+    58	0.871053040028	0	0.0016
+    59	0.256615012884	0	0.0016
+    60	0.179807499051	0	0.0016
+    61	0.899999976158	0	0.0016
+    62	0.899999976158	0	0.0016
+    63	0.712475001812	0	0.0016
+    64	0.544894993305	0	0.0016
+    65	0.523947477341	0	0.0016
+    66	0.899999976158	0	0.0016
+    67	0.899999976158	0	0.0016
+    68	0.899999976158	0	0.0016
+    69	0.642650008202	0	0.0016
+    70	0.572825014591	0	0.0016
+    71	0.899999976158	0	0.0016
+    72	0.899999976158	0	0.0016
+    73	0.899999976158	0	0.0016
+    74	0.656615018845	0	0.0016
+    75	0.579807519913	0	0.0016
+    76	1.10000002384	0	0.0016
+    77	0.921949923038	0	0.0016
+    78	0.712475001812	0	0.0016
+    79	0.544894993305	0	0.0016
+    80	0.523947477341	0	0.0016
+    81	1.10000002384	0	0.0016
+    82	1.10000002384	0	0.0016
+    83	1.10000002384	0	0.0016
+    84	0.642650008202	0	0.0016
+    85	0.572825014591	0	0.0016
+    86	1.10000002384	0	0.0016
+    87	1.10000002384	0	0.0016
+    88	1.10000002384	0	0.0016
+    89	0.656615018845	0	0.0016
+    90	0.579807519913	0	0.0016
+    91	0.899999976158	0	0.0016
+    92	0.466049998999	0	0.0016
+    93	0.234524995089	0	0.0016
+    94	0.0493049994111	0	0.0016
+    95	0.0261525008827	0	0.0016
+    96	0.899999976158	0	0.0016
+    97	0.899999976158	0	0.0016
+    98	0.774749994278	0	0.0016
+    99	0.157350003719	0	0.0016
+   100	0.0801749974489	0	0.0016
+   101	0.899999976158	0	0.0016
+   102	0.899999976158	0	0.0016
+   103	0.851924955845	0	0.0016
+   104	0.172784999013	0	0.0016
+   105	0.0878925025463	0	0.0016
+   106	1.10000002384	0	0.0016
+   107	0.466049998999	0	0.0016
+   108	0.234524995089	0	0.0016
+   109	0.0493049994111	0	0.0016
+   110	0.0261525008827	0	0.0016
+   111	1.10000002384	0	0.0016
+   112	1.10000002384	0	0.0016
+   113	0.774749994278	0	0.0016
+   114	0.157350003719	0	0.0016
+   115	0.0801749974489	0	0.0016
+   116	1.10000002384	0	0.0016
+   117	1.10000002384	0	0.0016
+   118	0.851924955845	0	0.0016
+   119	0.172784999013	0	0.0016
+   120	0.0878925025463	0	0.0016
+   121	0.899999976158	0	0.0016
+   122	0.566049993038	0	0.0016
+   123	0.334524989128	0	0.0016
+   124	0.149305000901	0	0.0016
+   125	0.12615250051	0	0.0016
+   126	0.899999976158	0	0.0016
+   127	0.899999976158	0	0.0016
+   128	0.874749481678	0	0.0016
+   129	0.257349997759	0	0.0016
+   130	0.18017500639	0	0.0016
+   131	0.899999976158	0	0.0016
+   132	0.899999976158	0	0.0016
+   133	0.899999976158	0	0.0016
+   134	0.272785007954	0	0.0016
+   135	0.187892496586	0	0.0016
+   136	1.10000002384	0	0.0016
+   137	0.566049993038	0	0.0016
+   138	0.334524989128	0	0.0016
+   139	0.149305000901	0	0.0016
+   140	0.12615250051	0	0.0016
+   141	1.10000002384	0	0.0016
+   142	1.10000002384	0	0.0016
+   143	0.874749481678	0	0.0016
+   144	0.257349997759	0	0.0016
+   145	0.18017500639	0	0.0016
+   146	1.10000002384	0	0.0016
+   147	1.10000002384	0	0.0016
+   148	0.951923310757	0	0.0016
+   149	0.272785007954	0	0.0016
+   150	0.187892496586	0	0.0016
+   151	0.899999976158	0	0.0016
+   152	0.899999976158	0	0.0016
+   153	0.734525024891	0	0.0016
+   154	0.549305021763	0	0.0016
+   155	0.52615249157	0	0.0016
+   156	0.899999976158	0	0.0016
+   157	0.899999976158	0	0.0016
+   158	0.899999976158	0	0.0016
+   159	0.657350003719	0	0.0016
+   160	0.580174982548	0	0.0016
+   161	0.899999976158	0	0.0016
+   162	0.899999976158	0	0.0016
+   163	0.899999976158	0	0.0016
+   164	0.672784984112	0	0.0016
+   165	0.587892472744	0	0.0016
+   166	1.10000002384	0	0.0016
+   167	0.966050028801	0	0.0016
+   168	0.734525024891	0	0.0016
+   169	0.549305021763	0	0.0016
+   170	0.52615249157	0	0.0016
+   171	1.10000002384	0	0.0016
+   172	1.10000002384	0	0.0016
+   173	1.10000002384	0	0.0016
+   174	0.657350003719	0	0.0016
+   175	0.580174982548	0	0.0016
+   176	1.10000002384	0	0.0016
+   177	1.10000002384	0	0.0016
+   178	1.10000002384	0	0.0016
+   179	0.672784984112	0	0.0016
+   180	0.587892472744	0	0.0016
+   181	0.899999976158	0	0.0016
+   182	0.421949803829	0	0.0016
+   183	0.212475001812	0	0.0016
+   184	0.0448950007558	0	0.0016
+   185	0.0239474996924	0	0.0016
+   186	0.899999976158	0	0.0016
+   187	0.899999976158	0	0.0016
+   188	0.701235771179	0	0.0016
+   189	0.1426499933	0	0.0016
+   190	0.0728249996901	0	0.0016
+   191	0.899999976158	0	0.0016
+   192	0.899999976158	0	0.0016
+   193	0.771049797535	0	0.0016
+   194	0.156615003943	0	0.0016
+   195	0.079807497561	0	0.0016
+   196	1.10000002384	0	0.0016
+   197	0.421949803829	0	0.0016
+   198	0.212475001812	0	0.0016
+   199	0.0448950007558	0	0.0016
+   200	0.0239474996924	0	0.0016
+   201	1.10000002384	0	0.0016
+   202	1.10000002384	0	0.0016
+   203	0.701235771179	0	0.0016
+   204	0.1426499933	0	0.0016
+   205	0.0728249996901	0	0.0016
+   206	1.10000002384	0	0.0016
+   207	1.10000002384	0	0.0016
+   208	0.771049797535	0	0.0016
+   209	0.156615003943	0	0.0016
+   210	0.079807497561	0	0.0016
+   211	0.899999976158	0	0.0016
+   212	0.521942198277	0	0.0016
+   213	0.312474995852	0	0.0016
+   214	0.144895002246	0	0.0016
+   215	0.123947501183	0	0.0016
+   216	0.899999976158	0	0.0016
+   217	0.899999976158	0	0.0016
+   218	0.800750017166	0	0.0016
+   219	0.242650002241	0	0.0016
+   220	0.17282499373	0	0.0016
+   221	0.899999976158	0	0.0016
+   222	0.899999976158	0	0.0016
+   223	0.87019109726	0	0.0016
+   224	0.256615012884	0	0.0016
+   225	0.179807499051	0	0.0016
+   226	1.10000002384	0	0.0016
+   227	0.521942198277	0	0.0016
+   228	0.312474995852	0	0.0016
+   229	0.144895002246	0	0.0016
+   230	0.123947501183	0	0.0016
+   231	1.10000002384	0	0.0016
+   232	1.10000002384	0	0.0016
+   233	0.800750017166	0	0.0016
+   234	0.242650002241	0	0.0016
+   235	0.17282499373	0	0.0016
+   236	1.10000002384	0	0.0016
+   237	1.10000002384	0	0.0016
+   238	0.87019109726	0	0.0016
+   239	0.256615012884	0	0.0016
+   240	0.179807499051	0	0.0016
+   241	0.899999976158	0	0.0016
+   242	0.899999976158	0	0.0016
+   243	0.712475001812	0	0.0016
+   244	0.544894993305	0	0.0016
+   245	0.523947477341	0	0.0016
+   246	0.899999976158	0	0.0016
+   247	0.899999976158	0	0.0016
+   248	0.899999976158	0	0.0016
+   249	0.642650008202	0	0.0016
+   250	0.572825014591	0	0.0016
+   251	0.899999976158	0	0.0016
+   252	0.899999976158	0	0.0016
+   253	0.899999976158	0	0.0016
+   254	0.656615018845	0	0.0016
+   255	0.579807519913	0	0.0016
+   256	1.10000002384	0	0.0016
+   257	0.921894311905	0	0.0016
+   258	0.712475001812	0	0.0016
+   259	0.544894993305	0	0.0016
+   260	0.523947477341	0	0.0016
+   261	1.10000002384	0	0.0016
+   262	1.10000002384	0	0.0016
+   263	1.10000002384	0	0.0016
+   264	0.642650008202	0	0.0016
+   265	0.572825014591	0	0.0016
+   266	1.10000002384	0	0.0016
+   267	1.10000002384	0	0.0016
+   268	1.10000002384	0	0.0016
+   269	0.656615018845	0	0.0016
+   270	0.579807519913	0	0.0016
+   271	0.899999976158	0	0.0016
+   272	0.466049998999	0	0.0016
+   273	0.234524995089	0	0.0016
+   274	0.0493049994111	0	0.0016
+   275	0.0261525008827	0	0.0016
+   276	0.899999976158	0	0.0016
+   277	0.899999976158	0	0.0016
+   278	0.774747431278	0	0.0016
+   279	0.157350003719	0	0.0016
+   280	0.0801749974489	0	0.0016
+   281	0.899999976158	0	0.0016
+   282	0.899999976158	0	0.0016
+   283	0.851919651031	0	0.0016
+   284	0.172784999013	0	0.0016
+   285	0.0878925025463	0	0.0016
+   286	1.10000002384	0	0.0016
+   287	0.466049998999	0	0.0016
+   288	0.234524995089	0	0.0016
+   289	0.0493049994111	0	0.0016
+   290	0.0261525008827	0	0.0016
+   291	1.10000002384	0	0.0016
+   292	1.10000002384	0	0.0016
+   293	0.774747431278	0	0.0016
+   294	0.157350003719	0	0.0016
+   295	0.0801749974489	0	0.0016
+   296	1.10000002384	0	0.0016
+   297	1.10000002384	0	0.0016
+   298	0.851919651031	0	0.0016
+   299	0.172784999013	0	0.0016
+   300	0.0878925025463	0	0.0016
+   301	0.899999976158	0	0.0016
+   302	0.566049575806	0	0.0016
+   303	0.334524989128	0	0.0016
+   304	0.149305000901	0	0.0016
+   305	0.12615250051	0	0.0016
+   306	0.899999976158	0	0.0016
+   307	0.899999976158	0	0.0016
+   308	0.874660074711	0	0.0016
+   309	0.257349997759	0	0.0016
+   310	0.18017500639	0	0.0016
+   311	0.899999976158	0	0.0016
+   312	0.899999976158	0	0.0016
+   313	0.899999976158	0	0.0016
+   314	0.272785007954	0	0.0016
+   315	0.187892496586	0	0.0016
+   316	1.10000002384	0	0.0016
+   317	0.566049575806	0	0.0016
+   318	0.334524989128	0	0.0016
+   319	0.149305000901	0	0.0016
+   320	0.12615250051	0	0.0016
+   321	1.10000002384	0	0.0016
+   322	1.10000002384	0	0.0016
+   323	0.874660074711	0	0.0016
+   324	0.257349997759	0	0.0016
+   325	0.18017500639	0	0.0016
+   326	1.10000002384	0	0.0016
+   327	1.10000002384	0	0.0016
+   328	0.95173895359	0	0.0016
+   329	0.272785007954	0	0.0016
+   330	0.187892496586	0	0.0016
+   331	0.899999976158	0	0.0016
+   332	0.899999976158	0	0.0016
+   333	0.734525024891	0	0.0016
+   334	0.549305021763	0	0.0016
+   335	0.52615249157	0	0.0016
+   336	0.899999976158	0	0.0016
+   337	0.899999976158	0	0.0016
+   338	0.899999976158	0	0.0016
+   339	0.657350003719	0	0.0016
+   340	0.580174982548	0	0.0016
+   341	0.899999976158	0	0.0016
+   342	0.899999976158	0	0.0016
+   343	0.899999976158	0	0.0016
+   344	0.672784984112	0	0.0016
+   345	0.587892472744	0	0.0016
+   346	1.10000002384	0	0.0016
+   347	0.966047048569	0	0.0016
+   348	0.734525024891	0	0.0016
+   349	0.549305021763	0	0.0016
+   350	0.52615249157	0	0.0016
+   351	1.10000002384	0	0.0016
+   352	1.10000002384	0	0.0016
+   353	1.10000002384	0	0.0016
+   354	0.657350003719	0	0.0016
+   355	0.580174982548	0	0.0016
+   356	1.10000002384	0	0.0016
+   357	1.10000002384	0	0.0016
+   358	1.10000002384	0	0.0016
+   359	0.672784984112	0	0.0016
+   360	0.587892472744	0	0.0016
+
+Measurement: limitation
+  step	INTEG(if((-I(Vbus))>.999*seuil,1,0))	FROM	TO
+     1	2.22227574522e-05	0	0.0016
+     2	0	0	0.0016
+     3	0	0	0.0016
+     4	0	0	0.0016
+     5	0	0	0.0016
+     6	7.48288820697e-05	0	0.0016
+     7	7.34075398491e-05	0	0.0016
+     8	0	0	0.0016
+     9	0	0	0.0016
+    10	0	0	0.0016
+    11	8.22299976571e-05	0	0.0016
+    12	8.11475522797e-05	0	0.0016
+    13	0	0	0.0016
+    14	0	0	0.0016
+    15	0	0	0.0016
+    16	1.78227574522e-05	0	0.0016
+    17	0	0	0.0016
+    18	0	0	0.0016
+    19	0	0	0.0016
+    20	0	0	0.0016
+    21	6.05875405595e-05	0	0.0016
+    22	5.8427539849e-05	0	0.0016
+    23	0	0	0.0016
+    24	0	0	0.0016
+    25	0	0	0.0016
+    26	6.678755299e-05	0	0.0016
+    27	6.49475522797e-05	0	0.0016
+    28	0	0	0.0016
+    29	0	0	0.0016
+    30	0	0	0.0016
+    31	2.28227574522e-05	0	0.0016
+    32	0	0	0.0016
+    33	0	0	0.0016
+    34	0	0	0.0016
+    35	0	0	0.0016
+    36	7.70288820697e-05	0	0.0016
+    37	7.56275398491e-05	0	0.0016
+    38	0	0	0.0016
+    39	0	0	0.0016
+    40	0	0	0.0016
+    41	8.48299976571e-05	0	0.0016
+    42	8.35875522797e-05	0	0.0016
+    43	0	0	0.0016
+    44	0	0	0.0016
+    45	0	0	0.0016
+    46	1.82227574522e-05	0	0.0016
+    47	0	0	0.0016
+    48	0	0	0.0016
+    49	0	0	0.0016
+    50	0	0	0.0016
+    51	6.20075405595e-05	0	0.0016
+    52	6.0007539849e-05	0	0.0016
+    53	0	0	0.0016
+    54	0	0	0.0016
+    55	0	0	0.0016
+    56	6.838755299e-05	0	0.0016
+    57	6.64075522797e-05	0	0.0016
+    58	0	0	0.0016
+    59	0	0	0.0016
+    60	0	0	0.0016
+    61	2.88227574522e-05	0	0.0016
+    62	9.86275667134e-06	0	0.0016
+    63	0	0	0.0016
+    64	0	0	0.0016
+    65	0	0	0.0016
+    66	9.68488820697e-05	0	0.0016
+    67	9.56075398491e-05	0	0.0016
+    68	3.8227538961e-05	0	0.0016
+    69	0	0	0.0016
+    70	0	0	0.0016
+    71	0.000106629997657	0	0.0016
+    72	0.00010540755228	0	0.0016
+    73	4.30075513917e-05	0	0.0016
+    74	0	0	0.0016
+    75	0	0	0.0016
+    76	2.12427574522e-05	0	0.0016
+    77	0	0	0.0016
+    78	0	0	0.0016
+    79	0	0	0.0016
+    80	0	0	0.0016
+    81	7.23875405595e-05	0	0.0016
+    82	7.02075398491e-05	0	0.0016
+    83	2.2047538961e-05	0	0.0016
+    84	0	0	0.0016
+    85	0	0	0.0016
+    86	7.960755299e-05	0	0.0016
+    87	7.77875522797e-05	0	0.0016
+    88	2.52675513917e-05	0	0.0016
+    89	0	0	0.0016
+    90	0	0	0.0016
+    91	2.46486958986e-05	0	0.0016
+    92	0	0	0.0016
+    93	0	0	0.0016
+    94	0	0	0.0016
+    95	0	0	0.0016
+    96	8.30475405764e-05	0	0.0016
+    97	8.18075399336e-05	0	0.0016
+    98	0	0	0.0016
+    99	0	0	0.0016
+   100	0	0	0.0016
+   101	9.13875530069e-05	0	0.0016
+   102	9.03875523642e-05	0	0.0016
+   103	0	0	0.0016
+   104	0	0	0.0016
+   105	0	0	0.0016
+   106	1.98427574708e-05	0	0.0016
+   107	0	0	0.0016
+   108	0	0	0.0016
+   109	0	0	0.0016
+   110	0	0	0.0016
+   111	6.73875405764e-05	0	0.0016
+   112	6.57875399336e-05	0	0.0016
+   113	0	0	0.0016
+   114	0	0	0.0016
+   115	0	0	0.0016
+   116	7.40275530069e-05	0	0.0016
+   117	7.26075523642e-05	0	0.0016
+   118	0	0	0.0016
+   119	0	0	0.0016
+   120	0	0	0.0016
+   121	2.56486958986e-05	0	0.0016
+   122	0	0	0.0016
+   123	0	0	0.0016
+   124	0	0	0.0016
+   125	0	0	0.0016
+   126	8.63875405764e-05	0	0.0016
+   127	8.51875399336e-05	0	0.0016
+   128	0	0	0.0016
+   129	0	0	0.0016
+   130	0	0	0.0016
+   131	9.49875530069e-05	0	0.0016
+   132	9.39875523642e-05	0	0.0016
+   133	3.01275515608e-05	0	0.0016
+   134	0	0	0.0016
+   135	0	0	0.0016
+   136	2.04427574708e-05	0	0.0016
+   137	0	0	0.0016
+   138	0	0	0.0016
+   139	0	0	0.0016
+   140	0	0	0.0016
+   141	6.93875405764e-05	0	0.0016
+   142	6.78075399336e-05	0	0.0016
+   143	0	0	0.0016
+   144	0	0	0.0016
+   145	0	0	0.0016
+   146	7.63875530069e-05	0	0.0016
+   147	7.49875523642e-05	0	0.0016
+   148	0	0	0.0016
+   149	0	0	0.0016
+   150	0	0	0.0016
+   151	3.44486958986e-05	0	0.0016
+   152	1.60427567643e-05	0	0.0016
+   153	0	0	0.0016
+   154	0	0	0.0016
+   155	0	0	0.0016
+   156	0.000115587540576	0	0.0016
+   157	0.000114267539934	0	0.0016
+   158	5.76075391301e-05	0	0.0016
+   159	0	0	0.0016
+   160	0	0	0.0016
+   161	0.000127047553007	0	0.0016
+   162	0.000126007552364	0	0.0016
+   163	6.44675515608e-05	0	0.0016
+   164	0	0	0.0016
+   165	0	0	0.0016
+   166	2.50427574708e-05	0	0.0016
+   167	0	0	0.0016
+   168	0	0	0.0016
+   169	0	0	0.0016
+   170	0	0	0.0016
+   171	8.46075405764e-05	0	0.0016
+   172	8.30275399336e-05	0	0.0016
+   173	3.54075391301e-05	0	0.0016
+   174	0	0	0.0016
+   175	0	0	0.0016
+   176	9.31875530069e-05	0	0.0016
+   177	9.17875523642e-05	0	0.0016
+   178	3.96675515608e-05	0	0.0016
+   179	0	0	0.0016
+   180	0	0	0.0016
+   181	2.15874003128e-05	0	0.0016
+   182	0	0	0.0016
+   183	0	0	0.0016
+   184	0	0	0.0016
+   185	0	0	0.0016
+   186	7.29875941477e-05	0	0.0016
+   187	7.09075929781e-05	0	0.0016
+   188	0	0	0.0016
+   189	0	0	0.0016
+   190	0	0	0.0016
+   191	8.03876016897e-05	0	0.0016
+   192	7.84076005202e-05	0	0.0016
+   193	0	0	0.0016
+   194	0	0	0.0016
+   195	0	0	0.0016
+   196	1.70474003128e-05	0	0.0016
+   197	0	0	0.0016
+   198	0	0	0.0016
+   199	0	0	0.0016
+   200	0	0	0.0016
+   201	5.89875941477e-05	0	0.0016
+   202	5.52275929781e-05	0	0.0016
+   203	0	0	0.0016
+   204	0	0	0.0016
+   205	0	0	0.0016
+   206	6.48276016897e-05	0	0.0016
+   207	6.18076005202e-05	0	0.0016
+   208	0	0	0.0016
+   209	0	0	0.0016
+   210	0	0	0.0016
+   211	2.21874003128e-05	0	0.0016
+   212	0	0	0.0016
+   213	0	0	0.0016
+   214	0	0	0.0016
+   215	0	0	0.0016
+   216	7.50075941477e-05	0	0.0016
+   217	7.30075929781e-05	0	0.0016
+   218	0	0	0.0016
+   219	0	0	0.0016
+   220	0	0	0.0016
+   221	8.26076016897e-05	0	0.0016
+   222	8.06276005202e-05	0	0.0016
+   223	0	0	0.0016
+   224	0	0	0.0016
+   225	0	0	0.0016
+   226	1.74474003128e-05	0	0.0016
+   227	0	0	0.0016
+   228	0	0	0.0016
+   229	0	0	0.0016
+   230	0	0	0.0016
+   231	6.01875941477e-05	0	0.0016
+   232	5.64475929781e-05	0	0.0016
+   233	0	0	0.0016
+   234	0	0	0.0016
+   235	0	0	0.0016
+   236	6.62276016897e-05	0	0.0016
+   237	6.32076005202e-05	0	0.0016
+   238	0	0	0.0016
+   239	0	0	0.0016
+   240	0	0	0.0016
+   241	2.75874003128e-05	0	0.0016
+   242	7.66739914124e-06	0	0.0016
+   243	0	0	0.0016
+   244	0	0	0.0016
+   245	0	0	0.0016
+   246	9.30275941477e-05	0	0.0016
+   247	9.10275929781e-05	0	0.0016
+   248	3.3827591516e-05	0	0.0016
+   249	0	0	0.0016
+   250	0	0	0.0016
+   251	0.00010240760169	0	0.0016
+   252	0.00010044760052	0	0.0016
+   253	3.82275990582e-05	0	0.0016
+   254	0	0	0.0016
+   255	0	0	0.0016
+   256	2.02474003128e-05	0	0.0016
+   257	0	0	0.0016
+   258	0	0	0.0016
+   259	0	0	0.0016
+   260	0	0	0.0016
+   261	6.93475941477e-05	0	0.0016
+   262	6.56275929781e-05	0	0.0016
+   263	1.7267591516e-05	0	0.0016
+   264	0	0	0.0016
+   265	0	0	0.0016
+   266	7.62276016897e-05	0	0.0016
+   267	7.32276005202e-05	0	0.0016
+   268	2.06475990582e-05	0	0.0016
+   269	0	0	0.0016
+   270	0	0	0.0016
+   271	2.39874003407e-05	0	0.0016
+   272	0	0	0.0016
+   273	0	0	0.0016
+   274	0	0	0.0016
+   275	0	0	0.0016
+   276	8.13875941756e-05	0	0.0016
+   277	7.94275931173e-05	0	0.0016
+   278	0	0	0.0016
+   279	0	0	0.0016
+   280	0	0	0.0016
+   281	8.95876017176e-05	0	0.0016
+   282	8.77876006594e-05	0	0.0016
+   283	0	0	0.0016
+   284	0	0	0.0016
+   285	0	0	0.0016
+   286	1.91874003407e-05	0	0.0016
+   287	0	0	0.0016
+   288	0	0	0.0016
+   289	0	0	0.0016
+   290	0	0	0.0016
+   291	6.55875941756e-05	0	0.0016
+   292	6.28875931173e-05	0	0.0016
+   293	0	0	0.0016
+   294	0	0	0.0016
+   295	0	0	0.0016
+   296	7.22076017176e-05	0	0.0016
+   297	6.97476006594e-05	0	0.0016
+   298	0	0	0.0016
+   299	0	0	0.0016
+   300	0	0	0.0016
+   301	2.49874003407e-05	0	0.0016
+   302	0	0	0.0016
+   303	0	0	0.0016
+   304	0	0	0.0016
+   305	0	0	0.0016
+   306	8.44075941756e-05	0	0.0016
+   307	8.26075931173e-05	0	0.0016
+   308	0	0	0.0016
+   309	0	0	0.0016
+   310	0	0	0.0016
+   311	9.29876017176e-05	0	0.0016
+   312	9.11876006594e-05	0	0.0016
+   313	2.70875993367e-05	0	0.0016
+   314	0	0	0.0016
+   315	0	0	0.0016
+   316	1.97874003407e-05	0	0.0016
+   317	0	0	0.0016
+   318	0	0	0.0016
+   319	0	0	0.0016
+   320	0	0	0.0016
+   321	6.75875941756e-05	0	0.0016
+   322	6.47275931173e-05	0	0.0016
+   323	0	0	0.0016
+   324	0	0	0.0016
+   325	0	0	0.0016
+   326	7.43876017176e-05	0	0.0016
+   327	7.19276006594e-05	0	0.0016
+   328	0	0	0.0016
+   329	0	0	0.0016
+   330	0	0	0.0016
+   331	3.31874003407e-05	0	0.0016
+   332	1.42273992807e-05	0	0.0016
+   333	0	0	0.0016
+   334	0	0	0.0016
+   335	0	0	0.0016
+   336	0.000111807594176	0	0.0016
+   337	0.000109827593117	0	0.0016
+   338	5.32475917945e-05	0	0.0016
+   339	0	0	0.0016
+   340	0	0	0.0016
+   341	0.000123007601718	0	0.0016
+   342	0.000121207600659	0	0.0016
+   343	6.00475993367e-05	0	0.0016
+   344	0	0	0.0016
+   345	0	0	0.0016
+   346	2.39874003407e-05	0	0.0016
+   347	0	0	0.0016
+   348	0	0	0.0016
+   349	0	0	0.0016
+   350	0	0	0.0016
+   351	8.16075941756e-05	0	0.0016
+   352	7.88875931173e-05	0	0.0016
+   353	3.11475917945e-05	0	0.0016
+   354	0	0	0.0016
+   355	0	0	0.0016
+   356	8.98076017176e-05	0	0.0016
+   357	8.73476006594e-05	0	0.0016
+   358	3.56075993367e-05	0	0.0016
+   359	0	0	0.0016
+   360	0	0	0.0016
+
+Measurement: final
+  step	V(out)	at
+     1	4.74948978424	0.0015
+     2	4.74948978424	0.0015
+     3	4.74948978424	0.0015
+     4	4.74948978424	0.0015
+     5	4.74948978424	0.0015
+     6	4.74948978424	0.0015
+     7	4.74948978424	0.0015
+     8	4.74948978424	0.0015
+     9	4.74948978424	0.0015
+    10	4.74948978424	0.0015
+    11	4.74948978424	0.0015
+    12	4.74948978424	0.0015
+    13	4.74948978424	0.0015
+    14	4.74948978424	0.0015
+    15	4.74948978424	0.0015
+    16	4.74948978424	0.0015
+    17	4.74948978424	0.0015
+    18	4.74948978424	0.0015
+    19	4.74948978424	0.0015
+    20	4.74948978424	0.0015
+    21	4.74948978424	0.0015
+    22	4.74948978424	0.0015
+    23	4.74948978424	0.0015
+    24	4.74948978424	0.0015
+    25	4.74948978424	0.0015
+    26	4.74948978424	0.0015
+    27	4.74948978424	0.0015
+    28	4.74948978424	0.0015
+    29	4.74948978424	0.0015
+    30	4.74948978424	0.0015
+    31	4.73249006271	0.0015
+    32	4.73249006271	0.0015
+    33	4.73249006271	0.0015
+    34	4.73249006271	0.0015
+    35	4.73249006271	0.0015
+    36	4.73249006271	0.0015
+    37	4.73249006271	0.0015
+    38	4.73249006271	0.0015
+    39	4.73249006271	0.0015
+    40	4.73249006271	0.0015
+    41	4.73249006271	0.0015
+    42	4.73249006271	0.0015
+    43	4.73249006271	0.0015
+    44	4.73249006271	0.0015
+    45	4.73249006271	0.0015
+    46	4.73249006271	0.0015
+    47	4.73249006271	0.0015
+    48	4.73249006271	0.0015
+    49	4.73249006271	0.0015
+    50	4.73249006271	0.0015
+    51	4.73249006271	0.0015
+    52	4.73249006271	0.0015
+    53	4.73249006271	0.0015
+    54	4.73249006271	0.0015
+    55	4.73249006271	0.0015
+    56	4.73249006271	0.0015
+    57	4.73249006271	0.0015
+    58	4.73249006271	0.0015
+    59	4.73249006271	0.0015
+    60	4.73249006271	0.0015
+    61	4.66449022293	0.0015
+    62	4.66449022293	0.0015
+    63	4.66449022293	0.0015
+    64	4.66449022293	0.0015
+    65	4.66449022293	0.0015
+    66	4.66449022293	0.0015
+    67	4.66449022293	0.0015
+    68	4.66449022293	0.0015
+    69	4.66449022293	0.0015
+    70	4.66449022293	0.0015
+    71	4.66449022293	0.0015
+    72	4.66449022293	0.0015
+    73	4.66449022293	0.0015
+    74	4.66449022293	0.0015
+    75	4.66449022293	0.0015
+    76	4.66449022293	0.0015
+    77	4.66449022293	0.0015
+    78	4.66449022293	0.0015
+    79	4.66449022293	0.0015
+    80	4.66449022293	0.0015
+    81	4.66449022293	0.0015
+    82	4.66449022293	0.0015
+    83	4.66449022293	0.0015
+    84	4.66449022293	0.0015
+    85	4.66449022293	0.0015
+    86	4.66449022293	0.0015
+    87	4.66449022293	0.0015
+    88	4.66449022293	0.0015
+    89	4.66449022293	0.0015
+    90	4.66449022293	0.0015
+    91	5.24948978424	0.0015
+    92	5.24948978424	0.0015
+    93	5.24948978424	0.0015
+    94	5.24948978424	0.0015
+    95	5.24948978424	0.0015
+    96	5.24948978424	0.0015
+    97	5.24948978424	0.0015
+    98	5.24948978424	0.0015
+    99	5.24948978424	0.0015
+   100	5.24948978424	0.0015
+   101	5.24948978424	0.0015
+   102	5.24948978424	0.0015
+   103	5.24948978424	0.0015
+   104	5.24948978424	0.0015
+   105	5.24948978424	0.0015
+   106	5.24948978424	0.0015
+   107	5.24948978424	0.0015
+   108	5.24948978424	0.0015
+   109	5.24948978424	0.0015
+   110	5.24948978424	0.0015
+   111	5.24948978424	0.0015
+   112	5.24948978424	0.0015
+   113	5.24948978424	0.0015
+   114	5.24948978424	0.0015
+   115	5.24948978424	0.0015
+   116	5.24948978424	0.0015
+   117	5.24948978424	0.0015
+   118	5.24948978424	0.0015
+   119	5.24948978424	0.0015
+   120	5.24948978424	0.0015
+   121	5.23249006271	0.0015
+   122	5.23249006271	0.0015
+   123	5.23249006271	0.0015
+   124	5.23249006271	0.0015
+   125	5.23249006271	0.0015
+   126	5.23249006271	0.0015
+   127	5.23249006271	0.0015
+   128	5.23249006271	0.0015
+   129	5.23249006271	0.0015
+   130	5.23249006271	0.0015
+   131	5.23249006271	0.0015
+   132	5.23249006271	0.0015
+   133	5.23249006271	0.0015
+   134	5.23249006271	0.0015
+   135	5.23249006271	0.0015
+   136	5.23249006271	0.0015
+   137	5.23249006271	0.0015
+   138	5.23249006271	0.0015
+   139	5.23249006271	0.0015
+   140	5.23249006271	0.0015
+   141	5.23249006271	0.0015
+   142	5.23249006271	0.0015
+   143	5.23249006271	0.0015
+   144	5.23249006271	0.0015
+   145	5.23249006271	0.0015
+   146	5.23249006271	0.0015
+   147	5.23249006271	0.0015
+   148	5.23249006271	0.0015
+   149	5.23249006271	0.0015
+   150	5.23249006271	0.0015
+   151	5.16449022293	0.0015
+   152	5.16449022293	0.0015
+   153	5.16449022293	0.0015
+   154	5.16449022293	0.0015
+   155	5.16449022293	0.0015
+   156	5.16449022293	0.0015
+   157	5.16449022293	0.0015
+   158	5.16449022293	0.0015
+   159	5.16449022293	0.0015
+   160	5.16449022293	0.0015
+   161	5.16449022293	0.0015
+   162	5.16449022293	0.0015
+   163	5.16449022293	0.0015
+   164	5.16449022293	0.0015
+   165	5.16449022293	0.0015
+   166	5.16449022293	0.0015
+   167	5.16449022293	0.0015
+   168	5.16449022293	0.0015
+   169	5.16449022293	0.0015
+   170	5.16449022293	0.0015
+   171	5.16449022293	0.0015
+   172	5.16449022293	0.0015
+   173	5.16449022293	0.0015
+   174	5.16449022293	0.0015
+   175	5.16449022293	0.0015
+   176	5.16449022293	0.0015
+   177	5.16449022293	0.0015
+   178	5.16449022293	0.0015
+   179	5.16449022293	0.0015
+   180	5.16449022293	0.0015
+   181	4.74915981293	0.0015
+   182	4.74915981293	0.0015
+   183	4.74915981293	0.0015
+   184	4.74915981293	0.0015
+   185	4.74915981293	0.0015
+   186	4.74915981293	0.0015
+   187	4.74915981293	0.0015
+   188	4.74915981293	0.0015
+   189	4.74915981293	0.0015
+   190	4.74915981293	0.0015
+   191	4.74915981293	0.0015
+   192	4.74915981293	0.0015
+   193	4.74915981293	0.0015
+   194	4.74915981293	0.0015
+   195	4.74915981293	0.0015
+   196	4.74915981293	0.0015
+   197	4.74915981293	0.0015
+   198	4.74915981293	0.0015
+   199	4.74915981293	0.0015
+   200	4.74915981293	0.0015
+   201	4.74915981293	0.0015
+   202	4.74915981293	0.0015
+   203	4.74915981293	0.0015
+   204	4.74915981293	0.0015
+   205	4.74915981293	0.0015
+   206	4.74915981293	0.0015
+   207	4.74915981293	0.0015
+   208	4.74915981293	0.0015
+   209	4.74915981293	0.0015
+   210	4.74915981293	0.0015
+   211	4.721159935	0.0015
+   212	4.721159935	0.0015
+   213	4.721159935	0.0015
+   214	4.721159935	0.0015
+   215	4.721159935	0.0015
+   216	4.721159935	0.0015
+   217	4.721159935	0.0015
+   218	4.721159935	0.0015
+   219	4.721159935	0.0015
+   220	4.721159935	0.0015
+   221	4.721159935	0.0015
+   222	4.721159935	0.0015
+   223	4.721159935	0.0015
+   224	4.721159935	0.0015
+   225	4.721159935	0.0015
+   226	4.721159935	0.0015
+   227	4.721159935	0.0015
+   228	4.721159935	0.0015
+   229	4.721159935	0.0015
+   230	4.721159935	0.0015
+   231	4.721159935	0.0015
+   232	4.721159935	0.0015
+   233	4.721159935	0.0015
+   234	4.721159935	0.0015
+   235	4.721159935	0.0015
+   236	4.721159935	0.0015
+   237	4.721159935	0.0015
+   238	4.721159935	0.0015
+   239	4.721159935	0.0015
+   240	4.721159935	0.0015
+   241	4.60915994644	0.0015
+   242	4.60915994644	0.0015
+   243	4.60915994644	0.0015
+   244	4.60915994644	0.0015
+   245	4.60915994644	0.0015
+   246	4.60915994644	0.0015
+   247	4.60915994644	0.0015
+   248	4.60915994644	0.0015
+   249	4.60915994644	0.0015
+   250	4.60915994644	0.0015
+   251	4.60915994644	0.0015
+   252	4.60915994644	0.0015
+   253	4.60915994644	0.0015
+   254	4.60915994644	0.0015
+   255	4.60915994644	0.0015
+   256	4.60915994644	0.0015
+   257	4.60915994644	0.0015
+   258	4.60915994644	0.0015
+   259	4.60915994644	0.0015
+   260	4.60915994644	0.0015
+   261	4.60915994644	0.0015
+   262	4.60915994644	0.0015
+   263	4.60915994644	0.0015
+   264	4.60915994644	0.0015
+   265	4.60915994644	0.0015
+   266	4.60915994644	0.0015
+   267	4.60915994644	0.0015
+   268	4.60915994644	0.0015
+   269	4.60915994644	0.0015
+   270	4.60915994644	0.0015
+   271	5.24915981293	0.0015
+   272	5.24915981293	0.0015
+   273	5.24915981293	0.0015
+   274	5.24915981293	0.0015
+   275	5.24915981293	0.0015
+   276	5.24915981293	0.0015
+   277	5.24915981293	0.0015
+   278	5.24915981293	0.0015
+   279	5.24915981293	0.0015
+   280	5.24915981293	0.0015
+   281	5.24915981293	0.0015
+   282	5.24915981293	0.0015
+   283	5.24915981293	0.0015
+   284	5.24915981293	0.0015
+   285	5.24915981293	0.0015
+   286	5.24915981293	0.0015
+   287	5.24915981293	0.0015
+   288	5.24915981293	0.0015
+   289	5.24915981293	0.0015
+   290	5.24915981293	0.0015
+   291	5.24915981293	0.0015
+   292	5.24915981293	0.0015
+   293	5.24915981293	0.0015
+   294	5.24915981293	0.0015
+   295	5.24915981293	0.0015
+   296	5.24915981293	0.0015
+   297	5.24915981293	0.0015
+   298	5.24915981293	0.0015
+   299	5.24915981293	0.0015
+   300	5.24915981293	0.0015
+   301	5.221159935	0.0015
+   302	5.221159935	0.0015
+   303	5.221159935	0.0015
+   304	5.221159935	0.0015
+   305	5.221159935	0.0015
+   306	5.221159935	0.0015
+   307	5.221159935	0.0015
+   308	5.221159935	0.0015
+   309	5.221159935	0.0015
+   310	5.221159935	0.0015
+   311	5.221159935	0.0015
+   312	5.221159935	0.0015
+   313	5.221159935	0.0015
+   314	5.221159935	0.0015
+   315	5.221159935	0.0015
+   316	5.221159935	0.0015
+   317	5.221159935	0.0015
+   318	5.221159935	0.0015
+   319	5.221159935	0.0015
+   320	5.221159935	0.0015
+   321	5.221159935	0.0015
+   322	5.221159935	0.0015
+   323	5.221159935	0.0015
+   324	5.221159935	0.0015
+   325	5.221159935	0.0015
+   326	5.221159935	0.0015
+   327	5.221159935	0.0015
+   328	5.221159935	0.0015
+   329	5.221159935	0.0015
+   330	5.221159935	0.0015
+   331	5.10915994644	0.0015
+   332	5.10915994644	0.0015
+   333	5.10915994644	0.0015
+   334	5.10915994644	0.0015
+   335	5.10915994644	0.0015
+   336	5.10915994644	0.0015
+   337	5.10915994644	0.0015
+   338	5.10915994644	0.0015
+   339	5.10915994644	0.0015
+   340	5.10915994644	0.0015
+   341	5.10915994644	0.0015
+   342	5.10915994644	0.0015
+   343	5.10915994644	0.0015
+   344	5.10915994644	0.0015
+   345	5.10915994644	0.0015
+   346	5.10915994644	0.0015
+   347	5.10915994644	0.0015
+   348	5.10915994644	0.0015
+   349	5.10915994644	0.0015
+   350	5.10915994644	0.0015
+   351	5.10915994644	0.0015
+   352	5.10915994644	0.0015
+   353	5.10915994644	0.0015
+   354	5.10915994644	0.0015
+   355	5.10915994644	0.0015
+   356	5.10915994644	0.0015
+   357	5.10915994644	0.0015
+   358	5.10915994644	0.0015
+   359	5.10915994644	0.0015
+   360	5.10915994644	0.0015
+
+Measurement: energie
+  step	INTEG(V(a,out)*(-I(Vbus)))	FROM	TO
+     1	4.97645571278e-05	0	0.0016
+     2	4.97774921678e-05	0	0.0016
+     3	4.98021246582e-05	0	0.0016
+     4	4.99993361816e-05	0	0.0016
+     5	5.02459001411e-05	0	0.0016
+     6	0.000165875810123	0	0.0016
+     7	0.000165875754737	0	0.0016
+     8	0.000165886580644	0	0.0016
+     9	0.000166083489117	0	0.0016
+    10	0.000166330015266	0	0.0016
+    11	0.000182463124744	0	0.0016
+    12	0.000182463109988	0	0.0016
+    13	0.000182470132836	0	0.0016
+    14	0.000182666947434	0	0.0016
+    15	0.000182913461249	0	0.0016
+    16	4.97625096059e-05	0	0.0016
+    17	4.97774921678e-05	0	0.0016
+    18	4.98021246582e-05	0	0.0016
+    19	4.99993361816e-05	0	0.0016
+    20	5.02459001411e-05	0	0.0016
+    21	0.000165868970458	0	0.0016
+    22	0.000165868920992	0	0.0016
+    23	0.000165886580644	0	0.0016
+    24	0.000166083489117	0	0.0016
+    25	0.000166330015266	0	0.0016
+    26	0.000182455606677	0	0.0016
+    27	0.000182455582568	0	0.0016
+    28	0.000182470132836	0	0.0016
+    29	0.000182666947434	0	0.0016
+    30	0.000182913461249	0	0.0016
+    31	5.30435768191e-05	0	0.0016
+    32	5.34093066341e-05	0	0.0016
+    33	5.41794567038e-05	0	0.0016
+    34	6.03399582647e-05	0	0.0016
+    35	6.80403182224e-05	0	0.0016
+    36	0.000170067227874	0	0.0016
+    37	0.00017006510814	0	0.0016
+    38	0.00017027751622	0	0.0016
+    39	0.000176435587729	0	0.0016
+    40	0.000184136197236	0	0.0016
+    41	0.000186784962436	0	0.0016
+    42	0.000186784190358	0	0.0016
+    43	0.000186864462887	0	0.0016
+    44	0.000193020864209	0	0.0016
+    45	0.000200721300746	0	0.0016
+    46	5.29642520058e-05	0	0.0016
+    47	5.34093066341e-05	0	0.0016
+    48	5.41794567038e-05	0	0.0016
+    49	6.03399582647e-05	0	0.0016
+    50	6.80403182224e-05	0	0.0016
+    51	0.000169803206847	0	0.0016
+    52	0.000169800658649	0	0.0016
+    53	0.00017027751622	0	0.0016
+    54	0.000176435587729	0	0.0016
+    55	0.000184136197236	0	0.0016
+    56	0.000186495041833	0	0.0016
+    57	0.000186493110821	0	0.0016
+    58	0.000186864462887	0	0.0016
+    59	0.000193020864209	0	0.0016
+    60	0.000200721300746	0	0.0016
+    61	0.000121396809846	0	0.0016
+    62	0.000120950822189	0	0.0016
+    63	0.000123096462517	0	0.0016
+    64	0.000141112931073	0	0.0016
+    65	0.000163622581645	0	0.0016
+    66	0.000244197470917	0	0.0016
+    67	0.000244162090805	0	0.0016
+    68	0.000243522122584	0	0.0016
+    69	0.000257361904232	0	0.0016
+    70	0.000279884003083	0	0.0016
+    71	0.000261745857388	0	0.0016
+    72	0.000261706093408	0	0.0016
+    73	0.000261225505765	0	0.0016
+    74	0.000273966785611	0	0.0016
+    75	0.000296491707569	0	0.0016
+    76	0.000120366042276	0	0.0016
+    77	0.000120834410985	0	0.0016
+    78	0.000123096462517	0	0.0016
+    79	0.000141112931073	0	0.0016
+    80	0.000163622581645	0	0.0016
+    81	0.000240718970137	0	0.0016
+    82	0.000240664264122	0	0.0016
+    83	0.000239993345244	0	0.0016
+    84	0.000257361904232	0	0.0016
+    85	0.000279884003083	0	0.0016
+    86	0.000257918332302	0	0.0016
+    87	0.000257862522409	0	0.0016
+    88	0.000257200156602	0	0.0016
+    89	0.000273966785611	0	0.0016
+    90	0.000296491707569	0	0.0016
+    91	6.08006589368e-05	0	0.0016
+    92	6.08215840097e-05	0	0.0016
+    93	6.08652977577e-05	0	0.0016
+    94	6.12151053343e-05	0	0.0016
+    95	6.16524382756e-05	0	0.0016
+    96	0.000202662684787	0	0.0016
+    97	0.000202662647457	0	0.0016
+    98	0.000202674788668	0	0.0016
+    99	0.00020302427093	0	0.0016
+   100	0.000203461554664	0	0.0016
+   101	0.000222928676381	0	0.0016
+   102	0.000222928646927	0	0.0016
+   103	0.000222933365387	0	0.0016
+   104	0.000223282724522	0	0.0016
+   105	0.00022372000474	0	0.0016
+   106	6.07965792628e-05	0	0.0016
+   107	6.08215840097e-05	0	0.0016
+   108	6.08652977577e-05	0	0.0016
+   109	6.12151053343e-05	0	0.0016
+   110	6.16524382756e-05	0	0.0016
+   111	0.000202649147584	0	0.0016
+   112	0.000202649082421	0	0.0016
+   113	0.000202674788668	0	0.0016
+   114	0.00020302427093	0	0.0016
+   115	0.000203461554664	0	0.0016
+   116	0.000222913790946	0	0.0016
+   117	0.000222913751348	0	0.0016
+   118	0.000222933365387	0	0.0016
+   119	0.000223282724522	0	0.0016
+   120	0.00022372000474	0	0.0016
+   121	6.44853621411e-05	0	0.0016
+   122	6.50945171098e-05	0	0.0016
+   123	6.65235349044e-05	0	0.0016
+   124	7.79486774589e-05	0	0.0016
+   125	9.22301001198e-05	0	0.0016
+   126	0.00020822220888	0	0.0016
+   127	0.000208221007087	0	0.0016
+   128	0.000208350244757	0	0.0016
+   129	0.00021977560777	0	0.0016
+   130	0.000234057682896	0	0.0016
+   131	0.000228755050332	0	0.0016
+   132	0.000228754014437	0	0.0016
+   133	0.000228753639137	0	0.0016
+   134	0.000240036476844	0	0.0016
+   135	0.000254318685589	0	0.0016
+   136	6.43221146448e-05	0	0.0016
+   137	6.50945171098e-05	0	0.0016
+   138	6.65235349044e-05	0	0.0016
+   139	7.79486774589e-05	0	0.0016
+   140	9.22301001198e-05	0	0.0016
+   141	0.000207676875104	0	0.0016
+   142	0.000207674534616	0	0.0016
+   143	0.000208350244757	0	0.0016
+   144	0.00021977560777	0	0.0016
+   145	0.000234057682896	0	0.0016
+   146	0.000228155884998	0	0.0016
+   147	0.000228154096101	0	0.0016
+   148	0.000228611436656	0	0.0016
+   149	0.000240036476844	0	0.0016
+   150	0.000254318685589	0	0.0016
+   151	0.000136302924607	0	0.0016
+   152	0.000136016632797	0	0.0016
+   153	0.000140722014495	0	0.0016
+   154	0.000184954495705	0	0.0016
+   155	0.000240225283846	0	0.0016
+   156	0.000293872902156	0	0.0016
+   157	0.000293839926363	0	0.0016
+   158	0.000293437001914	0	0.0016
+   159	0.000327044176945	0	0.0016
+   160	0.000382335431941	0	0.0016
+   161	0.000316391903915	0	0.0016
+   162	0.000316351890737	0	0.0016
+   163	0.000316121474642	0	0.0016
+   164	0.000347339479013	0	0.0016
+   165	0.000402635230885	0	0.0016
+   166	0.000134001033553	0	0.0016
+   167	0.000135176486281	0	0.0016
+   168	0.000140722014495	0	0.0016
+   169	0.000184954495705	0	0.0016
+   170	0.000240225283846	0	0.0016
+   171	0.000286107259038	0	0.0016
+   172	0.000286059553117	0	0.0016
+   173	0.000285598362088	0	0.0016
+   174	0.000327044176945	0	0.0016
+   175	0.000382335431941	0	0.0016
+   176	0.000307847033563	0	0.0016
+   177	0.000307804782707	0	0.0016
+   178	0.000307328723905	0	0.0016
+   179	0.000347339479013	0	0.0016
+   180	0.000402635230885	0	0.0016
+   181	4.97664303272e-05	0	0.0016
+   182	4.97792215098e-05	0	0.0016
+   183	4.98036883941e-05	0	0.0016
+   184	5.0000506129e-05	0	0.0016
+   185	5.02466334678e-05	0	0.0016
+   186	0.000165878248996	0	0.0016
+   187	0.000165878245438	0	0.0016
+   188	0.000165888835232	0	0.0016
+   189	0.000166084814002	0	0.0016
+   190	0.000166330835596	0	0.0016
+   191	0.000182465686385	0	0.0016
+   192	0.000182465666549	0	0.0016
+   193	0.000182472552789	0	0.0016
+   194	0.000182668300319	0	0.0016
+   195	0.000182914296878	0	0.0016
+   196	4.97643451998e-05	0	0.0016
+   197	4.97792215098e-05	0	0.0016
+   198	4.98036883941e-05	0	0.0016
+   199	5.0000506129e-05	0	0.0016
+   200	5.02466334678e-05	0	0.0016
+   201	0.000165871629804	0	0.0016
+   202	0.000165871650918	0	0.0016
+   203	0.000165888835232	0	0.0016
+   204	0.000166084814002	0	0.0016
+   205	0.000166330835596	0	0.0016
+   206	0.000182458378873	0	0.0016
+   207	0.000182458379681	0	0.0016
+   208	0.000182472552789	0	0.0016
+   209	0.000182668300319	0	0.0016
+   210	0.000182914296878	0	0.0016
+   211	5.48838410114e-05	0	0.0016
+   212	5.52299751618e-05	0	0.0016
+   213	5.59491858823e-05	0	0.0016
+   214	6.17015986279e-05	0	0.0016
+   215	6.88907475022e-05	0	0.0016
+   216	0.000171865108303	0	0.0016
+   217	0.000171861192149	0	0.0016
+   218	0.000172063485751	0	0.0016
+   219	0.000177811715679	0	0.0016
+   220	0.000185002792229	0	0.0016
+   221	0.000188577202366	0	0.0016
+   222	0.000188572814103	0	0.0016
+   223	0.000188653419025	0	0.0016
+   224	0.000194398604695	0	0.0016
+   225	0.00020158994713	0	0.0016
+   226	5.48123877828e-05	0	0.0016
+   227	5.52299751618e-05	0	0.0016
+   228	5.59491858823e-05	0	0.0016
+   229	6.17015986279e-05	0	0.0016
+   230	6.88907475022e-05	0	0.0016
+   231	0.000171627065407	0	0.0016
+   232	0.000171620514217	0	0.0016
+   233	0.000172063485751	0	0.0016
+   234	0.000177811715679	0	0.0016
+   235	0.000185002792229	0	0.0016
+   236	0.000188314359985	0	0.0016
+   237	0.000188309407125	0	0.0016
+   238	0.000188653419025	0	0.0016
+   239	0.000194398604695	0	0.0016
+   240	0.00020158994713	0	0.0016
+   241	0.00016506199494	0	0.0016
+   242	0.000164194336158	0	0.0016
+   243	0.000165161605132	0	0.0016
+   244	0.000173226769967	0	0.0016
+   245	0.000183274286103	0	0.0016
+   246	0.000285923201077	0	0.0016
+   247	0.000285815005378	0	0.0016
+   248	0.000284673999182	0	0.0016
+   249	0.000289613192802	0	0.0016
+   250	0.000299700218116	0	0.0016
+   251	0.000303188511477	0	0.0016
+   252	0.000303087103698	0	0.0016
+   253	0.000302204219393	0	0.0016
+   254	0.000306232799671	0	0.0016
+   255	0.000316328820772	0	0.0016
+   256	0.000164242471327	0	0.0016
+   257	0.000164122395175	0	0.0016
+   258	0.000165161605132	0	0.0016
+   259	0.000173226769967	0	0.0016
+   260	0.000183274286103	0	0.0016
+   261	0.000283152040181	0	0.0016
+   262	0.000283004336606	0	0.0016
+   263	0.000281752779612	0	0.0016
+   264	0.000289613192802	0	0.0016
+   265	0.000299700218116	0	0.0016
+   266	0.000300136797523	0	0.0016
+   267	0.000300003374199	0	0.0016
+   268	0.00029878309496	0	0.0016
+   269	0.000306232799671	0	0.0016
+   270	0.000316328820772	0	0.0016
+   271	6.08025693488e-05	0	0.0016
+   272	6.08233646653e-05	0	0.0016
+   273	6.08668714445e-05	0	0.0016
+   274	6.12163062331e-05	0	0.0016
+   275	6.16532115859e-05	0	0.0016
+   276	0.000202665108283	0	0.0016
+   277	0.000202665115526	0	0.0016
+   278	0.000202677130968	0	0.0016
+   279	0.000203025634358	0	0.0016
+   280	0.000203462433653	0	0.0016
+   281	0.000222931240535	0	0.0016
+   282	0.000222931210124	0	0.0016
+   283	0.000222935844021	0	0.0016
+   284	0.00022328412628	0	0.0016
+   285	0.000223720899791	0	0.0016
+   286	6.07983928062e-05	0	0.0016
+   287	6.08233646653e-05	0	0.0016
+   288	6.08668714445e-05	0	0.0016
+   289	6.12163062331e-05	0	0.0016
+   290	6.16532115859e-05	0	0.0016
+   291	0.000202651775856	0	0.0016
+   292	0.000202651777257	0	0.0016
+   293	0.000202677130968	0	0.0016
+   294	0.000203025634358	0	0.0016
+   295	0.000203462433653	0	0.0016
+   296	0.000222916533572	0	0.0016
+   297	0.000222916508383	0	0.0016
+   298	0.000222935844021	0	0.0016
+   299	0.00022328412628	0	0.0016
+   300	0.000223720899791	0	0.0016
+   301	6.63305016613e-05	0	0.0016
+   302	6.69201466628e-05	0	0.0016
+   303	6.83009174218e-05	0	0.0016
+   304	7.93359256399e-05	0	0.0016
+   305	9.31270439777e-05	0	0.0016
+   306	0.000210009101981	0	0.0016
+   307	0.000210006195787	0	0.0016
+   308	0.000210146047372	0	0.0016
+   309	0.000221185055546	0	0.0016
+   310	0.000234980415776	0	0.0016
+   311	0.000230535798581	0	0.0016
+   312	0.000230531693868	0	0.0016
+   313	0.000230526488765	0	0.0016
+   314	0.000241448602043	0	0.0016
+   315	0.00025524481963	0	0.0016
+   316	6.61716536993e-05	0	0.0016
+   317	6.69201466628e-05	0	0.0016
+   318	6.83009174218e-05	0	0.0016
+   319	7.93359256399e-05	0	0.0016
+   320	9.31270439777e-05	0	0.0016
+   321	0.000209492508185	0	0.0016
+   322	0.000209485803731	0	0.0016
+   323	0.000210146047372	0	0.0016
+   324	0.000221185055546	0	0.0016
+   325	0.000234980415776	0	0.0016
+   326	0.000229966010298	0	0.0016
+   327	0.000229960782275	0	0.0016
+   328	0.000230412018512	0	0.0016
+   329	0.000241448602043	0	0.0016
+   330	0.00025524481963	0	0.0016
+   331	0.000179819024649	0	0.0016
+   332	0.000179229849945	0	0.0016
+   333	0.000182947994732	0	0.0016
+   334	0.000217661253733	0	0.0016
+   335	0.000260996002058	0	0.0016
+   336	0.000335087202052	0	0.0016
+   337	0.00033499089244	0	0.0016
+   338	0.000334237031035	0	0.0016
+   339	0.000360023855553	0	0.0016
+   340	0.000403422632827	0	0.0016
+   341	0.0003572669851	0	0.0016
+   342	0.000357177232821	0	0.0016
+   343	0.000356711853943	0	0.0016
+   344	0.000380351432299	0	0.0016
+   345	0.000423763463738	0	0.0016
+   346	0.000177733336526	0	0.0016
+   347	0.000178559071978	0	0.0016
+   348	0.000182947994732	0	0.0016
+   349	0.000217661253733	0	0.0016
+   350	0.000260996002058	0	0.0016
+   351	0.000328200865397	0	0.0016
+   352	0.000328069722897	0	0.0016
+   353	0.000327191082303	0	0.0016
+   354	0.000360023855553	0	0.0016
+   355	0.000403422632827	0	0.0016
+   356	0.000349686621706	0	0.0016
+   357	0.000349569016498	0	0.0016
+   358	0.000348698775817	0	0.0016
+   359	0.000380351432299	0	0.0016
+   360	0.000423763463738	0	0.0016
+
+Total elapsed time: 22.716 seconds.
