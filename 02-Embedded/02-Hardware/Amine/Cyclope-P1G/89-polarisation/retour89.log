@@ -1,0 +1,752 @@
+LTspice 26.2.1 for Windows
+Circuit: retour89.cir
+Start Time: Thu Dec 31 07:19:17 2026
+
+.step actif=0 panne=0 haut=3 charge=10000
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=0 haut=3 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=1 haut=3 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=1 haut=3 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=2 haut=3 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=2 haut=3 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=3 haut=3 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=3 haut=3 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=0 haut=4.4 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=0 haut=4.4 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=1 haut=4.4 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=1 haut=4.4 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=2 haut=4.4 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=2 haut=4.4 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=3 haut=4.4 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=3 haut=4.4 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=0 haut=5.25 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=0 haut=5.25 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=1 haut=5.25 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=1 haut=5.25 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=2 haut=5.25 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=2 haut=5.25 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=3 haut=5.25 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=3 haut=5.25 charge=10000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=0 haut=3 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=0 haut=3 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=1 haut=3 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=1 haut=3 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=2 haut=3 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=2 haut=3 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=3 haut=3 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=3 haut=3 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=0 haut=4.4 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=0 haut=4.4 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=1 haut=4.4 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=1 haut=4.4 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=2 haut=4.4 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=2 haut=4.4 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=3 haut=4.4 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=3 haut=4.4 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=0 haut=5.25 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=0 haut=5.25 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=1 haut=5.25 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=1 haut=5.25 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=2 haut=5.25 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=2 haut=5.25 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=3 haut=5.25 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=3 haut=5.25 charge=100000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=0 haut=3 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=0 haut=3 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=1 haut=3 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=1 haut=3 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=2 haut=3 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=2 haut=3 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=3 haut=3 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=3 haut=3 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=0 haut=4.4 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=0 haut=4.4 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=1 haut=4.4 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=1 haut=4.4 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=2 haut=4.4 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=2 haut=4.4 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=3 haut=4.4 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=3 haut=4.4 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=0 haut=5.25 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=0 haut=5.25 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=1 haut=5.25 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=1 haut=5.25 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=2 haut=5.25 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=2 haut=5.25 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=0 panne=3 haut=5.25 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step actif=1 panne=3 haut=5.25 charge=1000000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+retour89.cir
+
+
+Measurement: sysmax
+  step	MAX(V(sys))	FROM	TO
+     1	3.00214719772	0	30
+     2	0.291104584932	0	30
+     3	3.00188684464	0	30
+     4	5.99955201324e-05	0	30
+     5	3.00188684464	0	30
+     6	5.99949198659e-05	0	30
+     7	3.00213623047	0	30
+     8	0.00379591993988	0	30
+     9	4.40299415588	0	30
+    10	0.42695337534	0	30
+    11	4.4027671814	0	30
+    12	8.79934304976e-05	0	30
+    13	4.4027671814	0	30
+    14	8.79925501067e-05	0	30
+    15	4.40313005447	0	30
+    16	0.0055673494935	0	30
+    17	5.25362682343	0	30
+    18	0.509433031082	0	30
+    19	5.25330162048	0	30
+    20	0.00010499216296	0	30
+    21	5.25330162048	0	30
+    22	0.000104991107946	0	30
+    23	5.25371456146	0	30
+    24	0.00664285989478	0	30
+    25	3.00217437744	0	30
+    26	1.55390918255	0	30
+    27	3.00191354752	0	30
+    28	0.000599365623202	0	30
+    29	3.00191354752	0	30
+    30	0.000599306076765	0	30
+    31	3.00216341019	0	30
+    32	0.0146967833862	0	30
+    33	4.40303421021	0	30
+    34	2.27906680107	0	30
+    35	4.40280628204	0	30
+    36	0.000879069557413	0	30
+    37	4.40280628204	0	30
+    38	0.000878982245922	0	30
+    39	4.40316963196	0	30
+    40	0.0215552821755	0	30
+    41	5.2536740303	0	30
+    42	2.71934103966	0	30
+    43	5.25334835052	0	30
+    44	0.00104888982605	0	30
+    45	5.25334835052	0	30
+    46	0.00104878563434	0	30
+    47	5.25376224518	0	30
+    48	0.025719370693	0	30
+    49	3.00217723846	0	30
+    50	2.99811720848	0	30
+    51	3.00191640854	0	30
+    52	0.00427072541788	0	30
+    53	3.00191640854	0	30
+    54	0.00426920503378	0	30
+    55	3.00216627121	0	30
+    56	0.0215827394277	0	30
+    57	4.40303850174	0	30
+    58	4.39723873138	0	30
+    59	4.40281057358	0	30
+    60	0.00626373104751	0	30
+    61	4.40281057358	0	30
+    62	0.00626150099561	0	30
+    63	4.40317392349	0	30
+    64	0.0316546857357	0	30
+    65	5.25367927551	0	30
+    66	5.24670505524	0	30
+    67	5.25335359573	0	30
+    68	0.00747377006337	0	30
+    69	5.25335359573	0	30
+    70	0.00747110880911	0	30
+    71	5.25376749039	0	30
+    72	0.0377697944641	0	30
+
+Measurement: busmax
+  step	MAX(V(bus))	FROM	TO
+     1	0.185723438859	0	30
+     2	3.0034828186	0	30
+     3	3.6843423004e-05	0	30
+     4	3.0034828186	0	30
+     5	3.68436485587e-05	0	30
+     6	3.0034828186	0	30
+     7	0.00250081415288	0	30
+     8	3.0034763813	0	30
+     9	0.272394359112	0	30
+    10	4.40515470505	0	30
+    11	5.40370201634e-05	0	30
+    12	4.40515470505	0	30
+    13	5.40373512194e-05	0	30
+    14	4.40515470505	0	30
+    15	0.00366786075756	0	30
+    16	4.40514564514	0	30
+    17	0.325016021729	0	30
+    18	5.25026750565	0	30
+    19	6.44759929855e-05	0	30
+    20	5.24993276596	0	30
+    21	6.44763858872e-05	0	30
+    22	5.24993276596	0	30
+    23	0.00437642494217	0	30
+    24	5.24991226196	0	30
+    25	0.185725107789	0	30
+    26	3.0034828186	0	30
+    27	3.68435903511e-05	0	30
+    28	3.0034828186	0	30
+    29	3.68438159057e-05	0	30
+    30	3.0034828186	0	30
+    31	0.00250083650462	0	30
+    32	3.0034763813	0	30
+    33	0.272396832705	0	30
+    34	4.40515470505	0	30
+    35	5.4037263908e-05	0	30
+    36	4.40515470505	0	30
+    37	5.4037594964e-05	0	30
+    38	4.40515470505	0	30
+    39	0.00366789358668	0	30
+    40	4.40514564514	0	30
+    41	0.325018942356	0	30
+    42	5.25026750565	0	30
+    43	6.44762767479e-05	0	30
+    44	5.24993276596	0	30
+    45	6.44766769256e-05	0	30
+    46	5.24993276596	0	30
+    47	0.00437646405771	0	30
+    48	5.24991226196	0	30
+    49	0.185725286603	0	30
+    50	3.0034828186	0	30
+    51	3.68436085409e-05	0	30
+    52	3.0034828186	0	30
+    53	3.68438340956e-05	0	30
+    54	3.0034828186	0	30
+    55	0.00250083906576	0	30
+    56	3.0034763813	0	30
+    57	0.272397100925	0	30
+    58	4.40515470505	0	30
+    59	5.40372893738e-05	0	30
+    60	4.40515470505	0	30
+    61	5.40376204299e-05	0	30
+    62	4.40515470505	0	30
+    63	0.00366789707914	0	30
+    64	4.40514564514	0	30
+    65	0.325019270182	0	30
+    66	5.25026750565	0	30
+    67	6.44763131277e-05	0	30
+    68	5.24993276596	0	30
+    69	6.44767060294e-05	0	30
+    70	5.24993276596	0	30
+    71	0.00437646824867	0	30
+    72	5.24991226196	0	30
+
+Measurement: isys
+  step	MAX(-I(R42))	FROM	TO
+     1	0	0	30
+     2	3.22734449583e-05	0	30
+     3	0	0	30
+     4	3.00320346369e-09	0	30
+     5	0	0	30
+     6	3.00320346369e-09	0	30
+     7	0	0	30
+     8	4.58121519387e-07	0	30
+     9	0	0	30
+    10	4.73348954984e-05	0	30
+    11	0	0	30
+    12	4.40474501318e-09	0	30
+    13	0	0	30
+    14	4.40474501318e-09	0	30
+    15	0	0	30
+    16	6.71918883199e-07	0	30
+    17	0	0	30
+    18	5.64160254726e-05	0	30
+    19	0	0	30
+    20	5.24944399061e-09	0	30
+    21	0	0	30
+    22	5.24944399061e-09	0	30
+    23	0	0	30
+    24	8.00740110662e-07	0	30
+    25	0	0	30
+    26	3.22734449583e-05	0	30
+    27	0	0	30
+    28	3.00320346369e-09	0	30
+    29	0	0	30
+    30	3.00320346369e-09	0	30
+    31	0	0	30
+    32	4.58121519387e-07	0	30
+    33	0	0	30
+    34	4.73348954984e-05	0	30
+    35	0	0	30
+    36	4.40474501318e-09	0	30
+    37	0	0	30
+    38	4.40474501318e-09	0	30
+    39	0	0	30
+    40	6.71918883199e-07	0	30
+    41	0	0	30
+    42	5.64160254726e-05	0	30
+    43	0	0	30
+    44	5.24944399061e-09	0	30
+    45	0	0	30
+    46	5.24944399061e-09	0	30
+    47	0	0	30
+    48	8.00740110662e-07	0	30
+    49	0	0	30
+    50	3.22734449583e-05	0	30
+    51	0	0	30
+    52	3.00320346369e-09	0	30
+    53	0	0	30
+    54	3.00320346369e-09	0	30
+    55	0	0	30
+    56	4.58121519387e-07	0	30
+    57	0	0	30
+    58	4.73348954984e-05	0	30
+    59	0	0	30
+    60	4.40474501318e-09	0	30
+    61	0	0	30
+    62	4.40474501318e-09	0	30
+    63	0	0	30
+    64	6.71918883199e-07	0	30
+    65	0	0	30
+    66	5.64160254726e-05	0	30
+    67	0	0	30
+    68	5.24944399061e-09	0	30
+    69	0	0	30
+    70	5.24944399061e-09	0	30
+    71	0	0	30
+    72	8.00740110662e-07	0	30
+
+Measurement: ibus
+  step	MAX(-I(R44))	FROM	TO
+     1	3.22573214362e-05	0	30
+     2	0	0	30
+     3	3.00160740707e-09	0	30
+     4	0	0	30
+     5	3.00160740707e-09	0	30
+     6	0	0	30
+     7	4.57865724002e-07	0	30
+     8	0	0	30
+     9	4.73091240565e-05	0	30
+    10	0	0	30
+    11	4.40235758958e-09	0	30
+    12	0	0	30
+    13	4.40235758958e-09	0	30
+    14	0	0	30
+    15	6.715358154e-07	0	30
+    16	0	0	30
+    17	5.64487927477e-05	0	30
+    18	0	0	30
+    19	5.25281285135e-09	0	30
+    20	0	0	30
+    21	5.25281285135e-09	0	30
+    22	0	0	30
+    23	8.01263752237e-07	0	30
+    24	0	0	30
+    25	3.22576124745e-05	0	30
+    26	0	0	30
+    27	3.00163405242e-09	0	30
+    28	0	0	30
+    29	3.00163405242e-09	0	30
+    30	0	0	30
+    31	4.5786984515e-07	0	30
+    32	0	0	30
+    33	4.7309553338e-05	0	30
+    34	0	0	30
+    35	4.40239666943e-09	0	30
+    36	0	0	30
+    37	4.40239666943e-09	0	30
+    38	0	0	30
+    39	6.71541840802e-07	0	30
+    40	0	0	30
+    41	5.64493020647e-05	0	30
+    42	0	0	30
+    43	5.25285948072e-09	0	30
+    44	0	0	30
+    45	5.25285948072e-09	0	30
+    46	0	0	30
+    47	8.01270971351e-07	0	30
+    48	0	0	30
+    49	3.22576415783e-05	0	30
+    50	0	0	30
+    51	3.001636939e-09	0	30
+    52	0	0	30
+    53	3.00163716105e-09	0	30
+    54	0	0	30
+    55	4.57870299897e-07	0	30
+    56	0	0	30
+    57	4.73096006317e-05	0	30
+    58	0	0	30
+    59	4.40240111033e-09	0	30
+    60	0	0	30
+    61	4.40240111033e-09	0	30
+    62	0	0	30
+    63	6.71542522923e-07	0	30
+    64	0	0	30
+    65	5.64493566344e-05	0	30
+    66	0	0	30
+    67	5.25286480979e-09	0	30
+    68	0	0	30
+    69	5.25286480979e-09	0	30
+    70	0	0	30
+    71	8.01271767159e-07	0	30
+    72	0	0	30
+
+Measurement: borne
+  step	MAX(V(vc))	FROM	TO
+     1	0.155782669783	0	30
+     2	2.51642775536	0	30
+     3	3.09038368869e-05	0	30
+     4	2.51643228531	0	30
+     5	3.09040296997e-05	0	30
+     6	2.51643228531	0	30
+     7	0.00209765415639	0	30
+     8	2.5164270401	0	30
+     9	0.228481262922	0	30
+    10	3.69071435928	0	30
+    11	4.53256288893e-05	0	30
+    12	3.69073295593	0	30
+    13	4.53259090136e-05	0	30
+    14	3.69073295593	0	30
+    15	0.00307655939832	0	30
+    16	3.6907248497	0	30
+    17	0.272619694471	0	30
+    18	4.4038643837	0	30
+    19	5.4081716371e-05	0	30
+    20	4.40384960175	0	30
+    21	5.40820474271e-05	0	30
+    22	4.40384960175	0	30
+    23	0.00367089454085	0	30
+    24	4.4038438797	0	30
+    25	0.155784070492	0	30
+    26	2.51642775536	0	30
+    27	3.0903978768e-05	0	30
+    28	2.51643228531	0	30
+    29	3.09041679429e-05	0	30
+    30	2.51643228531	0	30
+    31	0.00209767278284	0	30
+    32	2.5164270401	0	30
+    33	0.228483319283	0	30
+    34	3.69071435928	0	30
+    35	4.53258326161e-05	0	30
+    36	3.69073295593	0	30
+    37	4.53261127404e-05	0	30
+    38	3.69073295593	0	30
+    39	0.00307658687234	0	30
+    40	3.6907248497	0	30
+    41	0.272622138262	0	30
+    42	4.4038643837	0	30
+    43	5.40819601156e-05	0	30
+    44	4.40384960175	0	30
+    45	5.40822911717e-05	0	30
+    46	4.40384960175	0	30
+    47	0.00367092736997	0	30
+    48	4.4038438797	0	30
+    49	0.155784234405	0	30
+    50	2.51642775536	0	30
+    51	3.090399332e-05	0	30
+    52	2.51643228531	0	30
+    53	3.09041824949e-05	0	30
+    54	2.51643228531	0	30
+    55	0.00209767487831	0	30
+    56	2.5164270401	0	30
+    57	0.2284835428	0	30
+    58	3.69071435928	0	30
+    59	4.53258544439e-05	0	30
+    60	3.69073295593	0	30
+    61	4.53261345683e-05	0	30
+    62	3.69073295593	0	30
+    63	0.00307658989914	0	30
+    64	3.6907248497	0	30
+    65	0.272622406483	0	30
+    66	4.4038643837	0	30
+    67	5.40819855814e-05	0	30
+    68	4.40384960175	0	30
+    69	5.40823202755e-05	0	30
+    70	4.40384960175	0	30
+    71	0.00367093109526	0	30
+    72	4.4038438797	0	30
+
+Measurement: grille
+  step	V(inh)	at
+     1	1.5928081274	29
+     2	1.64548814297	29
+     3	0.000176415604074	29
+     4	2.99967193604	29
+     5	2.9996907711	29
+     6	0.000199564077775	29
+     7	0.021309863776	29
+     8	0.0213189218193	29
+     9	2.33611869812	29
+    10	2.41338253021	29
+    11	0.000258742889855	29
+    12	4.39951896667	29
+    13	4.39954662323	29
+    14	0.000292693963274	29
+    15	0.0312544666231	29
+    16	0.0312677510083	29
+    17	2.78741431236	29
+    18	2.87960410118	29
+    19	0.000308727321681	29
+    20	5.24942588806	29
+    21	5.24945878983	29
+    22	0.00034923714702	29
+    23	0.0372922606766	29
+    24	0.0373081155121	29
+    25	1.59282243252	29
+    26	2.27687621117	29
+    27	0.000176417030161	29
+    28	2.99967193604	29
+    29	2.99971795082	29
+    30	0.000738695971111	29
+    31	0.0213100556284	29
+    32	0.0213962905109	29
+    33	2.33613967896	29
+    34	3.33941841125	29
+    35	0.000258744985331	29
+    36	4.39951896667	29
+    37	4.39958620071	29
+    38	0.00108342073821	29
+    39	0.0312547497451	29
+    40	0.0313812270761	29
+    41	2.78743934631	29
+    42	3.98453330994	29
+    43	0.000308729795506	29
+    44	5.24942588806	29
+    45	5.2495059967	29
+    46	0.00129271799948	29
+    47	0.0372925959527	29
+    48	0.0374435074627	29
+    49	1.59282410145	29
+    50	2.99875869301	29
+    51	0.000176417190232	29
+    52	2.99967217445	29
+    53	2.99972081184	29
+    54	0.00426628461153	29
+    55	0.0213100761175	29
+    56	0.0214451625943	29
+    57	2.33614206314	29
+    58	4.39817936227	29
+    59	0.000258745218161	29
+    60	4.39951944351	29
+    61	4.39959049225	29
+    62	0.00625721738732	29
+    63	0.0312547795475	29
+    64	0.0314529053867	29
+    65	2.78744220734	29
+    66	5.24782752991	29
+    67	0.000308730086545	29
+    68	5.2494263649	29
+    69	5.24951171875	29
+    70	0.00746599815061	29
+    71	0.0372926332057	29
+    72	0.0375290364027	29
+
+Total elapsed time: 15.010 seconds.

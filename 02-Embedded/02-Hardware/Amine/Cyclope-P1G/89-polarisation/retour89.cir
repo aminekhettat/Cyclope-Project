@@ -1,0 +1,28 @@
+P1G89 cross supply from split pullup. No USB input, SYS applied or USB protected applied with SYS disabled.
+.step param actif list 0 1
+.step param panne list 0 1 2 3
+.step param haut list 3 4.4 5.25
+.step param charge list 10k 100k 1G
+.param rs=46.53k
+Vsource rail 0 PWL(0 0 10u 0 110u {haut})
+Rsys rail sys {if(actif,1G,.1)}
+Rusb rail bus {if(actif,.1,1G)}
+R42 sys inh {if(panne==1,1G,rs)}
+R44 bus inh {if(panne==2,1G,rs)}
+Rligne inh 0 {if(panne==3,335,1G)}
+Csys sys 0 42.1u
+Cbus bus 0 10u
+Rdis sys 0 {charge}
+R123 bus vc 990
+R124 vc 0 5151
+C106 vc 0 100n
+* Other protected loads omitted to bound passive rise
+.tran 0 30 0 1m
+.save V(bus) V(sys) V(vc) V(inh) I(R42) I(R44)
+.meas tran sysmax MAX V(sys)
+.meas tran busmax MAX V(bus)
+.meas tran isys MAX -I(R42)
+.meas tran ibus MAX -I(R44)
+.meas tran borne MAX V(vc)
+.meas tran grille FIND V(inh) AT=29
+.end

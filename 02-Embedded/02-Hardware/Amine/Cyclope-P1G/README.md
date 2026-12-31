@@ -125,5 +125,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |86 · [Isolement de RUN](86-isolement/README.md)|Deux cartes KiCad, Blender et 708 cas LTspice|D5 limite le retour de courant. Vérifier le front de 5 µs et la marge de marche à froid.|
 |87 · [Blocage accéléré](87-marges/README.md)|Deux cartes KiCad, Blender et 856 cas LTspice|Variante écartée. Défaut C42 et charge de R27.|
 |88 · [Impulsions de commande](88-impulsion/README.md)|Deux cartes KiCad, Blender et 1 264 cas LTspice|88B est la base de mesure. Vérifier les reprises rapides et le maintien sous fuite.|
+|89 · [Double rappel](89-polarisation/README.md)|Deux cartes KiCad, Blender et 818 cas LTspice|Variante rejetée. Retour entre VBUS et SYS et échec sur montée simultanée.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

@@ -1,0 +1,75 @@
+P1G89 interrupted battery. USB before SYS. Simplified high Z unpowered output and optional clamp.
+.step param lag list 0 200u 2m
+.param iso=1
+.step param pente list 1u 5u 50u
+.step param fuite list 1k 10k 100Meg
+.step param coin list 0 1
+.param rappel=47k
+.param amort=22
+.step param retard list 0 50u 500u
+R44 bus inh 47470
+.param capa=1.05n
+.param diodes=1
+.param mode=0 cgfac=3 cv=if(coin,.25,1.38)
+Vusb usb 0 PWL(0 0 10u 0 10.02u 5.25)
+Vbus bus 0 PWL(0 0 {10u+retard} 0 {10u+retard+100u} 4.4)
+Vg g 0 0
+Vsys sys 0 PWL(0 0 {10u+lag} 0 {10u+lag+pente} 4.4)
+* AON charging only via diode and idealised LDO with no reverse current
+Ba reg 0 V=limit(V(sys)-.15,0,2.8)
+Dldo reg aon ldo
+.model ldo D(Ron=.4 Roff=1G Vfwd=.001)
+Caon aon 0 {2.2u*cv}
+Rdis aon 0 10k
+Dhi r mid diode
+Rhi mid aon {if(diodes,1,1G)}
+.model diode D(Is=10n N=1.4 Rs=2)
+Soff r 0 aon 0 running
+.model running SW(Ron=120 Roff=1G Vt=2.1 Vh=.1)
+R28 r gate {if(mode==9,1G,4747)}
+R29 gate g 99k
+Cg gate g {305p*cgfac}
+Cgd gate sh {34p*cgfac}
+Csh sh g 13p
+R27 sh fil 333.3
+Rwire fil inh {if(mode==2,1G,2)}
+Cwire inh 0 60p
+M1 sh gate g g mcl L=1u W=1u
+.model mcl NMOS(level=1 Vto={if(coin,1.2,.6)} Kp=10 Rd=.008 Rs=.008)
+Rds sh g {if(mode==5,.1,1G)}
+R42 sys inh {if(mode==4,1G,1.01*rappel)}
+Rfail inh 0 {if(mode==8,1000,1G)}
+Cin inh 0 {55.3p*cgfac}
+Cback inh dr {5.37p*cgfac}
+Cdr dr 0 4.31p
+M2 dr inh 0 0 petit L=1u W=1u
+.model petit NMOS(level=1 Vto={if(coin,1,.45)} Kp=2 Rd=.04 Rs=.04)
+Rstuck dr 0 {if(mode==6,.1,1G)}
+R43 en dr {amort*1.01}
+R7 r x 333.3
+D5 x a isolement
+.model isolement D(Is=5n Rs=3 N=1.5 Cjo=3p)
+Rpass x a {if(iso,1G,.001)}
+C4 a g {1n*1.05}
+R9 a g 10100
+Rligne a b {if(mode==1,1G,2)}
+Lligne b en 60n
+R41 en 0 10100
+C41 en 0 {capa}
+Rhum usb en {fuite}
+Chum usb en 50p
+Ien 0 en .2u
+.options plotwinsize=100
+.tran 0 2.1m 0 500n
+.options method=gear
+.save V(en) V(sys) V(r) V(inh) V(aon) I(Rhi) I(R43)
+.meas tran uvmax MAX if(V(sys)>1.2,V(en),0)
+.meas tran pic MAX V(en)
+.meas tran expose MAX if(V(sys)>1.6,V(en),0)
+.meas tran incertain INTEG if(V(sys)>1.6 & V(en)>.4,1,0)
+.meas tran risque INTEG if(V(sys)>1.6 & V(en)>1.2,1,0)
+.meas tran retour MAX I(Rhi)
+.meas tran avant MAX if(V(sys)<.1,V(aon),0)
+.meas tran pointe MAX abs(I(R43))
+.meas tran fin FIND V(en) AT=2.09m
+.end
