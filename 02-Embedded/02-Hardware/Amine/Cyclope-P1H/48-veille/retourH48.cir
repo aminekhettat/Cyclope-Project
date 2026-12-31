@@ -1,0 +1,37 @@
+* Channel and intrinsic diode hypotheses, no clamping in switch IC. Reverse stimulus limited by 220 ohm.
+.step temp list -20 25 70
+.step param rail 0 2 1
+.step param etat 0 2 1
+.param s=if(rail==2,1.455,2.716)
+.param conso=table(rail,0,12.8m,1,35m,2,80m)
+.param test=if(etat==0,1,0)
+.param ron=.05*(1+.004*(temp-25))
+.param r=if(etat==1,1G,ron)
+Vbus p 0 {s*test}
+Vret q 0 {s*(1-test)}
+* PMOS source upstream, drain downstream. Reverse current through body diode off.
+R1 p a {r}
+D1 a p body
+* Equivalent opposing body diodes, switches both commanded together
+R2 p m {r}
+R3 m b {r}
+D2 p m body
+D3 b m body
+* Series Schottky, stand-alone upper bound before other series losses
+D4 p c schottky
+.model body D(Is=10p N=1.35 Rs=.1)
+.model schottky D(Is=10n N=1.1 Rs=3 Eg=.69)
+Rra q a {if(test,1G,220)}
+Rrb q b {if(test,1G,220)}
+Rrc q c {if(test,1G,220)}
+Ia a 0 {test*conso}
+Ib b 0 {test*conso}
+Ic c 0 {test*conso}
+.tran 0 1u
+.meas tran simple find V(a) at=.5u
+.meas tran paire find V(b) at=.5u
+.meas tran diode find V(c) at=.5u
+.meas tran retour1 find I(Rra) at=.5u
+.meas tran retour2 find I(Rrb) at=.5u
+.meas tran retour3 find I(Rrc) at=.5u
+.end

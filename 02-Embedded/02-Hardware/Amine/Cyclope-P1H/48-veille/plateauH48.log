@@ -1,0 +1,82 @@
+LTspice 26.2.1 for Windows
+Circuit: plateauH48.cir
+Start Time: Thu Dec 31 18:56:44 2026
+Options:method=gear reltol=.002
+
+.step test=0 co=1e-06
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+reltol = 0.002
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 co=1e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 co=1e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=0 co=4.7e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 co=4.7e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 co=4.7e-06
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+plateauH48.cir
+h48sw.lib
+TLV75515P_TRANS.lib
+
+
+Measurement: io_min
+  step	MIN(V(i))	FROM	TO
+     1	2.71477866173	0.002	0.0045
+     2	2.798787117	0.002	0.0045
+     3	2.88279461861	0.002	0.0045
+     4	2.71477842331	0.002	0.0045
+     5	2.79878687859	0.002	0.0045
+     6	2.88279438019	0.002	0.0045
+
+Measurement: ana_min
+  step	MIN(V(j))	FROM	TO
+     1	2.71029925346	0.002	0.0045
+     2	2.79433846474	0.002	0.0045
+     3	2.87837338448	0.002	0.0045
+     4	2.71029829979	0.002	0.0045
+     5	2.79433774948	0.002	0.0045
+     6	2.87837266922	0.002	0.0045
+
+Measurement: core_min
+  step	MIN(V(k))	FROM	TO
+     1	1.43859779835	0.002	0.0045
+     2	1.48385035992	0.002	0.0045
+     3	1.52906942368	0.002	0.0045
+     4	1.438595891	0.002	0.0045
+     5	1.48384857178	0.002	0.0045
+     6	1.52906751633	0.002	0.0045
+
+Measurement: ldo_min
+  step	MIN(V(l))	FROM	TO
+     1	1.49438560009	0.002	0.0045
+     2	1.49448692799	0.002	0.0045
+     3	1.49456965923	0.002	0.0045
+     4	1.49443697929	0.002	0.0045
+     5	1.49454009533	0.002	0.0045
+     6	1.49463164806	0.002	0.0045
+
+Measurement: pic
+  step	MAX(-I(V15))	FROM	TO
+     1	0.0102818487212	0	0.00199
+     2	0.0102444253862	0	0.00199
+     3	0.0102069992572	0	0.00199
+     4	0.0479725934565	0	0.00199
+     5	0.0478417053819	0	0.00199
+     6	0.0477084442973	0	0.00199
+
+Total elapsed time: 14.287 seconds.

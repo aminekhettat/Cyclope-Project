@@ -1,0 +1,17 @@
+* Separate turn-off bench TI DBV load switch, continuous resistive loads, no LDO model coupled.
+.include h48sw.lib
+.step param supply list 1.455 2.716 2.884
+.step param rl list 20 100 470
+Vin vin 0 {supply}
+Von on 0 PULSE(0 3.3 100u 1u 1u 3m 10m)
+Rdown on 0 10k
+Cset ct vin 470p
+Xsw ct 0 on out vin out TPS22917_TRANS
+Cout out 0 1u
+Rl out 0 {rl}
+.tran 0 5m 0 1u
+.meas tran run find V(out) at=3m
+.meas tran idle find V(out) at=4.99m
+.meas tran apres find V(out) at=3.601m
+.meas tran peak max -I(Vin) from=98u to=3m
+.end

@@ -1,0 +1,91 @@
+LTspice 26.2.1 for Windows
+Circuit: coupureH48.cir
+Start Time: Thu Dec 31 18:57:23 2026
+
+.step supply=1.455 rl=20
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rl=20
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.884 rl=20
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.455 rl=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rl=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.884 rl=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.455 rl=470
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rl=470
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.884 rl=470
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+coupureH48.cir
+h48sw.lib
+
+
+Measurement: run
+  step	V(out)	at
+     1	1.445966959	0.003
+     2	2.70477628708	0.003
+     3	2.87238669395	0.003
+     4	1.45319104195	0.003
+     5	2.71375155449	0.003
+     6	2.88167333603	0.003
+     7	1.45461499691	0.003
+     8	2.7155213356	0.003
+     9	2.88350486755	0.003
+
+Measurement: idle
+  step	V(out)	at
+     1	-4.77452977066e-06	0.00499
+     2	-5.4153633755e-06	0.00499
+     3	-5.49834066987e-06	0.00499
+     4	-1.64095599757e-05	0.00499
+     5	-1.83287556865e-05	0.00499
+     6	-1.85894659808e-05	0.00499
+     7	-3.13696773544e-05	0.00499
+     8	-3.43913059662e-05	0.00499
+     9	-3.48338399136e-05	0.00499
+
+Measurement: apres
+  step	V(out)	at
+     1	-4.77452756575e-06	0.003601
+     2	-5.41536136077e-06	0.003601
+     3	-5.49833862488e-06	0.003601
+     4	0.000492743858908	0.003601
+     5	0.000695650685621	0.003601
+     6	0.000725587354448	0.003601
+     7	0.0231200017094	0.003601
+     8	0.0341698056567	0.003601
+     9	0.035714967259	0.003601
+
+Measurement: peak
+  step	MAX(-I(Vin))	FROM	TO
+     1	0.0747809633613	9.8e-05	0.003
+     2	0.135244205594	9.8e-05	0.003
+     3	0.143624380231	9.8e-05	0.003
+     4	0.0232599265873	9.8e-05	0.003
+     5	0.0348757952452	9.8e-05	0.003
+     6	0.0364024080336	9.8e-05	0.003
+     7	0.0129971057177	9.8e-05	0.003
+     8	0.0146563788876	9.8e-05	0.003
+     9	0.0148883704096	9.8e-05	0.003
+
+Total elapsed time: 6.925 seconds.

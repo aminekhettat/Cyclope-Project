@@ -1,0 +1,13 @@
+Fonction;Mode;Effet;Constat;Action;État
+F7;Réveil USB ou reset;Activation intempestive;Réveil technique accepté;Firmware inhiber caméra radio annonce et commandes jusqu’au nouvel appui puis essais carte vierge;Ouvert
+F7;Bouton maintenu;Boucle de réveil;Réveil RTC sensible au niveau;Attendre le relâchement sur niveau opposé et vérifier la consommation;Ouvert
+F7;Logiciel figé;Impossible de forcer l’arrêt;Sortie du verrou envisagée;Prouver PWRON autonome sans redémarrage ou rétablir voie indépendante;Bloquant
+F2;Courant permanent;Décharge en stockage;AXP inconnu en régime BATFET actif;Mesurer pack PMIC FB et somme à chaud et froid;Bloquant
+F3;SYS trop faible;DOVDD et AVDD hors seuil;Échecs du modèle sous SYS;Vérifier ALDOIN alimenté en 3V3 et compatibilité avant POR et sur perte 3V3;Bloquant
+F3;Retour par interrupteur passant;Remontée de tension ALDO;Protection inverse petit courant non démontrée;Tester les rails actifs et coupés et isoler les signaux caméra;Bloquant
+F3;Perte brutale V33;Polarisation inverse du LDO;5 écarts sur 12 sans diode;Mesurer VIN_D et DVDD avec diode amont et C155 sur lot et défaut D481 court-circuité;Ouvert
+F3;D481 ouverte;DVDD absent malgré ALDO conformes;Non couvert par les deux ADC amont;Inhiber MCLK et RESETB et contrôler le cœur aval;Bloquant
+F3;Erreur ADC ou valeur usine;Dommage caméra;H14 détecte des fenêtres qui se chevauchent;Mesurer avant et après commutation et qualifier surveillance indépendante;Bloquant
+F3;Défaut de rampe;Surintensité des ALDO;Pic transitoire sensible à la source;Vérifier impédance et capacités sous tension avec vraie nappe;Ouvert
+F2;Nouvelle impédance de FB;Régulation et bruit en mode économie;Seule la sensibilité DC a été calculée;Mesurer ondulation à vide et dynamique sous radio sur deux ponts;Ouvert
+F2;Charge hors plage et ESD USB;Risque cellule et reset;Aucune modification de la voie H43;Maintenir protections H43 et essais IEC et inrush sur carte finale;Bloquant

@@ -1,0 +1,18 @@
+* Core only. Loss of 3V3 while enabled and ordered off before 3V3 collapse.
+.include TLV75515P_TRANS.lib
+.step param scen 0 2 1
+.step param co list 1u 4.7u
+.step param charge list 24 10000
+V33 bus 0 PWL(0 3.094 3m 3.094 {if(scen==2,3.2m,3.002m)} 0)
+Ven en 0 PWL(0 0 100u 0 101u 3.094 {if(scen==0,1.5m,3m)} 3.094 {if(scen==0,1.501m,3.002m)} 0)
+X4 en 0 bus ldo nc TLV75515P_TRANS
+C4 ldo 0 {co} Rser=20m
+R4 ldo l .08
+Rl l 0 {charge}
+.tran 0 5m 0 250n
+.options method=gear reltol=.002
+.meas tran onv FIND V(l) at=1.45m
+.meas tran offv FIND V(l) at=4.99m
+.meas tran back MAX V(ldo,bus) from=2.99m to=4.99m
+.meas tran rev MAX I(V33) from=2.99m to=4.99m
+.end

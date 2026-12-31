@@ -1,0 +1,113 @@
+LTspice 26.2.1 for Windows
+Circuit: ldoH48.cir
+Start Time: Thu Dec 31 18:57:30 2026
+Options:method=gear reltol=.002
+
+.step scen=0 co=1e-06 charge=24
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+reltol = 0.002
+Direct Newton iteration succeeded in finding operating point.
+
+.step scen=1 co=1e-06 charge=24
+Direct Newton iteration succeeded in finding operating point.
+
+.step scen=2 co=1e-06 charge=24
+Direct Newton iteration succeeded in finding operating point.
+
+.step scen=0 co=4.7e-06 charge=24
+Direct Newton iteration succeeded in finding operating point.
+
+.step scen=1 co=4.7e-06 charge=24
+Direct Newton iteration succeeded in finding operating point.
+
+.step scen=2 co=4.7e-06 charge=24
+Direct Newton iteration succeeded in finding operating point.
+
+.step scen=0 co=1e-06 charge=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step scen=1 co=1e-06 charge=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step scen=2 co=1e-06 charge=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step scen=0 co=4.7e-06 charge=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step scen=1 co=4.7e-06 charge=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step scen=2 co=4.7e-06 charge=10000
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+ldoH48.cir
+TLV75515P_TRANS.lib
+
+
+Measurement: onv
+  step	V(l)	at
+     1	1.49962723255	0.00145
+     2	1.49962723255	0.00145
+     3	1.49962723255	0.00145
+     4	1.49962723255	0.00145
+     5	1.49962723255	0.00145
+     6	1.49962723255	0.00145
+     7	1.50717055798	0.00145
+     8	1.50717055798	0.00145
+     9	1.50717055798	0.00145
+    10	1.50717055798	0.00145
+    11	1.50717055798	0.00145
+    12	1.50717055798	0.00145
+
+Measurement: offv
+  step	V(l)	at
+     1	-9.29271274733e-19	0.00499
+     2	-2.13765252348e-24	0.00499
+     3	-2.66552355631e-18	0.00499
+     4	1.32215159005e-16	0.00499
+     5	9.26384643117e-10	0.00499
+     6	1.05518543903e-09	0.00499
+     7	2.58374725964e-13	0.00499
+     8	5.59546051313e-08	0.00499
+     9	7.86839677861e-08	0.00499
+    10	0.0028788534586	0.00499
+    11	0.0371035390635	0.00499
+    12	0.0425269033889	0.00499
+
+Measurement: back
+  step	MAX(V(ldo,bus))	FROM	TO
+     1	1.15572964532e-08	0.00299	0.00499
+     2	1.07144331932	0.00299	0.00499
+     3	7.68226091168e-05	0.00299	0.00499
+     4	2.00254390847e-07	0.00299	0.00499
+     5	1.31450295448	0.00299	0.00499
+     6	0.183623611927	0.00299	0.00499
+     7	4.94098321724e-06	0.00299	0.00499
+     8	1.06824541092	0.00299	0.00499
+     9	0.282857686281	0.00299	0.00499
+    10	0.101937502623	0.00299	0.00499
+    11	1.31380140781	0.00299	0.00499
+    12	1.05557835102	0.00299	0.00499
+
+Measurement: rev
+  step	MAX(I(V33))	FROM	TO
+     1	0.00306256581098	0.00299	0.00499
+     2	0.45699134469	0.00299	0.00499
+     3	0.00154612015467	0.00299	0.00499
+     4	0.0030624398496	0.00299	0.00499
+     5	0.928618609905	0.00299	0.00499
+     6	0.00154612434562	0.00299	0.00499
+     7	0.00306209456176	0.00299	0.00499
+     8	0.55865418911	0.00299	0.00499
+     9	0.00154797954019	0.00299	0.00499
+    10	0.00306197325699	0.00299	0.00499
+    11	1.05145919323	0.00299	0.00499
+    12	0.00157218705863	0.00299	0.00499
+
+Total elapsed time: 15.147 seconds.

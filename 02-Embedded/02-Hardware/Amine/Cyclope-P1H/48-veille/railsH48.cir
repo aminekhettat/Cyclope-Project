@@ -1,0 +1,47 @@
+* Battery -> SYS approximation (active radio sag), alternative ALDOIN from 3V3. DC bounds, independent inputs.
+.step param coin 0 23 1
+.step param vb list 3 3.2 3.32 3.5 3.7 4 4.2
+.step param temp list -20 0 25 50 70
+.param skew=if(mod(coin,2),1,-1)
+.param source=if(mod(coin,4)>1,1,0)
+.param stress=if(mod(coin,8)>3,1,0)
+.param chemin=table(floor(coin/8),0,.09,1,.3,2,.53)
+.param v33=if(skew<0,3.094,3.465)
+.param chute=if(stress,.3,.2)
+.param f=if(stress,1.25,1)
+.param ria=.175
+.param rd=.265
+.param line=if(stress,.25,.08)*(1+.00393*(temp-25))
+.param io=.006*f+.0053
+.param aa=.028*f
+.param core=.064*f
+Vbat bat 0 {vb}
+Rpath bat sys {chemin}
+Isys sys 0 {if(stress,1.2,.3)}
+Bain ain 0 V=if(source,v33,V(sys))
+B28 reg 0 V=min(2.8*(1+.03*skew),V(ain)-chute)
+B15 low 0 V=min(1.5*(1+.03*skew),V(ain)-chute)
+Rsw reg i {ria}
+Rwire i dovi {line}
+Iio dovi 0 {io}
+Rsa reg a {ria}
+Rwa a av {line}
+Ia av 0 {aa}
+Rsd low k {rd}
+Rwd k dv {line}
+Id dv 0 {core}
+Bldo lc 0 V=1.5*(1+.015*skew)
+Rldo lc hybrid {line}
+Il hybrid 0 {core}
+Bsp spare 0 V=V(low)-core*(.05+line)
+Vbus bus 0 {v33}
+.tran 0 1u
+.meas tran sysv FIND V(sys) at=.5u
+.meas tran io_v FIND V(dovi) at=.5u
+.meas tran a_v FIND V(av) at=.5u
+.meas tran d_v FIND V(dv) at=.5u
+.meas tran l_v FIND V(hybrid) at=.5u
+.meas tran fet50 FIND V(spare) at=.5u
+.meas tran loss FIND V(low,k) at=.5u
+.meas tran delta FIND V(lc) at=.5u
+.end

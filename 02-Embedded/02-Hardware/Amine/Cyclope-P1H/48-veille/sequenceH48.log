@@ -1,0 +1,98 @@
+LTspice 26.2.1 for Windows
+Circuit: sequenceH48.cir
+Start Time: Thu Dec 31 19:00:55 2026
+
+.step test=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+sequenceH48.cir
+h48sw.lib
+TLV75515P_TRANS.lib
+
+
+Measurement: t_io
+  step	V(i)=2.7
+     1	0.00144493995301
+     2	0.00142897097874
+     3	0.0014337095346
+
+Measurement: t_a
+  step	V(j)=2.6
+     1	0.00343226200623
+     2	0.00343623876634
+     3	0.00344085168636
+
+Measurement: t_d
+  step	V(l)=1.425
+     1	0.00539099362397
+     2	0.00539093332691
+     3	0.00539091079987
+
+Measurement: d_off
+  step	V(l)=.1
+     1	0.0110458284207
+     2	0.0110457872275
+     3	0.011045795937
+
+Measurement: a_off
+  step	V(j)=.1
+     1	0.0131809156023
+     2	0.0131822020185
+     3	0.0131834508316
+
+Measurement: io_off
+  step	V(i)=.1
+     1	0.0153012629496
+     2	0.0153034412999
+     3	0.0153055464195
+
+Measurement: plateau_io
+  step	V(i)	at
+     1	2.71399116516	0.0109
+     2	2.79794335365	0.0109
+     3	2.88189458847	0.0109
+
+Measurement: plateau_a
+  step	V(j)	at
+     1	2.7104818821	0.0109
+     2	2.79435038567	0.0109
+     3	2.87821674347	0.0109
+
+Measurement: plateau_d
+  step	V(l)	at
+     1	1.49733507633	0.0109
+     2	1.49743783474	0.0109
+     3	1.49752008915	0.0109
+
+Measurement: pic_io
+  step	MAX(-I(V28))	FROM	TO
+     1	0.299433708191	0	0.017
+     2	0.254483014345	0	0.017
+     3	0.262780547142	0	0.017
+
+Measurement: pic_a
+  step	MAX(-I(V28b))	FROM	TO
+     1	0.316046506166	0	0.017
+     2	0.270555377007	0	0.017
+     3	0.278026610613	0	0.017
+
+Measurement: pic_d
+  step	MAX(-I(V33))	FROM	TO
+     1	0.0818920880556	0	0.017
+     2	0.0819034129381	0	0.017
+     3	0.08190792799	0	0.017
+
+Total elapsed time: 9.237 seconds.

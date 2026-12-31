@@ -1,0 +1,30 @@
+* Schottky upstream of dedicated core regulator, VIN local decoupling. No bypass to SYS.
+.include TLV75515P_TRANS.lib
+.step param test 0 5 1
+.step param angle 0 2 1
+.step param charge list 18.75 10000
+.param dur=if(mod(test,2),200u,2u)
+.param retard=table(floor(test/2),0,0,1,10u,2,100u)
+.param ci=table(angle,0,.47u,1,1u,2,2.2u)
+.param co=1u
+V33 source 0 PWL(0 0 400u 3.094 3m 3.094 {3m+dur} 0)
+Rsrc source bus .12
+D481 bus local diode
+.model diode D(Is=90n N=1 Rs=.18 Eg=.69)
+C155 local 0 {ci} Rser=30m
+Ileak local 0 10u
+Ven en 0 PWL(0 0 800u 0 801u 3.094 {3m+retard} 3.094 {3.001m+retard} 0)
+X4 en 0 local ldo nc TLV75515P_TRANS
+C4 ldo 0 {co} Rser=20m
+R4 ldo l .08
+Rl l 0 {charge}
+.tran 0 5m 0 500n
+.options method=gear reltol=.002
+.meas tran onv FIND V(l) at=2.95m
+.meas tran offv FIND V(l) at=4.99m
+.meas tran back MAX V(ldo,local) from=2.99m to=4.99m
+.meas tran gpio MAX V(en,local) from=2.99m to=4.99m
+.meas tran ret MAX I(V33) from=2.99m to=4.99m
+.meas tran peak MAX -I(V33) from=0 to=2.99m
+.meas tran vf FIND V(bus,local) at=2.95m
+.end
