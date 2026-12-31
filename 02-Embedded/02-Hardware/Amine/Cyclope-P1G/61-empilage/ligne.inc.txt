@@ -1,0 +1,45 @@
+.param af=.88284 bf=2.24852 avant=3.67635
+Vp sp 0 PULSE(0 3.3 2n {front} {front} 40n 90n)
+Vm sm 0 PULSE(3.3 0 2n {front} {front} 40n 90n)
+Rp sp p 23
+Rm sm m 23
+Tap p 0 p1 0 Z0=45 Td={5.64056*6p}
+Tam m 0 m1 0 Z0=45 Td={9.35122*6p}
+R19 p1 p2 22
+R20 m1 m2 22
+Tbp p2 0 pv 0 Z0=45 Td={(7.7184+haut)*6p}
+Cpv pv 0 {barrel}
+Tbp2 pv 0 pw 0 Z0={z/2} Td={20.1385*dt*1p}
+Cpw pw 0 {barrel}
+Tbp3 pw 0 dp 0 Z0=45 Td={(.9571+haut)*6p}
+Cvia dp 0 {barrel}
+Cdp dp 0 .5p
+Tcp dp 0 tapP 0 Z0=45 Td={(5.88554+ep)*6p}
+Tpa tapP 0 pa 0 Z0=45 Td={2.02426*6p}
+Tpb tapP 0 pb 0 Z0=45 Td={1.02426*6p}
+Tbm m2 0 mv 0 Z0=45 Td={(7.4826+haut)*6p}
+Cmv mv 0 {barrel}
+Tbm2 mv 0 mw 0 Z0={z/2} Td={if(g_um>110,19.3299,19.3506)*dt*1p}
+Cmw mw 0 {barrel}
+Tbm3 mw 0 dm 0 Z0=45 Td={(5.51625+bas)*6p}
+Cdm dm 0 .5p
+Tcm dm 0 tapM 0 Z0=45 Td={avant*6p}
+Tma tapM 0 ma 0 Z0=45 Td={af*6p}
+Tmb tapM 0 mb 0 Z0=45 Td={bf*6p}
+Rpa pa 0 {if(sens,1G,45)}
+Rpb pb 0 {if(sens,45,1G)}
+Rma ma 0 {if(sens,1G,45)}
+Rmb mb 0 {if(sens,45,1G)}
+Cpa pa 0 .5p
+Cpb pb 0 .5p
+Cma ma 0 .5p
+Cmb mb 0 .5p
+Bp jp 0 V=if(sens,V(pb),V(pa))
+Bm jm 0 V=if(sens,V(mb),V(ma))
+.tran 0 21n 0 2p
+.save V(jp) V(jm)
+.meas tran tp WHEN V(jp)=.825 RISE=1
+.meas tran tm WHEN V(jm)=.825 FALL=1
+.meas tran ecart PARAM abs(tm-tp)*1e12
+.meas tran commun MAX abs((V(jp)+V(jm))/2-.825)
+.end

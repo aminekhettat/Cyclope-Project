@@ -83,5 +83,6 @@
 |58 · [Protection D+ en ligne](58-esd/README.md)|KiCad, Blender et 224 cas LTspice|D1 en face avant, retours séparés. Couplage avec V33 et immunité IEC à mesurer.|
 |59 · [Protection D− et transmissions](59-paire/README.md)|KiCad, Blender et 168 cas LTspice|D2 en ligne dans les deux sens. La paire reste trop dispersée et les plans sont à reprendre.|
 |60 · [USB sur In5](60-usb/README.md)|KiCad et 360 cas LTspice|16 mm en parallèle sur référence vérifiée par échantillonnage. Onze vias de plus. Impédance à confirmer.|
+|61 · [Empilages JLCPCB et impédance](61-empilage/README.md)|10 contrôles KiCad, calcul de champ et 160 cas LTspice|Jeu de 125 µm étudié. Dispersion encore excessive sur 3313.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
