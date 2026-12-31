@@ -1,0 +1,27 @@
+* DOVDD/AVDD/DVDD emulated valid after 1,2,4 ms. Timing of logic only.
+.step param corner 0 7 1
+.step param test 0 7 1
+.param rp=1515
+.include front60.inc
+Vv v 0 PWL(0 0 1m {vv})
+Ven en 0 PWL(0 0 3m 0 3.00001m 3.3 34m 3.3 34.00001m 0 36m 0 36.00001m 3.3)
+.param permit=table(test,0,10m,1,10m,2,1.1m,3,10m,4,10m,5,50m,6,10m,7,10m)
+.param drop=if(test==4,52m,33m)
+Vgo go 0 PWL(0 0 {permit} 0 {permit+10n} 3.3 {max(permit+1m,drop)} 3.3 {max(permit+1m,drop)+10n} 0)
+.param release=if(test==3,10.2m,11.5m)
+V12 g12 0 PWL(0 {if(test==1,0,1)} {release} {if(test==1,0,1)} {release+10n} 0)
+V13 g13 0 PWL(0 {if(test==6,1,0)} 9.5m {if(test==6,1,0)} 9.50001m {if(test==7,0,1)})
+.tran 0 38m 0 10u
+.meas tran rpre MAX V(rst) from=1m to=9m
+.meas tran ppre MIN V(pwd) from=1m to=9m
+.meas tran cpre MAX V(clk) from=1m to=9m
+.meas tran rhold MAX V(rst) from=10.01m to=11m
+.meas tran pactive MAX V(pwd) from=10.01m to=32m
+.meas tran ractive MIN V(rst) from=11.6m to=32m
+.meas tran cactive MIN V(clk) from=10.01m to=32m
+.meas tran rend MAX V(rst) from=36.01m to=37.9m
+.meas tran pend MIN V(pwd) from=36.01m to=37.9m
+.meas tran cend MAX V(clk) from=36.01m to=37.9m
+.meas tran pmax MAX V(p) from=1m to=37.9m
+.meas tran pmin MIN V(p) from=1m to=37.9m
+.end

@@ -5,6 +5,7 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
+ 'H60':('60-autorisation','demarrage.csv','arret.csv','serie.csv','rearmement.csv','budget.csv','delta.csv','fenetre.csv','interface.md'),
  'H59':('59-inhibition','bilan-repli.csv','bilan-schmitt.csv','marges.csv','pwd.csv','catalogue.csv'),
  'H58':('58-marquage','marquage.csv','essais.csv'),
  'H57':('57-arret-camera','bilan.csv','perte.csv','rails.csv','coins.csv','maintien.csv'),
@@ -20,7 +21,7 @@ for n in range(1,19):
  labels[n]=(labels.get(n,'')+' H53').strip()
  if n in (3,8,9,10):labels[n]+=' H54'
  if n in (2,3,7,9,18):labels[n]+=' H55 H56'
- if n in (2,3,7,18):labels[n]+=' H57 H59'
+ if n in (2,3,7,18):labels[n]+=' H57 H59 H60'
  if n==9:labels[n]+=' H58'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]

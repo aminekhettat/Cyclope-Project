@@ -44,3 +44,5 @@ La variante [H56](../56-double-surveillance/README.md) complète V2, V7 et V9. E
 Pour V9, appliquer le [contrôle H58](../58-marquage/README.md) à la carte routée puis relire les Gerber. Chaque repère doit rester identifiable, quelle que soit sa longueur.
 
 Pour V2, V3, V7 et V18, [H59](../59-inhibition/README.md) évalue un repli matériel. Garantir aussi la tenue de RESETB pendant la montée et vérifier les ouvertures de circuit avant qualification.
+
+Pour V2, V3, V7 et V18, [H60](../60-autorisation/README.md) distingue la perte de commande de celle du rail physique. Toute perte de validité doit annuler les autorisations de capture. Exiger une nouvelle séquence complète après rétablissement des tensions. Le [contrat des deux fronts](../60-autorisation/interface.md) demeure expérimental.

@@ -1,0 +1,20 @@
+* Partial DOVDD loss while EN and V33 remain present vs effective fault trip
+.step param test 0 3 1
+.step param corner 0 7 1
+.param rp=1515 rg=1000
+.include broche60.inc
+Vdd v 0 PWL(0 {vv} 5u {vv} 15u 0 30u 0 40u {vv})
+Ven en 0 PWL(0 3.3 4u 3.3 4.002u {if(mod(test,2),0,3.3)} 42u {if(mod(test,2),0,3.3)} 42.002u 3.3)
+Vgo go 0 PWL(0 0 .4u 0 .405u 3.3 1u 3.3 1.005u 0 2u 0 2.005u 3.3 3u 3.3 3.005u 0)
+V12 g12 0 0
+V13 g13 0 PWL(0 1 4u 1 4.01u {if(test>=2,0,1)})
+.tran 0 47u 0 5n
+.save V(rst) V(pwd) V(clk) V(v) V(p) I(Vdd)
+.meas tran rst0 FIND V(rst) at=3.95u
+.meas tran offgpio MAX V(p) from=16u to=29u
+.meas tran retour MAX I(Vdd) from=15.1u to=29u
+.meas tran retour_front MAX I(Vdd) from=5u to=15u
+.meas tran rend MAX V(rst) from=40.1u to=46u
+.meas tran pend MIN V(pwd) from=40.1u to=46u
+.meas tran cend MAX V(clk) from=40.1u to=46u
+.end

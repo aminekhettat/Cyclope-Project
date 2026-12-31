@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;GPIO12 ouvert ou relâché prématurément;Reset libéré avant la stabilisation;Essayer la double bascule et mesurer aux broches RESETB et PWDN;Ouvert
+F7;GPIO38 reste haut au retour de EN;Reprise sans ordre;Écarter NAND simple et injecter retour sans impulsion sur montage réel;Ouvert
+F18;Deux fronts rapprochés avec reset non piloté;Délai de 1 ms non garanti;Contrôle temporel indépendant et essais de parasites durant démarrage;Ouvert
+F2;DOVDD chute pendant que EN reste actif;Reprise des signaux sans autorisation;Mesurer détection aval et imposer effacement asynchrone même si ESP figé;Ouvert
+F3;Couplage grille source vers GPIO13;Excursion négative et injection;Mesurer au connecteur et à la broche avec R602 et nappe maximale;Ouvert
+F3;GPIO13 incapable de tirer bas;Sortie de reset en veille;Interdire SCCB si PWDN ne descend pas et vérifier la ligne côté capteur;Ouvert

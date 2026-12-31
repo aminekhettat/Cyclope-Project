@@ -1,0 +1,36 @@
+* Shutdown with frozen CPU, strong drive or Hi-Z on EN, separate ARM loss
+.step param corner 0 7 1
+.step param fault 0 1 1
+.param rp=1515
+.step param rg list .1 470 1000 2200
+.include broche60.inc
+Vdd v 0 {vv}
+Vlogic src 0 3.3
+Vrun live 0 PWL(0 1 2u 1 2.002u 0)
+Benup ue 0 V=if(fault>=4,1,V(live))
+Bendn de 0 V=if(mod(fault,2)+if(fault>=4,1,0)>.5,0,1-V(live))
+Bgoup ug 0 V=if(fault<2,1,V(live))
+Bgodn dg 0 V=if(mod(fault,2)+if(fault<2,1,0)>.5,0,1-V(live))
+Se src en ue 0 pin
+Seo en 0 de 0 pin
+Vstart start 0 PWL(0 0 .2u 0 .202u 3.3 .32u 3.3 .322u 0 .45u 0 .452u 3.3)
+Sg start go ug 0 pin
+Sgo go 0 dg 0 pin
+V12 g12 0 0
+V13 g13 0 1
+.tran 0 5u 0 1n
+.save V(en) V(go) V(pwd) V(rst) V(p) V(clk) V(run) V(kill)
+.meas tran ir FIND V(rst) at=1.98u
+.meas tran ip FIND V(pwd) at=1.98u
+.meas tran ic FIND V(clk) at=1.98u
+.meas tran tr WHEN V(rst)={.2*vv} FALL=last TD=1.95u
+.meas tran tp WHEN V(pwd)={.8*vv} RISE=last TD=1.95u
+.meas tran tc WHEN V(clk)={.2*vv} FALL=last TD=1.95u
+.meas tran fr MAX V(rst) from=4u to=4.98u
+.meas tran fp MIN V(pwd) from=4u to=4.98u
+.meas tran fc MAX V(clk) from=4u to=4.98u
+.meas tran pmin MIN V(p) from=1.95u to=4.98u
+.meas tran rmin MIN V(rst) from=1.95u to=4.98u
+.meas tran g20 WHEN V(run)=2 FALL=last TD=1.95u
+.meas tran g08 WHEN V(run)=.8 FALL=last TD=1.95u
+.end
