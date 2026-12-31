@@ -17,3 +17,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H05 · Plan du 31 décembre, variantes R, A et B](05-comparaison/README.md)
 
 [H06 · Aluminium, charge hors port et deux heures au porté](06-aluminium/README.md)
+
+[H07 · TPS63802, pointes simultanées et validité des rails caméra](07-conversion/README.md)

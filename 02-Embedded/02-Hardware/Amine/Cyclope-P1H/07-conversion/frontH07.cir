@@ -1,0 +1,25 @@
+* Bracket transient charge deficit with a first-order current response, not TI silicon
+.step param cap list 7u 12u 18u 24u 36u 48u
+.step param tau list 1u 3u 6u 10u
+.step param choice 0 5 1
+* choice = 2*bridge + corner. Setpoint from analytical divider
+.param bridge=floor(choice/2) sign=if(choice>2*bridge,1,-1)
+.param rh=if(bridge==0,511k,56k)*(1+sign*.01)
+.param rl=if(bridge==0,91k,10k)*(1-sign*if(bridge==2,.01,.001))
+.param setpoint=.5*(1+sign*.01)*(1+rh/rl)+sign*100n*rh
+Vload load 0 PWL(0 .065 10u .065 15u .858 115u .858 120u .065 240u .065)
+Rtail load resp 1k
+Ctail resp 0 {tau/1k}
+* R restoration approximates error integrator during regulation
+Vref ref 0 {setpoint}
+Rrestore ref rail {30u/cap}
+Cout rail 0 {cap} Rser=15m
+Breg 0 rail I=V(resp)
+Rdist rail esp 80m
+Bload esp 0 I=V(load)
+.tran 0 240u 0 50n
+.meas tran minimum min V(esp) from 10u to 115u
+.meas tran maximum max V(esp) from 115u to 240u
+.meas tran feedback min V(rail) from 10u to 115u
+.meas tran recovery find V(esp) at=239u
+.end

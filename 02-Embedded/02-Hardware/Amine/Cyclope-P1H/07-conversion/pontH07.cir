@@ -1,0 +1,21 @@
+* Feedback sensitivity only, closed-loop ideal nullor
+.step param bridge list 0 1 2
+.step param tol 0 7 1
+.step param bias list -100n 5n 100n
+.param low=if(bridge==0,91k,10k) high=if(bridge==0,511k,56k)
+.param rh=high*(1+if(tol>3,.01,-.01))
+.param rl=low*(1+if(bridge==2,.01,.001)*if((tol-4*floor(tol/4))>1,1,-1))
+.param vr=.5*(1+if(tol-2*floor(tol/2)>.5,.01,-.01))
+Vref ref 0 {vr}
+Eamp out 0 ref fb 1e8
+R1 out fb {rh}
+R2 fb 0 {rl}
+Ileak fb 0 {bias}
+Vload load 0 0
+Rdist out esp .08
+Bload esp 0 I=V(load)
+.dc Vload .065 .865 .001
+.meas dc output find V(out) at=.858
+.meas dc remote find V(esp) at=.858
+.meas dc current find I(R1) at=.858
+.end
