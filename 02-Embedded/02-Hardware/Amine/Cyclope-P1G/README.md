@@ -127,5 +127,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |88 · [Impulsions de commande](88-impulsion/README.md)|Deux cartes KiCad, Blender et 1 264 cas LTspice|88B est la base de mesure. Vérifier les reprises rapides et le maintien sous fuite.|
 |89 · [Double rappel](89-polarisation/README.md)|Deux cartes KiCad, Blender et 818 cas LTspice|Variante rejetée. Retour entre VBUS et SYS et échec sur montée simultanée.|
 |90 · [Fronts USB](90-fronts/README.md)|Deux cartes KiCad, Blender et 2 042 cas LTspice|Mesurer la vitesse de SYS et le maintien de V33. Le gain de Q2 change le diagnostic sur les fronts rapides.|
+|91 · [Commande du fusible](91-uvlo/README.md)|592 cas LTspice, KiCad et Blender|Filtre efficace sur insertion, insuffisant en défaut prolongé ou sous contamination.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

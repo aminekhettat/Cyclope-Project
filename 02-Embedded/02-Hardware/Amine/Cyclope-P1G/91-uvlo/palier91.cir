@@ -1,0 +1,25 @@
+P1G91 timing and sustained fault on U2 control pins. No internal clamp assumed.
+.step param alim list 4.5 4.75 5.25 9 20
+.step param coin list -1 1
+.step param fuite list -100n 100n
+.step param pont list 1G 10Meg 1Meg 100k
+.step param haut list 0 1
+Vbus src 0 PWL(0 0 10u 0 11u {alim} 1m {alim} 1.001m 0)
+R4 src uv {390k*(1+.01*coin)}
+R16 uv 0 {150k*(1-.01*coin)}
+Iuv 0 uv {fuite}
+Cuv uv 0 {330p*(1+.05*coin)+3p}
+Bext ext 0 V=V(src)*haut
+Rext ext uv {pont}
+R17 src ov {39.2k*(1+.001*coin)}
+R18 ov 0 {10k*(1-.001*coin)}
+Iov 0 ov {fuite}
+Cov ov 0 3p
+.save V(uv) V(ov) V(src)
+.tran 0 1.6m 0 500n
+.meas tran uven FIND V(uv) AT=990u
+.meas tran ovlo FIND V(ov) AT=990u
+.meas tran monte INTEG if(V(uv)<1.223,1,0) FROM 11u TO 990u
+.meas tran chute INTEG if(V(uv)>1.076,1,0) FROM 1.001m TO 1.59m
+.meas tran diff MAX V(uv,src)
+.end

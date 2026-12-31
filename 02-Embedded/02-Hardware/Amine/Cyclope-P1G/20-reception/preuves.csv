@@ -99,3 +99,4 @@ IN42;F2 F5 F7;Démarrage volontaire incertain ou retour de courant vers RUN;V2 V
 IN43;F1 F2 F5 F7;Échauffement de R27 et impossibilité de démarrer;V1 V2 V5 V7 vérifier la limitation sur charge fictive et la température des résistances et de la coque en défaut;;;;;;;;Ouvert;;;;
 IN44;F1 F2 F5 F7;Perte de la commande EN et interruption possible de la perception lors du branchement USB;V1 V2 V5 V7 vérifier EN V33 et continuité des images sur insertion et retrait en marche avec charge fictive puis intégration;;;;;;;;Ouvert;;;;
 IN45;F1 F2 F5 F7;Alimentation partielle de la logique et état incertain après coupure;V1 V2 V5 V7 mesurer les retours dans les deux sens avec une alimentation absente sur la configuration retenue;;;;;;;;Ouvert;;;;
+IN46;F1 F5 F9;Perte de la charge ou dégradation de la commande de protection;V1 V5 V9 mesurer UV et OV sur coupon avec résistances étalons et C43 ouvert puis après humidité et vibrations;;;;;;;;Ouvert;;;;

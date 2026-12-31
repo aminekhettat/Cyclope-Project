@@ -1,0 +1,2624 @@
+LTspice 26.2.1 for Windows
+Circuit: insertion91.cir
+Start Time: Thu Dec 31 07:36:06 2026
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.1 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.5 der=0.35 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.1 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.5 der=1 tr=5e-08 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.1 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.5 der=0.35 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.1 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=1e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=5e-07 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=0 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=0 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=0 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=5.25 filtre=1 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=9 filtre=1 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vin=20 filtre=1 lc=2e-06 rs=0.5 der=1 tr=5e-06 kpcb=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+insertion91.cir
+
+
+Measurement: entree
+  step	MAX(V(usb))	FROM	TO
+     1	6.40705299377	0	0.00015
+     2	10.9834976196	0	0.00015
+     3	24.4078140259	0	0.00015
+     4	6.40710735321	0	0.00015
+     5	10.9834480286	0	0.00015
+     6	24.4080314636	0	0.00015
+     7	6.3441286087	0	0.00015
+     8	10.8756465912	0	0.00015
+     9	24.1681442261	0	0.00015
+    10	6.34419965744	0	0.00015
+    11	10.8757686615	0	0.00015
+    12	24.1683254242	0	0.00015
+    13	7.15944910049	0	0.00015
+    14	12.2733411789	0	0.00015
+    15	27.27409935	0	0.00015
+    16	7.1595659256	0	0.00015
+    17	12.2735414505	0	0.00015
+    18	27.2745361328	0	0.00015
+    19	5.2498626709	0	0.00015
+    20	8.99976444244	0	0.00015
+    21	19.9994754791	0	0.00015
+    22	5.24993753433	0	0.00015
+    23	8.99989318848	0	0.00015
+    24	19.9997634888	0	0.00015
+    25	5.2498626709	0	0.00015
+    26	8.99976444244	0	0.00015
+    27	19.9994754791	0	0.00015
+    28	5.24993753433	0	0.00015
+    29	8.99989318848	0	0.00015
+    30	19.9997634888	0	0.00015
+    31	6.00168418884	0	0.00015
+    32	10.2886018753	0	0.00015
+    33	22.8635597229	0	0.00015
+    34	6.00181055069	0	0.00015
+    35	10.2888174057	0	0.00015
+    36	22.8640403748	0	0.00015
+    37	6.25785589218	0	0.00015
+    38	10.7276058197	0	0.00015
+    39	23.8391399384	0	0.00015
+    40	6.25790500641	0	0.00015
+    41	10.727678299	0	0.00015
+    42	23.8392944336	0	0.00015
+    43	6.3332901001	0	0.00015
+    44	10.8570785522	0	0.00015
+    45	24.1268196106	0	0.00015
+    46	6.33335256577	0	0.00015
+    47	10.8571939468	0	0.00015
+    48	24.1270561218	0	0.00015
+    49	6.46435594559	0	0.00015
+    50	11.0817518234	0	0.00015
+    51	24.6261177063	0	0.00015
+    52	6.46443080902	0	0.00015
+    53	11.0818815231	0	0.00015
+    54	24.6264019012	0	0.00015
+    55	5.2498626709	0	0.00015
+    56	8.99976444244	0	0.00015
+    57	19.9994754791	0	0.00015
+    58	5.24993753433	0	0.00015
+    59	8.99989318848	0	0.00015
+    60	19.9997634888	0	0.00015
+    61	5.2498626709	0	0.00015
+    62	8.99976444244	0	0.00015
+    63	19.9994754791	0	0.00015
+    64	5.24993753433	0	0.00015
+    65	8.99989318848	0	0.00015
+    66	19.9997634888	0	0.00015
+    67	5.2498626709	0	0.00015
+    68	8.99976444244	0	0.00015
+    69	19.9994754791	0	0.00015
+    70	5.24993753433	0	0.00015
+    71	8.99989318848	0	0.00015
+    72	19.9997634888	0	0.00015
+    73	5.26129484177	0	0.00015
+    74	9.01936244965	0	0.00015
+    75	20.0430278778	0	0.00015
+    76	5.26131486893	0	0.00015
+    77	9.01939678192	0	0.00015
+    78	20.0431041718	0	0.00015
+    79	5.61491107941	0	0.00015
+    80	9.62556171417	0	0.00015
+    81	21.3901386261	0	0.00015
+    82	5.6149392128	0	0.00015
+    83	9.62561035156	0	0.00015
+    84	21.3902435303	0	0.00015
+    85	6.66872835159	0	0.00015
+    86	11.4321050644	0	0.00015
+    87	25.4046783447	0	0.00015
+    88	6.66881084442	0	0.00015
+    89	11.4322471619	0	0.00015
+    90	25.4049930573	0	0.00015
+    91	5.2498626709	0	0.00015
+    92	8.99976444244	0	0.00015
+    93	19.9994754791	0	0.00015
+    94	5.24993753433	0	0.00015
+    95	8.99989318848	0	0.00015
+    96	19.9997634888	0	0.00015
+    97	5.2498626709	0	0.00015
+    98	8.99976444244	0	0.00015
+    99	19.9994754791	0	0.00015
+   100	5.24993753433	0	0.00015
+   101	8.99989318848	0	0.00015
+   102	19.9997634888	0	0.00015
+   103	5.81600904465	0	0.00015
+   104	9.97030162811	0	0.00015
+   105	22.1562252045	0	0.00015
+   106	5.81612062454	0	0.00015
+   107	9.97049236298	0	0.00015
+   108	22.1566505432	0	0.00015
+   109	5.24996519089	0	0.00015
+   110	8.99994087219	0	0.00015
+   111	19.9998683929	0	0.00015
+   112	5.24998426437	0	0.00015
+   113	8.99997329712	0	0.00015
+   114	19.9999408722	0	0.00015
+   115	5.50066423416	0	0.00015
+   116	9.42971038818	0	0.00015
+   117	20.9549121857	0	0.00015
+   118	5.50069046021	0	0.00015
+   119	9.42975521088	0	0.00015
+   120	20.9550113678	0	0.00015
+   121	6.29661655426	0	0.00015
+   122	10.7941999435	0	0.00015
+   123	23.9871120453	0	0.00015
+   124	6.29667901993	0	0.00015
+   125	10.7943067551	0	0.00015
+   126	23.9873485565	0	0.00015
+   127	5.2498626709	0	0.00015
+   128	8.99976444244	0	0.00015
+   129	19.9994754791	0	0.00015
+   130	5.24993753433	0	0.00015
+   131	8.99989318848	0	0.00015
+   132	19.9997634888	0	0.00015
+   133	5.2498626709	0	0.00015
+   134	8.99976444244	0	0.00015
+   135	19.9994754791	0	0.00015
+   136	5.24993753433	0	0.00015
+   137	8.99989318848	0	0.00015
+   138	19.9997634888	0	0.00015
+   139	5.2498626709	0	0.00015
+   140	8.99976444244	0	0.00015
+   141	19.9994754791	0	0.00015
+   142	5.24993753433	0	0.00015
+   143	8.99989318848	0	0.00015
+   144	19.9997634888	0	0.00015
+   145	6.30632829666	0	0.00015
+   146	10.8108701706	0	0.00015
+   147	24.0241470337	0	0.00015
+   148	6.30639362335	0	0.00015
+   149	10.8109807968	0	0.00015
+   150	24.0244083405	0	0.00015
+   151	6.2584271431	0	0.00015
+   152	10.7287311554	0	0.00015
+   153	23.8416252136	0	0.00015
+   154	6.25850820541	0	0.00015
+   155	10.7288560867	0	0.00015
+   156	23.8419342041	0	0.00015
+   157	7.06766891479	0	0.00015
+   158	12.1160039902	0	0.00015
+   159	26.924451828	0	0.00015
+   160	7.0677947998	0	0.00015
+   161	12.1162185669	0	0.00015
+   162	26.9249286652	0	0.00015
+   163	5.24984693527	0	0.00015
+   164	8.99973773956	0	0.00015
+   165	19.9994163513	0	0.00015
+   166	5.24993038177	0	0.00015
+   167	8.99988079071	0	0.00015
+   168	19.9997348785	0	0.00015
+   169	5.24984693527	0	0.00015
+   170	8.99973773956	0	0.00015
+   171	19.9994163513	0	0.00015
+   172	5.24993038177	0	0.00015
+   173	8.99988079071	0	0.00015
+   174	19.9997348785	0	0.00015
+   175	5.9454665184	0	0.00015
+   176	10.1922283173	0	0.00015
+   177	22.6493968964	0	0.00015
+   178	5.94559907913	0	0.00015
+   179	10.1924562454	0	0.00015
+   180	22.6499023438	0	0.00015
+   181	6.03727912903	0	0.00015
+   182	10.3496217728	0	0.00015
+   183	22.9991931915	0	0.00015
+   184	6.03732633591	0	0.00015
+   185	10.3496980667	0	0.00015
+   186	22.9993686676	0	0.00015
+   187	6.21504497528	0	0.00015
+   188	10.6543836594	0	0.00015
+   189	23.6764068604	0	0.00015
+   190	6.21512508392	0	0.00015
+   191	10.6545009613	0	0.00015
+   192	23.6766738892	0	0.00015
+   193	6.37627649307	0	0.00015
+   194	10.9307603836	0	0.00015
+   195	24.2905788422	0	0.00015
+   196	6.37636041641	0	0.00015
+   197	10.9309043884	0	0.00015
+   198	24.2908973694	0	0.00015
+   199	5.24984693527	0	0.00015
+   200	8.99973773956	0	0.00015
+   201	19.9994163513	0	0.00015
+   202	5.24993038177	0	0.00015
+   203	8.99988079071	0	0.00015
+   204	19.9997348785	0	0.00015
+   205	5.24984693527	0	0.00015
+   206	8.99973773956	0	0.00015
+   207	19.9994163513	0	0.00015
+   208	5.24993038177	0	0.00015
+   209	8.99988079071	0	0.00015
+   210	19.9997348785	0	0.00015
+   211	5.24984693527	0	0.00015
+   212	8.99973773956	0	0.00015
+   213	19.9994163513	0	0.00015
+   214	5.24993038177	0	0.00015
+   215	8.99988079071	0	0.00015
+   216	19.9997348785	0	0.00015
+   217	5.2499499321	0	0.00015
+   218	8.99991416931	0	0.00015
+   219	19.9998092651	0	0.00015
+   220	5.24997711182	0	0.00015
+   221	8.99996089935	0	0.00015
+   222	19.999912262	0	0.00015
+   223	5.58349704742	0	0.00015
+   224	9.57170963287	0	0.00015
+   225	21.2704658508	0	0.00015
+   226	5.58353376389	0	0.00015
+   227	9.57177257538	0	0.00015
+   228	21.2706050873	0	0.00015
+   229	6.60104417801	0	0.00015
+   230	11.3160762787	0	0.00015
+   231	25.1468353271	0	0.00015
+   232	6.60113573074	0	0.00015
+   233	11.3162326813	0	0.00015
+   234	25.1471824646	0	0.00015
+   235	5.24984693527	0	0.00015
+   236	8.99973773956	0	0.00015
+   237	19.9994163513	0	0.00015
+   238	5.24993038177	0	0.00015
+   239	8.99988079071	0	0.00015
+   240	19.9997348785	0	0.00015
+   241	5.24984693527	0	0.00015
+   242	8.99973773956	0	0.00015
+   243	19.9994163513	0	0.00015
+   244	5.24993038177	0	0.00015
+   245	8.99988079071	0	0.00015
+   246	19.9997348785	0	0.00015
+   247	5.77394771576	0	0.00015
+   248	9.89819526672	0	0.00015
+   249	21.9959907532	0	0.00015
+   250	5.77406597137	0	0.00015
+   251	9.89839935303	0	0.00015
+   252	21.9964427948	0	0.00015
+   253	5.2499499321	0	0.00015
+   254	8.99991416931	0	0.00015
+   255	19.9998092651	0	0.00015
+   256	5.24997711182	0	0.00015
+   257	8.99996089935	0	0.00015
+   258	19.999912262	0	0.00015
+   259	5.44350719452	0	0.00015
+   260	9.33172607422	0	0.00015
+   261	20.7371692657	0	0.00015
+   262	5.44354152679	0	0.00015
+   263	9.3317861557	0	0.00015
+   264	20.7373008728	0	0.00015
+   265	6.21458864212	0	0.00015
+   266	10.6535806656	0	0.00015
+   267	23.6746234894	0	0.00015
+   268	6.21465969086	0	0.00015
+   269	10.6537017822	0	0.00015
+   270	23.6748943329	0	0.00015
+   271	5.24984693527	0	0.00015
+   272	8.99973773956	0	0.00015
+   273	19.9994163513	0	0.00015
+   274	5.24993038177	0	0.00015
+   275	8.99988079071	0	0.00015
+   276	19.9997348785	0	0.00015
+   277	5.24984693527	0	0.00015
+   278	8.99973773956	0	0.00015
+   279	19.9994163513	0	0.00015
+   280	5.24993038177	0	0.00015
+   281	8.99988079071	0	0.00015
+   282	19.9997348785	0	0.00015
+   283	5.24984693527	0	0.00015
+   284	8.99973773956	0	0.00015
+   285	19.9994163513	0	0.00015
+   286	5.24993038177	0	0.00015
+   287	8.99988079071	0	0.00015
+   288	19.9997348785	0	0.00015
+
+Measurement: haut
+  step	MAX(V(uv))	FROM	TO
+     1	1.83656382561	0	0.00015
+     2	3.14787888527	0	0.00015
+     3	6.99442672729	0	0.00015
+     4	1.47118782997	0	0.00015
+     5	2.51426434517	0	0.00015
+     6	5.57395553589	0	0.00015
+     7	1.82093775272	0	0.00015
+     8	3.12109732628	0	0.00015
+     9	6.93490314484	0	0.00015
+    10	1.47120130062	0	0.00015
+    11	2.51428771019	0	0.00015
+    12	5.57400751114	0	0.00015
+    13	2.05502557755	0	0.00015
+    14	3.52239084244	0	0.00015
+    15	7.82666444778	0	0.00015
+    16	1.47125184536	0	0.00015
+    17	2.51437425613	0	0.00015
+    18	5.57419967651	0	0.00015
+    19	1.50711977482	0	0.00015
+    20	2.58312416077	0	0.00015
+    21	5.73940324783	0	0.00015
+    22	1.47069704533	0	0.00015
+    23	2.513422966	0	0.00015
+    24	5.57208585739	0	0.00015
+    25	1.50711977482	0	0.00015
+    26	2.58312416077	0	0.00015
+    27	5.73940324783	0	0.00015
+    28	1.47071123123	0	0.00015
+    29	2.51344752312	0	0.00015
+    30	5.57214021683	0	0.00015
+    31	1.72283506393	0	0.00015
+    32	2.95292162895	0	0.00015
+    33	6.56117582321	0	0.00015
+    34	1.47076427937	0	0.00015
+    35	2.5135383606	0	0.00015
+    36	5.57234239578	0	0.00015
+    37	1.79541146755	0	0.00015
+    38	3.07736253738	0	0.00015
+    39	6.8377161026	0	0.00015
+    40	1.47091817856	0	0.00015
+    41	2.51380205154	0	0.00015
+    42	5.57292842865	0	0.00015
+    43	1.81785953045	0	0.00015
+    44	3.11581707001	0	0.00015
+    45	6.92317390442	0	0.00015
+    46	1.47096121311	0	0.00015
+    47	2.5138759613	0	0.00015
+    48	5.57309246063	0	0.00015
+    49	1.85559678078	0	0.00015
+    50	3.18051338196	0	0.00015
+    51	7.06693458557	0	0.00015
+    52	1.47112131119	0	0.00015
+    53	2.51415038109	0	0.00015
+    54	5.57370233536	0	0.00015
+    55	1.50711977482	0	0.00015
+    56	2.58312416077	0	0.00015
+    57	5.73940324783	0	0.00015
+    58	1.46929299831	0	0.00015
+    59	2.51101613045	0	0.00015
+    60	5.56673717499	0	0.00015
+    61	1.50711977482	0	0.00015
+    62	2.58312416077	0	0.00015
+    63	5.73940324783	0	0.00015
+    64	1.46934354305	0	0.00015
+    65	2.51110267639	0	0.00015
+    66	5.5669298172	0	0.00015
+    67	1.50711977482	0	0.00015
+    68	2.58312416077	0	0.00015
+    69	5.73940324783	0	0.00015
+    70	1.46953105927	0	0.00015
+    71	2.51142406464	0	0.00015
+    72	5.56764411926	0	0.00015
+    73	1.51024913788	0	0.00015
+    74	2.5884885788	0	0.00015
+    75	5.75132465363	0	0.00015
+    76	1.46974050999	0	0.00015
+    77	2.51178312302	0	0.00015
+    78	5.56844186783	0	0.00015
+    79	1.61182224751	0	0.00015
+    80	2.76261401176	0	0.00015
+    81	6.13826990128	0	0.00015
+    82	1.46975505352	0	0.00015
+    83	2.51180815697	0	0.00015
+    84	5.56849718094	0	0.00015
+    85	1.91422605515	0	0.00015
+    86	3.28102040291	0	0.00015
+    87	7.2902841568	0	0.00015
+    88	1.46980941296	0	0.00015
+    89	2.51190137863	0	0.00015
+    90	5.5687046051	0	0.00015
+    91	1.50711977482	0	0.00015
+    92	2.58312416077	0	0.00015
+    93	5.73940324783	0	0.00015
+    94	1.46921360493	0	0.00015
+    95	2.51087999344	0	0.00015
+    96	5.56643486023	0	0.00015
+    97	1.50711977482	0	0.00015
+    98	2.58312416077	0	0.00015
+    99	5.73940324783	0	0.00015
+   100	1.46922886372	0	0.00015
+   101	2.51090621948	0	0.00015
+   102	5.56649303436	0	0.00015
+   103	1.66956007481	0	0.00015
+   104	2.86159300804	0	0.00015
+   105	6.35822343826	0	0.00015
+   106	1.46928596497	0	0.00015
+   107	2.51100420952	0	0.00015
+   108	5.56671047211	0	0.00015
+   109	1.50714933872	0	0.00015
+   110	2.58317470551	0	0.00015
+   111	5.7395157814	0	0.00015
+   112	1.46945035458	0	0.00015
+   113	2.51128602028	0	0.00015
+   114	5.56733703613	0	0.00015
+   115	1.57905256748	0	0.00015
+   116	2.70643734932	0	0.00015
+   117	6.01343297958	0	0.00015
+   118	1.4694968462	0	0.00015
+   119	2.51136541367	0	0.00015
+   120	5.56751394272	0	0.00015
+   121	1.80746769905	0	0.00015
+   122	3.09800624847	0	0.00015
+   123	6.88358592987	0	0.00015
+   124	1.46966898441	0	0.00015
+   125	2.51166057587	0	0.00015
+   126	5.56816959381	0	0.00015
+   127	1.50711977482	0	0.00015
+   128	2.58312392235	0	0.00015
+   129	5.73940324783	0	0.00015
+   130	1.46770358086	0	0.00015
+   131	2.50829148293	0	0.00015
+   132	5.56068229675	0	0.00015
+   133	1.50711977482	0	0.00015
+   134	2.58312416077	0	0.00015
+   135	5.73940324783	0	0.00015
+   136	1.46775794029	0	0.00015
+   137	2.50838470459	0	0.00015
+   138	5.56088972092	0	0.00015
+   139	1.50711977482	0	0.00015
+   140	2.58312416077	0	0.00015
+   141	5.73940324783	0	0.00015
+   142	1.46795964241	0	0.00015
+   143	2.50873041153	0	0.00015
+   144	5.56165790558	0	0.00015
+   145	1.80791449547	0	0.00015
+   146	3.09879922867	0	0.00015
+   147	6.88529825211	0	0.00015
+   148	1.4711638689	0	0.00015
+   149	2.51422333717	0	0.00015
+   150	5.57386445999	0	0.00015
+   151	1.79634535313	0	0.00015
+   152	3.07893896103	0	0.00015
+   153	6.84121465683	0	0.00015
+   154	1.47117745876	0	0.00015
+   155	2.51424646378	0	0.00015
+   156	5.5739159584	0	0.00015
+   157	2.02869129181	0	0.00015
+   158	3.47724676132	0	0.00015
+   159	7.72634220123	0	0.00015
+   160	1.47122812271	0	0.00015
+   161	2.51433348656	0	0.00015
+   162	5.57410907745	0	0.00015
+   163	1.50711524487	0	0.00015
+   164	2.58311629295	0	0.00015
+   165	5.7393860817	0	0.00015
+   166	1.47067141533	0	0.00015
+   167	2.51337909698	0	0.00015
+   168	5.57198858261	0	0.00015
+   169	1.50711524487	0	0.00015
+   170	2.58311629295	0	0.00015
+   171	5.7393860817	0	0.00015
+   172	1.47068560123	0	0.00015
+   173	2.5134036541	0	0.00015
+   174	5.57204246521	0	0.00015
+   175	1.70670473576	0	0.00015
+   176	2.92526960373	0	0.00015
+   177	6.49972677231	0	0.00015
+   178	1.47073888779	0	0.00015
+   179	2.51349496841	0	0.00015
+   180	5.57224559784	0	0.00015
+   181	1.73234546185	0	0.00015
+   182	2.96922516823	0	0.00015
+   183	6.59741687775	0	0.00015
+   184	1.47084569931	0	0.00015
+   185	2.51367783546	0	0.00015
+   186	5.57265233994	0	0.00015
+   187	1.78393697739	0	0.00015
+   188	3.05767512321	0	0.00015
+   189	6.79396009445	0	0.00015
+   190	1.47088932991	0	0.00015
+   191	2.5137526989	0	0.00015
+   192	5.57281827927	0	0.00015
+   193	1.83032357693	0	0.00015
+   194	3.13718771935	0	0.00015
+   195	6.97065591812	0	0.00015
+   196	1.47105109692	0	0.00015
+   197	2.51402997971	0	0.00015
+   198	5.57343482971	0	0.00015
+   199	1.50711524487	0	0.00015
+   200	2.58311629295	0	0.00015
+   201	5.7393860817	0	0.00015
+   202	1.46920204163	0	0.00015
+   203	2.5108602047	0	0.00015
+   204	5.56639099121	0	0.00015
+   205	1.50711524487	0	0.00015
+   206	2.58311629295	0	0.00015
+   207	5.7393860817	0	0.00015
+   208	1.46925318241	0	0.00015
+   209	2.51094794273	0	0.00015
+   210	5.56658601761	0	0.00015
+   211	1.50711524487	0	0.00015
+   212	2.58311629295	0	0.00015
+   213	5.7393860817	0	0.00015
+   214	1.4694429636	0	0.00015
+   215	2.51127314568	0	0.00015
+   216	5.5673084259	0	0.00015
+   217	1.50714480877	0	0.00015
+   218	2.58316683769	0	0.00015
+   219	5.73949861526	0	0.00015
+   220	1.46971487999	0	0.00015
+   221	2.511739254	0	0.00015
+   222	5.56834411621	0	0.00015
+   223	1.60281026363	0	0.00015
+   224	2.74716496468	0	0.00015
+   225	6.10393857956	0	0.00015
+   226	1.46972942352	0	0.00015
+   227	2.51176428795	0	0.00015
+   228	5.56839990616	0	0.00015
+   229	1.89480555058	0	0.00015
+   230	3.24772810936	0	0.00015
+   231	7.21630144119	0	0.00015
+   232	1.46978402138	0	0.00015
+   233	2.51185774803	0	0.00015
+   234	5.56860780716	0	0.00015
+   235	1.50711524487	0	0.00015
+   236	2.58311629295	0	0.00015
+   237	5.7393860817	0	0.00015
+   238	1.46918618679	0	0.00015
+   239	2.51083302498	0	0.00015
+   240	5.56633043289	0	0.00015
+   241	1.50711524487	0	0.00015
+   242	2.58311629295	0	0.00015
+   243	5.7393860817	0	0.00015
+   244	1.46920156479	0	0.00015
+   245	2.51085925102	0	0.00015
+   246	5.56638908386	0	0.00015
+   247	1.65749156475	0	0.00015
+   248	2.84090423584	0	0.00015
+   249	6.31224822998	0	0.00015
+   250	1.46925878525	0	0.00015
+   251	2.51095747948	0	0.00015
+   252	5.56660699844	0	0.00015
+   253	1.50714480877	0	0.00015
+   254	2.58316683769	0	0.00015
+   255	5.73949861526	0	0.00015
+   256	1.46937263012	0	0.00015
+   257	2.51115274429	0	0.00015
+   258	5.56704092026	0	0.00015
+   259	1.56265234947	0	0.00015
+   260	2.67832279205	0	0.00015
+   261	5.95095586777	0	0.00015
+   262	1.46941959858	0	0.00015
+   263	2.51123309135	0	0.00015
+   264	5.56721925735	0	0.00015
+   265	1.78393042088	0	0.00015
+   266	3.05765652657	0	0.00015
+   267	6.79392004013	0	0.00015
+   268	1.46959352493	0	0.00015
+   269	2.511531353	0	0.00015
+   270	5.567882061	0	0.00015
+   271	1.50711524487	0	0.00015
+   272	2.58311629295	0	0.00015
+   273	5.7393860817	0	0.00015
+   274	1.46760594845	0	0.00015
+   275	2.50812411308	0	0.00015
+   276	5.56031036377	0	0.00015
+   277	1.50711524487	0	0.00015
+   278	2.58311629295	0	0.00015
+   279	5.7393860817	0	0.00015
+   280	1.46766102314	0	0.00015
+   281	2.50821852684	0	0.00015
+   282	5.56052017212	0	0.00015
+   283	1.50711524487	0	0.00015
+   284	2.58311629295	0	0.00015
+   285	5.7393860817	0	0.00015
+   286	1.46786510944	0	0.00015
+   287	2.5085682869	0	0.00015
+   288	5.56129741669	0	0.00015
+
+Measurement: seuil
+  step	MAX(V(ov))	FROM	TO
+     1	1.30194020271	0	0.00015
+     2	2.23189282417	0	0.00015
+     3	4.95977067947	0	0.00015
+     4	1.30195116997	0	0.00015
+     5	2.23202252388	0	0.00015
+     6	4.95981502533	0	0.00015
+     7	1.29135906696	0	0.00015
+     8	2.21375799179	0	0.00015
+     9	4.91945886612	0	0.00015
+    10	1.2913736105	0	0.00015
+    11	2.21378278732	0	0.00015
+    12	4.9195189476	0	0.00015
+    13	1.45746207237	0	0.00015
+    14	2.49850654602	0	0.00015
+    15	5.55223608017	0	0.00015
+    16	1.45748603344	0	0.00015
+    17	2.4985473156	0	0.00015
+    18	5.55232715607	0	0.00015
+    19	1.06874656677	0	0.00015
+    20	1.83213698864	0	0.00015
+    21	4.07141542435	0	0.00015
+    22	1.06876182556	0	0.00015
+    23	1.83216321468	0	0.00015
+    24	4.07147359848	0	0.00015
+    25	1.06874656677	0	0.00015
+    26	1.83213698864	0	0.00015
+    27	4.07141542435	0	0.00015
+    28	1.06876182556	0	0.00015
+    29	1.83216321468	0	0.00015
+    30	4.07147359848	0	0.00015
+    31	1.22178709507	0	0.00015
+    32	2.09449219704	0	0.00015
+    33	4.65442705154	0	0.00015
+    34	1.22181284428	0	0.00015
+    35	2.09453630447	0	0.00015
+    36	4.65452480316	0	0.00015
+    37	1.27310609818	0	0.00015
+    38	2.18250703812	0	0.00015
+    39	4.85001945496	0	0.00015
+    40	1.27311396599	0	0.00015
+    41	2.18252182007	0	0.00015
+    42	4.85005092621	0	0.00015
+    43	1.28918457031	0	0.00015
+    44	2.21002960205	0	0.00015
+    45	4.91117954254	0	0.00015
+    46	1.28919732571	0	0.00015
+    47	2.21004986763	0	0.00015
+    48	4.91122770309	0	0.00015
+    49	1.31597745419	0	0.00015
+    50	2.25596189499	0	0.00015
+    51	5.01324748993	0	0.00015
+    52	1.31599259377	0	0.00015
+    53	2.25598740578	0	0.00015
+    54	5.01330518723	0	0.00015
+    55	1.06874656677	0	0.00015
+    56	1.83213698864	0	0.00015
+    57	4.07141542435	0	0.00015
+    58	1.06876182556	0	0.00015
+    59	1.83216321468	0	0.00015
+    60	4.07147359848	0	0.00015
+    61	1.06874656677	0	0.00015
+    62	1.83213698864	0	0.00015
+    63	4.07141542435	0	0.00015
+    64	1.06876182556	0	0.00015
+    65	1.83216321468	0	0.00015
+    66	4.07147359848	0	0.00015
+    67	1.06874656677	0	0.00015
+    68	1.83213698864	0	0.00015
+    69	4.07141542435	0	0.00015
+    70	1.06876182556	0	0.00015
+    71	1.83216321468	0	0.00015
+    72	4.07147359848	0	0.00015
+    73	1.07093644142	0	0.00015
+    74	1.83589112759	0	0.00015
+    75	4.07975816727	0	0.00015
+    76	1.07094049454	0	0.00015
+    77	1.83589804173	0	0.00015
+    78	4.07977342606	0	0.00015
+    79	1.14302206039	0	0.00015
+    80	1.95946633816	0	0.00015
+    81	4.35436964035	0	0.00015
+    82	1.14302766323	0	0.00015
+    83	1.95947599411	0	0.00015
+    84	4.35439109802	0	0.00015
+    85	1.35757088661	0	0.00015
+    86	2.32726454735	0	0.00015
+    87	5.17169904709	0	0.00015
+    88	1.35758781433	0	0.00015
+    89	2.327293396	0	0.00015
+    90	5.17176294327	0	0.00015
+    91	1.06874656677	0	0.00015
+    92	1.83213698864	0	0.00015
+    93	4.07141542435	0	0.00015
+    94	1.06876182556	0	0.00015
+    95	1.83216321468	0	0.00015
+    96	4.07147359848	0	0.00015
+    97	1.06874656677	0	0.00015
+    98	1.83213698864	0	0.00015
+    99	4.07141542435	0	0.00015
+   100	1.06876182556	0	0.00015
+   101	1.83216321468	0	0.00015
+   102	4.07147359848	0	0.00015
+   103	1.18399107456	0	0.00015
+   104	2.02969884872	0	0.00015
+   105	4.51044225693	0	0.00015
+   106	1.18401372433	0	0.00015
+   107	2.02973771095	0	0.00015
+   108	4.51052856445	0	0.00015
+   109	1.06876754761	0	0.00015
+   110	1.83217287064	0	0.00015
+   111	4.07149505615	0	0.00015
+   112	1.0687713623	0	0.00015
+   113	1.83217942715	0	0.00015
+   114	4.0715098381	0	0.00015
+   115	1.11977493763	0	0.00015
+   116	1.91961419582	0	0.00015
+   117	4.26580953598	0	0.00015
+   118	1.11978030205	0	0.00015
+   119	1.91962337494	0	0.00015
+   120	4.26582956314	0	0.00015
+   121	1.28183209896	0	0.00015
+   122	2.19742655754	0	0.00015
+   123	4.88316965103	0	0.00015
+   124	1.28184473515	0	0.00015
+   125	2.19744801521	0	0.00015
+   126	4.88321781158	0	0.00015
+   127	1.06874656677	0	0.00015
+   128	1.83213698864	0	0.00015
+   129	4.07141542435	0	0.00015
+   130	1.06876182556	0	0.00015
+   131	1.83216321468	0	0.00015
+   132	4.07147359848	0	0.00015
+   133	1.06874656677	0	0.00015
+   134	1.83213698864	0	0.00015
+   135	4.07141542435	0	0.00015
+   136	1.06876182556	0	0.00015
+   137	1.83216321468	0	0.00015
+   138	4.07147359848	0	0.00015
+   139	1.06874656677	0	0.00015
+   140	1.83213698864	0	0.00015
+   141	4.07141542435	0	0.00015
+   142	1.06876182556	0	0.00015
+   143	1.83216321468	0	0.00015
+   144	4.07147359848	0	0.00015
+   145	1.28171050549	0	0.00015
+   146	2.19718909264	0	0.00015
+   147	4.88271570206	0	0.00015
+   148	1.28172957897	0	0.00015
+   149	2.19721126556	0	0.00015
+   150	4.8827753067	0	0.00015
+   151	1.2739161253	0	0.00015
+   152	2.18385601044	0	0.00015
+   153	4.85301351547	0	0.00015
+   154	1.27393257618	0	0.00015
+   155	2.18388557434	0	0.00015
+   156	4.85307598114	0	0.00015
+   157	1.43877887726	0	0.00015
+   158	2.46647810936	0	0.00015
+   159	5.4810628891	0	0.00015
+   160	1.43880438805	0	0.00015
+   161	2.46652197838	0	0.00015
+   162	5.48116016388	0	0.00015
+   163	1.06874334812	0	0.00015
+   164	1.83213150501	0	0.00015
+   165	4.07140350342	0	0.00015
+   166	1.06876039505	0	0.00015
+   167	1.83216071129	0	0.00015
+   168	4.07146835327	0	0.00015
+   169	1.06874334812	0	0.00015
+   170	1.83213150501	0	0.00015
+   171	4.07140350342	0	0.00015
+   172	1.06876039505	0	0.00015
+   173	1.83216071129	0	0.00015
+   174	4.07146835327	0	0.00015
+   175	1.2103433609	0	0.00015
+   176	2.07487416267	0	0.00015
+   177	4.61083173752	0	0.00015
+   178	1.2103703022	0	0.00015
+   179	2.0749206543	0	0.00015
+   180	4.61093473434	0	0.00015
+   181	1.22841393948	0	0.00015
+   182	2.10585236549	0	0.00015
+   183	4.67967987061	0	0.00015
+   184	1.22842347622	0	0.00015
+   185	2.1058678627	0	0.00015
+   186	4.67971515656	0	0.00015
+   187	1.26511955261	0	0.00015
+   188	2.16876912117	0	0.00015
+   189	4.81948900223	0	0.00015
+   190	1.26513135433	0	0.00015
+   191	2.16879487038	0	0.00015
+   192	4.81954240799	0	0.00015
+   193	1.29804706573	0	0.00015
+   194	2.22522330284	0	0.00015
+   195	4.94494056702	0	0.00015
+   196	1.29806399345	0	0.00015
+   197	2.22525262833	0	0.00015
+   198	4.94500589371	0	0.00015
+   199	1.06874334812	0	0.00015
+   200	1.83213150501	0	0.00015
+   201	4.07140350342	0	0.00015
+   202	1.06876039505	0	0.00015
+   203	1.83216071129	0	0.00015
+   204	4.07146835327	0	0.00015
+   205	1.06874334812	0	0.00015
+   206	1.83213150501	0	0.00015
+   207	4.07140350342	0	0.00015
+   208	1.06876039505	0	0.00015
+   209	1.83216071129	0	0.00015
+   210	4.07146835327	0	0.00015
+   211	1.06874334812	0	0.00015
+   212	1.83213150501	0	0.00015
+   213	4.07140350342	0	0.00015
+   214	1.06876039505	0	0.00015
+   215	1.83216071129	0	0.00015
+   216	4.07146835327	0	0.00015
+   217	1.06876432896	0	0.00015
+   218	1.83216738701	0	0.00015
+   219	4.07148313522	0	0.00015
+   220	1.06876993179	0	0.00015
+   221	1.83217704296	0	0.00015
+   222	4.0715045929	0	0.00015
+   223	1.13662838936	0	0.00015
+   224	1.94850575924	0	0.00015
+   225	4.33001279831	0	0.00015
+   226	1.13663578033	0	0.00015
+   227	1.94851851463	0	0.00015
+   228	4.33004140854	0	0.00015
+   229	1.34379243851	0	0.00015
+   230	2.3036441803	0	0.00015
+   231	5.11920928955	0	0.00015
+   232	1.34381103516	0	0.00015
+   233	2.30367612839	0	0.00015
+   234	5.11928033829	0	0.00015
+   235	1.06874334812	0	0.00015
+   236	1.83213150501	0	0.00015
+   237	4.07140350342	0	0.00015
+   238	1.06876039505	0	0.00015
+   239	1.83216071129	0	0.00015
+   240	4.07146835327	0	0.00015
+   241	1.06874334812	0	0.00015
+   242	1.83213150501	0	0.00015
+   243	4.07140350342	0	0.00015
+   244	1.06876039505	0	0.00015
+   245	1.83216071129	0	0.00015
+   246	4.07146835327	0	0.00015
+   247	1.17542898655	0	0.00015
+   248	2.01502108574	0	0.00015
+   249	4.47782468796	0	0.00015
+   250	1.17545306683	0	0.00015
+   251	2.01506257057	0	0.00015
+   252	4.47791671753	0	0.00015
+   253	1.06876432896	0	0.00015
+   254	1.83216738701	0	0.00015
+   255	4.07148313522	0	0.00015
+   256	1.06876993179	0	0.00015
+   257	1.83217704296	0	0.00015
+   258	4.0715045929	0	0.00015
+   259	1.10813963413	0	0.00015
+   260	1.89966797829	0	0.00015
+   261	4.22148418427	0	0.00015
+   262	1.10814666748	0	0.00015
+   263	1.89968001842	0	0.00015
+   264	4.22151136398	0	0.00015
+   265	1.26513314247	0	0.00015
+   266	2.16879963875	0	0.00015
+   267	4.81955480576	0	0.00015
+   268	1.26514744759	0	0.00015
+   269	2.16882419586	0	0.00015
+   270	4.81960964203	0	0.00015
+   271	1.06874334812	0	0.00015
+   272	1.83213150501	0	0.00015
+   273	4.07140350342	0	0.00015
+   274	1.06876039505	0	0.00015
+   275	1.83216071129	0	0.00015
+   276	4.07146835327	0	0.00015
+   277	1.06874334812	0	0.00015
+   278	1.83213150501	0	0.00015
+   279	4.07140350342	0	0.00015
+   280	1.06876039505	0	0.00015
+   281	1.83216071129	0	0.00015
+   282	4.07146835327	0	0.00015
+   283	1.06874334812	0	0.00015
+   284	1.83213150501	0	0.00015
+   285	4.07140350342	0	0.00015
+   286	1.06876039505	0	0.00015
+   287	1.83216071129	0	0.00015
+   288	4.07146835327	0	0.00015
+
+Measurement: descente
+  step	MIN(V(pente))	FROM	TO
+     1	-4.27484560013	0	0.00015
+     2	-7.32834863663	0	0.00015
+     3	-16.2850341797	0	0.00015
+     4	-4.2749876976	0	0.00015
+     5	-7.32778072357	0	0.00015
+     6	-16.2856063843	0	0.00015
+     7	-0.723857104778	0	0.00015
+     8	-1.24089956284	0	0.00015
+     9	-2.75762534142	0	0.00015
+    10	-0.723912358284	0	0.00015
+    11	-1.24099493027	0	0.00015
+    12	-2.75771760941	0	0.00015
+    13	-0.60181838274	0	0.00015
+    14	-1.03168976307	0	0.00015
+    15	-2.29263734818	0	0.00015
+    16	-0.60186201334	0	0.00015
+    17	-1.03176474571	0	0.00015
+    18	-2.29280877113	0	0.00015
+    19	-0.222986668348	0	0.00015
+    20	-0.382235944271	0	0.00015
+    21	-0.849161803722	0	0.00015
+    22	-0.22299939394	0	0.00015
+    23	-0.382246494293	0	0.00015
+    24	-0.849219560623	0	0.00015
+    25	-4.97708515468e-06	0	0.00015
+    26	-8.55650705489e-06	0	0.00015
+    27	-1.27645362227e-05	0	0.00015
+    28	-5.27301244801e-06	0	0.00015
+    29	-9.07619414647e-06	0	0.00015
+    30	-1.33875273605e-05	0	0.00015
+    31	-0.195155188441	0	0.00015
+    32	-0.334555238485	0	0.00015
+    33	-0.743455886841	0	0.00015
+    34	-0.195171177387	0	0.00015
+    35	-0.334582865238	0	0.00015
+    36	-0.74351733923	0	0.00015
+    37	-2.64686512947	0	0.00015
+    38	-4.53748655319	0	0.00015
+    39	-10.0833044052	0	0.00015
+    40	-2.64666199684	0	0.00015
+    41	-4.5375623703	0	0.00015
+    42	-10.0835227966	0	0.00015
+    43	-0.876249849796	0	0.00015
+    44	-1.50221478939	0	0.00015
+    45	-3.33808326721	0	0.00015
+    46	-0.876291513443	0	0.00015
+    47	-1.50227820873	0	0.00015
+    48	-3.33824133873	0	0.00015
+    49	-0.208101317286	0	0.00015
+    50	-0.356739968061	0	0.00015
+    51	-0.792757034302	0	0.00015
+    52	-0.208116009831	0	0.00015
+    53	-0.35677498579	0	0.00015
+    54	-0.792812407017	0	0.00015
+    55	-4.08704636357e-07	0	0.00015
+    56	-4.20138803747e-07	0	0.00015
+    57	-1.97221652343e-08	0	0.00015
+    58	-5.18973592989e-07	0	0.00015
+    59	-5.832584975e-07	0	0.00015
+    60	-5.36147126695e-08	0	0.00015
+    61	-0.0572503879666	0	0.00015
+    62	-0.0981290489435	0	0.00015
+    63	-0.218073666096	0	0.00015
+    64	-0.0572560429573	0	0.00015
+    65	-0.0981379896402	0	0.00015
+    66	-0.218091607094	0	0.00015
+    67	-6.17062596575e-08	0	0.00015
+    68	-1.09467464426e-07	0	0.00015
+    69	-2.44755938184e-07	0	0.00015
+    70	-7.00637201589e-08	0	0.00015
+    71	-1.27535827232e-07	0	0.00015
+    72	-2.89589934255e-07	0	0.00015
+    73	-0.234330236912	0	0.00015
+    74	-0.401709914207	0	0.00015
+    75	-0.892687022686	0	0.00015
+    76	-0.234337747097	0	0.00015
+    77	-0.401722788811	0	0.00015
+    78	-0.892715573311	0	0.00015
+    79	-0.216393128037	0	0.00015
+    80	-0.370959758759	0	0.00015
+    81	-0.824354946613	0	0.00015
+    82	-0.216403618455	0	0.00015
+    83	-0.370977729559	0	0.00015
+    84	-0.824394881725	0	0.00015
+    85	-0.447153270245	0	0.00015
+    86	-0.766548454762	0	0.00015
+    87	-1.70344102383	0	0.00015
+    88	-0.447182953358	0	0.00015
+    89	-0.766599297523	0	0.00015
+    90	-1.70355403423	0	0.00015
+    91	-2.05168362299e-08	0	0.00015
+    92	-2.3139023142e-08	0	0.00015
+    93	-2.90918933388e-07	0	0.00015
+    94	-7.51708739699e-09	0	0.00015
+    95	-7.42375050322e-11	0	0.00015
+    96	-2.54264477917e-07	0	0.00015
+    97	-5.46208411834e-09	0	0.00015
+    98	-1.97597955776e-08	0	0.00015
+    99	-2.03363015316e-08	0	0.00015
+   100	-1.38777878078e-16	0	0.00015
+   101	-1.38777878078e-16	0	0.00015
+   102	-1.38777878078e-16	0	0.00015
+   103	-0.146957784891	0	0.00015
+   104	-0.251927644014	0	0.00015
+   105	-0.559839248657	0	0.00015
+   106	-0.146969392896	0	0.00015
+   107	-0.251947522163	0	0.00015
+   108	-0.559883475304	0	0.00015
+   109	-0.230177998543	0	0.00015
+   110	-0.394591331482	0	0.00015
+   111	-0.876869797707	0	0.00015
+   112	-0.230182424188	0	0.00015
+   113	-0.394598931074	0	0.00015
+   114	-0.876886665821	0	0.00015
+   115	-0.208164408803	0	0.00015
+   116	-0.356853097677	0	0.00015
+   117	-0.793007075787	0	0.00015
+   118	-0.208172082901	0	0.00015
+   119	-0.356866240501	0	0.00015
+   120	-0.793036282063	0	0.00015
+   121	-0.177948892117	0	0.00015
+   122	-0.305055290461	0	0.00015
+   123	-0.677900612354	0	0.00015
+   124	-0.177960380912	0	0.00015
+   125	-0.305074959993	0	0.00015
+   126	-0.677944362164	0	0.00015
+   127	-4.30970363563e-18	0	0.00015
+   128	-9.37916411203e-11	0	0.00015
+   129	-4.30970363563e-18	0	0.00015
+   130	-5.6141343744e-18	0	0.00015
+   131	-5.6141343744e-18	0	0.00015
+   132	-5.6141343744e-18	0	0.00015
+   133	-4.77484718431e-12	0	0.00015
+   134	-4.10641572829e-18	0	0.00015
+   135	-4.10641572829e-18	0	0.00015
+   136	-1.38777878078e-16	0	0.00015
+   137	-1.38777878078e-16	0	0.00015
+   138	-1.38777878078e-16	0	0.00015
+   139	-1.17324816529e-10	0	0.00015
+   140	-1.98042471311e-10	0	0.00015
+   141	-4.36557456851e-10	0	0.00015
+   142	-5.43795152137e-18	0	0.00015
+   143	-5.43795152137e-18	0	0.00015
+   144	-5.43795152137e-18	0	0.00015
+   145	-3.92268157005	0	0.00015
+   146	-6.72449874878	0	0.00015
+   147	-14.9442977905	0	0.00015
+   148	-3.92286753654	0	0.00015
+   149	-6.7247672081	0	0.00015
+   150	-14.9449157715	0	0.00015
+   151	-0.682292401791	0	0.00015
+   152	-1.16962873936	0	0.00015
+   153	-2.59921813011	0	0.00015
+   154	-0.682346582413	0	0.00015
+   155	-1.1698435545	0	0.00015
+   156	-2.59943771362	0	0.00015
+   157	-0.56277513504	0	0.00015
+   158	-0.96476316452	0	0.00015
+   159	-2.14385557175	0	0.00015
+   160	-0.562820315361	0	0.00015
+   161	-0.964836895466	0	0.00015
+   162	-2.14401912689	0	0.00015
+   163	-0.257585436106	0	0.00015
+   164	-0.442092895508	0	0.00015
+   165	-0.981271207333	0	0.00015
+   166	-0.257631152868	0	0.00015
+   167	-0.44211101532	0	0.00015
+   168	-0.981448054314	0	0.00015
+   169	-9.08029505808e-07	0	0.00015
+   170	-1.32947943712e-05	0	0.00015
+   171	-5.44790054846e-05	0	0.00015
+   172	-1.22980725337e-06	0	0.00015
+   173	-1.49413917825e-05	0	0.00015
+   174	-6.54617979308e-05	0	0.00015
+   175	-0.177920743823	0	0.00015
+   176	-0.305025756359	0	0.00015
+   177	-0.677783370018	0	0.00015
+   178	-0.177935361862	0	0.00015
+   179	-0.305052995682	0	0.00015
+   180	-0.677841365337	0	0.00015
+   181	-2.12774944305	0	0.00015
+   182	-3.64777565002	0	0.00015
+   183	-8.10682010651	0	0.00015
+   184	-2.12778401375	0	0.00015
+   185	-3.64777636528	0	0.00015
+   186	-8.10698986053	0	0.00015
+   187	-0.811763644218	0	0.00015
+   188	-1.39147973061	0	0.00015
+   189	-3.09216332436	0	0.00015
+   190	-0.811730027199	0	0.00015
+   191	-1.39153814316	0	0.00015
+   192	-3.09232568741	0	0.00015
+   193	-0.193613111973	0	0.00015
+   194	-0.33190125227	0	0.00015
+   195	-0.737565100193	0	0.00015
+   196	-0.193632379174	0	0.00015
+   197	-0.331926912069	0	0.00015
+   198	-0.737615406513	0	0.00015
+   199	-8.44352143758e-10	0	0.00015
+   200	-8.92191565072e-09	0	0.00015
+   201	-3.01690988636e-07	0	0.00015
+   202	-1.13499254439e-08	0	0.00015
+   203	-2.78716925095e-08	0	0.00015
+   204	-1.09312077257e-06	0	0.00015
+   205	-0.0473073832691	0	0.00015
+   206	-0.0810351297259	0	0.00015
+   207	-0.179968163371	0	0.00015
+   208	-0.0473118536174	0	0.00015
+   209	-0.0810400918126	0	0.00015
+   210	-0.180018872023	0	0.00015
+   211	-2.97535507343e-08	0	0.00015
+   212	-2.30667183132e-08	0	0.00015
+   213	-8.14054601506e-08	0	0.00015
+   214	-6.2573235482e-08	0	0.00015
+   215	-4.18184527007e-08	0	0.00015
+   216	-1.91114168047e-07	0	0.00015
+   217	-0.215004950762	0	0.00015
+   218	-0.368578284979	0	0.00015
+   219	-0.819069206715	0	0.00015
+   220	-0.215012773871	0	0.00015
+   221	-0.368591666222	0	0.00015
+   222	-0.819099128246	0	0.00015
+   223	-0.19880078733	0	0.00015
+   224	-0.3408010602	0	0.00015
+   225	-0.757336318493	0	0.00015
+   226	-0.198811471462	0	0.00015
+   227	-0.340819358826	0	0.00015
+   228	-0.757376968861	0	0.00015
+   229	-0.418293088675	0	0.00015
+   230	-0.71707379818	0	0.00015
+   231	-1.59349727631	0	0.00015
+   232	-0.418321818113	0	0.00015
+   233	-0.717123031616	0	0.00015
+   234	-1.59360659122	0	0.00015
+   235	-5.05561956743e-08	0	0.00015
+   236	-1.53460632646e-07	0	0.00015
+   237	-1.21399125419e-07	0	0.00015
+   238	-4.92769913762e-08	0	0.00015
+   239	-1.73054559127e-07	0	0.00015
+   240	-8.50284322951e-08	0	0.00015
+   241	-2.24031282414e-08	0	0.00015
+   242	-2.38997358792e-07	0	0.00015
+   243	-6.07315087109e-08	0	0.00015
+   244	-9.4628376246e-09	0	0.00015
+   245	-2.4075939109e-07	0	0.00015
+   246	-4.23347046308e-09	0	0.00015
+   247	-0.134047850966	0	0.00015
+   248	-0.229796364903	0	0.00015
+   249	-0.510658621788	0	0.00015
+   250	-0.13405880332	0	0.00015
+   251	-0.229815155268	0	0.00015
+   252	-0.510700345039	0	0.00015
+   253	-0.190286323428	0	0.00015
+   254	-0.326205134392	0	0.00015
+   255	-0.724902153015	0	0.00015
+   256	-0.19029045105	0	0.00015
+   257	-0.326212197542	0	0.00015
+   258	-0.724917948246	0	0.00015
+   259	-0.190330356359	0	0.00015
+   260	-0.326280623674	0	0.00015
+   261	-0.725067794323	0	0.00015
+   262	-0.190338015556	0	0.00015
+   263	-0.326293706894	0	0.00015
+   264	-0.725096940994	0	0.00015
+   265	-0.163965001702	0	0.00015
+   266	-0.281082779169	0	0.00015
+   267	-0.624628424644	0	0.00015
+   268	-0.163976490498	0	0.00015
+   269	-0.281102478504	0	0.00015
+   270	-0.624672114849	0	0.00015
+   271	-8.36529738708e-18	0	0.00015
+   272	-8.36529738708e-18	0	0.00015
+   273	-8.36529738708e-18	0	0.00015
+   274	-8.32667268469e-17	0	0.00015
+   275	-8.32667268469e-17	0	0.00015
+   276	-8.32667268469e-17	0	0.00015
+   277	-9.34582272683e-17	0	0.00015
+   278	-9.34582272683e-17	0	0.00015
+   279	-9.34582272683e-17	0	0.00015
+   280	-5.55111512313e-17	0	0.00015
+   281	-5.55111512313e-17	0	0.00015
+   282	-5.55111512313e-17	0	0.00015
+   283	-1.78488335223e-11	0	0.00015
+   284	-2.21689333557e-11	0	0.00015
+   285	-6.02540239925e-11	0	0.00015
+   286	-5.55111512313e-17	0	0.00015
+   287	-5.55111512313e-17	0	0.00015
+   288	-5.55111512313e-17	0	0.00015
+
+Measurement: montee
+  step	MAX(V(pente))	FROM	TO
+     1	16.2392635345	0	0.00015
+     2	27.8384647369	0	0.00015
+     3	61.8640518188	0	0.00015
+     4	16.2393951416	0	0.00015
+     5	27.8374271393	0	0.00015
+     6	61.8646583557	0	0.00015
+     7	6.20531749725	0	0.00015
+     8	10.6376686096	0	0.00015
+     9	23.639831543	0	0.00015
+    10	6.20541334152	0	0.00015
+    11	10.6378326416	0	0.00015
+    12	23.6399726868	0	0.00015
+    13	2.41277003288	0	0.00015
+    14	4.13617753983	0	0.00015
+    15	9.1915178299	0	0.00015
+    16	2.41282844543	0	0.00015
+    17	4.13627719879	0	0.00015
+    18	9.1917257309	0	0.00015
+    19	10.9310674667	0	0.00015
+    20	18.7388114929	0	0.00015
+    21	41.6424255371	0	0.00015
+    22	10.9311771393	0	0.00015
+    23	18.7388954163	0	0.00015
+    24	41.6428184509	0	0.00015
+    25	5.02213001251	0	0.00015
+    26	8.60936737061	0	0.00015
+    27	19.1318683624	0	0.00015
+    28	5.02220392227	0	0.00015
+    29	8.60949325562	0	0.00015
+    30	19.13215065	0	0.00015
+    31	2.11317849159	0	0.00015
+    32	3.62258601189	0	0.00015
+    33	8.05019569397	0	0.00015
+    34	2.1132273674	0	0.00015
+    35	3.62266969681	0	0.00015
+    36	8.05037975311	0	0.00015
+    37	9.56788158417	0	0.00015
+    38	16.4009819031	0	0.00015
+    39	36.4469985962	0	0.00015
+    40	9.56753730774	0	0.00015
+    41	16.4010868073	0	0.00015
+    42	36.4472503662	0	0.00015
+    43	4.18107271194	0	0.00015
+    44	7.16746854782	0	0.00015
+    45	15.9278726578	0	0.00015
+    46	4.1811170578	0	0.00015
+    47	7.16755628586	0	0.00015
+    48	15.9280433655	0	0.00015
+    49	1.73445510864	0	0.00015
+    50	2.97336316109	0	0.00015
+    51	6.6074461937	0	0.00015
+    52	1.73448467255	0	0.00015
+    53	2.9734017849	0	0.00015
+    54	6.60755729675	0	0.00015
+    55	5.45694923401	0	0.00015
+    56	9.35510253906	0	0.00015
+    57	20.7889938354	0	0.00015
+    58	5.45698356628	0	0.00015
+    59	9.35515022278	0	0.00015
+    60	20.7890777588	0	0.00015
+    61	3.02678465843	0	0.00015
+    62	5.18881750107	0	0.00015
+    63	11.5306138992	0	0.00015
+    64	3.02681732178	0	0.00015
+    65	5.18886756897	0	0.00015
+    66	11.5307302475	0	0.00015
+    67	1.4402371645	0	0.00015
+    68	2.46897768974	0	0.00015
+    69	5.48662185669	0	0.00015
+    70	1.44026100636	0	0.00015
+    71	2.46901679039	0	0.00015
+    72	5.48670816422	0	0.00015
+    73	1.28205084801	0	0.00015
+    74	2.19784283638	0	0.00015
+    75	4.88421916962	0	0.00015
+    76	1.28206372261	0	0.00015
+    77	2.19786143303	0	0.00015
+    78	4.88426208496	0	0.00015
+    79	1.2688781023	0	0.00015
+    80	2.17521262169	0	0.00015
+    81	4.83382320404	0	0.00015
+    82	1.26889240742	0	0.00015
+    83	2.17523694038	0	0.00015
+    84	4.83387756348	0	0.00015
+    85	1.43190097809	0	0.00015
+    86	2.45468640327	0	0.00015
+    87	5.45485925674	0	0.00015
+    88	1.43192446232	0	0.00015
+    89	2.4547264576	0	0.00015
+    90	5.45494890213	0	0.00015
+    91	0.999258577824	0	0.00015
+    92	1.71298253536	0	0.00015
+    93	3.80676555634	0	0.00015
+    94	0.999271690845	0	0.00015
+    95	1.71300458908	0	0.00015
+    96	3.80681395531	0	0.00015
+    97	1.02082157135	0	0.00015
+    98	1.74999248981	0	0.00015
+    99	3.88884282112	0	0.00015
+   100	1.02083563805	0	0.00015
+   101	1.75001597404	0	0.00015
+   102	3.88889622688	0	0.00015
+   103	1.1937738657	0	0.00015
+   104	2.04646921158	0	0.00015
+   105	4.54770946503	0	0.00015
+   106	1.19380033016	0	0.00015
+   107	2.04651474953	0	0.00015
+   108	4.5478105545	0	0.00015
+   109	1.25183367729	0	0.00015
+   110	2.14599204063	0	0.00015
+   111	4.76886177063	0	0.00015
+   112	1.2518415451	0	0.00015
+   113	2.14600539207	0	0.00015
+   114	4.76889228821	0	0.00015
+   115	1.26669764519	0	0.00015
+   116	2.17148566246	0	0.00015
+   117	4.82552814484	0	0.00015
+   118	1.26671028137	0	0.00015
+   119	2.17150712013	0	0.00015
+   120	4.82557535172	0	0.00015
+   121	1.22036767006	0	0.00015
+   122	2.09205889702	0	0.00015
+   123	4.64901971817	0	0.00015
+   124	1.22038638592	0	0.00015
+   125	2.09209084511	0	0.00015
+   126	4.64909076691	0	0.00015
+   127	0.857657074928	0	0.00015
+   128	1.47021305561	0	0.00015
+   129	3.26693916321	0	0.00015
+   130	0.857665598392	0	0.00015
+   131	1.4702270031	0	0.00015
+   132	3.26697134972	0	0.00015
+   133	0.867042660713	0	0.00015
+   134	1.48635530472	0	0.00015
+   135	3.30300760269	0	0.00015
+   136	0.867052674294	0	0.00015
+   137	1.48637247086	0	0.00015
+   138	3.30304574966	0	0.00015
+   139	0.93372553587	0	0.00015
+   140	1.60067236423	0	0.00015
+   141	3.55704975128	0	0.00015
+   142	0.933742046356	0	0.00015
+   143	1.60070061684	0	0.00015
+   144	3.55711245537	0	0.00015
+   145	15.3917827606	0	0.00015
+   146	26.3868713379	0	0.00015
+   147	58.63646698	0	0.00015
+   148	15.3918094635	0	0.00015
+   149	26.3871326447	0	0.00015
+   150	58.6370239258	0	0.00015
+   151	6.1617193222	0	0.00015
+   152	10.5629167557	0	0.00015
+   153	23.4732036591	0	0.00015
+   154	6.16182136536	0	0.00015
+   155	10.5630331039	0	0.00015
+   156	23.4735984802	0	0.00015
+   157	2.41810631752	0	0.00015
+   158	4.14532279968	0	0.00015
+   159	9.21186828613	0	0.00015
+   160	2.41817235947	0	0.00015
+   161	4.14542865753	0	0.00015
+   162	9.21209621429	0	0.00015
+   163	10.5414762497	0	0.00015
+   164	18.0707893372	0	0.00015
+   165	40.1578178406	0	0.00015
+   166	10.5416288376	0	0.00015
+   167	18.0710105896	0	0.00015
+   168	40.157749176	0	0.00015
+   169	5.00848579407	0	0.00015
+   170	8.58606910706	0	0.00015
+   171	19.0797996521	0	0.00015
+   172	5.00856113434	0	0.00015
+   173	8.58619308472	0	0.00015
+   174	19.0800743103	0	0.00015
+   175	2.12550806999	0	0.00015
+   176	3.64369487762	0	0.00015
+   177	8.09714412689	0	0.00015
+   178	2.12555932999	0	0.00015
+   179	3.6437830925	0	0.00015
+   180	8.09733772278	0	0.00015
+   181	8.77780723572	0	0.00015
+   182	15.0474777222	0	0.00015
+   183	33.4381065369	0	0.00015
+   184	8.77788257599	0	0.00015
+   185	15.0476322174	0	0.00015
+   186	33.4383544922	0	0.00015
+   187	4.06521034241	0	0.00015
+   188	6.9689040184	0	0.00015
+   189	15.4864444733	0	0.00015
+   190	4.06525373459	0	0.00015
+   191	6.96897315979	0	0.00015
+   192	15.4866304398	0	0.00015
+   193	1.72752034664	0	0.00015
+   194	2.96150279045	0	0.00015
+   195	6.58110809326	0	0.00015
+   196	1.72755348682	0	0.00015
+   197	2.96155691147	0	0.00015
+   198	6.58123683929	0	0.00015
+   199	5.15892457962	0	0.00015
+   200	8.84405899048	0	0.00015
+   201	19.6522445679	0	0.00015
+   202	5.15892410278	0	0.00015
+   203	8.84411621094	0	0.00015
+   204	19.6523780823	0	0.00015
+   205	2.96341347694	0	0.00015
+   206	5.08003997803	0	0.00015
+   207	11.2888612747	0	0.00015
+   208	2.96344280243	0	0.00015
+   209	5.08009052277	0	0.00015
+   210	11.2890071869	0	0.00015
+   211	1.43728101254	0	0.00015
+   212	2.46393561363	0	0.00015
+   213	5.47539520264	0	0.00015
+   214	1.43730580807	0	0.00015
+   215	2.46397781372	0	0.00015
+   216	5.47548103333	0	0.00015
+   217	1.26189911366	0	0.00015
+   218	2.16319084167	0	0.00015
+   219	4.80724000931	0	0.00015
+   220	1.26191210747	0	0.00015
+   221	2.16321396828	0	0.00015
+   222	4.80729007721	0	0.00015
+   223	1.25173377991	0	0.00015
+   224	2.14583444595	0	0.00015
+   225	4.76850748062	0	0.00015
+   226	1.25174987316	0	0.00015
+   227	2.14586210251	0	0.00015
+   228	4.76856851578	0	0.00015
+   229	1.41354393959	0	0.00015
+   230	2.42321658134	0	0.00015
+   231	5.38492774963	0	0.00015
+   232	1.41356885433	0	0.00015
+   233	2.42325973511	0	0.00015
+   234	5.3850235939	0	0.00015
+   235	0.996004283428	0	0.00015
+   236	1.70738792419	0	0.00015
+   237	3.79438829422	0	0.00015
+   238	0.99601817131	0	0.00015
+   239	1.70741271973	0	0.00015
+   240	3.79444289207	0	0.00015
+   241	1.01708972454	0	0.00015
+   242	1.74363052845	0	0.00015
+   243	3.87462353706	0	0.00015
+   244	1.01710522175	0	0.00015
+   245	1.74365508556	0	0.00015
+   246	3.87468242645	0	0.00015
+   247	1.18247628212	0	0.00015
+   248	2.02710223198	0	0.00015
+   249	4.5046710968	0	0.00015
+   250	1.18250417709	0	0.00015
+   251	2.02714967728	0	0.00015
+   252	4.50477695465	0	0.00015
+   253	1.20766484737	0	0.00015
+   254	2.07030177116	0	0.00015
+   255	4.60066986084	0	0.00015
+   256	1.20767378807	0	0.00015
+   257	2.07031774521	0	0.00015
+   258	4.60070514679	0	0.00015
+   259	1.24304831028	0	0.00015
+   260	2.13093471527	0	0.00015
+   261	4.73542165756	0	0.00015
+   262	1.24306237698	0	0.00015
+   263	2.13095879555	0	0.00015
+   264	4.73547506332	0	0.00015
+   265	1.20767259598	0	0.00015
+   266	2.07029557228	0	0.00015
+   267	4.60065698624	0	0.00015
+   268	1.20769274235	0	0.00015
+   269	2.07033014297	0	0.00015
+   270	4.60073375702	0	0.00015
+   271	0.852997243404	0	0.00015
+   272	1.46249890327	0	0.00015
+   273	3.24964356422	0	0.00015
+   274	0.853008747101	0	0.00015
+   275	1.4625146389	0	0.00015
+   276	3.24968099594	0	0.00015
+   277	0.861938714981	0	0.00015
+   278	1.47760295868	0	0.00015
+   279	3.28356766701	0	0.00015
+   280	0.861950039864	0	0.00015
+   281	1.47762215137	0	0.00015
+   282	3.28361034393	0	0.00015
+   283	0.928287029266	0	0.00015
+   284	1.5913490057	0	0.00015
+   285	3.53633093834	0	0.00015
+   286	0.928304672241	0	0.00015
+   287	1.59137928486	0	0.00015
+   288	3.5363984108	0	0.00015
+
+Measurement: tard
+  step	V(uv)	at
+     1	1.50714933872	0.000149
+     2	2.58317470551	0.000149
+     3	5.7395157814	0.000149
+     4	1.47062265873	0.000149
+     5	2.51329559109	0.000149
+     6	5.57180265424	0.000149
+     7	1.50714933872	0.000149
+     8	2.58317470551	0.000149
+     9	5.7395157814	0.000149
+    10	1.47063660622	0.000149
+    11	2.51331949234	0.000149
+    12	5.57185570265	0.000149
+    13	1.50714933872	0.000149
+    14	2.58317470551	0.000149
+    15	5.7395157814	0.000149
+    16	1.47068870068	0.000149
+    17	2.5134087801	0.000149
+    18	5.57205414772	0.000149
+    19	1.50711977482	0.000149
+    20	2.58312416077	0.000149
+    21	5.73940324783	0.000149
+    22	1.47011786699	0.000149
+    23	2.51243019104	0.000149
+    24	5.56987953186	0.000149
+    25	1.50711977482	0.000149
+    26	2.58312416077	0.000149
+    27	5.73940324783	0.000149
+    28	1.47013241053	0.000149
+    29	2.51245522499	0.000149
+    30	5.56993508339	0.000149
+    31	1.50711977482	0.000149
+    32	2.58312416077	0.000149
+    33	5.73940324783	0.000149
+    34	1.47018712759	0.000149
+    35	2.51254892349	0.000149
+    36	5.57014346123	0.000149
+    37	1.50714933872	0.000149
+    38	2.58317470551	0.000149
+    39	5.7395157814	0.000149
+    40	1.47034501033	0.000149
+    41	2.51281964779	0.000149
+    42	5.5707449913	0.000149
+    43	1.50714933872	0.000149
+    44	2.58317470551	0.000149
+    45	5.7395157814	0.000149
+    46	1.4703894342	0.000149
+    47	2.51289573696	0.000149
+    48	5.57091426849	0.000149
+    49	1.50714933872	0.000149
+    50	2.58317470551	0.000149
+    51	5.7395157814	0.000149
+    52	1.4705542326	0.000149
+    53	2.51317818111	0.000149
+    54	5.57154178619	0.000149
+    55	1.50711977482	0.000149
+    56	2.58312416077	0.000149
+    57	5.73940324783	0.000149
+    58	1.46867237261	0.000149
+    59	2.50995218754	0.000149
+    60	5.56437301636	0.000149
+    61	1.50711977482	0.000149
+    62	2.58312416077	0.000149
+    63	5.73940324783	0.000149
+    64	1.46872443793	0.000149
+    65	2.51004144101	0.000149
+    66	5.56457138062	0.000149
+    67	1.50711977482	0.000149
+    68	2.58312416077	0.000149
+    69	5.73940324783	0.000149
+    70	1.46891746034	0.000149
+    71	2.51037226183	0.000149
+    72	5.56530666351	0.000149
+    73	1.50714933872	0.000149
+    74	2.58317470551	0.000149
+    75	5.7395157814	0.000149
+    76	1.46913266182	0.000149
+    77	2.51074135304	0.000149
+    78	5.56612658501	0.000149
+    79	1.50714933872	0.000149
+    80	2.58317470551	0.000149
+    81	5.7395157814	0.000149
+    82	1.46914768219	0.000149
+    83	2.51076698303	0.000149
+    84	5.56618380547	0.000149
+    85	1.50714933872	0.000149
+    86	2.58317470551	0.000149
+    87	5.7395157814	0.000149
+    88	1.46920365095	0.000149
+    89	2.51086294651	0.000149
+    90	5.56639695168	0.000149
+    91	1.50711977482	0.000149
+    92	2.58312416077	0.000149
+    93	5.73940324783	0.000149
+    94	1.46859067678	0.000149
+    95	2.50981223583	0.000149
+    96	5.56406188011	0.000149
+    97	1.50711977482	0.000149
+    98	2.58312416077	0.000149
+    99	5.73940324783	0.000149
+   100	1.46860641241	0.000149
+   101	2.50983917713	0.000149
+   102	5.56412196159	0.000149
+   103	1.50711977482	0.000149
+   104	2.58312416077	0.000149
+   105	5.73940324783	0.000149
+   106	1.46866518259	0.000149
+   107	2.50993990898	0.000149
+   108	5.56434583664	0.000149
+   109	1.50714933872	0.000149
+   110	2.58317470551	0.000149
+   111	5.7395157814	0.000149
+   112	1.46883410215	0.000149
+   113	2.51022946835	0.000149
+   114	5.56498908997	0.000149
+   115	1.50714933872	0.000149
+   116	2.58317470551	0.000149
+   117	5.7395157814	0.000149
+   118	1.46888184547	0.000149
+   119	2.51031124592	0.000149
+   120	5.56517100334	0.000149
+   121	1.50714933872	0.000149
+   122	2.58317470551	0.000149
+   123	5.7395157814	0.000149
+   124	1.46905899048	0.000149
+   125	2.5106151104	0.000149
+   126	5.56584596634	0.000149
+   127	1.50711977482	0.000149
+   128	2.58312392235	0.000149
+   129	5.73940324783	0.000149
+   130	1.46703618765	0.000149
+   131	2.50714731216	0.000149
+   132	5.55813980103	0.000149
+   133	1.50711977482	0.000149
+   134	2.58312416077	0.000149
+   135	5.73940324783	0.000149
+   136	1.46709221601	0.000149
+   137	2.50724327564	0.000149
+   138	5.55835342407	0.000149
+   139	1.50711977482	0.000149
+   140	2.58312416077	0.000149
+   141	5.73940324783	0.000149
+   142	1.46729975939	0.000149
+   143	2.50759911537	0.000149
+   144	5.55914402008	0.000149
+   145	1.50714480877	0.000149
+   146	2.58316683769	0.000149
+   147	5.73949861526	0.000149
+   148	1.47059805302	0.000149
+   149	2.51325333118	0.000149
+   150	5.57170912021	0.000149
+   151	1.50714480877	0.000149
+   152	2.58316683769	0.000149
+   153	5.73949861526	0.000149
+   154	1.4706120491	0.000149
+   155	2.51327735947	0.000149
+   156	5.57176208496	0.000149
+   157	1.50714480877	0.000149
+   158	2.58316683769	0.000149
+   159	5.73949861526	0.000149
+   160	1.47066423865	0.000149
+   161	2.51336682088	0.000149
+   162	5.57196116447	0.000149
+   163	1.50711524487	0.000149
+   164	2.58311629295	0.000149
+   165	5.7393860817	0.000149
+   166	1.47009149227	0.000149
+   167	2.51238501072	0.000149
+   168	5.56977928796	0.000149
+   169	1.50711524487	0.000149
+   170	2.58311629295	0.000149
+   171	5.7393860817	0.000149
+   172	1.47010618448	0.000149
+   173	2.51241016388	0.000149
+   174	5.56983492339	0.000149
+   175	1.50711524487	0.000149
+   176	2.58311629295	0.000149
+   177	5.7393860817	0.000149
+   178	1.47016102076	0.000149
+   179	2.5125041008	0.000149
+   180	5.57004404068	0.000149
+   181	1.50714480877	0.000149
+   182	2.58316683769	0.000149
+   183	5.73949861526	0.000149
+   184	1.47027057409	0.000149
+   185	2.51269197464	0.000149
+   186	5.57046127319	0.000149
+   187	1.50714480877	0.000149
+   188	2.58316683769	0.000149
+   189	5.73949861526	0.000149
+   190	1.47031542139	0.000149
+   191	2.51276881857	0.000149
+   192	5.57063235764	0.000149
+   193	1.50714480877	0.000149
+   194	2.58316683769	0.000149
+   195	5.73949861526	0.000149
+   196	1.47048196736	0.000149
+   197	2.51305436442	0.000149
+   198	5.57126673373	0.000149
+   199	1.50711524487	0.000149
+   200	2.58311629295	0.000149
+   201	5.7393860817	0.000149
+   202	1.46857887506	0.000149
+   203	2.50979185104	0.000149
+   204	5.564016819	0.000149
+   205	1.50711524487	0.000149
+   206	2.58311629295	0.000149
+   207	5.7393860817	0.000149
+   208	1.46863153065	0.000149
+   209	2.50988221169	0.000149
+   210	5.56421756744	0.000149
+   211	1.50711524487	0.000149
+   212	2.58311629295	0.000149
+   213	5.7393860817	0.000149
+   214	1.46882681154	0.000149
+   215	2.51021711271	0.000149
+   216	5.56496153497	0.000149
+   217	1.50714480877	0.000149
+   218	2.58316683769	0.000149
+   219	5.73949861526	0.000149
+   220	1.46910631657	0.000149
+   221	2.51069617271	0.000149
+   222	5.56602621079	0.000149
+   223	1.50714480877	0.000149
+   224	2.58316683769	0.000149
+   225	5.73949861526	0.000149
+   226	1.46912133694	0.000149
+   227	2.51072192192	0.000149
+   228	5.56608366966	0.000149
+   229	1.50714480877	0.000149
+   230	2.58316683769	0.000149
+   231	5.73949861526	0.000149
+   232	1.46917754412	0.000149
+   233	2.51081824303	0.000149
+   234	5.56629729271	0.000149
+   235	1.50711524487	0.000149
+   236	2.58311629295	0.000149
+   237	5.7393860817	0.000149
+   238	1.46856254339	0.000149
+   239	2.50976395607	0.000149
+   240	5.56395459175	0.000149
+   241	1.50711524487	0.000149
+   242	2.58311629295	0.000149
+   243	5.7393860817	0.000149
+   244	1.46857827902	0.000149
+   245	2.50979103544	0.000149
+   246	5.56401467323	0.000149
+   247	1.50711524487	0.000149
+   248	2.58311629295	0.000149
+   249	5.7393860817	0.000149
+   250	1.46863728762	0.000149
+   251	2.50989210606	0.000149
+   252	5.56423950195	0.000149
+   253	1.50714480877	0.000149
+   254	2.58316683769	0.000149
+   255	5.73949861526	0.000149
+   256	1.46875411272	0.000149
+   257	2.51009237766	0.000149
+   258	5.56468439102	0.000149
+   259	1.50714480877	0.000149
+   260	2.58316683769	0.000149
+   261	5.73949861526	0.000149
+   262	1.46880239248	0.000149
+   263	2.51017510891	0.000149
+   264	5.56486845016	0.000149
+   265	1.50714480877	0.000149
+   266	2.58316683769	0.000149
+   267	5.73949861526	0.000149
+   268	1.46898150444	0.000149
+   269	2.51048219204	0.000149
+   270	5.56555080414	0.000149
+   271	1.50711524487	0.000149
+   272	2.58311629295	0.000149
+   273	5.7393860817	0.000149
+   274	1.46693569422	0.000149
+   275	2.50697514308	0.000149
+   276	5.55775737762	0.000149
+   277	1.50711524487	0.000149
+   278	2.58311629295	0.000149
+   279	5.7393860817	0.000149
+   280	1.46699243784	0.000149
+   281	2.50707232952	0.000149
+   282	5.55797314644	0.000149
+   283	1.50711524487	0.000149
+   284	2.58311629295	0.000149
+   285	5.7393860817	0.000149
+   286	1.46720248461	0.000149
+   287	2.50743234158	0.000149
+   288	5.55877351761	0.000149
+
+Total elapsed time: 40.467 seconds.
