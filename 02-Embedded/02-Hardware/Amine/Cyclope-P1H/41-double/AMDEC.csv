@@ -1,0 +1,12 @@
+Fonction;Défaillance;Effet;Essai et mesure;Décision
+F7;SAFE bas pendant un arrêt prolongé;Faux appui sans contact;courseH41 modes 0 et 1, 24 et 25 autorisations indues sur 72;Rejeter les liaisons directe et diode seule
+F7;D411 en court-circuit ou R411 ouvert;Retour de la fausse commande;Tester PB à 0,8 SYS minimum avant relâchement du verrou sur carte humide;Ouvert
+F7;D411 ouverte;Relâchement reconnu malgré touche coincée;Vérifier la décharge de REL au test électrique et sur touche maintenue;Ouvert
+F7;Décharge de C411;Surintensité des drains de U81;R416 limite à 1,984 mA dans la grille, 5 mA absolus;Ouvert en l’absence de courbes de sortie et de mesures
+F7;Défaut ou pont ouvert de R416;EN libéré même sans commande;64 franchissements avant ordre sur 64 dans panneH41;Bloquant
+F7;Rampe de SYS trop rapide;RESET non garanti sous 0,9 V;Vérifier 15 µs par volt minimum sur insertion et reconnexion;Ouvert
+F7;Retour VBUS ou panne cellule;Réarmement sans action;Scénarios contact maintenu simulés, confirmer sur lot vierge avec D+ et D−;Ouvert
+F2;PG bas pendant masque ou MEM périmée;Faux maintien;Vérifier démarrage avorté et mémoire de défaut avant CHIP_PU;Ouvert
+F8;Lecture inversée de GPIO44;Confusion appui et repos;Adapter polarité et tester menu, arrêt et défaut;Ouvert
+F7;R85 ou C411 ouverte;EN supérieur au niveau bas admis au démarrage;Respectivement 0,9245 V et 0,9258 V dans panneH41;Ouvert
+F7;R89 ouverte;Impossible de démarrer;64 cas sur 64 sans niveau haut garanti;Ouvert

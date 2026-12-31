@@ -1,0 +1,35 @@
+* Trial H41. Open drain hypothesis, 3 drains share output. No vendor macromodel.
+.step param corner 0 7 1
+.step param test 0 7 1
+.step param fault 0 4 1
+.param cap=if(fault==3,15p,10.5n)
+.param high=if(mod(test,2),4.8,3.16)
+.param edge=if(mod(test,4)>1,50u,100u)
+.param extra=if(test>3,1u,0)
+.param sign=if(mod(corner,2),1,-1)
+.param rt=66.5k*if(mod(corner,4)>1,1.001,.999)
+.param rb=45.3k*if(corner>3,1.001,.999)
+* high impedance below 0.9, plateau below POR, on/off pulses and cable aggressor
+Vsys sys 0 PWL(0 0 100u .899 2m .899 2.5m {high} 9m {high} {9m+edge} 4.8 11m 4.8 {11m+edge} {high})
+Vusb usb 0 PWL(0 0 1.8m 0 1.8001m 5 3m 5 3.0001m 0 4m 0 4.0001m 5 7m 5 7.0001m 0 10m 0 10.0001m 5)
+Ccross usb en 2p
+Vqual q 0 PWL(0 0 5m 0 5.0001m 1 8m 1 8.0001m 0)
+Bclamp c 0 V=if(V(sys)<.9,0,1-V(q))
+R416 en clamp {if(fault==1,1T,1010)}
+Sclamp clamp 0 c 0 drain
+.model drain SW(Ron=400 Roff=1T Vt=.5)
+R89 sys en {if(fault==4,1T,rt)}
+R85 en 0 {if(fault==2,1T,rb)}
+Cen en 0 {cap}
+Bleak 0 en I=sign*(200n+extra+if(V(sys)<.9,0,900n))
+.options method=gear
+.tran 0 12m 0 2u
+.save V(en) I(R89) I(R416)
+.meas tran froid MAX V(en) from=0 to=2.2m
+.meas tran avant MAX V(en) from=2.2m to=4.99m
+.meas tran marche MIN V(en) from=6.9m to=7.8m
+.meas tran arret MAX V(en) from=8.1m to=12m
+.meas tran repos AVG I(R89) from=9.1m to=9.9m
+.meas tran creux MIN V(en)
+.meas tran crete MAX I(R416) from=7.95m to=8.05m
+.end

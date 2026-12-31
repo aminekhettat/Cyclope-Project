@@ -1,0 +1,40 @@
+* After prolonged MR, no contact, SYS valid. local t=0 placed 100 ms before tSP expiration
+.step param test 0 7 1
+.step param lead list 2m 5m 10m 15m 20m 25m 30m 40m 50m
+.step param mode 0 2 1
+.param s=if(mod(test,2),4.8,3.16)
+.param trh=if(mod(test,4)>1,.75,.35)
+.param eff=if(test>3,560n,350n)
+Vsys sys 0 {s}
+Vinit reset 0 PWL(0 1 {100m-lead} 1 {100m-lead+100n} 0)
+Rpu sys safe 10k
+Ssafe safe 0 reset 0 od
+.model od SW(Ron=400 Roff=1T Vt=.5)
+R83 safe rel 39k
+C81 rel 0 {eff}
+R84 rel key 1k
+Rwire key pb {if(mode==0,.01,1T)}
+D411 key pb bat
+.model bat D(Is=10n Rs=3 N=1.1 Cjo=10p)
+Rpb sys pb 1Meg
+R411 sys pb {if(mode==2,100k,1T)}
+Ileak pb 0 1u
+Isurf pb key {if(mode,2u,0)}
+Vone one 0 1
+Bclock clock 0 V=if(V(rel)>V(sys)*trh,1,0)
+Bclr clr 0 V=if(V(safe)<.5*V(sys),1,0)
+Aarm one 0 clock 0 clr narm arm 0 DFLOP Vhigh=1 Td=100n Trise=1n Tfall=1n
+* adverse rising recognition threshold at 0.8 VDD, assumed low for long enough before observation
+Bpending pending 0 V=if(V(pb)<.8*V(sys),1,0)
+Vexpire expire 0 PWL(0 0 .1 0 .100001 1)
+Atps pending 0 expire 0 0 nq dem 0 DFLOP Vhigh=1 Td=100n Trise=1n Tfall=1n
+Amem arm 0 dem 0 clr nmem mem 0 DFLOP Vhigh=1 Td=100n Trise=1n Tfall=1n
+.tran 0 .16 0 50u
+.save V(arm) V(mem) V(dem) V(pb) V(rel)
+.meas tran pbinit FIND V(pb) at=.01
+.meas tran pbfin FIND V(pb) at=.09999
+.meas tran relfin FIND V(rel) at=.09999
+.meas tran arme FIND V(arm) at=.09999
+.meas tran demande FIND V(dem) at=.15
+.meas tran accident FIND V(mem) at=.15
+.end

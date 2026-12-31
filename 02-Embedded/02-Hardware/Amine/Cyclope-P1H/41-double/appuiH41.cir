@@ -1,0 +1,60 @@
+* H41. Input command imposed at tSP on each sustained press including hostile held cases.
+.step param scene 0 7 1
+.step param corner 0 3 1
+.param s=if(mod(corner,2),4.8,3.16)
+.param late=if(corner>1,1,0)
+.param td=if(late,24m,14m) sp=if(late,1.78,1.058) lp=if(late,5.343,3.207)
+* 0 preheld at supply, 1 held from armed, 2 initial short, 3 normal second press
+* 4 failure while held, 5 failed boot PG, 6 long forced second, 7 stuck through reset
+Vusb usb 0 PWL(0 0 .30 0 .3001 1 .50 1 .5001 0 2.96 0 2.9601 1 4.8 1 4.8001 0 6 0 6.0001 1)
+Bsys sys 0 V=s+(4.8-s)*V(usb)
+.param first=if(scene==0,0,.2)
+.param last=table(scene,0,9,1,9,2,.48,3,2.1,4,9,5,2.1,6,2.1,7,9)
+Vkey key 0 PULSE(0 1 {first+1u} 1u 1u {last-first} 15)
+Vsecond second 0 PULSE(0 1 3 1u 1u {if(scene==3,1.8,6)} 15)
+Bcontact contact 0 V=V(key)+if(scene==3,V(second),if(scene==6,V(second),0))
+Vinit init 0 PWL(0 1 {if(scene==7,.7,td)} 1 {if(scene==7,.7,td)+1u} 0)
+.param stop=table(scene,0,10,1,10,2,10,3,4.5,4,2.35,5,10,6,10,7,10)
+Vmr mr 0 PULSE(0 1 {stop} 100n 100n {td+10u} 15)
+Bbad bad 0 V=V(init)+V(mr)
+Rpull sys safe 10.1k
+Sreset safe 0 bad 0 od
+.model od SW(Ron=400 Roff=1T Vt=.5)
+R83 safe rel 38.61k
+C81 rel 0 {if(late,560n,350n)}
+R84 rel pb 1010
+Rpb sys pb 1Meg
+Skey pb 0 contact 0 button
+.model button SW(Ron=2 Roff=1T Vt=.5)
+Ileak rel 0 1u
+Vone one 0 1
+Bclock clock 0 V=if(V(rel)>V(sys)*if(late,.75,.35),1,0)
+Bclr clr 0 V=if(V(safe)<.5*V(sys),1,0)
+Aarm one 0 clock 0 clr narm arm 0 DFLOP Vhigh=1 Td=100n Trise=1n Tfall=1n
+* Requests are prescribed, including auto-abort if PG never arrived; raw PB is measured independently.
+.param start=first+sp
+.param finish=table(scene,0,start+.495,1,first+lp,2,start+.495,3,5.12,4,2.96,5,start+.495,6,3+lp,7,start+.605)
+Vdem dem 0 PULSE(0 {if(scene==2,0,1)} {start} 1u 1u {finish-start} 15)
+Amem arm 0 dem 0 clr nmem mem 0 DFLOP Vhigh=1 Td=100n Trise=1n Tfall=1n
+Bgrant grant 0 V=V(dem)*V(mem)
+* Require both high for td. Fast discharge of timing node on either low
+Bcharge 0 timer I=if(V(grant)>.5,1,-V(timer)/1u)
+Ctime timer 0 1
+Rtime timer 0 1G
+Bdeny deny 0 V=if(V(grant)<.5,1,if(V(timer)<td,1,0))
+R89 sys en 66.5k
+R85 en 0 45.3k
+C402 en 0 10n
+Sdis en 0 deny 0 od
+Bstate state 0 V=if(V(en)>1.07,1,0)
+.options method=gear
+.tran 0 9 0 500u uic
+.save V(en) V(state) V(arm) V(mem) V(safe) V(rel) V(pb)
+.meas tran debut MAX V(en) from=.001 to=1
+.meas tran visible INTEG V(state) from=.001 to=8.99
+.meas tran fin MAX V(en) from=8.5 to=8.99
+.meas tran pret FIND V(arm) at=.18
+.meas tran valide FIND V(mem) at={start+.1}
+.meas tran bouton FIND V(pb) at=.26
+.meas tran repos FIND V(pb) at=.18
+.end

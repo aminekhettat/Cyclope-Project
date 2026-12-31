@@ -85,3 +85,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H39 · AXP2101, appui long et inhibition de réveil USB](39-arret/README.md)
 
 [H40 · Inhibition de démarrage et marge de EN](40-inhibition/README.md)
+
+[H41 · Faux appui et défaut de liaison de sécurité](41-double/README.md)
