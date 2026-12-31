@@ -77,3 +77,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H35 · Connecteur de batterie, passage des fils et sonde film](35-pack/README.md)
 
 [H36 · Autonomie, cadence et courant de pointe](36-autonomie/README.md)
+
+[H37 · Comparatif conservé, décision AXP2101](37-comparatif/README.md)
