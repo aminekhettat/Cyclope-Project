@@ -1,0 +1,18 @@
+P1G unused channel. 0 fitted reference resistance, 1 copper, 2 open joint.
+.step param rev list 0 1 2
+.step param rail list 1.8 3.3
+.step param wet list 1T 100k 10k
+.step param driver list 18 42
+.step param fault list 0 1
+Vcc v 0 {rail}
+Vdir ctl 0 {fault}
+Sout v pin ctl 0 drv
+.model drv SW(Ron={driver} Roff=1T Vt=.5)
+Rext pin 0 {table(rev,0,10k,1,.02,2,1T)}
+Rpd pin 0 288k
+Rwet v pin {wet}
+Cpad pin 0 10p
+.tran 0 5u 0 10n
+.meas tran niveau FIND V(pin) AT=4u
+.meas tran courant FIND I(Rext) AT=4u
+.end
