@@ -1,0 +1,49 @@
+P1G 59 - TX to cable, unloaded second plug contact included
+.step param rev list 58 59
+.step param sens list 0 1
+.step param z list 35 45 60
+.step param front list 1n 4n 12n
+.step param cv list .2p .6p
+.param ancien={if(rev<59,1,0)}
+.param af={if(ancien,4.30563,.88284)}
+.param bf={if(ancien,7.32990,2.24852)}
+.param ml={if(ancien,33.20305,37.19153)}
+.param avant={if(ancien,1,3.67635)}
+.param apres={if(ancien,1.06067,1)}
+Vp sp 0 PULSE(0 3.3 2n {front} {front} 40n 90n)
+Vm sm 0 PULSE(3.3 0 2n {front} {front} 40n 90n)
+Rp sp p 23
+Rm sm m 23
+Tap p 0 p1 0 Z0={z} Td={5.64056*6p}
+Tam m 0 m1 0 Z0={z} Td={9.35122*6p}
+R19 p1 p2 22
+R20 m1 m2 22
+Tbp p2 0 dp 0 Z0={z} Td={26.69178*6p}
+Cdp dp 0 {cv}
+Tcp dp 0 tapP 0 Z0={z} Td={6.88554*6p}
+Tpa tapP 0 pa 0 Z0={z} Td={2.02426*6p}
+Tpb tapP 0 pb 0 Z0={z} Td={1.02426*6p}
+Tbm m2 0 dm 0 Z0={z} Td={(ml-avant)*6p}
+Cdm dm 0 {if(ancien,1f,cv)}
+Tcm dm 0 tapM 0 Z0={z} Td={avant*6p}
+Tma tapM 0 ma 0 Z0={z} Td={af*6p}
+Tmd tapM 0 db 0 Z0={z} Td={apres*6p}
+Cdb db 0 {if(ancien,cv,1f)}
+Tmb db 0 mb 0 Z0={z} Td={(bf-apres)*6p}
+Rpa pa 0 {if(sens,1G,45)}
+Rpb pb 0 {if(sens,45,1G)}
+Rma ma 0 {if(sens,1G,45)}
+Rmb mb 0 {if(sens,45,1G)}
+Cpa pa 0 .5p
+Cpb pb 0 .5p
+Cma ma 0 .5p
+Cmb mb 0 .5p
+Bp jp 0 V=if(sens,V(pb),V(pa))
+Bm jm 0 V=if(sens,V(mb),V(ma))
+.tran 0 21n 0 2p
+.save V(jp) V(jm)
+.meas tran tp WHEN V(jp)=.825 RISE=1
+.meas tran tm WHEN V(jm)=.825 FALL=1
+.meas tran ecart PARAM abs(tm-tp)*1e12
+.meas tran commun MAX abs((V(jp)+V(jm))/2-.825)
+.end
