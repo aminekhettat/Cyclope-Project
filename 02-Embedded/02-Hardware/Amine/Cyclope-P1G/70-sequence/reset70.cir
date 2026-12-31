@@ -1,0 +1,38 @@
+P1G F3 F7. U401 reset between preload and direction write.
+.step param mask list 128 224 247
+.step param rail list 3 3.3 3.6
+.step param wet list 1Meg 10k 1k
+.step param deadline list 500u 10m 100m
+.param rd=100
+Vdd v 0 {rail}
+Vdir dir 0 PWL(0 0 100u 0 100.01u 1 {100u+deadline} 1 {100.01u+deadline} 0)
+Bshared shared 0 V=if(mask==128,V(dir),0)
+Bcam cam 0 V=if(mask==247,0,V(dir))
+S0 v cmd cam 0 sw
+S4 v sccb cam 0 sw
+S5 v usb shared 0 sw
+S6 v stop shared 0 sw
+.model sw SW(Ron={rd} Roff=100G Vt=.5)
+R208 cmd req 1k
+C209 req 0 10n
+R201 req 0 4.7k
+R302 sccb 0 10k
+R102 usb 0 680
+R402 stop 0 680
+C4 sccb 0 30p
+C5 usb 0 30p
+C6 stop 0 100p
+Rwet0 v cmd {wet}
+Rwet4 v sccb {wet}
+Rwet5 v usb {wet}
+Rwet6 v stop {wet}
+.tran 0 {deadline+1m} 0 2u
+.save V(usb) V(stop) V(req) V(sccb)
+.meas tran usbpic MAX V(usb)
+.meas tran stoppic MAX V(stop)
+.meas tran reqpic MAX V(req)
+.meas tran sccbpic MAX V(sccb)
+.meas tran usbfin FIND V(usb) AT={deadline+800u}
+.meas tran reqfin FIND V(req) AT={deadline+800u}
+.meas tran sccbfin FIND V(sccb) AT={deadline+800u}
+.end
