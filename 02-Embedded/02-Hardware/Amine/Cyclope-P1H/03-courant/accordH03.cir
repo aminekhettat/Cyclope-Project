@@ -1,0 +1,31 @@
+P1H USB after qualification, envelope model. no PMIC/USB controller macro-model.
+.param port=3
+.step param vin list 4.75 5.25
+.step param rc list .15 .55
+.step param tol list -1 0 1
+.step param cc list 5u 12u
+.step param demande list .1 .5 1.5
+* TPS2553 ILIM 100k +/-1 percent, 500mA independently granted
+.param imax=table(tol,-1,0.23202070,0,0.26625975,1,0.30581089)
+.param dv=4.36*(1+.03*tol)
+Vsource plus 0 {vin}
+Rcable plus in {rc}
+Iaux in 0 .5m
+Vrampe cible 0 PWL(0 0 1m 0 11m 6.06)
+Bpass in axp I=limit((min(V(cible),V(in))-V(axp))/.18,0,imax)
+Caval axp 0 {cc}
+Rbleed axp 0 1Meg
+Vtest sonde 0 PWL(0 0 11m 0 11.01m 1 12m 1 12.01m 0)
+Bdetect axp 0 I=V(sonde)*.03*limit(V(axp)/3.9,0,1)
+Vrun actif 0 PWL(0 0 13m 0 13.01m 1)
+Bpmic axp 0 I=V(actif)*demande*limit((V(axp)-dv)/.05,0,1)
+.tran 0 16m 0 5u
+.options method=gear
+.save V(axp) I(Vsource) V(in)
+.meas tran milieu AVG (-I(Vsource)) FROM 3m TO 5m
+.meas tran irampe MAX (-I(Vsource)) FROM 1m TO 10.9m
+.meas tran qualif FIND V(axp) AT=11.9m
+.meas tran iusb AVG (-I(Vsource)) FROM 15m TO 16m
+.meas tran stable AVG V(axp) FROM 15m TO 16m
+.meas tran perte AVG ((V(in)-V(axp))*(-I(Vsource)-.5m)) FROM 15m TO 16m
+.end

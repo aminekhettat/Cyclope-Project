@@ -1,0 +1,5 @@
+ID;Fonctions;Mode;Effet;Mesure proposée;Preuve exigée;État
+H03-1;F1 F9;Limite à 75 mA typiques utilisée sans marge;Dépassement du budget USB;Interdire la charge sans accord autonome ou configuration USB valide;Mesurer le courant total à froid et à chaud, en ROM, en application et en suspension;Ouvert
+H03-2;F1 F7;Conservation de l’autorisation après diminution du courant annoncé;Surcharge ou cycles de coupure;Inhibition matérielle prioritaire et indépendante du processeur;Rejouer les transitions CC et retrait VBUS avec batterie faible;Ouvert
+H03-3;F1 F5;Dissipation du limiteur lorsque le PMIC demande davantage;Échauffement ou coupure;Plafonner la charge usine, mesurer la température, maintenir arrêt thermique indépendant;Cartographier peau et cellule à courant maximal sur boîtier fermé;Ouvert
+H03-4;F1 F9;Isolation du chemin de charge sur source faible;Carte vierge sans alimentation si pack épuisé;Définir l’amorçage sur source autorisée ou pack préchargé;Tester programmation débogage et charge avec matrice de sources et états batterie;Ouvert

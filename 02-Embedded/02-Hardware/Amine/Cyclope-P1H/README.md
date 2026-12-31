@@ -9,3 +9,5 @@ Le boîtier du 30 décembre reste inchangé à 100 × 29 × 16 mm hors pince. É
 Avant routage, présenter les jeux, les écarts et la nomenclature complète réduite avec les preuves par fonction. Simuler avant toute modification du schéma. Après modification, vérifier ERC, DRC, parité, dégagements, retour de masse et règles JLCPCB. Garder les risques ouverts jusqu’à la preuve de maîtrise.
 
 [H02 · Profil usine, niveaux I²C et prix JLCPCB](02-axp/README.md)
+
+[H03 · Courant USB avant démarrage](03-courant/README.md)
