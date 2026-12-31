@@ -39,3 +39,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H17 · Réserve commune, coupure et retours caméra](17-coupure/README.md)
 
 [H18 · SYS, verrou, pointes radio et résistance du pack](18-sys/README.md)
+
+[H19 · BOM monocarte, projection et sept contours KiCad](19-monocarte/README.md)
