@@ -1,0 +1,13 @@
+* Single fault sensitivity, forced aggregate injection. Not Ioff to supply equivalence.
+.step param leak list 1u 10u 50u 100u
+.step param path list 220 1000 2200 10000 1Meg
+.step param cap list 1u 3u 6u
+.step param vio list 1.8 2.8
+I1 0 rail {leak}
+C1 rail 0 {cap} ic={vio}
+R1 rail 0 {path}
+.tran 0 100m 0 20u uic
+.meas tran v10 find v(rail) at=10m
+.meas tran v50 find v(rail) at=50m
+.meas tran v100 find v(rail) at=100m
+.end

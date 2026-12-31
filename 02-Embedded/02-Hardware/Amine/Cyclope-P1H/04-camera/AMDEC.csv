@@ -1,0 +1,7 @@
+ID;Fonctions;Mode;Effet;Mesure proposée;Preuve exigée;État
+H04-1;F3;Sens de nappe inversé ou décalage;Alimentation sur signal;Repère 1 et détrompage mécanique, maintien hors zone flexible;Plan coté signé et continuité 24 contacts sur échantillon avant puis après vibration;Ouvert
+H04-2;F3 F5;Régulateur interne contre source externe ou DOVDD erroné;Dommage et échauffement;Bloquer activation sur variante non identifiée;Certificat module et mesures tension courant température des trois rails;Ouvert
+H04-3;F3 F4;Perte de régulation à batterie faible;Image invalide ou blocage;Qualifier VSYS sous rafale, inhiber avant chute et invalider image;Mesures synchrones J2 et VSYS aux deux extrêmes thermiques et de charge;Ouvert
+H04-4;F3;Ordre des rails inversé ou PWDN anticipé;Initialisation indéterminée;Attendre stabilité réelle puis délais avec marge;Oscilloscope sur séquence, défaut de rail, POR et redémarrage interdit;Ouvert
+H04-5;F3 F5;Réinjection par GPIO, rappels ou bus;Alimentation fantôme;OE inhibé par défaut et décharge contrôlée;Mesure des seize lignes et courants résiduels après arrêt normal, forcé, reset et câble USB;Ouvert
+H04-6;F3 F4;Décalage de propagation entre données et horloge;Pixels ou JPEG corrompus;Qualifier délais sur limites de charge et température;Mesurer setup hold sur GPIO et vérifier intégrité des images au débit cible;Ouvert

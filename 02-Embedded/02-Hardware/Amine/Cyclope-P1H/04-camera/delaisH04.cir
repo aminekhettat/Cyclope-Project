@@ -1,0 +1,23 @@
+* OV3660 external DVDD. Three first order closed loop surrogates.
+.step param code 0 26 1
+.step param gap list .001 .003 .006
+.step param holdoff list .005 .009
+.param ti=table(code-3*floor(code/3),0,50u,1,300u,2,1m)
+.param ta=table(floor(code/3)-3*floor(code/9),0,50u,1,300u,2,1m)
+.param td=table(floor(code/9),0,50u,1,300u,2,1m)
+V1 u1 0 PULSE(0 1 100u 1u 1u 60m 120m)
+V2 u2 0 PULSE(0 1 {100u+gap} 1u 1u 60m 120m)
+V3 u3 0 PULSE(0 1 {100u+2*gap} 1u 1u 60m 120m)
+R1 u1 x1 1k
+R2 u2 x2 1k
+R3 u3 x3 1k
+C1 x1 0 {ti/1000}
+C2 x2 0 {ta/1000}
+C3 x3 0 {td/1000}
+Vp pwdn 0 PULSE(1 0 {100u+2*gap+holdoff} 1u 1u 60m 120m)
+.tran 0 23m 0 10u
+.meas tran t_io when V(x1)=.98 rise=1
+.meas tran t_a when V(x2)=.98 rise=1
+.meas tran t_d when V(x3)=.98 rise=1
+.meas tran t_p when V(pwdn)=.5 fall=1
+.end

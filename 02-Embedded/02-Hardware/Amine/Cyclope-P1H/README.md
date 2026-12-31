@@ -11,3 +11,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H02 · Profil usine, niveaux I²C et prix JLCPCB](02-axp/README.md)
 
 [H03 · Courant USB avant démarrage](03-courant/README.md)
+
+[H04 · Interface caméra, nappe et alimentation](04-camera/README.md)

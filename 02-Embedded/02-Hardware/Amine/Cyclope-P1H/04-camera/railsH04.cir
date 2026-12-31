@@ -1,0 +1,24 @@
+* OV3660 external core. Dropout and tolerance sensitivity. No vendor PMIC model.
+.step param vio list 1.8 2.8
+.step param sys list 2.7 2.8 2.9 3 3.2 3.7 4.4
+.step param tol list .97 1 1.03
+.param ioa=if(vio>2,6m,4m)
+Vsys vin 0 {sys}
+B1 o1 0 V=min(v(vin)-v(drop),vio*tol)
+B2 o2 0 V=min(v(vin)-v(drop),2.8*tol)
+B3 o3 0 V=min(v(vin)-v(drop),1.5*tol)
+Vdrop drop 0 0
+R1 o1 io .25
+R2 o2 ana .25
+R3 o3 core .25
+I1 io 0 {ioa}
+I2 ana 0 28m
+I3 core 0 64m
+B4 loss 0 V=(v(vin)-v(o1))*ioa+(v(vin)-v(o2))*28m+(v(vin)-v(o3))*64m
+.dc Vdrop .05 .25 .01
+.meas dc io_min min V(io)
+.meas dc a_min min V(ana)
+.meas dc d_min min V(core)
+.meas dc a200 find V(ana) at=.2
+.meas dc p_max max V(loss)
+.end
