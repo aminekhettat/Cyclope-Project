@@ -69,3 +69,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H31 · Maintien conditionnel et reprise après perte de SYS](31-maintien/README.md)
 
 [H32 · Préavis par bouton et mémorisation de la coupure caméra](32-preavis/README.md)
+
+[H33 · Perte précoce de PG et rejet du délai MOS](33-defaut/README.md)
