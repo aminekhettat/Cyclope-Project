@@ -1,0 +1,29 @@
+P1G F3 F7. U401 reset path. ESP outputs high then high impedance or stuck, then driven low.
+.step param rp list 4700 2200 1500 1330
+.step param weak list 1T 45k 22.5k
+.step param wet list 1Meg 47k 10k 1k
+.step param rail list 3 3.3 3.6
+.step param state list 0 1 2
+Vdd v 0 {rail}
+.param stuck={if(state==1,1,0)}
+.param tol={if(state==2,.99,1.01)}
+Venable en 0 PWL(0 1 5u 1 5.01u {stuck} 20u {stuck} 20.01u 0)
+Vreset rst 0 PWL(0 0 20.05u 0 20.06u 1)
+Btarget leak 0 V=if(V(en)>.5,0,V(v))
+S39 v n en 0 push
+S39L n 0 rst 0 push
+.model push SW(Ron=50 Roff=100G Vt=.5)
+R401 n 0 {rp*tol}
+Rint v n {weak}
+Rwet leak n {wet}
+Cnet n 0 100p
+Bbias 0 n I=if(V(en)>.5,-2u,2u)
+Bmargin marge0 0 V=0.2*V(v)-V(n)
+Bon h 0 V=V(n)-.8*V(v)
+.tran 0 30u 0 10n
+.save V(n) V(marge0) V(h)
+.meas tran haut FIND V(h) AT=4u
+.meas tran marge MIN V(marge0) FROM=7u TO=19u
+.meas tran bas FIND V(marge0) AT=29u
+.meas tran libre FIND V(n) AT=19u
+.end

@@ -1,0 +1,60 @@
+P1G F3 P0-P4. Low high low high-Z, leakage to V33 in high-Z and ground while active
+.step param version list 0 1
+.step param rail list 3 3.3 3.6
+.step param wet list 1Meg 47k 10k 1k
+.step param coin list -1 1
+.step param cote list 0 1
+.param rp=1330
+.param ri=680
+.param rs=if(version==0,680,1000)
+.param rb=if(version==0,1500,2200)
+.param k={1+.01*coin} ks={1-.01*coin}
+.param c={if(coin==1,11n,6n)}
+Vdd v 0 {rail}
+Vctrl ctrl 0 PWL(0 0 200u 0 200.01u 1 400u 1 400.01u 0)
+Bwet w 0 V=if(V(ctrl)>.5,0,V(v))
+Bop z 0 V=V(v)-V(w)
+.model push SW(Ron=50 Roff=100G Vt=.5)
+S0 v a ctrl 0 push
+S1 v b ctrl 0 push
+S4 v sccb ctrl 0 push
+S3 oe 0 ctrl 0 push
+R208 a req {rs*ks}
+R209 b io {680*ks}
+R201 req 0 {rp*k}
+R205 io 0 {ri*k}
+R302 sccb 0 {1500*k}
+R301 v oe {rb*k}
+C209 req 0 {c}
+C210 io 0 {c}
+C302 sccb 0 60p
+C301 oe 0 60p
+Rwet0 a w {if(cote==0,wet,1T)}
+Rwet1 b w {if(cote==0,wet,1T)}
+Rwet2 req w {if(cote==1,wet,1T)}
+Rwet3 io w {if(cote==1,wet,1T)}
+Rwet4 sccb w {wet}
+Rwet5 oe z {wet}
+Bf0 0 a I=if(V(ctrl)>.5,-5u,5u)
+Bf1 0 b I=if(V(ctrl)>.5,-5u,5u)
+Bf2 0 sccb I=if(V(ctrl)>.5,-7u,7u)
+Bf3 oe 0 I=if(V(ctrl)>.5,-10u,10u)
+Bf4 0 req I=if(V(ctrl)>.5,-1u,1u)
+Bf5 0 io I=if(V(ctrl)>.5,-1u,1u)
+Bmoff moff 0 V=min(min(.66-V(req),.3-V(io)),min(.35*1.65-V(sccb),V(oe)-2))
+Bread rd 0 V=min(.2*V(v)-max(V(a),max(V(b),V(sccb))),V(oe)-.8*V(v))
+Bon ok 0 V=min(min(V(req)-1.1,V(io)-1),min(V(sccb)-.65*1.95,.8-V(oe)))
+Bback rbk 0 V=min(min(V(a),min(V(b),V(sccb)))-.8*V(v),.2*V(v)-V(oe))
+.tran 0 750u 0 200n
+.save V(moff) V(rd) V(ok) V(rbk) V(req) V(io) V(sccb) V(oe) I(R208) I(R209)
+.meas tran repos FIND V(moff) AT=195u
+.meas tran retour FIND V(moff) AT=700u
+.meas tran entree FIND V(rd) AT=700u
+.meas tran commande FIND V(ok) AT=260u
+.meas tran lecture FIND V(rbk) AT=260u
+.meas tran pre FIND V(req) AT=700u
+.meas tran ldo FIND V(io) AT=700u
+.meas tran sda FIND V(sccb) AT=700u
+.meas tran oe FIND V(oe) AT=700u
+.meas tran courant MAX I(R209)
+.end
