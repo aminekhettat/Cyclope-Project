@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/Signal.kicad_sch</source>
+    <date>2026-12-31T16:54:59+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope Commande • étude monocarte</title>
+        <company>Blind Systems</company>
+        <rev>P1H-45</rev>
+        <date/>
+        <source>Signal.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J0">
+      <value>Interfaces</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Commande" part="J0_Commande" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e5c60dc3-c65e-5dcb-a78e-981e9de025d4</tstamps>
+    </comp>
+    <comp ref="R85">
+      <value>137k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C32298</field>
+        <field name="MPN">0402WGF1373TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Commande" part="R85_Commande" description=""/>
+      <property name="LCSC" value="C32298"/>
+      <property name="MPN" value="0402WGF1373TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5fc1d7d6-2c76-5775-a3ce-3913716ed2f1</tstamps>
+    </comp>
+    <comp ref="R89">
+      <value>160k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25757</field>
+        <field name="MPN">0402WGF1603TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Commande" part="R89_Commande" description=""/>
+      <property name="LCSC" value="C25757"/>
+      <property name="MPN" value="0402WGF1603TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a27cd127-4424-5e07-9d72-216cacb0782c</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Commande" part="J0_Commande">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">Interfaces</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="U1.29" type="output"/>
+        <pin num="2" name="U3.EN" type="input"/>
+        <pin num="3" name="GND" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Commande" part="R85_Commande">
+      <fields>
+        <field name="Reference">R85</field>
+        <field name="Value">137k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Commande" part="R89_Commande">
+      <fields>
+        <field name="Reference">R89</field>
+        <field name="Value">160k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Commande">
+      <uri>KiCad/Commande.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/EN" class="Default">
+      <node ref="J0" pin="2" pinfunction="U3.EN" pintype="input"/>
+      <node ref="R85" pin="1" pintype="passive"/>
+      <node ref="R89" pin="2" pintype="passive"/>
+    </net>
+    <net code="2" name="/GND" class="Default">
+      <node ref="J0" pin="3" pinfunction="GND" pintype="power_out"/>
+      <node ref="R85" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="/PWROK" class="Default">
+      <node ref="J0" pin="1" pinfunction="U1.29" pintype="output"/>
+      <node ref="R89" pin="1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

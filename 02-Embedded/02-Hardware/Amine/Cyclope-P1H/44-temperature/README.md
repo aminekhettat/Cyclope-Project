@@ -22,7 +22,7 @@ La [LM4040A25](https://www.ti.com/lit/ds/symlink/lm4040.pdf) fixe le pont à 2,5
 
 [KiCad](nomenclature.csv) vérifie séparément 37 connexions de broches. ERC vierge, DRC géométrique à 0,15 et 0,20 mm et parité sans écart. Code 5 attendu pour 22 liaisons ouvertes. Projection temporaire quatre couches, sans piste, sans validation RF, ESD, thermique ou PCBA complète. Les deux ancrages MP de l'empreinte KiCad JST sont numérotés 6 et 7 pour le contrôle. [Catalogue](catalogue.csv) indicatif, disponibilité série à confirmer.
 
-Face à Ac H37, remplacer J3 et ajouter U441, U442, R441 à R444, R446 et C444. R4, R16 et C36 déjà comptés. **126 poses et 57 codes** contre 118 et 51, hors seconde sonde du pack. Somme des rectangles en hausse de 59,66 mm². Surcoût indicatif de 2,25 à 3,98 USD hors pack, calculé sur les mêmes bornes de prix.
+Face à Ac H37, remplacer J3 et ajouter U441, U442, R441 à R444, R446 et C444. R4, R16 et C36 déjà comptés. **126 poses et 57 codes** contre 118 et 51, hors seconde sonde du pack. Somme des rectangles en hausse de 59,66 mm². Surcoût indicatif de 2,26 à 3,99 USD hors pack, calculé sur les mêmes bornes de prix.
 
 [Blender](Pack.blend) reprend les obstacles H35 et une enveloppe extrapolée du [JST ACH](https://www.jst.com/wp-content/uploads/2025/12/eACH-1.pdf) de 7,8 × 4,3 × 1,4 mm. [Huit interférences](jeux.csv) à position constante, dont SW3, TP14 à TP17 et les fils devant C3, D8 et J1. [540 translations](positions.csv) sans solution sur la grille et la trajectoire testées. Les nouveaux circuits ne figurent pas dans ces obstacles. Les volumes rectangulaires conservateurs ne prouvent pas une impossibilité générale.
 

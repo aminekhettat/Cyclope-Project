@@ -1,0 +1,6 @@
+Mode;Effet;Observation;Suite;État
+PWROK après branchement;Réveil non sollicité;Impulsion injectée de 500 µs;Exiger profil garanti et mesure EN rails et courant;Ouvert
+PWROK faible;Refus de marche ou seuil marginal;Calcul sur 105 combinaisons;Mesurer impédance et niveaux sur lot et température;Ouvert
+Charge externe sur PWROK;Réinitialisation;Entrée partagée REG10 REG25;Qualifier surveillance et temporisation;Ouvert
+Bouton maintenu;Redémarrage après arrêt;Banc de gestes H39;Exiger relâchement avant nouvel appui sur lot vierge;Ouvert
+Acquisition incomplète;Faux verdict de sécurité;Alarmes capture.py;Déclenchements matériels et incertitudes de mesure;Ouvert
