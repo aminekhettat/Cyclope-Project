@@ -1,0 +1,39 @@
+* Behavioural qualification and fault memory requirement, no IC macromodel
+.step param memory list 0 1
+.step param key list 0 1 2
+.step param outage list 2u 10m 800m
+.step param waitpor list 140m 560m
+* 0 released, 1 stuck, 2 second press after release
+Vkey key 0 PWL(0 1 .04 1 .041 {if(key==1,1,0)} 2.3 {if(key==1,1,0)} 2.301 {if(key==0,0,1)})
+Vrail v 0 PWL(0 0 1m 0 2m 3.3 .7 3.3 .7000001 2.7 {.7+outage} 2.7 {.7000001+outage} 3.3)
+* Approximate 20us persistence, ideal comparators. A brief pulse can be missed.
+Bbad bad 0 V=if(V(v)<3.08,1,0)
+Rfilter bad f 20k
+Cf f 0 1n
+Btrip trip 0 V=if(V(f)>.63212,1,0)
+* Memory in a domain that survives the fault, armed after first release
+Bset set 0 V=if(V(trip)*V(armed)>.5,1,0)
+.model sw SW(Ron=1 Roff=1T Vt=.5)
+Vref hi 0 1
+Sarm hi armed run 0 sw
+Carm armed 0 10n
+Rarm armed 0 1G
+Sblock hi block set 0 sw
+Cblk block 0 10n
+Rblk block 0 1G
+* Testbench only, detect the second physical low-to-high event
+Bnew new 0 V=if(time>2.29,if(V(key)-delay(V(key),3m)>.5,1,0),0)
+Sclr block 0 new 0 sw
+Binhibit stop 0 V=if(V(trip)+{memory}*V(block)>.5,1,0)
+Iage 0 age 1u
+Cage age 0 1u
+Sdis age 0 stop 0 sw
+Brun run 0 V=if(V(age)>{waitpor},1,0)
+.tran 0 3 0 100u
+.options method=gear
+.meas tran startup find V(run) at=.65
+.meas tran dipped min V(run) from=.7 to=.8
+.meas tran recovery find V(run) at=2.2
+.meas tran finalrun find V(run) at=2.99
+.meas tran flagged max V(block) from=.7 to=2.2
+.end

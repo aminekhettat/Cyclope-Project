@@ -1,0 +1,44 @@
+* Reset supervisor and boot pads. Relative time 0 is end of supply qualification.
+.step param scene 0 7 1
+.step param edge 0 5 1
+.step param pull list 1T 4700
+.param rail=if(mod(edge,2),3.6,3.16)
+.param mr=if(mod(edge,2),10000,30000)
+.param settle=table(floor(edge/2),0,140m,1,300m,2,560m)
+.param cp=table(floor(edge/2),0,30p,1,120p,2,400p)
+.param a=if(mod(edge,2),1,.8)
+.param sink=table(scene,0,1T,1,30,2,220,3,1000,4,4700,5,10000,6,220,7,220)
+Vrail v 0 {rail}
+Rmr v pg {mr}
+R11 v pg {pull*.99}
+Cpg pg 0 {cp}
+Vvalid valid 0 PWL(0 1 1m 1 1.00001m 0)
+Bpg pg 0 I=V(valid)*max(0,(V(pg)-.395)/5)
+Ileak pg 0 3u
+* Delay represented explicitly from 1ms. Not a POR silicon macromodel.
+Vreset reset 0 PWL(0 .3 {settle+1m} .3 {settle+1.0001m} {rail*a})
+Rdrive reset chip 100
+Rlow chip 0 99000
+Cchip chip 0 {cp}
+Rboot v boot 9900
+Rinternal v boot 30000
+Rfixture boot test {sink}
+Vtest test 0 {if(scene==6,.65,0)}
+Cboot boot 0 {cp}
+Rstrap strap 0 10100
+Rint strap 0 80000
+Rfault v strap {if(scene==7,10000,1T)}
+Cstrap strap 0 {cp}
+Istrap 0 strap 1u
+.options method=gear
+.tran 0 {settle+6m} 0 100u
+.meas tran mr_low find V(pg) at=.5m
+.meas tran mr_high find V(pg) at=2m
+.meas tran pg_sink max I(Rmr) from=.2m to=.8m
+.meas tran ext_sink max I(R11) from=.2m to=.8m
+.meas tran pg_rise trig V(valid) val=.5 fall=1 targ V(pg) val={.7*rail} rise=1
+.meas tran c_low find V(chip) at={settle}
+.meas tran c_high min V(chip) from={settle+1.01m} to={settle+4.01m}
+.meas tran g0 find V(boot) at={settle+1m}
+.meas tran g46 find V(strap) at={settle+1m}
+.end

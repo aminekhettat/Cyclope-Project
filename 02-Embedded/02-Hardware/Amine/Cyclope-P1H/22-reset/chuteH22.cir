@@ -1,0 +1,20 @@
+* Sudden rail loss, already running. MR low from PG on EN loss or UV event.
+.step param shape 0 5 1
+.step param timing 0 5 1
+.step param load list 30p 120p 400p
+.param fall=table(shape,0,20u,1,50u,2,100u,3,500u,4,2m,5,10m)
+.param trip=table(timing,0,3,1,3.08,2,3.15,3,3,4,3.08,5,3.15)
+.param tv=100u+fall*(3.3-trip)/.60+20u
+.param tp=if(timing<3,100u+fall*(3.3-2.97)/.60+14u,100u+14u)
+.param trig=min(tv,tp+.5u)
+Vrail v 0 PWL(0 3.3 100u 3.3 {100u+fall} 2.7)
+Bdriver out 0 V=if(time<trig,V(v),.30)
+Bcurrent chip 0 I=limit((V(chip)-V(out))/50,-.5m,1.2m)
+Rlow chip 0 100k
+Cchip chip 0 {load}
+Blevel level 0 V=V(chip)-.25*V(v)
+.tran 0 {fall+250u} 0 {min(.2u,fall/500)}
+.meas tran tinvalid when V(v)=3 fall=1
+.meas tran tlo when V(level)=0 fall=1
+.meas tran margin param tinvalid-tlo
+.end

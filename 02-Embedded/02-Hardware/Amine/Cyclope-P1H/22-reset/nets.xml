@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/Reset.kicad_sch</source>
+    <date>2026-12-31T13:17:42+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope RST • étude monocarte</title>
+        <company>Blind Systems</company>
+        <rev>P1H-22</rev>
+        <date/>
+        <source>Reset.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C12">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RST" part="C12_RST" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Reset.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3f83b4ec-110c-531c-a9e6-907b76cf02f5</tstamps>
+    </comp>
+    <comp ref="J0">
+      <value>INTERFACES</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RST" part="J0_RST" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Reset.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b49fa319-569a-5537-8383-8c1090c9dd2b</tstamps>
+    </comp>
+    <comp ref="R14">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25741</field>
+        <field name="MPN">0402WGF1003TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RST" part="R14_RST" description=""/>
+      <property name="LCSC" value="C25741"/>
+      <property name="MPN" value="0402WGF1003TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Reset.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>82181d5f-a95a-5fe6-846a-0cecf4284f05</tstamps>
+    </comp>
+    <comp ref="R15">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="MPN">0402WGF1002TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RST" part="R15_RST" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="MPN" value="0402WGF1002TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Reset.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>621831db-7d99-504c-a01a-12c228b3dcfa</tstamps>
+    </comp>
+    <comp ref="R27">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="MPN">0402WGF1002TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RST" part="R27_RST" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="MPN" value="0402WGF1002TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Reset.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>71e28f5b-0fa4-5966-bdc0-ff6d03479053</tstamps>
+    </comp>
+    <comp ref="R221">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="MPN">0402WGF1002TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RST" part="R221_RST" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="MPN" value="0402WGF1002TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Reset.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4a52563c-d7f0-5248-aac4-416aa65c6cd0</tstamps>
+    </comp>
+    <comp ref="U221">
+      <value>MAX811TEUS+T</value>
+      <footprint>Package_TO_SOT_SMD:SOT-143</footprint>
+      <fields>
+        <field name="LCSC">C7272</field>
+        <field name="MPN">MAX811TEUS+T</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-143</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RST" part="U221_RST" description=""/>
+      <property name="LCSC" value="C7272"/>
+      <property name="MPN" value="MAX811TEUS+T"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Reset.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>09a4563d-90b2-5802-a958-2692f0a32363</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="RST" part="C12_RST">
+      <fields>
+        <field name="Reference">C12</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RST" part="J0_RST">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">INTERFACES</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="V33" type="power_out"/>
+        <pin num="2" name="GND" type="power_out"/>
+        <pin num="3" name="PG" type="open_collector"/>
+        <pin num="4" name="ESP_EN" type="input"/>
+        <pin num="5" name="BOOT" type="input"/>
+        <pin num="6" name="IO46_PD" type="input"/>
+        <pin num="7" name="IO40" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="RST" part="R14_RST">
+      <fields>
+        <field name="Reference">R14</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RST" part="R15_RST">
+      <fields>
+        <field name="Reference">R15</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RST" part="R221_RST">
+      <fields>
+        <field name="Reference">R221</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RST" part="R27_RST">
+      <fields>
+        <field name="Reference">R27</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RST" part="U221_RST">
+      <fields>
+        <field name="Reference">U221</field>
+        <field name="Value">MAX811TEUS+T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="RESET_N" type="output"/>
+        <pin num="3" name="MR_N_PU" type="input"/>
+        <pin num="4" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="RST">
+      <uri>KiCad/RST.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/BOOT" class="Default">
+      <node ref="J0" pin="5" pinfunction="BOOT" pintype="input"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+    </net>
+    <net code="2" name="/ESP_EN" class="Default">
+      <node ref="J0" pin="4" pinfunction="ESP_EN" pintype="input"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="U221" pin="2" pinfunction="RESET_N" pintype="output"/>
+    </net>
+    <net code="3" name="/GND" class="Default">
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="J0" pin="2" pinfunction="GND" pintype="power_out"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R221" pin="2" pintype="passive"/>
+      <node ref="R27" pin="2" pintype="passive"/>
+      <node ref="U221" pin="1" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="4" name="/IO40" class="Default">
+      <node ref="J0" pin="7" pinfunction="IO40" pintype="input"/>
+      <node ref="R221" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/IO46_PD" class="Default">
+      <node ref="J0" pin="6" pinfunction="IO46_PD" pintype="input"/>
+      <node ref="R27" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="/PG" class="Default">
+      <node ref="J0" pin="3" pinfunction="PG" pintype="open_collector"/>
+      <node ref="U221" pin="3" pinfunction="MR_N_PU" pintype="input"/>
+    </net>
+    <net code="7" name="/V33" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="J0" pin="1" pinfunction="V33" pintype="power_out"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="U221" pin="4" pinfunction="VCC" pintype="power_in"/>
+    </net>
+  </nets>
+</export>
