@@ -88,3 +88,5 @@ IN31;F5 F6 F7 F8;Pression ponctuelle sur la cellule ou dégradation de la survei
 IN32;F5 F6 F7 F8;Surveillance perdue avec bouton encore fonctionnel;V5 V6 V7 V8 interrompre les fils un à un puis geler le calcul et mesurer EN avec et sans USB;;;;;;;;Ouvert;;;;
 IN33;F5 F7;Demandes thermique et de surveillance masquées simultanément;V5 V7 provoquer un défaut thermique puis un gel avec VALID bloquée et mesurer la coupure effective;;;;;;;;Ouvert;;;;
 IN34;F5 F7;Maintien de marche malgré surchauffe ou gel et impossibilité de garantir la coupure;V5 V7 injecter un défaut de SAFE puis une surchauffe et une perte du signal de vie. Vérifier EN pendant et après disparition des défauts;;;;;;;;Ouvert;;;;
+IN35;F5 F7;Les deux demandes de coupure peuvent être masquées malgré une première bascule fonctionnelle;V5 V7 vérifier EN et le courant après gel et surchauffe avec fuite calibrée sur PERMIT et contrôle du courant de RESET;;;;;;;;Ouvert;;;;
+IN36;F5 F7 F8;Remise en marche sans nouvel appui volontaire;V5 V7 V8 balayer durée du creux et instant de relâchement sous USB puis répéter après défaut thermique. EN doit rester sous 0,4 V jusqu’au nouveau geste;;;;;;;;Ouvert;;;;

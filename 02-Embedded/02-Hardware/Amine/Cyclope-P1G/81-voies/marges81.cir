@@ -1,0 +1,53 @@
+P1G F7 WDO and CLR double path. 10us expiry or MR demand. Rbias and leakage.
+.step param alim list 2.7 2.9
+.step param sys list 3.2 4.4
+.step param cas list 0 1
+.step param film list 100Meg 47k 10k 1k 100
+.step param cible list 0 1 2
+.step param tol list .99 1.01
+Va a 0 {alim}
+Vsys bat 0 {sys}
+Vnt n 0 {alim-.1}
+Varm arm 0 {alim-.1}
+Vstart cmd 0 PULSE(0 1 20u 5n 5n 10u 100u)
+Bkill kill 0 V=if(cas,0,V(cmd))
+Swd wd x kill 0 wdmod
+.model wdmod SW(Ron=250 Roff=1T Vt=.5)
+Vsense x 0 0
+R13 n wd {4700*tol}
+R29 wd safe {10000*tol}
+R8 safe 0 {100000*(2-tol)}
+R27 arm permit {4700*tol}
+R28 permit 0 {100000*(2-tol)}
+Rwet1 a safe {if(cible==0,film,1T)}
+Rwet2 a permit {if(cible==1,film,1T)}
+Rwet3 a wd {if(cible==2,film,1T)}
+C1 wd 0 100p
+C2 safe 0 150p
+C3 permit 0 150p
+Iwd wd 0 {if(tol>1,6u,-6u)}
+Isafe safe 0 {if(tol>1,1u,-1u)}
+Iper permit 0 {if(tol>1,2u,-2u)}
+Baux aux 0 V=if(V(wd)<.4,1,if(cas,V(cmd),0))
+Saux mr 0 aux 0 od
+.model od SW(Ron=45 Roff=1T Vt=.5)
+R25 bat mr 10k
+Rinternal bat mr 90k
+Cmr mr 0 200p
+Bdet det 0 V=if(V(mr)<.3*V(bat),1,0)
+Rdelay det delay 220
+Cd delay 0 1n
+Sreset permit test delay 0 reset
+.model reset SW(Ron=400 Roff=1T Vt=.5)
+Vreset test 0 0
+.tran 0 50u 0 10n
+.save V(permit) V(safe) V(wd) V(mr) I(Vsense) I(Vreset)
+.meas tran vwd FIND V(wd) AT=29u
+.meas tran iw FIND I(Vsense) AT=29u
+.meas tran ir FIND I(Vreset) AT=29u
+.meas tran vsa FIND V(safe) AT=29u
+.meas tran vpe FIND V(permit) AT=29u
+.meas tran efface INTEG if(V(permit)<.15*alim,1,0) FROM 20u TO 30u
+.meas tran arme INTEG if(V(safe)<.15*alim,1,0) FROM 20u TO 30u
+.meas tran repos MIN min(V(permit),V(safe)) FROM 15u TO 19u
+.end
