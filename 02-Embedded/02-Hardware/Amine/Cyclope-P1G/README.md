@@ -145,5 +145,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |104 · [Nervures et bilan thermique](104-ailettes/README.md)|Deux maquettes Blender, quatre contrôles KiCad et 240 cas|Conserver la coque lisse. Budget de capture à vérifier sur mannequin.|
 |105 · [Autonomie et temps par image](105-chronometrage/README.md)|180 scénarios électriques et thermiques, firmware instrumenté|À 35 °C aucun profil étudié ne garantit le service sous le seuil nominal.|
 |106 · [Recadrage JPEG](106-jpeg/README.md)|27 images synthétiques, 324 cas LTspice et deux cartes KiCad|Coefficients préservés, volume radio variable. Essais caméra et téléphone requis.|
+|107 · [Retour ESD D−](107-retour-esd/README.md)|Carte principale routée et 192 cas LTspice|Une descente de masse supplémentaire. Contrôler la susceptibilité de CE_N.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

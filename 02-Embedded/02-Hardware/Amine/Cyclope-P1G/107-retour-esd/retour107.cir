@@ -1,0 +1,25 @@
+P1G107 USB DM local return, synthetic pulse
+.step param rev list 90 107
+.step param lmm list .3n .7n
+.step param loop58 list .4n 1.2n
+.step param imax list 1 5
+.step param pol list -1 1
+.step param tr list .8n 2n
+.param stub=0 gnd=if(rev==107,0.6364,0.77125) rcu=if(rev==107,0.48058,0.92256)
+I1 0 tap PWL(0 0 1n 0 {1n+tr} {imax*pol} 10n {imax*pol} 15n 0)
+Lbranch tap diode {1p+stub*lmm} Rser=1m
+* V = 9+I or -2+I, fitted at magnitudes of 1 A and 5 A
+Bdiode diode ret I=min(0,V(diode,ret)+2)+max(0,V(diode,ret)-9)
+Rleak diode ret 100Meg
+Cdiode diode ret .5p
+Lg ret fut {gnd*lmm} Rser={rcu*1m}
+Lf fut 0 {loop58} Rser=1m
+Rout tap zero 50
+Cload zero 0 3p
+.tran 0 12n 0 2p
+.options plotwinsize=0
+.save V(tap) V(ret)
+.meas tran peak MAX abs(V(tap)) FROM 1n TO 6n
+.meas tran bounce MAX abs(V(ret)) FROM 1n TO 6n
+.meas tran plat FIND V(tap) AT 9n
+.end

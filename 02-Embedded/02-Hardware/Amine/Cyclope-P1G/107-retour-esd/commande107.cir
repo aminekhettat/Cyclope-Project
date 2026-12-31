@@ -1,0 +1,38 @@
+P1G107 USB DM local return, synthetic pulse
+.step param rev list 90 107
+.param lmm=.7n
+.step param loop58 list .4n 1.2n
+.param imax=5
+.step param pol list -1 1
+.param tr=.8n
+.param stub=0 gnd=if(rev==107,0.6364,0.77125) rcu=if(rev==107,0.48058,0.92256)
+I1 0 tap PWL(0 0 1n 0 {1n+tr} {imax*pol} 10n {imax*pol} 15n 0)
+Lbranch tap diode {1p+stub*lmm} Rser=1m
+* V = 9+I or -2+I, fitted at magnitudes of 1 A and 5 A
+Bdiode diode ret I=min(0,V(diode,ret)+2)+max(0,V(diode,ret)-9)
+Rleak diode ret 100Meg
+Cdiode diode ret .5p
+Lg ret fut {gnd*lmm} Rser={rcu*1m}
+Lf fut 0 {loop58} Rser=1m
+Rout tap zero 50
+Cload zero 0 3p
+* Proxy capacitive coupling to charge enable, no input clamping
+.step param parasite list 20f 100f 300f 1p
+.step param charge list 0 1
+.step param cin list 3p 15p
+Vsys sys 0 3.2
+R101 sys ce 10k
+R125 sys ce 5.1k
+Rmos ce 0 {if(charge,10,1G)}
+Cce ce 0 {cin}
+Cx fut ce {parasite}
+.tran 0 24n 0 2p
+.options plotwinsize=0
+.save V(tap) V(ret) V(fut) V(ce)
+.meas tran peak MAX abs(V(tap)) FROM 1n TO 6n
+.meas tran bounce MAX abs(V(ret)) FROM 1n TO 6n
+.meas tran plat FIND V(tap) AT 9n
+.meas tran mini MIN V(ce)
+.meas tran maxi MAX V(ce)
+.meas tran dernier FIND V(ce) AT 23n
+.end
