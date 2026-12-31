@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F9;Repères Fab absents du Gerber blanc;Erreur de maintenance;Vérifier identité et lisibilité de chaque repère recto verso après assemblage;Bloquant
+F9;Pointe décalée ou contact voisin;Mesure fausse ou court-circuit;Contrôler gabarit complet en 3D et contact à courant limité;Ouvert
+F3;R33 retirée et entrée flottante;Capteur actif trop tôt;Simuler ouverture et forcer l’inhibition locale au démarrage;Bloquant
+F3;Ajout de dérivation sur horloge;Rebond et rupture de marge;Terminaison à la source et vérification au récepteur;Ouvert
+F9;Mauvaise table de montage;Conflit entre deux sources;Vérifier population et continuité hors tension pour chaque configuration;Ouvert

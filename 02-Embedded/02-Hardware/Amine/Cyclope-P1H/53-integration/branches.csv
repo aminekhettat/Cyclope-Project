@@ -1,0 +1,19 @@
+Fonction;Service;Essai;Branche pilote;Contributions;Pages HW;Livrable;État
+F1;Recharger;V1;CYCLOPE_GEN3_HW;CYCLOPE_GEN3_3D CYCLOPE_GEN3_ESP32CAMSW;01 02 03;Budget USB et profil charge du premier branchement à la terminaison;Affectation proposée
+F2;Convertir et surveiller;V2;CYCLOPE_GEN3_HW;CYCLOPE_GEN3_ESP32CAMSW;02 04 05;Arbre SYS V33, inhibitions sûres et télémétrie;Affectation proposée
+F3;Acquérir;V3;CYCLOPE_GEN3_HW;CYCLOPE_GEN3_ESP32CAMSW CYCLOPE_GEN3_3D;07 08 09;Brochage, intégrité des 11 retours, chronogrammes, courant inverse et interface nappe;Affectation proposée
+F4;Transmettre une scène récente;V4;CYCLOPE_GEN3_ESP32CAMSW;CYCLOPE_GEN3_AndroidVision CYCLOPE_GEN3_HW;06;Trames recadrées numérotées avec débit, délai et consommation mesurés;Affectation proposée
+F5;Limiter les températures;V5;CYCLOPE_GEN3_HW;CYCLOPE_GEN3_3D CYCLOPE_GEN3_ESP32CAMSW;03 11;Protection indépendante peau et cellule et essais de défaut sonde;Affectation proposée
+F6;Maintenir la visée et protéger;V6;CYCLOPE_GEN3_3D;CYCLOPE_GEN3_HW;03 09 10;Assemblage RFQ et chaîne de cotes, étanchéité, vibration et orientation droite et gauche;Affectation proposée
+F7;Dormir et arrêter;V7;CYCLOPE_GEN3_HW;CYCLOPE_GEN3_ESP32CAMSW;04 10;PWRON et IRQ, arrêt autonome forcé, scénarios charge et redémarrage;Affectation proposée
+F8;Commander sans vision;V8;CYCLOPE_GEN3_3D;CYCLOPE_GEN3_HW CYCLOPE_GEN3_ESP32CAMSW CYCLOPE_GEN3_AndroidVision CYCLOPE_GEN3_AndroidNavigation;10;Trois reliefs tactiles avec essai en aveugle et retour non visuel;Affectation proposée
+F9;Fabriquer et maintenir;V9;CYCLOPE_GEN3_HW;CYCLOPE_GEN3_3D CYCLOPE_GEN3_ESP32CAMSW;01 06;Dossier KiCad contrôlé, moyens de test, USB ROM et dossier de fabrication;Affectation proposée
+F10;Reconnaître les gestes;V10;CYCLOPE_GEN3_ESP32CAMSW;CYCLOPE_GEN3_HW CYCLOPE_GEN3_AndroidVision;10;Événements temporels indépendants du contenu du menu;Affectation proposée
+F11;Distribuer les événements;V11;CYCLOPE_GEN3_AndroidVision;CYCLOPE_GEN3_ESP32CAMSW CYCLOPE_GEN3_AndroidNavigation;;Réception commune, gestion du menu, session et rejet doublons;Affectation proposée
+F12;Diagnostiquer;V12;CYCLOPE_GEN3_ESP32CAMSW;CYCLOPE_GEN3_HW CYCLOPE_GEN3_AndroidVision;04 11;Codes de défaut et action locale avec télémétrie;Affectation proposée
+F13;Conserver un journal;V13;CYCLOPE_GEN3_ESP32CAMSW;CYCLOPE_GEN3_AndroidVision;;FIFO persistantes contrôlées et synchronisation après reconnexion;Affectation proposée
+F14;Assister à distance;V14;CYCLOPE_GEN3_AndroidVision;CYCLOPE_GEN3_ESP32CAMSW;;Export de support volontaire, révocation et effacement;Affectation proposée
+F15;Mettre à jour;V15;CYCLOPE_GEN3_ESP32CAMSW;CYCLOPE_GEN3_AndroidVision CYCLOPE_GEN3_HW;06;Vérification et écriture sur emplacement inactif;Affectation proposée
+F16;Récupérer après OTA;V16;CYCLOPE_GEN3_ESP32CAMSW;CYCLOPE_GEN3_HW;06;Autotest silencieux, repli et reprise hors ligne;Affectation proposée
+F17;Sécuriser les échanges;V17;CYCLOPE_GEN3_ESP32CAMSW;CYCLOPE_GEN3_AndroidVision CYCLOPE_GEN3_AndroidNavigation;06;Contrat de session, permissions, signature et refus des relectures;Affectation proposée
+F18;Effectuer les autotests;V18;CYCLOPE_GEN3_ESP32CAMSW;CYCLOPE_GEN3_HW CYCLOPE_GEN3_AndroidVision;06 07;Autotest hors ligne avant marche et compte rendu de démarrage;Affectation proposée

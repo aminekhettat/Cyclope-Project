@@ -1,6 +1,8 @@
 # H49 · Spécification système GEN3 monocarte
 
 Cette révision gouverne les études suivantes. Les variantes P1E, P1F, P1G et H01 à H48 restent des témoins. Leurs conclusions ne sont applicables que pour les hypothèses conservées. Aucune dérogation implicite. La version physique historique ne met pas en œuvre cette spécification.
+Voir aussi [la branche pilote de chaque fonction et les feuilles matérielles prévues](../53-integration/branches.csv) et [les conditions de réception du dossier KiCad](../53-integration/README.md).
+
 
 ## Lire dans l’ordre
 

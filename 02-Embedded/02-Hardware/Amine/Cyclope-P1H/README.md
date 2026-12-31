@@ -1,6 +1,8 @@
 # Cyclope GEN3 · P1H monocarte
 
 [Spécification H49](49-specification/README.md) · [Avancement des essais](49-specification/suivi.csv) · [Comparatif des pièces](51-interruption/budget.csv)
+[Branches responsables, plan des feuilles KiCad, instrumentation et sérigraphie](53-integration/README.md)
+
 
 **Choix à qualifier.** B1 sur PWRON, réveil RTC sur IRQ et surveillance par ESP32-S3, sans verrou dédié. Aucune modification du schéma produit ni du routage à ce stade.
 

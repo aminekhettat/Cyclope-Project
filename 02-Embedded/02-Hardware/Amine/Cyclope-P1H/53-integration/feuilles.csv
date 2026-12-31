@@ -1,0 +1,12 @@
+Page;Fonction HW;Fonctions système;Réseaux à nommer et vérifier;Mesure ou contrôle attendu
+01;USB-C périphérique et ESD;F1 F9;USB5 CC1 CC2 USB_DP USB_DM GND;Accès VBUS brut, contrôle CC au connecteur et paires sans dérivation de test
+02;Protection et limitation USB;F1 F2;USB5 VBUS USB_ILIM USB_OV USB_FAULT_N GND;Avant et après limitation, appel de courant et seuils autonomes
+03;Pack et charge;F1 F5 F6;BAT BAT_TS VBUS VSYS GND;Tension et courant signé par faisceau instrumenté, CTN et terminaison
+04;Gestion AXP et séquencement;F2 F7 F12;PWRON PWROK IRQ PMIC_SDA PMIC_SCL V33_EN GND;Mesurer IRQ, PWROK et EN au reset, vérifier eFuse et brochage U1
+05;Conversion 3,3 V;F2;VSYS V33_EN V33 PG FB SW1_BB SW2_BB GND;V33 aux charges, PG, retour Kelvin sans dérivation sur FB ou nœuds de commutation
+06;ESP32-S3 et service;F4 F9 F15 F16 F17 F18;V33 ESP_EN BOOT UART_TX UART_RX USB_DP USB_DM GND;BOOT et EN accessibles sur carte vierge, UART réservé à arbitrer
+07;Alimentations caméra;F3 F18;CAM_IO_PRE CAM_A_PRE CAM_D_IN VIO V28 V15 GND;Sonder avant et après commutation puis au capteur, compléter ADC
+08;Commande et horloge caméra;F3;MCLK_ESP MCLK CAM_OE_N RESET_ESP RESET PWDN CAM_SDA CAM_SCL VIO GND;Isolement hors tension, contrôle de R32 et R33 et mesure au récepteur
+09;Acquisition DVP et nappe;F3 F6;D0 D1 D2 D3 D4 D5 D6 D7 PCLK HREF VSYNC GND;Mire et timing au récepteur, sans longue branche morte
+10;Touches et indication;F6 F7 F8 F10;PWRON BTN2 BTN3 LED_CMD CHGLED GND;Accès trois touches, indication autonome et fronts parasites
+11;Protection thermique;F5 F12;BAT_TS SKIN_TS THERM_INHIBIT GND;Injection coupure et court-circuit de chaque sonde, repli CPU figé
