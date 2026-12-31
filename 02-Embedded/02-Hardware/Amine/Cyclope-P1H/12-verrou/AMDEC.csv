@@ -1,0 +1,7 @@
+ID;Défaillance;Effet;Disposition;Preuve requise;Allocation;État
+H12-1;Démarrage pendant domaine logique indéterminé;Réveil à la charge;Pont R89 R85 et mémoire;Capturer SYS SAFE DEM MEM EN et V33 en rampes lentes et retours rapides;HW;Ouvert
+H12-2;Fuite de la touche ou dérive C81;Rebond accepté ou départ manqué;39 kΩ et filtrage de relâchement;Mesurer C81 polarisé sous température humidité et vieillissement avec touche assemblée;CAO et HW;Ouvert
+H12-3;DEM sous le seuil haut ou ignoré;Démarrage absent ou tardif;Qualifier le niveau et le délai inter-appuis;Caractériser tous les niveaux et les appuis pendant tKILL sur A et B;HW et FW;Ouvert
+H12-4;STOP_N ouvert ou bref;Arrêt impossible;Arrêt long et gardes thermiques indépendantes;Tester coupure fil et impulsion de défaut durant la phase de masquage;HW;Ouvert
+H12-5;Pont de brasure U83;Commande intempestive ou bloquée;Contrôle de masque et inspection;Faire valider DFM puis contrôle optique et électrique;HW;Ouvert
+H12-6;Tampon à haute impédance pollué;Activation ou courant de veille;Rappels externes PB EN et mesure des fuites;Mesurer produit éteint à chaud puis après essais humidité ESD et vibration;HW et CAO;Ouvert

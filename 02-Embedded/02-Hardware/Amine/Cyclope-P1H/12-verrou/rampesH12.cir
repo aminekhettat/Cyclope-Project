@@ -1,0 +1,21 @@
+* Bounding adverse output follows SYS below 2V. Test direct vs divider.
+.step param ratio list 0 1
+.step param timing list 100u 1m 10m 100m
+.step param corner 0 7 1
+.param ru=if(ratio,56000,1)*if(corner<4,.99,1.01)
+.param rd=if(ratio,47000,39000)*if(mod(corner,4)<2,.99,1.01)
+.param il=if(mod(corner,2)<1,1u,-1u)
+Vsys sys 0 PWL(0 0 {timing} 3.16 {2*timing} 3.16 {3*timing} 0)
+Bbad pin 0 V=if(V(sys)<2,V(sys),if(time>1.3*timing,if(time<1.6*timing,3.06,0),0))
+Rout pin drive 100
+Rtop drive en {ru}
+Rbottom en 0 {rd}
+Ileak 0 en {il}
+Cload en 0 100p
+.options method=gear
+.tran 0 {timing*3} 0 {timing/3000}
+.meas tran up max V(en) from=0 to={timing}
+.meas tran down max V(en) from={timing*2} to={timing*3}
+.meas tran high min V(en) from={timing*1.5} to={timing*1.59}
+.meas tran off max V(en) from={timing*1.9} to={timing*2}
+.end

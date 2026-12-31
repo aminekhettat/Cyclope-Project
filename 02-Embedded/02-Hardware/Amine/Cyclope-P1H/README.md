@@ -27,3 +27,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H10 · Brochage et empreinte TI du BQ25628](10-empreinte/README.md)
 
 [H11 · Puissance, découplage et commande du BQ25628](11-puissance/README.md)
+
+[H12 · Verrou compact et contrôle du réarmement](12-verrou/README.md)

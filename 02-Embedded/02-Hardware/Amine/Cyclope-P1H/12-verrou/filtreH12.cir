@@ -1,0 +1,22 @@
+* Reset, filtered release and worst leakage. Independent thresholds bracket.
+.step param corner 0 7 1
+.step param eff list .2 .35 .47 .68 1 1.2
+.step param resistance list 39000 47000
+.param v=if(corner<4,3.16,4.8)
+.param leak=if(mod(corner,4)<2,2u,-2u)
+.param tol=if(mod(corner,2)>.5,1.01,.99)
+Vreset safe 0 PWL(0 {v} .01 {v} .010001 .3 .15 .3 .150001 {v*.8} .5 {v*.8} .500001 {v})
+Rin safe rel {resistance*tol}
+Cfilter rel 0 {eff*1u}
+Ileak rel 0 {leak}
+Rpress rel raw 1k
+Vpress key 0 PWL(0 0 .45 0 .450001 1 .55 1 .550001 0 .555 0 .555001 1 .65 1 .650001 0)
+S1 raw 0 key 0 k
+.model k SW(Ron=2 Roff=1G Vt=.5)
+.tran 0 .95 0 50u
+.meas tran low find V(rel) at=.14999
+.meas tran high find V(rel) at=.445
+.meas tran bounce max V(rel) from=.55 to=.555
+.meas tran held find V(rel) at=.535
+.meas tran ready find V(rel) at=.94
+.end
