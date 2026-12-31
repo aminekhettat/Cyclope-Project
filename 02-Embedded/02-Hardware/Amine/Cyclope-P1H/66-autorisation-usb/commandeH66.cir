@@ -1,0 +1,30 @@
+* Candidate PNP inverter. TUSB320LI OUT1 open drain controlled by explicit stimuli.
+.step param scenario list 0 1 2 3 4
+.step param corner list -1 1
+.step param ce list 50p 100n
+.param r1=10k+corner*3k r2=r1*(4.7+corner)
+.param vlogic=3.3-.1*corner
+Vcc aux 0 PWL(0 0 .5m {vlogic} 8m {vlogic} 8.5m 0)
+.param a=table(scenario,0,0,1,2m,2,.1m,3,2m,4,0)
+.param b=table(scenario,0,10u,1,5m,2,.8m,3,2.01m,4,8.5m)
+Vcmd cmd 0 PWL(0 0 {a+1u} 0 {a+2u} {if(scenario,1,0)} {b+2u} {if(scenario,1,0)} {b+3u} 0)
+S1 out1 0 cmd 0 od
+.model od SW(Ron=250 Roff=1G Vt=.5)
+Rup aux out1 10k
+Cin out1 0 40p
+Rb out1 base {r1}
+Re base aux {r2}
+Qp en base aux pnp1
+.model pnp1 PNP(Bf=50 Is=1e-14 Cje=10p Cjc=5p Tf=2n Tr=80n)
+Rpd en 0 10k
+Cen en 0 {ce}
+Ileak 0 en .5u
+.tran 0 9m 0 2u
+.save V(en) V(aux) V(out1) I(Vcc)
+.meas tran startup MAX V(en) from=0 to=1m
+.meas tran peak MAX V(en) from=0 to=8m
+.meas tran enabled FIND V(en) at=4m
+.meas tran clear FIND V(en) at=5.1m
+.meas tran tail FIND V(en) at=7.5m
+.meas tran iq MAX -I(Vcc) from=3m to=4m
+.end

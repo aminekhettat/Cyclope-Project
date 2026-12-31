@@ -1,0 +1,8 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F1;VBUS autorisé à la valeur de POR sans détection de source;Dépassement du courant du port;Mesurer courant total et charge intégrée dès branchement sur ROM, PC, adaptateurs et sources Type-C;Ouvert
+F1;Limitation de charge permanente ou seuil déclenché en régime;Charge interrompue ou échauffement local;Croiser charge CTN cellule basse et pleine avec régulations VINDPM et limiteur et contrôler la terminaison;Ouvert
+F2;Réarmement OVLO impossible à 5 V;Source valide ignorée après défaut;Tester chaque coin de seuil et le retour à 5 V et comparer une protection à hystérésis réduite;Ouvert
+F2;Passage transitoire au-dessus de la plage de service;Stress PMIC et logique de détection;Mesurer avec impédance de source, TVS, eFuse et condensateurs réels et une charge factice avant connexion de la carte;Ouvert
+F7;Sortie OUT1 basse sans droit ou à la remise sous tension;Courant excessif et réveil technique répété;Injecter sortie bloquée et brève, confirmer inhibition CPU fonctionnelle et interdire le réarmement automatique sur faute;Ouvert
+F9;Batterie absente ou faible et source PC par défaut;Pas de programmation sur carte vierge;Démontrer alimentation de maintenance et énumération ROM sans charge interdite dans chaque orientation;Ouvert
+F18;Retrait tardif de permission lors de suspension;Maintien du courant après révocation;Dater détection, coupure, extinction du courant et tension résiduelle avant reprise;Ouvert

@@ -1,0 +1,158 @@
+LTspice 26.2.1 for Windows
+Circuit: seuilsH66.cir
+Start Time: Thu Dec 31 23:29:57 2026
+
+.step corner=-1 uvtop=24900 ovtop=34800
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 uvtop=24900 ovtop=34800
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 uvtop=24900 ovtop=34800
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=-1 uvtop=23200 ovtop=34800
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 uvtop=23200 ovtop=34800
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 uvtop=23200 ovtop=34800
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=-1 uvtop=24900 ovtop=35700
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 uvtop=24900 ovtop=35700
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 uvtop=24900 ovtop=35700
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=-1 uvtop=23200 ovtop=35700
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 uvtop=23200 ovtop=35700
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 uvtop=23200 ovtop=35700
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=-1 uvtop=24900 ovtop=36500
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 uvtop=24900 ovtop=36500
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 uvtop=24900 ovtop=36500
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=-1 uvtop=23200 ovtop=36500
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 uvtop=23200 ovtop=36500
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step corner=1 uvtop=23200 ovtop=36500
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+seuilsH66.cir
+
+
+Measurement: uon
+  step	V(src)	at
+     1	4.12029719356	0.00063389187981
+     2	4.18800018257	0.000644307712054
+     3	4.27685935018	0.000657978335166
+     4	3.91975847431	0.00060303977679
+     5	3.98400003186	0.000612923084636
+     6	4.0683627114	0.000625901951766
+     7	4.12029719356	0.00063389187981
+     8	4.18800018257	0.000644307712054
+     9	4.27685935018	0.000657978335166
+    10	3.91975847431	0.00060303977679
+    11	3.98400003186	0.000612923084636
+    12	4.0683627114	0.000625901951766
+    13	4.12029719356	0.00063389187981
+    14	4.18800018257	0.000644307712054
+    15	4.27685935018	0.000657978335166
+    16	3.91975847431	0.00060303977679
+    17	3.98400003186	0.000612923084636
+    18	4.0683627114	0.000625901951766
+
+Measurement: uoff
+  step	V(src)	at
+     1	3.74739956329	0.00142347700261
+     2	3.80409996208	0.00141475385187
+     3	3.90289580928	0.0013995544876
+     4	3.56501468596	0.0014515361898
+     5	3.61879993659	0.00144326154315
+     6	3.71262578783	0.00142882680951
+     7	3.74739956329	0.00142347700261
+     8	3.80409996208	0.00141475385187
+     9	3.90289580928	0.0013995544876
+    10	3.56501468596	0.0014515361898
+    11	3.61879993659	0.00144326154315
+    12	3.71262578783	0.00142882680951
+    13	3.74739956329	0.00142347700261
+    14	3.80409996208	0.00141475385187
+    15	3.90289580928	0.0013995544876
+    16	3.56501468596	0.0014515361898
+    17	3.61879993659	0.00144326154315
+    18	3.71262578783	0.00142882680951
+
+Measurement: ooff
+  step	V(src)	at
+     1	5.2881380303	0.000813559691839
+     2	5.3759999246	0.000827076942004
+     3	5.49104394914	0.000844775997921
+     4	5.2881380303	0.000813559691839
+     5	5.3759999246	0.000827076942004
+     6	5.49104394914	0.000844775997921
+     7	5.39430522958	0.000829893119633
+     8	5.48400014236	0.000843692328344
+     9	5.60142482704	0.000861757634352
+    10	5.39430522958	0.000829893119633
+    11	5.48400014236	0.000843692328344
+    12	5.60142482704	0.000861757634352
+    13	5.4886763545	0.000844411750241
+    14	5.58000010776	0.000858461547782
+    15	5.69954028566	0.00087685234438
+    16	5.4886763545	0.000844411750241
+    17	5.58000010776	0.000858461547782
+    18	5.69954028566	0.00087685234438
+
+Measurement: orearm
+  step	V(src)	at
+     1	4.80952200665	0.00126007352803
+     2	4.88320008627	0.00124873845863
+     3	5.01093848416	0.00122908636208
+     4	4.80952200665	0.00126007352803
+     5	4.88320008627	0.00124873845863
+     6	5.01093848416	0.00122908636208
+     7	4.9060785581	0.00124521868918
+     8	4.98129999633	0.00123364615887
+     9	5.11166966415	0.00121358928816
+    10	4.9060785581	0.00124521868918
+    11	4.98129999633	0.00123364615887
+    12	5.11166966415	0.00121358928816
+    13	4.99190643104	0.00123201438916
+    14	5.06849978772	0.00122023079311
+    15	5.20120843716	0.00119981409273
+    16	4.99190643104	0.00123201438916
+    17	5.06849978772	0.00122023079311
+    18	5.20120843716	0.00119981409273
+
+Total elapsed time: 9.593 seconds.

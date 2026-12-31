@@ -1,0 +1,21 @@
+* P1E UV and OV dividers, independent min/typ/max thresholds with aligned worst tolerances.
+.step param corner list -1 0 1
+.step param uvtop list 24.9k 23.2k
+.step param ovtop list 34.8k 35.7k 36.5k
+.param tol=.001*corner
+.param rising=table(corner,-1,1.183,0,1.20,1,1.223)
+.param falling=table(corner,-1,1.076,0,1.09,1,1.116)
+Vusb src 0 PWL(0 0 1m 6.5 2m 0)
+Ru src uv {uvtop*(1+tol)}
+Rud uv 0 {10k*(1-tol)}
+Ro src ov {ovtop*(1+tol)}
+Rod ov 0 {10k*(1-tol)}
+Iu uv 0 {corner*100n}
+Io ov 0 {corner*100n}
+.tran 0 2m 0 5u
+.save V(uv) V(ov) V(src)
+.meas tran uon FIND V(src) WHEN V(uv)={rising} RISE=1
+.meas tran uoff FIND V(src) WHEN V(uv)={falling} FALL=1
+.meas tran ooff FIND V(src) WHEN V(ov)={rising} RISE=1
+.meas tran orearm FIND V(src) WHEN V(ov)={falling} FALL=1
+.end

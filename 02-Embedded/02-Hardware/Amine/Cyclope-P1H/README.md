@@ -1,6 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
 [Spécification H49](49-specification/README.md) · [Avancement des essais](49-specification/suivi.csv) · [Comparatif des pièces](51-interruption/budget.csv)
+[H66 · Autorisation USB, limitations et surtension](66-autorisation-usb/README.md)
 [H65 · Niveaux DVP, brochage et capture](65-interface-dvp/README.md)
 [H64 · Nappe, masses et placement des rails caméra](64-masses-nappe/README.md)
 [H63 · Protection inverse et veille du cœur caméra](63-protection-retour/README.md)

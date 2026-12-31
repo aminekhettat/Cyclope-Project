@@ -1,0 +1,3 @@
+# H66 · Alimentation USB avant firmware
+
+Pour F1 et F2, vérifier séparément l’autorisation du port et le maintien de la tension VBUS à l’AXP2101. Vérifier les diviseurs UVLO et OVLO avec fuite et tolérances, l’appel capacitif, la reprise après surtension et la chute dans le câble. La plage 3,9 à 5,5 V s’applique au fonctionnement établi de l’entrée du PMIC. Distinguer une sortie inhibée d’une source en service. Pour F7, aucune reprise de la caméra après défaut. Pour F9 et F18, aucune dépendance au code applicatif sur carte vierge. Ne pas s’autoriser une restriction de compatibilité ni une suppression de protection.

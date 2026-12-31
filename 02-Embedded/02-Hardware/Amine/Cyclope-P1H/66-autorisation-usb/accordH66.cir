@@ -1,0 +1,33 @@
+* After steady attachment and upstream eFuse ramp. Static saturation model of TPS2553, DPM load line.
+.step param port list 0 1 2 3
+.step param vin list 4.75 5.25
+.step param tol list -1 0 1
+.step param demand list .32 .5
+.param cable=if(vin>5,.15,.55)
+.param imax=table(tol,-1,.343318874,0,.388100596,1,.439434918)
+.param vd=4.36*(1+.03*tol)
+.param co=table(tol,-1,12u,0,10u,1,5u)
+.param rpass=.045+.135
+Vsrc src 0 {vin}
+Rc src bus {cable}
+* Upstream logic including dividers: budget only, not a component guarantee
+Iaux bus 0 1.5m
+* 0 unconfigured. 1 timely clearance. 2 late clearance. 3 stuck request.
+.param release=table(port,0,10m,1,5m,2,8m,3,10m)
+Vgate g 0 PWL(0 0 1m 0 1.001m {if(port,1,0)} {release} {if(port,1,0)} {release+1u} 0)
+Vslew ramp 0 PWL(0 0 1m 0 2m 6)
+Bpass bus ax I=V(g)*limit((min(V(ramp),V(bus))-V(ax))/rpass,0,imax)
+Cax ax 0 {co}
+Rbleed ax 0 100k
+* Simplification: VINDPM reduces total demand over 80mV, with no delay.
+Bload ax 0 I=demand*limit((V(ax)-vd+.08)/.08,0,1)
+.tran 0 9m 0 5u
+.save V(bus) V(ax) I(Vsrc) V(g)
+.meas tran off0 FIND -I(Vsrc) at=.9m
+.meas tran peak MAX -I(Vsrc) from=.95m to=4m
+.meas tran steady FIND -I(Vsrc) at=4.5m
+.meas tran rail FIND V(ax) at=4.5m
+.meas tran suspend FIND -I(Vsrc) at=6m
+.meas tran late FIND -I(Vsrc) at=8.5m
+.meas tran endv FIND V(ax) at=8.5m
+.end

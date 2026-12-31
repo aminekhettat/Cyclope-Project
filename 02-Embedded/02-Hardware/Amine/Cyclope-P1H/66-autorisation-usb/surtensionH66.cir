@@ -1,0 +1,24 @@
+* Applied to an already conducting switch. Stress model, fixed opening delay from OV threshold.
+.step param vpeak list 6 9 20
+.step param edge list 100n 10u 100u
+.step param cable list .15 .55
+.step param co list 5u 12u
+.step param delay list .5u 1.2u
+.param vtrip=1.223*(1+34800*1.001/(10000*.999))+.1u*34800*1.001
+.param ttrip=2u+edge*(vtrip-5)/(vpeak-5)
+Vfault src 0 PWL(0 5 2u 5 {2u+edge} {vpeak})
+Rc src bus {cable}
+* no input shunt capacitance: impose an ideal ramp at unloaded cable origin.
+Vgate g 0 PWL(0 1 {ttrip+delay} 1 {ttrip+delay+1n} 0)
+Sp bus out g 0 efuse
+.model efuse SW(Ron=.0282 Roff=1G Vt=.5)
+Cout out 0 {co} Rser=20m
+Rload out 0 50
+.tran 0 {6u+edge} 0 {min(20n,edge/10)}
+.save V(src) V(bus) V(out) I(Vfault)
+.meas tran init FIND V(out) at=1u
+.meas tran peak MAX V(out)
+.meas tran amps MAX -I(Vfault)
+.meas tran bus_at_trip FIND V(bus) at={ttrip}
+.meas tran endv FIND V(out) at={ttrip+delay+2n}
+.end
