@@ -14,7 +14,7 @@ for sub,bom,change in [('', 'nomenclature.csv',dict(R7='330 0402WGF3300TCE C2510
    print(';'.join(t),file=f)
    if not sub and t[0]=='D4':print(line.replace('D4;','D5;').replace('DT TIMER','EN EMIT'),file=f)
  for p in [*folder.glob('*.kicad_sch'),*folder.glob('*.kicad_sym')]:
-  data=p.read_text().replace('P1G-85','P1G-86').replace('85 J4.6','86 J4.6').replace('Principale 85','Principale 86').replace('Révision 85','Révision 86')
+  data=p.read_text().replace('P1G-85','P1G-86').replace('85    J4.6','86    J4.6').replace('Verrou 85 uniquement','Verrou 86 uniquement').replace('Principale 85','Principale 86').replace('Révision 85','Révision 86')
   lines=data.splitlines(True)
   with p.open('w') as f:
    for j,l in enumerate(lines,1):
