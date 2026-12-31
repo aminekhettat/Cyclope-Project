@@ -1,0 +1,996 @@
+LTspice 26.2.1 for Windows
+Circuit: amorce98.cir
+Start Time: Thu Dec 31 08:49:54 2026
+Options:method=gear plotwinsize=0
+
+.step alim=3.2 pont=0.05 coin=0 bouton=0 panne=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=0 bouton=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=0 bouton=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=0 bouton=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=0 bouton=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=0 bouton=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=1 bouton=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=1 bouton=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=1 bouton=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=1 bouton=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=1 bouton=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=1 bouton=0 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=0 bouton=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=0 bouton=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=0 bouton=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=0 bouton=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=0 bouton=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=0 bouton=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=1 bouton=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=1 bouton=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=1 bouton=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=1 bouton=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=1 bouton=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=1 bouton=1 panne=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=0 bouton=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=0 bouton=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=0 bouton=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=0 bouton=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=0 bouton=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=0 bouton=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=1 bouton=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=1 bouton=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=1 bouton=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=1 bouton=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=1 bouton=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=1 bouton=0 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=0 bouton=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=0 bouton=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=0 bouton=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=0 bouton=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=0 bouton=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=0 bouton=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=1 bouton=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=1 bouton=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=1 bouton=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=1 bouton=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=1 bouton=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=1 bouton=1 panne=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=0 bouton=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=0 bouton=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=0 bouton=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=0 bouton=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=0 bouton=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=0 bouton=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=1 bouton=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=1 bouton=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=1 bouton=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=1 bouton=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=1 bouton=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=1 bouton=0 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=0 bouton=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=0 bouton=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=0 bouton=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=0 bouton=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=0 bouton=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=0 bouton=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=1 bouton=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=1 bouton=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=1 bouton=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=1 bouton=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=1 bouton=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=1 bouton=1 panne=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=0 bouton=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=0 bouton=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=0 bouton=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=0 bouton=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=0 bouton=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=0 bouton=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=1 bouton=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=1 bouton=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=1 bouton=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=1 bouton=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=1 bouton=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=1 bouton=0 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=0 bouton=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=0 bouton=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=0 bouton=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=0 bouton=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=0 bouton=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=0 bouton=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=0.05 coin=1 bouton=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=0.05 coin=1 bouton=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=100 coin=1 bouton=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=100 coin=1 bouton=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=3.2 pont=1000000000 coin=1 bouton=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step alim=4.4 pont=1000000000 coin=1 bouton=1 panne=3
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+amorce98.cir
+
+
+Measurement: depart
+  step	V(on)=.35
+     1	0.00520253464515
+     2	0.00362664210744
+     3	0.00520253464515
+     4	0.00362664210744
+     5	0.00520253464515
+     6	0.00362664210744
+     7	0.00195882875481
+     8	0.00138576594828
+     9	0.00195882875481
+    10	0.00138576594828
+    11	0.00195882875481
+    12	0.00138576594828
+    13	0.00520253464515
+    14	0.00362664210744
+    15	0.00520253464515
+    16	0.00362664210744
+    17	0.00520253464515
+    18	0.00362664210744
+    19	0.00195882875481
+    20	0.00138576594828
+    21	0.00195882875481
+    22	0.00138576594828
+    23	0.00195882875481
+    24	0.00138576594828
+    25	0.00520253464515
+    26	0.00362664210744
+    27	0.00520253464515
+    28	0.00362664210744
+    29	0.00520253464515
+    30	0.00362664210744
+    31	0.00195882875481
+    32	0.00138576594828
+    33	0.00195882875481
+    34	0.00138576594828
+    35	0.00195882875481
+    36	0.00138576594828
+    37	0.00520253464515
+    38	0.00362664210744
+    39	0.00520253464515
+    40	0.00362664210744
+    41	0.00520253464515
+    42	0.00362664210744
+    43	0.00195882875481
+    44	0.00138576594828
+    45	0.00195882875481
+    46	0.00138576594828
+    47	0.00195882875481
+    48	0.00138576594828
+    49	0.00520253464515
+    50	0.00362664210744
+    51	0.00520253464515
+    52	0.00362664210744
+    53	0.00520253464515
+    54	0.00362664210744
+    55	0.00195882875481
+    56	0.00138576594828
+    57	0.00195882875481
+    58	0.00138576594828
+    59	0.00195882875481
+    60	0.00138576594828
+    61	0.00520253464515
+    62	0.00362664210744
+    63	0.00520253464515
+    64	0.00362664210744
+    65	0.00520253464515
+    66	0.00362664210744
+    67	0.00195882875481
+    68	0.00138576594828
+    69	0.00195882875481
+    70	0.00138576594828
+    71	0.00195882875481
+    72	0.00138576594828
+    73	0.00520253478751
+    74	0.0036266420962
+    75	0.00520253478714
+    76	0.00362664209616
+    77	0.00520253478714
+    78	0.00362664209616
+    79	0.00195882875481
+    80	0.00138576594828
+    81	0.00195882875481
+    82	0.00138576594828
+    83	0.00195882875481
+    84	0.00138576594828
+    85	0.00520253478751
+    86	0.0036266420962
+    87	0.00520253478714
+    88	0.00362664209616
+    89	0.00520253478714
+    90	0.00362664209616
+    91	0.00195882875481
+    92	0.00138576594828
+    93	0.00195882875481
+    94	0.00138576594828
+    95	0.00195882875481
+    96	0.00138576594828
+
+Measurement: rapide
+  step	V(q)	at
+     1	1	0.015
+     2	1	0.015
+     3	1	0.015
+     4	1	0.015
+     5	0	0.015
+     6	0	0.015
+     7	1	0.015
+     8	1	0.015
+     9	1	0.015
+    10	1	0.015
+    11	0	0.015
+    12	0	0.015
+    13	1	0.015
+    14	1	0.015
+    15	1	0.015
+    16	1	0.015
+    17	0	0.015
+    18	0	0.015
+    19	1	0.015
+    20	1	0.015
+    21	1	0.015
+    22	1	0.015
+    23	0	0.015
+    24	0	0.015
+    25	1	0.015
+    26	1	0.015
+    27	1	0.015
+    28	1	0.015
+    29	0	0.015
+    30	0	0.015
+    31	1	0.015
+    32	1	0.015
+    33	1	0.015
+    34	1	0.015
+    35	0	0.015
+    36	0	0.015
+    37	1	0.015
+    38	1	0.015
+    39	1	0.015
+    40	1	0.015
+    41	1	0.015
+    42	1	0.015
+    43	1	0.015
+    44	1	0.015
+    45	1	0.015
+    46	1	0.015
+    47	0	0.015
+    48	0	0.015
+    49	0	0.015
+    50	0	0.015
+    51	0	0.015
+    52	0	0.015
+    53	0	0.015
+    54	0	0.015
+    55	0	0.015
+    56	0	0.015
+    57	0	0.015
+    58	0	0.015
+    59	0	0.015
+    60	0	0.015
+    61	0	0.015
+    62	0	0.015
+    63	0	0.015
+    64	0	0.015
+    65	0	0.015
+    66	0	0.015
+    67	0	0.015
+    68	0	0.015
+    69	0	0.015
+    70	0	0.015
+    71	0	0.015
+    72	0	0.015
+    73	0	0.015
+    74	0	0.015
+    75	0	0.015
+    76	0	0.015
+    77	0	0.015
+    78	0	0.015
+    79	0	0.015
+    80	0	0.015
+    81	0	0.015
+    82	0	0.015
+    83	0	0.015
+    84	0	0.015
+    85	0	0.015
+    86	0	0.015
+    87	0	0.015
+    88	0	0.015
+    89	0	0.015
+    90	0	0.015
+    91	0	0.015
+    92	0	0.015
+    93	0	0.015
+    94	0	0.015
+    95	0	0.015
+    96	0	0.015
+
+Measurement: fin
+  step	V(q)	at
+     1	1	0.029
+     2	1	0.029
+     3	1	0.029
+     4	1	0.029
+     5	0	0.029
+     6	0	0.029
+     7	1	0.029
+     8	1	0.029
+     9	1	0.029
+    10	1	0.029
+    11	0	0.029
+    12	0	0.029
+    13	1	0.029
+    14	1	0.029
+    15	1	0.029
+    16	1	0.029
+    17	0	0.029
+    18	0	0.029
+    19	1	0.029
+    20	1	0.029
+    21	1	0.029
+    22	1	0.029
+    23	0	0.029
+    24	0	0.029
+    25	1	0.029
+    26	1	0.029
+    27	1	0.029
+    28	1	0.029
+    29	0	0.029
+    30	0	0.029
+    31	1	0.029
+    32	1	0.029
+    33	1	0.029
+    34	1	0.029
+    35	0	0.029
+    36	0	0.029
+    37	1	0.029
+    38	1	0.029
+    39	1	0.029
+    40	1	0.029
+    41	1	0.029
+    42	1	0.029
+    43	1	0.029
+    44	1	0.029
+    45	1	0.029
+    46	1	0.029
+    47	0	0.029
+    48	0	0.029
+    49	0	0.029
+    50	0	0.029
+    51	0	0.029
+    52	0	0.029
+    53	0	0.029
+    54	0	0.029
+    55	0	0.029
+    56	0	0.029
+    57	0	0.029
+    58	0	0.029
+    59	0	0.029
+    60	0	0.029
+    61	0	0.029
+    62	0	0.029
+    63	0	0.029
+    64	0	0.029
+    65	0	0.029
+    66	0	0.029
+    67	0	0.029
+    68	0	0.029
+    69	0	0.029
+    70	0	0.029
+    71	0	0.029
+    72	0	0.029
+    73	0	0.029
+    74	0	0.029
+    75	0	0.029
+    76	0	0.029
+    77	0	0.029
+    78	0	0.029
+    79	0	0.029
+    80	0	0.029
+    81	0	0.029
+    82	0	0.029
+    83	0	0.029
+    84	0	0.029
+    85	0	0.029
+    86	0	0.029
+    87	0	0.029
+    88	0	0.029
+    89	0	0.029
+    90	0	0.029
+    91	0	0.029
+    92	0	0.029
+    93	0	0.029
+    94	0	0.029
+    95	0	0.029
+    96	0	0.029
+
+Measurement: sortie
+  step	V(local)	at
+     1	-1.69543277153e-17	0.029
+     2	-3.15240616337e-18	0.029
+     3	-3.0730507801e-15	0.029
+     4	-5.71650953391e-16	0.029
+     5	3.1987786293	0.029
+     6	4.3983206749	0.029
+     7	-2.12543526296e-12	0.029
+     8	-1.11403816328e-13	0.029
+     9	-2.88782618719e-09	0.029
+    10	-8.21121368882e-11	0.029
+    11	3.19864296913	0.029
+    12	4.39813423157	0.029
+    13	-1.69522654738e-17	0.029
+    14	-3.15202418572e-18	0.029
+    15	-3.8314812317e-15	0.029
+    16	-7.12716635957e-16	0.029
+    17	3.18921542168	0.029
+    18	4.38517141342	0.029
+    19	-2.12517776633e-12	0.029
+    20	-1.11390642323e-13	0.029
+    21	-1.53432016836e-09	0.029
+    22	-6.52416656769e-11	0.029
+    23	3.18802165985	0.029
+    24	4.38352966309	0.029
+    25	0	0.029
+    26	0	0.029
+    27	0	0.029
+    28	0	0.029
+    29	3.1987786293	0.029
+    30	4.3983206749	0.029
+    31	0	0.029
+    32	0	0.029
+    33	0	0.029
+    34	0	0.029
+    35	3.19864296913	0.029
+    36	4.39813423157	0.029
+    37	0	0.029
+    38	0	0.029
+    39	0	0.029
+    40	0	0.029
+    41	0	0.029
+    42	0	0.029
+    43	0	0.029
+    44	0	0.029
+    45	0	0.029
+    46	0	0.029
+    47	3.18802165985	0.029
+    48	4.38352966309	0.029
+    49	0.00152997637633	0.029
+    50	0.00152997637633	0.029
+    51	2.91179275513	0.029
+    52	2.91179275513	0.029
+    53	3.19878602028	0.029
+    54	4.39833068848	0.029
+    55	0.0458992905915	0.029
+    56	0.0458992905915	0.029
+    57	3.15472602844	0.029
+    58	4.33774852753	0.029
+    59	3.19864988327	0.029
+    60	4.39814376831	0.029
+    61	0.00152979057748	0.029
+    62	0.00152979057748	0.029
+    63	2.36520624161	0.029
+    64	2.36520624161	0.029
+    65	3.18927884102	0.029
+    66	4.38525819778	0.029
+    67	0.0458937175572	0.029
+    68	0.0458937175572	0.029
+    69	3.14444518089	0.029
+    70	4.32361221313	0.029
+    71	3.18808102608	0.029
+    72	4.38361167908	0.029
+    73	0.00152997637633	0.029
+    74	0.00152997637633	0.029
+    75	2.91179275513	0.029
+    76	2.91179275513	0.029
+    77	3.19973826408	0.029
+    78	4.39964008331	0.029
+    79	0.0458992905915	0.029
+    80	0.0458992905915	0.029
+    81	3.1858856678	0.029
+    82	4.38059282303	0.029
+    83	3.19958305359	0.029
+    84	4.3994269371	0.029
+    85	0.00152979057748	0.029
+    86	0.00152979057748	0.029
+    87	2.36520624161	0.029
+    88	2.36520624161	0.029
+    89	3.19768261909	0.029
+    90	4.39681386948	0.029
+    91	0.0458937175572	0.029
+    92	0.0458937175572	0.029
+    93	3.18264174461	0.029
+    94	4.37613248825	0.029
+    95	3.19631099701	0.029
+    96	4.39492797852	0.029
+
+Measurement: courant
+  step	I(R1)	at
+     1	7.96668074081e-15	0.029
+     2	1.48128626871e-15	0.029
+     3	3.36063757241e-15	0.029
+     4	6.25148029375e-16	0.029
+     5	0.000969236716628	0.029
+     6	0.00133270048536	0.029
+     7	1.01915223659e-09	0.029
+     8	5.34184475684e-11	0.029
+     9	3.56798068574e-09	0.029
+    10	1.0145158049e-10	0.029
+    11	0.00096919760108	0.029
+    12	0.00133264658507	0.029
+    13	7.96667752513e-15	0.029
+    14	1.48128632653e-15	0.029
+    15	4.4082568209e-15	0.029
+    16	8.20006120619e-16	0.029
+    17	0.00855894945562	0.029
+    18	0.0117685552686	0.029
+    19	1.0191523019e-09	0.029
+    20	5.34186012136e-11	0.029
+    21	1.98484162474e-09	0.029
+    22	8.43985391122e-11	0.029
+    23	0.00855576246977	0.029
+    24	0.0117641733959	0.029
+    25	0	0.029
+    26	0	0.029
+    27	0	0.029
+    28	0	0.029
+    29	0.000969236716628	0.029
+    30	0.00133270048536	0.029
+    31	0	0.029
+    32	0	0.029
+    33	0	0.029
+    34	0	0.029
+    35	0.000969197542872	0.029
+    36	0.00133264658507	0.029
+    37	0	0.029
+    38	0	0.029
+    39	0	0.029
+    40	0	0.029
+    41	0	0.029
+    42	0	0.029
+    43	0	0.029
+    44	0	0.029
+    45	0	0.029
+    46	0	0.029
+    47	0.00855576246977	0.029
+    48	0.0117641733959	0.029
+    49	0.0297767128795	0.029
+    50	0.0297767128795	0.029
+    51	0.0297767128795	0.029
+    52	0.0297767128795	0.029
+    53	0.000962120830081	0.029
+    54	0.00132291612681	0.029
+    55	0.893562138081	0.029
+    56	0.893562138081	0.029
+    57	0.0322704277933	0.029
+    58	0.0443718358874	0.029
+    59	0.000962360703852	0.029
+    60	0.00132324593142	0.029
+    61	0.0297767128795	0.029
+    62	0.0297767128795	0.029
+    63	0.0297767128795	0.029
+    64	0.0297767128795	0.029
+    65	0.0084962612018	0.029
+    66	0.0116823595017	0.029
+    67	0.893562138081	0.029
+    68	0.893562138081	0.029
+    69	0.0395984761417	0.029
+    70	0.0544479079545	0.029
+    71	0.00849554967135	0.029
+    72	0.0116813806817	0.029
+    73	0.0299999415874	0.029
+    74	0.0299999415874	0.029
+    75	0.0299999415874	0.029
+    76	0.0299999415874	0.029
+    77	0.000969622109551	0.029
+    78	0.00133323040791	0.029
+    79	0.899998247623	0.029
+    80	0.899998247623	0.029
+    81	0.0328238978982	0.029
+    82	0.0451328568161	0.029
+    83	0.000969575135969	0.029
+    84	0.0013331657974	0.029
+    85	0.0299999415874	0.029
+    86	0.0299999415874	0.029
+    87	0.0299999415874	0.029
+    88	0.0299999415874	0.029
+    89	0.00858251098543	0.029
+    90	0.011800953187	0.029
+    91	0.899998247623	0.029
+    92	0.899998247623	0.029
+    93	0.0403681732714	0.029
+    94	0.0555062405765	0.029
+    95	0.0085788294673	0.029
+    96	0.0117958914489	0.029
+
+Measurement: puissance
+  step	MAX(I(R1)*I(R1)*if(panne==3,.02,rs))	FROM	TO
+     1	0.000906172803858	0	0.03
+     2	0.000906172916559	0	0.03
+     3	0.0140798801362	0	0.03
+     4	0.0121526845941	0	0.03
+     5	0.000495956127938	0	0.03
+     6	0.000513165839796	0	0.03
+     7	0.255535837646	0	0.03
+     8	0.255546990121	0	0.03
+     9	0.0159523518254	0	0.03
+    10	0.0301862088797	0	0.03
+    11	1.84149115292e-05	0	0.03
+    12	2.16690677693e-05	0	0.03
+    13	0.000906172803858	0	0.03
+    14	0.000906172916559	0	0.03
+    15	0.00994691801137	0	0.03
+    16	0.00885778439069	0	0.03
+    17	0.000883140112098	0	0.03
+    18	0.000904269276715	0	0.03
+    19	0.255537156743	0	0.03
+    20	0.255548908851	0	0.03
+    21	0.0158166891444	0	0.03
+    22	0.031021825945	0	0.03
+    23	0.00013882847951	0	0.03
+    24	0.00022417155518	0	0.03
+    25	0.000908827605435	0	0.03
+    26	0.000908825573856	0	0.03
+    27	0.000732528049613	0	0.03
+    28	0.00073253473733	0	0.03
+    29	0.000499149142206	0	0.03
+    30	0.000515606528294	0	0.03
+    31	0.0343282214805	0	0.03
+    32	0.0343299631194	0	0.03
+    33	0.0100883283341	0	0.03
+    34	0.0100356668487	0	0.03
+    35	1.8526912825e-05	0	0.03
+    36	2.17655964819e-05	0	0.03
+    37	0.000908827605435	0	0.03
+    38	0.000908825573856	0	0.03
+    39	0.000776372287678	0	0.03
+    40	0.000776380424439	0	0.03
+    41	0.00228887621689	0	0.03
+    42	0.00228446387706	0	0.03
+    43	0.0343284687136	0	0.03
+    44	0.034330138934	0	0.03
+    45	0.00679805334741	0	0.03
+    46	0.00697682273085	0	0.03
+    47	0.00013994953691	0	0.03
+    48	0.000225535431693	0	0.03
+    49	0.000895526326539	0	0.03
+    50	0.000895526550612	0	0.03
+    51	0.00089551915621	0	0.03
+    52	0.00089551915621	0	0.03
+    53	0.000491822062453	0	0.03
+    54	0.000508063410341	0	0.03
+    55	0.790468867121	0	0.03
+    56	0.790468867121	0	0.03
+    57	0.0012458762674	0	0.03
+    58	0.00224339427792	0	0.03
+    59	1.82624032072e-05	0	0.03
+    60	2.14618966506e-05	0	0.03
+    61	0.000895526326539	0	0.03
+    62	0.000895526550612	0	0.03
+    63	0.00089551915621	0	0.03
+    64	0.00089551915621	0	0.03
+    65	0.000876747979578	0	0.03
+    66	0.000896040312231	0	0.03
+    67	0.790468867121	0	0.03
+    68	0.790468867121	0	0.03
+    69	0.00181126459742	0	0.03
+    70	0.00329094512346	0	0.03
+    71	0.000137898118618	0	0.03
+    72	0.000222438699444	0	0.03
+    73	1.7999929905e-05	0	0.03
+    74	1.7999929905e-05	0	0.03
+    75	1.7999929905e-05	0	0.03
+    76	1.7999929905e-05	0	0.03
+    77	9.89635228702e-06	0	0.03
+    78	1.02211707085e-05	0	0.03
+    79	0.0161999369145	0	0.03
+    80	0.0161999369145	0	0.03
+    81	2.61213868066e-05	0	0.03
+    82	4.69598126176e-05	0	0.03
+    83	3.74645930616e-07	0	0.03
+    84	4.40287118045e-07	0	0.03
+    85	1.7999929905e-05	0	0.03
+    86	1.7999929905e-05	0	0.03
+    87	1.7999929905e-05	0	0.03
+    88	1.7999929905e-05	0	0.03
+    89	1.77938370752e-05	0	0.03
+    90	1.80158590126e-05	0	0.03
+    91	0.0161999369145	0	0.03
+    92	0.0161999369145	0	0.03
+    93	3.81478116621e-05	0	0.03
+    94	6.91981836636e-05	0	0.03
+    95	2.8451289023e-06	0	0.03
+    96	4.58814612635e-06	0	0.03
+
+Measurement: energie
+  step	INTEG(I(Rcc)*I(Rcc)*pont)	FROM	TO
+     1	6.813081321e-08	0	0.03
+     2	6.81316766167e-08	0	0.03
+     3	6.90740158545e-05	0	0.03
+     4	6.90757582419e-05	0	0.03
+     5	2.47914839738e-10	0	0.03
+     6	4.95127651864e-10	0	0.03
+     7	1.53256477665e-06	0	0.03
+     8	1.53266537551e-06	0	0.03
+     9	0.000239117343061	0	0.03
+    10	0.000209372244472	0	0.03
+    11	2.00266941269e-10	0	0.03
+    12	4.56866482113e-10	0	0.03
+    13	6.81142653846e-08	0	0.03
+    14	6.81151460918e-08	0	0.03
+    15	5.2062636706e-05	0	0.03
+    16	5.20637953374e-05	0	0.03
+    17	2.46435212221e-10	0	0.03
+    18	4.92105268106e-10	0	0.03
+    19	1.5321984184e-06	0	0.03
+    20	1.53230394101e-06	0	0.03
+    21	0.000146771623716	0	0.03
+    22	0.000145654858761	0	0.03
+    23	1.98939638956e-10	0	0.03
+    24	4.53838266157e-10	0	0.03
+    25	4.1002786572e-09	0	0.03
+    26	4.10096564536e-09	0	0.03
+    27	3.54295792032e-07	0	0.03
+    28	3.54314352101e-07	0	0.03
+    29	2.47915135915e-10	0	0.03
+    30	4.95128157976e-10	0	0.03
+    31	7.4300536631e-08	0	0.03
+    32	7.43062024614e-08	0	0.03
+    33	2.66003892476e-05	0	0.03
+    34	2.66019287462e-05	0	0.03
+    35	2.00266975771e-10	0	0.03
+    36	4.56866528825e-10	0	0.03
+    37	4.09929136566e-09	0	0.03
+    38	4.09997043046e-09	0	0.03
+    39	2.89062868322e-07	0	0.03
+    40	2.89078074634e-07	0	0.03
+    41	2.34777717946e-13	0	0.03
+    42	2.34790333633e-13	0	0.03
+    43	7.42829900855e-08	0	0.03
+    44	7.42884205687e-08	0	0.03
+    45	1.5308771792e-05	0	0.03
+    46	1.53096812715e-05	0	0.03
+    47	1.9893923479e-10	0	0.03
+    48	4.53837504698e-10	0	0.03
+    49	1.11552785349e-06	0	0.03
+    50	1.18644077343e-06	0	0.03
+    51	0.00202945726115	0	0.03
+    52	0.00216306721907	0	0.03
+    53	2.47916659984e-10	0	0.03
+    54	4.95131166156e-10	0	0.03
+    55	0.000817240698429	0	0.03
+    56	0.000996469407753	0	0.03
+    57	0.00194801970237	0	0.03
+    58	0.00444399070658	0	0.03
+    59	2.00267921474e-10	0	0.03
+    60	4.56868677503e-10	0	0.03
+    61	1.11525705741e-06	0	0.03
+    62	1.18615276296e-06	0	0.03
+    63	0.00134798587586	0	0.03
+    64	0.00143614270991	0	0.03
+    65	2.46445392244e-10	0	0.03
+    66	4.92125471905e-10	0	0.03
+    67	0.000817042361742	0	0.03
+    68	0.00099622755809	0	0.03
+    69	0.00193534403266	0	0.03
+    70	0.00441507451946	0	0.03
+    71	1.98946767627e-10	0	0.03
+    72	4.53854717937e-10	0	0.03
+    73	1.11576286081e-06	0	0.03
+    74	1.18667509609e-06	0	0.03
+    75	0.00203010557902	0	0.03
+    76	0.00216371555042	0	0.03
+    77	2.48121174417e-10	0	0.03
+    78	4.955332714e-10	0	0.03
+    79	0.000828382905057	0	0.03
+    80	0.00100761156054	0	0.03
+    81	0.00198684486461	0	0.03
+    82	0.00453250283548	0	0.03
+    83	2.00400591319e-10	0	0.03
+    84	4.57165106786e-10	0	0.03
+    85	1.11549200774e-06	0	0.03
+    86	1.18638702942e-06	0	0.03
+    87	0.00134841303982	0	0.03
+    88	0.0014365698805	0	0.03
+    89	2.47802507615e-10	0	0.03
+    90	4.94823443211e-10	0	0.03
+    91	0.000828181864073	0	0.03
+    92	0.00100736700618	0	0.03
+    93	0.00198280080086	0	0.03
+    94	0.00452327688855	0	0.03
+    95	1.99990929733e-10	0	0.03
+    96	4.5623065002e-10	0	0.03
+
+Total elapsed time: 15.710 seconds.

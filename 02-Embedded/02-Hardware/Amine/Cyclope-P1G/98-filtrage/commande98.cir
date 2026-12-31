@@ -1,0 +1,32 @@
+P1G98 logic on TPS22919. Latched alert forced at 32ms. Check low, high and leakage at ON.
+.step param alim list 3.2 4.4
+.step param epsilon list -.01 .01
+.step param c list 400n 1u 1.1u
+.step param pont list 1G 1Meg 470k 100k 10k
+.step param direction list 0 1
+Vbat sys 0 PWL(0 0 .1m 0 .11m {alim})
+Valert alerte 0 PWL(0 0 32m 0 32.001m 1)
+R3 sys delay {22k*(1+epsilon)}
+R4 delay flag {2200*(1+epsilon)}
+R5 flag on {10k*(1+epsilon)}
+R6 on 0 {22k*(1-epsilon)}
+Ilim flag 0 1u
+C3 delay 0 {c}
+Ctrace on 0 30p
+Rwet on hum {pont}
+Vhum hum 0 {direction*alim}
+Rpd on 0 530k
+Ion on 0 -.1u
+Sal flag low alerte 0 sw
+.model sw SW(Ron=.01 Roff=1G Vt=.5)
+Vlow low 0 .4
+.options method=gear
+.tran 0 38m 0 4u
+.save V(on) I(Vlow) I(Vbat)
+.meas tran precoce MAX V(on) FROM .11m TO 1.11m
+.meas tran haut FIND V(on) AT=31.9m
+.meas tran bas FIND V(on) AT=37m
+.meas tran pic MAX I(Vlow) FROM 32m TO 33m
+.meas tran actif FIND I(Vbat) AT=31.9m
+.meas tran arret FIND I(Vbat) AT=37m
+.end
