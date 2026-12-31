@@ -32,3 +32,10 @@ H55-3;F9;55-secours/AMDEC.csv;TP4 mis à la masse par outil de programmation;Blo
 H55-4;F3;55-secours/AMDEC.csv;Perte de commande pendant reset;Bloquant
 H55-5;F2;55-secours/AMDEC.csv;Réaffectation prématurée de U81;Bloquant
 H55-6;F7;55-secours/AMDEC.csv;EN bas avec PG encore haut à 549 µs dans H50;Bloquant
+H56-1;F7;56-double-surveillance/AMDEC.csv;PWROK reste haut malgré l’appui;Bloquant
+H56-2;F7;56-double-surveillance/AMDEC.csv;EN flottant et capacité trop élevée;Bloquant
+H56-3;F2;56-double-surveillance/AMDEC.csv;Sortie PWROK trop faible;Bloquant
+H56-4;F7;56-double-surveillance/AMDEC.csv;PG_MR en court-circuit à V33;Bloquant
+H56-5;F3;56-double-surveillance/AMDEC.csv;Perte du processeur avant isolation caméra;Bloquant
+H56-6;F2;56-double-surveillance/AMDEC.csv;Transfert de U81 prématuré;Bloquant
+H56-7;F9;56-double-surveillance/AMDEC.csv;Confusion du signal PG_MR avec PG seul;Ouvert

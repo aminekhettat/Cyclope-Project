@@ -31,6 +31,10 @@ Chaque composant, emplacement facultatif compris, et chaque point de test reçoi
 
 ## Revues après établissement des exigences
 
-Consulter [le suivi des 18 essais](suivi.csv) et [les risques associés à H50–H55](risques-complementaires.csv), régénérés par python3 suivi.py. Les risques supplémentaires précisent les mécanismes de défaillance déjà recensés. Les nombres de lignes des différents registres ne s’additionnent pas pour mesurer le risque.
+Consulter [le suivi des 18 essais](suivi.csv) et [les risques associés à H50–H56](risques-complementaires.csv), régénérés par python3 suivi.py. Les risques supplémentaires précisent les mécanismes de défaillance déjà recensés. Les nombres de lignes des différents registres ne s’additionnent pas pour mesurer le risque.
 
 La [voie native AXP](../51-interruption/README.md) est prioritaire pour vérification sur banc. Le [partage par diode](../50-boutons/README.md) est un comparatif. Le [journal et le repli OTA](../52-maintenance/README.md) sont des modèles de référence à porter sur la cible. Aucun de ces essais ne ferme une exigence système à lui seul.
+
+### Coupure et reset
+
+La variante [H56](../56-double-surveillance/README.md) complète V2, V7 et V9. Elle surveille EN en plus de PG. Ne pas supposer que la détection de chute suffit pour mettre la caméra en sécurité. Vérifier la réaction sans code avant toute décision de schéma. Avec la protection SYS conservée, le [chiffrage de cette variante](../56-double-surveillance/budget.csv) compte 109 poses et 47 références. Ses [141 identifiants](../56-double-surveillance/reperes.csv) couvrent aussi deux options de montage et 30 points de test. L’allocation définit les fonctions à réaliser. Le choix du circuit reste conditionnel.

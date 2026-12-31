@@ -1,5 +1,7 @@
 # H53 · Responsabilités, dossier KiCad et accès de test
 
+La variante [H56](../56-double-surveillance/README.md) étend le plan de test. Sa sortie PG_MR combine la détection de EN et PG. Pour cette variante, consulter [sa liste de repères](../56-double-surveillance/reperes.csv). Les chiffres de H54 ci-dessous restent une base de comparaison.
+
 ## Répartition dans le dépôt
 
 [18 fonctions et leurs pilotes](branches.csv) · [Branches inspectées](revisions.csv) · [Plan des feuilles](feuilles.csv). Chaque fonction possède une seule branche responsable et garde les contributions transversales de [H49](../49-specification/allocation.csv). Les noms suivent le README du dépôt. Les révisions sont celles des références origin disponibles localement. BG_WORK porte le dossier de travail. Cette allocation ne modifie aucune branche d’équipe et ne signifie pas que son contenu est intégré.

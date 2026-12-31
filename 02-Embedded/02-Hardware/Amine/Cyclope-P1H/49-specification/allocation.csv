@@ -1,13 +1,13 @@
 Fonction;CAO;Électronique;ESP32;Android et service
 F1;Passage USB bas et faisceau retenu;TVS et eFuse puis chargeur CTN;Lire les états et limiter le fonctionnement;Annoncer niveau et charge
-F2;Réserver dissipation et points de mesure;SYS, convertisseur et reset;Lire profil avant écriture et échelonner les charges;Afficher cause de refus
+F2;Réserver dissipation et points de mesure;Surveillances SYS et V33, convertisseur et reset indépendant;Lire profil avant écriture et échelonner les charges;Afficher cause de refus
 F3;Objectif, repère nappe et maintien;EN bas et rails distincts;Sequencer et verrouiller les sorties en défaut;Refuser la scène invalide
 F4;Antenne dégagée;Masse et alimentation radio;Recadrer, dater et numéroter;Contrôler la fraîcheur et notifier la perte
 F5;Barrière thermique peau et pack;Coupure autonome et sondes;Délestage et arrêt local;Retour accessible
 F6;Cotes et tolérances, étanchéité et vibrations;Fixation et interdits de cuivre;Mode mire;Contrôle du cadrage
-F7;Relâchement mécanique garanti;PWRON et réveil RTC isolés;Veille sûre, watchdogs et arrêt;Confirmation vocale facultative
+F7;Relâchement mécanique garanti;B1 sur PWRON, IRQ vers RTC et voie de reset sur perte de EN à qualifier;Veille sûre, watchdogs et arrêt;Confirmation vocale facultative
 F8;Formes tactiles et fenêtre LED;Trois touches et signal CHGLED;Remonter gestes et jauge;Menu et synthèse vocale
-F9;Passage sonde et fiche;USB ROM, BOOT, RESET, pads et ponts;Mode usine explicite;Identité de version
+F9;Passage sonde et fiche;USB ROM, BOOT, TP4 en observation seule si push-pull et TP24 en drain ouvert, pads et ponts;Mode usine explicite;Identité de version
 F10;Séparation des touches;Filtrage et protection ESD;Reconnaître et arbitrer;Ajuster les délais après essais
 F11;Aucun ajout;Réutiliser la radio;Transport versionné;Dédupliquer et interpréter
 F12;Conserver accès de test;IRQ ou interrogation AXP;Capturer avant acquittement;Adapter la notification au niveau
