@@ -1,0 +1,785 @@
+LTspice 26.2.1 for Windows
+Circuit: seuil67.cir
+Start Time: Thu Dec 31 04:56:30 2026
+
+.step voie=0 alim=2.7 k=-0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000000000
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=0.003 beta=3346.2 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=0.003 beta=3413.8 r25=9900 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=0.003 beta=3346.2 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=0.003 beta=3413.8 r25=10100 rf=1000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=-0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=0.003 beta=3346.2 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=-0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=0.003 beta=3413.8 r25=9900 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=-0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=0.003 beta=3346.2 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=-0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=-0.01 erreur=0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=-0.01 erreur=0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=-0.01 erreur=0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=-0.01 erreur=0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.7 k=0.01 erreur=0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.7 k=0.01 erreur=0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 alim=2.9 k=0.01 erreur=0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 alim=2.9 k=0.01 erreur=0.003 beta=3413.8 r25=10100 rf=100000
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+seuil67.cir
+
+
+Measurement: degres
+  step	V(deg)	at
+     1	37.4873761255	0.291456270677
+     2	37.9268814353	0.298781365325
+     3	37.5266596299	0.292110980765
+     4	37.9362360188	0.298937281394
+     5	35.786119631	0.263101965541
+     6	36.2024847353	0.270041417174
+     7	35.8236640088	0.263727726515
+     8	36.2116529006	0.270194226147
+     9	38.6504451882	0.310840765149
+    10	38.1986986013	0.303311643752
+    11	38.6094888138	0.310158137901
+    12	38.1893099682	0.303155170114
+    13	36.8965104098	0.281608507744
+    14	36.4689250565	0.274482079149
+    15	36.8574480831	0.280957465486
+    16	36.4597186407	0.274328632643
+    17	37.2299529174	0.287165882829
+    18	37.6600307289	0.294333828221
+    19	37.2683887012	0.287806486401
+    20	37.6691878513	0.294486453138
+    21	35.5649665676	0.259416101934
+    22	35.9724881662	0.266208115791
+    23	35.6017082412	0.260028449146
+    24	35.9814650487	0.266357732998
+    25	38.3680116348	0.306133538457
+    26	37.9260128611	0.298766888499
+    27	38.3279520965	0.305465852318
+    28	37.9168235115	0.298613726441
+    29	36.651714595	0.277528559608
+    30	36.2332613112	0.270554362553
+    31	36.6135042718	0.276891719579
+    32	36.2242508861	0.270404192239
+    33	38.0652158469	0.301086903007
+    34	38.50635403	0.308439209785
+    35	38.1046531937	0.301744212744
+    36	38.515743494	0.308595721524
+    37	36.3576476541	0.272627465762
+    38	36.7755516558	0.279592511198
+    39	36.3953068376	0.273255143242
+    40	36.784757308	0.279745944978
+    41	39.2326213846	0.320543686617
+    42	38.7791946003	0.312986582029
+    43	39.19152371	0.319858723877
+    44	38.7697692364	0.312829496227
+    45	37.4721369726	0.291202288968
+    46	37.0429785631	0.284049631184
+    47	37.4329425817	0.290549065712
+    48	37.0337417027	0.283895687034
+    49	37.7953992021	0.296589998276
+    50	38.2270420159	0.303784023183
+    51	37.8339699915	0.297232830053
+    52	38.2362296272	0.303937146533
+    53	36.1243536983	0.268739233793
+    54	36.5333466207	0.275555772601
+    55	36.1612180987	0.269353626403
+    56	36.5423565366	0.275705920409
+    57	38.9375983833	0.315626631706
+    58	38.4939856979	0.308233106159
+    59	38.8974042653	0.314956718174
+    60	38.4847665338	0.308079447171
+    61	37.2150593864	0.286917662994
+    62	36.7950705337	0.279917839068
+    63	37.1766794398	0.286278011857
+    64	36.7860306414	0.279767168064
+    65	40.2336990406	0.33722832885
+    66	38.2120317446	0.303533857721
+    67	40.2736774328	0.337894647029
+    68	38.2214060766	0.303690093012
+    69	38.5550945731	0.309251587146
+    70	36.4901571262	0.274835961377
+    71	38.5933222744	0.309888701744
+    72	36.4993439161	0.274989080773
+    73	41.417469527	0.356957841638
+    74	38.4843523297	0.308072543488
+    75	41.3757786767	0.356263007649
+    76	38.4749461505	0.307915767456
+    77	39.6855099735	0.328091860357
+    78	36.7570893479	0.279284793545
+    79	39.645751055	0.327429178499
+    80	36.7478707986	0.279131153859
+    81	39.916960893	0.331949356842
+    82	37.939053101	0.298984234675
+    83	39.9560732051	0.33260121379
+    84	37.9482215445	0.299137048284
+    85	38.2747406935	0.304579003102
+    86	36.2540413847	0.270900689186
+    87	38.3121191876	0.305201963746
+    88	36.2630326075	0.271050539469
+    89	41.0748336841	0.351247212139
+    90	38.2055079771	0.303425130752
+    91	41.0340800537	0.350567989602
+    92	38.1962998058	0.303271664742
+    93	39.380694499	0.323011561777
+    94	36.5152805622	0.275254702351
+    95	39.3417826933	0.322363046524
+    96	36.5062596215	0.27510434722
+    97	40.8218203873	0.347030340188
+    98	38.7925697988	0.313209496902
+    99	40.861956473	0.347699276248
+   100	38.8019771185	0.313366281976
+   101	39.1369299762	0.31894884914
+   102	37.0642869571	0.284404771295
+   103	39.1752856701	0.319588096074
+   104	37.0735111971	0.284558514886
+   105	42.0100380614	0.366833984234
+   106	39.065913117	0.317765207718
+   107	41.9681959999	0.366136621507
+   108	39.0564692074	0.317607802821
+   109	40.2715789571	0.337859649791
+   110	37.3322156018	0.28887027477
+   111	40.2316518504	0.337194207625
+   112	37.32296064	0.28871601913
+   113	40.4922364683	0.34153729005
+   114	38.5070757638	0.30845124027
+   115	40.5314866909	0.342191445453
+   116	38.5162793481	0.308604653605
+   117	38.8439820101	0.314066361251
+   118	36.815918635	0.28026532156
+   119	38.8815212638	0.314692007541
+   120	36.8249469589	0.280415790707
+   121	41.6543920352	0.360906523308
+   122	38.7745108596	0.312908521471
+   123	41.6134658819	0.360224436364
+   124	38.7652717982	0.312754540639
+   125	39.9540021961	0.332566697765
+   126	37.078121522	0.284635356761
+   127	39.9149569597	0.331915958719
+   128	37.0690629524	0.284484374456
+   129	58.6855170879	0.644758632346
+   130	40.6810246922	0.344683767522
+   131	58.7303501669	0.645505826027
+   132	40.6905473357	0.344842474615
+   133	57.0704497055	0.61784083591
+   134	38.9789704304	0.316316166568
+   135	57.1133252641	0.618555447866
+   136	38.9883103385	0.31647182814
+   137	60.0130885882	0.666884813944
+   138	40.9576814863	0.349294672133
+   139	59.9663387453	0.666105653287
+   140	40.9481262951	0.349135422592
+   141	58.339421417	0.638990363861
+   142	39.2502224718	0.320837029695
+   143	58.294768682	0.63824613795
+   144	39.2408517448	0.320680854487
+   145	57.9447779599	0.632412965602
+   146	40.3545164031	0.339241924433
+   147	57.9885340052	0.633142216333
+   148	40.3638302959	0.339397157424
+   149	56.3685773686	0.606142955022
+   150	38.6894531872	0.311490874566
+   151	56.4104362457	0.606840609042
+   152	38.6985893128	0.311643149521
+   153	59.2401397459	0.654002315276
+   154	40.6251315211	0.343752199411
+   155	59.1945250635	0.653242060061
+   156	40.6157816032	0.343596361104
+   157	57.6070331354	0.626783869349
+   158	38.9548314801	0.315913859938
+   159	57.5634607202	0.626057696577
+   160	38.9456643328	0.315761077646
+   161	59.3450071902	0.655750129589
+   162	41.2708156284	0.354513617872
+   163	59.3900055526	0.656500119179
+   164	41.280375546	0.354672946187
+   165	57.7235152186	0.628725252819
+   166	39.5623817622	0.326039692613
+   167	57.7665650186	0.629442754319
+   168	39.5717511492	0.326195845489
+   169	60.6778594998	0.677964342689
+   170	41.548519095	0.359141966627
+   171	60.6309220204	0.67718204136
+   172	41.5389265878	0.358982095167
+   173	58.9975227208	0.649958727163
+   174	39.8346384018	0.330577304303
+   175	58.9526931581	0.649211565494
+   176	39.8252337269	0.330420546663
+   177	58.5882965952	0.643138257111
+   178	40.9314098215	0.348856821075
+   179	58.6322123148	0.6438701915
+   180	40.9407574231	0.349012610869
+   181	57.0059654095	0.616766094331
+   182	39.2602268552	0.321003765603
+   183	57.0479777203	0.617466283485
+   184	39.2693932205	0.321156534861
+   185	59.8886956825	0.664811578068
+   186	41.2030138861	0.353383554108
+   187	59.8429056417	0.664048445671
+   188	41.1936305134	0.353227161787
+   189	58.249215557	0.637486935264
+   190	39.5265727252	0.325442888989
+   191	58.2054835878	0.636758059195
+   192	39.5173693578	0.325289501768
+
+Total elapsed time: 35.800 seconds.

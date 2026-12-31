@@ -1,0 +1,19 @@
+P1G F5 - bridge between sensor leads. DC equilibrium sampled in transient mode.
+.step param incident list 0 1 2 3 4
+.step param rp list 1 1000 2200 4700 10000 22000 47000 100000 220000 470000 1Meg 1T
+.step param vf list 2.7 2.9
+* 0 ambient, 1 hot A, 2 hot B, 3 open A, 4 open B.
+V1 v 0 {vf}
+R15 v a 100k
+R20 v b 10k
+Rta a 0 {if(incident==3,1G,if(incident==1,5000,10000))}
+Rtb b 0 {if(incident==4,1G,if(incident==2,5000,10000))}
+Rp a b {rp}
+Ca a 0 150p
+Cb b 0 150p
+Btrip trip 0 V=if(V(a)<V(v)*10/167,1,if(V(a)>V(v)*57/167,1,if(V(b)<V(v)*100/257,1,if(V(b)>V(v)*200/257,1,0))))
+.tran 0 10u 0 1u
+.meas tran alarme FIND V(trip) AT=9u
+.meas tran va FIND V(a) AT=9u
+.meas tran vb FIND V(b) AT=9u
+.end

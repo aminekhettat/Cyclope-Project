@@ -1,0 +1,200 @@
+LTspice 26.2.1 for Windows
+Circuit: erreur67.cir
+Start Time: Thu Dec 31 04:59:13 2026
+
+.step voie=0 lot=66 deg=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=66 deg=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=67 deg=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=67 deg=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=66 deg=20
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=66 deg=20
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=67 deg=20
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=67 deg=20
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=66 deg=25
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=66 deg=25
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=67 deg=25
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=67 deg=25
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=66 deg=35
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=66 deg=35
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=67 deg=35
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=67 deg=35
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=66 deg=40
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=66 deg=40
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=67 deg=40
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=67 deg=40
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=66 deg=45
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=66 deg=45
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=67 deg=45
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=67 deg=45
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=66 deg=50
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=66 deg=50
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=67 deg=50
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=67 deg=50
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=66 deg=55
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=66 deg=55
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=67 deg=55
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=67 deg=55
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=66 deg=60
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=66 deg=60
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=0 lot=67 deg=60
+Direct Newton iteration succeeded in finding operating point.
+
+.step voie=1 lot=67 deg=60
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+erreur67.cir
+
+
+Measurement: alarme
+  step	V(trip)	at
+     1	1	9e-06
+     2	1	9e-06
+     3	0	9e-06
+     4	0	9e-06
+     5	1	9e-06
+     6	1	9e-06
+     7	0	9e-06
+     8	0	9e-06
+     9	1	9e-06
+    10	1	9e-06
+    11	0	9e-06
+    12	0	9e-06
+    13	1	9e-06
+    14	1	9e-06
+    15	0	9e-06
+    16	0	9e-06
+    17	0	9e-06
+    18	1	9e-06
+    19	1	9e-06
+    20	1	9e-06
+    21	0	9e-06
+    22	1	9e-06
+    23	1	9e-06
+    24	1	9e-06
+    25	0	9e-06
+    26	0	9e-06
+    27	1	9e-06
+    28	1	9e-06
+    29	0	9e-06
+    30	0	9e-06
+    31	1	9e-06
+    32	1	9e-06
+    33	0	9e-06
+    34	0	9e-06
+    35	1	9e-06
+    36	1	9e-06
+
+Measurement: sonde
+  step	V(signal)	at
+     1	2.20252466202	9e-06
+     2	2.72605085373	9e-06
+     3	0.616316735744	9e-06
+     4	2.06747055054	9e-06
+     5	1.56935584545	9e-06
+     6	2.59639787674	9e-06
+     7	0.302969008684	9e-06
+     8	1.53493046761	9e-06
+     9	1.39999997616	9e-06
+    10	2.54545450211	9e-06
+    11	0.254545450211	9e-06
+    12	1.39999997616	9e-06
+    13	1.08184349537	9e-06
+    14	2.41625618935	9e-06
+    15	0.181266710162	9e-06
+    16	1.14534175396	9e-06
+    17	0.939783215523	9e-06
+    18	2.33734369278	9e-06
+    19	0.153744146228	9e-06
+    20	1.02895498276	9e-06
+    21	0.811592400074	9e-06
+    22	2.24899458885	9e-06
+    23	0.130877763033	9e-06
+    24	0.921234250069	9e-06
+    25	0.697812795639	9e-06
+    26	2.15177083015	9e-06
+    27	0.111831538379	9e-06
+    28	0.822618246078	9e-06
+    29	0.598166942596	9e-06
+    30	2.04663896561	9e-06
+    31	0.0959208756685	9e-06
+    32	0.733162283897	9e-06
+    33	0.511813938618	9e-06
+    34	1.93493938446	9e-06
+    35	0.0825872197747	9e-06
+    36	0.652626633644	9e-06
+
+Total elapsed time: 0.734 seconds.

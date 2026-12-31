@@ -1,0 +1,13 @@
+P1G F5 possible assembly mix. CTN66 on input 67, no bridge, steady temperature.
+.step param voie list 0 1
+.step param lot list 66 67
+.step param deg list 0 20 25 35 40 45 50 55 60
+.param beta={if(lot==66,4250,3380)} r25={if(lot==66,100000,10000)}
+Va aon 0 2.8
+R1 aon signal {if(voie,10000,100000)}
+R2 signal 0 {r25*exp(beta*(1/(deg+273.15)-1/298.15))}
+Btrip trip 0 V=if(V(signal)<2.8*if(voie,100/257,10/167),1,if(V(signal)>2.8*if(voie,200/257,57/167),1,0))
+.tran 0 10u 0 1u
+.meas tran alarme FIND V(trip) AT=9u
+.meas tran sonde FIND V(signal) AT=9u
+.end
