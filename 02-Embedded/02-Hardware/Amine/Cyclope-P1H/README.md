@@ -41,3 +41,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H18 · SYS, verrou, pointes radio et résistance du pack](18-sys/README.md)
 
 [H19 · BOM monocarte, projection et sept contours KiCad](19-monocarte/README.md)
+
+[H20 · STEP ESP32-S3, contour, radio et contact thermique](20-module/README.md)
