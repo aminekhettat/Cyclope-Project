@@ -69,5 +69,6 @@
 |50 · [Commandes et configuration](50-pilotage/README.md)|KiCad, Blender et 744 cas LTspice|Seize signaux caméra reliés. Deux ouvertures sur BAT et INT_N. R303 et R304 à 2,2 kΩ.|
 |51 · [Continuité et sondage](51-continuite/README.md)|KiCad, Blender et 276 cas LTspice|Zéro connexion ouverte. TP12 et INT_N reliés. Fabrication suspendue.|
 |52 · [Retours USB et marge de protection](52-retours/README.md)|Deux variantes KiCad, Blender et 1 044 cas LTspice|52B retenue pour étude. Pas de marge garantie entre U5 et U2.|
+|53 · [Reprise de charge et limites de commande](53-entree/README.md)|Deux tests KiCad et 192 cas LTspice|R17 à 39,2 kΩ écartée. Revoir la protection amont de U2 et U103.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

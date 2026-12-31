@@ -1,0 +1,25 @@
+P1G F1 OV hysteresis after a 6.3 V fault. Ideal comparator memory, no delay
+.step param rh list 34.8k 39.2k
+.step param coin list -1 1
+.step param fuite list -100n 100n
+.step param ext list -1 1
+.step param stable list 4.75 5 5.25
+Vgen usb 0 PWL(0 0 100u {stable} 200u {stable} 300u 6.3 400u 6.3 500u {stable} 600u {stable} 700u 0 800u {stable})
+R17 usb ov {rh*(1+.001*coin)}
+R18 ov 0 {10k*(1-.001*coin)}
+Ileak ov 0 {fuite}
+Cov ov 0 3p
+.param vr=if(ext>0,1.223,1.183) vf=if(ext>0,1.116,1.076)
+Vone un 0 1
+Sov un bloque ov 0 hyst
+.model hyst sw(Ron=1 Roff=1G Vt={(vr+vf)/2} Vh={(vr-vf)/2})
+Rload bloque 0 10k
+.save V(usb) V(ov) V(bloque)
+.tran 0 900u 0 50n
+.meas tran debut find V(bloque) at 150u
+.meas tran defaut find V(bloque) at 350u
+.meas tran retour find V(bloque) at 550u
+.meas tran retrait find V(bloque) at 850u
+.meas tran coupure find V(usb) when V(bloque)=.5 rise=1
+.meas tran liberation find V(usb) when V(bloque)=.5 fall=1
+.end
