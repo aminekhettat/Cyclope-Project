@@ -1,0 +1,9 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F2;Chute VDD_SPI sur pointes simultanées;Erreur de lecture flash ou PSRAM et reset;Obtenir les limites internes et éprouver lecture DMA plus TX à tension basse et en température;Ouvert
+F3;Mauvaise transposition des GPIO lors du changement de boîtier;Image corrompue ou mise sous tension parasite;Vérifier la table physique puis les glitches et le courant hors tension sur chaque retour DVP;Ouvert
+F4;Désadaptation de l’antenne ou couplage aux boutons;Débit utile insuffisant ou rupture de session;Accorder sur le produit fermé et mesurer les deux côtés avec batterie et diffuseur;Ouvert
+F6;Perte de contact avec le diffuseur;Échauffement local ou pression excessive sur le boîtier;Vérifier force épaisseur isolation et jeux avant tout essai de contact;Ouvert
+F9;Plages antenne au bord ou difficulté de brasage LGA;Défaut de série;Contrôler le recul et faire approuver le land pattern et la pâte par le fabricant;Ouvert
+F9;Zone radio occupée par D7 et D8;Couplage ou perte de protection;Contrôler l’absence de cuivre parasite sur quatre couches et requalifier le chemin ESD avec les TVS conservées;Ouvert
+F18;Partitionnement incompatible avec le binaire ou la carte;Perte du journal ou de la récupération OTA;Tester l’image signée les deux slots et la récupération sur carte témoin;Ouvert
+F18;Journal de plantage absent ou contenant des secrets;Diagnostic impossible ou divulgation;Vérifier la taille de capture et interdire l’export brut avant revue des données;Ouvert

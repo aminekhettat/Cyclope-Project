@@ -1,0 +1,607 @@
+LTspice 26.2.1 for Windows
+Circuit: alimH71.cir
+Start Time: Fri Jan  1 00:33:50 2027
+
+.step supply=3.094 rfeed=0.04 mem=0.01 ceff=4e-06
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Cmain: Increased Cpar to 4e-12
+Clocal: Increased Cpar to 1e-13
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.04 mem=0.01 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.04 mem=0.01 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.16 mem=0.01 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.16 mem=0.01 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.16 mem=0.01 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.04 mem=0.02 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.04 mem=0.02 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.04 mem=0.02 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.16 mem=0.02 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.16 mem=0.02 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.16 mem=0.02 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.04 mem=0.03 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.04 mem=0.03 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.04 mem=0.03 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.16 mem=0.03 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.16 mem=0.03 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.16 mem=0.03 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.04 mem=0.04 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.04 mem=0.04 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.04 mem=0.04 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.16 mem=0.04 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.16 mem=0.04 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.16 mem=0.04 ceff=4e-06
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.04 mem=0.01 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.04 mem=0.01 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.04 mem=0.01 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.16 mem=0.01 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.16 mem=0.01 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.16 mem=0.01 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.04 mem=0.02 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.04 mem=0.02 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.04 mem=0.02 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.16 mem=0.02 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.16 mem=0.02 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.16 mem=0.02 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.04 mem=0.03 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.04 mem=0.03 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.04 mem=0.03 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.16 mem=0.03 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.16 mem=0.03 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.16 mem=0.03 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.04 mem=0.04 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.04 mem=0.04 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.04 mem=0.04 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.16 mem=0.04 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.16 mem=0.04 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.16 mem=0.04 ceff=1.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.04 mem=0.01 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.04 mem=0.01 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.04 mem=0.01 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.16 mem=0.01 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.16 mem=0.01 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.16 mem=0.01 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.04 mem=0.02 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.04 mem=0.02 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.04 mem=0.02 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.16 mem=0.02 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.16 mem=0.02 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.16 mem=0.02 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.04 mem=0.03 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.04 mem=0.03 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.04 mem=0.03 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.16 mem=0.03 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.16 mem=0.03 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.16 mem=0.03 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.04 mem=0.04 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.04 mem=0.04 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.04 mem=0.04 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.094 rfeed=0.16 mem=0.04 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 rfeed=0.16 mem=0.04 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.465 rfeed=0.16 mem=0.04 ceff=2.2e-05
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+alimH71.cir
+
+
+Measurement: low
+  step	MIN(V(rtc))	FROM	TO
+     1	3.07829523087	0	7.5e-05
+     2	3.28429532051	0	7.5e-05
+     3	3.44929528236	0	7.5e-05
+     4	3.03603076935	0	7.5e-05
+     5	3.24203085899	0	7.5e-05
+     6	3.40703082085	0	7.5e-05
+     7	3.07785558701	0	7.5e-05
+     8	3.28385567665	0	7.5e-05
+     9	3.4488556385	0	7.5e-05
+    10	3.03442072868	0	7.5e-05
+    11	3.24042081833	0	7.5e-05
+    12	3.40542078018	0	7.5e-05
+    13	3.07741594315	0	7.5e-05
+    14	3.28341603279	0	7.5e-05
+    15	3.44841599464	0	7.5e-05
+    16	3.03281092644	0	7.5e-05
+    17	3.23881077766	0	7.5e-05
+    18	3.40381073952	0	7.5e-05
+    19	3.07697629929	0	7.5e-05
+    20	3.28297638893	0	7.5e-05
+    21	3.44797635078	0	7.5e-05
+    22	3.03120064735	0	7.5e-05
+    23	3.237200737	0	7.5e-05
+    24	3.40220069885	0	7.5e-05
+    25	3.07923483849	0	7.5e-05
+    26	3.28523492813	0	7.5e-05
+    27	3.45023488998	0	7.5e-05
+    28	3.0360352993	0	7.5e-05
+    29	3.24203491211	0	7.5e-05
+    30	3.40703511238	0	7.5e-05
+    31	3.07882499695	0	7.5e-05
+    32	3.28482484818	0	7.5e-05
+    33	3.44982481003	0	7.5e-05
+    34	3.03442525864	0	7.5e-05
+    35	3.24042534828	0	7.5e-05
+    36	3.40542531013	0	7.5e-05
+    37	3.07841491699	0	7.5e-05
+    38	3.28441500664	0	7.5e-05
+    39	3.44941496849	0	7.5e-05
+    40	3.03281497955	0	7.5e-05
+    41	3.23881530762	0	7.5e-05
+    42	3.40381526947	0	7.5e-05
+    43	3.07800483704	0	7.5e-05
+    44	3.28400492668	0	7.5e-05
+    45	3.44900488853	0	7.5e-05
+    46	3.03120517731	0	7.5e-05
+    47	3.23720502853	0	7.5e-05
+    48	3.40220546722	0	7.5e-05
+    49	3.07923650742	0	7.5e-05
+    50	3.28523659706	0	7.5e-05
+    51	3.4502363205	0	7.5e-05
+    52	3.03603816032	0	7.5e-05
+    53	3.24203824997	0	7.5e-05
+    54	3.4070379734	0	7.5e-05
+    55	3.07882666588	0	7.5e-05
+    56	3.28482627869	0	7.5e-05
+    57	3.44982647896	0	7.5e-05
+    58	3.03442811966	0	7.5e-05
+    59	3.24042797089	0	7.5e-05
+    60	3.40542817116	0	7.5e-05
+    61	3.07841658592	0	7.5e-05
+    62	3.28441667557	0	7.5e-05
+    63	3.44941663742	0	7.5e-05
+    64	3.03281807899	0	7.5e-05
+    65	3.23881840706	0	7.5e-05
+    66	3.40381836891	0	7.5e-05
+    67	3.07800650597	0	7.5e-05
+    68	3.28400635719	0	7.5e-05
+    69	3.44900631905	0	7.5e-05
+    70	3.03120851517	0	7.5e-05
+    71	3.23720836639	0	7.5e-05
+    72	3.40220832825	0	7.5e-05
+
+Measurement: high
+  step	MAX(V(rtc))	FROM	TO
+     1	3.0932636261	0	7.5e-05
+     2	3.29926919937	0	7.5e-05
+     3	3.46426987648	0	7.5e-05
+     4	3.08740830421	0	7.5e-05
+     5	3.29340815544	0	7.5e-05
+     6	3.45840811729	0	7.5e-05
+     7	3.09329319	0	7.5e-05
+     8	3.29930067062	0	7.5e-05
+     9	3.4642996788	0	7.5e-05
+    10	3.0874080658	0	7.5e-05
+    11	3.29340815544	0	7.5e-05
+    12	3.45840811729	0	7.5e-05
+    13	3.09332370758	0	7.5e-05
+    14	3.29932379723	0	7.5e-05
+    15	3.46433019638	0	7.5e-05
+    16	3.08740830421	0	7.5e-05
+    17	3.29340815544	0	7.5e-05
+    18	3.45840811729	0	7.5e-05
+    19	3.0933535099	0	7.5e-05
+    20	3.29935264587	0	7.5e-05
+    21	3.46435236931	0	7.5e-05
+    22	3.0874080658	0	7.5e-05
+    23	3.29340815544	0	7.5e-05
+    24	3.45840811729	0	7.5e-05
+    25	3.09232401848	0	7.5e-05
+    26	3.29832410812	0	7.5e-05
+    27	3.46332406998	0	7.5e-05
+    28	3.08740353584	0	7.5e-05
+    29	3.29340362549	0	7.5e-05
+    30	3.45840406418	0	7.5e-05
+    31	3.09232401848	0	7.5e-05
+    32	3.29832410812	0	7.5e-05
+    33	3.46332406998	0	7.5e-05
+    34	3.08740329742	0	7.5e-05
+    35	3.29340338707	0	7.5e-05
+    36	3.45840382576	0	7.5e-05
+    37	3.09232401848	0	7.5e-05
+    38	3.29832410812	0	7.5e-05
+    39	3.46332406998	0	7.5e-05
+    40	3.08740329742	0	7.5e-05
+    41	3.29340338707	0	7.5e-05
+    42	3.45840406418	0	7.5e-05
+    43	3.09232401848	0	7.5e-05
+    44	3.29832410812	0	7.5e-05
+    45	3.46332406998	0	7.5e-05
+    46	3.08740353584	0	7.5e-05
+    47	3.29340386391	0	7.5e-05
+    48	3.45840358734	0	7.5e-05
+    49	3.09232234955	0	7.5e-05
+    50	3.29832243919	0	7.5e-05
+    51	3.46332240105	0	7.5e-05
+    52	3.08739900589	0	7.5e-05
+    53	3.29339909554	0	7.5e-05
+    54	3.45839905739	0	7.5e-05
+    55	3.09232234955	0	7.5e-05
+    56	3.29832243919	0	7.5e-05
+    57	3.46332263947	0	7.5e-05
+    58	3.08739900589	0	7.5e-05
+    59	3.29339909554	0	7.5e-05
+    60	3.45839905739	0	7.5e-05
+    61	3.09232234955	0	7.5e-05
+    62	3.29832243919	0	7.5e-05
+    63	3.46332263947	0	7.5e-05
+    64	3.08739900589	0	7.5e-05
+    65	3.29339909554	0	7.5e-05
+    66	3.45839905739	0	7.5e-05
+    67	3.09232234955	0	7.5e-05
+    68	3.29832267761	0	7.5e-05
+    69	3.46332240105	0	7.5e-05
+    70	3.08739900589	0	7.5e-05
+    71	3.29339909554	0	7.5e-05
+    72	3.45839905739	0	7.5e-05
+
+Measurement: spi
+  step	MIN(V(vspi))	FROM	TO
+     1	2.93829512596	0	7.5e-05
+     2	3.14429521561	0	7.5e-05
+     3	3.30929517746	0	7.5e-05
+     4	2.89603090286	0	7.5e-05
+     5	3.10203075409	0	7.5e-05
+     6	3.26703095436	0	7.5e-05
+     7	2.79785561562	0	7.5e-05
+     8	3.00385570526	0	7.5e-05
+     9	3.16885566711	0	7.5e-05
+    10	2.75442075729	0	7.5e-05
+    11	2.96042084694	0	7.5e-05
+    12	3.12542080879	0	7.5e-05
+    13	2.65741610527	0	7.5e-05
+    14	2.8634159565	0	7.5e-05
+    15	3.02841591835	0	7.5e-05
+    16	2.61281085014	0	7.5e-05
+    17	2.81881070137	0	7.5e-05
+    18	2.98381090164	0	7.5e-05
+    19	2.51697635651	0	7.5e-05
+    20	2.72297644615	0	7.5e-05
+    21	2.887976408	0	7.5e-05
+    22	2.47120070457	0	7.5e-05
+    23	2.67720079422	0	7.5e-05
+    24	2.84220075607	0	7.5e-05
+    25	2.939234972	0	7.5e-05
+    26	3.14523482323	0	7.5e-05
+    27	3.3102350235	0	7.5e-05
+    28	2.89603543282	0	7.5e-05
+    29	3.10203480721	0	7.5e-05
+    30	3.2670352459	0	7.5e-05
+    31	2.79882478714	0	7.5e-05
+    32	3.00482487679	0	7.5e-05
+    33	3.16982483864	0	7.5e-05
+    34	2.75442528725	0	7.5e-05
+    35	2.96042537689	0	7.5e-05
+    36	3.12542533875	0	7.5e-05
+    37	2.6584148407	0	7.5e-05
+    38	2.86441493034	0	7.5e-05
+    39	3.0294148922	0	7.5e-05
+    40	2.61281490326	0	7.5e-05
+    41	2.81881523132	0	7.5e-05
+    42	2.98381543159	0	7.5e-05
+    43	2.51800489426	0	7.5e-05
+    44	2.7240049839	0	7.5e-05
+    45	2.88900494576	0	7.5e-05
+    46	2.47120499611	0	7.5e-05
+    47	2.67720508575	0	7.5e-05
+    48	2.84220528603	0	7.5e-05
+    49	2.93923664093	0	7.5e-05
+    50	3.14523673058	0	7.5e-05
+    51	3.31023621559	0	7.5e-05
+    52	2.89603805542	0	7.5e-05
+    53	3.10203814507	0	7.5e-05
+    54	3.2670378685	0	7.5e-05
+    55	2.79882645607	0	7.5e-05
+    56	3.0048263073	0	7.5e-05
+    57	3.16982650757	0	7.5e-05
+    58	2.75442814827	0	7.5e-05
+    59	2.9604279995	0	7.5e-05
+    60	3.12542819977	0	7.5e-05
+    61	2.65841650963	0	7.5e-05
+    62	2.86441659927	0	7.5e-05
+    63	3.02941656113	0	7.5e-05
+    64	2.61281824112	0	7.5e-05
+    65	2.81881833076	0	7.5e-05
+    66	2.98381829262	0	7.5e-05
+    67	2.51800656319	0	7.5e-05
+    68	2.72400641441	0	7.5e-05
+    69	2.88900637627	0	7.5e-05
+    70	2.47120833397	0	7.5e-05
+    71	2.67720842361	0	7.5e-05
+    72	2.84220838547	0	7.5e-05
+
+Measurement: stable
+  step	V(rtc)	at
+     1	3.07924289927	4.8e-05
+     2	3.28524722862	4.8e-05
+     3	3.45024769715	4.8e-05
+     4	3.03604418632	4.8e-05
+     5	3.24204273469	4.8e-05
+     6	3.40703489978	4.8e-05
+     7	3.0788298216	4.8e-05
+     8	3.28483387829	4.8e-05
+     9	3.44983042134	4.8e-05
+    10	3.03442796562	4.8e-05
+    11	3.24043408438	4.8e-05
+    12	3.40543214907	4.8e-05
+    13	3.07841802779	4.8e-05
+    14	3.28441808797	4.8e-05
+    15	3.44941532117	4.8e-05
+    16	3.03281678229	4.8e-05
+    17	3.23881670319	4.8e-05
+    18	3.40381675582	4.8e-05
+    19	3.07800900962	4.8e-05
+    20	3.28400958678	4.8e-05
+    21	3.44901072688	4.8e-05
+    22	3.03121316156	4.8e-05
+    23	3.23721302905	4.8e-05
+    24	3.40221304677	4.8e-05
+    25	3.07924066751	4.8e-05
+    26	3.28524075901	4.8e-05
+    27	3.4502407192	4.8e-05
+    28	3.03604404542	4.8e-05
+    29	3.24204291354	4.8e-05
+    30	3.40704175114	4.8e-05
+    31	3.07882572768	4.8e-05
+    32	3.28482582366	4.8e-05
+    33	3.44982578578	4.8e-05
+    34	3.03443161845	4.8e-05
+    35	3.24043000238	4.8e-05
+    36	3.40543125643	4.8e-05
+    37	3.07842002035	4.8e-05
+    38	3.28442011042	4.8e-05
+    39	3.44942007143	4.8e-05
+    40	3.03281881765	4.8e-05
+    41	3.23881798043	4.8e-05
+    42	3.40382079588	4.8e-05
+    43	3.078009513	4.8e-05
+    44	3.28400949797	4.8e-05
+    45	3.4490095642	4.8e-05
+    46	3.0312090402	4.8e-05
+    47	3.2372114578	4.8e-05
+    48	3.40220915201	4.8e-05
+    49	3.07923991925	4.8e-05
+    50	3.28524032259	4.8e-05
+    51	3.45023881843	4.8e-05
+    52	3.03604437745	4.8e-05
+    53	3.24204153308	4.8e-05
+    54	3.40704203536	4.8e-05
+    55	3.07883213342	4.8e-05
+    56	3.28482956991	4.8e-05
+    57	3.44982994914	4.8e-05
+    58	3.03443137686	4.8e-05
+    59	3.24042914919	4.8e-05
+    60	3.40543288128	4.8e-05
+    61	3.07841866233	4.8e-05
+    62	3.28442163918	4.8e-05
+    63	3.44942127274	4.8e-05
+    64	3.032820435	4.8e-05
+    65	3.23882361891	4.8e-05
+    66	3.40382369438	4.8e-05
+    67	3.07801033076	4.8e-05
+    68	3.28401106854	4.8e-05
+    69	3.44901070273	4.8e-05
+    70	3.03121232986	4.8e-05
+    71	3.23721359428	4.8e-05
+    72	3.40221306997	4.8e-05
+
+Measurement: steady
+  step	V(vspi)	at
+     1	2.93924279437	4.8e-05
+     2	3.14524736214	4.8e-05
+     3	3.31024782278	4.8e-05
+     4	2.89604408141	4.8e-05
+     5	3.10204283071	4.8e-05
+     6	3.26703503329	4.8e-05
+     7	2.79882985021	4.8e-05
+     8	3.0048339069	4.8e-05
+     9	3.16983044995	4.8e-05
+    10	2.75442799423	4.8e-05
+    11	2.96043411299	4.8e-05
+    12	3.12543217768	4.8e-05
+    13	2.65841810716	4.8e-05
+    14	2.86441801167	4.8e-05
+    15	3.02941544165	4.8e-05
+    16	2.61281677943	4.8e-05
+    17	2.81881679193	4.8e-05
+    18	2.98381667952	4.8e-05
+    19	2.51800906684	4.8e-05
+    20	2.72400951803	4.8e-05
+    21	2.8890107841	4.8e-05
+    22	2.47121305469	4.8e-05
+    23	2.67721308627	4.8e-05
+    24	2.84221302963	4.8e-05
+    25	2.93924080102	4.8e-05
+    26	3.14524065411	4.8e-05
+    27	3.3102406965	4.8e-05
+    28	2.89604394051	4.8e-05
+    29	3.10204304705	4.8e-05
+    30	3.26704164624	4.8e-05
+    31	2.79882575629	4.8e-05
+    32	3.00482585227	4.8e-05
+    33	3.16982581439	4.8e-05
+    34	2.75443164706	4.8e-05
+    35	2.96043003099	4.8e-05
+    36	3.12543128504	4.8e-05
+    37	2.65842006595	4.8e-05
+    38	2.86442003413	4.8e-05
+    39	3.02942011702	4.8e-05
+    40	2.61281874135	4.8e-05
+    41	2.81881807676	4.8e-05
+    42	2.98382086386	4.8e-05
+    43	2.51800957022	4.8e-05
+    44	2.72400955519	4.8e-05
+    45	2.88900951674	4.8e-05
+    46	2.47120886436	4.8e-05
+    47	2.67721151502	4.8e-05
+    48	2.84220920923	4.8e-05
+    49	2.93923981435	4.8e-05
+    50	3.14524021769	4.8e-05
+    51	3.31023890318	4.8e-05
+    52	2.89604427255	4.8e-05
+    53	3.10204142817	4.8e-05
+    54	3.26704205408	4.8e-05
+    55	2.79883216203	4.8e-05
+    56	3.00482941387	4.8e-05
+    57	3.16982986291	4.8e-05
+    58	2.75443140547	4.8e-05
+    59	2.9604291778	4.8e-05
+    60	3.12543281595	4.8e-05
+    61	2.65841863517	4.8e-05
+    62	2.86442156289	4.8e-05
+    63	3.02942119645	4.8e-05
+    64	2.61282035871	4.8e-05
+    65	2.81882371556	4.8e-05
+    66	2.98382385651	4.8e-05
+    67	2.51801027913	4.8e-05
+    68	2.72401095817	4.8e-05
+    69	2.88901075995	4.8e-05
+    70	2.4712123236	4.8e-05
+    71	2.67721345887	4.8e-05
+    72	2.84221312719	4.8e-05
+
+Total elapsed time: 577.574 seconds.

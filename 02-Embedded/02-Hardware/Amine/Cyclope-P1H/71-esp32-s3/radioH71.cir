@@ -1,0 +1,14 @@
+* 50 ohm GCPW surrogate, illustrative complex loads only.
+.step param load list 25 50 75
+.step param react list -25 0 25
+.step param induct list .1n .6n 1.2n
+Vrf src 0 AC 2
+Rsrc src pin 50
+Tfeed pin 0 pi 0 Z0=50 TD=40p
+Lseries pi a {induct+max(react,0)/15.3938G}
+Cseries a term {if(react<0,1/(15.3938G*25),1u)}
+Rant term 0 {load}
+.ac lin 101 2.4G 2.5G
+.meas ac gamma MAX mag(V(pin)-V(src)/2) FROM 2.402G TO 2.48G
+.meas ac center FIND mag(V(pin)-V(src)/2) AT 2.45G
+.end

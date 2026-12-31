@@ -66,3 +66,5 @@ Pour V1, V7, V9 et V18, [H68](../68-isolement-usb/README.md) demande de mesurer 
 Pour V6 et V9, [H69](../69-surface/README.md) impose de contrôler les espaces entre caractères et de réserver les mentions produit et chaque repère sur les deux faces disponibles. Toute renumérotation doit rester cohérente du schéma aux rapports de test.
 
 Pour V1, V3, V6, V8 et V9, [H70](../70-acces-marquage/README.md) vérifie la projection des accès, le repérage des premières pastilles de J2 et J3 et les distances bouton–TVS. Réserver les repères en même temps que les composants.
+
+Pour V2, V3, V4, V6, V9 et V18, [H71](../71-esp32-s3/README.md) compare le WROOM au PICO et au S3R8. Le propriétaire impose U4 ESP32-S3-WROOM-1-N16R8, flash 16 Mio et PSRAM 8 Mio, avec son antenne intégrée. PICO et S3R8 restent uniquement des témoins. Vérifier la tension mémoire et les partitions sur cible sur le module imposé.

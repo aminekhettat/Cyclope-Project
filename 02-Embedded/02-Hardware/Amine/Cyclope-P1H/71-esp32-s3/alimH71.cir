@@ -1,0 +1,21 @@
+* RTC and internal memory supply sensitivity, PICO-1, abstract local rail
+.step param supply list 3.094 3.3 3.465
+.step param rfeed list .04 .16
+.step param mem list 10m 20m 30m 40m
+.step param ceff list 4u 12u 22u
+Vfeed src 0 {supply}
+Rfeed src l {rfeed}
+Ltrace l rtc 5n
+Cmain rtc 0 {ceff} Rser=.012 Lser=.6n
+Clocal rtc 0 100n Rser=.02 Lser=.5n
+Icpu rtc 0 PWL(0 40m 10u 40m 10.1u 350m 50u 350m 50.1u 40m)
+Rspi rtc vspi 14
+Imem vspi 0 PWL(0 1m 10u 1m 10.1u {mem} 50u {mem} 50.1u 1m)
+.save V(rtc) V(vspi) I(Vfeed)
+.tran 0 75u 0 10n
+.meas tran low MIN V(rtc)
+.meas tran high MAX V(rtc)
+.meas tran spi MIN V(vspi)
+.meas tran stable FIND V(rtc) at=48u
+.meas tran steady FIND V(vspi) at=48u
+.end

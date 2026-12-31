@@ -1,0 +1,182 @@
+LTspice 26.2.1 for Windows
+Circuit: radioH71.cir
+Start Time: Fri Jan  1 00:44:43 2027
+
+.step load=25 react=-25 induct=1e-10
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=50 react=-25 induct=1e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=75 react=-25 induct=1e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=25 react=0 induct=1e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=50 react=0 induct=1e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=75 react=0 induct=1e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=25 react=25 induct=1e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=50 react=25 induct=1e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=75 react=25 induct=1e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=25 react=-25 induct=6e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=50 react=-25 induct=6e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=75 react=-25 induct=6e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=25 react=0 induct=6e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=50 react=0 induct=6e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=75 react=0 induct=6e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=25 react=25 induct=6e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=50 react=25 induct=6e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=75 react=25 induct=6e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=25 react=-25 induct=1.2e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=50 react=-25 induct=1.2e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=75 react=-25 induct=1.2e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=25 react=0 induct=1.2e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=50 react=0 induct=1.2e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=75 react=0 induct=1.2e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=25 react=25 induct=1.2e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=50 react=25 induct=1.2e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step load=75 react=25 induct=1.2e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+radioH71.cir
+
+
+Measurement: gamma
+  step	MAX(mag(V(pin)-V(src)/2))	FROM	TO
+     1	(-7.13082295747dB,0°)	2402000000	2480000000
+     2	(-12.6423726565dB,0°)	2402000000	2480000000
+     3	(-11.3014241569dB,0°)	2402000000	2480000000
+     4	(-9.52792310591dB,0°)	2402000000	2480000000
+     5	(-36.1488660866dB,0°)	2402000000	2480000000
+     6	(-13.9629602925dB,0°)	2402000000	2480000000
+     7	(-6.73305954214dB,0°)	2402000000	2480000000
+     8	(-11.719204707dB,0°)	2402000000	2480000000
+     9	(-10.8415260929dB,0°)	2402000000	2480000000
+    10	(-8.1852598805dB,0°)	2402000000	2480000000
+    11	(-15.7956821756dB,0°)	2402000000	2480000000
+    12	(-12.4923083093dB,0°)	2402000000	2480000000
+    13	(-9.04131408115dB,0°)	2402000000	2480000000
+    14	(-20.6222862875dB,0°)	2402000000	2480000000
+    15	(-13.4348939959dB,0°)	2402000000	2480000000
+    16	(-5.72686974051dB,0°)	2402000000	2480000000
+    17	(-9.69721595691dB,0°)	2402000000	2480000000
+    18	(-9.6447470584dB,0°)	2402000000	2480000000
+    19	(-9.22109944354dB,0°)	2402000000	2480000000
+    20	(-22.6521089785dB,0°)	2402000000	2480000000
+    21	(-13.6305890865dB,0°)	2402000000	2480000000
+    22	(-7.87500244485dB,0°)	2402000000	2480000000
+    23	(-14.7131107593dB,0°)	2402000000	2480000000
+    24	(-12.1457086087dB,0°)	2402000000	2480000000
+    25	(-4.70139146532dB,0°)	2402000000	2480000000
+    26	(-7.89880951072dB,0°)	2402000000	2480000000
+    27	(-8.36075877022dB,0°)	2402000000	2480000000
+
+Measurement: center
+  step	mag(V(pin)-V(src)/2)	at
+     1	(-7.20508320553dB,0°)	2450000000
+     2	(-12.8259845769dB,0°)	2450000000
+     3	(-11.3865745492dB,0°)	2450000000
+     4	(-9.52828225213dB,0°)	2450000000
+     5	(-36.254561403dB,0°)	2450000000
+     6	(-13.9633482086dB,0°)	2450000000
+     7	(-6.77750113457dB,0°)	2450000000
+     8	(-11.8178818501dB,0°)	2450000000
+     9	(-10.8932419076dB,0°)	2450000000
+    10	(-8.27672305525dB,0°)	2450000000
+    11	(-16.153516157dB,0°)	2450000000
+    12	(-12.5939431045dB,0°)	2450000000
+    13	(-9.05254960901dB,0°)	2450000000
+    14	(-20.7270946292dB,0°)	2450000000
+    15	(-13.447145018dB,0°)	2450000000
+    16	(-5.77769699336dB,0°)	2450000000
+    17	(-9.79171611266dB,0°)	2450000000
+    18	(-9.70652337588dB,0°)	2450000000
+    19	(-9.28922680384dB,0°)	2450000000
+    20	(-23.7237084767dB,0°)	2450000000
+    21	(-13.7045598915dB,0°)	2450000000
+    22	(-7.90651642067dB,0°)	2450000000
+    23	(-14.815293886dB,0°)	2450000000
+    24	(-12.1810481793dB,0°)	2450000000
+    25	(-4.75424521076dB,0°)	2450000000
+    26	(-7.98754643294dB,0°)	2450000000
+    27	(-8.42890597673dB,0°)	2450000000
+
+Total elapsed time: 2.135 seconds.
