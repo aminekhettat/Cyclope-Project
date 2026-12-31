@@ -1,0 +1,20 @@
+* Consequence of two CLR interpretations when already LOW. Not a silicon assertion.
+.step param sense list 0 1
+.step param edge 0 2 1
+.step param first list 0 1
+.step param delayclr list 0 20m 50m 80m 100m
+.param blank=table(edge,0,.04096,1,.064,2,.09216)
+.param stamp=if(first,1m,.85)
+Vstart start 0 pulse(0 1 {stamp} 1u 1u 1m 10)
+Vclr clear 0 pulse(0 1 {stamp+delayclr} 1u 1u 3 10)
+Vmask mask 0 pwl(0 1 {stamp+blank} 1 {stamp+blank+1u} 0)
+Varm arm 0 pwl(0 0 .56 0 .561 1)
+Vone one 0 1
+Bpass pass 0 V=if(V(mask)<.5,if(sense,if(V(clear)-delay(V(clear),10u)>.5,1,0),V(clear)),0)
+Aout one 0 start 0 pass inv dem 0 DFLOP Vhigh=1 Td=200n Trise=1n Tfall=1n
+Amem arm 0 dem 0 0 nmem mem 0 DFLOP Vhigh=1 Td=100n Trise=1n Tfall=1n
+Ben en 0 V=V(dem)*V(mem)
+.tran 0 1.1 0 50u
+.meas tran outend find V(dem) at 1.08
+.meas tran enend find V(en) at 1.08
+.end

@@ -1,0 +1,6 @@
+Mode;Effet;Mesure proposée;État
+OUT initial haut;EN intempestif même sans geste;Conserver détection de relâchement et mémoire ARM;Ouvert
+CLR déjà bas au terme du masquage;OUT potentiellement maintenu sans PG;Vérifier sur banc puis imposer inhibition matérielle indépendante;Ouvert
+PB coincé après armement;Premier départ et maintien prolongé;Tester 9,6 s et arrêt indépendant thermique;Ouvert
+Creux V33 invisible sur PG;Fonctionnement hors tension nominale;Surveillance anticipée et essai de charge H25;Ouvert
+Premier INT émis avant montée V33;Geste perdu par le firmware;Démarrage autonome et test des gestes suivants;Ouvert

@@ -55,3 +55,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H24 · Détection de chute de PG et surtensions sur STOP_N](24-front/README.md)
 
 [H25 · Supervision de V33 et démarrage différé](25-fenetre/README.md)
+
+[H26 · Contrôleurs de bouton et maintien de l’armement](26-bouton/README.md)
