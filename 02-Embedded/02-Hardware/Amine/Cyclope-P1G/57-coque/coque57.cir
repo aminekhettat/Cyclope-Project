@@ -1,0 +1,40 @@
+P1G 57 - conduction non uniforme sous couvercle, V=degC A=W s=s
+.step param Ibat list .06 .1 .15 .2 .25 .32
+.step param h list 8 13
+.step param face list 0 1
+.step param option57 list 0 1 2
+.step param support list 20 80
+.step param amb list 25 35
+.param area={2*(102*18+102*31.4+31.4*18)*1u}
+.param surf=312u
+.param kval={if(option57==0,.026,3)}
+.param wall={if(option57==2,3,.2)}
+.param expo={if(face==0,.8,.55)}
+Vair air 0 {amb}
+Bbat 0 bat I={.22*Ibat**2}
+Bpcb 0 pcb I={3.7*Ibat-.22*Ibat**2}
+Rpad pcb diff 4
+Rinsert diff paroi {4.4m/(kval*surf)}
+Rwall paroi point {1.2m/(wall*surf)}
+Rspread point avant {40*.2/wall}
+Rsupport pcb avant {support}
+Rint pcb bat 55
+Rbat bat arriere 9
+Rlong avant arriere 55
+Rlocal point air {1/(surf*h*expo)}
+Ra avant air {1/((area/2-surf)*h*expo)}
+Rb arriere air {2/(area*h*.75)}
+Cp pcb 0 7
+Cf avant 0 6.4
+Cl point 0 .6
+Cr arriere 0 7
+Cb bat 0 22
+.ic V(pcb)={amb} V(avant)={amb} V(arriere)={amb} V(bat)={amb} V(point)={amb}
+.tran 0 7200 0 3
+.save V(avant) V(arriere) V(bat) V(pcb) V(point)
+.meas tran faceavant FIND V(avant) AT 7200
+.meas tran facearriere FIND V(arriere) AT 7200
+.meas tran cellule FIND V(bat) AT 7200
+.meas tran carte FIND V(pcb) AT 7200
+.meas tran local57 FIND V(point) AT 7200
+.end
