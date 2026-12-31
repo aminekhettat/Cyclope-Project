@@ -1,0 +1,31 @@
+P1G105 Standalone discharge averaged over frames with peak SYS estimate
+.step param profil list 0 1 2 3 4
+.step param capacite list .4 .6 .8 1.2
+.step param resistance list .12 .22 .4
+.step param repos list 0 .04 .08
+.param retard=if(profil==3,.1,.2)
+.param cap=table(profil,0,.015,1,.015,2,.04,3,.04,4,.08)
+.param emission=table(profil,0,.008,1,.008,2,.02,3,.02,4,.08)
+.param pause=retard-cap-emission
+.param attente=if(profil==0,.005,.02)+repos
+.param chemin=.12 rs=resistance+chemin
+.func courant(u,p) {2*p/(u+sqrt(max(.01,u*u-4*rs*p)))}
+Csoc soc 0 {capacite*.8*3600} IC=1
+Bocv ocv 0 V=table(V(soc),0,3.10,.10,3.43,.30,3.62,.65,3.81,1,4.2)
+Btx tx 0 V=courant(V(ocv),.32*3.7)
+Bcap acquisition 0 V=courant(V(ocv),.2*3.7)
+Bveille veille 0 V=courant(V(ocv),attente*3.7)
+Bavg moyen 0 V=(cap*V(acquisition)+emission*V(tx)+pause*V(veille))/retard
+Bdebit soc 0 I=V(moyen)
+Bsys sys 0 V=V(ocv)-rs*V(tx)
+Bpuissance chaleur 0 V=V(ocv)*V(moyen)
+Bvalide valide 0 V=if(V(sys)>3.116 & V(soc)>0,1,0)
+.tran 0 7200 0 2 uic
+.options method=gear
+.save V(ocv) V(sys) V(soc) V(valide) V(moyen) V(chaleur)
+.meas tran duree INTEG V(valide)
+.meas tran minsys MIN V(sys) FROM 1m TO 7200
+.meas tran fin FIND V(soc) AT=7200
+.meas tran amp AVG V(moyen)
+.meas tran watts AVG V(chaleur)
+.end
