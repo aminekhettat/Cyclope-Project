@@ -1,0 +1,21 @@
+P1G F1 transfer at constant load. U2 already enabled. No charger foldback.
+.step param supply list 4.75 5 5.25
+.step param cable list .1 .3 .5
+.step param draw list .1 .5
+.step param pcb list .5 1.5
+.step param ron list .0282 .045
+Vusb s 0 {supply}
+Rcable s jack {cable}
+Rin jack pin {.061*pcb}
+Ru2 pin out {ron}
+Rboard out batin {.028*pcb}
+C101 batin 0 10u
+R117 batin 0 47k
+Iaux out 0 3m
+Iusb batin 0 PWL(0 0 100u 0 120u {draw})
+.tran 0 300u 0 200n
+.meas tran entree FIND V(pin) AT=295u
+.meas tran charge FIND V(batin) AT=295u
+.meas tran perte FIND V(jack,batin) AT=295u
+.meas tran amperes FIND I(Ru2) AT=295u
+.end
