@@ -1,0 +1,44 @@
+* BSS806N, estimated model based on H24. Firmware pulse only after strap hold.
+.step param corner 0 5 1
+.param mode=1
+.step param front 0 3 1
+.param test=0
+.step param rg list 0.1 330 1000 2200
+.param s=table(mod(corner,3),0,3.16,1,3.7,2,4.8)
+.param weak=if(corner>=3,1,0)
+.param rm=if(weak,30k,10k)
+.param rt=table(test,0,1m,1,1u,2,1m,3,1m,4,1m,5,1m,6,1m,7,1m)
+Vsys sys 0 {s}
+Vcmd src 0 pulse(0 2.508 3u {slew} {slew} 5u 20m)
+Voe oe 0 pulse(0 1 1u 1n 1n 15u 20m)
+Sdrive src voie oe 0 drv
+.param slew=table(front,0,2n,1,10n,2,50n,3,200n)
+Rserie voie gate {rg}
+.model drv SW(Ron=50 Roff=1T Vt=.5)
+R28 gate 0 {if(test==6,1T,10100)}
+Rint gate 0 {if(test==6,1T,45k)}
+Rfault gate sys {table(test,0,1T,1,1T,2,1Meg,3,100k,4,10k,5,1T,6,1T,7,1T)}
+Bfn fn 0 V=if(mode==2,if(time>6.5m,if(time<6.6m,.33,V(sys)),V(sys)),V(sys))
+R471 fn stop {if(mode==0,1T,990)}
+Rmr sys stop {rm}
+Cmr stop 0 220p
+Cgs gate 0 {if(weak,350p,500p)}
+Cgd gate stop {if(weak,20p,29p)}
+Cds stop 0 {if(weak,98p,140p)}
+Rgate gate 0 80Meg
+M281 stop gate 0 0 qmos W=1u L=1u
+.model qmos NMOS(Level=1 Vto={if(weak,.3,.75)} Kp=12 Rd=.01 Rs=.01 Is=1p)
+Vusb usb 0 pulse(0 1 2m 10n 10n 1m 10m)
+Bextra 0 gate I=if(test==7,50u*V(usb),0)
+Blo lo 0 V=if(V(stop)<.25*V(sys),1,0)
+
+.options method=gear plotwinsize=0
+.tran 0 13u 0 .5n
+.save V(stop) V(gate) I(R471) Id(M281)
+.meas tran low min V(stop) from 2u to 13u
+.meas tran high max V(stop) from 2u to 13u
+.meas tran dessus param high-s
+.meas tran mos max Id(M281) from 2u to 13u
+.meas tran gate find V(gate) at=7.95u
+.meas tran stable AVG I(R471) from 7.5u to 7.95u
+.end

@@ -97,3 +97,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H45 · Effet de PWROK sur le convertisseur et protocole de capture](45-pwrok/README.md)
 
 [H46 · LED autonome sur VRTC et visibilité en charge](46-vrtc/README.md)
+
+[H47 · Détection précoce de perte du 3,3 V avec quatre portes NAND](47-memoire/README.md)

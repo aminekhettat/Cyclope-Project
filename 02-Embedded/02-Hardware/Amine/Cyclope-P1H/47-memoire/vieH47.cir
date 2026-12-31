@@ -1,0 +1,128 @@
+* H27 logic with T1/T3, times in seconds. Qualified first hold then separate menu/off press.
+.param profile=3
+.step param option 0 1 1
+.step param edge 0 2 1
+.step param scene 0 10 1
+.param sp=if(profile==1,table(edge,0,1.195104,1,.9284,2,.705584),table(edge,0,1.779996,1,1.3926,2,1.058376))
+.param lp=if(profile==1,table(edge,0,1.507384,1,1.9834,2,2.524404),table(edge,0,3.2072,1,4.22,2,5.34252))
+.param first=if(profile==1,1.3,2)
+.param blank=table(edge,0,.495,1,.55,2,.605)
+.param ct=table(edge,0,.14,1,.30,2,.56)
+.param supply=table(edge,0,4.8,1,3.7,2,3.16)
+.param trh=table(edge,0,.35,1,.60,2,.75)
+.param eff=table(edge,0,.35,1,.47,2,.56)
+.param bias=1
+.param direct=1
+.param drive=if(bias,.8,1) ilo=if(bias,3u,0)
+.param rp=39390 capacity=1u
+Vusb usb 0 PULSE(0 1 4.5 100u 100u .4 1.1)
+Bsys sys 0 V=if(scene==5|scene==8|scene==9,supply+V(usb)*(4.8-supply),supply)
+Vstart start 0 PWL(0 1 {ct} 1 {ct+1u} 0)
+* 0 menu 300ms, 1 held to force, 2 software stop during second press, 3 early PG fault on first press
+* 4 power-up with button held, 5 USB alone, 6 short from idle, 7 second press PG fault during SINT masking
+Vstop stop 0 PULSE(0 1 4.58 1u 1u {ct+.002} 20)
+Bbad bad 0 V=V(start)+if(scene==2,V(stop),0)+if(V(hold)>.5,1,0)
+Vfirst firstkey 0 PULSE(0 1 .8 1u 1u {if(scene==6,.3,first)} 20)
+Vhold held 0 PWL(0 1 8 1 8.00001 0)
+Vsecond second 0 PULSE(0 1 4 1u 1u {if(scene==0,.3,if(scene==7,first,6))} 20)
+Bkey key 0 V=if(scene==4,V(held),if(scene==5,0,if(scene==9,V(held),V(firstkey)+if(scene==6,0,if(scene==8,0,V(second))))))
+* Push-pull reset max and min levels are sensitivity conditions
+Bsafe safe 0 V=if(V(bad)>.5,bias*.30,drive*V(sys))
+Rqual safe rel 39390
+Ileak rel 0 {bias*2u}
+Crel rel 0 {capacity*eff}
+Rstop rel raw 1k
+Skey raw 0 key 0 switch
+.model switch SW(Ron=2 Roff=1e12 Vt=.5)
+Rpb sys pb 1Meg
+* No external R86
+Cpb pb 0 220p
+* positive key via NAND1 then gated active low PB via NAND2
+Bkeyhi keyhi 0 V=if(V(raw)>.60*V(sys),0,1)
+Bbutton b1 0 V=if(V(keyhi)*V(set)>.5,.1,V(sys)-.1)
+Rout b1 pb 250
+Vone one 0 1
+Bclock clk 0 V=if(V(rel)>V(sys)*trh,1,0)
+Aarm one 0 clk 0 bad narm set 0 DFLOP Vhigh=1 Td=100n Trise=1n Tfall=1n
+Bpush push 0 V=if(V(pb)<V(sys)*.5,1,0)
+Bage 0 age I=if(V(push)>.5,1,-V(age)/50u)
+Cage age 0 1
+Rage age 0 1G
+Bsp s 0 V=if(V(age)>sp,1,0)
+Blp l 0 V=if(V(age)>lp,1,0)
+* One pulse at tSP. Keep a clock even if button releases soon.
+Bdelay sd 0 V=delay(V(s),200u)
+Bevent event 0 V=if(V(s)-V(sd)>.5,1,0)
+Btime 0 elapsed I=if(V(event)>.5,-V(elapsed)/10u,1)
+Ctime elapsed 0 1 ic=1
+Rtime elapsed 0 1G
+
+* KILL pull-up from PILOTE, TPS63802 PG low during start and faults.
+.param atfault=if(scene==3|scene==8,.8+sp+.1,if(scene==7,4+sp+.1,15))
+Vfault fault 0 PULSE(0 1 {atfault} 10n 10n {if(option,100u,10m)} 20)
+Bseen seen 0 V=if(scene==10,1,V(fault))
+* soft start approximation by qualification of EN
+Rsoft en soft {table(edge,0,500,1,1k,2,5k)}
+Csoft soft 0 1u
+Bpg pg 0 V=if(V(soft)<.95,1,if(V(en)<.5,1,V(seen)))
+Bmem mem 0 V=if(V(run)>.5,drive*V(sys),bias*.30)
+R11 series kp 39390
+Ckill kp 0 {if(bias,220p,15p)}
+Ssink kp 0 pgctl 0 sink
+Bctl pgctl 0 V=direct*V(pg)
+.model sink SW(Ron=400 Roff=1T Vt=.5)
+Ileakk kp 0 {table(edge,0,-1.225u,1,225n,2,1.225u)}
+Bkill kill 0 V=if(V(kp)>{if(bias,.7,.3)}*V(sys),1,0)
+* sensitivity only for the typical glitch rejection plus propagation
+Rgi kill gi 1k
+Cgi gi 0 790p
+Breset clear 0 V=if(V(l)>.5,1,if(V(elapsed)>blank,if(V(gi)<.5,1,0),0))
+Rpulse event tr 1k
+Cpulse tr 0 100n
+Atps one 0 tr 0 clear nr rst 0 DFLOP Vhigh=1 Td=100n Trise=1n Tfall=1n
+Arun set 0 rst 0 bad nrun run 0 DFLOP Vhigh=1 Td=100n Trise=1n Tfall=1n
+* NAND3 + NAND4 driven low unless both inputs active
+Bneg neg 0 V=if(V(rst)*V(run)>.5,0,1)
+Bdem series 0 V=if(V(neg)>.5,.1,V(sys)-.1)
+Rseries series enpin 161600
+Roff enpin 0 135630
+Cen enpin 0 100p
+Ien enpin 0 1u
+Ben en 0 V=if(V(enpin)>1.13,1,0)
+Ssch one qual kp 0 sch
+Rlogic qual 0 10k
+.model sch SW(Ron=1 Roff=1T Vt={.475*s} Vh={.215*s})
+A1 qual one 0 0 0 npg 0 0 AND Vhigh={s-.1} Vlow=.1 Ref=.5 Td={td} Trise=4n Tfall=4n
+A2 npg qn 0 0 0 q 0 0 AND Vhigh={s-.1} Vlow=.1 Ref={s*.5} Td={td} Trise=4n Tfall=4n
+A3 q series 0 0 0 qn 0 0 AND Vhigh={s-.1} Vlow=.1 Ref={s*.5} Td={td} Trise=4n Tfall=4n
+A4 npg q 0 0 0 fn 0 0 AND Vhigh={s-.33} Vlow=.33 Ref={s*.5} Td={td} Trise=4n Tfall=4n
+R471 fn mr {if(corner>5,1010,990)}
+Rmr sys mr {if(corner>5,10k,30k)}
+Cmr mr 0 {c}
+
+.param s=supply td=36n corner=7 c=220p
+Blo lo 0 V=if(V(mr)<.25*s,1,0)
+Bup up 0 V=1-V(lo)
+Sreset count 0 up 0 reset
+.model reset SW(Ron=1 Roff=1T Vt=.5)
+Icount 0 count 100u
+Ccount count 0 1n
+* behavioral hold after 10us nominal MR qualification
+Bset trig 0 V=if(V(count)>1,1,0)
+Shold one hold trig 0 hsw
+.model hsw SW(Ron=1 Roff=1T Vt=.5)
+Chold hold 0 1n
+Rhold hold 0 {ct/0.693*1G}
+.tran 0 10 0 500u
+.options method=gear
+.save V(en) V(enpin) V(kp) V(run) V(hold) V(mr) V(q) V(set)
+.meas tran marche max V(en)
+.meas tran pendant find V(en) at=3.95
+.meas tran fin find V(en) at=9.95
+.meas tran duree integ V(en)
+.meas tran retour max V(en) from=3.8 to=10
+.meas tran pre max V(enpin) from=0 to=1.5
+.meas tran reset max V(hold)
+.meas tran arme max V(set)
+.meas tran mrmin min V(mr)
+.end

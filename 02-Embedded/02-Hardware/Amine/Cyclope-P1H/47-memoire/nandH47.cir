@@ -1,0 +1,70 @@
+* DEM pulse present until end to expose self-restart. Events timed relative to PG release.
+.step param corner 0 11 1
+.step param option 0 2 1
+.step param event 0 7 1
+.param s=table(mod(corner,3),0,3.16,1,3.7,2,4.8)
+.param c=if(mod(corner,6)>2,220p,15p)
+.param leak=if(corner>5,1.225u,-1.225u)
+.param r=table(option,0,39.39k,1,101k,2,323.2k)
+.param td=table(mod(corner,3),0,36n,1,15n,2,7n)
+.param offset=table(event,0,9m,1,100u,2,500u,3,3m,4,0,5,100u,6,9m,7,9m)
+Vsys sys 0 {s}
+Varm arm 0 pulse(0 1 .1m 10n 10n 10m 20m)
+Vdem dem 0 pulse(0 1 .2m 10n 10n 10m 20m)
+Amem arm 0 dem 0 clr nmem mem 0 DFLOP Vhigh=1 Td=40n Trise=1n Tfall=1n
+Binh inh 0 V=if(V(mem)*V(dem)>.5,.1,s-.1)
+Bpil pil 0 V=s-V(inh)
+R89 pil en 160k
+R85 en 0 137k
+Cen en 0 15p
+Vready ready 0 pulse(0 1 {if(event==7,9m,1m)} 10n 10n 10m 20m)
+Vloss loss 0 pulse(0 1 {1m+offset} 10n 10n {if(event==4,8m,if(event==5,10u,100u))} 20m)
+Bctl ctl 0 V=if(V(mem)*V(ready)>.5,V(loss),1)
+R11 pil pg {r}
+Ileak pg 0 {leak}
+Cpar pg 0 {c}
+Ssink pg 0 ctl 0 sink
+.model sink SW(Ron=400 Roff=1T Vt=.5)
+
+* Schmitt at first NAND input only, single threshold following gates on fast edges.
+Vone one 0 1
+Ssch one qual pg 0 sch
+Rqual qual 0 10k
+.model sch SW(Ron=1 Roff=1T Vt={.475*s} Vh={.215*s})
+A1 qual one 0 0 0 npg 0 0 AND Vhigh={s-.1} Vlow=.1 Ref=.5 Td={td} Trise=4n Tfall=4n
+A2 npg qn 0 0 0 q 0 0 AND Vhigh={s-.1} Vlow=.1 Ref={s*.5} Td={td} Trise=4n Tfall=4n
+A3 q pil 0 0 0 qn 0 0 AND Vhigh={s-.1} Vlow=.1 Ref={s*.5} Td={td} Trise=4n Tfall=4n
+A4 npg q 0 0 0 fn 0 0 AND Vhigh={s-.33} Vlow=.33 Ref={s*.5} Td={td} Trise=4n Tfall=4n
+R471 fn mr {if(corner>5,1010,990)}
+Rmr sys mr {if(corner>5,10k,30k)}
+Cmr mr 0 {c}
+Vcmd cmd 0 pulse(0 1 {if(event==6,2m,9m)} 10n 10n 1m 20m)
+Sext mr 0 cmd 0 ext
+.model ext SW(Ron=40 Roff=1T Vt=.5)
+* Require 10us continuously below the guaranteed MR low threshold.
+Blo lo 0 V=if(V(mr)<.25*s,1,0)
+Bup up 0 V=1-V(lo)
+Sreset count 0 up 0 reset
+.model reset SW(Ron=1 Roff=1T Vt=.5)
+Icount 0 count 100u
+Ccount count 0 1n
+Bclr clr 0 V=if(V(count)>1,1,0)
+Bfault fault 0 V=s-V(fn)
+Bsur sur 0 V=V(pg)-s
+Bweak weak 0 V=if(V(pg)>.7*s,1,0)
+.tran 0 4.5m 0 3u
+.options method=gear plotwinsize=0
+.save V(en) V(mem) V(pg) V(fault) V(sur) V(q) V(mr) V(count) V(weak) I(R471)
+.meas tran init find V(mem) at=.9m
+.meas tran avant find V(mem) at=1.095m
+.meas tran apres find V(mem) at=4.4m
+.meas tran valide max V(q)
+.meas tran pic max V(sur)
+.meas tran haut max V(pg)
+.meas tran pulse max V(fault) from=.8m to=1.095m
+.meas tran fin find V(en) at=4.4m
+.meas tran mrmin min V(mr)
+.meas tran compte max V(count)
+.meas tran kill max V(weak)
+.meas tran courant max I(R471)
+.end

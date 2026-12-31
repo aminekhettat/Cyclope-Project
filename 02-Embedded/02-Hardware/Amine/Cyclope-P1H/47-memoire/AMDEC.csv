@@ -1,0 +1,12 @@
+Fonction;Mode;Effet;Constat;Action avant libération;État
+F7;Seuils distincts sur PG;Faux arrêt au démarrage;12 démarrages sains perdus sur 12 dans un ordre NOR;Écarter NOR et vérifier entrée Schmitt unique;Ouvert
+F7;Chute après validation;Retour non commandé du 3V3;36 sur 36 coupures simulées sur NAND 39k pour PG bas 100 µs;Injecter au banc sur PG et sur le régulateur pendant les deux fenêtres KILL;Ouvert
+F7;PG absent dès la mise sous tension;Tentative de marche prolongée;La mémoire ne s’arme pas avant le premier PG haut;Conserver KILL et étudier une limite indépendante du temps de démarrage;Bloquant
+F7;PG ouvert;Faux accord PG et perte des deux protections;12 sur 12 défauts masqués;Surveiller indépendamment le rail et contrôler continuité;Bloquant
+F7;R11 ouverte;Entrée flottante;Modèle hors domaine;Tester le nœud ouvert avec fuites et écrêtages réels;Ouvert
+F7;R471 ouverte ou porte haute bloquée;MR indisponible sur perte PG;12 sur 12 manqués par défaut;Tester au banc et vérifier perte de la voie nominale;Bloquant
+F7;R471 en court-circuit;Conflit de sortie avec Q281;Non injecté;Vérifier courant et mode de panne sans dommage;Ouvert
+F7;Touche maintenue ou USB;Départ intempestif;Aucune activation dans les scènes 4 5 9 du modèle logique;Appliquer H45 sur carte vierge et programmée et tester sous 2 V;Bloquant
+F7;Décharge rapide de STOP_N;Surcharges de Q281 ou sortie logique;Forte sensibilité au pas numérique;Mesurer courant de pointe tension et fronts de GPIO45;Ouvert
+F7;Fuite de grille ou perturbation ESD;Arrêt non voulu;Injection de 50 µA et pont de 100 kΩ;Qualifier protection et immunité IEC 61000-4-2 sur produit;Ouvert
+F7;U471 indisponible;Série bloquée;15 unités pour deux placements par carte;Qualifier autre boîtier et contrôler DFM;Ouvert
