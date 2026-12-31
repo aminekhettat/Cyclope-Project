@@ -1,0 +1,43 @@
+P1G F7 WDI WDO MR_N static level and clamp test.
+.step param vdd list 3 3.6
+.step param sys list 3.2 4.4
+.step param wet list 1Meg 47k 10k 1k
+.step param tol list .99 1.01
+.step param fail list 0 1 2
+Vpower v 0 {vdd}
+Vsys bat 0 {sys}
+Vcmd h 0 PWL(0 0 10u 0 10.01u 1 25u 1 25.01u 0)
+Bext ext 0 V=if(V(h)>.5,0,V(v))
+Bext2 ext2 0 V=if(V(h)>.5,V(v),0)
+Sdrive v wdi h 0 drive
+.model drive SW(Ron=50 Roff=1T Vt=.5)
+R1 wdi 0 {2200*tol}
+Rleak1 ext wdi {wet}
+Cwdi wdi 0 60p
+Iin 0 wdi 1u
+R2 v wdo {4700*tol}
+Rleak2 ext2 wdo {wet}
+Cwdo wdo 0 60p
+Iout wdo 0 6u
+Swdo wdo ret h 0 sink
+Vsense ret 0 0
+.model sink SW(Ron=250 Roff=1T Vt=.5)
+Bctrl ctrl 0 V=if(V(wdo)<.8,1,0)
+Smr mr 0 ctrl 0 buffer
+.model buffer SW(Ron=45 Roff=1T Vt=.5)
+R25 bat mr {10000*tol}
+Rmr bat mr 70k
+Imr mr 0 10u
+Rfilm mr env {if(fail==0,1T,wet)}
+Benv env 0 V=if(fail==1,V(bat),0)
+Cmr mr 0 200p
+Bhigh haut 0 V=min(min(V(wdi)-.7*V(v),.8-V(wdo)),.3*V(bat)-V(mr))
+Blow bas 0 V=min(min(.3*V(v)-V(wdi),V(wdo)-2),V(mr)-.7*V(bat))
+.tran 0 60u 0 10n
+.save V(haut) V(bas) I(Vsense) V(wdo) V(mr)
+.meas tran repos FIND V(bas) AT=9u
+.meas tran actif FIND V(haut) AT=22u
+.meas tran iw FIND I(Vsense) AT=22u
+.meas tran retour FIND V(bas) AT=58u
+.meas tran mrhaut FIND V(mr) AT=58u
+.end

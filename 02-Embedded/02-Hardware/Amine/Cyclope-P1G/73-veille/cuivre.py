@@ -1,0 +1,30 @@
+"""Banc 18 × 12 mm double face."""
+from pathlib import Path
+src=Path('../56-jauge/cuivre.py').read_text().replace('Jauge','Veille').replace('W,H=24,18','W,H=18,12')
+exec(src[:src.index('xy={')])
+xy={'U1':(6,6),'U2':(12,6),'R1':(7.65,9),'R2':(9.5,3),
+'C1':(7.65,3),'C2':(13.65,3),'J1':(1.7,1.7),'J2':(1.7,6),'J3':(1.7,10.3),'J4':(16.3,9)}
+exec(src[src.index('root=ET'):src.index("track('GND'")].replace('("R1","R2","R3")','("R2",)'))
+def tr(n,*p):track(n,.22,*p)
+tr('V33',(1.7,1.7),(13.14,1.7),(13.14,3),(13.1375,5.05))
+tr('V33',(7.14,1.7),(7.14,3),(7.1375,5.05))
+tr('V33',(10.01,1.7),(10.01,3))
+tr('WDO',(4.8625,5.05),(4.8625,4.5375),(5.4,4))
+via(5.4,4,'WDO')
+via(8.99,4.35,'WDO')
+track('WDO',.22,(5.4,4),(6.6,5.2),(8.35,5.2),(8.99,4.56),(8.99,4.35),l=k.B_Cu)
+tr('WDO',(8.99,4.35),(8.99,3))
+tr('WDO',(8.99,4.35),(8.99,5.5),(9.49,6),(10.8625,6))
+tr('WDI',(7.1375,6.95),(7.14,9),(5.84,10.3),(1.7,10.3))
+tr('MR_N',(13.1375,6.95),(14.25,6.95),(16.3,9))
+tr('GND',(4.8625,6),(4.8625,6.95))
+for x,y in [(3.2,6),(8.16,9.95),(10.86,8),(8.16,3.98),(14.16,4)]:via(x,y)
+tr('GND',(1.7,6),(4.8625,6))
+tr('GND',(8.16,9),(8.16,9.95))
+tr('GND',(10.8625,6.95),(10.86,8))
+tr('GND',(8.16,3),(8.16,3.98))
+tr('GND',(14.16,3),(14.16,4))
+board.GetDesignSettings().SetBoardThickness(mm(.8))
+for x,y,s in [(4.2,2.6,'3V3'),(2,7.65,'G'),(2,8.75,'W'),(16.2,7.4,'M'),(12,10.5,'P1G 73')]:
+ t=k.PCB_TEXT(board);t.SetLayer(k.F_SilkS);t.SetText(s);t.SetPosition(pos(x,y));t.SetTextSize(k.VECTOR2I(mm(.8),mm(.8)));t.SetTextThickness(mm(.15));board.Add(t)
+exec(src[src.index('for layer in (k.F_Cu'):])
