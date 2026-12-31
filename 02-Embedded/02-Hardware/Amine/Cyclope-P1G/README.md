@@ -10,7 +10,7 @@ Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du fai
 
 Pour examiner la sécurité à l’insertion USB, ouvrir le [comparatif 84](84-recepteur/README.md) avec le [verrou 83](83-blocage/README.md). Les essais de rupture et de mise sous tension restent bloquants.
 
-Pour le retour de courant et la coupure de fil, utiliser la [paire 86](86-isolement/README.md) et le [témoin 85](85-interdit/README.md) séparément. La broche 6 diffère des versions antérieures.
+Pour les essais de coupure et de retour USB, ouvrir la [paire 88B](88-impulsion/README.md). Garder les anciennes versions séparées. La broche 6 a changé de fonction au lot 85.
 
 Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/README.md) au témoin 64 avec la [séquence 70](70-sequence/README.md). Pour la perte de commande GPIO39, ouvrir [Marge 72](72-reset/README.md).
 
@@ -124,5 +124,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |85 · [Blocage local](85-interdit/README.md)|Deux cartes KiCad, Blender et 736 cas LTspice|Utiliser exclusivement les deux cartes 85 ensemble. J4.6 commande INH. Le retour après décharge reste à qualifier.|
 |86 · [Isolement de RUN](86-isolement/README.md)|Deux cartes KiCad, Blender et 708 cas LTspice|D5 limite le retour de courant. Vérifier le front de 5 µs et la marge de marche à froid.|
 |87 · [Blocage accéléré](87-marges/README.md)|Deux cartes KiCad, Blender et 856 cas LTspice|Variante écartée. Défaut C42 et charge de R27.|
+|88 · [Impulsions de commande](88-impulsion/README.md)|Deux cartes KiCad, Blender et 1 264 cas LTspice|88B est la base de mesure. Vérifier les reprises rapides et le maintien sous fuite.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

@@ -1,0 +1,58 @@
+P1G88 SYS pulled local inhibit. EN active high with separate release on pin6.
+.step param mode 0 9 1
+.step param fuite list 100Meg 100k 10k 1k 100
+.step param coin list 0 1
+.step param cgfac list 1 3
+* mode 0 normal,1 open EN,2 open INH,3 late SYS,4 R42 open,5 Q1 short,6 Q2 short,7 GND+250mV,8 INH to GND 1k,9 R28 open
+.param haut=if(coin,2.7,2.9) cv=if(coin,.25,1.38)
+Vusb usb 0 PWL(0 0 10u 0 10.02u 5.25)
+Vg g 0 {if(mode==7,.25,0)}
+Vsys sys 0 PWL(0 {if(mode==3,0,3.2)} 510u {if(mode==3,0,3.2)} 520u 4.4 14m 4.4 14.005m 3.2)
+Vlog run g PWL(0 0 2m 0 2.00001m {haut} 13m {haut} 13.00001m 0)
+Rout run r 120
+R28 r gate {if(mode==9,1G,4747)}
+R29 gate g 99k
+Cg gate g {305p*cgfac}
+Cgd gate sh {34p*cgfac}
+Csh sh g 13p
+R27 sh fil 333.3
+Rwire fil inh {if(mode==2,1G,2)}
+Cwire inh 0 60p
+M1 sh gate g g mcl L=1u W=1u
+.model mcl NMOS(level=1 Vto={if(coin,1.2,.6)} Kp=10 Rd=.008 Rs=.008)
+Rds sh g {if(mode==5,.1,1G)}
+R42 sys inh {if(mode==4,1G,10100)}
+Cp sys inh {10n*cv}
+Rfail inh 0 {if(mode==8,1000,1G)}
+Cin inh 0 {55.3p*cgfac}
+Cback inh dr {5.37p*cgfac}
+Cdr dr 0 4.31p
+M2 dr inh 0 0 petit L=1u W=1u
+.model petit NMOS(level=1 Vto={if(coin,1,.45)} Kp=2 Rd=.04 Rs=.04)
+Rstuck dr 0 {if(mode==6,.1,1G)}
+R43 en dr 22.22
+R7 r x 333.3
+D5 x a isolement
+.model isolement D(Is=5n Rs=3 N=1.5 Cjo=3p)
+C4 a g 1.05n
+R9 a g 10100
+Rligne a b {if(mode==1,1G,2)}
+Lligne b en 60n
+R41 en 0 10100
+C41 en 0 1.05n
+Rhum usb en {fuite}
+Chum usb en 50p
+Ien 0 en .2u
+.tran 0 18m 0 2u
+.options method=gear
+.save V(en) V(sys) V(inh) V(gate) I(R43) I(R42)
+.meas tran pic MAX V(en) FROM 0 TO 1.999m
+.meas tran apres MAX V(en) FROM .6m TO 1.999m
+.meas tran marche FIND V(en) AT=12.9m
+.meas tran fin MAX V(en) FROM 14m TO 18m
+.meas tran courant MAX abs(I(R43))
+.meas tran grille FIND V(inh) AT=12.9m
+.meas tran ton INTEG if(V(en)<1.2,1,0) FROM 2m TO 13m
+.meas tran toff INTEG if(V(en)>.4,1,0) FROM 13m TO 18m
+.meas tran energie INTEG I(R43)*I(R43)*22.22 FROM 13m TO 14m
+.end
