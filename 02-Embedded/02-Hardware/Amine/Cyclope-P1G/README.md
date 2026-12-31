@@ -4,7 +4,7 @@
 
 ## Configuration de banc à ouvrir en premier
 
-[Carte principale 77](77-parasites/KiCad/Marge/Principal.kicad_pro) · [Verrou avec surveillance 79](79-local/KiCad/Protege.kicad_pro) · [Deux sondes 67 de 10 kΩ](67-plages/Sonde/KiCad/Sonde.kicad_pro) · [Touches 21](21-humidite/KiCad/Limite/Touches.kicad_pro) · [Assemblage 3D](79-local/Cyclope-Local.blend) · [Composants](79-local/ensemble.csv)
+[Carte principale 77](77-parasites/KiCad/Marge/Principal.kicad_pro) · [Verrou avec surveillance 80](80-effacement/KiCad/Protege.kicad_pro) · [Deux sondes 67 de 10 kΩ](67-plages/Sonde/KiCad/Sonde.kicad_pro) · [Touches 21](21-humidite/KiCad/Limite/Touches.kicad_pro) · [Assemblage 3D](80-effacement/Cyclope-Direct.blend) · [Composants](80-effacement/ensemble.csv)
 
 Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du faisceau et les incompatibilités de sonde](67-plages/README.md) et le [registre des preuves](10-suivi/index.html). Les versions antérieures ci-dessous documentent les arbitrages.
 
@@ -112,5 +112,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |77 · [Fil coupé et couplage](77-parasites/README.md)|Deux cartes KiCad, Blender et 504 cas LTspice|R404 passe à 330 Ω avec C3 de 3,3 nF. Un pont de 1 kΩ peut encore imiter un signal valide.|
 |78 · [Faisceau des touches](78-faisceau/README.md)|Blender, KiCad et 112 cas LTspice|Dix conducteurs. La coupure de V33 ou de MR_N laisse les touches actives et supprime la surveillance.|
 |79 · [Surveillance sur le verrou](79-local/README.md)|KiCad, Blender et 381 cas LTspice|Sept fils pour commandes et surveillance. VALID bloquée masque deux demandes de coupure.|
+|80 · [Effacement direct](80-effacement/README.md)|KiCad, Blender et 318 cas LTspice|VALID ne peut plus bloquer les arrêts simulés en marche. Un pont sur SAFE peut encore les empêcher.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

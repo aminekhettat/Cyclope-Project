@@ -1,0 +1,26 @@
+P1G F7 direct active-low CLR. R13 driven by NTIME, sag, leakage and open drain bounds.
+.step param demande list 0 1 2
+.step param rail list 2.7 2.9
+.step param coin list 0 1
+.step param film list 100Meg 100k 47k 10k 1k 100
+.step param cible list 0 1
+.param tol=if(coin,1.01,.99)
+Vnt n 0 PWL(0 {rail-.1*coin} 10u {rail-.1*coin} 10.01u {if(demande==0,.1,rail)} 20u {if(demande==0,.1,rail)} 20.01u {rail-.1*coin})
+R13 n safe {3300*tol}
+R8 safe 0 {100000*(2-tol)}
+Ileak safe 0 {if(coin,10u,-10u)}
+Vfilm wet 0 {rail*cible}
+Rwet safe wet {film}
+Cbus safe 0 {if(coin,300p,50p)}
+Vcmd ctrl 0 PULSE(0 {demande} 10u 5n 5n 10u 50u)
+Ssink safe test ctrl 0 sw
+.model sw SW(Ron={if(demande==1,400,250)} Roff=1T Vt=.5)
+Vsense test 0 0
+.tran 0 32u 0 10n
+.save V(safe) I(Vsense)
+.meas tran repos FIND V(safe) AT=9u
+.meas tran demande_v FIND V(safe) AT=19u
+.meas tran retour FIND V(safe) AT=31u
+.meas tran courant FIND I(Vsense) AT=19u
+.meas tran efface INTEG if(V(safe)<.15*rail,1,0) FROM 10u TO 20u
+.end
