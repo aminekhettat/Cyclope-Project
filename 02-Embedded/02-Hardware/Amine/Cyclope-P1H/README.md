@@ -87,3 +87,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H40 · Inhibition de démarrage et marge de EN](40-inhibition/README.md)
 
 [H41 · Faux appui et défaut de liaison de sécurité](41-double/README.md)
+
+[H42 · Résistance série et ruptures de liaison](42-serie/README.md)

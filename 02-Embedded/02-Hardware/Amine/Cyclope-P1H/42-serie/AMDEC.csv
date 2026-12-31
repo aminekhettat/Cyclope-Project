@@ -1,0 +1,7 @@
+Fonction;Panne;Effet;Disposition;État
+F7;R416 ouverte;EN retombe par R85;R89 doit aboutir côté drains, jamais directement côté EN;Corrigé dans le modèle uniquement
+F7;Tronc commun vers les drains coupé;EN commandé directement par SYS;Chaîner les plages 16, 17 et 18 sans branche commune, vérifier sur le cuivre futur;Bloquant
+F7;Soudure unique de RESET2, RESET3 ou RESET4 ouverte;Une condition devient inopérante;Test individuel des trois inhibitions sur carte vierge et vérification des joints;Ouvert
+F7;R85 ouverte ou C411 ouverte;Critère EN bas non respecté à froid;Ne pas qualifier le montage, seuil 0,4 V exigé;Ouvert
+F7;Panne interne U81 ou perte de sa masse;Les trois drains peuvent être simultanément inactifs;Rechercher une autorisation positive indépendante de la mise en charge;Bloquant
+F7;Fuite de surface et tolérance cumulée;Marge insuffisante;Écarter le montage si le pire cas de température et d’humidité franchit le seuil;Ouvert
