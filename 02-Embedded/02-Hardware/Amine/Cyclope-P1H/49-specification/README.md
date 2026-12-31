@@ -42,3 +42,5 @@ La variante [H56](../56-double-surveillance/README.md) complète V2, V7 et V9. E
 [H57](../57-arret-camera/README.md) complète V2, V3, V7 et V18. Refuser une temporisation RC seule. Vérifier les retours vers les ALDO et la séquence même si le pilote passe en haute impédance.
 
 Pour V9, appliquer le [contrôle H58](../58-marquage/README.md) à la carte routée puis relire les Gerber. Chaque repère doit rester identifiable, quelle que soit sa longueur.
+
+Pour V2, V3, V7 et V18, [H59](../59-inhibition/README.md) évalue un repli matériel. Garantir aussi la tenue de RESETB pendant la montée et vérifier les ouvertures de circuit avant qualification.

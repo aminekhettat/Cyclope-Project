@@ -1,0 +1,56 @@
+* Three manufacturer's models, H48 protection. Active-low kill of all three gate commands at 12ms.
+.include h48sw.lib
+.include TLV75515P_TRANS.lib
+.step param test 0 3 1
+.param topology=0
+.step param floating 0 1 1
+.param light=if(test==1,1,0)
+.param rio=table(test,0,220,1,100k,2,220,3,100k)
+.param ra=table(test,0,80,1,100k,2,100k,3,80)
+.param rd=table(test,0,18.75,1,68k,2,68k,3,68k)
+V33 source 0 PWL(0 0 400u 3.3)
+Rsrc source bus .12
+D481 bus local diode
+.model diode D(Is=90n N=1 Rs=.18 Eg=.69)
+C155 local 0 1u Rser=30m
+Ileak local 0 10u
+V28 a 0 2.8
+V28b b 0 2.8
+Vio reqi 0 PWL(0 0 1m 0 1.001m 3.3 12m 3.3 12.000002m 0)
+Va reqa 0 PWL(0 0 4m 0 4.001m 3.3 12m 3.3 12.000002m 0)
+Vd cmd 0 PWL(0 0 6m 0 6.001m 3.3 12m 3.3 12.000002m 0)
+.param drv=if(topology,1020,20)
+Ri1 reqi eio {drv}
+Ra1 reqa ea {drv}
+Voe oe 0 PWL(0 1 12m 1 12.000002m {1-floating})
+Sout cmd ed oe 0 drvout
+.model drvout SW(Ron=20 Roff=1T Vt=.8)
+Ci1 eio 0 {if(topology,1u,20p)}
+Ca1 ea 0 {if(topology,220n,20p)}
+Cd1 ed 0 60p
+R151 eio 0 10k
+R152 ea 0 10k
+R153 ed 0 4747
+X1 ct1 0 eio io a io TPS22917_TRANS
+X2 ct2 0 ea ana b ana TPS22917_TRANS
+C1 ct1 a 1n
+C2 ct2 b 1n
+X4 ed 0 local ldo nc TLV75515P_TRANS
+C4 ldo 0 1u Rser=20m
+C5 io 0 1u Rser=20m
+C6 ana 0 1u Rser=20m
+R1 io i .08
+R2 ana j .08
+R4 ldo l .08
+Ri i 0 {rio}
+Ra j 0 {ra}
+Rd l 0 {rd}
+.tran 0 12.01m 0 2u
+.save V(i) V(j) V(l) V(eio) V(ea) V(ed)
+.meas tran io0 FIND V(i) at=11.9m
+.meas tran a0 FIND V(j) at=11.9m
+.meas tran d0 FIND V(l) at=11.9m
+.meas tran td WHEN V(l)=1.425 FALL=1 td=11.9m
+.meas tran reste FIND V(l) at=12.0015m
+.meas tran eoff WHEN V(ed)=.3 FALL=1 td=11.9m
+.end

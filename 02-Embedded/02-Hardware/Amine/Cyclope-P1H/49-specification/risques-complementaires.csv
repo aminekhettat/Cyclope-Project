@@ -1,4 +1,8 @@
 Repère;Fonction;Source;Mode;État
+H59-1;F3;59-inhibition/AMDEC.csv;RESETB libéré dès activation du cœur;Ouvert
+H59-2;F7;59-inhibition/AMDEC.csv;GPIO13 maintenu bas ou forte capacité;Ouvert
+H59-3;F18;59-inhibition/AMDEC.csv;EN reste haut ou réapparaît après défaut;Ouvert
+H59-4;F2;59-inhibition/AMDEC.csv;DOVDD absent avant EN;Ouvert
 H58-1;F9;58-marquage/AMDEC.csv;Repère manquant ou ambigu;Ouvert
 H57-1;F2;57-arret-camera/AMDEC.csv;Réinjection vers ALDO en chute;Ouvert
 H57-2;F3;57-arret-camera/AMDEC.csv;DOVDD hors plage avant AVDD;Ouvert

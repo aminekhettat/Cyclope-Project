@@ -1,0 +1,107 @@
+LTspice 26.2.1 for Windows
+Circuit: coeurH59.cir
+Start Time: Thu Dec 31 22:18:04 2026
+
+.step test=0 floating=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 floating=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 floating=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 floating=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=0 floating=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 floating=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 floating=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 floating=1
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+coeurH59.cir
+h48sw.lib
+TLV75515P_TRANS.lib
+
+
+Measurement: io0
+  step	V(i)	at
+     1	2.79794335365	0.0119
+     2	2.79999542236	0.0119
+     3	2.79794335365	0.0119
+     4	2.79999542236	0.0119
+     5	2.79794335365	0.0119
+     6	2.79999542236	0.0119
+     7	2.79794335365	0.0119
+     8	2.79999542236	0.0119
+
+Measurement: a0
+  step	V(j)	at
+     1	2.79435038567	0.0119
+     2	2.79999542236	0.0119
+     3	2.79999542236	0.0119
+     4	2.79435038567	0.0119
+     5	2.79435038567	0.0119
+     6	2.79999542236	0.0119
+     7	2.79999542236	0.0119
+     8	2.79435038567	0.0119
+
+Measurement: d0
+  step	V(l)	at
+     1	1.49743783474	0.0119
+     2	1.50721240044	0.0119
+     3	1.50721240044	0.0119
+     4	1.50721240044	0.0119
+     5	1.49743783474	0.0119
+     6	1.50721240044	0.0119
+     7	1.50721240044	0.0119
+     8	1.50721240044	0.0119
+
+Measurement: td
+  step	V(l)=1.425
+     1	0.0120008055548
+     2	0.0120067333663
+     3	0.0120067333663
+     4	0.0120067333663
+     5	0.012001255247
+     6	0.0120071669394
+     7	0.0120071669394
+     8	0.0120071669394
+
+Measurement: reste
+  step	V(l)	at
+     1	1.36571355891	0.0120015
+     2	1.48859894034	0.0120015
+     3	1.48859894034	0.0120015
+     4	1.48859894034	0.0120015
+     5	1.40375939906	0.0120015
+     6	1.49402386235	0.0120015
+     7	1.49402386235	0.0120015
+     8	1.49402386235	0.0120015
+
+Measurement: eoff
+  step	V(ed)=.3
+     1	0.0120000040011
+     2	0.0120000040011
+     3	0.0120000040011
+     4	0.0120000040011
+     5	0.0120006676418
+     6	0.0120006676418
+     7	0.0120006676418
+     8	0.0120006676418
+
+Total elapsed time: 24.411 seconds.

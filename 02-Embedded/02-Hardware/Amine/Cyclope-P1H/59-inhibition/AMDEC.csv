@@ -1,0 +1,5 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;RESETB libéré dès activation du cœur;Démarrage hors séquence;Précharger GPIO12 bas et injecter une perte du pilote avant stabilité DVDD;Ouvert
+F7;GPIO13 maintenu bas ou forte capacité;PWDN tardif;Tester isolement, rappel parallèle et tension résiduelle aux deux extrémités de nappe;Ouvert
+F18;EN reste haut ou réapparaît après défaut;Réactivation du capteur;Contrôler la logique amont et le non-réarmement avec processeur figé;Ouvert
+F2;DOVDD absent avant EN;Sorties de sécurité non garanties;Balayer pertes indépendantes et injection sur les commandes avant intégration;Ouvert

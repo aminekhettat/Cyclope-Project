@@ -1,0 +1,63 @@
+* H59 local safety envelope. EN deassertion at 1 us. Static high source bounds late clocks.
+.step param topo 0 2 1
+.step param fault 0 3 1
+.step param corner 0 7 1
+.param vv=if(mod(corner,2),2.884,2.716)
+.param ri=if(mod(floor(corner/2),2),10k,100k)
+.param cap=if(corner>=4,100p,30p)
+.param dr=if(corner>=4,65,20)
+.param threshold=if(corner>=4,.65,1.8)
+.param cen=if(corner>=4,60p,15p)
+Vdd v 0 {vv}
+Vlogic src 0 3.3
+Vrun run 0 PWL(0 1 1u 1 1.002u 0)
+Sdrive src en run 0 drive
+Sdown en 0 gndctl 0 drive
+Bgnd gndctl 0 V=if(fault>=2,0,1-V(run))
+.model drive SW(Ron={dr} Roff=1T Vt=.5)
+R153 en 0 10100
+Cen en 0 {cen}
+* logic propagation surrogate. Delay with threshold surrogate
+Bvalid ready 0 V=if(V(en)>{threshold},1,0)
+Rlag ready ok 1k
+Clag ok 0 22p
+Bcpu cpu 0 V=if(mod(fault,2),1,V(run))
+Soe oe 0 cpu 0 drive
+R163 v oe 10100
+Coe oe 0 {cap}
+* H59 reset wired AND
+Rrst v reset 2222
+Rri v reset {ri}
+Cr reset 0 {cap}
+Block lock 0 V=if(topo>0,1-V(ok),0)
+Sreset reset 0 lock 0 drive
+* PWDN
+Rpwd v pwd 2222
+Rpi pwd 0 {ri}
+Cp pwd 0 {cap}
+Sp p 0 cpu 0 drive
+Bisolate iso 0 V=if(topo>1,V(ok),1)
+Siso pwd p iso 0 pass
+.model pass SW(Ron=30 Roff=100Meg Vt=.5)
+Cpin p 0 15p
+* clock may be stuck high, output tri-stated for legacy
+Bclk clkcmd 0 V=if(topo>0,if(V(ok)>.5,V(v),0),V(v))
+Boe buf 0 V=if(topo>0,1,if(V(oe)<.7*vv,1,0))
+Sclk clkcmd clk buf 0 drive
+Cclk clk 0 {cap}
+Rleak clk 0 10Meg
+.tran 0 4u 0 2n
+.meas tran r0 find V(reset) at=.98u
+.meas tran p0 find V(pwd) at=.98u
+.meas tran c0 find V(clk) at=.98u
+.meas tran rmax max V(reset) from=2.5u to=3.98u
+.meas tran pmin min V(pwd) from=2.5u to=3.98u
+.meas tran cmax max V(clk) from=2.5u to=3.98u
+.meas tran eend find V(en) at=2.5u
+.meas tran t20 when V(en)=2 fall=1
+.meas tran t08 when V(en)=.8 fall=1
+.meas tran v1 find V(reset) at=2u
+.meas tran v2 find V(pwd) at=2u
+.meas tran v3 find V(clk) at=2u
+.meas tran emin when V(en)=1 fall=1
+.end

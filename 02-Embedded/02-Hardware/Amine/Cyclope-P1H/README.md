@@ -1,6 +1,8 @@
 # Cyclope GEN3 · P1H monocarte
 
 [Spécification H49](49-specification/README.md) · [Avancement des essais](49-specification/suivi.csv) · [Comparatif des pièces](51-interruption/budget.csv)
+[H59 · RESETB, XVCLK et PWDN en perte de commande](59-inhibition/README.md)
+
 [H58 · Liste complète et contrôle KiCad des repères](58-marquage/README.md)
 
 [H57 · Arrêt caméra et courants de retour](57-arret-camera/README.md)
