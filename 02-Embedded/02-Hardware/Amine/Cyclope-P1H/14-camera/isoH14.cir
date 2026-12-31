@@ -1,0 +1,27 @@
+* All three upstream nodes on together. Compare direct/clamped vs ideal fail-safe switch.
+.step param protection list 0 1
+.step param factory list 0 1 2
+.step param resistance list 1000 66570 1Meg
+.param va=table(factory,0,2.8,1,3.5,2,0)
+.param vd=table(factory,0,1.5,1,3.5,2,3.5)
+Va a 0 {va}
+Vd d 0 {vd}
+Roff rail 0 {resistance}
+Coff rail 0 44u
+Xio a rail pin1 adc
+Xana a rail pin2 adc
+Xcore d rail pin3 adc
+.subckt adc in rail pin
+Rt in n 15k
+Rb n 0 10k
+Cf n 0 100n
+Rseries n pin {if(protection,1G,1)}
+Rpd pin 0 {if(protection,100k,1T)}
+Bdiode pin rail I=max(0,(V(pin,rail)-.3)/50)
+.ends adc
+.tran 0 3 0 1m uic
+.meas tran offrail find V(rail) at=2.999
+.meas tran io find V(pin1) at=2.999
+.meas tran core find V(pin3) at=2.999
+.meas tran current find -I(Va) at=2.999
+.end

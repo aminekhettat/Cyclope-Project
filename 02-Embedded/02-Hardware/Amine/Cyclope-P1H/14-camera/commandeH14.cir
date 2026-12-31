@@ -1,0 +1,25 @@
+* PMOS behavioural envelope, logic NMOS sink emulated by switch
+.step param supply list 1.455 2.716 3.5
+.step param rg list 10k 100k
+.step param cg list 1n 10n
+.step param fault list 0 1 2
+Vpre pre 0 {supply}
+Ven en 0 PULSE(0 {if(fault==1,0,3.3)} 1m 1u 1u 4m 20m)
+Ssink gate 0 en 0 sink
+.model sink SW(Ron=100 Roff=1G Vt=1)
+Rgs gate pre {rg}
+Cgs gate pre {cg}
+Bfet pre out I=limit((V(pre,out)/.15)*limit((V(pre,gate)-.6)/.7,0,1),-5,5)
+Cout out 0 10u
+Rleak out 0 100k
+Bload out 0 I=if(time>2m,if(time<4.9m,limit(V(out)/.5,0,1)*.08,0),0)
+Vremote rem 0 PULSE(0 {if(fault==2,3.3,0)} 8m 1u 1u 1m 30m)
+Binj rem out I=max(0,(V(rem,out)-.3)/100)
+Bbody out pre I=max(0,(V(out,pre)-.4)/.2)
+.tran 0 14m 0 200n
+.meas tran ipk max -I(Vpre)
+.meas tran reverse max I(Vpre)
+.meas tran run find V(out) at=4m
+.meas tran vgs find V(gate,pre) at=4m
+.meas tran residual find V(out) at=12m
+.end

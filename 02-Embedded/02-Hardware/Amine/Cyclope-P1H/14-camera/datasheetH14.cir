@@ -1,0 +1,17 @@
+* TI SLVMCE9 TPS22917_TRANS CT GND ON QOD VIN VOUT
+.include switch14.lib
+.step param supply list 1.2 1.8 3.6 5
+.step param ct list 1f 220p 470p 1000p
+Vin vin 0 {supply}
+Von on 0 PULSE(0 3.3 100u 1u 1u 6m 10m)
+Rdown on 0 10k
+Cset ct vin {ct}
+Xsw ct 0 on out vin out TPS22917_TRANS
+Cout out 0 1u
+Rl out 0 10
+.tran 0 7m 0 200n
+.meas tran rise trig V(out) val={supply*.1} rise=1 targ V(out) val={supply*.9} rise=1
+.meas tran run find V(out) at=6m
+.meas tran idle find V(out) at=6.99m
+.meas tran peak max -I(Vin) from=98u to=6m
+.end

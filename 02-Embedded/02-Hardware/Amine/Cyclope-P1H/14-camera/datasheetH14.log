@@ -1,0 +1,140 @@
+LTspice 26.2.1 for Windows
+Circuit: datasheetH14.cir
+Start Time: Thu Dec 31 11:44:06 2026
+
+.step supply=1.2 ct=1e-15
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.8 ct=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.6 ct=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=5 ct=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.2 ct=2.2e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.8 ct=2.2e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.6 ct=2.2e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=5 ct=2.2e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.2 ct=4.7e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.8 ct=4.7e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.6 ct=4.7e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=5 ct=4.7e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.2 ct=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.8 ct=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.6 ct=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=5 ct=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+datasheetH14.cir
+switch14.lib
+
+
+Measurement: rise
+  step	rise	FROM	TO
+     1	0.000104346445209	0.000139798977426	0.000244145422635
+     2	0.000160879827352	0.000147009494008	0.00030788932136
+     3	0.000368636193908	0.000176797790937	0.000545433984844
+     4	0.000538564083512	0.000198480844811	0.000737044928323
+     5	0.000124830710266	0.000180984103619	0.000305814813886
+     6	0.000187756465969	0.000189880420831	0.000377636886799
+     7	0.000415560022105	0.000228735914999	0.000644295937104
+     8	0.000599340739461	0.0002530520298	0.00085239276926
+     9	0.000148700786473	0.000227102866427	0.0003758036529
+    10	0.000218880032245	0.000237893865145	0.000456773897389
+    11	0.000469322500746	0.000286584933005	0.000755907433752
+    12	0.000668779927671	0.000314309942814	0.000983089870485
+    13	0.000200031772962	0.000323372878972	0.000523404651934
+    14	0.000285562712237	0.000337954173344	0.000623516885581
+    15	0.000583963308228	0.000408979225911	0.000992942534139
+    16	0.000816604251952	0.000443769541368	0.00126037379332
+
+Measurement: run
+  step	V(out)	at
+     1	1.18162763119	0.006
+     2	1.78044342995	0.006
+     3	3.57289600372	0.006
+     4	4.96279382706	0.006
+     5	1.18162763119	0.006
+     6	1.78044342995	0.006
+     7	3.57289600372	0.006
+     8	4.96279382706	0.006
+     9	1.18162763119	0.006
+    10	1.78044342995	0.006
+    11	3.57289600372	0.006
+    12	4.96279382706	0.006
+    13	1.18162763119	0.006
+    14	1.78044342995	0.006
+    15	3.57289600372	0.006
+    16	4.95991255595	0.006
+
+Measurement: idle
+  step	V(out)	at
+     1	-2.46015042649e-06	0.00699
+     2	-2.63649349108e-06	0.00699
+     3	-3.11506164508e-06	0.00699
+     4	-3.3907440411e-06	0.00699
+     5	-2.46015042649e-06	0.00699
+     6	-2.63649349108e-06	0.00699
+     7	-3.11506164508e-06	0.00699
+     8	-3.3907440411e-06	0.00699
+     9	-2.46015042649e-06	0.00699
+    10	-2.63649349108e-06	0.00699
+    11	-3.11506164508e-06	0.00699
+    12	-3.3907440411e-06	0.00699
+    13	-2.46015042649e-06	0.00699
+    14	-2.63649349108e-06	0.00699
+    15	-3.11506164508e-06	0.00699
+    16	-3.3907440411e-06	0.00699
+
+Measurement: peak
+  step	MAX(-I(Vin))	FROM	TO
+     1	0.118339665234	9.8e-05	0.006
+     2	0.178118988872	9.8e-05	0.006
+     3	0.357312768698	9.8e-05	0.006
+     4	0.49629431963	9.8e-05	0.006
+     5	0.118232116103	9.8e-05	0.006
+     6	0.178074002266	9.8e-05	0.006
+     7	0.357299268246	9.8e-05	0.006
+     8	0.496285915375	9.8e-05	0.006
+     9	0.118203431368	9.8e-05	0.006
+    10	0.178062081337	9.8e-05	0.006
+    11	0.357295691967	9.8e-05	0.006
+    12	0.496283710003	9.8e-05	0.006
+    13	0.118184156716	9.8e-05	0.006
+    14	0.178054079413	9.8e-05	0.006
+    15	0.357293307781	9.8e-05	0.006
+    16	0.495995434317	9.8e-05	0.006
+
+Total elapsed time: 108.394 seconds.

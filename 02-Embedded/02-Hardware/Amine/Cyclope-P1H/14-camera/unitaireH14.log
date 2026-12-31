@@ -1,0 +1,70 @@
+LTspice 26.2.1 for Windows
+Circuit: unitaireH14.cir
+Start Time: Thu Dec 31 11:43:37 2026
+
+.step supply=1.5 ct=1e-15
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.8 ct=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=5 ct=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.5 ct=4.7e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.8 ct=4.7e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=5 ct=4.7e-10
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+unitaireH14.cir
+switch14.lib
+
+
+Measurement: rise
+  step	rise	FROM	TO
+     1	0.000120111452228	0.000140565402178	0.000260676854406
+     2	0.000250044760889	0.000160049665028	0.000410094425917
+     3	0.000510114751925	0.000187958519999	0.000698073271924
+     4	0.000132479556794	0.000219460957378	0.000351940514172
+     5	0.000269621990575	0.000251709442216	0.000521331432791
+     6	0.000543417493467	0.000269141504799	0.000812558998266
+
+Measurement: run
+  step	V(out)	at
+     1	1.4981815815	0.003
+     2	2.79771327972	0.003
+     3	4.99626159668	0.003
+     4	1.4981815815	0.003
+     5	2.79771327972	0.003
+     6	4.99561466618	0.003
+
+Measurement: idle
+  step	V(out)	at
+     1	-1.56169510616e-05	0.00399
+     2	-1.73950594081e-05	0.00399
+     3	-1.98216931028e-05	0.00399
+     4	-1.5616964303e-05	0.00399
+     5	-1.73950441531e-05	0.00399
+     6	-1.98219183302e-05	0.00399
+
+Measurement: peak
+  step	MAX(-I(Vin))	FROM	TO
+     1	0.0243291184306	9.8e-05	0.003
+     2	0.0361368507147	9.8e-05	0.003
+     3	0.0567666068673	9.8e-05	0.003
+     4	0.0236712880433	9.8e-05	0.003
+     5	0.0356367975473	9.8e-05	0.003
+     6	0.0563997104764	9.8e-05	0.003
+
+Total elapsed time: 1.520 seconds.

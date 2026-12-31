@@ -1,0 +1,9 @@
+ID;Défaillance;Effet;Allocation;Preuve requise;État
+H14-1;Ancienne nappe ou inversion;Court-circuit cœur;CAO et production;Repère 1 et continuité 4/10/11/23/24 hors tension;Ouvert
+H14-2;ADC figé ou eFuse incorrecte;Tension dangereuse;HW et FW;Fenêtre indépendante et défaut mémorisé sans nouvel EN;Ouvert
+H14-3;Injection ADC ou XCLK;Alimentation parasite;HW;Mesurer courant et rails éteints à chaud avec USB et batterie;Ouvert
+H14-4;Chute aval;Image perdue ou corruption;HW;Mesurer DVDD 1,425 à 1,575 V sous appels simultanés;Ouvert
+H14-5;Perte de rail;Coupure hors séquence;HW;RESETB bas et horloge arrêtée avant perte du cœur;Ouvert
+H14-6;Accès SCCB retardé;Injection après arrêt;FW;Annuler toute requête en attente avant coupure;Ouvert
+H14-7;Surchauffe LDO;Échauffement peau et cellule;CAO et HW;Mesurer prototype fermé en charge et diffusion;Ouvert
+H14-8;Niveaux DVP incompatibles;Trames erronées;HW et FW;Marges DC garanties et temps de maintien sur nappe;Ouvert

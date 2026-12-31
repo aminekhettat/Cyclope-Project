@@ -1,0 +1,25 @@
+* One channel upstream of camera switch, 15k/10k and 100nF. ADC sample capacitor hypothetical.
+.step param source list 0 .5 1.4 1.455 1.5 1.545 1.6 1.8 2.6 2.716 2.8 2.884 3 3.3 3.5
+.step param edge 0 5 1
+.step param precision list .01 .001
+.param sign=if(edge<3,-1,1)
+.param leak=table(mod(edge,3),0,-1u,1,0,2,1u)
+Vsrc pre 0 PWL(0 0 10u {source})
+Rt pre sense {15000*(1-sign*precision)}
+Rb sense 0 {10000*(1+sign*precision)}
+Cf sense 0 120n
+Ileak sense 0 {leak}
+Vsamp clk 0 PULSE(0 1 5m 5n 5n 2u 500u)
+Sadc sense hold clk 0 samp
+.model samp SW(Ron=1k Roff=1T Vt=.5)
+Chold hold 0 20p
+Rhold hold 0 100G
+.tran 0 7m 0 5u
+.meas tran v1 find V(sense) at=1m
+.meas tran v3 find V(sense) at=3m
+.meas tran v5 find V(sense) at=4.999m
+.meas tran hold1 find V(hold) at=5.0019m
+.meas tran hold2 find V(hold) at=5.5019m
+.meas tran hold3 find V(hold) at=6.0019m
+.meas tran hold4 find V(hold) at=6.5019m
+.end

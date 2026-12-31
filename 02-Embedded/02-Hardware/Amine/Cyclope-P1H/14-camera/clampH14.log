@@ -1,0 +1,147 @@
+LTspice 26.2.1 for Windows
+Circuit: clampH14.cir
+Start Time: Thu Dec 31 11:52:14 2026
+
+.step supply=0 rs=100 cap=5e-12
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step supply=2.8 rs=100 cap=5e-12
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=0 rs=330 cap=5e-12
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step supply=2.8 rs=330 cap=5e-12
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=0 rs=1000 cap=5e-12
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step supply=2.8 rs=1000 cap=5e-12
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=0 rs=4700 cap=5e-12
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step supply=2.8 rs=4700 cap=5e-12
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=0 rs=100 cap=2.5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step supply=2.8 rs=100 cap=2.5e-11
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=0 rs=330 cap=2.5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step supply=2.8 rs=330 cap=2.5e-11
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=0 rs=1000 cap=2.5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step supply=2.8 rs=1000 cap=2.5e-11
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=0 rs=4700 cap=2.5e-11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step supply=2.8 rs=4700 cap=2.5e-11
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+clampH14.cir
+
+
+Measurement: peak
+  step	MAX(I(Bclamp))	FROM	TO
+     1	0.0290656127036	0	1e-06
+     2	0.00240287091583	0	1e-06
+     3	0.00910624768585	0	1e-06
+     4	0.000750319100916	0	1e-06
+     5	0.00303509249352	0	1e-06
+     6	0.000249097764026	0	1e-06
+     7	0.000648364599328	0	1e-06
+     8	0	0	1e-06
+     9	0.029046498239	0	1e-06
+    10	0.00238086190075	0	1e-06
+    11	0.00910420808941	0	1e-06
+    12	0.000746246601921	0	1e-06
+    13	0.00303474487737	0	1e-06
+    14	0	0	1e-06
+    15	0.000648230081424	0	1e-06
+    16	0	0	1e-06
+
+Measurement: meaninj
+  step	AVG(I(Bclamp))	FROM	TO
+     1	0.0144097603081	5e-07	1e-06
+     2	0.00110048049966	5e-07	1e-06
+     3	0.00451291534443	5e-07	1e-06
+     4	0.000302058534126	5e-07	1e-06
+     5	0.00149018513993	5e-07	1e-06
+     6	5.79807268973e-05	5e-07	1e-06
+     7	0.000307797921207	5e-07	1e-06
+     8	0	5e-07	1e-06
+     9	0.0143178540885	5e-07	1e-06
+    10	0.000856339428831	5e-07	1e-06
+    11	0.00442402172958	5e-07	1e-06
+    12	5.32853152094e-05	5e-07	1e-06
+    13	0.00143797276149	5e-07	1e-06
+    14	0	5e-07	1e-06
+    15	0.000300201895515	5e-07	1e-06
+    16	0	5e-07	1e-06
+
+Measurement: high
+  step	V(pin)	at
+     1	0.408563375473	9.63e-07
+     2	3.06255555153	9.63e-07
+     3	0.299834698439	9.63e-07
+     4	3.0539150238	9.63e-07
+     5	0.266611665487	9.63e-07
+     6	2.97067666054	9.63e-07
+     7	0.253538578749	9.63e-07
+     8	1.79597520828	9.63e-07
+     9	0.408472061157	9.63e-07
+    10	3.06240558624	9.63e-07
+    11	0.299745768309	9.63e-07
+    12	2.51753783226	9.63e-07
+    13	0.266557186842	9.63e-07
+    14	1.77693045139	9.63e-07
+    15	0.253526508808	9.63e-07
+    16	1.64485275745	9.63e-07
+
+Measurement: low
+  step	V(pin)	at
+     1	6.71830507803e-11	9.88e-07
+     2	3.8094291605e-10	9.88e-07
+     3	0.000316888443181	9.88e-07
+     4	0.00297110737289	9.88e-07
+     5	0.027673790231	9.88e-07
+     6	0.308571696277	9.88e-07
+     7	0.156514719128	9.88e-07
+     8	1.50402486324	9.88e-07
+     9	0.00330423354162	9.88e-07
+    10	0.0313488021484	9.88e-07
+    11	0.0675160512322	9.88e-07
+    12	0.760963618749	9.88e-07
+    13	0.16231046617	9.88e-07
+    14	1.52306950092	9.88e-07
+    15	0.228041738272	9.88e-07
+    16	1.65440201759	9.88e-07
+Measurement "residual" FAIL'ed
+
+Total elapsed time: 2.108 seconds.

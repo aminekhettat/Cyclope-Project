@@ -1,0 +1,135 @@
+LTspice 26.2.1 for Windows
+Circuit: isoH14.cir
+Start Time: Thu Dec 31 11:45:24 2026
+
+.step protection=0 factory=0 resistance=1000
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Per .tran options, skipping operating point for transient analysis.
+
+.step protection=1 factory=0 resistance=1000
+
+.step protection=0 factory=1 resistance=1000
+
+.step protection=1 factory=1 resistance=1000
+
+.step protection=0 factory=2 resistance=1000
+
+.step protection=1 factory=2 resistance=1000
+
+.step protection=0 factory=0 resistance=66570
+
+.step protection=1 factory=0 resistance=66570
+
+.step protection=0 factory=1 resistance=66570
+
+.step protection=1 factory=1 resistance=66570
+
+.step protection=0 factory=2 resistance=66570
+
+.step protection=1 factory=2 resistance=66570
+
+.step protection=0 factory=0 resistance=1000000
+
+.step protection=1 factory=0 resistance=1000000
+
+.step protection=0 factory=1 resistance=1000000
+
+.step protection=1 factory=1 resistance=1000000
+
+.step protection=0 factory=2 resistance=1000000
+
+.step protection=1 factory=2 resistance=1000000
+
+Files loaded:
+isoH14.cir
+
+
+Measurement: offrail
+  step	V(rail)	at
+     1	0.214340955019	2.999
+     2	0	2.999
+     3	0.364600598812	2.999
+     4	0	2.999
+     5	0.156006246805	2.999
+     6	0	2.999
+     7	0.784352421761	2.999
+     8	0	2.999
+     9	1.06765127182	2.999
+    10	0	2.999
+    11	1.0083398819	2.999
+    12	0	2.999
+    13	0.817526578903	2.999
+    14	0	2.999
+    15	1.09778571129	2.999
+    16	0	2.999
+    17	1.09337045485	2.999
+    18	0	2.999
+
+Measurement: io
+  step	V(pin1)	at
+     1	0.519345581532	2.999
+     2	0.000111988127173	2.999
+     3	0.670677244663	2.999
+     4	0.000139985160786	2.999
+     5	0	2.999
+     6	0	2.999
+     7	1.08464694023	2.999
+     8	0.000111988127173	2.999
+     9	1.36791861057	2.999
+    10	0.000139985160786	2.999
+    11	0	2.999
+    12	0	2.999
+    13	1.11754703522	2.999
+    14	0.000111988127173	2.999
+    15	1.39780402184	2.999
+    16	0.000139985160786	2.999
+    17	0	2.999
+    18	0	2.999
+
+Measurement: core
+  step	V(pin3)	at
+     1	0.515048742294	2.999
+     2	5.99936392973e-05	2.999
+     3	0.670677244663	2.999
+     4	0.000139985160786	2.999
+     5	0.463806539774	2.999
+     6	0.000139985160786	2.999
+     7	0.600000023842	2.999
+     8	5.99936392973e-05	2.999
+     9	1.36791861057	2.999
+    10	0.000139985160786	2.999
+    11	1.30909729004	2.999
+    12	0.000139985160786	2.999
+    13	0.600000023842	2.999
+    14	5.99936392973e-05	2.999
+    15	1.39780402184	2.999
+    16	0.000139985160786	2.999
+    17	1.39342524344	2.999
+    18	0.000139985160786	2.999
+
+Measurement: current
+  step	-I(Va)	at
+     1	0.000304073910229	2.999
+     2	0.000224000890739	2.999
+     3	0.000377226824639	2.999
+     4	0.000280001113424	2.999
+     5	0	2.999
+     6	0	2.999
+     7	0.000228712946409	2.999
+     8	0.000224000890739	2.999
+     9	0.000284276815364	2.999
+    10	0.000280001113424	2.999
+    11	0	2.999
+    12	0	2.999
+    13	0.000224327013711	2.999
+    14	0.000224000890739	2.999
+    15	0.000280292733805	2.999
+    16	0.000280001113424	2.999
+    17	0	2.999
+    18	0	2.999
+
+Total elapsed time: 24.777 seconds.

@@ -1,0 +1,362 @@
+LTspice 26.2.1 for Windows
+Circuit: externeH14.cir
+Start Time: Thu Dec 31 11:51:56 2026
+
+.step bus=2.9 err=-0.02 shared=0 profile=3
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.135 err=-0.02 shared=0 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.3 err=-0.02 shared=0 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.465 err=-0.02 shared=0 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=2.9 err=0 shared=0 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.135 err=0 shared=0 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.3 err=0 shared=0 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.465 err=0 shared=0 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=2.9 err=0.02 shared=0 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.135 err=0.02 shared=0 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.3 err=0.02 shared=0 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.465 err=0.02 shared=0 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=2.9 err=-0.02 shared=1 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.135 err=-0.02 shared=1 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.3 err=-0.02 shared=1 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.465 err=-0.02 shared=1 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=2.9 err=0 shared=1 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.135 err=0 shared=1 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.3 err=0 shared=1 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.465 err=0 shared=1 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=2.9 err=0.02 shared=1 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.135 err=0.02 shared=1 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.3 err=0.02 shared=1 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.465 err=0.02 shared=1 profile=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=2.9 err=-0.02 shared=0 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.135 err=-0.02 shared=0 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.3 err=-0.02 shared=0 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.465 err=-0.02 shared=0 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=2.9 err=0 shared=0 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.135 err=0 shared=0 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.3 err=0 shared=0 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.465 err=0 shared=0 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=2.9 err=0.02 shared=0 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.135 err=0.02 shared=0 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.3 err=0.02 shared=0 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.465 err=0.02 shared=0 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=2.9 err=-0.02 shared=1 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.135 err=-0.02 shared=1 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.3 err=-0.02 shared=1 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.465 err=-0.02 shared=1 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=2.9 err=0 shared=1 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.135 err=0 shared=1 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.3 err=0 shared=1 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.465 err=0 shared=1 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=2.9 err=0.02 shared=1 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.135 err=0.02 shared=1 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.3 err=0.02 shared=1 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step bus=3.465 err=0.02 shared=1 profile=5
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+externeH14.cir
+
+
+Measurement: analog
+  step	MIN(V(pa))	FROM	TO
+     1	2.63774991035	0	0.003
+     2	2.73175001144	0	0.003
+     3	2.73175001144	0	0.003
+     4	2.73175001144	0	0.003
+     5	2.63774991035	0	0.003
+     6	2.78775000572	0	0.003
+     7	2.78775000572	0	0.003
+     8	2.78775000572	0	0.003
+     9	2.63774991035	0	0.003
+    10	2.84375	0	0.003
+    11	2.84375	0	0.003
+    12	2.84375	0	0.003
+    13	2.63700008392	0	0.003
+    14	2.73099994659	0	0.003
+    15	2.73099994659	0	0.003
+    16	2.73099994659	0	0.003
+    17	2.63700008392	0	0.003
+    18	2.78699994087	0	0.003
+    19	2.78699994087	0	0.003
+    20	2.78699994087	0	0.003
+    21	2.63700008392	0	0.003
+    22	2.84299993515	0	0.003
+    23	2.84299993515	0	0.003
+    24	2.84299993515	0	0.003
+    25	2.63687491417	0	0.003
+    26	2.73087501526	0	0.003
+    27	2.73087501526	0	0.003
+    28	2.73087501526	0	0.003
+    29	2.63687491417	0	0.003
+    30	2.78687500954	0	0.003
+    31	2.78687500954	0	0.003
+    32	2.78687500954	0	0.003
+    33	2.63687491417	0	0.003
+    34	2.84287500381	0	0.003
+    35	2.84287500381	0	0.003
+    36	2.84287500381	0	0.003
+    37	2.63575005531	0	0.003
+    38	2.72974991798	0	0.003
+    39	2.72974991798	0	0.003
+    40	2.72974991798	0	0.003
+    41	2.63575005531	0	0.003
+    42	2.78574991226	0	0.003
+    43	2.78574991226	0	0.003
+    44	2.78574991226	0	0.003
+    45	2.63575005531	0	0.003
+    46	2.84174990654	0	0.003
+    47	2.84174990654	0	0.003
+    48	2.84174990654	0	0.003
+
+Measurement: digital
+  step	MIN(V(core))	FROM	TO
+     1	1.46186208725	0	0.003
+     2	1.46186208725	0	0.003
+     3	1.46186208725	0	0.003
+     4	1.46186208725	0	0.003
+     5	1.49186205864	0	0.003
+     6	1.49186205864	0	0.003
+     7	1.49186205864	0	0.003
+     8	1.49186205864	0	0.003
+     9	1.52186214924	0	0.003
+    10	1.52186214924	0	0.003
+    11	1.52186214924	0	0.003
+    12	1.52186214924	0	0.003
+    13	1.46186208725	0	0.003
+    14	1.46186208725	0	0.003
+    15	1.46186208725	0	0.003
+    16	1.46186208725	0	0.003
+    17	1.49186205864	0	0.003
+    18	1.49186205864	0	0.003
+    19	1.49186205864	0	0.003
+    20	1.49186205864	0	0.003
+    21	1.52186214924	0	0.003
+    22	1.52186214924	0	0.003
+    23	1.52186214924	0	0.003
+    24	1.52186214924	0	0.003
+    25	1.45753884315	0	0.003
+    26	1.45753884315	0	0.003
+    27	1.45753884315	0	0.003
+    28	1.45753884315	0	0.003
+    29	1.48753881454	0	0.003
+    30	1.48753881454	0	0.003
+    31	1.48753881454	0	0.003
+    32	1.48753881454	0	0.003
+    33	1.51753878593	0	0.003
+    34	1.51753878593	0	0.003
+    35	1.51753878593	0	0.003
+    36	1.51753878593	0	0.003
+    37	1.45753884315	0	0.003
+    38	1.45753884315	0	0.003
+    39	1.45753884315	0	0.003
+    40	1.45753884315	0	0.003
+    41	1.48753881454	0	0.003
+    42	1.48753881454	0	0.003
+    43	1.48753881454	0	0.003
+    44	1.48753881454	0	0.003
+    45	1.51753878593	0	0.003
+    46	1.51753878593	0	0.003
+    47	1.51753878593	0	0.003
+    48	1.51753878593	0	0.003
+
+Measurement: logic
+  step	MIN(V(out))	FROM	TO
+     1	2.64737510681	0	0.003
+     2	2.74137496948	0	0.003
+     3	2.74137496948	0	0.003
+     4	2.74137496948	0	0.003
+     5	2.64737510681	0	0.003
+     6	2.79737496376	0	0.003
+     7	2.79737496376	0	0.003
+     8	2.79737496376	0	0.003
+     9	2.64737510681	0	0.003
+    10	2.85337495804	0	0.003
+    11	2.85337495804	0	0.003
+    12	2.85337495804	0	0.003
+    13	2.64387488365	0	0.003
+    14	2.73787498474	0	0.003
+    15	2.73787498474	0	0.003
+    16	2.73787498474	0	0.003
+    17	2.64387488365	0	0.003
+    18	2.79387497902	0	0.003
+    19	2.79387497902	0	0.003
+    20	2.79387497902	0	0.003
+    21	2.64387488365	0	0.003
+    22	2.8498749733	0	0.003
+    23	2.8498749733	0	0.003
+    24	2.8498749733	0	0.003
+    25	2.64606261253	0	0.003
+    26	2.7400624752	0	0.003
+    27	2.7400624752	0	0.003
+    28	2.7400624752	0	0.003
+    29	2.64606261253	0	0.003
+    30	2.79606246948	0	0.003
+    31	2.79606246948	0	0.003
+    32	2.79606246948	0	0.003
+    33	2.64606261253	0	0.003
+    34	2.85206246376	0	0.003
+    35	2.85206246376	0	0.003
+    36	2.85206246376	0	0.003
+    37	2.6423125267	0	0.003
+    38	2.73631238937	0	0.003
+    39	2.73631238937	0	0.003
+    40	2.73631238937	0	0.003
+    41	2.6423125267	0	0.003
+    42	2.79231238365	0	0.003
+    43	2.79231238365	0	0.003
+    44	2.79231238365	0	0.003
+    45	2.6423125267	0	0.003
+    46	2.84831261635	0	0.003
+    47	2.84831261635	0	0.003
+    48	2.84831261635	0	0.003
+
+Measurement: diss
+  step	MAX(V(rail)*(ia+ii+id)-V(pa)*ia-V(core)*id-V(out)*ii)*V(peak)	FROM	TO
+     1	0.16614156425	0	0.003
+     2	0.169020310044	0	0.003
+     3	0.171119632125	0	0.003
+     4	0.191330935359	0	0.003
+     5	0.161361566782	0	0.003
+     6	0.164240312576	0	0.003
+     7	0.166339634657	0	0.003
+     8	0.186550928354	0	0.003
+     9	0.156581569314	0	0.003
+    10	0.159460315108	0	0.003
+    11	0.161559637189	0	0.003
+    12	0.181770930886	0	0.003
+    13	0.166187936664	0	0.003
+    14	0.169066682458	0	0.003
+    15	0.171172078848	0	0.003
+    16	0.191383437514	0	0.003
+    17	0.161407939196	0	0.003
+    18	0.16428668499	0	0.003
+    19	0.166392073035	0	0.003
+    20	0.18660343051	0	0.003
+    21	0.156627941728	0	0.003
+    22	0.159506687522	0	0.003
+    23	0.161612075567	0	0.003
+    24	0.181823433042	0	0.003
+    25	0.246344912052	0	0.003
+    26	0.250369281173	0	0.003
+    27	0.253331130147	0	0.003
+    28	0.281573363543	0	0.003
+    29	0.239939915836	0	0.003
+    30	0.243964284956	0	0.003
+    31	0.246926133931	0	0.003
+    32	0.275168352723	0	0.003
+    33	0.233534905016	0	0.003
+    34	0.237559274137	0	0.003
+    35	0.240521137714	0	0.003
+    36	0.268763356507	0	0.003
+    37	0.246419335306	0	0.003
+    38	0.250443704426	0	0.003
+    39	0.253413388133	0	0.003
+    40	0.281657743156	0	0.003
+    41	0.240014339089	0	0.003
+    42	0.24403870821	0	0.003
+    43	0.247008391917	0	0.003
+    44	0.275252732337	0	0.003
+    45	0.23360932827	0	0.003
+    46	0.237633697391	0	0.003
+    47	0.2406033957	0	0.003
+    48	0.268847733438	0	0.003
+
+Total elapsed time: 13.258 seconds.

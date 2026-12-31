@@ -1,0 +1,57 @@
+* Three independent TPS-like envelope channels. Seconds. No claim on PMIC or camera macromodel.
+.step param scene 0 7 1
+.step param edge 0 2 1
+.param tol=table(edge,0,.97,1,1,2,1.03)
+.param cap=table(edge,0,10u,1,2.2u,2,1u)
+.param rcore=table(edge,0,.265,1,.15,2,.11)
+.param rio=table(edge,0,.175,1,.12,2,.09)
+.param slew=table(edge,0,2m,1,.7m,2,.3m)
+.param tdly=table(edge,0,1.5m,1,.65m,2,.25m)
+.param enable=if(scene==1,0,if(scene==2,0,if(scene==3,0,1)))
+.param stop=if(scene==4,49m,if(scene==5,49m,52m))
+.param gap=if(scene==4,0,7m)
+Vio preio 0 {2.8*tol}
+Va prea 0 {2.8*tol}
+Vd pred 0 {if(scene==1,3.5,if(scene==7,1.4,1.5*tol))}
+Vpermit ok 0 {enable}
+Vwifi wifi 0 PULSE(0 1 48m 5u 5u 1m 1)
+Benio enio 0 V=if(time>8m,if(time<stop+2*gap,V(ok),0),0)
+Bena ena 0 V=if(time>13m,if(time<stop+gap,V(ok),0),0)
+Bend endv 0 V=if(time>18m,if(time<stop,V(ok),0),0)
+Vreset rst 0 PULSE(0 {enable} 30m 1u 1u {stop-30m-100u} 1)
+Vpwd pwd 0 PULSE(1 {1-enable} 28m 1u 1u {stop-28m-100u} 1)
+Vclk clk 0 PULSE(0 {enable} 29m 1u 1u {stop-29m-150u} 1)
+Vsccb sccb 0 PULSE(0 {enable} 51m 1u 1u .1m 1)
+Bcollapse drop 0 V=if(scene==4,if(time>48m,1,0),0)
+Xio preio enio io gateio drop wifi rst cam params: ron={rio} im=6m
+Xa prea ena ana gatea drop wifi rst cam params: ron={rio} im=28m
+Xd pred endv core gated drop wifi rst cam params: ron={rcore} im=64m
+.subckt cam pre en out gate drop wifi rst params: ron=.15 im=.064
+Bgate gate 0 V=if(V(en)>.5,limit((delay(V(en),tdly)-V(drop)),0,1),0)
+Btime 0 progress I=if(V(gate)>.5,if(V(progress)<1,1/slew,0),-V(progress)/10u)
+Ctime progress 0 1
+Rtime progress 0 1G
+Btarget target 0 V=max(0,V(pre)-if(scene==6,V(wifi)*.2,0))*limit(V(progress),0,1)
+Bpass pre out I=if(V(gate)>.5,limit(V(target,out)/(ron+.08),-.3,.3),0)
+Bqod out 0 I=if(V(en)<.5,V(out)/150,0)
+Bload out 0 I=limit(V(out)/.5,0,1)*if(V(rst)>.5,im*(1+.25*V(wifi)),20u)
+Cout out 0 {cap}
+Rnum out 0 1G
+.ends cam
+.options method=gear plotwinsize=0
+.tran 0 85m 0 2u
+.save I(Vio) I(Va) I(Vd) V(preio) V(prea) V(pred) V(enio) V(ena) V(endv) V(gateio) V(gatea) V(gated) V(io) V(ana) V(core) V(pwd) V(rst) V(clk) V(sccb) V(wifi)
+.meas tran io_ready find V(io) at=12.99m
+.meas tran ana_ready find V(ana) at=17.99m
+.meas tran core_ready find V(core) at=22.99m
+.meas tran vcore min V(core) from=30.1m to=48.8m
+.meas tran vana min V(ana) from=30.1m to=48.8m
+.meas tran vio min V(io) from=30.1m to=48.8m
+.meas tran access max V(sccb)
+.meas tran iio max -I(Vio)
+.meas tran ia max -I(Va)
+.meas tran id max -I(Vd)
+.meas tran offcore find V(core) at=84m
+.meas tran offana find V(ana) at=84m
+.meas tran offio find V(io) at=84m
+.end

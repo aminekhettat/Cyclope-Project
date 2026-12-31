@@ -1,0 +1,317 @@
+LTspice 26.2.1 for Windows
+Circuit: commandeH14.cir
+Start Time: Thu Dec 31 11:51:26 2026
+
+.step supply=1.455 rg=10000 cg=1e-09 fault=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rg=10000 cg=1e-09 fault=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.5 rg=10000 cg=1e-09 fault=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.455 rg=100000 cg=1e-09 fault=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rg=100000 cg=1e-09 fault=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.5 rg=100000 cg=1e-09 fault=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.455 rg=10000 cg=1e-08 fault=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rg=10000 cg=1e-08 fault=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.5 rg=10000 cg=1e-08 fault=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.455 rg=100000 cg=1e-08 fault=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rg=100000 cg=1e-08 fault=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.5 rg=100000 cg=1e-08 fault=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.455 rg=10000 cg=1e-09 fault=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rg=10000 cg=1e-09 fault=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.5 rg=10000 cg=1e-09 fault=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.455 rg=100000 cg=1e-09 fault=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rg=100000 cg=1e-09 fault=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.5 rg=100000 cg=1e-09 fault=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.455 rg=10000 cg=1e-08 fault=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rg=10000 cg=1e-08 fault=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.5 rg=10000 cg=1e-08 fault=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.455 rg=100000 cg=1e-08 fault=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rg=100000 cg=1e-08 fault=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.5 rg=100000 cg=1e-08 fault=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.455 rg=10000 cg=1e-09 fault=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rg=10000 cg=1e-09 fault=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.5 rg=10000 cg=1e-09 fault=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.455 rg=100000 cg=1e-09 fault=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rg=100000 cg=1e-09 fault=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.5 rg=100000 cg=1e-09 fault=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.455 rg=10000 cg=1e-08 fault=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rg=10000 cg=1e-08 fault=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.5 rg=10000 cg=1e-08 fault=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.455 rg=100000 cg=1e-08 fault=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.716 rg=100000 cg=1e-08 fault=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.5 rg=100000 cg=1e-08 fault=2
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+commandeH14.cir
+
+
+Measurement: ipk
+  step	MAX(-I(Vpre))	FROM	TO
+     1	5.0042052269	0	0.014
+     2	5.01908731461	0	0.014
+     3	5.02674341202	0	0.014
+     4	5.00478458405	0	0.014
+     5	5.01906776428	0	0.014
+     6	5.02673053741	0	0.014
+     7	5.00391960144	0	0.014
+     8	5.01917266846	0	0.014
+     9	5.02709102631	0	0.014
+    10	5.00405025482	0	0.014
+    11	5.01910924911	0	0.014
+    12	5.02744102478	0	0.014
+    13	1.45649892147e-09	0	0.014
+    14	2.71882072411e-09	0	0.014
+    15	3.5036009649e-09	0	0.014
+    16	1.45644207805e-09	0	0.014
+    17	2.71870703727e-09	0	0.014
+    18	3.50337359123e-09	0	0.014
+    19	1.45655576489e-09	0	0.014
+    20	2.7193891583e-09	0	0.014
+    21	3.50382833858e-09	0	0.014
+    22	1.45635681292e-09	0	0.014
+    23	2.7193891583e-09	0	0.014
+    24	3.50337359123e-09	0	0.014
+    25	5.0042052269	0	0.014
+    26	5.01908731461	0	0.014
+    27	5.02674341202	0	0.014
+    28	5.00478458405	0	0.014
+    29	5.01906776428	0	0.014
+    30	5.02673053741	0	0.014
+    31	5.00391960144	0	0.014
+    32	5.01917266846	0	0.014
+    33	5.02709102631	0	0.014
+    34	5.00405025482	0	0.014
+    35	5.01910924911	0	0.014
+    36	5.02744102478	0	0.014
+
+Measurement: reverse
+  step	MAX(I(Vpre))	FROM	TO
+     1	-8.67324878584e-10	0	0.014
+     2	-2.12387996079e-09	0	0.014
+     3	-2.90381740875e-09	0	0.014
+     4	-8.56232806878e-10	0	0.014
+     5	-2.11853201648e-09	0	0.014
+     6	-2.90327162311e-09	0	0.014
+     7	-8.56832382823e-10	0	0.014
+     8	-2.11914574777e-09	0	0.014
+     9	-2.90400814507e-09	0	0.014
+    10	-8.55894355389e-10	0	0.014
+    11	-2.11821404861e-09	0	0.014
+    12	-2.90293300509e-09	0	0.014
+    13	-1.45643497262e-09	0	0.014
+    14	-2.71867861557e-09	0	0.014
+    15	-3.50345885636e-09	0	0.014
+    16	-1.4562999695e-09	0	0.014
+    17	-2.71842282018e-09	0	0.014
+    18	-3.5031320067e-09	0	0.014
+    19	-1.45564627019e-09	0	0.014
+    20	-2.7175701689e-09	0	0.014
+    21	-3.50155460183e-09	0	0.014
+    22	-1.45564627019e-09	0	0.014
+    23	-2.7175701689e-09	0	0.014
+    24	-3.50155460183e-09	0	0.014
+    25	0.0114086084068	0	0.014
+    26	-2.12387996079e-09	0	0.014
+    27	-2.90381740875e-09	0	0.014
+    28	0.0114086084068	0	0.014
+    29	-2.11853201648e-09	0	0.014
+    30	-2.90327162311e-09	0	0.014
+    31	0.0114086084068	0	0.014
+    32	-2.11914574777e-09	0	0.014
+    33	-2.90400814507e-09	0	0.014
+    34	0.0114086084068	0	0.014
+    35	-2.11821404861e-09	0	0.014
+    36	-2.90293300509e-09	0	0.014
+
+Measurement: run
+  step	V(out)	at
+     1	1.44299781322	0.004
+     2	2.70399594307	0.004
+     3	3.48799467087	0.004
+     4	1.44299781322	0.004
+     5	2.70399594307	0.004
+     6	3.48799467087	0.004
+     7	1.44299781322	0.004
+     8	2.70399594307	0.004
+     9	3.48799467087	0.004
+    10	1.44299781322	0.004
+    11	2.70399594307	0.004
+    12	3.48799467087	0.004
+    13	0	0.004
+    14	0	0.004
+    15	0	0.004
+    16	0	0.004
+    17	0	0.004
+    18	0	0.004
+    19	0	0.004
+    20	0	0.004
+    21	0	0.004
+    22	0	0.004
+    23	0	0.004
+    24	0	0.004
+    25	1.44299781322	0.004
+    26	2.70399594307	0.004
+    27	3.48799467087	0.004
+    28	1.44299781322	0.004
+    29	2.70399594307	0.004
+    30	3.48799467087	0.004
+    31	1.44299781322	0.004
+    32	2.70399594307	0.004
+    33	3.48799467087	0.004
+    34	1.44299781322	0.004
+    35	2.70399594307	0.004
+    36	3.48799467087	0.004
+
+Measurement: vgs
+  step	V(gate,pre)	at
+     1	-1.44059410226	0.004
+     2	-2.68910899013	0.004
+     3	-3.46534653381	0.004
+     4	-1.45354649646	0.004
+     5	-2.71328679333	0.004
+     6	-3.49650349654	0.004
+     7	-1.44059410226	0.004
+     8	-2.68910899013	0.004
+     9	-3.46534653381	0.004
+    10	-1.45354649646	0.004
+    11	-2.71328679333	0.004
+    12	-3.49650349654	0.004
+    13	-1.46627426147e-05	0.004
+    14	-2.71797180176e-05	0.004
+    15	-3.50475311279e-05	0.004
+    16	-0.000145673751831	0.004
+    17	-0.000272035598755	0.004
+    18	-0.0003502368927	0.004
+    19	-1.46627426147e-05	0.004
+    20	-2.71797180176e-05	0.004
+    21	-3.50475311279e-05	0.004
+    22	-0.000145673751831	0.004
+    23	-0.000272035598755	0.004
+    24	-0.0003502368927	0.004
+    25	-1.44059410226	0.004
+    26	-2.68910899013	0.004
+    27	-3.46534653381	0.004
+    28	-1.45354649646	0.004
+    29	-2.71328679333	0.004
+    30	-3.49650349654	0.004
+    31	-1.44059410226	0.004
+    32	-2.68910899013	0.004
+    33	-3.46534653381	0.004
+    34	-1.45354649646	0.004
+    35	-2.71328679333	0.004
+    36	-3.49650349654	0.004
+
+Measurement: residual
+  step	V(out)	at
+     1	1.44485867023	0.012
+     2	2.69708657265	0.012
+     3	3.47563576698	0.012
+     4	1.44495761395	0.012
+     5	2.69742250443	0.012
+     6	3.47614836693	0.012
+     7	1.44495630264	0.012
+     8	2.69742012024	0.012
+     9	3.47614526749	0.012
+    10	1.44605708122	0.012
+    11	2.70099210739	0.012
+    12	3.48154330254	0.012
+    13	0	0.012
+    14	0	0.012
+    15	0	0.012
+    16	0	0.012
+    17	0	0.012
+    18	0	0.012
+    19	0	0.012
+    20	0	0.012
+    21	0	0.012
+    22	0	0.012
+    23	0	0.012
+    24	0	0.012
+    25	1.84946930408	0.012
+    26	2.88211250305	0.012
+    27	3.47563576698	0.012
+    28	1.84946930408	0.012
+    29	2.88224077225	0.012
+    30	3.47614836693	0.012
+    31	1.84946930408	0.012
+    32	2.88223981857	0.012
+    33	3.47614526749	0.012
+    34	1.84946930408	0.012
+    35	2.88355374336	0.012
+    36	3.48154330254	0.012
+
+Total elapsed time: 47.358 seconds.

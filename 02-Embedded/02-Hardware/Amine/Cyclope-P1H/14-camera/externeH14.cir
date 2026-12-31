@@ -1,0 +1,28 @@
+* External LDO envelope. Resistor and ideal source with imposed dropout. Same 3V3 supply.
+.step param bus list 2.9 3.135 3.3 3.465
+.step param err list -.02 0 .02
+.step param shared list 0 1
+.step param profile list 3 5
+.param ia=if(profile==3,.028,.030) id=if(profile==3,.064,.098) ii=if(profile==3,.006,.009)
+Vin rail 0 PWL(0 3.3 1m 3.3 1.01m {bus} 2m {bus} 2.01m 3.3)
+Banalog a 0 V=min(V(rail)-.25,2.8*(1+err))
+Bdigital d 0 V=min(V(rail)-.25,1.5*(1+err))
+Bio i 0 V=min(V(rail)-.25,2.8*(1+err))
+Ra a av .10
+Ri i io .10
+Rd d core .10
+Raf av pa .25
+Bioload io 0 I=if(shared,0,ii*V(peak))
+Bextra av 0 I=if(shared,ii*V(peak),0)
+Bpin out 0 V=if(shared,V(av),V(io))-.25*ii*V(peak)
+Vstep peak 0 PULSE(1 1.25 1m 1u 1u 1m 5m)
+Ba pa 0 I=ia*V(peak)
+Bd core 0 I=id*V(peak)
+Ca pa 0 2.2u
+Cd core 0 2.2u
+.tran 0 3m 0 1u
+.meas tran analog min V(pa)
+.meas tran digital min V(core)
+.meas tran logic min V(out)
+.meas tran diss max (V(rail)*(ia+ii+id)-V(pa)*ia-V(core)*id-V(out)*ii)*V(peak)
+.end

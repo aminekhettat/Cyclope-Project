@@ -1,0 +1,18 @@
+* 3V3 to camera. 20MHz. Hypothetical Schottky and rail discharge.
+.step param supply list 0 2.8
+.step param rs list 100 330 1000 4700
+.step param cap list 5p 25p
+Vsource src 0 PULSE(0 3.3 1n 1n 1n 24n 50n)
+Rseries src pin {rs}
+Cpin pin 0 {cap}
+Vio ref 0 {supply}
+Rrail ref io {if(supply,1,150)}
+Crail io 0 1u
+Bclamp pin io I=max(0,(V(pin,io)-.25)/5)
+.tran 0 1u 0 50p
+.meas tran peak max I(Bclamp)
+.meas tran meaninj avg I(Bclamp) from=500n to=1u
+.meas tran high find V(pin) at=963n
+.meas tran low find V(pin) at=988n
+.meas tran residual find V(io) at=1u
+.end

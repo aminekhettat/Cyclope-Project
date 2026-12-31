@@ -29,3 +29,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H11 · Puissance, découplage et commande du BQ25628](11-puissance/README.md)
 
 [H12 · Verrou compact et contrôle du réarmement](12-verrou/README.md)
+
+[H14 · Caméra, ADC, coupures et séquence](14-camera/README.md)
