@@ -1,5 +1,7 @@
 # Cyclope GEN 3 hardware working branch
 
+[GEN3 monocarte · spécification en vigueur](Cyclope-P1H/49-specification/README.md)
+
 [Développement P1G et parcours étudiant](Cyclope-P1G/README.md)
 
 30 December 2026 | Engineering review | **Hold fabrication, power-up with camera and wear trials.**

@@ -1,0 +1,24 @@
+# H49 · Spécification système GEN3 monocarte
+
+Cette révision gouverne les études suivantes. Les variantes P1E, P1F, P1G et H01 à H48 restent des témoins. Leurs conclusions ne sont applicables que pour les hypothèses conservées. Aucune dérogation implicite. La version physique historique ne met pas en œuvre cette spécification.
+
+## Lire dans l’ordre
+
+1. [Exigences et réception V1 à V18](fonctions.csv), puis [allocation des responsabilités](allocation.csv).
+2. [Contrat ESP32, Android et maintenance](interface.md). Les temporisations et profondeurs de journal sont des propositions d’essai.
+3. [AMDEC de révision](AMDEC.csv), [traçabilité](cycleV.csv) et [registre historique à réexaminer](heritage.csv). Régénérer avec python3 tracabilite.py depuis ce dossier. Une référence documentaire ne vaut pas validation.
+
+## Architecture de référence
+
+Un PCB pour touches, sondes et alimentation, quatre couches cuivre au plus, plan de masse continu. Pour les formats impériaux concernés, 0402 à 1206 inclus. Priorité au catalogue JLCPCB avec équivalences documentées avant exception. Enveloppe RFQ du 30 décembre, fichiers cyclope-p1.blend et coupe integration.blend, sans agrandissement. Maximum 100 × 29 × 16 mm hors pince. Contour initial 42 × 19 mm à vérifier en volume utile. USB par dessous, accès bilatéral aux touches, maintien antivibratoire et joints. Valider la plaque aluminium et la pâte isolante avec contrôle de pression, isolement, écart antenne, échauffement peau et cellule.
+
+USB-C 5 V avec protection ESD sur interfaces accessibles, limitation d’appel, surtension, surintensité et court-circuit avant AXP2101. Vérifier la capacité effectivement vue au branchement. Respect du courant autorisé dès la carte vierge. Pack 1S protégé avec CTN. SYS vers TPS63802 puis ESP32-S3. Rappels du bus énergie 2,2 kΩ uniquement après validation des niveaux et des retours. Points de mesure accessibles, ponts 0 Ω utiles à l’isolement et rappels 10 kΩ sur GPIO libres compatibles après revue des straps. Aucun verrou externe. La consommation de veille AXP est à mesurer sans seuil éliminatoire. Maintenir les deux heures en fonctionnement.
+
+Caméra OV3660 sans IR. Candidat [H48](../48-veille/README.md) à deux rails 2,8 V commutés et LDO cœur 1,5 V. Mesurer avant interrupteurs, vérifier après commutation sous charge, tenir RESET actif et horloge inhibée pendant les transitions. Justifier chaque chute et dissipation sur batterie, courant et température. Vérifier le sens inverse, y compris via signaux. GPIO14 SDA, 21 SCL, 12 RESET et 13 PWDN en drain ouvert, quatre rappels DOVDD commuté sans rappel 3,3 V. GPIO11 vers tampon MCLK isolant, comparer fronts à 24 MHz et les onze retours directs avec nappe. L’affectation des entrées ADC et les marges DVP restent à prouver. LED en façade près de l’objectif, RGB optionnelle, indication de charge autonome.
+
+## Conditions de passage
+
+- Avant schéma produit, prouver amorçage et arrêt avec profil usine, rebranchement, touche coincée, défaut et watchdog. Fermer les incertitudes de niveaux, énergie USB, séquencement, isolation et température par calcul, LTspice et mesures sur matériel représentatif lorsque les modèles manquent. Un modèle de seuil n’identifie pas un comportement interne inconnu.
+- Avant routage, présenter bilan monocarte, écarts, BOM à périmètre égal, coûts et disponibilité, valider empilage, jeux, antenne et ERC. Les 103 pièces et 45 références envisagées en H48 sont incomplètes. Comparer à 84/34 en P1E et 208/66 en P1G refusée. Aucun gain compté en retirant une protection.
+- Après routage, contrôler parité schéma et PCB, DRC sans liaison ouverte, règles JLCPCB, retours de courant, pistes, vias, RF et implantation 3D. Refaire les essais aux limites et la revue de risques sur la révision réelle. Aucun envoi en fabrication.
+- Essais système ESD selon IEC 61000-4-2, objectifs projet ±8 kV contact et ±15 kV air sur points applicables. Inclure décharges indirectes, charge, veille et flux actif, les deux polarités, surveillance rails et journaux, absence d’activation involontaire et contrôle après stress. Faire préciser le plan de conformité par le laboratoire.

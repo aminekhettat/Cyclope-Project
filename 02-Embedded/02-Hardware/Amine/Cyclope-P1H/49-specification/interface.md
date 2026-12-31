@@ -1,0 +1,27 @@
+# Contrat fonctionnel proposé v1
+
+## Marche, arrêt et défauts
+
+Un démarrage à froid, un branchement USB, un reset, un journal illisible ou un watchdog reviennent à un état silencieux. Avant toute instruction, les niveaux matériels inhibent caméra et sorties utilisateur. Autoriser seulement la charge sûre, son indication autonome et les contrôles minimaux. Ne jamais restaurer MARCHE depuis la flash. Vérifier cause de réveil et armement RTC. Après mise sous tension avec B1 bloqué, attendre un relâchement stable de 50 ms puis un nouvel appui. En veille avec touche tenue, sélectionner le niveau de relâchement pour éviter une boucle. Après relâchement réarmer le niveau d’appui. Tester les courses au moment de dormir.
+
+B1 maintenu 2 s demande le changement d’état une seule fois par appui. Vérifier pack, températures, AXP, rails et autorisations avant marche. En arrêt, interdire les nouvelles captures, terminer ou abandonner la transmission avec délai borné, isoler les signaux, arrêter les rails dans l’ordre qualifié, couper la radio, dormir. Une panne critique impose la mise en sécurité immédiate. Le journal et le mobile ne la retardent jamais.
+
+Confirmation vocale facultative désactivée initialement. Si activée et liaison disponible, Android demande « Voulez-vous éteindre Cyclope ? ». Après relâchement, un clic B1 confirme, B2 ou B3 annule. Après 5 s ou perte de liaison pendant la question, annuler et signaler localement. Un nouvel appui long hors liaison éteint directement. Un maintien de 8 s doit imposer le secours AXP indépendamment de la question et du firmware. Prouver ce délai, l’arrêt réel de SYS ou de EN et l’absence de reprise cyclique. Le watchdog ne remplace pas cet essai. Surveiller la progression des tâches critiques, configurer le traitement fatal des blocages et vérifier le retour sûr après reset.
+
+## Gestes et transport
+
+B1 court ouvre le menu ou valide la sélection. B2 avance et B3 recule. Prévoir des repères tactiles invariants quel que soit le côté porté. Double clic B2 et B3 disponible sans fonction imposée. Appuis longs B2 ou B3 disponibles. Accords B2+B3 courts ou longs réservés et désactivés initialement. Aucun accord avec B1. Essayer antirebond 30 ms, deuxième pression dans les 350 ms suivant le premier relâchement, accord dans les 120 ms et maintien 1 s. Retarder le simple B2/B3 jusqu’à exclusion du double. Toute action de sécurité prime. Tester l’attente perceptible avec utilisateurs et le retour non visuel hors liaison.
+
+L’ESP32 émet BUTTON_EVENT version, session, séquence, temps monotone en ms, masque B1=1 B2=2 B3=4, geste et durée en ms. Android attribue le sens applicatif. Les gestes consommés pour l’alimentation ne déclenchent aucune sélection. Session neuve à chaque connexion, dédoublonnage par session et séquence, rejet des événements anciens et purge des gestes en attente à la rupture. Pas de rejeu hors ligne. Les diagnostics ont leur propre séquence persistante et peuvent être retransmis. Tester déconnexion pendant un double et accusé perdu.
+
+## Diagnostic et assistance
+
+Capturer si possible les causes IRQ AXP avant acquittement, compléter par lecture périodique et enregistrer cause de reset ESP, défaut bus et mesures valides. Une erreur de lecture invalide le champ. Catégories P alimentation, B batterie, T thermique, C caméra, N liaison, H touches, F logiciel, M stockage et U mise à jour. Niveaux information, avertissement, erreur, critique. Chaque entrée porte version du format, identifiant de démarrage, séquence, temps relatif et UTC si synchronisée, versions HW et FW, code, gravité, mesures avec masque, répétitions et décision locale.
+
+Proposer 512 événements volatils, 4096 persistants et 128 critiques séparés de 128 octets chacun, soit 528 Kio persistants utiles hors métadonnées et réserve d’effacement. FIFO circulaires, contrôle CRC et marque de validation écrite en dernier. Répartir l’usure, agréger répétitions, conserver compteur de pertes et signaler lacunes. Durée de conservation à déterminer sur débit observé. Envoi parallèle au téléphone lié, reprise après accusé sur reconnexion sans suppression immédiate du journal. Export de support via Android sur accord explicite révocable, accès authentifié limité à cet appareil, transport chiffré, expiration et effacement. Aucun secret, image, son ou position dans le journal.
+
+## Mise à jour
+
+Authentifier l’origine, la cible, la version et la signature avant activation. Vérifier énergie, températures, espace réel et compatibilité des données. Écrire uniquement le second emplacement, reprendre ou abandonner après interruption. Conserver la version précédente et les paramètres compatibles. Au premier boot silencieux, contrôler localement mémoire, configuration, PMIC et sécurité des sorties avant validation. Aucun geste, téléphone, réseau ou démarrage caméra requis. En échec, retour automatique à la version valide. Tester interruption à chaque étape, compteur de tentatives et récupération USB sur unité vierge et provisionnée. Aucun changement irréversible de fusible pendant cette étude.
+
+Références ESP-IDF pour [OTA et retour arrière](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/system/ota.html), [watchdogs](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/system/wdts.html) et [réveil RTC](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/system/sleep_modes.html). Vérifier la version intégrée au firmware avant implémentation.

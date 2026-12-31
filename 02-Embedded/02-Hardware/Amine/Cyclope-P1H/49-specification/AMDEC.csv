@@ -1,0 +1,23 @@
+ID;Fonction;Cause;Effet;Prévention et détection;Injection;État
+R01;F1;Profil charge par défaut inadapté;Courant excessif avant firmware;Qualifier source et CTN avec limitation autonome;Carte vierge sur hôte faible et pack froid;Bloquant
+R02;F2;Chute SYS en émission;Reset répété;Surveillance PG et inhibition au défaut;Échelon et débranchement;Bloquant
+R03;F3;Retour par ligne DVP;Alimentation parasite du capteur;Isoler et vérifier niveaux aux deux extrémités;Un domaine absent puis toutes transitions;Bloquant
+R04;F4;Rejeu après coupure;Scène périmée annoncée;Séquence horodatage et péremption;Retard puis reconnexion;Ouvert
+R05;F5;Sonde décollée ou tâche figée;Échauffement peau ou pack;Contrôle indépendant et plausibilité;Charge radio à chaud avec faute sonde;Bloquant
+R06;F6;Gonflement et vibration;Compression cellule ou perte de visée;Chaîne de cotes et retenue;Gabarit maximum puis vibration et pluie;Bloquant
+R07;F7;PWRON inopérant ou redémarrage;Impossibilité d’arrêt ou réveil subi;Qualifier profil PMIC et EN en défaut CPU;B1 maintenu puis USB répété;Bloquant
+R08;F8;Repères inversés suivant port;Commande involontaire;Repère central et retour non visuel;Essai bilatéral mobile absent;Ouvert
+R09;F9;Décharge sur boîtier ou USB;Reset ou dommage latent;TVS et retour masse court puis contrôle fonctionnel;Décharges directes et indirectes en charge et veille;Bloquant
+R10;F10;Rebond ou double ambigu;Sélection multiple;Fenêtre de décision et priorité B1;Stimuli aux limites;Ouvert
+R11;F11;Ancienne session acceptée;Commande fantôme;Purge et dédoublonnage;Perte ACK et reconnexion;Ouvert
+R12;F12;IRQ acquittée trop tôt;Cause perdue;Lire contexte et masque de validité;I2C muet pendant défaut;Ouvert
+R13;F13;Écriture interrompue;Historique incohérent;CRC et validation finale puis reconstruction;Coupure sur chaque écriture;Ouvert
+R14;F14;Autorisation périmée;Fuite de diagnostics;Limiter accès et durée;Révoquer pendant export;Ouvert
+R15;F15;Image mauvaise cible;Module inutilisable;Signature et compatibilité avant activation;Image incompatible et coupure;Bloquant
+R16;F16;Validation prématurée;Boucle au démarrage;Retour à la version valide;Reset pendant autotest;Bloquant
+R17;F17;Confusion des droits;Commande ou mise à jour non autorisée;Séparer support et publication;Refuser jeton expiré ou autre unité;Bloquant
+R18;F18;Initialisation GPIO tardive;Caméra active avant décision;Inhibition matérielle par défaut;CPU maintenu en reset;Bloquant
+R19;F1;Capacité amont excessive;Chute USB et déconnexion;Budget de charge et limitation active;Branchement à chaud deux orientations;Bloquant
+R20;F2;Court-circuit ou surtension;Dommage carte ou batterie;Isoler le défaut et limiter énergie;Charge électronique et source limitée;Bloquant
+R21;F3;Chute après interrupteur;Image fausse ou capteur hors plage;Contrôle avant et après sous charge;Rampe lente et perte rail;Bloquant
+R22;F7;Contact humide;Appui permanent ou faux départ;Étanchéité et réarmement après relâchement;Fuite puis appui bloqué;Bloquant
