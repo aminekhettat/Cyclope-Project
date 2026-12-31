@@ -1,0 +1,54 @@
+* HCS08 single channel representative of three EN sharing VALID
+.step param test 0 8 1
+.step param supply list 3.16 4.8
+.step param corner 0 3 1
+.param weak=if(corner>1,1,0)
+.param vt=if(mod(corner,2),.75,.3)
+.param high=if(weak,3.135,3.465)
+.param sink=if(weak,3u,-3u)
+* SYS active, ESP supply retained. INH falls during use, rises for forced stop.
+V33 v33 0 {high}
+Vinh bus 0 PWL(0 {supply-.1} 20u {supply-.1} 20.01u .1 100u .1 100.01u {supply-.1})
+Rout bus gate {if(test==6,1T,if(weak,250,50))}
+Cgs gate 0 {if(weak,350p,500p)}
+Cgd gate valid {if(weak,20p,29p)}
+Cds valid 0 {if(weak,98p,140p)}
+Rgate gate 0 80Meg
+M301 valid gate 0 0 qmos W=1u L=1u
+.model qmos NMOS(Level=1 Vto={vt} Kp=12 Rd=.01 Rs=.01 Is=1p)
+Ropen valid v33 {if(test==1,1T,10100)}
+Rfail valid 0 {if(test==2,1,1T)}
+Rwire valid v33 {if(test==3,100,1T)}
+Cinput valid 0 25p
+Bload valid 0 I=sink*limit(V(valid),0,1)
+* GPIO rises, floats on reset or remains high during FOFF
+Vreq gpio 0 pulse(0 {high} 55u 5n 5n 200u 2m)
+Vreset rst 0 pulse(1 0 70u 10n 10n 170u 1m)
+Boe oe 0 V=if(test==4,V(rst),if(test==5,0,1))
+Sdrv gpio pin oe 0 drv
+.model drv SW(Ron=50 Roff=1T Vt=.5)
+Rpd pin 0 {if(test==7,1T,10100)}
+Cpin pin 0 25p
+Bi 0 pin I=if(test==7,1u,0)
+* Schmitt input abstraction, 0.25/0.70 VCC; gate model only in rated range
+.model h SW(Ron=20 Roff=1T Vt={high*.475} Vh={high*.225})
+S1 v33 mid valid 0 h
+S2 mid out pin 0 h
+Rmid mid 0 100k
+Rout2 out 0 100k
+Bgate d 0 V=if(V(out)>1,high,0)
+Rdrive d en 100
+Cen en 0 25p
+Rin en 0 500k
+Rbridge en v33 {if(test==8,50,1T)}
+.save V(en) V(valid) V(bus) V(pin) I(V33) I(Rout)
+.tran 0 150u 0 10n
+.meas tran pre max V(en) from=1u to=50u
+.meas tran start find V(en) at=65u
+.meas tran afterreset find V(en) at=90u
+.meas tran off max V(en) from=101u to=150u
+.meas tran gatepeak max I(Rout) from=90u to=105u
+.meas tran highvalid find V(valid) at=65u
+.meas tran lowvalid find V(valid) at=110u
+.meas tran current find -I(V33) at=110u
+.end

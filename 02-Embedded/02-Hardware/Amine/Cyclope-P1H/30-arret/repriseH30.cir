@@ -1,0 +1,20 @@
+* Shutdown followed by fast return of supply in OFF condition, EN capacitor charged
+.step param waitoff list 100u 1m 5m 10m 20m 50m 100m 200m
+.step param cn list 100p 282n 564n 600n 1200n
+.step param scenario 0 3 1
+.param s=if(mod(scenario,2),4.8,3.16)
+.param rise=if(scenario>=2,1m,5u)
+.param resume=2m+waitoff
+Vsys sys 0 PWL(0 {s} 2m {s} 2.001m 0 {resume} 0 {resume+rise} {s})
+* Below 2 V worst unqualified gate follows SYS; above it returns to OFF
+Bdrive drive 0 V=if(time<2m,V(sys)-.1,if(V(sys)<2,V(sys),.1))
+R89 drive en 158400
+R85 en 0 138370
+Ileak 0 en 1u
+Cen en 0 {cn}
+.tran 0 {resume+rise+3m} 0 5u
+.meas tran charge find V(en) at=1.99m
+.meas tran residual find V(en) at={resume}
+.meas tran peak max V(en) from={resume+.8*rise} to={resume+rise+3m}
+.meas tran fresh find V(en) at={resume+rise+1m}
+.end

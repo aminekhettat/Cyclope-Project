@@ -63,3 +63,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H28 · GPIO, rappels caméra et nomenclature monocarte](28-budget/README.md)
 
 [H29 · Isolation DVP, injections et conflit du modèle TI](29-isolation/README.md)
+
+[H30 · Arrêt anticipé des alimentations caméra et risque de reprise](30-arret/README.md)

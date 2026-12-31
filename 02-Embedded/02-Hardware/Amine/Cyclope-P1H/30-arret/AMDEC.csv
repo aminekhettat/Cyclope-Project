@@ -1,0 +1,9 @@
+Mode;Effet;Disposition à vérifier;Critère et preuve;État
+C302 chargé et perte SYS;EN encore haut au retour et démarrage sans geste;isoler la mémoire de délai de la décision de départ;aucune impulsion EN au retour avant nouvel appui sur rampe USB et batterie;ouvert bloquant
+Arrêt non anticipé;injection par caméra et excès VOUT sur VIN;inhiber puis décharger pendant V33 valide;mesurer aux trois LDO et aux quinze fils du module sur les pires chutes;ouvert bloquant
+Q301 ou R301 ouvert;VALID haut et absence de coupure matérielle;autorisation à sécurité positive;défaut simple provoquant arrêt sans réarmement;ouvert
+Court sur une entrée EN;rail isolé encore actif;contrôle aval de chaque rail;arrêt matériel et absence de retour vers les autres rails;ouvert
+GPIO en haute impédance;transition trop lente en LVC et commande parasite;Schmitt et 10 kΩ séparés;absence d’impulsion même au reset avec USB et ROM vierge;ouvert
+Perte V33 avant SYS;U301 sous 2 V pendant la chute;vérifier états réels et décharge indépendante du firmware;tester chute locale et recalage séquence complète;ouvert
+Inhibition simultanée;ordre de coupure du module non garanti;garder la séquence logicielle et qualifier la panne franche;chronogrammes RESETB PWDN MCLK et tensions aux broches;ouvert
+ESD sur bouton ou USB;déclenchement ou réarmement intempestif;vérifier verrou et niveau EN résiduel;essais système IEC 61000-4-2 avec surveillance des rails;ouvert

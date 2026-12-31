@@ -1,0 +1,63 @@
+* Shutdown timing, common source V33. TI TLV755 models from H15.
+.include TLV75515P_TRANS.lib
+.include TLV75528P_TRANS.lib
+.step param test list 0 1 2 3
+.step param cap list 1u 10u
+.param run=0
+.step param fast list 0 1
+.param corner=0
+* 0 no inhibit, 1 inhibit only, 2/3/4 with hold, 5 local short and recovery
+.param delay=table(test,0,4m,1,10m,2,10m,3,10m)
+.param drop=7m+delay
+.param fall=if(fast,2u,200u)
+Vbus source 0 PWL(0 3.3 {drop} 3.3 {drop+fall} 0 {drop+fall+1m} 0 {drop+fall+1.01m} 3.3)
+Rin source bus .04
+Cin bus 0 3u Rser=10m
+Vpilot permit 0 PWL(0 1 7m 1 7.00001m 0)
+Vrun active 0 {run}
+Vrf rf 0 0
+Vio reqio 0 pulse(0 1 0.1m 5n 5n 30m 60m)
+Beio eio 0 V=V(reqio)*if(test==2,if(time<13m,1,0),if(test==3,1,V(permit)))*V(bus)
+Va reqa 0 pulse(0 1 2.1m 5n 5n 30m 60m)
+Bea ea 0 V=V(reqa)*if(test==2,if(time<10m,1,0),V(permit))*V(bus)
+Vd reqd 0 pulse(0 1 4.1m 5n 5n 30m 60m)
+Bed ed 0 V=V(reqd)*V(permit)*V(bus)
+Xio bus eio active rf io lio channel28 params: load=6m
+Xa bus ea active rf ana lana channel28 params: load=28m
+Xd bus ed active rf core lcore channel15 params: load=64m
+.subckt channel15 bus en act rf pin local params: load=64m
+Xreg en 0 bus local nc TLV75515P_TRANS
+Rnc nc 0 1T
+Cout local 0 {cap} Rser=10m
+Rpath local pin {if(corner,.25,.08)}
+Cfpc pin 0 100n Rser=20m
+Bload pin 0 I=limit(V(pin)/.5,0,1)*(20u+(load*(1+.25*V(rf))-20u)*V(act))
+.ends
+.subckt channel28 bus en act rf pin local params: load=64m
+Xreg en 0 bus local nc TLV75528P_TRANS
+Rnc nc 0 1T
+Cout local 0 {cap} Rser=10m
+Rpath local pin {if(corner,.25,.08)}
+Cfpc pin 0 100n Rser=20m
+Bload pin 0 I=limit(V(pin)/.5,0,1)*(20u+(load*(1+.25*V(rf))-20u)*V(act))
+.ends
+
+* Maximum potential difference at connector with no artificial clamps
+.save V(lio) V(lana) V(lcore) V(bus) V(io) V(ana) V(core) I(Vbus)
+.tran 0 20m 0 2u
+.options method=gear plotwinsize=0
+.meas tran live find V(core) at=6.9m
+.meas tran io0 find V(io) at={drop}
+.meas tran a0 find V(ana) at={drop}
+.meas tran d0 find V(core) at={drop}
+.meas tran ioex max V(io,bus) from=7m to=20m
+.meas tran aex max V(ana,bus) from=7m to=20m
+.meas tran dex max V(core,bus) from=7m to=20m
+.meas tran restart find V(core) at=19.9m
+.meas tran localio max V(lio,bus) from=7m to=20m
+.meas tran leftio find V(lio) at={drop}
+.meas tran localana max V(lana,bus) from=7m to=20m
+.meas tran leftana find V(lana) at={drop}
+.meas tran localcore max V(lcore,bus) from=7m to=20m
+.meas tran leftcore find V(lcore) at={drop}
+.end

@@ -1,0 +1,29 @@
+* Enable divider H27, fall/turn-on corners, release of a GPIO on reset
+.step param cn list 100p 100n 470n 1u
+.step param corner 0 7 1
+.step param supply list 3.16 3.7 4.8
+.param ru=160k*if(corner<4,.99,1.01)
+.param rd=137k*if(mod(corner,4)<2,.99,1.01)
+.param il=if(mod(corner,2)<1,1u,-1u)
+.param tol=if(corner<4,1.2,.6)
+Vdrive source 0 PWL(0 .1 2m .1 2.00001m {supply-.1} 402m {supply-.1} 402.00001m .1)
+Rout source pilote 100
+R89 pilote en {ru}
+R85 en 0 {rd}
+Ileak 0 en {il}
+Cdelay en 0 {cn*tol}
+* IO switched from driven high to high impedance
+Vgpio src 0 3.3
+Vrun run 0 PULSE(1 0 1m 1n 1n 2 4)
+Sgpio src pin run 0 contact
+.model contact SW(Ron=50 Roff=1T Vt=.5)
+Rpd pin 0 10k
+Cpin pin 0 {if(corner<4,5p,25p)}
+.tran 0 800m 0 50u
+.meas tran startup trig V(source) val=1 rise=1 targ V(en) val=1.13 rise=1
+.meas tran hold trig V(source) val=1 fall=1 targ V(en) val=1.03 fall=1
+.meas tran stop trig V(source) val=1 fall=1 targ V(en) val=.97 fall=1
+.meas tran slower trig V(pin) val=2 fall=1 targ V(pin) val=.8 fall=1
+.meas tran hi find V(en) at=401.99m
+.meas tran lo find V(en) at=799.99m
+.end
