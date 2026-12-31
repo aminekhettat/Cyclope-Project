@@ -1,0 +1,22 @@
+P1G F3 lines 0 HREF, 1 VSYNC, 2 HREF old, 3 XCLK new, 4 PCLK
+.step param path 0 4 1
+.step param vio list 1.8 2.8
+.step param drive list 18 42
+.step param edge list .5n 2n
+.step param load list 5p 15p
+.step param flex list 10 40
+.step param z list 40 60
+.param vias=table(path,0,0,1,2,2,0,3,2,4,2)
+.param mm=table(path,0,4.195584,1,8.466295,2,4.254163,3,7.676346,4,7.807716)+vias
+Vsig src 0 PULSE(0 {vio} 1n {edge} {edge} 10n 30n)
+Rdrv src tx {drive}
+Tfirst tx 0 j 0 Z0={if(path==9, z,if(path==3,z,65))} Td={if(path==9,mm,if(path==3,mm,flex))*6p}
+Cvia j 0 {vias*.4p+1p}
+Tlast j 0 rx 0 Z0={if(path==9,65,if(path==3,65,z))} Td={if(path==9,flex,if(path==3,flex,mm))*6p}
+Cpin rx 0 {load}
+Rpd rx 0 {if(path==9,10k,if(path==3,10k,288k))}
+.meas tran high MAX V(rx)
+.meas tran low MIN V(rx)
+.meas tran delay TRIG V(src) VAL={vio*.5} RISE=1 TARG V(rx) VAL={vio*.5} RISE=1
+.tran 0 22n 0 4p
+.end

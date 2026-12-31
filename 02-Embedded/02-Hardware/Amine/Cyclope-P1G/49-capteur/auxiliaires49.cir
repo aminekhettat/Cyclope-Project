@@ -1,0 +1,31 @@
+P1G F3 F8 open drain sensitivity, no active acceleration. AVDD all branches upper length.
+.step param rev list 48 49
+.step param capa list 40p 100p 250p 400p
+.step param k list .99 1.01
+.step param cmm list .1p .25p
+.step param ep list 25 35
+.step param hot list 1 1.1965
+.param lenb=if(rev==48,53.502038,53.61417)+6
+.param lenc=if(rev==48,17.612489,17.612489)+3
+.param lena=if(rev==48,20.686753,20.707464)
+VDD v 0 3.3
+VIO i 0 1.8
+Vclock ctl 0 PWL(0 1 1u 1 1.001u 0)
+R109 v bat {2200*k}
+R308 i cs {4700*k}
+Cbus bat 0 {capa+lenb*cmm}
+Ccs cs 0 {capa+lenc*cmm}
+Sbus bat 0 ctl 0 drain
+Scs cs 0 ctl 0 drain
+.model drain SW(Ron=100 Roff=100G Vt=.5)
+.meas tran tb TRIG V(bat) VAL=.99 RISE=1 TARG V(bat) VAL=2.31 RISE=1
+.meas tran tc TRIG V(cs) VAL=.54 RISE=1 TARG V(cs) VAL=1.26 RISE=1
+Vldo reg 0 2.772
+Rout reg src .15
+C206 src 0 1.1u
+Rcu src j {(.01724*lena/(.18*ep*.8)+4*.01724/(pi*.15*18))*hot}
+Icam j 0 PWL(0 .001 1u .001 2u .056 6u .056 7u .001)
+.meas tran drop FIND V(src,j) AT=5u
+.meas tran creux MIN V(j) FROM 1u TO 6u
+.tran 0 9u 0 3n
+.end
