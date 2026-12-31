@@ -64,3 +64,5 @@ Pour V1, V7, V9 et V18, [H67](../67-usb-esp/README.md) distingue ROM, Serial/JTA
 Pour V1, V7, V9 et V18, [H68](../68-isolement-usb/README.md) demande de mesurer le retrait depuis le contact physique jusque sur l’entrée logique et de relever séparément le courant inverse pendant la décharge lente.
 
 Pour V6 et V9, [H69](../69-surface/README.md) impose de contrôler les espaces entre caractères et de réserver les mentions produit et chaque repère sur les deux faces disponibles. Toute renumérotation doit rester cohérente du schéma aux rapports de test.
+
+Pour V1, V3, V6, V8 et V9, [H70](../70-acces-marquage/README.md) vérifie la projection des accès, le repérage des premières pastilles de J2 et J3 et les distances bouton–TVS. Réserver les repères en même temps que les composants.

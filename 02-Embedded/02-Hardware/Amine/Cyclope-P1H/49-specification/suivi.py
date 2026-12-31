@@ -5,6 +5,7 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
+ 'H70':('70-acces-marquage','diagnostic.svg','positions.csv','esd.csv','orientation.csv','budget.csv','sondes.csv','drc.csv','marquage.csv','faisceau.csv'),
  'H69':('69-surface','contour.csv','largeurs.csv','gerber.csv','correspondance.csv','empreintes.csv'),
  'H68':('68-isolement-usb','iso.csv','limites.csv','verification.txt','reperes.csv','traces.py','essais.py'),
  'H67':('67-usb-esp','audit.csv','partage.csv','partageRC.csv','bilan.csv','tests.txt','verification.txt','serigraphie.csv'),
@@ -37,6 +38,7 @@ for n in range(1,19):
  if n in (1,7,9,18):labels[n]+=' H67'
  if n in (1,7,9,18):labels[n]+=' H68'
  if n in (6,9):labels[n]+=' H69'
+ if n in (1,3,6,8,9):labels[n]+=' H70'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]
 for label,(folder,*files) in mapping.items():
