@@ -16,3 +16,19 @@ H52-2;F13;52-maintenance/AMDEC.csv;Rafale de défauts;Ouvert
 H52-3;F15;52-maintenance/AMDEC.csv;Taille ou version incompatible;Ouvert
 H52-4;F16;52-maintenance/AMDEC.csv;Retour à un schéma NVS incompatible;Bloquant
 H52-5;F18;52-maintenance/AMDEC.csv;Firmware historique chargé sur mauvais PCB;Bloquant
+H53-1;F9;53-integration/AMDEC.csv;Repères Fab absents du Gerber blanc;Bloquant
+H53-2;F9;53-integration/AMDEC.csv;Pointe décalée ou contact voisin;Ouvert
+H53-3;F3;53-integration/AMDEC.csv;R33 retirée et entrée flottante;Bloquant
+H53-4;F3;53-integration/AMDEC.csv;Ajout de dérivation sur horloge;Ouvert
+H53-5;F9;53-integration/AMDEC.csv;Mauvaise table de montage;Ouvert
+H54-1;F8;54-configurations/AMDEC.csv;R33 et R34 montées;Ouvert
+H54-2;F8;54-configurations/AMDEC.csv;R34 absente en produit;Ouvert
+H54-3;F9;54-configurations/AMDEC.csv;TX du banc actif sans V33;Bloquant
+H54-4;F9;54-configurations/AMDEC.csv;UART activé au lieu de GPIO44;Ouvert
+H54-5;F3;54-configurations/AMDEC.csv;RESETB relâché après défaut;Bloquant
+H55-1;F7;55-secours/AMDEC.csv;EN coupé brièvement mais V33 retenu;Bloquant
+H55-2;F2;55-secours/AMDEC.csv;PG indéfini avec SYS en défaut;Bloquant
+H55-3;F9;55-secours/AMDEC.csv;TP4 mis à la masse par outil de programmation;Bloquant
+H55-4;F3;55-secours/AMDEC.csv;Perte de commande pendant reset;Bloquant
+H55-5;F2;55-secours/AMDEC.csv;Réaffectation prématurée de U81;Bloquant
+H55-6;F7;55-secours/AMDEC.csv;EN bas avec PG encore haut à 549 µs dans H50;Bloquant

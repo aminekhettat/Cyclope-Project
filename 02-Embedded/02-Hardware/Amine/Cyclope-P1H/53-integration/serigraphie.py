@@ -27,8 +27,7 @@ for row in read('instrumentation.csv'):
   for key,signal in zip(ids,row['Signal'].split(),strict=True):
    assert key not in tests
    tests[key]=signal
-assert tests['TP1']=='UART_RX'
-tests['TP1']='TP1_RX'
+assert tests['TP1']=='TP1_RX'
 assert set(tests)=={'TP'+str(i) for i in range(1,31)}
 assert len(set(mapping.values()))==len(source) and not set(tests)&used
 rows=[['Classe','Inscription','Largeur_mm','Hauteur_mm','Surface_mm2']]

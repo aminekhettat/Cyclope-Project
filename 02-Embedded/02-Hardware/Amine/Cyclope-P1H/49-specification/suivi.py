@@ -5,10 +5,17 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
- 'H50':('50-boutons','gestes.csv','statique.csv','marges.csv','avance.csv'),
+ 'H50':('50-boutons','gestes.csv','statique.csv','marges.csv','convertisseur.csv','chronologie.csv'),
  'H51':('51-interruption','irq.csv','bouton.csv','injections.csv','parite.csv','budget.csv','p1e-erc.rpt','p1e-drc.rpt'),
- 'H52':('52-maintenance','bilan.txt','ota.csv','retour.csv')}
+ 'H52':('52-maintenance','bilan.txt','ota.csv','retour.csv'),
+ 'H53':('53-integration','branches.csv','textes-courts.csv','plan-sondes.csv','acces.csv'),
+ 'H54':('54-configurations','serigraphie.csv','robuste.csv','front.csv','erc.rpt','drc.rpt','catalogue.csv'),
+ 'H55':('55-secours','coupure.csv','decharge.csv','budget.csv')}
 labels={1:'H51',2:'H50 H51',3:'H52',7:'H50 H51',8:'H50 H51',9:'H51 H52',10:'H50 H51',11:'H50',12:'H51 H52',13:'H52',15:'H52',16:'H52',18:'H51 H52'}
+for n in range(1,19):
+ labels[n]=(labels.get(n,'')+' H53').strip()
+ if n in (3,8,9,10):labels[n]+=' H54'
+ if n in (2,3,7,9,18):labels[n]+=' H55'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]
 for label,(folder,*files) in mapping.items():

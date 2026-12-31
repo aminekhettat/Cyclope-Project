@@ -31,6 +31,6 @@ Chaque composant, emplacement facultatif compris, et chaque point de test reçoi
 
 ## Revues après établissement des exigences
 
-Consulter [le suivi des 18 essais](suivi.csv) et [les risques associés à H50–H52](risques-complementaires.csv), régénérés par python3 suivi.py. Les risques supplémentaires précisent les mécanismes de défaillance déjà recensés. Les nombres de lignes des différents registres ne s’additionnent pas pour mesurer le risque.
+Consulter [le suivi des 18 essais](suivi.csv) et [les risques associés à H50–H55](risques-complementaires.csv), régénérés par python3 suivi.py. Les risques supplémentaires précisent les mécanismes de défaillance déjà recensés. Les nombres de lignes des différents registres ne s’additionnent pas pour mesurer le risque.
 
 La [voie native AXP](../51-interruption/README.md) est prioritaire pour vérification sur banc. Le [partage par diode](../50-boutons/README.md) est un comparatif. Le [journal et le repli OTA](../52-maintenance/README.md) sont des modèles de référence à porter sur la cible. Aucun de ces essais ne ferme une exigence système à lui seul.

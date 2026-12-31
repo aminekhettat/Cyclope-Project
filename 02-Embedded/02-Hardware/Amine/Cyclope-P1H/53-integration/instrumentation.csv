@@ -1,6 +1,6 @@
 Fonction;Repère ou accès;Type;Signal;Disposition et justification
-F9;TP1 TP2;P1E à revoir;UART_RX UART_TX;Ne pas connecter une sortie UART externe si GPIO44 reçoit BTN2. Vérifier USB natif en priorité
-F9;TP3 TP4;P1E;BOOT ESP_EN;Accès simultané avec GND, effacement ou récupération autorisés uniquement
+F9;TP1 TP2;H54;TP1_RX UART_TX;TP1 isolé en produit. Service R33 montée et R34 absente, TX du banc par 1 kΩ. USB natif prioritaire
+F9;TP3 TP4;H55;BOOT ESP_EN;TP3 pour le mode ROM. Si U81 pilote CHIP_PU en push-pull, TP4 est une sonde seule. Commander le reset via TP24
 F2;TP5 TP6;P1E;V33 GND;Mesurer au module avec masse adjacente
 F7;TP7;P1E;PWRON;Mesurer appui et blocage sans polariser VINT depuis le banc
 F8;TP8 TP9;P1E;BTN2 BTN3;Injection par contact sec après contrôle des niveaux
@@ -9,12 +9,12 @@ F1;TP12 TP13;P1E;BAT VSYS;Mesurer chute du chemin de puissance et courant sur fa
 F3;TP14 TP15 TP16 TP17;P1E;VIO V28 V15 GND;Au plus près du connecteur, comparer aux tensions réelles bout de nappe
 F12;TP18 TP19 TP20;P1E renommée;PMIC_SDA PMIC_SCL IRQ;Contrôler fronts du bus et acquittement IRQ sans rappel ajouté par le banc
 F8;TP21;P1E;LED_CMD;Vérifier indication autonome puis restitution de commande au logiciel
-F7;TP22 TP23 TP24;Proposé;PWROK V33_EN PG;Capturer alimentation, arrêt forcé et réinsertion USB, vérifier capacité de la sonde
+F7;TP22 TP23 TP24;Proposé;PWROK V33_EN PG;Capturer alimentation et arrêt forcé. TP24 peut commander MR en drain ouvert dans H55. Contrôler sa capacité
 F3;TP25 TP26 TP27;Proposé;CAM_IO_PRE CAM_A_PRE CAM_D_IN;Mesurer les sources en amont et corréler aux trois sorties surveillées
 F5;TP28 TP29 TP30;Proposé;BAT_TS SKIN_TS THERM_INHIBIT;Vérifier le diagnostic de sonde et l’inhibition indépendante, sans modifier le biais
 F1;Accès J1;Connecteur instrumenté;CC1 CC2 USB_DP USB_DM;Utiliser une fiche de test dans les deux sens sans ajouter de dérivation USB
 F3;Accès J2;Adaptateur de validation externe;PCLK D0 D1 D2 D3 D4 D5 D6 D7 HREF VSYNC;Mesurer au récepteur avec capacité de sonde connue et refaire le contrôle sans adaptateur
 F3;R32;0 Ω monté à réexaminer;MCLK;Déplacer après tampon au plus près de sa sortie, permettre isolation ou amortissement série après mesure des fronts
-F3;R33;0 Ω monté à réexaminer;RESET;Ouvrir pour injection à drain ouvert sur banc, garder une inhibition sûre avant tout essai alimenté
+F9;R33;0 Ω non montée en produit;TP1_RX GPIO44;Monter seulement en maintenance après retrait de R34. Le reset caméra reste direct
 F7;R89;10 kΩ conditionnel;PWROK V33_EN;Retirer pour isoler PWROK et piloter EN par le banc avec R85 présent. Ne jamais court-circuiter les protections
 F12;R6;4,7 kΩ conditionnel;IRQ;Tester deux populations exclusives de la source du rappel seulement après validation des domaines

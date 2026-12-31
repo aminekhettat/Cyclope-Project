@@ -64,28 +64,4 @@ for r in csv.DictReader(open('instrumentation.csv'),delimiter=';'):
 assert existing<=planned.keys()
 assert len(planned)==30
 for r in points[1:]:
- assert planned[r[0]]=={'SDA':'PMIC_SDA','SCK':'PMIC_SCL'}.get(r[1],r[1])
-target=[r for r in labels[:1]+labels[1:] if r[0] not in ('Point','Signal')]
-for name,signal in planned.items():
- for cat,s in [('Point',name),('Signal',signal)]:
-  w,h=dims(s)
-  target.append([cat,s,round(w,4),round(h,4),round(w*h,4)])
-write('textes-cible.csv',target)
-total=sum(r[-1] for r in target[1:])
-print('Cible étudiée',len(planned),'points',round(total,2),'mm2 de cadres soit',round(100*total/(42*19*2),1),'% du brut double face')
-short={
-'UART_RX':'RX','UART_TX':'TX','ESP_EN':'EN','PWRON':'PON','BTN2':'B2','BTN3':'B3',
-'PMIC_SDA':'SDA','PMIC_SCL':'SCL','LED_CMD':'LED','PWROK':'POK','V33_EN':'EN33',
-'CAM_IO_PRE':'IOIN','CAM_A_PRE':'AIN','CAM_D_IN':'DIN','BAT_TS':'TSB','SKIN_TS':'TSP',
-'THERM_INHIBIT':'TINH'}
-alias={s:short.get(s,s) for s in set(planned.values())}
-assert len(set(alias.values()))==len(alias)
-text=[['Repère','Signal','Nom court','Inscription','Surface_mm2']]
-base=sum(r[-1] for r in target[1:] if r[0] in ('Composant','Produit'))
-for name,signal in planned.items():
- s=name+' '+alias[signal]
- w,h=dims(s)
- text.append([name,signal,alias[signal],s,round(w*h,4)])
-write('legende.csv',text)
-compact=base+sum(r[-1] for r in text[1:])
-print('Option courte',round(compact,2),'mm2 soit',round(100*compact/(42*19*2),1),'% du brut double face')
+ assert planned[r[0]]=={'UART_RX':'TP1_RX','SDA':'PMIC_SDA','SCK':'PMIC_SCL'}.get(r[1],r[1])
