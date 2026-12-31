@@ -1,0 +1,31 @@
+* Forced upstream collapse, separate added reverse branch for sensitivity only
+.include triple15.lib
+.step param scen 0 3 1
+.step param charge list 80 100k
+.step param rev list 0 1 2
+.step param nominal list 2.8 2.85
+.param fall=table(scen,0,2u,1,2u,2,200u,3,200u)
+.param kill=table(scen,0,1.4m,1,2m,2,2m,3,2.3m)
+Vsrc src 0 PWL(0 3.3 2m 3.3 {2m+fall} 0)
+Rsrc src bus .12
+Cin bus 0 1u Rser=30m
+Vmon bus in 0
+Ven en 0 PWL(0 0 20u 0 21u 3.3 {kill} 3.3 {kill+1u} 0)
+Xreg in 0 en nc out TPS7A20_ADJ_TRANS PARAMS: V_out={nominal}
+Rnc nc 0 1T
+Cout out 0 1u Rser=20m
+Rline out load .08
+Cfpc load 0 100n Rser=20m
+Rl load 0 {charge}
+Dback out db diode
+.model diode D(Is=10p N=1 Rs=.1)
+Rback db in {table(rev,0,1T,1,.5,2,3)}
+.tran 0 2.65m 0 250n
+.options method=gear reltol=.002
+.save V(bus) V(out) V(load) I(Vmon) I(Rback)
+.meas tran active FIND V(load) at=1.39m
+.meas tran vmax MAX V(out,bus) from=1.999m to=2.64m
+.meas tran peak MAX -I(Vmon) from=1.999m to=2.64m
+.meas tran ext MAX I(Rback) from=1.999m to=2.64m
+.meas tran rest FIND V(load) at=2.64m
+.end

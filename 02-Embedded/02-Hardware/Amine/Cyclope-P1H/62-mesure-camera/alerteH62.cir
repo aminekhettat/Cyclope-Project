@@ -1,0 +1,32 @@
+* Isolated IO sag, V33 and core still valid. Low limit on a programmed x4 UV trip. Release after recovery.
+.include logique62.inc
+.step param corner list 0 7
+.step param uv list 2.72 2.74
+.step param latency list 750n 5u
+.step param ramp list 2u 10u 100u
+.step param ligne list .08 .294212
+.param rp=1515 rg=1000
+.param trip=uv*.994
+.param ta=14m+ramp*(2.8-trip)/.12+latency
+Vloc sense 0 PWL(0 2.8 14m 2.8 {14m+ramp} 2.68 14.15m 2.68 14.16m 2.8)
+Rline sense v {ligne}
+Icamera v 0 12.8m
+Ven en 0 3.3
+Vgo go 0 PWL(0 0 100u 0 100.002u 3.3 120u 3.3 120.002u 0 12m 0 12.000002m 3.3 12.1m 3.3 12.100002m 0)
+V12 g12 0 0
+V13 g13 0 1
+Valarm alarm 0 PWL(0 0 {ta} 0 {ta+1n} 1 14.17m 1 14.170001m 0)
+.tran 0 14.25m 0 5u
+.save V(clr) V(data) V(v) V(pwd) V(clk) V(rst) V(sense) V(alarm)
+.meas tran ir FIND V(rst) at=13.98m
+.meas tran ip FIND V(pwd) at=13.98m
+.meas tran ic FIND V(clk) at=13.98m
+.meas tran ia FIND V(v) at=13.98m
+.meas tran tr WHEN V(rst)=.54 FALL=last TD=13.99m
+.meas tran tp WHEN V(pwd)=2.16 RISE=last TD=13.99m
+.meas tran tc WHEN V(clk)=.54 FALL=last TD=13.99m
+.meas tran td WHEN V(v)=2.7 FALL=1 TD=13.99m
+.meas tran rn MAX V(rst) from=14.18m to=14.24m
+.meas tran pn MIN V(pwd) from=14.18m to=14.24m
+.meas tran cn MAX V(clk) from=14.18m to=14.24m
+.end

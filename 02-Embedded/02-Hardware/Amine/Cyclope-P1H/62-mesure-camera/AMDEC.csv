@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F2;V33 sous la condition de précision du LDO;Régulation hors garantie malgré des mesures correctes;Vérifier au plus près des entrées en émission radio et limiter le fonctionnement caméra au domaine qualifié;Ouvert
+F3;Chute dans la nappe invisible au superviseur;DVDD hors plage avant alarme;Mesurer le chemin complet alimentation et retour à chaud avec contact et vibrations;Ouvert
+F7;Effondrement V33 avec sorties chargées;Courant inverse dans les LDO;Mesurer le courant individuel et vérifier la décharge avant perte de source;Ouvert
+F18;Échelle ou seuil usine conservé;Alarme permanente ou protection absente;Maintenir EN bas pendant BIST configuration et relecture puis injecter un défaut sur chaque voie;Ouvert
+F3;Creux plus rapide que la détection;Signaux actifs alors que DOVDD est insuffisant;Mesurer le délai réel avec petite excursion et charge maximale jusqu’à inhibition des broches;Ouvert
+F7;Relâchement NIRQ pendant défaut ou reset;Reprise intempestive;Interdire les nouveaux fronts et injecter reset du superviseur en capture puis pendant la charge seule;Ouvert

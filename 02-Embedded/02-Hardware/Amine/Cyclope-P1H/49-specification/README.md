@@ -48,3 +48,5 @@ Pour V2, V3, V7 et V18, [H59](../59-inhibition/README.md) évalue un repli maté
 Pour V2, V3, V7 et V18, [H60](../60-autorisation/README.md) distingue la perte de commande de celle du rail physique. Toute perte de validité doit annuler les autorisations de capture. Exiger une nouvelle séquence complète après rétablissement des tensions. Le [contrat des deux fronts](../60-autorisation/interface.md) demeure expérimental.
 
 Pour V2, V3, V7 et V18, [H61](../61-surveillance-camera/README.md) impose de démontrer que la détection précède la sortie de plage tout en permettant le démarrage au minimum en charge. La détection des pertes franches ne suffit pas. Le [contrat des temporisations](../61-surveillance-camera/interface.md) est une hypothèse de banc.
+
+Pour V2, V3, V7 et V18, [H62](../62-mesure-camera/README.md) exige de distinguer le seuil côté carte de la tension au capteur et de vérifier la limite de courant inverse de chaque régulateur. Le [contrat de surveillance programmable](../62-mesure-camera/interface.md) demeure une variante. Aucune nouvelle consigne de rail approuvée.

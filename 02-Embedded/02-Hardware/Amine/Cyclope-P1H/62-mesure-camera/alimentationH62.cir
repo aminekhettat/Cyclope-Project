@@ -1,0 +1,56 @@
+* Independent IO/A TPS7A20 setpoints, TLV75515 core with H48 input diode. Local vs remote.
+.include triple15.lib
+.include TLV75515P_TRANS.lib
+.step param setting list 2.8 2.85
+.step param corner list -1 0 1
+.step param path list .08 .294212
+.step param dip list 3.094 2.95
+Vsrc s 0 PWL(0 3.3 2m 3.3 2.1m {dip} 2.7m {dip} 2.8m 3.3)
+Rsrc s bus .04
+Vio ei 0 PWL(0 0 100u 0 101u 3.3)
+Va ea 0 PWL(0 0 500u 0 501u 3.3)
+Vd ed 0 PWL(0 0 900u 0 901u 3.3)
+Cin bus 0 2u Rser=10m
+Xio bus 0 ei nc1 i TPS7A20_ADJ_TRANS PARAMS: V_out={setting*(1+.015*corner)}
+Xa bus 0 ea nc2 a TPS7A20_ADJ_TRANS PARAMS: V_out={setting*(1+.015*corner)}
+D481 bus local diode
+.model diode D(Is=90n N=1 Rs=.18 Eg=.69)
+C155 local 0 1u Rser=30m
+Ileak local 0 10u
+Xd ed 0 local core nc3 TLV75515P_TRANS
+Cio i 0 1u Rser=20m
+Ca a 0 1u Rser=20m
+Cd core 0 1u Rser=20m
+Rnc1 nc1 0 1T
+Rnc2 nc2 0 1T
+Rnc3 nc3 0 1T
+Berr d core V={.0225*corner}*if(V(core)>1,1,0)
+Ri i io {path}
+Ra a ana {path}
+Rd d dig {path}
+Ci1 io 0 100n Rser=20m
+Ca1 ana 0 100n Rser=20m
+Cd1 dig 0 100n Rser=20m
+Vload load 0 PWL(0 0 1.5m 0 1.502m 1)
+Bi io 0 I=V(load)*12.8m
+Ba ana 0 I=V(load)*35m
+Bd dig 0 I=V(load)*80m
+.tran 0 3.2m 0 2u
+.save V(bus) V(i) V(a) V(d) V(io) V(ana) V(dig) V(local)
+.meas tran vbus MIN V(bus) from=2.1m to=2.7m
+.meas tran prei MIN V(io) from=1.6m to=1.99m
+.meas tran prea MIN V(ana) from=1.6m to=1.99m
+.meas tran pred MIN V(dig) from=1.6m to=1.99m
+.meas tran vi MIN V(io) from=2m to=2.9m
+.meas tran va MIN V(ana) from=2m to=2.9m
+.meas tran vd MIN V(dig) from=2m to=2.9m
+.meas tran li MIN V(i) from=2m to=2.9m
+.meas tran la MIN V(a) from=2m to=2.9m
+.meas tran ld MIN V(d) from=2m to=2.9m
+.meas tran step_i MIN V(io) from=1.5m to=1.6m
+.meas tran step_a MIN V(ana) from=1.5m to=1.6m
+.meas tran step_d MIN V(dig) from=1.5m to=1.6m
+.meas tran hi MAX V(io) from=1.5m to=3.19m
+.meas tran ha MAX V(ana) from=1.5m to=3.19m
+.meas tran hd MAX V(dig) from=1.5m to=3.19m
+.end

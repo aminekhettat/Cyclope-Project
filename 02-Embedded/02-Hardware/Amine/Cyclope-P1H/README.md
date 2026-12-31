@@ -1,6 +1,8 @@
 # Cyclope GEN3 · P1H monocarte
 
 [Spécification H49](49-specification/README.md) · [Avancement des essais](49-specification/suivi.csv) · [Comparatif des pièces](51-interruption/budget.csv)
+[H62 · Régulation caméra, nappe et surveillance programmable](62-mesure-camera/README.md)
+
 [H61 · Surveillance des rails et validation temporelle de PWDN](61-surveillance-camera/README.md)
 
 [H60 · Autorisation caméra en deux temps et perte du 2,8 V](60-autorisation/README.md)
