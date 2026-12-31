@@ -4,7 +4,7 @@ from pathlib import Path
 src=Path('..').resolve()
 with tempfile.TemporaryDirectory() as dossier:
  rows=[]
- for pro in sorted(src.glob('[0-9][0-9]-*/**/*.kicad_pro')):
+ for pro in sorted(src.glob('[0-9][0-9]*-*/**/*.kicad_pro')):
   if not {'KiCad','Rappel'}.intersection(pro.relative_to(src).parts) or not any(pro.with_suffix('.kicad_'+t).exists() for t in ('sch','pcb')):continue
   if pro.parts[len(src.parts)].startswith('01-'):continue
   f=Path(dossier)/pro.relative_to(src)

@@ -34,7 +34,7 @@ for path in ('02-esd/AMDEC-ESD.csv','09-temperature/AMDEC.csv','20-reception/AMD
  for r in lire(racine/path):
   r['Renvoi']=r['Fonctions'];ajouter(r,path,r['Responsable'],r['Prévention'],r['Essai'])
 risques.sort(key=lambda r:(-int(r['S']),-int(r['NPR']),r['ID']))
-assert len({r['ID'] for r in risques})==len(risques)==111
+assert len({r['ID'] for r in risques})==len(risques)==112
 for r in risques:
  assert r['Fonctions'] and r['Pilote'] and r['Verification'] and (racine/r['Source']).is_file(),r
  assert int(r['NPR'])==int(r['S'])*int(r['O'])*int(r['D'])
@@ -63,7 +63,7 @@ for r in mat:
  r['Preuve_acceptation']=''
 ecrire('CycleV.csv',mat)
 journal=[]
-for log in sorted(racine.glob('[0-9][0-9]-*/*.log')):
+for log in sorted(racine.glob('[0-9][0-9]*-*/*.log')):
  s=log.read_text()
  if not s.startswith('LTspice'):continue
  assert 'Total elapsed time:' in s and log.with_suffix('.cir').is_file(),log
