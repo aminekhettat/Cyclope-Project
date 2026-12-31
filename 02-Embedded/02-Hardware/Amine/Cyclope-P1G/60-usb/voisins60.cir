@@ -1,0 +1,35 @@
+P1G 60 - independent coupling hypotheses for five nearby signals
+.step param rev list 59 60
+.step param barrel list .15p .6p 1p
+.step param linecap list .08p .16p
+.step param cm list .03p .3p 1p
+.step param icload list 20p 75p
+.step param front list 1n 4n
+.param newer={rev==60}
+Vdd supply 0 3.3
+Vstep usb 0 PULSE(0 3.3 20n {front} {front} 41n 83n)
+R41 run 0 5100
+R401 reset 0 4700
+R402 stop 0 680
+R303 pwdn supply 2200
+Crun run 0 {10n+4*barrel+linecap*if(newer,35.475,34.125)}
+Creset reset 0 {icload+barrel*if(newer,5,3)+linecap*if(newer,18.758,19.368)}
+Cstop stop 0 {icload+barrel*if(newer,4,2)+linecap*if(newer,15.941,15.296)}
+Cpwdn pwdn 0 {icload+barrel*if(newer,5,3)+linecap*if(newer,34.872,33.005)}
+Cx1 usb run {cm}
+Cx2 usb reset {cm}
+Cx3 usb stop {cm}
+Cx4 usb pwdn {cm}
+R110 supply sda 2200
+Csda sda 0 {icload+barrel*if(newer,8,6)+linecap*if(newer,41.648,40.447)}
+Vs ctrl 0 PULSE(3.3 0 105n 1n 1n 1u 2u)
+Sbus sda 0 ctrl 0 sw
+.model sw SW(Ron=5 Roff=1G Vt=1.6 Vh=0.1)
+.tran 0 800n 0 .1n
+.save V(run) V(stop) V(reset) V(pwdn) V(sda)
+.meas tran commande MAX abs(V(run))
+.meas tran silence MAX abs(V(stop))
+.meas tran raz MAX abs(V(reset))
+.meas tran veille MAX abs(3.3-V(pwdn))
+.meas tran montee TRIG V(sda) VAL=.99 RISE=1 TARG V(sda) VAL=2.31 RISE=1
+.end
