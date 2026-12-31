@@ -1,0 +1,27 @@
+P1G92 EN shunt. Mode 0 absent, 1 forward, 2 reverse (no breakdown), 3 short 1 ohm.
+.step param pic list 23 27.6 28.35 28.72
+.step param base list 0 5.25 20
+.step param duree list 8u 20u 60u 100u
+.step param modele list 0 1 2 3
+.step param vf list 2.6 3.2
+Vusb usb 0 PWL(0 {base} 5u {base} 5.4u {pic} {5.4u+duree} {pic} {9u+duree} {base})
+R4 usb uv 386.1k
+R16 uv 0 166.65k
+Iuv 0 uv 100n
+Cuv uv 0 3p
+Rcourt uv 0 {if(modele==3,1,1T)}
+D6 uv 0 bleu
+Drev 0 uv inverse
+.model bleu D(Is={if(modele==1,.02/exp((vf-0.2)/(.025865*3)),1e-100)} N=3 Rs=10 Cjo={if(modele==1,15p,0)})
+.model inverse D(Is={if(modele==2,.02/exp((vf-0.2)/(.025865*3)),1e-100)} N=3 Rs=10 Cjo={if(modele==2,15p,0)})
+R17 usb ov 39.1608k
+R18 ov 0 10.01k
+Iov 0 ov 100n
+Cov ov 0 3p
+.save I(D6) V(usb) V(uv) V(ov)
+.tran 0 180u 0 50n
+.meas tran haut MAX V(uv)
+.meas tran seuil MAX V(ov)
+.meas tran risque INTEG if(V(uv)>6.5,1,0)
+.meas tran diode MAX I(D6)
+.end

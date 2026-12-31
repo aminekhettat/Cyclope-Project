@@ -1,0 +1,28 @@
+P1G92 Onset and dropout before U2, triangular USB source, no internal logic.
+.step param modele list 90 91 92
+.step param rh list 1G 10Meg 1Meg 100k
+.step param haut list 0 1
+.step param coin list -1 1
+.step param rampe list 10u 2m
+.step param photo list 0 500n
+Vbus src 0 PWL(0 0 {rampe} 7 {rampe+250u} 7 {2*rampe+250u} 0)
+.param k={if(modele==90,.001,.01)}
+R4 src uv {if(modele==90,24.9k,390k)*(1+coin*k)}
+R16 uv 0 {if(modele==90,10k,if(modele==91,150k,165k))*(1-coin*k)}
+Iuv uv 0 {coin*100n+photo}
+Cuv uv 0 {3p+if(modele==91,330p*(1+.05*coin),0)}
+Bext ext 0 V=V(src)*haut
+Rext ext uv {rh}
+D6 uv 0 bleu
+.model bleu D(Is={if(modele==92,.02/exp(2.4/(.025865*3)),1e-85)} N=3 Rs=10 Cjo={if(modele==92,15p,0)})
+R17 src ov {39.2k*(1+.001*coin)}
+R18 ov 0 {10k*(1-.001*coin)}
+Iov ov 0 {coin*100n}
+Cov ov 0 3p
+.save V(uv) V(ov) V(src)
+.tran 0 {2*rampe+500u} 0 {min(rampe/100,1u)}
+.meas tran premier INTEG if(V(uv)<1.183,1,0) FROM 0 TO {rampe}
+.meas tran dernier INTEG if(V(uv)<1.223,1,0) FROM 0 TO {rampe}
+.meas tran fin INTEG if(V(uv)>1.076,1,0) FROM {rampe+250u} TO {2*rampe+250u}
+.meas tran accord INTEG if(V(ov)<1.223,if(V(uv)>1.183,1,0),0) FROM 0 TO {rampe+250u}
+.end

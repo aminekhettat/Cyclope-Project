@@ -1,0 +1,25 @@
+P1G92 direct LED shunt on UV, independent leakage. No vendor microampere model.
+.step param alim list 4.5 4.75 5.25 9 20 23
+.step param coin list -1 1
+.step param fuite list -100n 100n
+.step param pont list 1G 10Meg 1Meg 100k
+.step param haut list 0 1
+.step param vf list 2.6 3.2
+.step param perte list 0 500n 2u
+Vbus src 0 PWL(0 0 10u 0 11u {alim} 200u {alim} 201u 0)
+R4 src uv {390k*(1+.01*coin)}
+R16 uv 0 {165k*(1-.01*coin)}
+Iuv 0 uv {fuite}
+Cuv uv 0 3p
+Bext ext 0 V=V(src)*haut
+Rext ext uv {pont}
+D6 uv 0 bleu
+.model bleu D(Is={.02/exp((vf-0.2)/(.025865*3))} N=3 Rs=10 Cjo=15p)
+Rperte uv 0 {1.223/(perte+1p)}
+.save V(uv) V(src) I(D6)
+.tran 0 270u 0 100n
+.meas tran uven FIND V(uv) AT=190u
+.meas tran diode MAX I(D6)
+.meas tran monte INTEG if(V(uv)<1.223,1,0) FROM 11u TO 190u
+.meas tran chute INTEG if(V(uv)>1.076,1,0) FROM 201u TO 269u
+.end

@@ -1,0 +1,47 @@
+P1G92 F1 hot plug at J1. Estimated parasitics. Upstream only, eFuse open
+.step param vin list 5.25 9 20
+.step param vf list 2.6 3.2
+.step param capacite list 2p 50p
+.step param lc list 100n 500n 2u
+.step param rs list .1 .5
+.step param der list .35 1
+.step param tr list 50n 5u
+.step param kpcb list 0.5 1.5
+Vgen a 0 PWL(0 0 .1u 0 {.1u+tr} {vin})
+Rsource a b {rs}
+Lcable b jack {lc}
+R5 jack t1 {0.016*kpcb}
+L5 t1 tvs {3n*kpcb}
+Bprotect tvs 0 I={max(0,(V(tvs)-27.6)/.02)}
+Rin jack t2 {0.015*kpcb}
+Lin t2 hdr {4n*kpcb}
+Rdamp hdr damp 1
+Rrc damp t3 {0.031*kpcb}
+Lrc t3 res {6n*kpcb}
+Cdamp res 0 {4.7u*der}
+Rbus hdr t4 {0.023*kpcb}
+Lbus t4 filt {6n*kpcb}
+Rcap filt cap .03
+C36 cap 0 {der*1u}
+Rp filt t5 {0.023*kpcb}
+Lp t5 usb {5n*kpcb}
+Cpin usb 0 30p
+Bslope pente 0 V={ddt(V(usb))*1u}
+R4 usb uv 386.1k
+R16 uv 0 166.65k
+D6 uv 0 bleu
+.model bleu D(Is={.02/exp((vf-0.2)/(.025865*3))} N=3 Rs=10 Cjo={capacite})
+Iuv 0 uv 100n
+R17 usb ov 39.1608k
+R18 ov 0 10.01k
+Cuv uv 0 3p
+Cov ov 0 3p
+.save V(usb) V(uv) V(ov) V(pente)
+.tran 0 150u 0 10n
+.meas tran entree MAX V(usb)
+.meas tran haut MAX V(uv)
+.meas tran seuil MAX V(ov)
+.meas tran descente MIN V(pente)
+.meas tran montee MAX V(pente)
+.meas tran tard FIND V(uv) AT=149u
+.end
