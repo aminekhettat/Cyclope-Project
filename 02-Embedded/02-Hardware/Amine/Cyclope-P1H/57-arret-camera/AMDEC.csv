@@ -1,0 +1,5 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F2;Réinjection vers ALDO en chute;Perturbation du PMIC;Mesurer courant et charge sur chaque entrée et obtenir les limites du lot;Ouvert
+F3;DOVDD hors plage avant AVDD;État capteur indéterminé;Rejeter RC seul et mesurer trois rails avec RESETB MCLK et PWDN;Ouvert
+F7;Perte de commande avant arrêt complet;Séquence incomplète;Forcer pilote en haute impédance et perte indépendante de chaque source;Ouvert
+F18;Réarmement sur tension résiduelle;Redémarrage non demandé;Injecter coupures répétées et vérifier inhibition jusqu’au nouveau geste;Ouvert

@@ -1,0 +1,173 @@
+LTspice 26.2.1 for Windows
+Circuit: railsH57.cir
+Start Time: Thu Dec 31 22:07:16 2026
+
+.step test=0 topology=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 topology=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 topology=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 topology=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=0 topology=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 topology=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 topology=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 topology=1
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+railsH57.cir
+h48sw.lib
+TLV75515P_TRANS.lib
+
+
+Measurement: io0
+  step	V(i)	at
+     1	2.79794335365	0.0119
+     2	2.79999542236	0.0119
+     3	2.79794335365	0.0119
+     4	2.79999542236	0.0119
+     5	2.79794335365	0.0119
+     6	2.79999542236	0.0119
+     7	2.79794335365	0.0119
+     8	2.79999542236	0.0119
+
+Measurement: a0
+  step	V(j)	at
+     1	2.79435038567	0.0119
+     2	2.79999542236	0.0119
+     3	2.79999542236	0.0119
+     4	2.79435038567	0.0119
+     5	2.79435038567	0.0119
+     6	2.79999542236	0.0119
+     7	2.79999542236	0.0119
+     8	2.79435038567	0.0119
+
+Measurement: d0
+  step	V(l)	at
+     1	1.49743783474	0.0119
+     2	1.50721240044	0.0119
+     3	1.50721240044	0.0119
+     4	1.50721240044	0.0119
+     5	1.49743783474	0.0119
+     6	1.50721240044	0.0119
+     7	1.50721240044	0.0119
+     8	1.50721240044	0.0119
+
+Measurement: td
+  step	V(l)=1.425
+     1	0.0120016517763
+     2	0.0120075759014
+     3	0.0120075767673
+     4	0.01200757682
+     5	0.0120176138951
+     6	0.0120235267971
+     7	0.0120235267971
+     8	0.0120235267971
+
+Measurement: ta
+  step	V(j)=2.6
+     1	0.0120121063369
+     2	0.0120192726661
+     3	0.0120192716345
+     4	0.0120121068736
+     5	0.01234418477
+     6	0.0123513499227
+     7	0.0123513499232
+     8	0.0123441832636
+
+Measurement: ti
+  step	V(i)=2.7
+     1	0.0120115099499
+     2	0.0120137181145
+     3	0.0120115101434
+     4	0.0120137195633
+     5	0.0135221260327
+     6	0.0135243323031
+     7	0.0135221214144
+     8	0.0135243347096
+
+Measurement: zd
+  step	V(l)=.1
+     1	0.0120449098909
+     2	0.0123258330689
+     3	0.0123258360009
+     4	0.0123258356382
+     5	0.0120608713095
+     6	0.012341781292
+     7	0.0123417812922
+     8	0.0123417816883
+
+Measurement: za
+  step	V(j)=.1
+     1	0.0121811916772
+     2	0.0124986369001
+     3	0.012498634592
+     4	0.0121811963487
+     5	0.0125132650377
+     6	0.0128307149989
+     7	0.0128307149994
+     8	0.0125132713767
+
+Measurement: zi
+  step	V(i)=.1
+     1	0.0123024366855
+     2	0.0124986369001
+     3	0.0123024330963
+     4	0.0124986370835
+     5	0.0138130531887
+     6	0.0140092497544
+     7	0.0138130571408
+     8	0.0140092530001
+
+Measurement: edoff
+  step	V(ed)=.3
+     1	0.0120009093065
+     2	0.0120009093065
+     3	0.0120009093065
+     4	0.0120009093065
+     5	0.0120217575467
+     6	0.0120217558588
+     7	0.0120217558588
+     8	0.0120217558588
+
+Measurement: eaoff
+  step	V(ea)=.35
+     1	0.0120008941236
+     2	0.0120008941236
+     3	0.0120008941236
+     4	0.0120008941236
+     5	0.0124374752299
+     6	0.0124374755783
+     7	0.0124374755789
+     8	0.0124374735299
+
+Measurement: eiooff
+  step	V(eio)=.35
+     1	0.0120008941236
+     2	0.0120008941236
+     3	0.0120008941236
+     4	0.0120008941236
+     5	0.0139867629319
+     6	0.013986763101
+     7	0.0139867630887
+     8	0.0139867628424
+
+Total elapsed time: 28.479 seconds.
