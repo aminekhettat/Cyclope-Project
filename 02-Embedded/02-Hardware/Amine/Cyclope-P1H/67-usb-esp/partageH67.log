@@ -1,0 +1,100 @@
+LTspice 26.2.1 for Windows
+Circuit: partageH67.cir
+Start Time: Thu Dec 31 23:48:05 2026
+
+.step corner=-1 delta=-0.00325 leak=-2.5e-08
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 delta=-0.00325 leak=-2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=-1 delta=-0.001 leak=-2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 delta=-0.001 leak=-2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=-1 delta=0.001 leak=-2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 delta=0.001 leak=-2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=-1 delta=0.00325 leak=-2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 delta=0.00325 leak=-2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=-1 delta=-0.00325 leak=2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 delta=-0.00325 leak=2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=-1 delta=-0.001 leak=2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 delta=-0.001 leak=2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=-1 delta=0.001 leak=2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 delta=0.001 leak=2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=-1 delta=0.00325 leak=2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 delta=0.00325 leak=2.5e-08
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+partageH67.cir
+
+
+Measurement: rise
+  step	V(bus)	at
+     1	4.49653767389	0.000817552287037
+     2	4.68007467337	0.000850922668033
+     3	4.51489623563	0.000820890217771
+     4	4.69918265705	0.000854396857728
+     5	4.53269514988	0.000824126394098
+     6	4.71770805378	0.000857765122192
+     7	4.55121356686	0.000827493389512
+     8	4.73698252715	0.000861269582833
+     9	4.49678779232	0.000817597763255
+    10	4.6803251196	0.000850968203853
+    11	4.51514704575	0.000820935819753
+    12	4.69943379632	0.000854442519555
+    13	4.53294661807	0.00082417211573
+    14	4.71795936806	0.000857810815839
+    15	4.55146573028	0.00082753923755
+    16	4.73723441975	0.000861315381631
+
+Measurement: fall
+  step	V(bus)	at
+     1	4.36556679803	0.00120626057571
+     2	4.54375811826	0.00117386214929
+     3	4.38339078327	0.001203019841
+     4	4.562309868	0.0011704891226
+     5	4.40067100963	0.00119987797186
+     6	4.58029575411	0.00116721897963
+     7	4.41865018238	0.00119660902116
+     8	4.59900896551	0.00116381658618
+     9	4.36581691646	0.00120621509949
+    10	4.54400856666	0.00117381661347
+    11	4.38364159339	0.00120297423902
+    12	4.56256068029	0.00117044352062
+    13	4.40092247783	0.00119983225023
+    14	4.58054715267	0.00116717327106
+    15	4.41890229393	0.00119656318255
+    16	4.59926083792	0.00116377079105
+
+Total elapsed time: 5.079 seconds.

@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F1;VBUS maintenu par la capacité aval;Retrait détecté tardivement;Mesurer SENSE et sortie au retrait avec capacité maximale et charge minimale, échec simulé à 12 µF;Ouvert
+F1;Pont trop consommateur;Budget de suspension dépassé;Mesurer le port complet en suspension aux extrêmes de tension et température;Ouvert
+F7;Permission obsolète en veille;Charge PC sans accord valide;Révoquer sur perte et injecter des événements retardés sur cible avec mesure du courant;Ouvert
+F9;Confusion ROM et USB-OTG;Programmation impossible avec pack épuisé;Tester les deux orientations sur unité vierge et relever le descripteur et le courant;Ouvert
+F18;Révocation perdue dans la file;Diagnostic erroné et maintien du courant;Vérifier inhibition matérielle et défaut mémorisé sur blocage du logiciel;Ouvert

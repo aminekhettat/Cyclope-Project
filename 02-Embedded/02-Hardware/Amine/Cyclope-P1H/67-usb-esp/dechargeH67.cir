@@ -1,0 +1,32 @@
+* USB self powered product. Downstream capacitive coupling after a physical disconnect.
+.step param downstream list 1u 2u 12u
+.step param supply list 5.25 5.5
+.step param load list 0 .45m 1m
+.step param tol list -1 1
+.param rb=1G
+.step param mult list 1 10
+.param rh=mult*(4990*(1+.00325*tol)+33*(1+.02*tol)) rl=mult*499*(1-.00325*tol)
+.param vi=.405*(1+.02*tol)
+Vusb src 0 {supply}
+Vplug plug 0 PWL(0 1 1m 1 1.00001m 0)
+Susb src port plug 0 cable
+.model cable SW(Ron=.15 Roff=1G Vt=.5)
+Cport port 0 264n Rser=.02
+Ruv port 0 34900
+Rov port 0 44800
+Rext port 0 {rb}
+Rdiv port sense {rh}
+Rdown sense 0 {rl}
+Isense sense 0 {tol*25n}
+Cs sense 0 25p
+Rpass port sys .045
+Csys sys 0 {max(1p,downstream)} Rser=.02
+Bload sys 0 I=load*limit((V(sys)-3.8)/.5,0,1)
+.tran 0 5m 0 5u
+.save V(port) V(sense) V(sys) I(Vusb)
+.meas tran vin FIND V(port) at=.9m
+.meas tran istart FIND -I(Vusb) at=.9m
+.meas tran v3 FIND V(port) at=4m
+.meas tran sense3 FIND V(sense) at=3.98m
+.meas tran send FIND V(sense) at=5m
+.end

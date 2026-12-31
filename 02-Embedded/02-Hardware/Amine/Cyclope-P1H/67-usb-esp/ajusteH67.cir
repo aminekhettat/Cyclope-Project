@@ -1,0 +1,15 @@
+* TPS3808G01 supervisor VDD = V33, sense only on VBUS.
+.step param rh list 4990 49900
+.step param corner list -1 1
+.step param delta list -.001 .001 -.00325 .00325
+.step param leak list -25n 25n
+.param rl=rh/10
+.param vit=.405*(1+.02*corner)
+Vusb bus 0 PWL(0 0 1m 5.5 2m 0)
+Rtop bus sense {rh*(1+delta)+rh*33/4990*(1+if(delta>0,.02,-.02))}
+Rbot sense 0 {rl*(1-delta)}
+Is sense 0 {leak}
+.tran 0 2m 0 10u
+.meas tran rise FIND V(bus) WHEN V(sense)={vit*1.03} RISE=1
+.meas tran fall FIND V(bus) WHEN V(sense)={vit} FALL=1
+.end

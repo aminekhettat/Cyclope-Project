@@ -1,0 +1,11 @@
+from pathlib import Path
+src=Path('seuilH67.cir').read_text().replace('49900 100000','4990 49900')
+src=src.replace('rh*(1+delta)','rh*(1+delta)+rh*33/4990*(1+if(delta>0,.02,-.02))')
+Path('ajusteH67.cir').write_text(src)
+s=Path('retraitH67.cir').read_text().replace('0 2u 12u','1u 2u 12u').replace('4.75 5.25','5.25 5.5').replace('0 1.5m 5m','0 .45m 1m')
+s=s.replace('.step param rb list 10Meg 4700','.param rb=1G\n.step param mult list 1 10').replace('49900*(1+.001*tol) rl=4990*(1-.001*tol)','mult*(4990*(1+.00325*tol)+33*(1+.02*tol)) rl=mult*499*(1-.00325*tol)')
+Path('dechargeH67.cir').write_text(s)
+a=Path('ajusteH67.cir').read_text().replace('.step param rh list 4990 49900','.param rh=4990').replace('rh*(1+delta)+rh*33/4990*(1+if(delta>0,.02,-.02))','4980*(1+delta)+43*(1+if(delta>0,.02,-.02))')
+Path('partageH67.cir').write_text(a)
+b=s.replace('.step param mult list 1 10','.param mult=1').replace('4990*(1+.00325*tol)+33','4980*(1+.00325*tol)+43')
+Path('partageRCH67.cir').write_text(b)

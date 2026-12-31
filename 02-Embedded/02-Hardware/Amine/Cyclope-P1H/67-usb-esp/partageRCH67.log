@@ -1,0 +1,317 @@
+LTspice 26.2.1 for Windows
+Circuit: partageRCH67.cir
+Start Time: Thu Dec 31 23:48:11 2026
+
+.step downstream=1e-06 supply=5.25 load=0 tol=-1
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=2e-06 supply=5.25 load=0 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1.2e-05 supply=5.25 load=0 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1e-06 supply=5.5 load=0 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=2e-06 supply=5.5 load=0 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1.2e-05 supply=5.5 load=0 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1e-06 supply=5.25 load=0.00045 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=2e-06 supply=5.25 load=0.00045 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1.2e-05 supply=5.25 load=0.00045 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1e-06 supply=5.5 load=0.00045 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=2e-06 supply=5.5 load=0.00045 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1.2e-05 supply=5.5 load=0.00045 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1e-06 supply=5.25 load=0.001 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=2e-06 supply=5.25 load=0.001 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1.2e-05 supply=5.25 load=0.001 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1e-06 supply=5.5 load=0.001 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=2e-06 supply=5.5 load=0.001 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1.2e-05 supply=5.5 load=0.001 tol=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1e-06 supply=5.25 load=0 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=2e-06 supply=5.25 load=0 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1.2e-05 supply=5.25 load=0 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1e-06 supply=5.5 load=0 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=2e-06 supply=5.5 load=0 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1.2e-05 supply=5.5 load=0 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1e-06 supply=5.25 load=0.00045 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=2e-06 supply=5.25 load=0.00045 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1.2e-05 supply=5.25 load=0.00045 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1e-06 supply=5.5 load=0.00045 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=2e-06 supply=5.5 load=0.00045 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1.2e-05 supply=5.5 load=0.00045 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1e-06 supply=5.25 load=0.001 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=2e-06 supply=5.25 load=0.001 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1.2e-05 supply=5.25 load=0.001 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1e-06 supply=5.5 load=0.001 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=2e-06 supply=5.5 load=0.001 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step downstream=1.2e-05 supply=5.5 load=0.001 tol=1
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+partageRCH67.cir
+
+
+Measurement: vin
+  step	V(port)	at
+     1	5.24981689453	0.0009
+     2	5.24981689453	0.0009
+     3	5.24981689453	0.0009
+     4	5.49980831146	0.0009
+     5	5.49980831146	0.0009
+     6	5.49980831146	0.0009
+     7	5.24974918365	0.0009
+     8	5.24974918365	0.0009
+     9	5.24974918365	0.0009
+    10	5.49974060059	0.0009
+    11	5.49974060059	0.0009
+    12	5.49974060059	0.0009
+    13	5.24966669083	0.0009
+    14	5.24966669083	0.0009
+    15	5.24966669083	0.0009
+    16	5.49965810776	0.0009
+    17	5.49965810776	0.0009
+    18	5.49965810776	0.0009
+    19	5.24981784821	0.0009
+    20	5.24981784821	0.0009
+    21	5.24981784821	0.0009
+    22	5.4998087883	0.0009
+    23	5.4998087883	0.0009
+    24	5.4998087883	0.0009
+    25	5.24975013733	0.0009
+    26	5.24975013733	0.0009
+    27	5.24975013733	0.0009
+    28	5.49974155426	0.0009
+    29	5.49974155426	0.0009
+    30	5.49974155426	0.0009
+    31	5.2496676445	0.0009
+    32	5.2496676445	0.0009
+    33	5.2496676445	0.0009
+    34	5.49965906143	0.0009
+    35	5.49965906143	0.0009
+    36	5.49965906143	0.0009
+
+Measurement: istart
+  step	-I(Vusb)	at
+     1	0.00122098310385	0.0009
+     2	0.00122098310385	0.0009
+     3	0.00122098310385	0.0009
+     4	0.00127912522294	0.0009
+     5	0.00127912522294	0.0009
+     6	0.00127912522294	0.0009
+     7	0.00167096743826	0.0009
+     8	0.00167096743826	0.0009
+     9	0.00167096743826	0.0009
+    10	0.00172910955735	0.0009
+    11	0.00172910955735	0.0009
+    12	0.00172910955735	0.0009
+    13	0.00222094822675	0.0009
+    14	0.00222094822675	0.0009
+    15	0.00222094822675	0.0009
+    16	0.00227909046225	0.0009
+    17	0.00227909046225	0.0009
+    18	0.00227909046225	0.0009
+    19	0.0012156770099	0.0009
+    20	0.0012156770099	0.0009
+    21	0.0012156770099	0.0009
+    22	0.0012735662749	0.0009
+    23	0.0012735662749	0.0009
+    24	0.0012735662749	0.0009
+    25	0.0016656613443	0.0009
+    26	0.0016656613443	0.0009
+    27	0.0016656613443	0.0009
+    28	0.00172355060931	0.0009
+    29	0.00172355060931	0.0009
+    30	0.00172355060931	0.0009
+    31	0.00221564224921	0.0009
+    32	0.00221564224921	0.0009
+    33	0.00221564224921	0.0009
+    34	0.0022735313978	0.0009
+    35	0.0022735313978	0.0009
+    36	0.0022735313978	0.0009
+
+Measurement: v3
+  step	V(port)	at
+     1	3.02282034055	0.004
+     2	3.85743231288	0.004
+     3	4.95941227747	0.004
+     4	3.16676417146	0.004
+     5	4.04111936661	0.004
+     6	5.19557471403	0.004
+     7	2.79116489635	0.004
+     8	3.56182317474	0.004
+     9	4.85231816578	0.004
+    10	2.88828731593	0.004
+    11	3.68576041089	0.004
+    12	5.08848058706	0.004
+    13	2.64540220829	0.004
+    14	3.37581135492	0.004
+    15	4.72142530453	0.004
+    16	2.71465672045	0.004
+    17	3.4641823572	0.004
+    18	4.95758774109	0.004
+    19	3.03007916225	0.004
+    20	3.86260190312	0.004
+    21	4.96063925587	0.004
+    22	3.17436872301	0.004
+    23	4.04653548166	0.004
+    24	5.19686032812	0.004
+    25	2.79716296824	0.004
+    26	3.5656959987	0.004
+    27	4.8535322543	0.004
+    28	2.89438006291	0.004
+    29	3.68961989104	0.004
+    30	5.08975332655	0.004
+    31	2.65088768787	0.004
+    32	3.37924451974	0.004
+    33	4.72262365742	0.004
+    34	2.7201534057	0.004
+    35	3.46753972782	0.004
+    36	4.95884472967	0.004
+
+Measurement: sense3
+  step	V(sense)	at
+     1	0.27584008299	0.00398
+     2	0.351425409251	0.00398
+     3	0.451059640127	0.00398
+     4	0.288974770883	0.00398
+     5	0.368159405537	0.00398
+     6	0.472538138744	0.00398
+     7	0.254701799084	0.00398
+     8	0.324495281707	0.00398
+     9	0.441386433644	0.00398
+    10	0.263564093432	0.00398
+    11	0.335786004323	0.00398
+    12	0.462864932261	0.00398
+    13	0.241401116552	0.00398
+    14	0.307549512984	0.00398
+    15	0.42956362294	0.00398
+    16	0.247720512815	0.00398
+    17	0.315600149825	0.00398
+    18	0.451042120601	0.00398
+    19	0.273153755674	0.00398
+    20	0.347643252653	0.00398
+    21	0.445727877603	0.00398
+    22	0.286161640415	0.00398
+    23	0.364198232117	0.00398
+    24	0.466953564073	0.00398
+    25	0.252156102244	0.00398
+    26	0.320920127265	0.00398
+    27	0.436169713813	0.00398
+    28	0.260920349816	0.00398
+    29	0.332073940877	0.00398
+    30	0.457395400283	0.00398
+    31	0.238969229529	0.00398
+    32	0.304138505914	0.00398
+    33	0.424487517149	0.00398
+    34	0.245213616211	0.00398
+    35	0.312085552747	0.00398
+    36	0.445713174772	0.00398
+
+Measurement: send
+  step	V(sense)	at
+     1	0.228640839458	0.005
+     2	0.316467314959	0.005
+     3	0.442418813705	0.005
+     4	0.23952794075	0.005
+     5	0.331536620855	0.005
+     6	0.46348580718	0.005
+     7	0.211119741201	0.005
+     8	0.292216181755	0.005
+     9	0.429561078548	0.005
+    10	0.218465536833	0.005
+    11	0.302383720875	0.005
+    12	0.450628072023	0.005
+    13	0.200095072389	0.005
+    14	0.276956170797	0.005
+    15	0.413846045732	0.005
+    16	0.20533311367	0.005
+    17	0.284205913544	0.005
+    18	0.43491306901	0.005
+    19	0.226594924927	0.005
+    20	0.313201665878	0.005
+    21	0.437225490808	0.005
+    22	0.237385720015	0.005
+    23	0.328116595745	0.005
+    24	0.458046287298	0.005
+    25	0.209176167846	0.005
+    26	0.289125978947	0.005
+    27	0.424520134926	0.005
+    28	0.216446623206	0.005
+    29	0.299174815416	0.005
+    30	0.445340961218	0.005
+    31	0.198236897588	0.005
+    32	0.274006903172	0.005
+    33	0.408991396427	0.005
+    34	0.203416988254	0.005
+    35	0.281166642904	0.005
+    36	0.429812192917	0.005
+
+Total elapsed time: 26.542 seconds.

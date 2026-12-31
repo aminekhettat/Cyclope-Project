@@ -1,0 +1,10 @@
+Référence;Résultat observé
+Branche ESP32CAMSW;756007d9e6e87e9ba475547e8f61445663f08558
+FQBN;esp32:esp32:esp32s3:PSRAM=opi,FlashSize=16M
+Core;4.0.0
+Premier choix USBMode;hwcdc
+Premier choix CDCOnBoot;Disabled
+TinyUSB dans le .ino;Aucune initialisation trouvée
+Registres Serial/JTAG;SOF et reset bus
+SHA-256 référence OpenOCD;8a7d68d7bce2ebdbd47c50330b45872b55e1db74b429cdeca9dd8ad9fac124a5
+Exemple OpenOCD;303a:1001 • 0xc0 • 500 mA

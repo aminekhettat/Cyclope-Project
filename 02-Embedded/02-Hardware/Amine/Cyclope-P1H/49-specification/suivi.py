@@ -5,6 +5,7 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
+ 'H67':('67-usb-esp','audit.csv','partage.csv','partageRC.csv','bilan.csv','tests.txt','verification.txt','serigraphie.csv'),
  'H66':('66-autorisation-usb','seuils.csv','surtension.csv','dynamique.csv','commande.csv','filtre.csv','accord.csv','budget.csv','interface.md','temoin.csv'),
  'H65':('65-interface-dvp','marges.csv','fronts.csv','fenetres.csv','bilan.csv','sortie.csv','reseau.csv','broches.csv','budget.csv','empreintes.csv'),
  'H64':('64-masses-nappe','mesures.csv','bilan.csv','sensibilite.csv','cuivre.csv','pistes.csv','temoin.rpt','banc.md','essais.csv'),
@@ -31,6 +32,7 @@ for n in range(1,19):
  if n==9:labels[n]+=' H58 H64'
  if n in (3,4,7,9,18):labels[n]+=' H65'
  if n in (1,2,7,9,18):labels[n]+=' H66'
+ if n in (1,7,9,18):labels[n]+=' H67'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]
 for label,(folder,*files) in mapping.items():
