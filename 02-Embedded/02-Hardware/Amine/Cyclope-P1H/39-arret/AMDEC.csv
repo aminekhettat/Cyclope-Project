@@ -1,0 +1,8 @@
+Fonction;Défaillance;Effet;Détection et réduction;État
+F7;VBUS ou VBAT ou IRQ ou reprise de charge démarre le PMIC;Démarrage intempestif;Exclure les sorties PMIC de la décision EN et inhiber séparément les rails caméra, vérifier les eFuse sur chaque lot;Ouvert
+F7;Touche maintenue au démarrage ou à l’arrêt;Boucle de redémarrage;Mémoriser l’origine et exiger relâchement stable, tester dégagement lent et rebond;Ouvert
+F7;SAFE invalide ou REL chargé;EN non garanti et retour vers SYS;Mesurer SYS SAFE REL EN sur creux et remplacement pack, rejeter Q391;Ouvert
+F7;Défaut PG pendant masque ou ESP figé;Arrêt tardif;Forçage matériel indépendant et capture PG dès première validation, revoir H34;Ouvert
+F2;Réveil via USB D+ D− ou I2C ou nappe;ESP ou caméra partiellement alimentés;Mesurer les rails et courants port actif et caméra reliée sans firmware;Ouvert
+F8;CHGLED mode B ou fuite;Fausse indication de fin;Qualifier mode A, extinction et motifs avec fenêtre optique et retour accessible;Ouvert
+F8;GPIO40 forcé pendant commande basse;Surintensité;Contrôle de continuité et isolation TP21, limiter le courant de test;Ouvert

@@ -1,0 +1,33 @@
+* EN sensitivity. Not an X-Powers macro-model. Strobes are injected hypotheses.
+.step param gate 0 2 1
+.step param edge list 100n 10u 100u
+.step param corner 0 7 1
+.param ru=160k*if(corner<4,.99,1.01)
+.param rd=137k*if(mod(corner,4)<2,.99,1.01)
+.param il=if(mod(corner,2)<1,1u,-1u)
+Vusb usb 0 PWL(0 0 1m 0 {1m+edge} 5 2m 5 {2m+edge} 0 3m 0 {3m+edge} 5 8m 5 {8m+edge} 0 10m 0 {10m+edge} 5)
+* wake attach, brief reconnect, recovery while charging, IRQ, stale press, permitted, restart
+Vaxp axp 0 PWL(0 0 1m 0 1.0001m 3.06 1.8m 3.06 1.8001m 0 3m 0 3.0001m 3.06 3.0101m 3.06 3.0102m 0 4m 0 4.0001m 3.06 4.8m 3.06 4.8001m 0 5m 0 5.0001m 3.06 5.8m 3.06 5.8001m 0 6m 0 6.0001m 3.06 6.8m 3.06 6.8001m 0 7m 0 7.0001m 3.06 9m 3.06 9.0001m 0 10m 0 10.0001m 3.06 10.8m 3.06 10.8001m 0)
+Vuser user 0 PWL(0 0 7m 0 7.0001m 3.06 9m 3.06 9.0001m 0)
+* cold start adverse pilot follows SYS to 2V. gate2 assumes valid low.
+Vcold cold 0 PWL(0 0 .1m 0 .4m 1.999 .4001m 0)
+Bsrc pin 0 V=if(gate<.5,V(axp),if(gate<1.5,V(user)+V(cold),V(user)))
+Rout pin drive 100
+Rtop drive en {ru}
+Rbottom en 0 {rd}
+Ileak 0 en {il}
+Cload en 0 100p
+Ccross usb en 2p
+.options method=gear plotwinsize=0
+.tran 0 11m 0 1u
+.save V(en)
+.meas tran coldpeak MAX V(en) from=0 to=.9m
+.meas tran attach MAX V(en) from=.9m to=2.9m
+.meas tran brief MAX V(en) from=2.9m to=3.9m
+.meas tran recovery MAX V(en) from=3.9m to=4.9m
+.meas tran irq MAX V(en) from=4.9m to=5.9m
+.meas tran stuck MAX V(en) from=5.9m to=6.9m
+.meas tran marche MIN V(en) from=7.1m to=8.9m
+.meas tran restart MAX V(en) from=9.1m to=11m
+.meas tran extinct WHEN V(en)=.4 FALL=LAST
+.end

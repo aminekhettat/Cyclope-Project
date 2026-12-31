@@ -1,0 +1,33 @@
+* SAFE series switch after R89. Cold ramp, supervisor release, valid pilot, forced stop and fault.
+.step param corner 0 7 1
+.step param timing list 100u 1m 100m
+.step param cin list 1f 3.3n 10n 100n
+.param weak=mod(corner,2)
+.param ru=160k*if(corner<4,.99,1.01)
+.param rd=137k*if(mod(corner,4)<2,.99,1.01)
+.param il=if(corner<4,1u,-1u)
+.param high=if(mod(corner,4)<2,3.16,4.8)
+.param t=timing
+* Supervisor assumed undefined below 1 V, low to 100mV thereafter
+Vsafe safe 0 PWL(0 0 {t/2} .999 {t/2+10n} .1 {t+1m} .1 {t+1.0001m} {high-.2} {t+80m} {high-.2} {t+80.0001m} .1)
+Vpilot pin 0 PWL(0 0 {t} 1.999 {t+10n} .1 {t+30m} .1 {t+30.0001m} {high-.1} {t+80.0002m} {high-.1} {t+80.0003m} .1)
+Rtop pin dr {ru}
+Cgs safe en {if(weak,350p,500p)}
+Cgd safe dr {if(weak,20p,29p)}
+Cds dr en {if(weak,98p,140p)}
+Rgate safe en 80Meg
+M391 dr safe en en qmos W=1u L=1u
+.model qmos NMOS(Level=1 Vto={if(weak,.3,.75)} Kp=12 Rd=.01 Rs=.01 Is=1p)
+Rbottom en 0 {rd}
+Ileak 0 en {il}
+Cload en 0 {100p+cin}
+.options method=gear
+.tran 0 {t+115m} 0 5u
+.save V(en)
+.meas tran froid MAX V(en) from=0 to={t+1m}
+.meas tran libere MAX V(en) from={t+1m} to={t+29m}
+.meas tran marche MIN V(en) from={t+79m} to={t+79.99m}
+.meas tran creux MIN V(en) from={t+80m} to={t+115m}
+.meas tran fin MAX V(en) from={t+110m} to={t+115m}
+.meas tran chute WHEN V(en)=.4 FALL=LAST
+.end

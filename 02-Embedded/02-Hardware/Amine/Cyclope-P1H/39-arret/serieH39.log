@@ -1,0 +1,899 @@
+LTspice 26.2.1 for Windows
+Circuit: serieH39.cir
+Start Time: Thu Dec 31 16:05:55 2026
+Options:method=gear
+
+.step corner=0 timing=0.0001 cin=1e-15
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Instance "M391": Length shorter than recommended for a level 1 MOSFET.
+Instance "M391": Width narrower than recommended for a level 1 MOSFET.
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 timing=0.0001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 timing=0.0001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 timing=0.0001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 timing=0.0001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 timing=0.0001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 timing=0.0001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 timing=0.0001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 timing=0.001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 timing=0.001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 timing=0.001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 timing=0.001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 timing=0.001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 timing=0.001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 timing=0.001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 timing=0.001 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 timing=0.1 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 timing=0.1 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 timing=0.1 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 timing=0.1 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 timing=0.1 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 timing=0.1 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 timing=0.1 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 timing=0.1 cin=1e-15
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 timing=0.0001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 timing=0.0001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 timing=0.0001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 timing=0.0001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 timing=0.0001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 timing=0.0001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 timing=0.0001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 timing=0.0001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 timing=0.001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 timing=0.001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 timing=0.001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 timing=0.001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 timing=0.001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 timing=0.001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 timing=0.001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 timing=0.001 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 timing=0.1 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 timing=0.1 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 timing=0.1 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 timing=0.1 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 timing=0.1 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 timing=0.1 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 timing=0.1 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 timing=0.1 cin=3.3e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 timing=0.0001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 timing=0.0001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 timing=0.0001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 timing=0.0001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 timing=0.0001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 timing=0.0001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 timing=0.0001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 timing=0.0001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 timing=0.001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 timing=0.001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 timing=0.001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 timing=0.001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 timing=0.001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 timing=0.001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 timing=0.001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 timing=0.001 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 timing=0.1 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 timing=0.1 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 timing=0.1 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 timing=0.1 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 timing=0.1 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 timing=0.1 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 timing=0.1 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 timing=0.1 cin=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 timing=0.0001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 timing=0.0001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 timing=0.0001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 timing=0.0001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 timing=0.0001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 timing=0.0001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 timing=0.0001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 timing=0.0001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 timing=0.001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 timing=0.001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 timing=0.001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 timing=0.001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 timing=0.001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 timing=0.001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 timing=0.001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 timing=0.001 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 timing=0.1 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 timing=0.1 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 timing=0.1 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 timing=0.1 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 timing=0.1 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 timing=0.1 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 timing=0.1 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 timing=0.1 cin=1e-07
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+serieH39.cir
+
+
+Measurement: froid
+  step	MAX(V(en))	FROM	TO
+     1	0.794782400131	0	0.0011
+     2	0.712493658066	0	0.0011
+     3	0.800716042519	0	0.0011
+     4	0.718798458576	0	0.0011
+     5	0.523732721806	0	0.0011
+     6	0.525761544704	0	0.0011
+     7	0.524209499359	0	0.0011
+     8	0.527404844761	0	0.0011
+     9	0.308411061764	0	0.002
+    10	0.556552290916	0	0.002
+    11	0.314482271671	0	0.002
+    12	0.562156617641	0	0.002
+    13	0.248252466321	0	0.002
+    14	0.405750393867	0	0.002
+    15	0.248257264495	0	0.002
+    16	0.409813970327	0	0.002
+    17	0.248628288507	0	0.101
+    18	0.53476190567	0	0.101
+    19	0.248636513948	0	0.101
+    20	0.540519356728	0	0.101
+    21	0.248313590884	0	0.101
+    22	0.383140742779	0	0.101
+    23	0.248318001628	0	0.101
+    24	0.387303173542	0	0.101
+    25	0.276157468557	0	0.0011
+    26	0.254824459553	0	0.0011
+    27	0.279009312391	0	0.0011
+    28	0.257519900799	0	0.0011
+    29	0.0221498869359	0	0.0011
+    30	0.00175063696224	0	0.0011
+    31	0.0198057573289	0	0.0011
+    32	-0.000650827889331	0	0.0011
+    33	0.246940881014	0	0.002
+    34	0.367915302515	0	0.002
+    35	0.246666282415	0	0.002
+    36	0.370674908161	0	0.002
+    37	0.131154254079	0	0.002
+    38	0.200627699494	0	0.002
+    39	0.130862176418	0	0.002
+    40	0.200748339295	0	0.002
+    41	0.248613834381	0	0.101
+    42	0.532538235188	0	0.101
+    43	0.248621746898	0	0.101
+    44	0.538247466087	0	0.101
+    45	0.248305648565	0	0.101
+    46	0.380920648575	0	0.101
+    47	0.248310014606	0	0.101
+    48	0.385034561157	0	0.101
+    49	0.191479042172	0	0.0011
+    50	0.180668324232	0	0.0011
+    51	0.194211319089	0	0.0011
+    52	0.183344513178	0	0.0011
+    53	-0.0736685320735	0	0.0011
+    54	-0.0833977386355	0	0.0011
+    55	-0.0762781649828	0	0.0011
+    56	-0.0860270187259	0	0.0011
+    57	0.201083943248	0	0.002
+    58	0.248498946428	0	0.002
+    59	0.203276619315	0	0.002
+    60	0.25087505579	0	0.002
+    61	-0.00304690958001	0	0.002
+    62	0.0351743511856	0	0.002
+    63	-0.00481437332928	0	0.002
+    64	0.033481195569	0	0.002
+    65	0.248586028814	0	0.101
+    66	0.528023421764	0	0.101
+    67	0.248593404889	0	0.101
+    68	0.533634901047	0	0.101
+    69	0.248289778829	0	0.101
+    70	0.376413196325	0	0.101
+    71	0.248294055462	0	0.101
+    72	0.380428552628	0	0.101
+    73	0.141477420926	0	0.0011
+    74	0.140220731497	0	0.0011
+    75	0.144200131297	0	0.0011
+    76	0.142942771316	0	0.0011
+    77	-0.128680363297	0	0.0011
+    78	-0.12983520329	0	0.0011
+    79	-0.131397902966	0	0.0011
+    80	-0.132556557655	0	0.0011
+    81	0.144303753972	0	0.002
+    82	0.149437665939	0	0.002
+    83	0.146965071559	0	0.002
+    84	0.15209813416	0	0.002
+    85	-0.118616268039	0	0.002
+    86	-0.113647699356	0	0.002
+    87	-0.121252372861	0	0.002
+    88	-0.116284914315	0	0.002
+    89	0.24831405282	0	0.101
+    90	0.465835869312	0	0.101
+    91	0.248318478465	0	0.101
+    92	0.470038443804	0	0.101
+    93	0.247159466147	0	0.101
+    94	0.31561550498	0	0.101
+    95	0.247497722507	0	0.101
+    96	0.318296134472	0	0.101
+
+Measurement: libere
+  step	MAX(V(en))	FROM	TO
+     1	2.53477358818	0.0011	0.0291
+     2	2.38216233253	0.0011	0.0291
+     3	3.91330456734	0.0011	0.0291
+     4	3.67398381233	0.0011	0.0291
+     5	2.26393890381	0.0011	0.0291
+     6	2.12325024605	0.0011	0.0291
+     7	3.65346050262	0.0011	0.0291
+     8	3.40991401672	0.0011	0.0291
+     9	2.53470253944	0.002	0.03
+    10	2.38216209412	0.002	0.03
+    11	3.91330122948	0.002	0.03
+    12	3.67398333549	0.002	0.03
+    13	2.26392292976	0.002	0.03
+    14	2.12325119972	0.002	0.03
+    15	3.65344238281	0.002	0.03
+    16	3.40991282463	0.002	0.03
+    17	2.53476047516	0.101	0.129
+    18	2.3822016716	0.101	0.129
+    19	3.91331171989	0.101	0.129
+    20	3.674046278	0.101	0.129
+    21	2.26391935349	0.101	0.129
+    22	2.12318658829	0.101	0.129
+    23	3.6534383297	0.101	0.129
+    24	3.40985250473	0.101	0.129
+    25	0.52086853981	0.0011	0.0291
+    26	0.419681876898	0.0011	0.0291
+    27	0.744411945343	0.0011	0.0291
+    28	0.583473861217	0.0011	0.0291
+    29	0.25781467557	0.0011	0.0291
+    30	0.15342092514	0.0011	0.0291
+    31	0.476233839989	0.0011	0.0291
+    32	0.311971008778	0.0011	0.0291
+    33	0.514862775803	0.002	0.03
+    34	0.420451819897	0.002	0.03
+    35	0.737298130989	0.002	0.03
+    36	0.584474444389	0.002	0.03
+    37	0.256248891354	0.002	0.03
+    38	0.157118707895	0.002	0.03
+    39	0.474912077188	0.002	0.03
+    40	0.31623083353	0.002	0.03
+    41	0.509338140488	0.101	0.129
+    42	0.408737659454	0.101	0.129
+    43	0.732434391975	0.101	0.129
+    44	0.572108745575	0.101	0.129
+    45	0.240562260151	0.101	0.129
+    46	0.139413237572	0.101	0.129
+    47	0.458236396313	0.101	0.129
+    48	0.297352671623	0.101	0.129
+    49	0.283728212118	0.0011	0.0291
+    50	0.242845669389	0.0011	0.0291
+    51	0.368144124746	0.0011	0.0291
+    52	0.30358543992	0.0011	0.0291
+    53	0.0177473593503	0.0011	0.0291
+    54	-0.0232508257031	0.0011	0.0291
+    55	0.0968683511019	0.0011	0.0291
+    56	0.0321943163872	0.0011	0.0291
+    57	0.28297495842	0.002	0.03
+    58	0.262847214937	0.002	0.03
+    59	0.367297500372	0.002	0.03
+    60	0.323993593454	0.002	0.03
+    61	0.0374185889959	0.002	0.03
+    62	0.0132054146379	0.002	0.03
+    63	0.117343373597	0.002	0.03
+    64	0.0698413848877	0.002	0.03
+    65	0.265357285738	0.101	0.129
+    66	0.227839440107	0.101	0.129
+    67	0.349538564682	0.101	0.129
+    68	0.288403987885	0.101	0.129
+    69	-0.0046962229535	0.101	0.129
+    70	-0.0253571551293	0.101	0.129
+    71	0.0740390494466	0.101	0.129
+    72	0.0126840434968	0.101	0.129
+    73	0.151844248176	0.0011	0.0291
+    74	0.147365927696	0.0011	0.0291
+    75	0.163188114762	0.0011	0.0291
+    76	0.156127944589	0.0011	0.0291
+    77	-0.0274780935246	0.0011	0.0291
+    78	-0.0275678646422	0.0011	0.0291
+    79	-0.026203940239	0.0011	0.0291
+    80	-0.0263595434118	0.0011	0.0291
+    81	0.154273852706	0.002	0.03
+    82	0.155530467629	0.002	0.03
+    83	0.165570557117	0.002	0.03
+    84	0.164257258177	0.002	0.03
+    85	-0.0272748940034	0.002	0.03
+    86	-0.0272407595957	0.002	0.03
+    87	-0.0259900632436	0.002	0.03
+    88	-0.0260162756418	0.002	0.03
+    89	0.151070475578	0.101	0.129
+    90	0.152347683907	0.101	0.129
+    91	0.162556827068	0.101	0.129
+    92	0.161754712462	0.101	0.129
+    93	-0.027369010634	0.101	0.129
+    94	-0.0274097700613	0.101	0.129
+    95	-0.0260722680873	0.101	0.129
+    96	-0.0261725461472	0.101	0.129
+
+Measurement: marche
+  step	MIN(V(en))	FROM	TO
+     1	1.48592746258	0.0791	0.08009
+     2	1.485927701	0.0791	0.08009
+     3	2.26739811897	0.0791	0.08009
+     4	2.26739811897	0.0791	0.08009
+     5	1.32408583164	0.0791	0.08009
+     6	1.32408595085	0.0791	0.08009
+     7	2.09580349922	0.0791	0.08009
+     8	2.09580373764	0.0791	0.08009
+     9	1.48592746258	0.08	0.08099
+    10	1.485927701	0.08	0.08099
+    11	2.26739811897	0.08	0.08099
+    12	2.26739811897	0.08	0.08099
+    13	1.32408583164	0.08	0.08099
+    14	1.32408595085	0.08	0.08099
+    15	2.09580349922	0.08	0.08099
+    16	2.09580373764	0.08	0.08099
+    17	1.48592746258	0.179	0.17999
+    18	1.485927701	0.179	0.17999
+    19	2.26739811897	0.179	0.17999
+    20	2.26739811897	0.179	0.17999
+    21	1.32408583164	0.179	0.17999
+    22	1.32408595085	0.179	0.17999
+    23	2.09580349922	0.179	0.17999
+    24	2.09580373764	0.179	0.17999
+    25	1.48592746258	0.0791	0.08009
+    26	1.485927701	0.0791	0.08009
+    27	2.26739811897	0.0791	0.08009
+    28	2.26739811897	0.0791	0.08009
+    29	1.32408583164	0.0791	0.08009
+    30	1.32408595085	0.0791	0.08009
+    31	2.09580349922	0.0791	0.08009
+    32	2.09580373764	0.0791	0.08009
+    33	1.48592746258	0.08	0.08099
+    34	1.485927701	0.08	0.08099
+    35	2.26739811897	0.08	0.08099
+    36	2.26739811897	0.08	0.08099
+    37	1.32408583164	0.08	0.08099
+    38	1.32408595085	0.08	0.08099
+    39	2.09580349922	0.08	0.08099
+    40	2.09580373764	0.08	0.08099
+    41	1.48592746258	0.179	0.17999
+    42	1.485927701	0.179	0.17999
+    43	2.26739811897	0.179	0.17999
+    44	2.26739811897	0.179	0.17999
+    45	1.32408583164	0.179	0.17999
+    46	1.32408595085	0.179	0.17999
+    47	2.09580349922	0.179	0.17999
+    48	2.09580373764	0.179	0.17999
+    49	1.48592746258	0.0791	0.08009
+    50	1.485927701	0.0791	0.08009
+    51	2.26739811897	0.0791	0.08009
+    52	2.26739811897	0.0791	0.08009
+    53	1.32408583164	0.0791	0.08009
+    54	1.32408595085	0.0791	0.08009
+    55	2.09580349922	0.0791	0.08009
+    56	2.09580373764	0.0791	0.08009
+    57	1.48592746258	0.08	0.08099
+    58	1.485927701	0.08	0.08099
+    59	2.26739811897	0.08	0.08099
+    60	2.26739811897	0.08	0.08099
+    61	1.32408583164	0.08	0.08099
+    62	1.32408595085	0.08	0.08099
+    63	2.09580349922	0.08	0.08099
+    64	2.09580373764	0.08	0.08099
+    65	1.48592746258	0.179	0.17999
+    66	1.485927701	0.179	0.17999
+    67	2.26739811897	0.179	0.17999
+    68	2.26739811897	0.179	0.17999
+    69	1.32408583164	0.179	0.17999
+    70	1.32408595085	0.179	0.17999
+    71	2.09580349922	0.179	0.17999
+    72	2.09580373764	0.179	0.17999
+    73	1.48419862175	0.0791	0.08009
+    74	1.48421686077	0.0791	0.08009
+    75	2.26448196068	0.0791	0.08009
+    76	2.26451223984	0.0791	0.08009
+    77	1.32226488295	0.0791	0.08009
+    78	1.32228391552	0.0791	0.08009
+    79	2.09273388119	0.0791	0.08009
+    80	2.09276535244	0.0791	0.08009
+    81	1.48419870005	0.08	0.08099
+    82	1.48421705828	0.08	0.08099
+    83	2.2644820425	0.08	0.08099
+    84	2.26451247826	0.08	0.08099
+    85	1.32226512136	0.08	0.08099
+    86	1.32228427315	0.08	0.08099
+    87	2.09273411961	0.08	0.08099
+    88	2.09276574745	0.08	0.08099
+    89	1.48419862175	0.179	0.17999
+    90	1.48421697998	0.179	0.17999
+    91	2.26448196068	0.179	0.17999
+    92	2.26451232166	0.179	0.17999
+    93	1.32226508045	0.179	0.17999
+    94	1.32228407564	0.179	0.17999
+    95	2.09273403778	0.179	0.17999
+    96	2.09276550903	0.179	0.17999
+
+Measurement: creux
+  step	MIN(V(en))	FROM	TO
+     1	-0.916713297367	0.0801	0.1151
+     2	-0.762218892574	0.0801	0.1151
+     3	-1.51302695274	0.0801	0.1151
+     4	-1.269952178	0.0801	0.1151
+     5	-1.07857966423	0.0801	0.1151
+     6	-0.924091041088	0.0801	0.1151
+     7	-1.68465971947	0.0801	0.1151
+     8	-1.44159448147	0.0801	0.1151
+     9	-0.916713297367	0.081	0.116
+    10	-0.762218892574	0.081	0.116
+    11	-1.51302695274	0.081	0.116
+    12	-1.269952178	0.081	0.116
+    13	-1.07857966423	0.081	0.116
+    14	-0.924091041088	0.081	0.116
+    15	-1.68465971947	0.081	0.116
+    16	-1.44159448147	0.081	0.116
+    17	-0.916713297367	0.18	0.215
+    18	-0.762218892574	0.18	0.215
+    19	-1.51302695274	0.18	0.215
+    20	-1.269952178	0.18	0.215
+    21	-1.07857966423	0.18	0.215
+    22	-0.924091041088	0.18	0.215
+    23	-1.68465971947	0.18	0.215
+    24	-1.44159448147	0.18	0.215
+    25	0.135569289327	0.0801	0.1151
+    26	0.135569289327	0.0801	0.1151
+    27	0.138303264976	0.0801	0.1151
+    28	0.138303264976	0.0801	0.1151
+    29	-0.135231003165	0.0801	0.1151
+    30	-0.135231003165	0.0801	0.1151
+    31	-0.137958213687	0.0801	0.1151
+    32	-0.137958213687	0.0801	0.1151
+    33	0.135569289327	0.081	0.116
+    34	0.135569289327	0.081	0.116
+    35	0.138303264976	0.081	0.116
+    36	0.138303264976	0.081	0.116
+    37	-0.135231003165	0.081	0.116
+    38	-0.135231003165	0.081	0.116
+    39	-0.137958213687	0.081	0.116
+    40	-0.137958213687	0.081	0.116
+    41	0.135569289327	0.18	0.215
+    42	0.135569289327	0.18	0.215
+    43	0.138303264976	0.18	0.215
+    44	0.138303264976	0.18	0.215
+    45	-0.135231003165	0.18	0.215
+    46	-0.135231003165	0.18	0.215
+    47	-0.137958213687	0.18	0.215
+    48	-0.137958213687	0.18	0.215
+    49	0.135569289327	0.0801	0.1151
+    50	0.135569289327	0.0801	0.1151
+    51	0.138303264976	0.0801	0.1151
+    52	0.138303264976	0.0801	0.1151
+    53	-0.135231003165	0.0801	0.1151
+    54	-0.135231003165	0.0801	0.1151
+    55	-0.137958213687	0.0801	0.1151
+    56	-0.137958213687	0.0801	0.1151
+    57	0.135569289327	0.081	0.116
+    58	0.135569289327	0.081	0.116
+    59	0.138303264976	0.081	0.116
+    60	0.138303264976	0.081	0.116
+    61	-0.135231003165	0.081	0.116
+    62	-0.135231003165	0.081	0.116
+    63	-0.137958213687	0.081	0.116
+    64	-0.137958213687	0.081	0.116
+    65	0.135569289327	0.18	0.215
+    66	0.135569289327	0.18	0.215
+    67	0.138303264976	0.18	0.215
+    68	0.138303264976	0.18	0.215
+    69	-0.135231003165	0.18	0.215
+    70	-0.135231003165	0.18	0.215
+    71	-0.137958213687	0.18	0.215
+    72	-0.137958213687	0.18	0.215
+    73	0.203855797648	0.0801	0.1151
+    74	0.203691959381	0.0801	0.1151
+    75	0.231636598706	0.0801	0.1151
+    76	0.231419891119	0.0801	0.1151
+    77	-0.0436465516686	0.0801	0.1151
+    78	-0.0438768677413	0.0801	0.1151
+    79	-0.0112330196425	0.0801	0.1151
+    80	-0.0115418760106	0.0801	0.1151
+    81	0.203855797648	0.081	0.116
+    82	0.203691959381	0.081	0.116
+    83	0.231636598706	0.081	0.116
+    84	0.23141990602	0.081	0.116
+    85	-0.0436465442181	0.081	0.116
+    86	-0.0438768528402	0.081	0.116
+    87	-0.0112330112606	0.081	0.116
+    88	-0.0115418620408	0.081	0.116
+    89	0.203855797648	0.18	0.215
+    90	0.203691959381	0.18	0.215
+    91	0.231636598706	0.18	0.215
+    92	0.231419891119	0.18	0.215
+    93	-0.0436465479434	0.18	0.215
+    94	-0.0438768602908	0.18	0.215
+    95	-0.0112330149859	0.18	0.215
+    96	-0.01154186856	0.18	0.215
+
+Measurement: fin
+  step	MAX(V(en))	FROM	TO
+     1	0.135569289327	0.1101	0.1151
+     2	0.135569289327	0.1101	0.1151
+     3	0.138303264976	0.1101	0.1151
+     4	0.138303264976	0.1101	0.1151
+     5	-0.135231003165	0.1101	0.1151
+     6	-0.135231003165	0.1101	0.1151
+     7	-0.137958213687	0.1101	0.1151
+     8	-0.137958213687	0.1101	0.1151
+     9	0.135569289327	0.111	0.116
+    10	0.135569289327	0.111	0.116
+    11	0.138303264976	0.111	0.116
+    12	0.138303264976	0.111	0.116
+    13	-0.135231003165	0.111	0.116
+    14	-0.135231003165	0.111	0.116
+    15	-0.137958213687	0.111	0.116
+    16	-0.137958213687	0.111	0.116
+    17	0.135569289327	0.21	0.215
+    18	0.135569289327	0.21	0.215
+    19	0.138303264976	0.21	0.215
+    20	0.138303264976	0.21	0.215
+    21	-0.135231003165	0.21	0.215
+    22	-0.135231003165	0.21	0.215
+    23	-0.137958213687	0.21	0.215
+    24	-0.137958213687	0.21	0.215
+    25	0.135569289327	0.1101	0.1151
+    26	0.135569289327	0.1101	0.1151
+    27	0.138303264976	0.1101	0.1151
+    28	0.138303264976	0.1101	0.1151
+    29	-0.135231003165	0.1101	0.1151
+    30	-0.135231003165	0.1101	0.1151
+    31	-0.137958213687	0.1101	0.1151
+    32	-0.137958213687	0.1101	0.1151
+    33	0.135569289327	0.111	0.116
+    34	0.135569289327	0.111	0.116
+    35	0.138303264976	0.111	0.116
+    36	0.138303264976	0.111	0.116
+    37	-0.135231003165	0.111	0.116
+    38	-0.135231003165	0.111	0.116
+    39	-0.137958213687	0.111	0.116
+    40	-0.137958213687	0.111	0.116
+    41	0.135569289327	0.21	0.215
+    42	0.135569289327	0.21	0.215
+    43	0.138303264976	0.21	0.215
+    44	0.138303264976	0.21	0.215
+    45	-0.135231003165	0.21	0.215
+    46	-0.135231003165	0.21	0.215
+    47	-0.137958213687	0.21	0.215
+    48	-0.137958213687	0.21	0.215
+    49	0.135569289327	0.1101	0.1151
+    50	0.135569289327	0.1101	0.1151
+    51	0.138303264976	0.1101	0.1151
+    52	0.138303264976	0.1101	0.1151
+    53	-0.135230988264	0.1101	0.1151
+    54	-0.135230988264	0.1101	0.1151
+    55	-0.137958213687	0.1101	0.1151
+    56	-0.137958213687	0.1101	0.1151
+    57	0.135569289327	0.111	0.116
+    58	0.135569289327	0.111	0.116
+    59	0.138303264976	0.111	0.116
+    60	0.138303264976	0.111	0.116
+    61	-0.135230988264	0.111	0.116
+    62	-0.135230988264	0.111	0.116
+    63	-0.137958213687	0.111	0.116
+    64	-0.137958213687	0.111	0.116
+    65	0.135569289327	0.21	0.215
+    66	0.135569289327	0.21	0.215
+    67	0.138303264976	0.21	0.215
+    68	0.138303264976	0.21	0.215
+    69	-0.135230988264	0.21	0.215
+    70	-0.135230988264	0.21	0.215
+    71	-0.137958213687	0.21	0.215
+    72	-0.137958213687	0.21	0.215
+    73	0.234096400917	0.1101	0.1151
+    74	0.23392885042	0.1101	0.1151
+    75	0.272010436348	0.1101	0.1151
+    76	0.271791421165	0.1101	0.1151
+    77	-0.00309612596386	0.1101	0.1151
+    78	-0.00333606876415	0.1101	0.1151
+    79	0.0435564271965	0.1101	0.1151
+    80	0.043238394805	0.1101	0.1151
+    81	0.234096402974	0.111	0.116
+    82	0.233928850278	0.111	0.116
+    83	0.272010437943	0.111	0.116
+    84	0.271791428053	0.111	0.116
+    85	-0.00309611297707	0.111	0.116
+    86	-0.00333604818663	0.111	0.116
+    87	0.0435564385504	0.111	0.116
+    88	0.0432384134697	0.111	0.116
+    89	0.234096401575	0.21	0.215
+    90	0.233928850388	0.21	0.215
+    91	0.272010436414	0.21	0.215
+    92	0.271791428799	0.21	0.215
+    93	-0.00309611904434	0.21	0.215
+    94	-0.00333605887669	0.21	0.215
+    95	0.0435564353073	0.21	0.215
+    96	0.0432384063131	0.21	0.215
+
+Measurement: chute
+  step	V(en)=.4
+     1	0.0801000451716
+     2	0.0801000482684
+     3	0.0801000493714
+     4	0.0801000527575
+     5	0.0801000384368
+     6	0.0801000410709
+     7	0.0801000448318
+     8	0.0801000479052
+     9	0.0810000451716
+    10	0.0810000482684
+    11	0.0810000493714
+    12	0.0810000527575
+    13	0.0810000384368
+    14	0.0810000410709
+    15	0.0810000448318
+    16	0.0810000479052
+    17	0.180000045172
+    18	0.180000048268
+    19	0.180000049371
+    20	0.180000052757
+    21	0.180000038437
+    22	0.180000041071
+    23	0.180000044832
+    24	0.180000047905
+    25	0.0806409111223
+    26	0.0806523426885
+    27	0.0808068460432
+    28	0.0808099458557
+    29	0.0804169753856
+    30	0.0804381905838
+    31	0.0805766227226
+    32	0.0805897843678
+    33	0.0815409111248
+    34	0.0815523427009
+    35	0.0817068460592
+    36	0.0817099458882
+    37	0.0813169753654
+    38	0.08133819058
+    39	0.0814766227297
+    40	0.0814897843673
+    41	0.180540911096
+    42	0.180552342692
+    43	0.180706846036
+    44	0.180709945884
+    45	0.180316975377
+    46	0.180338190578
+    47	0.180476622721
+    48	0.18048978437
+    49	0.0817669321612
+    50	0.0817714227461
+    51	0.0822060555423
+    52	0.0822028679445
+    53	0.0811656643896
+    54	0.0811797236689
+    55	0.0815877198053
+    56	0.0815943928789
+    57	0.0826669321539
+    58	0.0826714227668
+    59	0.0831060555174
+    60	0.0831028679328
+    61	0.0820656643898
+    62	0.0820797236676
+    63	0.0824877198102
+    64	0.0824943928873
+    65	0.181666932128
+    66	0.181671422739
+    67	0.182106055494
+    68	0.18210286788
+    69	0.18106566439
+    70	0.181079723668
+    71	0.181487719809
+    72	0.181494392917
+    73	0.0967116359236
+    74	0.096713502613
+    75	0.100836310567
+    76	0.100830719378
+    77	0.0910357333281
+    78	0.0910471075266
+    79	0.0949989878783
+    80	0.0950031888852
+    81	0.0976116372635
+    82	0.0976135040735
+    83	0.101736311775
+    84	0.101730720094
+    85	0.0919357348144
+    86	0.0919471096792
+    87	0.0958989886046
+    88	0.0959031903992
+    89	0.196611636015
+    90	0.196613503331
+    91	0.200736310574
+    92	0.200730720172
+    93	0.190935734067
+    94	0.190947108858
+    95	0.194898988685
+    96	0.194903189666
+
+Total elapsed time: 27.432 seconds.

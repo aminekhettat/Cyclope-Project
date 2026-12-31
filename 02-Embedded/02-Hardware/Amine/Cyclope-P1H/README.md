@@ -79,3 +79,7 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H36 · Autonomie, cadence et courant de pointe](36-autonomie/README.md)
 
 [H37 · Comparatif conservé, décision AXP2101](37-comparatif/README.md)
+
+[H38 · Signalisation RGB autonome](38-axp/README.md)
+
+[H39 · AXP2101, appui long et inhibition de réveil USB](39-arret/README.md)
