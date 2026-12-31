@@ -1,0 +1,19 @@
+* Worst-case windows separately over an idealized supervisor output and 2 uA extra leakages.
+.step param test 0 7 1
+.step param extra list 0 200n 500n 1u 2u
+.step param cross list 2p 5p 10p
+.param ro=if(mod(test,2),1.01,.99)
+.param high=if(mod(test,4)>1,2.4,2.635)
+.param start=if(test>3,.899,.599)
+Vreset rst 0 PWL(0 0 .1m {start} 4m {start} 4.01m .4 5m .4 5.01m {high} 10m {high} 10.01m .4)
+Vusb usb 0 PWL(0 0 3m 0 3.0001m 5 9m 5 9.0001m 0)
+Ileak 0 en PWL(0 {1u+extra} 4m {1u+extra} 5m {-1u-extra})
+R89 rst en {160k*ro}
+R85 en 0 {160k*(2-ro)}
+Cen en 0 3150p
+Ccross usb en {cross}
+.tran 0 12m 0 2u
+.save V(en)
+.meas tran repos MAX V(en) from=0 to=3.9m
+.meas tran utile MIN V(en) from=8.9m to=9.9m
+.end

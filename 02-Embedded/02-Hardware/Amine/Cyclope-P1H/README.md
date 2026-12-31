@@ -83,3 +83,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H38 · Signalisation RGB autonome](38-axp/README.md)
 
 [H39 · AXP2101, appui long et inhibition de réveil USB](39-arret/README.md)
+
+[H40 · Inhibition de démarrage et marge de EN](40-inhibition/README.md)

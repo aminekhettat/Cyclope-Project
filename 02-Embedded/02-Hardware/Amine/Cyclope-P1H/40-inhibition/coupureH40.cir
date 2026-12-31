@@ -1,0 +1,40 @@
+* Qualified high before loss. Feedback of reset draw, sampling pulse, clamp to supply, independent KILL load.
+.step param corner 0 7 1
+.step param test 0 7 1
+.step param cl list 1n 3.3n
+.param high=if(mod(test,2),4.8,3.16)
+.param fast=if(mod(test,4)>1,1,0)
+.param d=if(fast,20u,150u)
+.param drop=if(test>3,.4,0)
+.param tol=if(test>3,1.01,.99)
+.param il=if(mod(corner,2),1u,-1u)
+.param top=if(mod(corner,4)>1,1.01,.99)*160k
+.param bottom=if(corner>3,1.01,.99)*160k
+.param rail=high-.1
+Vsrc p 0 PWL(0 {rail} 2m {rail} 2.001m .1 17m .1 17.001m {rail} 17.011m {rail} 17.012m .1)
+R401 p vdd {1k*tol}
+C401 vdd 0 {if(fast,40n,110n)}
+Iidd vdd 0 pulse(500n 15u .3m 10n 10n 200u 100m)
+R11 p 0 1.584Meg
+* Reset remains low after the first event until next fully qualified press
+Bvalid valid 0 V=if(V(vdd)>2.267,1,0)
+Blag lag 0 V=delay(V(valid),d)
+Bq q 0 V=if(time<1m,1,if(time>10m,0,V(lag)))
+Breset reset 0 V=if(V(q)>.5,max(0,V(vdd)-drop),if(V(vdd)<.6,max(0,V(vdd)),.4))
+R89 reset en {top}
+Bconsume vdd 0 I=max(0,(V(reset)-V(en))/top)
+R85 en 0 {bottom}
+Ien 0 en {il}
+Cen en 0 {15p+cl*if(fast,.95,1.05)}
+Vusb usb 0 PWL(0 5 .4m 5 .4001m 0 2.2m 0 2.2001m 5 4m 5 4.0001m 0 17m 0 17.0001m 5)
+Ccross usb en 2p
+.options method=gear
+.tran 0 19m 0 2u
+.save V(en) V(vdd) I(Vsrc) V(q)
+.meas tran marche MIN V(en) from=.2m to=1.99m
+.meas tran echant MAX (-I(Vsrc)) from=.2m to=1.99m
+.meas tran delai WHEN V(en)=.4 FALL=LAST
+.meas tran apres MAX V(en) from=3m to=19m
+.meas tran rechute MIN V(vdd) from=.2m to=1.99m
+.meas tran pic MAX V(vdd) from=17m to=18m
+.end

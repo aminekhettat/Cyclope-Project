@@ -1,0 +1,892 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/Verrou.kicad_sch</source>
+    <date>2026-12-31T16:15:06+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope F7 • étude monocarte</title>
+        <company>Blind Systems</company>
+        <rev>P1H-40</rev>
+        <date/>
+        <source>Verrou.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C81">
+      <value>470n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C1623</field>
+        <field name="MPN">CL10B474KA8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="C81_F7" description=""/>
+      <property name="LCSC" value="C1623"/>
+      <property name="MPN" value="CL10B474KA8NNNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f7d53185-6518-523a-80d7-afaceb595627</tstamps>
+    </comp>
+    <comp ref="C82">
+      <value>3n3</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1518207</field>
+        <field name="MPN">GRM1555C1H332JE01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="C82_F7" description=""/>
+      <property name="LCSC" value="C1518207"/>
+      <property name="MPN" value="GRM1555C1H332JE01D"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c03e684c-7379-54e0-8d6c-e2ad113f298c</tstamps>
+    </comp>
+    <comp ref="C83">
+      <value>10n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C85973</field>
+        <field name="MPN">GRM1885C1H103JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="C83_F7" description=""/>
+      <property name="LCSC" value="C85973"/>
+      <property name="MPN" value="GRM1885C1H103JA01D"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40b20e9b-1ed6-5481-a174-bdb447c1a8e5</tstamps>
+    </comp>
+    <comp ref="C84">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="C84_F7" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dc9177ee-8376-59d2-adac-bcf5200aa97c</tstamps>
+    </comp>
+    <comp ref="C85">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="C85_F7" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>83b706b3-873d-5e23-9563-b677db39aaa1</tstamps>
+    </comp>
+    <comp ref="C86">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="C86_F7" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40feca6e-efae-57e3-a6d8-bfe93992e599</tstamps>
+    </comp>
+    <comp ref="C87">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="C87_F7" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f1511c37-687f-5f04-ac4e-20ba44cc249e</tstamps>
+    </comp>
+    <comp ref="C401">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="C401_F7" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>083d9b3d-5b70-5a3b-9020-c82e7fbf8a23</tstamps>
+    </comp>
+    <comp ref="C402">
+      <value>3n3</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1518207</field>
+        <field name="MPN">GRM1555C1H332JE01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="C402_F7" description=""/>
+      <property name="LCSC" value="C1518207"/>
+      <property name="MPN" value="GRM1555C1H332JE01D"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e7e1e231-84b4-5b3b-b669-123c11d8a12c</tstamps>
+    </comp>
+    <comp ref="J0">
+      <value>INTERFACES</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="J0_F7" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>76eafba7-e0c8-5162-a700-d14c796419dc</tstamps>
+    </comp>
+    <comp ref="R11">
+      <value>1M6</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C423231</field>
+        <field name="MPN">0402WGF1604TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="R11_F7" description=""/>
+      <property name="LCSC" value="C423231"/>
+      <property name="MPN" value="0402WGF1604TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0233c1c4-5712-5b95-969e-f18c8c8229a7</tstamps>
+    </comp>
+    <comp ref="R83">
+      <value>39k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25783</field>
+        <field name="MPN">0402WGF3902TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="R83_F7" description=""/>
+      <property name="LCSC" value="C25783"/>
+      <property name="MPN" value="0402WGF3902TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>742eaf4b-c079-522b-997d-ee4a20e2c244</tstamps>
+    </comp>
+    <comp ref="R84">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C11702</field>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="R84_F7" description=""/>
+      <property name="LCSC" value="C11702"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9750cb49-8d4a-5465-bd1a-1274a5b15c44</tstamps>
+    </comp>
+    <comp ref="R85">
+      <value>160k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25757</field>
+        <field name="MPN">0402WGF1603TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="R85_F7" description=""/>
+      <property name="LCSC" value="C25757"/>
+      <property name="MPN" value="0402WGF1603TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a64c181b-0c98-53c3-82f8-e621a834564c</tstamps>
+    </comp>
+    <comp ref="R87">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="MPN">0402WGF1002TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="R87_F7" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="MPN" value="0402WGF1002TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>843003c8-c64b-5087-911d-4131947dc31c</tstamps>
+    </comp>
+    <comp ref="R89">
+      <value>160k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25757</field>
+        <field name="MPN">0402WGF1603TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="R89_F7" description=""/>
+      <property name="LCSC" value="C25757"/>
+      <property name="MPN" value="0402WGF1603TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d0f1804-cd90-565c-9147-cc8917b3f972</tstamps>
+    </comp>
+    <comp ref="R401">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C11702</field>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="R401_F7" description=""/>
+      <property name="LCSC" value="C11702"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>45041826-40fd-5f43-903c-e04ff550d287</tstamps>
+    </comp>
+    <comp ref="U81">
+      <value>MAX811TEUS+T</value>
+      <footprint>Package_TO_SOT_SMD:SOT-143</footprint>
+      <fields>
+        <field name="LCSC">C7272</field>
+        <field name="MPN">MAX811TEUS+T</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-143</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="U81_F7" description=""/>
+      <property name="LCSC" value="C7272"/>
+      <property name="MPN" value="MAX811TEUS+T"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7e745ba5-1203-51ad-b263-c4a12ff830d1</tstamps>
+    </comp>
+    <comp ref="U82">
+      <value>SN74HCS74BQAR</value>
+      <footprint>Cyclope:BQA0014A</footprint>
+      <fields>
+        <field name="LCSC">C2919014</field>
+        <field name="MPN">SN74HCS74BQAR</field>
+        <field name="Footprint">Cyclope:BQA0014A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="U82_F7" description=""/>
+      <property name="LCSC" value="C2919014"/>
+      <property name="MPN" value="SN74HCS74BQAR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6115be28-d392-5854-8d73-0686648fad5a</tstamps>
+    </comp>
+    <comp ref="U83">
+      <value>SN74HCS00QBQARQ1</value>
+      <footprint>Cyclope:BQA0014A</footprint>
+      <fields>
+        <field name="LCSC">C4469587</field>
+        <field name="MPN">SN74HCS00QBQARQ1</field>
+        <field name="Footprint">Cyclope:BQA0014A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="U83_F7" description=""/>
+      <property name="LCSC" value="C4469587"/>
+      <property name="MPN" value="SN74HCS00QBQARQ1"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2966b24b-8046-5f66-aae5-c954b9a90395</tstamps>
+    </comp>
+    <comp ref="U84">
+      <value>TPS3424A11C13A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-583-8</footprint>
+      <fields>
+        <field name="LCSC">C48705347</field>
+        <field name="MPN">TPS3424A11C13ADRLR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-583-8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="U84_F7" description=""/>
+      <property name="LCSC" value="C48705347"/>
+      <property name="MPN" value="TPS3424A11C13ADRLR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>31669414-804e-59f1-8044-54f3d889433f</tstamps>
+    </comp>
+    <comp ref="U401">
+      <value>TPS3839G25DBZR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="LCSC">C702201</field>
+        <field name="MPN">TPS3839G25DBZR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="F7" part="U401_F7" description=""/>
+      <property name="LCSC" value="C702201"/>
+      <property name="MPN" value="TPS3839G25DBZR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Verrou.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c89b072c-ea08-5f88-9141-b38b35f15284</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="F7" part="C401_F7">
+      <fields>
+        <field name="Reference">C401</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="C402_F7">
+      <fields>
+        <field name="Reference">C402</field>
+        <field name="Value">3n3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="C81_F7">
+      <fields>
+        <field name="Reference">C81</field>
+        <field name="Value">470n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="C82_F7">
+      <fields>
+        <field name="Reference">C82</field>
+        <field name="Value">3n3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="C83_F7">
+      <fields>
+        <field name="Reference">C83</field>
+        <field name="Value">10n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="C84_F7">
+      <fields>
+        <field name="Reference">C84</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="C85_F7">
+      <fields>
+        <field name="Reference">C85</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="C86_F7">
+      <fields>
+        <field name="Reference">C86</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="C87_F7">
+      <fields>
+        <field name="Reference">C87</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="J0_F7">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">INTERFACES</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SYS" type="power_out"/>
+        <pin num="2" name="GND" type="power_out"/>
+        <pin num="3" name="SW1" type="passive"/>
+        <pin num="4" name="STOP_N" type="open_collector"/>
+        <pin num="5" name="EN" type="input"/>
+        <pin num="6" name="INT_N" type="input"/>
+        <pin num="7" name="V33" type="power_out"/>
+        <pin num="8" name="PG_KILL" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="R11_F7">
+      <fields>
+        <field name="Reference">R11</field>
+        <field name="Value">1M6</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="R401_F7">
+      <fields>
+        <field name="Reference">R401</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="R83_F7">
+      <fields>
+        <field name="Reference">R83</field>
+        <field name="Value">39k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="R84_F7">
+      <fields>
+        <field name="Reference">R84</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="R85_F7">
+      <fields>
+        <field name="Reference">R85</field>
+        <field name="Value">160k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="R87_F7">
+      <fields>
+        <field name="Reference">R87</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="R89_F7">
+      <fields>
+        <field name="Reference">R89</field>
+        <field name="Value">160k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="U401_F7">
+      <fields>
+        <field name="Reference">U401</field>
+        <field name="Value">TPS3839G25DBZR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="RESET_N" type="output"/>
+        <pin num="3" name="VDD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="U81_F7">
+      <fields>
+        <field name="Reference">U81</field>
+        <field name="Value">MAX811TEUS+T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="RESET_N" type="output"/>
+        <pin num="3" name="MR_N" type="passive"/>
+        <pin num="4" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="U82_F7">
+      <fields>
+        <field name="Reference">U82</field>
+        <field name="Value">SN74HCS74BQAR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CLR1_N" type="input"/>
+        <pin num="2" name="D1" type="input"/>
+        <pin num="3" name="CLK1" type="input"/>
+        <pin num="4" name="PRE1_N" type="input"/>
+        <pin num="5" name="Q1" type="output"/>
+        <pin num="6" name="Q1_N" type="output"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="Q2_N" type="output"/>
+        <pin num="9" name="Q2" type="output"/>
+        <pin num="10" name="PRE2_N" type="input"/>
+        <pin num="11" name="CLK2" type="input"/>
+        <pin num="12" name="D2" type="input"/>
+        <pin num="13" name="CLR2_N" type="input"/>
+        <pin num="14" name="VCC" type="power_in"/>
+        <pin num="15" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="U83_F7">
+      <fields>
+        <field name="Reference">U83</field>
+        <field name="Value">SN74HCS00QBQARQ1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="1Y" type="output"/>
+        <pin num="4" name="2A" type="input"/>
+        <pin num="5" name="2B" type="input"/>
+        <pin num="6" name="2Y" type="output"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="3Y" type="output"/>
+        <pin num="9" name="3A" type="input"/>
+        <pin num="10" name="3B" type="input"/>
+        <pin num="11" name="4Y" type="output"/>
+        <pin num="12" name="4A" type="input"/>
+        <pin num="13" name="4B" type="input"/>
+        <pin num="14" name="VCC" type="power_in"/>
+        <pin num="15" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="F7" part="U84_F7">
+      <fields>
+        <field name="Reference">U84</field>
+        <field name="Value">TPS3424A11C13A</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PB" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="VDD" type="power_in"/>
+        <pin num="4" name="SPT" type="passive"/>
+        <pin num="5" name="LPT" type="passive"/>
+        <pin num="6" name="RESET" type="output"/>
+        <pin num="7" name="INT_N" type="open_collector"/>
+        <pin num="8" name="KILL" type="input"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="F7">
+      <uri>KiCad/F7.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/APPUI" class="Default">
+      <node ref="U83" pin="3" pinfunction="1Y" pintype="output"/>
+      <node ref="U83" pin="4" pinfunction="2A" pintype="input"/>
+    </net>
+    <net code="2" name="/ARM" class="Default">
+      <node ref="U82" pin="12" pinfunction="D2" pintype="input"/>
+      <node ref="U82" pin="5" pinfunction="Q1" pintype="output"/>
+      <node ref="U83" pin="5" pinfunction="2B" pintype="input"/>
+    </net>
+    <net code="3" name="/DEM" class="Default">
+      <node ref="U82" pin="11" pinfunction="CLK2" pintype="input"/>
+      <node ref="U83" pin="9" pinfunction="3A" pintype="input"/>
+      <node ref="U84" pin="6" pinfunction="RESET" pintype="output"/>
+    </net>
+    <net code="4" name="/EN" class="Default">
+      <node ref="C402" pin="1" pintype="passive"/>
+      <node ref="J0" pin="5" pinfunction="EN" pintype="input"/>
+      <node ref="R85" pin="1" pintype="passive"/>
+      <node ref="R89" pin="2" pintype="passive"/>
+    </net>
+    <net code="5" name="/FILTRE" class="Default">
+      <node ref="C401" pin="1" pintype="passive"/>
+      <node ref="R401" pin="2" pintype="passive"/>
+      <node ref="U401" pin="3" pinfunction="VDD" pintype="passive"/>
+    </net>
+    <net code="6" name="/GND" class="Default">
+      <node ref="C401" pin="2" pintype="passive"/>
+      <node ref="C402" pin="2" pintype="passive"/>
+      <node ref="C81" pin="2" pintype="passive"/>
+      <node ref="C82" pin="2" pintype="passive"/>
+      <node ref="C83" pin="2" pintype="passive"/>
+      <node ref="C84" pin="2" pintype="passive"/>
+      <node ref="C85" pin="2" pintype="passive"/>
+      <node ref="C86" pin="2" pintype="passive"/>
+      <node ref="C87" pin="2" pintype="passive"/>
+      <node ref="J0" pin="2" pinfunction="GND" pintype="power_out"/>
+      <node ref="R85" pin="2" pintype="passive"/>
+      <node ref="U401" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U81" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U82" pin="15" pinfunction="EP" pintype="power_in"/>
+      <node ref="U82" pin="7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U83" pin="15" pinfunction="EP" pintype="power_in"/>
+      <node ref="U83" pin="7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U84" pin="2" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="7" name="/INH" class="Default">
+      <node ref="U83" pin="12" pinfunction="4A" pintype="input"/>
+      <node ref="U83" pin="8" pinfunction="3Y" pintype="output"/>
+    </net>
+    <net code="8" name="/INT_N" class="Default">
+      <node ref="J0" pin="6" pinfunction="INT_N" pintype="input"/>
+      <node ref="R87" pin="2" pintype="passive"/>
+      <node ref="U84" pin="7" pinfunction="INT_N" pintype="open_collector"/>
+    </net>
+    <net code="9" name="/LPT" class="Default">
+      <node ref="C83" pin="1" pintype="passive"/>
+      <node ref="U84" pin="5" pinfunction="LPT" pintype="passive"/>
+    </net>
+    <net code="10" name="/MEM" class="Default">
+      <node ref="U82" pin="9" pinfunction="Q2" pintype="output"/>
+      <node ref="U83" pin="10" pinfunction="3B" pintype="input"/>
+    </net>
+    <net code="11" name="/PB" class="Default">
+      <node ref="U83" pin="6" pinfunction="2Y" pintype="output"/>
+      <node ref="U84" pin="1" pinfunction="PB" pintype="input"/>
+    </net>
+    <net code="12" name="/PG_KILL" class="Default">
+      <node ref="J0" pin="8" pinfunction="PG_KILL" pintype="open_collector"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="U84" pin="8" pinfunction="KILL" pintype="input"/>
+    </net>
+    <net code="13" name="/PILOTE" class="Default">
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="R401" pin="1" pintype="passive"/>
+      <node ref="U83" pin="11" pinfunction="4Y" pintype="output"/>
+    </net>
+    <net code="14" name="/QUAL" class="Default">
+      <node ref="R89" pin="1" pintype="passive"/>
+      <node ref="U401" pin="2" pinfunction="RESET_N" pintype="output"/>
+    </net>
+    <net code="15" name="/REL" class="Default">
+      <node ref="C81" pin="1" pintype="passive"/>
+      <node ref="R83" pin="2" pintype="passive"/>
+      <node ref="R84" pin="1" pintype="passive"/>
+      <node ref="U82" pin="3" pinfunction="CLK1" pintype="input"/>
+    </net>
+    <net code="16" name="/SAFE" class="Default">
+      <node ref="R83" pin="1" pintype="passive"/>
+      <node ref="U81" pin="2" pinfunction="RESET_N" pintype="output"/>
+      <node ref="U82" pin="1" pinfunction="CLR1_N" pintype="input"/>
+      <node ref="U82" pin="13" pinfunction="CLR2_N" pintype="input"/>
+    </net>
+    <net code="17" name="/SPT" class="Default">
+      <node ref="C82" pin="1" pintype="passive"/>
+      <node ref="U84" pin="4" pinfunction="SPT" pintype="passive"/>
+    </net>
+    <net code="18" name="/STOP_N" class="Default">
+      <node ref="J0" pin="4" pinfunction="STOP_N" pintype="open_collector"/>
+      <node ref="U81" pin="3" pinfunction="MR_N" pintype="passive"/>
+    </net>
+    <net code="19" name="/SYS" class="Default">
+      <node ref="C84" pin="1" pintype="passive"/>
+      <node ref="C85" pin="1" pintype="passive"/>
+      <node ref="C86" pin="1" pintype="passive"/>
+      <node ref="C87" pin="1" pintype="passive"/>
+      <node ref="J0" pin="1" pinfunction="SYS" pintype="power_out"/>
+      <node ref="U81" pin="4" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U82" pin="10" pinfunction="PRE2_N" pintype="input"/>
+      <node ref="U82" pin="14" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U82" pin="2" pinfunction="D1" pintype="input"/>
+      <node ref="U82" pin="4" pinfunction="PRE1_N" pintype="input"/>
+      <node ref="U83" pin="13" pinfunction="4B" pintype="input"/>
+      <node ref="U83" pin="14" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U83" pin="2" pinfunction="1B" pintype="input"/>
+      <node ref="U84" pin="3" pinfunction="VDD" pintype="power_in"/>
+    </net>
+    <net code="20" name="/TOUCHE" class="Default">
+      <node ref="J0" pin="3" pinfunction="SW1" pintype="passive"/>
+      <node ref="R84" pin="2" pintype="passive"/>
+      <node ref="U83" pin="1" pinfunction="1A" pintype="input"/>
+    </net>
+    <net code="21" name="/V33" class="Default">
+      <node ref="J0" pin="7" pinfunction="V33" pintype="power_out"/>
+      <node ref="R87" pin="1" pintype="passive"/>
+    </net>
+    <net code="22" name="unconnected-(U82-Q1_N-Pad6)" class="Default">
+      <node ref="U82" pin="6" pinfunction="Q1_N" pintype="output+no_connect"/>
+    </net>
+    <net code="23" name="unconnected-(U82-Q2_N-Pad8)" class="Default">
+      <node ref="U82" pin="8" pinfunction="Q2_N" pintype="output+no_connect"/>
+    </net>
+  </nets>
+</export>

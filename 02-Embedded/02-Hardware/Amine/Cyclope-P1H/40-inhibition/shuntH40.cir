@@ -1,0 +1,44 @@
+* Reset supplies EN via R89. Q401 clamps it during inhibit. R83-C81 retain release charge.
+.step param profile 0 7 1
+.step param test 0 15 1
+.step param scheme 0 2 1
+.param warm=mod(profile,2) high=if(mod(profile,4)>1,4.8,3.16)
+.param t=if(profile>3,10m,100u)
+.param weak=mod(test,2)
+.param bias=if(mod(test,4)>1,1,0)
+.param stuck=if(mod(test,8)>3,1,0)
+.param fail=if(test>7,1,0)
+.param up=if(scheme==0,160k,if(scheme==1,39k,100k)) dn=if(scheme==0,137k,if(scheme==1,100k,160k))
+.param fact=if(bias,1.01,.99)
+* high-Z then RESET low then healthy. Early recovery compressed to 5ms.
+Vcontrol ctl 0 PWL(0 0 {t/3} 0 {t/3+10n} 1)
+Vdrive drive 0 PWL(0 .3 {t+5m} .3 {t+5.0001m} {if(bias,.8*high,high)} {t+15m} {if(bias,.8*high,high)} {t+15.0001m} .3)
+Ssafe drive safe ctl 0 sup
+.model sup SW(Ron=50 Roff=1T Vt=.5)
+Isafe 0 safe 3u
+R83 safe rel 39k
+C81 rel 0 560n IC={high*warm}
+* inhibit not guaranteed below 2V. Gate fault means stuck low. Otherwise command 10..15ms.
+Vinh gate 0 PWL(0 0 {t} 0 {t+100n} {if(fail,0,high-.1)} {t+10m} {if(fail,0,high-.1)} {t+10.0001m} {if(stuck,high-.1,.1)} {t+15m} {if(stuck,high-.1,.1)} {t+15.0001m} {high-.1})
+R89 safe en {up*fact}
+R85 en 0 {dn*(2-fact)}
+Ien 0 en {if(bias,-1u,1u)}
+Cload en 0 100p
+Cgs gate 0 {if(weak,350p,500p)}
+Cgd gate en {if(weak,20p,29p)}
+Cds en 0 {if(weak,98p,140p)}
+Rgate gate 0 80Meg
+M401 en gate 0 0 qmos W=1u L=1u
+.model qmos NMOS(Level=1 Vto={if(weak,.3,.75)} Kp=12 Rd=.01 Rs=.01 Is=1p)
+Vusb usb 0 PWL(0 0 {t+6m} 0 {t+6.0001m} 5 {t+7m} 5 {t+7.0001m} 0 {t+8m} 0 {t+8.0001m} 5)
+Ccross usb en 2p
+.options method=gear
+.tran 0 {t+17m} 0 10u uic
+.save V(en) V(safe) I(R89)
+.meas tran froid MAX V(en) from=0 to={t+4m}
+.meas tran attente MAX V(en) from={t+4m} to={t+9m}
+.meas tran marche MIN V(en) from={t+12m} to={t+14m}
+.meas tran retour MAX V(en) from={t+15.1m} to={t+17m}
+.meas tran repos AVG I(R89) from={t+8m} to={t+9m}
+.meas tran minen MIN V(en)
+.end

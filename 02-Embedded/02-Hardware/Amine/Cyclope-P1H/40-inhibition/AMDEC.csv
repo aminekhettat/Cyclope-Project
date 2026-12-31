@@ -1,0 +1,8 @@
+Fonction;Mode;Effet;Résultat;Décision
+F7;Q401 bloqué ouvert ou INH bas;Démarrage à la libération de SAFE;2,356 V à 3,544 V selon diviseur au pire;Rejeter la dérivation
+F7;C81 conserve une charge après retrait du pack;Injection dans SAFE puis EN;Jusqu’à 2,83 V sans écrêtage dans shunt;Ne pas alimenter EN par SAFE, surveiller REL et le réarmement
+F7;U401 en court-circuit ou PILOTE bloqué haut;Réveil sans utilisateur;Haut persistant transmis après délai;Ouvert, exiger une analyse de défaut indépendant
+F7;Humidité et couplage vers EN;Perte de la marge logique;Dès 1,2 µA total sur la grille dégradée;Ouvert, mesurer fuite et isoler le noeud
+F7;Perte de PG avant fin de masque;Défaut oublié;U401 laisse une fenêtre théorique de 145 ms à diminuer des délais EN et PG avant prise en compte du démarrage, temps PG restant à borner;Ouvert, mémoriser le défaut ou inhiber CHIP_PU
+F2;Sortie U83 trop chargée pendant échantillonnage;Tension de marche insuffisante;Jusqu’à 33,11 µA sur les cas 3,3 nF;Ouvert, établir la caractéristique sous charge
+F7;Réinsertion USB sur batterie faible;Redémarrage;Aucune télémétrie usine suffisante pour lever le doute;Maintenir les contrôles de H39

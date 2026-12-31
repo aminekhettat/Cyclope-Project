@@ -1,0 +1,45 @@
+* TPS3839G25 behavioral bound after PILOTE. 0.6-0.9 logic low assumed .4. Delays force window on qualified PILOTE.
+.step param corner 0 7 1
+.step param test 0 7 1
+.step param cap list 0 330p 3.3n
+.param high=if(mod(test,2),4.8,3.16)
+.param fast=if(mod(test,4)>1,1,0)
+.param timeout=if(fast,.120,.350)
+.param d=if(fast,20u,150u)
+.param drop=if(test>3,.4,0)
+.param tol=if(test>3,1.01,.99)
+.param il=if(mod(corner,2),1u,-1u)
+.param top=if(mod(corner,4)>1,1.01,.99)*160k
+.param bottom=if(corner>3,1.01,.99)*160k
+.param rail=high-.1
+* sub POR plateau, 2V undefined logic, 10us spike, 100ms high, valid command then forced cut
+Vsrc p 0 PWL(0 0 1m .599 3m .599 4m 1.999 9m 1.999 9.001m .1 10m .1 10.001m {rail} 10.011m {rail} 10.012m .1 12m .1 12.001m {rail} 112m {rail} 112.001m .1 120m .1 120.001m {rail} 600m {rail} 600.001m .1)
+R401 p vdd {1k*tol}
+C401 vdd 0 {if(fast,40n,110n)}
+Iidd vdd 0 500n
+R11 p 0 1.584Meg
+* output high draw reflected to supply. output below POR assumed tracks supply.
+Vqual q 0 PWL(0 0 {120m+timeout+.25m} 0 {120m+timeout+.251m} 1 {600m+d} 1 {600.001m+d} 0)
+Breset reset 0 V=if(V(q)>.5,max(0,V(vdd)-drop),if(V(vdd)<.6,max(0,V(vdd)),.4))
+R89 reset en {top}
+Bconsume vdd 0 I=max(0,(V(reset)-V(en))/top)
+R85 en 0 {bottom}
+Ien 0 en {il}
+Cen en 0 {15p+cap*.95}
+Vusb usb 0 PWL(0 0 2m 0 2.0001m 5 3m 5 3.0001m 0 15m 0 15.0001m 5 500m 5 500.0001m 0 602m 0 602.0001m 5)
+Ccross usb en 2p
+.options method=gear
+.tran 0 605m 0 50u
+.save V(en) V(vdd) I(Vsrc)
+.meas tran froid MAX V(en) from=0 to=5m
+.meas tran impulsion MAX V(en) from=5m to=119m
+.meas tran marche MIN V(en) from=480m to=599m
+.meas tran reprise MAX V(en) from=601m to=605m
+.meas tran bas MIN V(en)
+.meas tran stable MAX (-I(Vsrc)) from=480m to=599m
+.meas tran pic MAX (-I(Vsrc))
+.meas tran retard WHEN V(en)=1.2 RISE=LAST
+.meas tran fin WHEN V(en)=.4 FALL=LAST
+.meas tran seuil WHEN V(vdd)=2.383 RISE=LAST
+.meas tran chute WHEN V(vdd)=2.267 FALL=LAST
+.end
