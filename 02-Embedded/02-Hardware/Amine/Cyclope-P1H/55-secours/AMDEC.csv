@@ -4,3 +4,4 @@ F2;PG indéfini avec SYS en défaut;Relâchement du CPU hors plage;Surveillance 
 F9;TP4 mis à la masse par outil de programmation;Contention push-pull;TP4 sonde seule et TP24 drain ouvert, vérifier gabarit;Bloquant
 F3;Perte de commande pendant reset;Mauvais ordre de coupure des rails;Démontrer séquence matérielle sans firmware;Bloquant
 F2;Réaffectation prématurée de U81;Perte du contrôle SYS;Conserver surveillance tant que l’équivalence reste ouverte;Bloquant
+F7;EN bas avec PG encore haut à 549 µs dans H50;MR non imposé et CPU non réinitialisé;Mesurer durée de propagation EN vers PG et longueur utile de MR sur carte représentative;Bloquant

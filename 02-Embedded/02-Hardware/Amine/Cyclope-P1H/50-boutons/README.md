@@ -32,4 +32,19 @@ Deux transitoires ont stagné. Après accord, arrêt limité à ces deux process
 
 [Simulation du convertisseur](enableH50.cir) avec le [modèle TI adapté](../../Cyclope-P1F/Complement/TPS63802_TRANS.LIB), SYS imposé 4,4 V, 16 µF de sortie, charge 1 kΩ et pont FB proposé en H48. Une impulsion de PWROK constitue une hypothèse. Elle ne modélise ni l’AXP ni la cause d’allumage. Vérifier la décharge de V33 et CHIP_PU sous USB, avec la charge réelle. La chute de EN ne suffit pas à démontrer l’arrêt du produit.
 
-[Point intermédiaire](avance.csv) produit par avance.py depuis les traces RAW. Les quatre premiers essais terminés dans l’ordre 0 à 3 donnent respectivement 0,232 V puis 3,202 V crête sur EN, avec 34 µV crête sur V33. Ces impulsions de 2, 10 et 100 µs ne représentent pas une présence durable. Les cas 4 à 7 doivent être lus dans le journal complet avant toute décision. Les fichiers .cir sont des bancs à ouvrir dans LTspice 26.2.1, avec la bibliothèque indiquée dans le même répertoire pour enableH50. Lancer ensuite controle.py pour exploiter les journaux .log et marges.py pour le balayage analytique.
+[Point intermédiaire](avance.csv) produit par avance.py depuis les traces RAW. Les quatre premiers essais terminés dans l’ordre 0 à 3 donnent respectivement 0,232 V puis 3,202 V crête sur EN, avec 34 µV crête sur V33. Ces impulsions de 2, 10 et 100 µs ne représentent pas une présence durable. Les résultats des cas 4 à 7 sont présentés ci-dessous. Les fichiers .cir sont des bancs à ouvrir dans LTspice 26.2.1, avec la bibliothèque indiquée dans le même répertoire pour enableH50. Lancer ensuite controle.py pour exploiter les journaux .log et marges.py pour le balayage analytique.
+
+## Résultat final des huit essais du convertisseur
+
+[Mesures des huit essais](convertisseur.csv) et [chronologie échantillonnée chaque µs](chronologie.csv). Les maxima sont extraits des échantillons RAW avant rééchantillonnage. La session initiale s’est terminée au cours du dernier cas. Les sept traces complètes ont été conservées. Les 12 octets incomplets de l’échantillon final du cas interrompu sont ignorés. Reprise du seul dernier cas avec [finH50](finH50.cir), paramètres et modèle identiques. Même tension ESP à 300 µs sur le fragment et sur le nouvel essai. Les [mesures LTspice](finH50.log) concordent avec la lecture du RAW à 10 µV ou 10 µA près. Le script python3 traces.py lit les deux traces compressées, dont seul le chemin local du titre a été retiré. Le journal de fin contient les avertissements numériques du modèle.
+
+|PWROK pendant 500 µs|R source|Crête EN|Crête V33|Crête L1|V33 à 549 µs|
+|---|---:|---:|---:|---:|---:|
+|3,3 V|100 Ω|3,202 V|3,365 V|1,337 A|3,336 V|
+|3,3 V|100 kΩ|2,475 V|3,365 V|1,336 A|3,337 V|
+|1,8 V|100 Ω|1,747 V|3,365 V|1,332 A|3,337 V|
+|1,8 V|100 kΩ|1,350 V|3,365 V|1,342 A|3,337 V|
+
+Le pont 10/330 kΩ permet le démarrage du modèle sous les quatre sollicitations. SYS vaut 4,4 V et la charge 1 kΩ. Ce banc ne couvre pas le démarrage radio ni les seuils usine du PMIC. Les pointes dans L1 ne sont pas assimilables au courant soutiré à l’USB.
+
+À 549 µs, soit environ 39 µs après le front descendant de PWROK, EN est inférieur à 10 mV alors que PG et V33 dépassent 3,3 V dans les quatre cas. La table 9-1 du [TPS63802](https://www.ti.com/lit/ds/symlink/tps63802.pdf) prévoit PG bas pour EN bas avec VIN au-dessus du seuil UVLO descendant. La table décrit un état logique et ne fixe pas ici le délai de propagation. Dans la bibliothèque utilisée, lignes 145 à 167, la chaîne de PG dépend de FB et des états de protection. On n’y trouve pas d’entrée EN directe sur la porte de sortie. Il faut mesurer le délai réel et la durée du niveau bas. L’écart n’établit pas une défaillance du composant. [H55](../55-secours/README.md) expose le cas où PG est absent et présente les conditions de réinitialisation. Ne pas valider le schéma tant que cette incertitude subsiste.

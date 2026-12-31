@@ -1,5 +1,7 @@
 # H55 · Obtenir une remise à zéro même si V33 reste chargé
 
+**Résultat complémentaire H50.** [Les huit essais du modèle TI](../50-boutons/convertisseur.csv) montrent un démarrage dans les quatre cas prolongés. PG reste haut à la fin de ces traces malgré la chute de EN. L’hypothèse de PG indisponible doit donc être traitée avant toute validation.
+
 **Résultat.** Une coupure de la commande EN ne suffit pas à démontrer la remise à zéro du S3. Tester le chemin PWROK de l’AXP vers EN du TPS63802, puis PG vers l’entrée MR du MAX811T alimenté en V33, enfin la sortie du superviseur vers CHIP_PU. Pas de verrou dédié. La reprise de l’alimentation peut libérer le reset matériel. Le programme doit revenir à la veille silencieuse et demander un nouveau geste validé. Ce chemin ne garantit ni la coupure de SYS ni l’absence d’une boucle si le profil PMIC relance sur appui bloqué.
 
 ## Pourquoi reprendre H22
