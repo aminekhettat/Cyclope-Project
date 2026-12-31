@@ -133,5 +133,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |94 · [Retrait USB et faisceau](94-retrait/README.md)|620 cas LTspice, cinq cartes par montage, 17 fils|Conserver la paire 90 pour le banc. Réserve de déplacement et blocage inverse à mesurer.|
 |95 · [Écartement des fils](95-faisceau/README.md)|160 cas LTspice, KiCad et Blender|Aucun contact entre fils dans la grille à ±0,25 mm. Vérifier les défauts résistifs et la tenue réelle.|
 |96 · [Départ vers le verrou](96-depart/README.md)|692 cas LTspice, TPS22946 routé, contrôle des billes et du faisceau|Conserver comme variante. CL flottante, reprise et perte de EN à vérifier.|
+|97 · [Coupure mémorisée](97-surintensite/README.md)|416 cas LTspice et coupon KiCad|La recharge déclenche la coupure sans défaut. Ne pas intégrer.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
