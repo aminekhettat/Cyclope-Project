@@ -1,0 +1,12 @@
+* Startup on application of power or rapid re-enable; final 3.30 V. No supervisor.
+.step param cap list 100n 220n 1u
+.step param edge 0 5 1
+.step param bias list 0 .30 .75 1.50
+.param ramp=table(edge,0,100u,1,300u,2,500u,3,1m,4,2m,5,5m)
+Vrail rail 0 PWL(0 {bias} {ramp} 3.30)
+R14 rail chip 9900
+C12 chip 0 {cap*.50} ic={bias}
+.tran 0 {ramp+150u} 0 2u uic
+.meas tran ce0 find V(chip) at={ramp}
+.meas tran ce50 find V(chip) at={ramp+50u}
+.end

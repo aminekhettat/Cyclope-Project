@@ -1,0 +1,31 @@
+* Full loss of SYS disables all active shunts. Sweep PG level and residual feed.
+.step param topology 0 5 1
+.step param edge 0 8 1
+.step param source 0 3 1
+.param c=table(mod(edge,3),0,20u,1,44u,2,88u)
+.param pgmode=floor(edge/3)
+.param leakage=table(source,0,.6u,1,10.6u,2,30u,3,200u)
+.param fb=if(topology==5,6657,66570)
+.param pgpull=if(topology==0,101000,4747)
+.param load=table(topology,0,1T,1,1T,2,1T,3,10100,4,1010,5,1T)
+Crail rail 0 {c} ic=3.6
+Rfb rail 0 {fb}
+R11 rail pg {pgpull}
+Bpg pg 0 I=if(pgmode<.5,V(pg)/50,if(pgmode<1.5,max(0,(V(pg)-.40)/2),V(pg)/1T))
+Rsh rail 0 {load}
+* Q only works when powered. For modes 0 and 1 assume powered SYS, ordinary STOP.
+Ractive rail 0 {if(topology==2,if(pgmode<1.5,1015,1T),1T)}
+Bfeed 0 rail I=leakage*limit((3.6-V(rail))/.1,0,1)
+Rpu rail ce 10100
+Cce ce 0 1.2u ic=3.6
+Bdelta delta 0 V=V(ce)-V(rail)
+.options method=gear
+.tran 0 10 0 2m uic
+.meas tran v140 find V(rail) at=140m
+.meas tran v500 find V(rail) at=.5
+.meas tran v1 find V(rail) at=1
+.meas tran v2 find V(rail) at=2
+.meas tran v10 find V(rail) at=9.999
+.meas tran ce2 find V(ce) at=2
+.meas tran excess max V(delta)
+.end

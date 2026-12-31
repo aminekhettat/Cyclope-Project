@@ -1,0 +1,15 @@
+* Minimum rail capacity with largest reset capacitor. No load or GPIO clamps.
+.step param cap list 100n 220n 1u
+.step param edge 0 2 1
+.step param pull list 4653 99000
+.param load=table(edge,0,6543,1,975,2,2686)
+C33 rail 0 20u ic=3.6
+Rfb rail 0 {load}
+Rpg rail 0 {pull}
+R14 rail chip 10100
+C12 chip 0 {cap*1.2} ic=3.6
+Bdelta delta 0 V=V(chip)-V(rail)
+.tran 0 140m 0 25u uic
+.meas tran excess max V(delta)
+.meas tran chip140 find V(chip) at=139.99m
+.end
