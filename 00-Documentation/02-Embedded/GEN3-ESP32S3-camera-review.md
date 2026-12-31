@@ -1,4 +1,4 @@
-# Viet-Anâ€™s guide to the GEN 3 ESP32-S3 camera
+# Viet-An’s guide to the GEN 3 ESP32-S3 camera
 
 Viet-An, start with a simple question. If a red light appears near the left edge of the camera image, can the phone still see it? First identify the camera. The reviewed JPEG setup can work with an OV3660 but fails on a GC2145. When JPEG capture succeeds, the answer depends on which URL the phone uses. This guide shows how to keep the whole scene, check the cost on the board and give the next student reproducible evidence.
 
@@ -8,18 +8,18 @@ This is a documentation-only review of [756007d](https://github.com/aminekhettat
 
 - [Camera sketch](../../02-Embedded/01-Software/ESP32Cam_Cyclope_III/esp32_s3_ai_camera_vv/esp32_s3_ai_camera_vv.ino), [quality notes](../../02-Embedded/01-Software/ESP32Cam_Cyclope_III/QUALITE.md), [build wrapper](../../02-Embedded/01-Software/ESP32Cam_Cyclope_III/scripts/quality.py), [toolchain](../../02-Embedded/01-Software/ESP32Cam_Cyclope_III/toolchain.json) and [workflow](../../.github/workflows/esp32cam-firmware-ci.yml).
 - Evidence comes from source inspection, Git history, independent coordinate arithmetic, the original CI reports and linked ELF, and the matching Espressif package. No camera, Wi-Fi, TLS session, phone inference or optical angles were measured. A separate local HTTPS-only experiment is outside this PR. Its source checks do not qualify the firmware.
-- Product target: every image leaving the board is a complete 640 Ã— 640 JPEG over authenticated HTTPS. Preserve the full XGA view and its proportions. Support a configurable 1â€“10 frames per second (fps). Ten fps is a test target.
+- Product target: every image leaving the board is a complete 640 × 640 JPEG over authenticated HTTPS. Preserve the full XGA view and its proportions. Support a configurable 1–10 frames per second (fps). Ten fps is a test target.
 
 ## 1. Follow one frame before changing code
 
 ### Identify the camera before choosing a format
 
-Compare the [DFR1154 V1.1 schematic](https://dfimg.dfrobot.com/62d52567aa9508d63a4247a1/wikien/62f7850198e513d61ce2e02ecde3eb42.pdf) with [DFRobotâ€™s 5.3 example](https://github.com/DFRobot/DFR1154_Examples/blob/master/5.3%20CameraWebServer/source%20code/5_3/5_3.ino) and sketch lines 20â€“39. The sketch matches the example: D0 through D7 use GPIO 16, 18, 21, 17, 14, 7, 6, 4 in that order. XCLK is 5, VSYNC 1, HREF 2, PCLK 15, SCCB data 8 and clock 9. PWDN and reset are âˆ’1. Matching wires alone cannot identify the sensor.
+Compare the [DFR1154 V1.1 schematic](https://dfimg.dfrobot.com/62d52567aa9508d63a4247a1/wikien/62f7850198e513d61ce2e02ecde3eb42.pdf) with [DFRobot’s 5.3 example](https://github.com/DFRobot/DFR1154_Examples/blob/master/5.3%20CameraWebServer/source%20code/5_3/5_3.ino) and sketch lines 20–39. The sketch matches the example: D0 through D7 use GPIO 16, 18, 21, 17, 14, 7, 6, 4 in that order. XCLK is 5, VSYNC 1, HREF 2, PCLK 15, SCCB data 8 and clock 9. PWDN and reset are −1. Matching wires alone cannot identify the sensor.
 
 | Module | Maximum sensor raster | First format to try on a dedicated bench |
 |---|---|---|
-| OV3660 | 2048 Ã— 1536 | Native JPEG, initially XGA for the quality path |
-| GC2145 | 1600 Ã— 1200 | RGB565 as in DFRobotâ€™s GC2145 branch, or supported YUV422 after checking packing |
+| OV3660 | 2048 × 1536 | Native JPEG, initially XGA for the quality path |
+| GC2145 | 1600 × 1200 | RGB565 as in DFRobot’s GC2145 branch, or supported YUV422 after checking packing |
 
 1. Check the module marking and board revision. Compare the [sensor list](https://github.com/espressif/esp32-camera#supported-sensor) and [driver format check](https://github.com/espressif/esp32-camera/blob/master/driver/esp_camera.c) against your installed version. GC2145 lacks native JPEG. The driver rejects a JPEG request for a sensor without JPEG support. In this case the reviewed sketch can fail before Wi-Fi starts.
 2. If identity is uncertain, use an isolated diagnostic build with a common supported low-resolution RGB565 mode first. Preserve the esp_err_t from esp_camera_init and log the numeric value and esp_err_to_name. On failure stop camera use and check power, connector orientation, SCCB, clock and requested format. Do not silently switch formats or send raw bytes.
@@ -28,28 +28,28 @@ Compare the [DFR1154 V1.1 schematic](https://dfimg.dfrobot.com/62d52567aa9508d63
 
 ### What the reviewed sketch does if JPEG initialisation succeeds
 
-Lines 57â€“94 configure the DFR1154 pin map, 20 MHz XCLK, JPEG, XGA 1024 Ã— 768, camera quality parameter 5, one PSRAM frame buffer and CAMERA_GRAB_WHEN_EMPTY. VGA is commented out. Line 546 requests a vertical flip. Check the sensor pointer and return value, log the sensor model and actual JPEG dimensions, and verify orientation with a labelled asymmetric chart. A vertical flip differs from a 180Â° rotation. There is no explicit software rotation or horizontal mirror. Sensor windowing and lens coverage cannot be inferred from frame dimensions alone.
+Lines 57–94 configure the DFR1154 pin map, 20 MHz XCLK, JPEG, XGA 1024 × 768, camera quality parameter 5, one PSRAM frame buffer and CAMERA_GRAB_WHEN_EMPTY. VGA is commented out. Line 546 requests a vertical flip. Check the sensor pointer and return value, log the sensor model and actual JPEG dimensions, and verify orientation with a labelled asymmetric chart. A vertical flip differs from a 180° rotation. There is no explicit software rotation or horizontal mirror. Sensor windowing and lens coverage cannot be inferred from frame dimensions alone.
 
 | Request on the reviewed branch | Code | Response |
 |---|---|---|
-| HTTP GET /capture | 174â€“197, 571 | Original 1024 Ã— 768 JPEG |
-| HTTP GET /stream | 200â€“249, 572 | Original XGA JPEGs in multipart MJPEG |
-| HTTPS GET /stream | 153â€“160, 457â€“529 | Centre 640 Ã— 640 JPEGs |
-| HTTPS GET /capture | 134â€“170 | No registered route despite the introductory comment |
-| GET / | 97â€“108 | Text only |
+| HTTP GET /capture | 174–197, 571 | Original 1024 × 768 JPEG |
+| HTTP GET /stream | 200–249, 572 | Original XGA JPEGs in multipart MJPEG |
+| HTTPS GET /stream | 153–160, 457–529 | Centre 640 × 640 JPEGs |
+| HTTPS GET /capture | 134–170 | No registered route despite the introductory comment |
+| GET / | 97–108 | Text only |
 
-The old HTTPS sender at 393â€“455 is inside a block comment. The active sender calls cropAndEncodeJPEG at 480. It rejects unexpected dimensions, decodes to little-endian RGB565, copies rows, then compresses again at quality 60 with 4:2:0 chroma subsampling. The two quality scales are different. On capture or conversion failure it waits and retries without sending the original. A chunk error ends the stream. HTTP is an independent bypass.
+The old HTTPS sender at 393–455 is inside a block comment. The active sender calls cropAndEncodeJPEG at 480. It rejects unexpected dimensions, decodes to little-endian RGB565, copies rows, then compresses again at quality 60 with 4:2:0 chroma subsampling. The two quality scales are different. On capture or conversion failure it waits and retries without sending the original. A chunk error ends the stream. HTTP is an independent bypass.
 
 ### Check the arithmetic yourself
 
-At 323â€“335 the first source column is (1024 âˆ’ 640) / 2 = 192 and the first row is (768 âˆ’ 640) / 2 = 64. Every destination row y copies 640 pixels starting at source index (y + 64) Ã— 1024 + 192. An independent calculation checked both ends of all 640 rows. Columns 192â€“831 and rows 64â€“703 survive. A light at (100, 200) disappears.
+At 323–335 the first source column is (1024 − 640) / 2 = 192 and the first row is (768 − 640) / 2 = 64. Every destination row y copies 640 pixels starting at source index (y + 64) × 1024 + 192. An independent calculation checked both ends of all 640 rows. Columns 192–831 and rows 64–703 survive. A light at (100, 200) disappears.
 
 - Width retained: 62.5%. Height retained: 83.33%. The centre keeps 409,600 of 786,432 samples. It discards 376,832, or 47.92% of the XGA image area. This gives no angular field of view.
-- There is no geometric stretch or padding in that copy. Adding (192, 64) restores coordinates of surviving points only. Stretching XGA straight to 640 Ã— 640 would use unequal factors 0.625 and 0.8333, turning a circle into a tall ellipse.
+- There is no geometric stretch or padding in that copy. Adding (192, 64) restores coordinates of surviving points only. Stretching XGA straight to 640 × 640 would use unequal factors 0.625 and 0.8333, turning a circle into a tall ellipse.
 
 ## 2. Build the quality-first path
 
-For OV3660 keep the high-resolution XGA camera JPEG. For GC2145 prefer XGA RGB565 or verified YUV if capture remains reliable. Apply a filtered 5/8 reduction on both axes to 640 Ã— 480. Put the result in rows 80â€“559 of a 640 Ã— 640 canvas. Fill rows 0â€“79 and 560â€“639 with the same neutral colour used during training. Confirm that colour with the vision team. The bands contain 102,400 pixels, or 25% of the canvas. All XGA regions contribute to the view, although fine detail can be lost when reducing resolution.
+For OV3660 keep the high-resolution XGA camera JPEG. For GC2145 prefer XGA RGB565 or verified YUV if capture remains reliable. Apply a filtered 5/8 reduction on both axes to 640 × 480. Put the result in rows 80–559 of a 640 × 640 canvas. Fill rows 0–79 and 560–639 with the same neutral colour used during training. Confirm that colour with the vision team. The bands contain 102,400 pixels, or 25% of the canvas. All XGA regions contribute to the view, although fine detail can be lost when reducing resolution.
 
 Suggested control flow, in pseudocode:
 
@@ -58,54 +58,54 @@ acquire one camera frame under a release guard
 validate format and XGA dimensions against the selected sensor profile
 if native JPEG, validate header and decode
 otherwise validate the uncompressed pixel layout
-reduce with a verified low-pass filter to 640 Ã— 480
+reduce with a verified low-pass filter to 640 × 480
 release the camera frame once its data is no longer needed
 compose 80 neutral rows, 480 image rows, 80 neutral rows
 encode one bounded JPEG and verify its dimensions and length
-publish only a successful 640 Ã— 640 result to the secure sender
+publish only a successful 640 × 640 result to the secure sender
 on any error release owned buffers, count the cause and drop the frame
 ```
 
-1. **Make a reference first.** On a host decode the same JPEG or unpack the same raw frame, apply area averaging and pad. For each output pixel weight the input pixels by overlap with its 1.6 Ã— 1.6 source footprint. Compare a separable fixed-point implementation using precomputed weights and widened accumulators. Round once, clamp channels and test uniform colours, impulses, checkerboards and borders. Compare before JPEG encoding to isolate filtering from compression.
+1. **Make a reference first.** On a host decode the same JPEG or unpack the same raw frame, apply area averaging and pad. For each output pixel weight the input pixels by overlap with its 1.6 × 1.6 source footprint. Compare a separable fixed-point implementation using precomputed weights and widened accumulators. Round once, clamp channels and test uniform colours, impulses, checkerboards and borders. Compare before JPEG encoding to isolate filtering from compression.
 2. **Measure the integrated shortcut.** The [Arduino ESP32-S3 4.0.0 package](https://github.com/espressif/arduino-esp32/releases/download/4.0.0/esp32s3-libs-4.0.0.zip) already supplies espressif__esp_new_jpeg. Its headers and symbols appear in the original build. Avoid adding a second wrapper with conflicting headers. Start with DEFAULT_JPEG_DEC_CONFIG(), set scale.width = 640 and scale.height = 480, leave clipper disabled and rotation zero, and set block_enable = false. Use jpeg_dec_open, jpeg_dec_parse_header, jpeg_dec_process and jpeg_dec_close. Validate output size, stride and byte order. The API accepts multiples of eight. Its name alone does not establish a particular anti-aliasing filter. Keep this shortcut only if it meets the filtered reference and detection criteria.
 3. **Use a bounded streaming alternative if needed.** With block_enable = true the supplied decoder forbids scale and clipper and requires zero rotation. Decode 8 or 16 source lines according to the JPEG MCU, carry unfinished filter rows across boundaries, and scale in your own filter. Feed the encoder with jpeg_enc_get_block_size and jpeg_enc_process_with_block using the actual header contract. At 4:2:0 each 16-row strip gives five top strips, thirty image strips and five bottom strips. Assemble and validate the JPEG before sending headers. Compare against whole-frame output at every strip boundary.
 4. **Compare formats.** RGB565 is compact but quantises red and blue to five bits and green to six. Test RGB888 and supported YUV paths against small red, amber and green lights. Check byte order before converting YUV. Compare quality 60 with higher settings and 4:2:0 with 4:2:2 where supported. Use labelled scenes and record bytes per frame, colour errors and recall. A second lossy encode can damage small coloured objects.
-5. **Keep VGA as a benchmark.** VGA 640 Ã— 480 plus bands avoids software scaling. Verify its sensor window against XGA on a fixed mount. It may discard fine detail or change coverage. Sending XGA for phone-side resizing violates the output requirement.
+5. **Keep VGA as a benchmark.** VGA 640 × 480 plus bands avoids software scaling. Verify its sensor window against XGA on a fixed mount. It may discard fine detail or change coverage. Sending XGA for phone-side resizing violates the output requirement.
 
 ### Budget the memory before choosing a variant
 
 The current full RGB565 allocation is 1,572,864 bytes. The square copy is 819,200 bytes. Their overlap peaks at 2,392,064 bytes before camera, codec, Wi-Fi, TLS, task stacks and allocator overhead. The full RGB buffer is freed before the separate 819,200-byte JPEG allocation. Do not sum all three as simultaneous allocations.
 
-A 640 Ã— 480 RGB565 intermediate uses 614,400 bytes. A padded RGB565 canvas uses 819,200 bytes. With compatible contiguous output, decode into its aligned row-80 address after checking capacity. A 16-row RGB565 output strip uses 20,480 bytes and a 1024-wide input strip uses 32,768 bytes. Budget filter state and compressed output separately. Preallocate aligned buffers, check every return and release each resource exactly once. Track internal RAM and PSRAM separately with heap_caps_get_minimum_free_size and heap_caps_get_largest_free_block. The [DFR1154 board profile](https://wiki.dfrobot.com/dfr1154/) assumes 8 MB PSRAM. Confirm the actual board and allocation locations.
+A 640 × 480 RGB565 intermediate uses 614,400 bytes. A padded RGB565 canvas uses 819,200 bytes. With compatible contiguous output, decode into its aligned row-80 address after checking capacity. A 16-row RGB565 output strip uses 20,480 bytes and a 1024-wide input strip uses 32,768 bytes. Budget filter state and compressed output separately. Preallocate aligned buffers, check every return and release each resource exactly once. Track internal RAM and PSRAM separately with heap_caps_get_minimum_free_size and heap_caps_get_largest_free_block. The [DFR1154 board profile](https://wiki.dfrobot.com/dfr1154/) assumes 8 MB PSRAM. Confirm the actual board and allocation locations.
 
 Allocate a bounded pool once per profile. Reuse padding, filter weights, row buffers and encoder output capacity. Reuse codec handles only when the pinned API permits another independent frame with reset state. Reinitialise on format changes or errors. Keep the camera frame until the decoder or raw filter finishes reading it. Keep encoded bytes until the last send completes. Measure open/close time and compare steady-state free memory and largest block before and after repeated reconnects.
 
 ### What the S3 can accelerate
 
-The [ESP32-S3 datasheet, section on the CPU](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) describes the customised instruction set and 128-bit data bus. [Espressifâ€™s JPEG guide](https://developer.espressif.com/blog/2025/09/esp-new-jpeg-introduction/) describes a software codec using SIMD. Only the OV3660 path here starts with a camera JPEG. The S3 transforms pixels and encodes the output for both paths.
+The [ESP32-S3 datasheet, section on the CPU](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) describes the customised instruction set and 128-bit data bus. [Espressif’s JPEG guide](https://developer.espressif.com/blog/2025/09/esp-new-jpeg-introduction/) describes a software codec using SIMD. Only the OV3660 path here starts with a camera JPEG. The S3 transforms pixels and encodes the output for both paths.
 
 - Build for esp32s3 with the pinned core. Use the supplied S3 library and 16-byte aligned decoder output and encoder input, for example jpeg_calloc_align paired with jpeg_free_align. Check the linker map and the target nm tool for COL_DCT_128ASM, ROW_DCT_128ASM, IDCT_BLOCK_8_8_128ASM and yuv4442rgb565_le_asm. These routines exist in the package. Inspect the linked call path and time it on target to establish actual use.
 - The bundled ESP-DL dl::image::ImageTransformer exposes set_src_img, set_dst_img, set_dst_img_border, set_bg_value and transform. Its nearest-neighbour path gates SIMD on CONFIG_PIE_V2_BOOST. In this package dl_define_private.hpp enables that flag for P4 or S31, excluding S3. Do not force it. Newer [ESP-DL sources](https://github.com/espressif/esp-dl/tree/master/esp-dl/vision/image) can differ. Nearest-neighbour can miss a tiny lamp. No verified vectorised area or bilinear resize is established here.
 - For a custom filter, benchmark scalar fixed-point against supported S3 vector multiply-accumulate kernels only after checking alignment, tails and overflow. Compare each output channel to the reference, inspect generated target instructions and profile cycles on identical frames. Never infer speed from symbol presence.
-- [ESP_NEW_JPEG benchmarks](https://components.espressif.com/components/espressif/esp_new_jpeg) report S3 VGA RGB565_LE decode around 17.90â€“20.46 fps for the listed input formats and mono-task RGB888 encode at 8.32 fps for VGA quality 60, 4:2:0. These separate measurements cannot predict XGA capture through square output and TLS.
+- [ESP_NEW_JPEG benchmarks](https://components.espressif.com/components/espressif/esp_new_jpeg) report S3 VGA RGB565_LE decode around 17.90–20.46 fps for the listed input formats and mono-task RGB888 encode at 8.32 fps for VGA quality 60, 4:2:0. These separate measurements cannot predict XGA capture through square output and TLS.
 
 ## 3. Keep the phone, training and distance estimates consistent
 
 [trainv11.py line 18](../../03-Vision/trainv11.py#L18) sets imgsz=640. This alone proves neither the training padding nor the deployed preprocessing. The Android and iOS folders on this branch contain no runnable mobile pipeline. The historical yolo_5_4.py under ESP32Cam/PCB_firmware/YOLO+Speech opens HTTP at line 37 and requests size 640 at line 64. Raspberry scripts also use HTTP. Treat these as migration clues. Verify the actual client in its own branch.
 
-For continuous box edges in the oriented XGA image use xâ€² = 0.625x and yâ€² = 0.625y + 80. For example (512, 384) maps to (320, 320). Clip predictions to the image rectangle [0,640) Ã— [80,560), discard empty boxes and invert with x = xâ€² / 0.625 and y = (yâ€² âˆ’ 80) / 0.625. Match pixel-centre conventions in both implementations. Undo any verified flip only when returning to the physical sensor frame. Do not pad twice.
+For continuous box edges in the oriented XGA image use x′ = 0.625x and y′ = 0.625y + 80. For example (512, 384) maps to (320, 320). Clip predictions to the image rectangle [0,640) × [80,560), discard empty boxes and invert with x = x′ / 0.625 and y = (y′ − 80) / 0.625. Match pixel-centre conventions in both implementations. Undo any verified flip only when returning to the physical sensor frame. Do not pad twice.
 
-Compare VGA (640 Ã— 480), XGA (1024 Ã— 768) and, where stable, UXGA (1600 Ã— 1200) at a fixed camera pose. Scale factors to the active rectangle are 1, 0.625 and 0.4 respectively. One UXGA RGB565 frame costs 3,840,000 bytes. Keep the final square and exposure conditions comparable. Record visible edge markers, tiny-light recall, distortion and latency for each mode. A wide-angle lens can bend straight lines and reduce pixels per distant light. Calibrate intrinsics and distortion per sensor, lens and mode with multiple checkerboard poses. Test held-out reprojection error at the centre and edges. If rectifying, account for any field lost and apply the same mapping in training and inverse box projection.
+Compare VGA (640 × 480), XGA (1024 × 768) and, where stable, UXGA (1600 × 1200) at a fixed camera pose. Scale factors to the active rectangle are 1, 0.625 and 0.4 respectively. One UXGA RGB565 frame costs 3,840,000 bytes. Keep the final square and exposure conditions comparable. Record visible edge markers, tiny-light recall, distortion and latency for each mode. A wide-angle lens can bend straight lines and reduce pixels per distant light. Calibrate intrinsics and distortion per sensor, lens and mode with multiple checkerboard poses. Test held-out reprojection error at the centre and edges. If rectifying, account for any field lost and apply the same mapping in training and inverse box projection.
 
 Record the transform, RGB/BGR order, normalisation, target tensor layout and class list with the model. Compare a saved tensor and boxes from training and the phone on the same JPEG. Train and validate with the actual padding, JPEG artefacts, orientation and scale. Split by scene or journey to avoid near-duplicate leakage.
 
-An eight-pixel lamp becomes about five pixels. Evaluate recall, false positives and colour confusion by source size and edge position. For a known physical height H and calibrated focal length fy, a simple frontal estimate is Z â‰ˆ fy H / h. Use h and fy in the same coordinate system. Scaling multiplies fy by 0.625 and moves the principal point vertically by the padding offset after scaling. A one-pixel error on five pixels is already 20% of the measured height. Check known distances, account for pose and distortion, and withhold unreliable estimates. Agree on error limits before trials.
+An eight-pixel lamp becomes about five pixels. Evaluate recall, false positives and colour confusion by source size and edge position. For a known physical height H and calibrated focal length fy, a simple frontal estimate is Z ≈ fy H / h. Use h and fy in the same coordinate system. Scaling multiplies fy by 0.625 and moves the principal point vertically by the padding offset after scaling. A one-pixel error on five pixels is already 20% of the measured height. Check known distances, account for pose and distortion, and withhold unreliable estimates. Agree on error limits before trials.
 
 ## 4. Replace the delay with a measured cadence
 
 In [aa4e0d0](https://github.com/aminekhettat/Cyclope-Project/commit/aa4e0d0), HTTP waited 33 ms after sending. [a75773a](https://github.com/aminekhettat/Cyclope-Project/commit/a75773a) changed that to 200 ms and used 200 ms in the active secure stream. Its 100 ms / 10 fps prototype was commented out. [47dcbc2](https://github.com/aminekhettat/Cyclope-Project/commit/47dcbc2) enabled the cropped path with 200 ms. The delay predates active cropping. No controlled measurement found explains the choice. CPU load, bandwidth and pacing remain hypotheses.
 
-At the reviewed revision, 224 and 472 wait 100 ms on capture failure. Lines 242â€“243 are comments. Lines 244 and 526 wait 200 ms after successful sends. Line 488 waits 200 ms on conversion failure. Lines 410 and 450 belong to the disabled handler. Line 557 polls Wi-Fi every 500 ms. A 200 ms sleep plus 80 ms of work would yield about 3.57 fps, an illustration only.
+At the reviewed revision, 224 and 472 wait 100 ms on capture failure. Lines 242–243 are comments. Lines 244 and 526 wait 200 ms after successful sends. Line 488 waits 200 ms on conversion failure. Lines 410 and 450 belong to the disabled handler. Line 557 polls Wi-Fi every 500 ms. A 200 ms sleep plus 80 ms of work would yield about 3.57 fps, an illustration only.
 
 Use a validated integer setting from 1 through 10. Start with a configuration value, then add authenticated runtime control if needed. Reject invalid values while retaining the last valid setting. Use a monotonic 64-bit clock such as esp_timer_get_time and test with a fake clock.
 
@@ -121,13 +121,13 @@ for each scheduled frame:
         deadline += period
 ```
 
-Reset the deadline on a rate change. Keep at most one newest ready frame. Bound slow writes and report missed slots instead of growing a stale queue. Periods at 1, 5 and 10 fps are 1000, 200 and 100 ms. Measure average payload rate as 8 Ã— mean JPEG bytes Ã— delivered fps. For example 50,000 bytes at 10 fps requires 4 Mbit/s before multipart, TLS, TCP and Wi-Fi overhead. Reuse a secure connection.
+Reset the deadline on a rate change. Keep at most one newest ready frame. Bound slow writes and report missed slots instead of growing a stale queue. Periods at 1, 5 and 10 fps are 1000, 200 and 100 ms. Measure average payload rate as 8 × mean JPEG bytes × delivered fps. For example 50,000 bytes at 10 fps requires 4 Mbit/s before multipart, TLS, TCP and Wi-Fi overhead. Reuse a secure connection.
 
 ## 5. Close the cleartext path and handle failure
 
-1. At lines 41â€“55, 96â€“99, 173â€“249 and 570â€“582 remove the plain WebServer, handlers, route registration, startup and polling. Keep the separate HTTPS task and let the Arduino loop yield. No redirect, fallback or unsecured diagnostic image. Inventory all clients before migration. A still can be decoded from one complete secure MJPEG part. If a secure snapshot route is needed later, reuse the same square encoder.
-2. At 112â€“171 and 561â€“564 use HTTPD_SSL_TRANSPORT_SECURE, check startup and both route registrations, stop only a successfully started server on partial failure, and propagate failure to setup. Test that failed TLS leaves no cleartext listener. Bound Wi-Fi startup time, recover on disconnect and report actual state.
-3. At 457â€“529 a synchronous endless handler can monopolise the server. Repeated capture failures can prevent detection of a departed client. Limit retries, close stalled sessions, release buffers on each path and isolate capture ownership from slow clients. Test a second request, abrupt disconnect, exhausted memory, malformed JPEG and recovery. Remove wildcard cross-origin access unless a specific trusted browser origin is required. Authenticate clients separately.
+1. At lines 41–55, 96–99, 173–249 and 570–582 remove the plain WebServer, handlers, route registration, startup and polling. Keep the separate HTTPS task and let the Arduino loop yield. No redirect, fallback or unsecured diagnostic image. Inventory all clients before migration. A still can be decoded from one complete secure MJPEG part. If a secure snapshot route is needed later, reuse the same square encoder.
+2. At 112–171 and 561–564 use HTTPD_SSL_TRANSPORT_SECURE, check startup and both route registrations, stop only a successfully started server on partial failure, and propagate failure to setup. Test that failed TLS leaves no cleartext listener. Bound Wi-Fi startup time, recover on disconnect and report actual state.
+3. At 457–529 a synchronous endless handler can monopolise the server. Repeated capture failures can prevent detection of a departed client. Limit retries, close stalled sessions, release buffers on each path and isolate capture ownership from slow clients. Test a second request, abrupt disconnect, exhausted memory, malformed JPEG and recovery. Remove wildcard cross-origin access unless a specific trusted browser origin is required. Authenticate clients separately.
 4. Wi-Fi credentials and a TLS private key are tracked. Treat them as exposed, coordinate rotation and provision per-device secrets outside Git. Keep real secrets out of pull requests, test fixtures, logs and downloadable firmware. Use disposable test credentials in isolated builds. Replacing a file does not erase its history. Review access to past artifacts with the maintainer.
 5. The inspected self-signed RSA-2048/SHA-256 certificate is valid from 10 December 2026 to 10 December 2027 UTC and has one IP subject alternative name. DHCP may change the address. Choose a stable verified identity and a trusted local CA or managed trust anchor with renewal. Validate chain, identity and dates on the phone. Reject unknown, expired and mismatched certificates. Never disable verification.
 
@@ -157,11 +157,11 @@ Viet-An, make each stage fail deliberately in a disposable test branch, then rem
 
 Viet-An, these are reproducible build settings. Your IDE and physical board may differ.
 
-1. In Arduino IDE open **Tools â†’ Board â†’ Boards Manager**, select **esp32 by Espressif Systems** version **4.0.0**, then **Tools â†’ Board â†’ esp32 â†’ ESP32S3 Dev Module**. Check **Tools â†’ PSRAM â†’ OPI PSRAM** and **Tools â†’ Flash Size â†’ 16MB (128Mb)** against the module specification. On an authorised bench record detected flash size, psramFound() and ESP.getPsramSize(). Stop if they disagree. Flash stores the program and data. PSRAM holds working buffers.
-2. Open **Tools â†’ Partition Scheme** and record the actual choice. The [4.0.0 board definitions](https://github.com/espressif/arduino-esp32/blob/4.0.0/boards.txt) list the menu options. The reviewed toolchain specifies FlashSize=16M without PartitionScheme. There is no sketch partition CSV. Increasing Flash Size alone does not enlarge the application slot.
+1. In Arduino IDE open **Tools → Board → Boards Manager**, select **esp32 by Espressif Systems** version **4.0.0**, then **Tools → Board → esp32 → ESP32S3 Dev Module**. Check **Tools → PSRAM → OPI PSRAM** and **Tools → Flash Size → 16MB (128Mb)** against the module specification. On an authorised bench record detected flash size, psramFound() and ESP.getPsramSize(). Stop if they disagree. Flash stores the program and data. PSRAM holds working buffers.
+2. Open **Tools → Partition Scheme** and record the actual choice. The [4.0.0 board definitions](https://github.com/espressif/arduino-esp32/blob/4.0.0/boards.txt) list the menu options. The reviewed toolchain specifies FlashSize=16M without PartitionScheme. There is no sketch partition CSV. Increasing Flash Size alone does not enlarge the application slot.
 3. The partition binary examined from run 50044959358 matches [default.csv](https://github.com/espressif/arduino-esp32/blob/4.0.0/tools/partitions/default.csv). OTA slots start at 0x10000 and 0x150000, each 0x140000 bytes. SPIFFS begins at 0x290000. The core dump starts at 0x3F0000 and ends at 0x400000 exclusive. This layout uses 4 MiB, leaving 12 MiB unassigned **if** the device has 16 MiB. The program occupies 1,269,324 / 1,310,720 = **96.84%** of one slot.
-4. For a build-only comparison select **Tools â†’ Partition Scheme â†’ 16M Flash (3MB APP/9.9MB FATFS)**. [app3M_fat9M_16MB.csv](https://github.com/espressif/arduino-esp32/blob/4.0.0/tools/partitions/app3M_fat9M_16MB.csv) gives two 0x300000-byte slots at 0x10000 and 0x310000. The same program would occupy **40.35%** of one 3,145,728-byte slot. Rebuild to obtain the real numerator. A larger slot does not accelerate the codec.
-5. In a future CI comparison use Arduino CLI 1.5.1 and the pinned core. Run the wrapperâ€™s version and install steps. In two disposable copies set only the fqbn field in toolchain.json to the respective value below, then run `python3 scripts/quality.py compile` in each. Keep separate caches, manifests and output directories. Confirm the full FQBN in version.json. Use **Verify** in the IDE, without uploading.
+4. For a build-only comparison select **Tools → Partition Scheme → 16M Flash (3MB APP/9.9MB FATFS)**. [app3M_fat9M_16MB.csv](https://github.com/espressif/arduino-esp32/blob/4.0.0/tools/partitions/app3M_fat9M_16MB.csv) gives two 0x300000-byte slots at 0x10000 and 0x310000. The same program would occupy **40.35%** of one 3,145,728-byte slot. Rebuild to obtain the real numerator. A larger slot does not accelerate the codec.
+5. In a future CI comparison use Arduino CLI 1.5.1 and the pinned core. Run the wrapper’s version and install steps. In two disposable copies set only the fqbn field in toolchain.json to the respective value below, then run `python3 scripts/quality.py compile` in each. Keep separate caches, manifests and output directories. Confirm the full FQBN in version.json. Use **Verify** in the IDE, without uploading.
 
 ```text
 esp32:esp32:esp32s3:PSRAM=opi,FlashSize=16M
@@ -174,7 +174,7 @@ Locate each generated *.partitions.bin and use the matching Espressif [partition
 
 ### Compare executable size and speed without guessing savings
 
-The original runâ€™s ELF gave the following indicative function-symbol sums in bytes. Each row groups names by a pattern and counts a function address once within that row.
+The original run’s ELF gave the following indicative function-symbol sums in bytes. Each row groups names by a pattern and counts a function address once within that row.
 
 | Name pattern | Bytes |
 |---|---:|
