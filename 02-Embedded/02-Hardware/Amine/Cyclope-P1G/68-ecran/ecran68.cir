@@ -1,0 +1,40 @@
+P1G F5/F7. Passive removable screen, no cutoff. 1V/K, 1A/W.
+.step param ibat list .06 .0984 .1368 .25
+.step param amb list 25 35
+.step param h list 8 13
+.step param support list 20 80
+.step param gap list 0 .002 .0045
+.param area={2*(102*18+102*31.4+31.4*18)*1u}
+.param surf=312u expo=.55 screen=1012u ribs=48u
+Vair air 0 {amb}
+Bbat 0 bat I=.22*ibat**2
+Bpcb 0 pcb I=3.7*ibat-.22*ibat**2
+Rpad pcb diff 4
+Rinsert diff paroi {4.4m/(.026*surf)}
+Rwall paroi point {1.2m/(.2*surf)}
+Rspread point avant 40
+Rsupport pcb avant {support}
+Rint pcb bat 55
+Rbat bat arriere 9
+Rlong avant arriere 55
+Rlocal point air {1/(surf*h*expo)}
+Ra avant air {1/((area/2-surf-if(gap>0,screen,0))*h*expo)}
+Rb arriere air {2/(area*h*.75)}
+Rgap avant ecran {if(gap>0,1/((screen-ribs)*(.026/max(gap,.0001)+5)+.2*ribs/max(gap,.0001)),1T)}
+Rcool ecran air {1/(screen*h*expo)}
+Ce ecran 0 2
+Cp pcb 0 7
+Cf avant 0 6.4
+Cl point 0 .6
+Cr arriere 0 7
+Cb bat 0 22
+.ic V(pcb)={amb} V(avant)={amb} V(arriere)={amb} V(bat)={amb} V(point)={amb} V(ecran)={amb}
+.tran 0 7200 0 2
+.save V(avant) V(point) V(arriere) V(bat) V(pcb) V(ecran)
+.meas tran face MAX V(avant)
+.meas tran pic MAX max(V(point),V(avant))
+.meas tran dos MAX V(arriere)
+.meas tran accu MAX V(bat)
+.meas tran panneau MAX V(ecran)
+.meas tran carte MAX V(pcb)
+.end

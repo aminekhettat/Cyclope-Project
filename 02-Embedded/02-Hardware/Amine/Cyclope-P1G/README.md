@@ -96,5 +96,6 @@ Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du fai
 |65 · [Arrêt thermique au contact](65-tempe/README.md)|KiCad, Blender et 784 cas LTspice|Le verrou reste arrêté au refroidissement dans le modèle. Budget thermique incompatible avec deux heures garanties à 35 °C.|
 |66 · [Sondes passives et verrou](66-fils/README.md)|Deux cartes KiCad, Blender et 528 cas LTspice|Quatre ruptures simples détectées à sec. Un pont entre signaux reste critique.|
 |67 · [Plages distinctes des sondes](67-plages/README.md)|KiCad et 1 032 cas LTspice|Verrou 67 et deux CTN de 10 kΩ uniquement. Le pont franc est détecté. Des ponts résistifs masquent encore la surchauffe.|
+|68 · [Écran côté tempe](68-ecran/README.md)|Blender, quatre projets KiCad et 96 cas LTspice|Variante écartée. L’écran refroidit la surface accessible mais réchauffe la coque sous les sondes.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
