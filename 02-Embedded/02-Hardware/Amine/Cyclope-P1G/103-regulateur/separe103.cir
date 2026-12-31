@@ -1,0 +1,106 @@
+P1G103 separe regulated button
+.step param alim list 3.2 4.4
+.step param pont list 100 1G
+.step param coin list 0 1
+.step param bouton list 0 1
+.param pente=150u kcap=if(coin,1.10,.7)
+.step param panne list 0 1 5
+.step param soft list 250u 550u 1m
+.step param cap list .55 1.10
+.param rs=if(coin,.99,1.01) rlim=if(coin,1252.4,1227.6) ilim=if(coin,20.15u,19.85u)
+.param voff=if(coin,.001,-.001) delai=if(coin,110u,90u)
+.param ron=if(coin,.25,.09) icc=.9 vol=if(coin,.4,.05)
+.param ctot=if(coin,1.6u,5.6u) cdel=if(coin,400n,1.1u)
+.param rapide=if(coin,2.1e3,3.8e3) rcle=if(bouton,420,1G)
+Vsys sys 0 PWL(0 0 .1m 0 .11m {alim} 30m {alim} {30m+pente} 4.4 35m 4.4 {35m+pente} 3.2 40m 3.2 {40m+pente} {alim} 46m {alim} 46.001m 4.4 51m 4.4 51.01m 3.2)
+* R3/R4 shape the startup, R5/R6 restore guaranteed logic low.
+R3 sys ret 22k
+C3 ret 0 {cdel}
+R4 ret al 2.2k
+R5 al on 10k
+R6 on 0 22k
+Cpin on 0 30p
+Rpd on 0 530k
+Ileak on 0 .1u
+Ial al 0 1u
+R2 lim 0 {rlim}
+Ilim 0 lim {ilim}
+* Consecutive overthreshold time then latch until SYS removed
+Bdetect det 0 V=if(time>1.11m & V(plus,moins)>V(lim)+voff,1,0)
+Ctempo attente 0 1n
+Bcount 0 attente I=if(V(det)>.5 & V(attente)<1.2,1n/delai,0)
+Braz raz 0 V=1-V(det)
+Sraz attente 0 raz 0 reset
+.model reset SW(Ron=50 Roff=1T Vt=.5)
+Bmem commande 0 V=if(V(attente)>1,1,0)
+Vref ref 0 1
+Alock ref 0 commande 0 0 nq q 0 DFLOP Vhigh=1 Td=100n Trise=1n Tfall=1n
+Vlow bas 0 {vol}
+Sal al bas q 0 alert
+.model alert SW(Ron=1 Roff=1T Vt=.5)
+* Output driver follows a slew-limited ramp from first ON until trip
+Bmarche marche 0 V=if(V(on)>if(coin,1,.35),1,0)
+Cramp ramp 0 1n
+Bramp 0 ramp I=if(V(marche)>.5,1n*rapide,0)
+Bstop stop 0 V=1-V(marche)
+Svide ramp 0 stop 0 reset
+Bpass sys mes I=if(V(marche)>.5,limit((min(V(ramp),V(sys))-V(mes))/ron,0,icc),0)
+Sdis mes 0 stop 0 qod
+.model qod SW(Ron=24 Roff=1T Vt=.5)
+Cmes mes 0 100p
+R1 mes sens {rs}
+R7 mes plus {if(coin,68.68,67.32)}
+R8 sens moins {if(coin,68.68,67.32)}
+Rdiff plus moins 10k
+C4 plus a {if(panne==1,20p,10u*kcap)} Rser=.02
+Rf4 plus a {if(panne==5,.05,1G)}
+C5 a moins {if(panne==2,20p,10u*kcap)} Rser=.02
+Rf5 a moins {if(panne==6,.05,1G)}
+C6 plus b {if(panne==3,20p,10u*kcap)} Rser=.02
+Rf6 plus b {if(panne==7,.05,1G)}
+C7 b moins {if(panne==4,20p,10u*kcap)} Rser=.02
+Rf7 b moins {if(panne==8,.05,1G)}
+Rfil sens local .16
+* TLV75528P proxy, supply and enable connected together
+Centree local 0 {2.3u*cap} Rser=.02
+Csortie aon 0 {2.8u*cap} Rser=.02
+Suv ref valide local 0 uven
+.model uven SW(Ron=1 Roff=1T Vt={if(coin,1.42,1.19)} Vh=.02)
+Ruven valide 0 1k
+Css ss 0 1n
+Bclamp ss 0 I=max(0,V(ss)-3.1)
+Bss 0 ss I=if(V(valide)>.5,2.8n/soft,0)
+Binverse inverse 0 V=1-V(valide)
+Sss ss 0 inverse 0 reset
+Breg local aon I=limit((min(V(local)-.10,min(2.8,V(ss)))-V(aon))/.5,0,.5)
+Raux local 0 33k
+Rcharge aon 0 4700
+Rpull aon pb 330
+Cpb pb 0 {100n*cap}
+Rserie pb cle 68
+Rbp cle 0 {if(bouton,.2,1G)}
+Vf faute 0 PWL(0 0 24m 0 24.001m 1 43m 1 43.001m 0)
+Sf local cc faute 0 defaut
+.model defaut SW(Ron=.001 Roff=1T Vt=.5)
+Rcc cc 0 {pont}
+.options method=gear trtol=7
+.tran 0 56m 0 4u
+.save V(aon) V(plus) V(moins) I(Rcc) V(q) V(local) V(on) I(R1) V(attente)
+.meas tran depart WHEN V(on)=.35 RISE=1
+.meas tran regule FIND V(aon) AT=23m
+.meas tran residu FIND V(aon) AT=55m
+.meas tran avant FIND V(local) AT=23m
+.meas tran statique FIND I(R1) AT=23m
+.meas tran pointe MAX I(R1) FROM 0 TO 23m
+.meas tran abus FIND V(q) AT=23m
+.meas tran diff MAX V(plus,moins) FROM 0 TO 23m
+.meas tran rapide FIND V(q) AT=25m
+.meas tran trip FIND V(q) AT=29m
+.meas tran tard FIND V(q) AT=29.99m
+.meas tran usb FIND V(q) AT=42m
+.meas tran fin FIND V(q) AT=55m
+.meas tran tension FIND V(local) AT=55m
+.meas tran niveau FIND V(on) AT=55m
+.meas tran energie INTEG (I(Rcc)*I(Rcc)*pont) FROM 24m TO 43m
+.meas tran chauffe INTEG (I(R1)*I(R1)*rs) FROM 24m TO 43m
+.end

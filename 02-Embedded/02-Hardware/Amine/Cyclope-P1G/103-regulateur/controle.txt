@@ -1,0 +1,25 @@
+U5 ('TLV75528P', ['SYS', 'GND', 'SYS', 'unconnected-(U5-NC-Pad4)', 'AON'])
+R1 ('330', ['AON', 'PB'])
+C1 ('100n', ['PB', 'GND'])
+R1 ('68', ['PB', 'KEY1'])
+C8 ('10u', ['TIMER', 'GND'])
+C18 ('3n3 C0G', ['WDI', 'GND'])
+C15 ('100n', ['AON', 'GND'])
+C9 ('10u', ['TIMER', 'GND'])
+C12 ('2u2', ['SYS', 'GND'])
+C13 ('2u2', ['AON', 'GND'])
+C4 ('330p', ['EN', 'GND'])
+C17 ('100n', ['AON', 'GND'])
+C7 ('10u', ['TIMER', 'GND'])
+C1 ('100n', ['PB', 'GND'])
+C3 ('10u', ['HOLD', 'GND'])
+C6 ('100n', ['AON', 'GND'])
+C16 ('100n', ['AON', 'GND'])
+C2 ('2u2', ['REL', 'GND'])
+C14 ('100n', ['AON', 'GND'])
+C5 ('100n', ['AON', 'GND'])
+C11 ('100n', ['SYS', 'GND'])
+SYS 2300 nF
+AON 2800 nF
+100-rearmement MIL_B
+102-milieu MIL_A

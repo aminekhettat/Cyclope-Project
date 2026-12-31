@@ -10,6 +10,8 @@ Commencer par les [limites thermiques](65-tempe/README.md), les [défauts du fai
 
 **Ne pas mélanger les révisions.** Depuis le lot 85, J4.6 et J1.6 portent INH. Le montage 77 avec verrou 80 et maquette 82 est historique. Consulter le [contrôle de compatibilité et le retrait USB](94-retrait/README.md).
 
+Pour étudier la protection du faisceau, commencer par le [comparatif avec régulateur 103](103-regulateur/README.md), le [câblage 101](101-retour/README.md) et les [limites impulsionnelles 102](102-milieu/README.md). Les coupons restent externes à la maquette.
+
 Pour les essais de coupure et de retour USB, ouvrir la [paire 90](90-fronts/README.md), sa [figure](90-fronts/maintien.svg) et la [fiche de mesure](90-fronts/mesures.csv). Comparer au [témoin 88B](88-impulsion/README.md). La broche 6 a changé de fonction au lot 85.
 
 Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/README.md) au témoin 64 avec la [séquence 70](70-sequence/README.md). Pour la perte de commande GPIO39, ouvrir [Marge 72](72-reset/README.md).
@@ -139,5 +141,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |100 · [Réarmement](100-rearmement/README.md)|128 cas et coupon KiCad|Deux contacts distincts pour le banc. RAZ maintenu bas expose à des réinjections.|
 |101 · [Retour du verrou](101-retour/README.md)|80 cas et trois cartes KiCad|Aucun redémarrage simulé pendant la reprise. Nouvel appui efficace après disparition du défaut.|
 |102 · [Point milieu commun](102-milieu/README.md)|744 cas et coupon KiCad|Une ouverture bloque encore un démarrage. Tenue impulsionnelle de R1 à qualifier.|
+|103 · [Charge du verrou](103-regulateur/README.md)|608 simulations, quatre cartes KiCad et 48 configurations de mesure|Branches séparées à essayer. Décharge de AON à vérifier.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
