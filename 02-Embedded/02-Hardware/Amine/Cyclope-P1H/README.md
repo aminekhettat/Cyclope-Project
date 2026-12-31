@@ -1,6 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
 [Spécification H49](49-specification/README.md) · [Avancement des essais](49-specification/suivi.csv) · [Comparatif des pièces](51-interruption/budget.csv)
+[H69 · Réserve de surface et lisibilité des repères](69-surface/README.md)
 [H68 · Blocage inverse et détection du retrait USB](68-isolement-usb/README.md)
 [H67 · Détection USB et permission côté ESP32-S3](67-usb-esp/README.md)
 [H66 · Autorisation USB, limitations et surtension](66-autorisation-usb/README.md)

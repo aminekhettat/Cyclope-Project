@@ -62,3 +62,5 @@ Pour V1, V2, V7, V9 et V18, [H66](../66-autorisation-usb/README.md) sépare l’
 Pour V1, V7, V9 et V18, [H67](../67-usb-esp/README.md) distingue ROM, Serial/JTAG et USB-OTG. Vérifier le retrait avec toute la capacité aval réellement couplée et mesurer séparément l’autorisation PC et la charge autonome.
 
 Pour V1, V7, V9 et V18, [H68](../68-isolement-usb/README.md) demande de mesurer le retrait depuis le contact physique jusque sur l’entrée logique et de relever séparément le courant inverse pendant la décharge lente.
+
+Pour V6 et V9, [H69](../69-surface/README.md) impose de contrôler les espaces entre caractères et de réserver les mentions produit et chaque repère sur les deux faces disponibles. Toute renumérotation doit rester cohérente du schéma aux rapports de test.
