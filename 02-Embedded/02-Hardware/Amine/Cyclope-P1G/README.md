@@ -135,5 +135,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |96 · [Départ vers le verrou](96-depart/README.md)|692 cas LTspice, TPS22946 routé, contrôle des billes et du faisceau|Conserver comme variante. CL flottante, reprise et perte de EN à vérifier.|
 |97 · [Coupure mémorisée](97-surintensite/README.md)|416 cas LTspice et coupon KiCad|La recharge déclenche la coupure sans défaut. Ne pas intégrer.|
 |98 · [Filtrage du courant](98-filtrage/README.md)|640 cas et coupon KiCad|128 démarrages sans coupure. C4 en court-circuit masque le défaut.|
+|99 · [Filtres](99-redondance/README.md)|336 cas LTspice et deux cartes KiCad|Double détecte les fuites après court-circuit mais une ouverture peut bloquer le démarrage.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
