@@ -1,0 +1,17 @@
+* Static worst-case input leakage, PG and KILL, external pollution sensitivity
+.step param supply list 3.16 3.7 4.8
+.step param leak list 225n 325n 425n 525n
+.step param code list 0 1 2
+.param r=table(code,0,100k,1,1Meg,2,1.6Meg)
+Vsrc vo 0 {supply-.1}
+R11 vo clr {r*1.01}
+Ck clr 0 220p
+Ileak clr 0 {leak}
+Vpg pg 0 PWL(0 1 1m 1 1.00001m 0 6m 0 6.00001m 1)
+Bpg clr 0 I=V(pg)*max(0,(V(clr)-.39)/10)
+.tran 0 7m 0 1u
+.meas tran hi find V(clr) at 5.99m
+.meas tran mh param hi-.7*supply
+.meas tran lo find V(clr) at .99m
+.meas tran ml param .3*supply-lo
+.end

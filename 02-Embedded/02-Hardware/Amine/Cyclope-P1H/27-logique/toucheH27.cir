@@ -1,0 +1,21 @@
+* Real raw-button input before logic. Pullup driven by SAFE. No package model.
+.step param vccx list 3.16 3.6 3.7 4.5 4.8
+.step param edge 0 3 1
+.step param cap list 350n 560n
+.param d=if(mod(edge,2),.8,1)
+.param leak=if(edge<2,1u,-1u)
+Vsafe safe 0 {d*vccx}
+R83 safe rel 39390
+C81 rel 0 {cap}
+R84 rel key 1k
+Iin key 0 {leak}
+Cin key 0 15p
+Vpress press 0 PWL(0 1 1m 1 1.00001m 0)
+Skey key 0 press 0 sw
+.model sw SW(Ron=2 Roff=1T Vt=.5)
+.tran 0 .11 0 5u
+.meas tran rise trig V(key) val={vccx*.3} rise=1 targ V(key) val={vccx*.7} rise=1
+.meas tran dtpervolt param rise/(.4*vccx)
+.meas tran opened find V(key) at .1
+.meas tran arm when V(rel)={.75*vccx} rise=1
+.end

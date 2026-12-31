@@ -1,0 +1,278 @@
+LTspice 26.2.1 for Windows
+Circuit: fuiteH27.cir
+Start Time: Thu Dec 31 13:51:29 2026
+
+.step supply=3.16 leak=2.25e-07 code=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 leak=2.25e-07 code=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 leak=2.25e-07 code=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 leak=3.25e-07 code=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 leak=3.25e-07 code=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 leak=3.25e-07 code=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 leak=4.25e-07 code=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 leak=4.25e-07 code=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 leak=4.25e-07 code=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 leak=1e-06 code=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 leak=1e-06 code=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 leak=1e-06 code=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 leak=2.25e-07 code=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 leak=2.25e-07 code=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 leak=2.25e-07 code=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 leak=3.25e-07 code=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 leak=3.25e-07 code=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 leak=3.25e-07 code=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 leak=4.25e-07 code=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 leak=4.25e-07 code=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 leak=4.25e-07 code=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 leak=1e-06 code=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 leak=1e-06 code=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 leak=1e-06 code=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 leak=2.25e-07 code=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 leak=2.25e-07 code=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 leak=2.25e-07 code=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 leak=3.25e-07 code=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 leak=3.25e-07 code=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 leak=3.25e-07 code=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 leak=4.25e-07 code=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 leak=4.25e-07 code=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 leak=4.25e-07 code=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.16 leak=1e-06 code=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.7 leak=1e-06 code=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=4.8 leak=1e-06 code=2
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+fuiteH27.cir
+
+
+Measurement: hi
+  step	V(clr)	at
+     1	3.03727507591	0.00599
+     2	3.57727503777	0.00599
+     3	4.67727518082	0.00599
+     4	3.02717494965	0.00599
+     5	3.5671749115	0.00599
+     6	4.66717481613	0.00599
+     7	3.0170750618	0.00599
+     8	3.55707502365	0.00599
+     9	4.65707492828	0.00599
+    10	2.95900011063	0.00599
+    11	3.49900007248	0.00599
+    12	4.59899997711	0.00599
+    13	2.83275008202	0.00599
+    14	3.37275004387	0.00599
+    15	4.47275018692	0.00599
+    16	2.73175001144	0.00599
+    17	3.2717499733	0.00599
+    18	4.37174987793	0.00599
+    19	2.63074994087	0.00599
+    20	3.17074990273	0.00599
+    21	4.27075004578	0.00599
+    22	2.04999995232	0.00599
+    23	2.58999991417	0.00599
+    24	3.69000005722	0.00599
+    25	2.55996998606	0.00599
+    26	3.09995007515	0.00599
+    27	4.19990937824	0.00599
+    28	2.33777817545	0.00599
+    29	2.87775826454	0.00599
+    30	3.97771772203	0.00599
+    31	2.11558636484	0.00599
+    32	2.65556645393	0.00599
+    33	3.75552591143	0.00599
+    34	0.837983489037	0.00599
+    35	1.37796358495	0.00599
+    36	2.47792300043	0.00599
+
+Measurement: mh
+  step	hi-.7*supply
+     1	0.825275075912
+     2	0.987275037766
+     3	1.31727518082
+     4	0.815174949646
+     5	0.977174911499
+     6	1.30717481613
+     7	0.805075061798
+     8	0.967075023651
+     9	1.29707492828
+    10	0.747000110626
+    11	0.909000072479
+    12	1.23899997711
+    13	0.620750082016
+    14	0.782750043869
+    15	1.11275018692
+    16	0.519750011444
+    17	0.681749973297
+    18	1.01174987793
+    19	0.418749940872
+    20	0.580749902725
+    21	0.910750045776
+    22	-0.162000047684
+    23	-8.58306883345e-08
+    24	0.33000005722
+    25	0.347969986057
+    26	0.50995007515
+    27	0.839909378242
+    28	0.125778175449
+    29	0.287758264542
+    30	0.617717722034
+    31	-0.0964136351585
+    32	0.0655664539337
+    33	0.395525911427
+    34	-1.37401651096
+    35	-1.21203641505
+    36	-0.882076999569
+
+Measurement: lo
+  step	V(clr)	at
+     1	0.390262067318	0.00099
+     2	0.390315532684	0.00099
+     3	0.39042443037	0.00099
+     4	0.390261083841	0.00099
+     5	0.390314549208	0.00099
+     6	0.390423446894	0.00099
+     7	0.390260070562	0.00099
+     8	0.390313535929	0.00099
+     9	0.390422433615	0.00099
+    10	0.390254318714	0.00099
+    11	0.390307784081	0.00099
+    12	0.390416681767	0.00099
+    13	0.390024185181	0.00099
+    14	0.390029519796	0.00099
+    15	0.390040427446	0.00099
+    16	0.390023171902	0.00099
+    17	0.39002853632	0.00099
+    18	0.390039414167	0.00099
+    19	0.390022188425	0.00099
+    20	0.390027523041	0.00099
+    21	0.390038430691	0.00099
+    22	0.390016436577	0.00099
+    23	0.390021771193	0.00099
+    24	0.390032678843	0.00099
+    25	0.390009760857	0.00099
+    26	0.390012204647	0.00099
+    27	0.390017151833	0.00099
+    28	0.39000877738	0.00099
+    29	0.390011191368	0.00099
+    30	0.390016138554	0.00099
+    31	0.390007764101	0.00099
+    32	0.390010207891	0.00099
+    33	0.390015155077	0.00099
+    34	0.390002012253	0.00099
+    35	0.390004456043	0.00099
+    36	0.390009403229	0.00099
+
+Measurement: ml
+  step	.3*supply-lo
+     1	0.557737932682
+     2	0.719684467316
+     3	1.04957556963
+     4	0.557738916159
+     5	0.719685450792
+     6	1.04957655311
+     7	0.557739929438
+     8	0.719686464071
+     9	1.04957756639
+    10	0.557745681286
+    11	0.719692215919
+    12	1.04958331823
+    13	0.557975814819
+    14	0.719970480204
+    15	1.04995957255
+    16	0.557976828098
+    17	0.71997146368
+    18	1.04996058583
+    19	0.557977811575
+    20	0.719972476959
+    21	1.04996156931
+    22	0.557983563423
+    23	0.719978228807
+    24	1.04996732116
+    25	0.557990239143
+    26	0.719987795353
+    27	1.04998284817
+    28	0.55799122262
+    29	0.719988808632
+    30	1.04998386145
+    31	0.557992235899
+    32	0.719989792109
+    33	1.04998484492
+    34	0.557997987747
+    35	0.719995543957
+    36	1.04999059677
+
+Total elapsed time: 2.483 seconds.
