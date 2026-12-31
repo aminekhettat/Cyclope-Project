@@ -1,0 +1,134 @@
+LTspice 26.2.1 for Windows
+Circuit: dvpH16.cir
+Start Time: Thu Dec 31 12:02:34 2026
+Options:plotwinsize=0
+
+.step freq=12000000 corner=0 scale=1
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step freq=24000000 corner=0 scale=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step freq=48000000 corner=0 scale=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step freq=54000000 corner=0 scale=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step freq=12000000 corner=1 scale=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step freq=24000000 corner=1 scale=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step freq=48000000 corner=1 scale=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step freq=54000000 corner=1 scale=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step freq=12000000 corner=2 scale=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step freq=24000000 corner=2 scale=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step freq=48000000 corner=2 scale=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step freq=54000000 corner=2 scale=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step freq=12000000 corner=0 scale=0.95
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=24000000 corner=0 scale=0.95
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=48000000 corner=0 scale=0.95
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=54000000 corner=0 scale=0.95
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=12000000 corner=1 scale=0.95
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=24000000 corner=1 scale=0.95
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=48000000 corner=1 scale=0.95
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=54000000 corner=1 scale=0.95
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=12000000 corner=2 scale=0.95
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=24000000 corner=2 scale=0.95
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=48000000 corner=2 scale=0.95
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=54000000 corner=2 scale=0.95
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=12000000 corner=0 scale=0.9
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=24000000 corner=0 scale=0.9
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=48000000 corner=0 scale=0.9
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=54000000 corner=0 scale=0.9
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=12000000 corner=1 scale=0.9
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=24000000 corner=1 scale=0.9
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=48000000 corner=1 scale=0.9
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=54000000 corner=1 scale=0.9
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=12000000 corner=2 scale=0.9
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=24000000 corner=2 scale=0.9
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=48000000 corner=2 scale=0.9
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=54000000 corner=2 scale=0.9
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+dvpH16.cir
+
+Total elapsed time: 1.960 seconds.

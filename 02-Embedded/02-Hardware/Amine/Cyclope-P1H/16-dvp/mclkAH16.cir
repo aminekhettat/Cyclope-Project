@@ -1,0 +1,25 @@
+* TI SN74LVC1G125 rev1 24 MHz. lossless FPC, lumped end load.
+.include ancien16.lib
+.step param supply list 2.716 2.8 2.884
+.step param rs list 0.1 22 33 47 68
+.step param corner list 0 1 2
+.param flight=table(corner,0,140p,1,300p,2,520p)
+.param imped=table(corner,0,70,1,55,2,40)
+.param load=table(corner,0,10p,1,15p,2,25p)
+Vcc vcc 0 {supply}
+Vin a 0 pulse(0 3.3 20n 1n 1n 19.83333n 41.66667n)
+Voe oe 0 0
+X1 oe a 0 y vcc SN74LVC1G125
+Rs y tx {rs}
+T1 tx 0 rx 0 Z0={imped} TD={flight}
+Cl rx 0 {load}
+Rp rx 0 100k
+.save V(a) V(y) V(rx)
+.tran 0 205n 0 20p
+.meas tran hi max V(rx) from=55n to=200n
+.meas tran lo min V(rx) from=55n to=200n
+.meas tran tr trig V(rx) val={supply*.1} rise=1 td=55n targ V(rx) val={supply*.9} rise=1 td=55n
+.meas tran tf trig V(rx) val={supply*.9} fall=1 td=55n targ V(rx) val={supply*.1} fall=1 td=55n
+.meas tran delay trig V(a) val=1.65 rise=2 targ V(rx) val={supply*.5} rise=2
+.meas tran th trig V(rx) val={supply*.5} rise=2 targ V(rx) val={supply*.5} fall=2
+.end

@@ -1,0 +1,37 @@
+* Four OD lines. 400 kHz-like pulsing for RC characterization only.
+.step param pull list 2200 3300 4700 10000
+.step param pad list 10000 45000 100000 1G
+.step param cap list 15p 35p 75p 120p
+.step param weak list 0 1 2
+.param rail=2.716
+Vcam cam 0 {rail}
+Vesp esp 0 3.465
+Vdrive cmd 0 PULSE(0 1 4u 2n 2n 1.3u 2.5u)
+X14 sda cam esp cmd od
+X21 scl cam esp cmd od
+X12 rst cam esp cmd od
+X13 pwd cam esp cmd od
+Rrst rst cam {pad}
+Rpwd pwd 0 {pad}
+.subckt od pin cam esp cmd
+Rext cam pin {pull*1.01}
+Rup esp pin {if(weak==1,45k,1T)}
+Rdn pin 0 {if(weak==2,45k,1T)}
+Cpin pin 0 {cap}
+Sod pin 0 cmd 0 ds
+Iloss pin 0 1u
+.ends
+.model ds SW(Ron=50 Roff=1T Vt=.5)
+.save V(sda) V(scl) V(rst) V(pwd) I(Vcam)
+.tran 0 8u 0 2n
+.meas tran resetboot find V(rst) at=3.99u
+.meas tran pwdboot find V(pwd) at=3.99u
+.meas tran rstlow find V(rst) at=5.25u
+.meas tran pwdhigh find V(pwd) at=6.48u
+.meas tran sdahigh find V(sda) at=6.48u
+.meas tran sclhigh find V(scl) at=6.48u
+.meas tran sdalow find V(sda) at=5.25u
+.meas tran sink max -I(Vcam) from=5u to=5.25u
+.meas tran tr trig V(sda) val={.3*rail} rise=1 targ V(sda) val={.7*rail} rise=1
+.meas tran tf trig V(sda) val={.7*rail} fall=1 targ V(sda) val={.3*rail} fall=1
+.end

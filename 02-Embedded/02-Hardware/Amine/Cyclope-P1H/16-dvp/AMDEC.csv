@@ -1,0 +1,8 @@
+ID;Défaut;Effet;Allocation;Condition de clôture;État
+H16-1;GPIO12 flottant;Reset relâché prématurément;HW;Mesurer RESETB maintenu bas au démarrage vierge et pendant tout défaut;Ouvert
+H16-2;GPIO13 forcé bas;Réveil hors séquence;HW et FW;Bloquer matériellement le démarrage durant reset et impulsions;Ouvert
+H16-3;Rappels ESP ou push-pull;Courant parasite;FW;Contrôler registres et courants à chaque transition et après initialisation pilote;Ouvert
+H16-4;Capacité SCCB excessive;Données erronées;HW et CAO;Mesurer les deux lignes et ACK avec nappe montée aux coins tension température;Ouvert
+H16-5;Perte ESP avant DOVDD;Réalimentation par quinze signaux;HW;Injecter coupure à chaque état et borner courant et tension par spécification;Ouvert
+H16-6;MCLK lent ou rebond;PLL instable;HW et FW;Mesurer fronts gigue et sortie désactivée sur référence exacte;Ouvert
+H16-7;Niveau DVP ou décalage insuffisant;Image corrompue;HW FW et CAO;Garanties DC et timing des deux fabricants puis motifs et radio simultanés;Ouvert

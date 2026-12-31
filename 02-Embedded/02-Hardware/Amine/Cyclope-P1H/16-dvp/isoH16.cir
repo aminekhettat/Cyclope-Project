@@ -1,0 +1,17 @@
+* TI rev2. OE forced high. Check high impedance by applying two loads.
+.include buf16.lib
+.step param pol list 0 1
+.step param oe list 0 1
+.step param supply list 2.716 2.884
+Vcc vcc 0 {supply}
+Vin a 0 pulse(0 3.3 20n 1n 1n 19.83333n 41.66667n)
+Voe oe 0 {oe*supply}
+X1 y a oe vcc 0 SN74LVC1G125
+Vp p 0 {pol*supply}
+Rbias p y 10k
+Cy y 0 10p
+.save V(y)
+.tran 0 550n 0 100p
+.meas tran hi max V(y) from=400n to=550n
+.meas tran lo min V(y) from=400n to=550n
+.end

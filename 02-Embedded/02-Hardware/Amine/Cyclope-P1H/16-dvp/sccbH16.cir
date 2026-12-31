@@ -1,0 +1,32 @@
+* Worst high-state SCCB. Clock drives low. Sensor releases data after 0.9us.
+.step param pull list 1000 1500 2200 3300 4700
+.step param cap list 15p 35p 50p 75p 120p
+.step param rate list 100k 400k
+.step param driver list 30 100
+.param rail=2.716 top=pull*1.01
+.param width=if(rate==100k,5u,1.35u)
+Vcam cam 0 {rail}
+Vclk clk 0 pulse(0 1 1u 2n 2n {width} {1/rate})
+Vdata data 0 pulse(1 0 1.9u 2n 2n 15u 30u)
+Sc scl 0 clk 0 esp
+Sd sda 0 data 0 ov
+.model esp SW(Ron=50 Roff=1T Vt=.5)
+.model ov SW(Ron={driver} Roff=1T Vt=.5)
+R1 cam scl {top}
+R2 cam sda {top}
+C1 scl 0 {cap}
+C2 sda 0 {cap}
+Il1 scl 0 1u
+Il2 sda 0 1u
+.save V(scl) V(sda)
+.tran 0 {1.5u+1/rate} 0 2n
+.meas tran lowdata find V(sda) at=1.8u
+.meas tran lowclock find V(scl) at=1.8u
+.meas tran trclk trig V(scl) val={rail*.1} rise=1 targ V(scl) val={rail*.9} rise=1
+.meas tran trdata trig V(sda) val={rail*.1} rise=1 targ V(sda) val={rail*.9} rise=1
+.meas tran tfclk trig V(scl) val={rail*.9} fall=1 targ V(scl) val={rail*.1} fall=1
+.meas tran highclk trig V(scl) val={rail*.9} rise=1 targ V(scl) val={rail*.9} fall=2
+.meas tran lowclk trig V(scl) val={rail*.1} fall=1 targ V(scl) val={rail*.1} rise=1
+.meas tran ready when V(sda)=2.59875 rise=1
+.meas tran sample when V(scl)=2.59875 rise=1
+.end

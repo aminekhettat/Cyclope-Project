@@ -1,0 +1,278 @@
+LTspice 26.2.1 for Windows
+Circuit: glitchH16.cir
+Start Time: Thu Dec 31 11:59:46 2026
+
+.step protect=0 duration=5e-06 strength=10000 pull=2200
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=5e-06 strength=10000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=6e-05 strength=10000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=6e-05 strength=10000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=0.00012 strength=10000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=0.00012 strength=10000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=5e-06 strength=45000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=5e-06 strength=45000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=6e-05 strength=45000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=6e-05 strength=45000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=0.00012 strength=45000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=0.00012 strength=45000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=5e-06 strength=100000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=5e-06 strength=100000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=6e-05 strength=100000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=6e-05 strength=100000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=0.00012 strength=100000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=0.00012 strength=100000 pull=2200
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=5e-06 strength=10000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=5e-06 strength=10000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=6e-05 strength=10000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=6e-05 strength=10000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=0.00012 strength=10000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=0.00012 strength=10000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=5e-06 strength=45000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=5e-06 strength=45000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=6e-05 strength=45000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=6e-05 strength=45000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=0.00012 strength=45000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=0.00012 strength=45000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=5e-06 strength=100000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=5e-06 strength=100000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=6e-05 strength=100000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=6e-05 strength=100000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=0 duration=0.00012 strength=100000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+.step protect=1 duration=0.00012 strength=100000 pull=4700
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+glitchH16.cir
+
+
+Measurement: rstmin
+  step	MIN(V(rst))	FROM	TO
+     1	0.0755370035768	2e-05	2.5e-05
+     2	0.0382865667343	2e-05	2.5e-05
+     3	0.0755370035768	2e-05	2.5e-05
+     4	0.0382865667343	2e-05	2.5e-05
+     5	0.0755370035768	2e-05	2.5e-05
+     6	0.0382865667343	2e-05	2.5e-05
+     7	0.0651931166649	2e-05	2.5e-05
+     8	0.0329799391329	2e-05	2.5e-05
+     9	0.0651931166649	2e-05	2.5e-05
+    10	0.0329799391329	2e-05	2.5e-05
+    11	0.0651931166649	2e-05	2.5e-05
+    12	0.0329799391329	2e-05	2.5e-05
+    13	0.0635597854853	2e-05	2.5e-05
+    14	0.0321441851556	2e-05	2.5e-05
+    15	0.0635597854853	2e-05	2.5e-05
+    16	0.0321441851556	2e-05	2.5e-05
+    17	0.0635597854853	2e-05	2.5e-05
+    18	0.0321441851556	2e-05	2.5e-05
+    19	0.0431123636663	2e-05	2.5e-05
+    20	0.0217233020812	2e-05	2.5e-05
+    21	0.0431123636663	2e-05	2.5e-05
+    22	0.0217233020812	2e-05	2.5e-05
+    23	0.0431123636663	2e-05	2.5e-05
+    24	0.0217233020812	2e-05	2.5e-05
+    25	0.0325144976377	2e-05	2.5e-05
+    26	0.0163527615368	2e-05	2.5e-05
+    27	0.0325144976377	2e-05	2.5e-05
+    28	0.0163527615368	2e-05	2.5e-05
+    29	0.0325144976377	2e-05	2.5e-05
+    30	0.0163527615368	2e-05	2.5e-05
+    31	0.0308417994529	2e-05	2.5e-05
+    32	0.0155069315806	2e-05	2.5e-05
+    33	0.0308417994529	2e-05	2.5e-05
+    34	0.0155069315806	2e-05	2.5e-05
+    35	0.0308417994529	2e-05	2.5e-05
+    36	0.0155069315806	2e-05	2.5e-05
+
+Measurement: pwdmin
+  step	MIN(V(pwd))	FROM	TO
+     1	0.061915576458	2e-05	2.5e-05
+     2	0.061915576458	2e-05	2.5e-05
+     3	0.061915576458	2e-05	2.5e-05
+     4	0.061915576458	2e-05	2.5e-05
+     5	0.061915576458	2e-05	2.5e-05
+     6	0.061915576458	2e-05	2.5e-05
+     7	0.0621544569731	2e-05	2.5e-05
+     8	0.0621544569731	2e-05	2.5e-05
+     9	0.0621544569731	2e-05	2.5e-05
+    10	0.0621544569731	2e-05	2.5e-05
+    11	0.0621544569731	2e-05	2.5e-05
+    12	0.0621544569731	2e-05	2.5e-05
+    13	0.062191568315	2e-05	2.5e-05
+    14	0.062191568315	2e-05	2.5e-05
+    15	0.062191568315	2e-05	2.5e-05
+    16	0.062191568315	2e-05	2.5e-05
+    17	0.062191568315	2e-05	2.5e-05
+    18	0.062191568315	2e-05	2.5e-05
+    19	0.0293281394988	2e-05	2.5e-05
+    20	0.0293281394988	2e-05	2.5e-05
+    21	0.0293281394988	2e-05	2.5e-05
+    22	0.0293281394988	2e-05	2.5e-05
+    23	0.0293281394988	2e-05	2.5e-05
+    24	0.0293281394988	2e-05	2.5e-05
+    25	0.0294396858662	2e-05	2.5e-05
+    26	0.0294396858662	2e-05	2.5e-05
+    27	0.0294396858662	2e-05	2.5e-05
+    28	0.0294396858662	2e-05	2.5e-05
+    29	0.0294396858662	2e-05	2.5e-05
+    30	0.0294396858662	2e-05	2.5e-05
+    31	0.0294573064893	2e-05	2.5e-05
+    32	0.0294573064893	2e-05	2.5e-05
+    33	0.0294573064893	2e-05	2.5e-05
+    34	0.0294573064893	2e-05	2.5e-05
+    35	0.0294573064893	2e-05	2.5e-05
+    36	0.0294573064893	2e-05	2.5e-05
+
+Measurement: rstend
+  step	V(rst)	at
+     1	2.79999995232	0.000179
+     2	0.0755417943001	0.000179
+     3	2.79999995232	0.000179
+     4	0.0755417943001	0.000179
+     5	2.79999995232	0.000179
+     6	0.0755417943001	0.000179
+     7	2.79999995232	0.000179
+     8	0.0651933699846	0.000179
+     9	2.79999995232	0.000179
+    10	0.0651933699846	0.000179
+    11	2.79999995232	0.000179
+    12	0.0651933699846	0.000179
+    13	2.79999995232	0.000179
+    14	0.063560038805	0.000179
+    15	2.79999995232	0.000179
+    16	0.063560038805	0.000179
+    17	2.79999995232	0.000179
+    18	0.063560038805	0.000179
+    19	2.79999995232	0.000179
+    20	0.0431130193174	0.000179
+    21	2.79999995232	0.000179
+    22	0.0431130193174	0.000179
+    23	2.79999995232	0.000179
+    24	0.0431130193174	0.000179
+    25	2.79999995232	0.000179
+    26	0.032516296953	0.000179
+    27	2.79999995232	0.000179
+    28	0.032516296953	0.000179
+    29	2.79999995232	0.000179
+    30	0.032516296953	0.000179
+    31	2.79999995232	0.000179
+    32	0.0308436881751	0.000179
+    33	2.79999995232	0.000179
+    34	0.0308436881751	0.000179
+    35	2.79999995232	0.000179
+    36	0.0308436881751	0.000179
+
+Measurement: pwdend
+  step	V(pwd)	at
+     1	2.29508185387	0.000179
+     2	2.29508185387	0.000179
+     3	2.29508185387	0.000179
+     4	2.29508185387	0.000179
+     5	2.29508185387	0.000179
+     6	2.29508185387	0.000179
+     7	2.66949152946	0.000179
+     8	2.66949152946	0.000179
+     9	2.66949152946	0.000179
+    10	2.66949152946	0.000179
+    11	2.66949152946	0.000179
+    12	2.66949152946	0.000179
+    13	2.73972606659	0.000179
+    14	2.73972606659	0.000179
+    15	2.73972606659	0.000179
+    16	2.73972606659	0.000179
+    17	2.73972606659	0.000179
+    18	2.73972606659	0.000179
+    19	1.90476191044	0.000179
+    20	1.90476191044	0.000179
+    21	1.90476191044	0.000179
+    22	1.90476191044	0.000179
+    23	1.90476191044	0.000179
+    24	1.90476191044	0.000179
+    25	2.53521132469	0.000179
+    26	2.53521132469	0.000179
+    27	2.53521132469	0.000179
+    28	2.53521132469	0.000179
+    29	2.53521132469	0.000179
+    30	2.53521132469	0.000179
+    31	2.67430758476	0.000179
+    32	2.67430758476	0.000179
+    33	2.67430758476	0.000179
+    34	2.67430758476	0.000179
+    35	2.67430758476	0.000179
+    36	2.67430758476	0.000179
+
+Total elapsed time: 1.803 seconds.

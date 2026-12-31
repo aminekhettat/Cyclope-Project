@@ -31,3 +31,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H12 · Verrou compact et contrôle du réarmement](12-verrou/README.md)
 
 [H14 · Caméra, ADC, coupures et séquence](14-camera/README.md)
+
+[H16 · OV3660, drains ouverts, MCLK et onze retours directs](16-dvp/README.md)

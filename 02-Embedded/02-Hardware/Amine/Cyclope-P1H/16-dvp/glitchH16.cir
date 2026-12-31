@@ -1,0 +1,24 @@
+* Reset during ongoing operation. ESP low glitch followed by Hi-Z.
+.step param protect list 0 1
+.step param duration list 5u 60u 120u
+.step param strength list 10k 45k 100k
+.step param pull list 2200 4700
+Vcam cam 0 2.8
+Vglitch gl 0 pulse(0 1 20u 5n 5n {duration} 1)
+Ven kill 0 pulse(0 {protect} 21u 5n 5n 1m 2m)
+Sg rst 0 gl 0 pd
+Sp pwd 0 gl 0 pd
+Ssafe rst 0 kill 0 pd
+.model pd SW(Ron=50 Roff=1T Vt=.5)
+Rr cam rst {pull}
+Rp cam pwd {pull}
+Rri cam rst {strength}
+Rpi pwd 0 {strength}
+Cr rst 0 75p
+Cp pwd 0 75p
+.tran 0 180u 0 40n
+.meas tran rstmin min V(rst) from=20u to=25u
+.meas tran pwdmin min V(pwd) from=20u to=25u
+.meas tran rstend find V(rst) at=179u
+.meas tran pwdend find V(pwd) at=179u
+.end
