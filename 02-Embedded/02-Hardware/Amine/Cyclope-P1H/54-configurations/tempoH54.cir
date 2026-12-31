@@ -1,0 +1,20 @@
+* 115200 baud UART jig, long alternating bits, receiver side only
+.step param corner 0 5 1
+.step param bridge 0 2 1
+.param vv=if(mod(corner,2),3.6,3)
+.param cj=table(floor(corner/2),0,30p,1,100p,2,300p)
+.param rs=table(bridge,0,.1,1,1.5k,2,1T)
+V33 vdd 0 {vv}
+Vdrv src 0 PULSE(3.3 0 1u 20n 20n 8.66u 17.3611u)
+Rfixture src gpio 1020
+R21 vdd gpio 9900
+R34 gpio b2 {rs}
+Cpin gpio 0 {cj}
+Cbutton b2 0 40p
+Rleak b2 0 10Meg
+.tran 0 18u 0 15n
+.meas tran low find V(gpio) at 5.34u
+.meas tran high find V(gpio) at 14.02u
+.meas tran fall when V(gpio)={.25*vv} fall=1
+.meas tran rise when V(gpio)={.75*vv} rise=1
+.end

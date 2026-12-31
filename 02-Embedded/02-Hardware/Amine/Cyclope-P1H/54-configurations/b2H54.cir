@@ -1,0 +1,22 @@
+* Product. R33 open UART, GPIO44 via R34 to button. DC differential corners.
+.step param corner 0 7 1
+.step param bridge 0 2 1
+.step param fault 0 3 1
+.param vv=if(mod(corner,2),3.6,3)
+.param pull=if(mod(corner,4)>1,10100,9900)
+.param ratio=if(corner>3,1.01,.99)
+.param rs=table(bridge,0,1k,1,1.5k,2,2.2k)
+V33 vdd 0 {vv}
+R21 vdd gpio {pull}
+R34 gpio b2 {rs*ratio}
+Rleak b2 0 {if(fault==3,100k,10Meg)}
+Rup vdd gpio {if(fault==1,30k,1T)}
+Rdown gpio 0 {if(fault==2,30k,1T)}
+Vctl key 0 0
+S2 b2 0 key 0 kontakt
+.model kontakt SW(Ron=10 Roff=1T Vt=.5)
+.dc Vctl 0 1 1
+.meas dc up find V(gpio) at 0
+.meas dc down find V(gpio) at 1
+.meas dc sw find I(R34) at 1
+.end

@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/Signal.kicad_sch</source>
+    <date>2026-12-31T21:48:22+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope GEN3   |   F08 – B2 et service</title>
+        <company>BLIND SYSTEMS</company>
+        <rev>P1H-54</rev>
+        <date>2026-12-31</date>
+        <source>Signal.kicad_sch</source>
+        <comment number="1" value="Étude isolée • non fabricable"/>
+        <comment number="2" value="Codex • vérification V8 / V9"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="D7">
+      <value>TPD1E10B06DPYR</value>
+      <footprint>Cyclope:DPY0002</footprint>
+      <fields>
+        <field name="LCSC">C48260</field>
+        <field name="MPN">TPD1E10B06DPYR</field>
+        <field name="Footprint">Cyclope:DPY0002</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Touches" part="D7_Touches" description=""/>
+      <property name="LCSC" value="C48260"/>
+      <property name="MPN" value="TPD1E10B06DPYR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b2a83ade-fe30-51e9-a713-5837a4f8b726</tstamps>
+    </comp>
+    <comp ref="J0">
+      <value>Interfaces de test</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Touches" part="J0_Touches" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e8c3e364-be15-5f1a-abb9-28127cb6144b</tstamps>
+    </comp>
+    <comp ref="R21">
+      <value>4,7 kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25900</field>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Touches" part="R21_Touches" description=""/>
+      <property name="LCSC" value="C25900"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>447e7313-f2a9-5ee1-a198-b9e671812e8f</tstamps>
+    </comp>
+    <comp ref="R33">
+      <value>0 Ω   DNP</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C17168</field>
+        <field name="MPN">0402WGF0000TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Touches" part="R33_Touches" description=""/>
+      <property name="LCSC" value="C17168"/>
+      <property name="MPN" value="0402WGF0000TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ddec62e5-9e87-58c9-a4ea-23d6acbb56dc</tstamps>
+    </comp>
+    <comp ref="R34">
+      <value>1 kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C11702</field>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Touches" part="R34_Touches" description=""/>
+      <property name="LCSC" value="C11702"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f08f2cec-94d6-5133-8506-a6ae08d9a97d</tstamps>
+    </comp>
+    <comp ref="SW2">
+      <value>KMR232NGULCLFS</value>
+      <footprint>Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2</footprint>
+      <fields>
+        <field name="LCSC">C221681</field>
+        <field name="MPN">KMR232NGULCLFS</field>
+        <field name="Footprint">Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Touches" part="SW2_Touches" description=""/>
+      <property name="LCSC" value="C221681"/>
+      <property name="MPN" value="KMR232NGULCLFS"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>edde3948-f475-5ba0-8e43-11dd091c55e4</tstamps>
+    </comp>
+    <comp ref="TP1">
+      <value>UART de service</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Touches" part="TP1_Touches" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>93c6183d-9d6e-5c04-91d2-1241a403af10</tstamps>
+    </comp>
+    <comp ref="TP8">
+      <value>Bouton B2</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Touches" part="TP8_Touches" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Signal.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ec1cf9e4-82b4-51c7-b602-4244dcfbe83e</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Touches" part="D7_Touches">
+      <fields>
+        <field name="Reference">D7</field>
+        <field name="Value">TPD1E10B06DPYR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IO" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Touches" part="J0_Touches">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">Interfaces de test</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="U4.36" type="passive"/>
+        <pin num="2" name="TP1" type="passive"/>
+        <pin num="3" name="TP8" type="passive"/>
+        <pin num="4" name="V33" type="passive"/>
+        <pin num="5" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Touches" part="R21_Touches">
+      <fields>
+        <field name="Reference">R21</field>
+        <field name="Value">4,7 kΩ</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Touches" part="R33_Touches">
+      <fields>
+        <field name="Reference">R33</field>
+        <field name="Value">0 Ω   DNP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Touches" part="R34_Touches">
+      <fields>
+        <field name="Reference">R34</field>
+        <field name="Value">1 kΩ</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Touches" part="SW2_Touches">
+      <fields>
+        <field name="Reference">SW2</field>
+        <field name="Value">KMR232NGULCLFS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Touches" part="TP1_Touches">
+      <fields>
+        <field name="Reference">TP1</field>
+        <field name="Value">UART de service</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Touches" part="TP8_Touches">
+      <fields>
+        <field name="Reference">TP8</field>
+        <field name="Value">Bouton B2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Touches">
+      <uri>KiCad/Touches.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/BTN2" class="Default">
+      <node ref="D7" pin="1" pinfunction="IO" pintype="passive"/>
+      <node ref="J0" pin="3" pinfunction="TP8" pintype="passive"/>
+      <node ref="R34" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="1" pintype="passive"/>
+      <node ref="TP8" pin="1" pintype="passive"/>
+    </net>
+    <net code="2" name="/GND" class="Default">
+      <node ref="D7" pin="2" pinfunction="GND" pintype="passive"/>
+      <node ref="J0" pin="5" pinfunction="GND" pintype="passive"/>
+      <node ref="SW2" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="/GPIO44" class="Default">
+      <node ref="J0" pin="1" pinfunction="U4.36" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="R33" pin="2" pintype="passive"/>
+      <node ref="R34" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="/TP1_RX" class="Default">
+      <node ref="J0" pin="2" pinfunction="TP1" pintype="passive"/>
+      <node ref="R33" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/V33" class="Default">
+      <node ref="J0" pin="4" pinfunction="V33" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

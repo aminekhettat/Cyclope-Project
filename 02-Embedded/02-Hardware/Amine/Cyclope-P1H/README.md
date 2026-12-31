@@ -1,6 +1,8 @@
 # Cyclope GEN3 · P1H monocarte
 
 [Spécification H49](49-specification/README.md) · [Avancement des essais](49-specification/suivi.csv) · [Comparatif des pièces](51-interruption/budget.csv)
+[B2, accès UART et vérification de la sérigraphie du bloc](54-configurations/README.md) · [Liste des repères prévus](53-integration/textes-courts.csv)
+
 [Branches responsables, plan des feuilles KiCad, instrumentation et sérigraphie](53-integration/README.md)
 
 

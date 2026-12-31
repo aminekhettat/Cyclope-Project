@@ -18,6 +18,10 @@ USB-C 5 V avec protection ESD sur interfaces accessibles, limitation d’appel, 
 
 Caméra OV3660 sans IR. Candidat [H48](../48-veille/README.md) à deux rails 2,8 V commutés et LDO cœur 1,5 V. Mesurer avant interrupteurs, vérifier après commutation sous charge, tenir RESET actif et horloge inhibée pendant les transitions. Justifier chaque chute et dissipation sur batterie, courant et température. Vérifier le sens inverse, y compris via signaux. GPIO14 SDA, 21 SCL, 12 RESET et 13 PWDN en drain ouvert, quatre rappels DOVDD commuté sans rappel 3,3 V. GPIO11 vers tampon MCLK isolant, comparer fronts à 24 MHz et les onze retours directs avec nappe. L’affectation des entrées ADC et les marges DVP restent à prouver. LED en façade près de l’objectif, RGB optionnelle, indication de charge autonome.
 
+## Identification et test
+
+Chaque composant, emplacement facultatif compris, et chaque point de test reçoit un repère unique et complet sur la sérigraphie blanche. Aucun nom de signal ni valeur sur la sérigraphie. Le schéma conserve tous les noms de réseaux. Le dossier de test relie les repères aux signaux. Les mentions BLIND SYSTEMS, Cyclope GEN3 et révision peuvent être réparties entre les deux faces. Le logo officiel blanc sans fond bleu est facultatif si l’espace manque. Voir [le contrôle des repères](../53-integration/README.md) et [l’option de maintenance de B2](../54-configurations/README.md).
+
 ## Conditions de passage
 
 - Avant schéma produit, prouver amorçage et arrêt avec profil usine, rebranchement, touche coincée, défaut et watchdog. Fermer les incertitudes de niveaux, énergie USB, séquencement, isolation et température par calcul, LTspice et mesures sur matériel représentatif lorsque les modèles manquent. Un modèle de seuil n’identifie pas un comportement interne inconnu.

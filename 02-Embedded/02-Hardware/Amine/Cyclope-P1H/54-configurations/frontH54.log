@@ -1,0 +1,152 @@
+LTspice 26.2.1 for Windows
+Circuit: frontH54.cir
+Start Time: Thu Dec 31 21:42:56 2026
+
+.step corner=0 bridge=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 bridge=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 bridge=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 bridge=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 bridge=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 bridge=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 bridge=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 bridge=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 bridge=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 bridge=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 bridge=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 bridge=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 bridge=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 bridge=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 bridge=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 bridge=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 bridge=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 bridge=2
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+frontH54.cir
+
+
+Measurement: low
+  step	V(gpio)	at
+     1	0.53935199976	5.34e-06
+     2	0.647222399712	5.34e-06
+     3	0.53935199976	5.34e-06
+     4	0.647222399712	5.34e-06
+     5	0.539352655411	5.34e-06
+     6	0.647223114967	5.34e-06
+     7	0.53935199976	5.34e-06
+     8	0.647222459316	5.34e-06
+     9	0.53935199976	5.34e-06
+    10	0.647222459316	5.34e-06
+    11	0.539352893829	5.34e-06
+    12	0.647223293781	5.34e-06
+    13	0.539397120476	5.34e-06
+    14	0.647276580334	5.34e-06
+    15	0.539397120476	5.34e-06
+    16	0.647276580334	5.34e-06
+    17	0.539397239685	5.34e-06
+    18	0.647276639938	5.34e-06
+
+Measurement: high
+  step	V(gpio)	at
+     1	3.24578881264	1.402e-05
+     2	3.35365915298	1.402e-05
+     3	3.24578881264	1.402e-05
+     4	3.35365915298	1.402e-05
+     5	3.24578809738	1.402e-05
+     6	3.35365843773	1.402e-05
+     7	3.24578881264	1.402e-05
+     8	3.35365915298	1.402e-05
+     9	3.24578881264	1.402e-05
+    10	3.35365915298	1.402e-05
+    11	3.24578785896	1.402e-05
+    12	3.35365827878	1.402e-05
+    13	3.2460603714	1.402e-05
+    14	3.35393977165	1.402e-05
+    15	3.2460603714	1.402e-05
+    16	3.35393977165	1.402e-05
+    17	3.24606013298	1.402e-05
+    18	3.35393953323	1.402e-05
+
+Measurement: fall
+  step	V(gpio)={.25*vv}
+     1	1.15972945867e-06
+     2	1.14886379753e-06
+     3	1.3090666224e-06
+     4	1.28768598515e-06
+     5	1.73620412832e-06
+     6	1.68436542643e-06
+     7	1.19115155194e-06
+     8	1.17524878606e-06
+     9	1.32692162702e-06
+    10	1.30279539341e-06
+    11	1.74371343054e-06
+    12	1.69089957954e-06
+    13	1.07476638879e-06
+    14	1.07042937494e-06
+    15	1.2237332098e-06
+    16	1.20853500996e-06
+    17	1.65083826746e-06
+    18	1.60507140419e-06
+
+Measurement: rise
+  step	V(gpio)={.75*vv}
+     1	9.74906380348e-06
+     2	9.77365625373e-06
+     3	9.80740073029e-06
+     4	9.85661801583e-06
+     5	9.9745180397e-06
+     6	1.00942195478e-05
+     7	9.73778878059e-06
+     8	9.77269272808e-06
+     9	9.80303133848e-06
+    10	9.85785262426e-06
+    11	9.97370429095e-06
+    12	1.00956594859e-05
+    13	9.71576175985e-06
+    14	9.72652930052e-06
+    15	9.77390654156e-06
+    16	9.80917276237e-06
+    17	9.94098678925e-06
+    18	1.0046639368e-05
+
+Total elapsed time: 28.452 seconds.

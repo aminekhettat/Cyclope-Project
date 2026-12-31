@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F8;R33 et R34 montées;Contention ou clic erroné;Contrôle optique et mesure de continuité avant branchement;Ouvert
+F8;R34 absente en produit;B2 inutilisable;Essai B2 court double long en fin de ligne;Ouvert
+F9;TX du banc actif sans V33;Alimentation parasite;Pilote trois états et vérification avant alimentation;Bloquant
+F9;UART activé au lieu de GPIO44;B2 ignoré ou octets reçus;Test démarrage USB sur carte vierge et test après installation;Ouvert
+F3;RESETB relâché après défaut;Séquence caméra incorrecte;Vérifier perte V33 et PMIC, horloge inhibée et capteur au repos;Bloquant
