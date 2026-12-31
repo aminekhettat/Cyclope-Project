@@ -1,0 +1,27 @@
+* LP5912 unit test. 1.5V nominal, actual EN toggled. PG pull-up remains powered.
+.include LP5912_1P5_TRANS.LIB
+.step param test 0 3 1
+Vbus bus 0 PWL(0 3.3 2m 3.3 2.002m {if(test,0,3.3)} 3m {if(test,0,3.3)} 3.1m 3.3)
+Vs src 0 3.3
+Ven en 0 PWL(0 0 100u 0 101u 3.3 {if(test==1,1m,2m)} 3.3 {if(test==1,1.001m,2.001m)} {if(test==3,3.3,0)})
+Rsrc bus local .04
+Cin local 0 1u Rser=30m
+Vsense local vin 0
+X1 vin en nc out pg 0 0 LP5912_1P5_TRANS
+Rnc nc 0 1T
+Rp src pg 10k
+Rload out 0 18.75
+Cout out 0 1u Rser=20m
+.tran 0 4m 0 1u
+.options method=gear reltol=.002
+.save V(out) V(pg) V(local) I(Vsense)
+.meas tran init FIND V(out) at=50u
+.meas tran runv FIND V(out) at=.95m
+.meas tran runi FIND I(Vsense) at=.95m
+.meas tran runpg FIND V(pg) at=.95m
+.meas tran back MAX -I(Vsense) from=1.99m to=2.9m
+.meas tran delta MAX V(out,local) from=1.99m to=2.9m
+.meas tran offv FIND V(out) at=2.99m
+.meas tran offpg FIND V(pg) at=2.99m
+.meas tran restart FIND V(out) at=3.99m
+.end

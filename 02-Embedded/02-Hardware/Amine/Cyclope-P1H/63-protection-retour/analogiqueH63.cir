@@ -1,0 +1,33 @@
+* Shutdown versus supply collapse. 1.3V datasheet EN high, 600us or 1us anticipation, tracking or delayed.
+.include LP5912_2P8_TRANS.LIB
+.step param test 0 5 1
+.step param load list 80 100k
+.step param fall list 2u 200u
+.param finalv=if(test==5,1.9,0)
+.param kill=table(test,0,.4m,1,.999m,2,1m,3,1.3m,4,3m,5,3m)
+Vbus bus 0 PWL(0 3.4 1m 3.4 {1m+fall} {finalv} 1.5m {finalv} 1.6m 3.4)
+Vs src 0 3.3
+Vena drive 0 PWL(0 0 20u 0 21u 1.3 {kill} 1.3 {kill+1u} 0)
+Ben en 0 V=if(test==4,min(V(drive),max(0,V(local))),V(drive))
+Rsrc bus local .12
+Cin local 0 1u Rser=30m
+Vsense local vin 0
+X1 vin en nc out pg 0 0 LP5912_2P8_TRANS
+Rnc nc 0 1T
+Rp src pg 10k
+Rload out 0 {load}
+Cout out 0 1u Rser=20m
+.tran 0 2.4m 0 250n
+.options method=gear reltol=.002
+.save V(out) V(pg) V(local) V(en) I(Vsense)
+.meas tran runv FIND V(out) at=.39m
+.meas tran runi FIND I(Vsense) at=.39m
+.meas tran runpg FIND V(pg) at=.39m
+.meas tran back MAX -I(Vsense) from=.999m to=1.49m
+.meas tran qback INTEG max(-I(Vsense),0) from=.999m to=1.49m
+.meas tran delta MAX V(out,local) from=.999m to=1.49m
+.meas tran drivehi MAX V(en,local) from=.999m to=1.49m
+.meas tran offv FIND V(out) at=1.49m
+.meas tran offpg FIND V(pg) at=1.49m
+.meas tran restart FIND V(out) at=2.39m
+.end

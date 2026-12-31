@@ -50,3 +50,5 @@ Pour V2, V3, V7 et V18, [H60](../60-autorisation/README.md) distingue la perte d
 Pour V2, V3, V7 et V18, [H61](../61-surveillance-camera/README.md) impose de démontrer que la détection précède la sortie de plage tout en permettant le démarrage au minimum en charge. La détection des pertes franches ne suffit pas. Le [contrat des temporisations](../61-surveillance-camera/interface.md) est une hypothèse de banc.
 
 Pour V2, V3, V7 et V18, [H62](../62-mesure-camera/README.md) exige de distinguer le seuil côté carte de la tension au capteur et de vérifier la limite de courant inverse de chaque régulateur. Le [contrat de surveillance programmable](../62-mesure-camera/interface.md) demeure une variante. Aucune nouvelle consigne de rail approuvée.
+
+Pour V2, V3, V7 et V18, [H63](../63-protection-retour/README.md) distingue les retours vers la source de ceux entre régulateurs. Vérifier le courant des rappels en veille et la validité de PG sur toute la chute de VIN.

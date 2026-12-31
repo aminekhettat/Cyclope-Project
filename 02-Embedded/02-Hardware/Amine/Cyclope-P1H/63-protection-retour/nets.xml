@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/Coeur.kicad_sch</source>
+    <date>2026-12-31T22:53:24+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope GEN3   |   F03 – Cœur OV3660</title>
+        <company>BLIND SYSTEMS</company>
+        <rev>P1H-63</rev>
+        <date>2026-12-31</date>
+        <source>Coeur.kicad_sch</source>
+        <comment number="1" value="Étude isolée • non fabricable"/>
+        <comment number="2" value="Codex • vérification V2 / V3 / V7"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C155">
+      <value>1 µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Coeur" part="C155_Coeur" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Coeur.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e5e773d8-5124-5c03-a134-860156416b0f</tstamps>
+    </comp>
+    <comp ref="C156">
+      <value>1 µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Coeur" part="C156_Coeur" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Coeur.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7c0fe9f8-ee8e-5cb7-859a-d7b8aa80ae85</tstamps>
+    </comp>
+    <comp ref="J0">
+      <value>Frontière du banc</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Coeur" part="J0_Coeur" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Coeur.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc5ad560-8167-5154-922f-0ab5e77111b8</tstamps>
+    </comp>
+    <comp ref="R153">
+      <value>4,7 kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25900</field>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Coeur" part="R153_Coeur" description=""/>
+      <property name="LCSC" value="C25900"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Coeur.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2359e8a0-2c35-5d1b-81f8-52b8139f5a1c</tstamps>
+    </comp>
+    <comp ref="R631">
+      <value>10 kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="MPN">0402WGF1002TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Coeur" part="R631_Coeur" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="MPN" value="0402WGF1002TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Coeur.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e1da81a2-74ea-5ccd-ba02-0e1d26de53b8</tstamps>
+    </comp>
+    <comp ref="TP16">
+      <value>Mesure 1,5 V</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Coeur" part="TP16_Coeur" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Coeur.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a0cf09b1-4589-55d3-83d5-0b3fe7278db5</tstamps>
+    </comp>
+    <comp ref="TP27">
+      <value>Entrée du LDO</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Coeur" part="TP27_Coeur" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Coeur.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9e355e1a-99dc-5ea7-bb3a-e7b848d9022e</tstamps>
+    </comp>
+    <comp ref="U153">
+      <value>LP5912-1.5DRVR</value>
+      <footprint>Cyclope:DRV0006</footprint>
+      <fields>
+        <field name="LCSC">C2876235</field>
+        <field name="MPN">LP5912-1.5DRVR</field>
+        <field name="Footprint">Cyclope:DRV0006</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Coeur" part="U153_Coeur" description=""/>
+      <property name="LCSC" value="C2876235"/>
+      <property name="MPN" value="LP5912-1.5DRVR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Coeur.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e4560950-505a-512f-8753-7aab725381e9</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Coeur" part="C155_Coeur">
+      <fields>
+        <field name="Reference">C155</field>
+        <field name="Value">1 µF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Coeur" part="C156_Coeur">
+      <fields>
+        <field name="Reference">C156</field>
+        <field name="Value">1 µF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Coeur" part="J0_Coeur">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">Frontière du banc</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="V33" type="power_out"/>
+        <pin num="2" name="EN" type="output"/>
+        <pin num="3" name="GND" type="power_out"/>
+        <pin num="4" name="DVDD" type="input"/>
+        <pin num="5" name="PG" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="Coeur" part="R153_Coeur">
+      <fields>
+        <field name="Reference">R153</field>
+        <field name="Value">4,7 kΩ</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Coeur" part="R631_Coeur">
+      <fields>
+        <field name="Reference">R631</field>
+        <field name="Value">10 kΩ</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Coeur" part="TP16_Coeur">
+      <fields>
+        <field name="Reference">TP16</field>
+        <field name="Value">Mesure 1,5 V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Coeur" part="TP27_Coeur">
+      <fields>
+        <field name="Reference">TP27</field>
+        <field name="Value">Entrée du LDO</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Coeur" part="U153_Coeur">
+      <fields>
+        <field name="Reference">U153</field>
+        <field name="Value">LP5912-1.5DRVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT" type="power_out"/>
+        <pin num="2" name="NC" type="passive"/>
+        <pin num="3" name="PG" type="open_collector"/>
+        <pin num="4" name="EN" type="input"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="IN" type="power_in"/>
+        <pin num="7" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Coeur">
+      <uri>KiCad/Coeur.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/CAM_D_EN" class="Default">
+      <node ref="J0" pin="2" pinfunction="EN" pintype="output"/>
+      <node ref="R153" pin="1" pintype="passive"/>
+      <node ref="U153" pin="4" pinfunction="EN" pintype="input"/>
+    </net>
+    <net code="2" name="/CAM_D_PG" class="Default">
+      <node ref="J0" pin="5" pinfunction="PG" pintype="input"/>
+      <node ref="R631" pin="2" pintype="passive"/>
+      <node ref="U153" pin="3" pinfunction="PG" pintype="open_collector"/>
+    </net>
+    <net code="3" name="/GND" class="Default">
+      <node ref="C155" pin="2" pintype="passive"/>
+      <node ref="C156" pin="2" pintype="passive"/>
+      <node ref="J0" pin="3" pinfunction="GND" pintype="power_out"/>
+      <node ref="R153" pin="2" pintype="passive"/>
+      <node ref="U153" pin="5" pinfunction="GND" pintype="power_in"/>
+      <node ref="U153" pin="7" pinfunction="EP" pintype="power_in"/>
+    </net>
+    <net code="4" name="/V15" class="Default">
+      <node ref="C156" pin="1" pintype="passive"/>
+      <node ref="J0" pin="4" pinfunction="DVDD" pintype="input"/>
+      <node ref="TP16" pin="1" pintype="passive"/>
+      <node ref="U153" pin="1" pinfunction="OUT" pintype="power_out"/>
+    </net>
+    <net code="5" name="/V33" class="Default">
+      <node ref="C155" pin="1" pintype="passive"/>
+      <node ref="J0" pin="1" pinfunction="V33" pintype="power_out"/>
+      <node ref="R631" pin="1" pintype="passive"/>
+      <node ref="TP27" pin="1" pintype="passive"/>
+      <node ref="U153" pin="6" pinfunction="IN" pintype="power_in"/>
+    </net>
+    <net code="6" name="unconnected-(U153-NC-Pad2)" class="Default">
+      <node ref="U153" pin="2" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

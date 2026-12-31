@@ -1,0 +1,45 @@
+* Shared input barrier inspired by LM66100. Ideal opening exactly at source loss vs residual 2us conduction.
+.include triple15.lib
+.include TLV75515P_TRANS.lib
+.step param cas list 0 1 2
+.step param fall list 2u 200u
+.step param kill list 0 100u
+.step param charge list 220 100k
+Vbus src 0 PWL(0 3.3 2m 3.3 {2m+fall} 0)
+Rsrc src feed .12
+Vctrl sw 0 PWL(0 1 {2m+2u*if(cas==2,1,0)} 1 {2.001m+2u*if(cas==2,1,0)} {if(cas,0,1)})
+Siso feed island sw 0 barrier
+.model barrier SW(Ron=.14 Roff=1T Vt=.5)
+Dbody feed island body
+.model body D(Is=10p N=1 Rs=.18)
+Cin island 0 3u Rser=10m
+Vio island i 0
+Va island a 0
+Vd island d 0
+Ven en 0 PWL(0 0 50u 0 51u 3.3 {2m+kill} 3.3 {2.001m+kill} 0)
+Xio i 0 en nc1 outi TPS7A20_ADJ_TRANS PARAMS: V_out=2.8
+Xa a 0 en nc2 outa TPS7A20_ADJ_TRANS PARAMS: V_out=2.8
+Xd en 0 d outd nc3 TLV75515P_TRANS
+R1 nc1 0 1T
+R2 nc2 0 1T
+R3 nc3 0 1T
+Ci outi 0 1u Rser=20m
+Ca outa 0 1u Rser=20m
+Cd outd 0 1u Rser=20m
+Ri outi 0 {charge}
+Ra outa 0 80
+Rd outd 0 18.75
+.options method=gear reltol=.002
+.tran 0 2.45m 0 1u
+.save V(island) V(outi) V(outa) V(outd) I(Vio) I(Va) I(Vd) I(Vbus)
+.meas tran init_i FIND V(outi) at=1.99m
+.meas tran init_a FIND V(outa) at=1.99m
+.meas tran init_d FIND V(outd) at=1.99m
+.meas tran back_i MAX -I(Vio) from=1.99m to=2.44m
+.meas tran back_a MAX -I(Va) from=1.99m to=2.44m
+.meas tran back_d MAX -I(Vd) from=1.99m to=2.44m
+.meas tran back_src MAX I(Vbus) from=1.99m to=2.44m
+.meas tran vi MAX V(outi,island) from=1.99m to=2.44m
+.meas tran vaa MAX V(outa,island) from=1.99m to=2.44m
+.meas tran vdmax MAX V(outd,island) from=1.99m to=2.44m
+.end

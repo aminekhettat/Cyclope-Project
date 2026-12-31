@@ -1,0 +1,3 @@
+# H63 · Protection du cœur OV3660 et des rails analogique et numérique
+
+Comparer l’architecture H48 avec Schottky, le remplacement du régulateur du cœur seul, trois régulateurs intégrant la protection et un isolement commun des entrées. F2 et F3 exigent une sortie locale et une tension au capteur conformes en tenant compte du retour de masse. Évaluer séparément le courant vers la source et celui vers chaque régulateur. Vérifier la décharge, la perte de VIN avant EN et les niveaux PG. F7 et F18 exigent l’inhibition après une perte et la détection des défauts avant reprise. Garder la séquence DOVDD, AVDD, DVDD et l’ordre inverse à l’arrêt. Garder les contrôles ADC. Toute étude reste hors du produit jusqu’à validation.

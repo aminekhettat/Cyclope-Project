@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H63-1;F2;63-protection-retour/AMDEC.csv;Sortie supérieure à VIN pendant le défaut;Ouvert
+H63-2;F3;63-protection-retour/AMDEC.csv;Perte de précision ou de marge sur nappe;Ouvert
+H63-3;F7;63-protection-retour/AMDEC.csv;EN maintenu ou flottant lors du retour secteur USB;Ouvert
+H63-4;F7;63-protection-retour/AMDEC.csv;Rappel PG sur alimentation permanente;Ouvert
+H63-5;F18;63-protection-retour/AMDEC.csv;PG tardif ou non défini;Ouvert
 H62-1;F2;62-mesure-camera/AMDEC.csv;V33 sous la condition de précision du LDO;Ouvert
 H62-2;F3;62-mesure-camera/AMDEC.csv;Chute dans la nappe invisible au superviseur;Ouvert
 H62-3;F7;62-mesure-camera/AMDEC.csv;Effondrement V33 avec sorties chargées;Ouvert

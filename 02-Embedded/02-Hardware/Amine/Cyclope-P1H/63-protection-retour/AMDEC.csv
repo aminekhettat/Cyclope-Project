@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F2;Sortie supérieure à VIN pendant le défaut;Réinjection vers V33 ou entre LDO;Mesurer séparément chaque courant et sa charge intégrée avec la vraie impédance source et obtenir les limites constructeur;Ouvert
+F3;Perte de précision ou de marge sur nappe;Image erronée ou cœur hors plage;Mesurer V et masse au capteur aux extrêmes de charge et température et vérifier le lot de nappe;Ouvert
+F7;EN maintenu ou flottant lors du retour secteur USB;Reprise caméra sans geste;Vérifier rappel bas et blocage matériel y compris si GPIO alimenté et EN supérieur à VIN;Ouvert
+F7;Rappel PG sur alimentation permanente;Décharge pendant la veille;Mesurer en veille avec et sans R631 et contrôler les autres chemins via PG;Ouvert
+F18;PG tardif ou non défini;Faux diagnostic de disponibilité;Injecter perte lente puis brutale sous 1,6 V et surveiller au capteur indépendamment du PG;Ouvert
