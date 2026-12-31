@@ -6,7 +6,7 @@ Pour le banc 90, suivre le [plan du faisceau](../95-faisceau/README.md) et contr
 
 |Document|Utilisation|
 |---|---|
-|[AMDEC](AMDEC.csv)|26 scénarios R3, 22 compléments, 5 décharges électrostatiques, 2 défaillances de l’inhibition thermique et 58 risques d’intégration. Certaines conséquences sont communes à plusieurs causes.|
+|[AMDEC](AMDEC.csv)|26 scénarios R3, 22 compléments, 5 décharges électrostatiques, 2 défaillances de l’inhibition thermique et 59 risques d’intégration. Certaines conséquences sont communes à plusieurs causes.|
 |[Cycle en V](CycleV.csv)|Neuf fonctions et trois disciplines par fonction. Les colonnes historiques sont conservées. Scenarios_fonction élargit la revue aux modes ajoutés de la fonction entière.|
 |[Simulations](Simulations.csv)|Nombre de combinaisons par journal LTspice à partir de l’étape 02. Un cas exécuté peut révéler un défaut. Le compteur ne mesure pas un taux de réussite.|
 

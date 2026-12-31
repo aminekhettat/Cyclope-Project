@@ -1,0 +1,56 @@
+P1G106 JPEG output sizes, 5 fps request, worst front exposure
+.step param image list 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26
+.step param choix list 0 1 2
+.step param debit list 2Meg 10Meg
+.step param amb list 30 35
+.param h=8 support=20 version=0 gap=0 mode=1 waitamp=.020
+.param taille=if(choix==0,table(image,0,25028,1,185492,2,41426,3,25596,4,195382,5,41426,6,25333,7,198519,8,41426,9,25574,10,190297,11,40626,12,25771,13,186827,14,40626,15,25537,16,186273,17,40626,18,24395,19,184970,20,37426,21,25058,22,184570,23,36626,24,24781,25,180118,26,36626),table(image,0,29357,1,296446,2,23511,3,35389,4,402532,5,23511,6,75020,7,766025,8,28973,9,23513,10,185183,11,20311,12,29139,13,254163,14,20311,15,58722,16,488634,17,28892,18,20397,19,142311,20,34208,21,24463,22,194451,23,41408,24,49431,25,367593,26,47808))
+.param capture=table(choix,0,.120,1,.040,2,.015)
+.param tx=(taille+384)*8/debit
+.param addition=1631.691u zone=1.056m capacite=1.402890
+.param rendement=table(version,0,1,1,.3,2,.60,3,1)
+.param correction=if(version==0,0,(zone+addition)*rendement-zone)
+.param busy={capture+tx}
+.param period={if(mode==0,busy+.2,max(busy,if(mode==1,.2,.1)))}
+.param ibat={(capture*.2+tx*.32+(period-busy)*waitamp)/period}
+.param sq={(capture*.2**2+tx*.32**2+(period-busy)*waitamp**2)/period}
+.param area={2*(102*18+102*31.4+31.4*18)*1u}
+.param surf=312u expo=.55 screen=1012u ribs=48u
+Vair air 0 {amb}
+Bbat 0 bat I=.22*sq
+Bpcb 0 pcb I=3.7*ibat-.22*sq
+Rpad pcb diff 4
+Rinsert diff paroi {4.4m/(.026*surf)}
+Rwall paroi point {1.2m/(.2*surf)}
+Rspread point avant 40
+Rsupport pcb avant {support}
+Rint pcb bat 55
+Rbat bat arriere 9
+Rlong avant arriere 55
+Rlocal point air {1/(surf*h*expo)}
+Ra avant air {1/((area/2-surf+correction)*h*expo)}
+Rb arriere air {2/(area*h*.75)}
+Rgap avant ecran {if(gap>0,1/((screen-ribs)*(.026/max(gap,.0001)+5)+.2*ribs/max(gap,.0001)),1T)}
+Rcool ecran air {1/(screen*h*expo)}
+Ce ecran 0 2
+Cp pcb 0 7
+Cf avant 0 {6.4+if(version==0,0,capacite)}
+Cl point 0 .6
+Cr arriere 0 7
+Cb bat 0 22
+.ic V(pcb)={amb} V(avant)={amb} V(arriere)={amb} V(bat)={amb} V(point)={amb} V(ecran)={amb}
+.tran 0 7200 0 2
+.save V(avant) V(point) V(arriere) V(bat) V(pcb) V(ecran)
+.meas tran face MAX V(avant)
+.meas tran pic MAX max(V(point),V(avant))
+.meas tran dos MAX V(arriere)
+.meas tran accu MAX V(bat)
+.meas tran panneau MAX V(ecran)
+.meas tran carte MAX V(pcb)
+.meas tran moyenne PARAM ibat
+.meas tran fps PARAM 1/period
+.meas tran serie PARAM busy
+.meas tran radio PARAM tx
+.meas tran tmax MAX max(max(V(point),V(avant)),V(arriere))
+.meas tran energie PARAM 2*3.7*ibat
+.end
