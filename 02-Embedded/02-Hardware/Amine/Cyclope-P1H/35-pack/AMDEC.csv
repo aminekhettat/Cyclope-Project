@@ -1,10 +1,10 @@
 Fonction;Mode;Effet;Mesure proposée;Preuve et limite;État
 F1 stockage;Gonflement et dispersion pack;Pression ponctuelle sur poche;Maintien périphérique sans compression selon fabricant;MF55 0,05 mm au cas 10 % sans fixation qualifiée;Ouvert
-F1 alimentation;Résistance de contact élevée;Chute SYS et coupure;Mesurer pack protégé complet à froid après vibration et insertion;Banc packH35 en cours;Ouvert
+F2 alimentation;Résistance de contact élevée;Chute SYS et coupure;Mesurer pack protégé complet à froid après vibration et insertion;Creux de SYS en H36, grille en cours;Ouvert
 F1 charge;Sonde décollée ou fil rompu;Charge à température erronée;Contrôle fabricant puis défauts ouvert court et décollement au banc;Courbe statique seule vérifiée;Ouvert
 F1 charge;CTN inadaptée;Fenêtre de charge hors spécification;Interdire remplacement sur seule valeur R25;103JT sans solution dans la grille et MF55 candidate B;Ouvert
 F1 charge;Retour de courant commun TS;Décalage des seuils;Essai Kelvin sur pack d’étude et contrôle courant TS;96 points statiques partiels;Ouvert
-F2 assemblage;Inversion sur faisceau;Dommage batterie ou carte;Détrompage et gabarit de test de polarité indépendant;Affectation de carte seule vérifiée;Ouvert
-F2 assemblage;Vibration ou arrachement;Usure ou court-circuit sur USB;Maintien isolant à intégrer et essai de vibration sous courant;0,212 mm minimum étudié;Ouvert
-F2 assemblage;CTN ou sertissage en surépaisseur;Interférence;Exiger coupe cotée de la terminaison et du PCM;Terminaison MF55 non modélisée;Ouvert
-F2 assemblage;Condensation;Fuite TS et corrosion;Isolation du faisceau et validation étanchéité du boîtier complet;Pas d’essai IP ou IEC;Ouvert
+F6 F9 assemblage;Inversion sur faisceau;Dommage batterie ou carte;Détrompage et gabarit de test de polarité indépendant;Affectation de carte seule vérifiée;Ouvert
+F6 F9 assemblage;Vibration ou arrachement;Usure ou court-circuit sur USB;Maintien isolant à intégrer et essai de vibration sous courant;0,212 mm minimum étudié;Ouvert
+F6 F9 assemblage;CTN ou sertissage en surépaisseur;Interférence;Exiger coupe cotée de la terminaison et du PCM;Terminaison MF55 non modélisée;Ouvert
+F6 F9 assemblage;Condensation;Fuite TS et corrosion;Isolation du faisceau et validation étanchéité du boîtier complet;Pas d’essai IP ou IEC;Ouvert

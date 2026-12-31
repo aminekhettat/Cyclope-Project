@@ -75,3 +75,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H34 · Mémoire PG et défauts de 100 µs](34-memoire/README.md)
 
 [H35 · Connecteur de batterie, passage des fils et sonde film](35-pack/README.md)
+
+[H36 · Autonomie, cadence et courant de pointe](36-autonomie/README.md)
