@@ -1,0 +1,61 @@
+P1G94 TEMPB to RUN_EN damaged insulation. Quasi-steady with RUN forced active.
+.step param pont list 1 100 1k 4.7k 10k 22k 47k 100k 1G
+.step param deg list 25 35 40 45 50 55
+.step param coin list 0 1
+.param mode=0 fuite=100Meg cgfac=1
+.param haut=if(coin,2.7,2.9) cv=if(coin,.25,1.38)
+Vusb usb 0 PWL(0 0 10u 0 10.02u 5.25)
+Vg g 0 {if(mode==7,.25,0)}
+Vsys sys 0 PWL(0 {3.2} 510u {3.2} 520u 4.4 14m 4.4 14.005m 3.2)
+Vlog run g PWL(0 0 2m 0 2.00001m {haut} 13m {haut} 13.00001m 0)
+Rout run r 120
+R28 r gate {if(mode==9,1G,4747)}
+R29 gate g 99k
+Cg gate g {305p*cgfac}
+Cgd gate sh {34p*cgfac}
+Csh sh g 13p
+R27 sh fil 333.3
+Vrupt ctl 0 PWL(0 1 9m 1 9.0001m 0)
+Ssix fil inh ctl 0 six
+.model six SW(Ron=2 Roff={if(mode==2|mode==3,1G,2.00001)} Vt=.5)
+Cwire inh 0 60p
+M1 sh gate g g mcl L=1u W=1u
+.model mcl NMOS(level=1 Vto={if(coin,1.2,.6)} Kp=10 Rd=.008 Rs=.008)
+Rds sh g {if(mode==5,.1,1G)}
+R42 sys inh {if(mode==4,1G,10100)}
+Cp sys inh {3.465n}
+Rfail inh 0 {if(mode==8,1000,1G)}
+Cin inh 0 {55.3p*cgfac}
+Cback inh dr {5.37p*cgfac}
+Cdr dr 0 4.31p
+M2 dr inh 0 0 petit L=1u W=1u
+.model petit NMOS(level=1 Vto={if(coin,1,.45)} Kp=2 Rd=.04 Rs=.04)
+Rstuck dr 0 {if(mode==6,.1,1G)}
+R43 en dr 22.22
+R7 r x 151.5
+D5 x a isolement
+.model isolement D(Is=5n Rs=3 N=1.5 Cjo=3p)
+C4 a g 346.5p
+R9 a g 10100
+Scinq a b ctl 0 cinq
+.model cinq SW(Ron=2 Roff={if(mode==1|mode==3,1G,2.00001)} Vt=.5)
+Lligne b en 60n
+R41 en 0 10100
+C41 en 0 346.5p
+Rhum usb en {fuite}
+Chum usb en 50p
+Ien 0 en .2u
+Va aon 0 {haut}
+Rpull aon tempb 10k
+Rtherm tempb 0 {10000*exp(3380*(1/(deg+273.15)-1/298.15))}
+Rbridge tempb en {pont}
+Csonde tempb 0 150p
+Balarme alarme 0 V=if(V(tempb)<haut*100/257,1,if(V(tempb)>haut*200/257,1,0))
+.tran 0 4m 0 2u
+.options method=gear
+.save V(tempb) V(alarme) V(en) I(Rbridge)
+.meas tran sonde FIND V(tempb) AT=3.9m
+.meas tran marche FIND V(en) AT=3.9m
+.meas tran detection FIND V(alarme) AT=3.9m
+.meas tran transfert FIND I(Rbridge) AT=3.9m
+.end

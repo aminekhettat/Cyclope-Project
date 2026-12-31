@@ -32,3 +32,26 @@ for lot in (90,93):
   counts=[sum(bool(r[-1]) for r in rows if abs(float(r[3]))==v) for v in [0,.1,.25,.5]]
   print(lot,suf,'contacts à 0, ±0.1, ±0.25, ±0.5 mm',*counts)
   if suf=='b':assert counts[:3]==[0,0,0]
+for lot in (90,93):
+ with open(f'relatif{lot}.csv') as f:
+  rows=list(csv.DictReader(f,delimiter=';'))
+ assert len(rows)==5712
+ for amp in [.10,.125,.15,.175,.2,.225,.25]:
+  pairs=select(rows,amplitude_par_fil_mm=amp)
+  assert len(pairs)==816
+  print(lot,amp,sum(int(x['contact']) for x in pairs),'contacts en opposition sur 816')
+us=serie('usure',108)
+for deg in (25,35,40,45,50,55):
+ hot=select(us,deg=deg)
+ assert all((x['detection']>.5)==(deg>=40) for x in select(hot,pont=1e9))
+ miss=[x for x in hot if (x['detection']>.5)!=(deg>=40)]
+ print(deg,'°C',len(miss),'écarts sur 18, ponts (Ω)',sorted({float(x['pont']) for x in miss}))
+for n in ('initial','90','93'):
+ with open('relatif'+('-' if n=='initial' else '')+n+'.csv') as f:
+  pairs=list(csv.DictReader(f,delimiter=';'))
+ assert len(pairs)==5712
+ for r in pairs:
+  r['signaux']={r['signal_positif'],r['signal_négatif']}
+ hits=[r for r in pairs if r['contact']=='1' and r['signaux']=={'TEMPB','RUN_EN'}]
+ print(n,'contacts TEMPB avec RUN_EN',len(hits))
+ assert len(hits)==(5 if n=='initial' else 0)

@@ -45,8 +45,20 @@ Chaque maquette subit 17 contrôles nominaux puis 306 déplacements, un fil à l
 |[93 initiale](passage93a.csv)|0|0|13|39|
 |[93 corrigée](passage93b.csv)|0|0|0|38|
 
-Chaque valeur compte des configurations avec contact parasite. Le [rayon minimal du verrou](lignes90.csv) descend à 0,734 mm. Confirmer le rayon admissible du conducteur et prévoir le maintien des [sondes](sondes90.csv). Le test ignore les mouvements simultanés, la raideur, les résonances et l’usure. IN51 reste ouvert. Mesurer les excursions, surveiller les coupures intermittentes et contrôler l’isolement puis l’étanchéité après vibrations.
+Chaque valeur compte des configurations avec contact parasite. Le [rayon minimal du verrou](lignes90.csv) descend à 0,734 mm. Confirmer le rayon admissible du conducteur et prévoir le maintien des [sondes](sondes90.csv). Le premier test ignore les mouvements simultanés, la raideur, les résonances et l’usure. IN51 reste ouvert. Mesurer les excursions, surveiller les coupures intermittentes et contrôler l’isolement puis l’étanchéité après vibrations.
 
 ## Rejouer
 
-Depuis ce dossier, lancer les deux fichiers .cir dans LTspice 26.2.1 en mode batch pour produire leurs .log, puis exécuter `bash verifier.sh` avec KiCad 9.0.8, Blender 5.0.1 et Python 3. Le script régénère les rapports et maquettes corrigées. Consulter le [bilan](bilan.txt), les [contacts](contacts.csv), les [retards](blocage.csv) et les [empreintes des entrées](sources.csv).
+Depuis ce dossier, lancer les trois fichiers .cir dans LTspice 26.2.1 en mode batch pour produire leurs .log, puis exécuter `bash verifier.sh` avec KiCad 9.0.8, Blender 5.0.1 et Python 3. Le script régénère les rapports et maquettes corrigées. Consulter le [bilan](bilan.txt), les [contacts](contacts.csv), les [retards](blocage.csv) et les [empreintes des entrées](sources.csv).
+
+## Défaut couplé IN52 · Une commande peut masquer la surchauffe
+
+Le contrôle individuel laisse les voisins fixes. Pour éprouver cette hypothèse, [relatif.py](relatif.py) déforme deux fils en sens opposés. Les 136 paires, 2 sens, 3 axes et 7 amplitudes donnent 5 712 configurations par assemblage. Les amplitudes sont imposées, sans prédiction d’accélération.
+
+Sur le [témoin a5ecdeb](relatif-initial.csv), RUN_EN rencontre TEMPB à partir de 0,15 mm par fil sur Y. Une rencontre des surfaces isolantes ne crée pas à elle seule une conduction électrique. Le [modèle de dégradation](usure94.cir) suppose une gaine endommagée et un chemin résistif entre les deux conducteurs. La commande active relève alors la tension mesurée sur la sonde B et peut simuler une température plus basse.
+
+Le pont R21 à R24 du verrou définit une fenêtre de 100/257 à 200/257 de AON. R20 vaut 10 kΩ. À 55 °C avec AON à 2,9 V, la limite chaude vaut 1,128 V. Sans fuite, TEMPB atteint 0,759 V et déclenche. À 4,7 kΩ de fuite, la tension remonte à 1,296 V. Le comparateur idéal reste silencieux. Les [108 simulations](usure.csv) incluent six températures, deux jeux de paramètres et neuf résistances. À 40 °C, 14 cas sur 18 masquent la demande de coupure, à 55 °C il en reste 8. La commande est forcée pour isoler l’effet sur le comparateur. La sonde A, le retour de l’alarme sur RUN et la dynamique thermique sont exclus. Un masque local ne démontre donc pas une défaillance globale.
+
+**Correction.** À X = 39 mm, remonter la paire B à Y = 6,65 mm, puis à 7,21 mm entre X = 39,85 et 55 mm. Sur [90](relatif90.csv) et [93](relatif93.csv), les cinq contacts RUN_EN avec TEMPB disparaissent. Toutes paires confondues à ±0,25 mm, 11 configurations sur 816 gardent un contact contre 18 avant modification. Aucun contact jusqu’à ±0,125 mm dans cette grille. Il reste à qualifier le maintien et à vérifier que la paire ne dégrade pas l’antenne. Au banc, injecter les résistances sur émulateur avec les deux températures indépendantes, vérifier MR_N puis la coupure effective. Le risque reste ouvert.
+
+Pour reproduire le témoin, exécuter relatif.py sur Banc90.blend extrait du commit a5ecdeb dans une copie séparée, avec passage.py et cablage.csv du même dossier. Le fichier relatif-initial.csv conserve cette mesure de référence.

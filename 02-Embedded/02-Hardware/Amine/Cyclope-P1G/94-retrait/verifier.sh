@@ -12,4 +12,5 @@ blender -b ../90-fronts/Cyclope-Fronts.blend --python-exit-code 1 -P passage.py
 blender -b ../93-protection/Cyclope-Protection.blend --python-exit-code 1 -P passage.py
 for n in ../90-fronts/Cyclope-Fronts.blend ../93-protection/Cyclope-Protection.blend;do blender -b "$n" --python-exit-code 1 -P correction.py;done
 for n in Banc90.blend Banc93.blend;do blender -b "$n" --python-exit-code 1 -P passage.py;done
+for n in Banc90.blend Banc93.blend;do blender -b "$n" --python-exit-code 1 -P relatif.py;done
 python3 bilan.py >bilan.txt

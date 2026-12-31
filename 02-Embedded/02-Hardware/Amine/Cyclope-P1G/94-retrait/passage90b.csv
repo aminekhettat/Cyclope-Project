@@ -11,7 +11,7 @@
 82 J4.1;SYS;Y;-0.1;
 82 J4.1;SYS;Y;0.1;
 82 J4.1;SYS;Y;0.25;
-82 J4.1;SYS;Y;0.5;82 J4.2 | Paire 3
+82 J4.1;SYS;Y;0.5;82 J4.2
 82 J4.1;SYS;Z;-0.5;J1
 82 J4.1;SYS;Z;-0.25;
 82 J4.1;SYS;Z;-0.1;
@@ -30,7 +30,7 @@
 82 J4.2;GND;Y;-0.1;
 82 J4.2;GND;Y;0.1;
 82 J4.2;GND;Y;0.25;
-82 J4.2;GND;Y;0.5;82 J4.3 | Paire 3
+82 J4.2;GND;Y;0.5;82 J4.3
 82 J4.2;GND;Z;-0.5;82 J4.1
 82 J4.2;GND;Z;-0.25;
 82 J4.2;GND;Z;-0.1;
@@ -49,7 +49,7 @@
 82 J4.3;MR_N;Y;-0.1;
 82 J4.3;MR_N;Y;0.1;
 82 J4.3;MR_N;Y;0.25;
-82 J4.3;MR_N;Y;0.5;82 J4.4 | Paire 3
+82 J4.3;MR_N;Y;0.5;82 J4.4
 82 J4.3;MR_N;Z;-0.5;82 J4.2
 82 J4.3;MR_N;Z;-0.25;
 82 J4.3;MR_N;Z;-0.1;
@@ -68,7 +68,7 @@
 82 J4.4;PB;Y;-0.1;
 82 J4.4;PB;Y;0.1;
 82 J4.4;PB;Y;0.25;
-82 J4.4;PB;Y;0.5;82 J4.5 | Paire 2 | Paire 3
+82 J4.4;PB;Y;0.5;82 J4.5 | Paire 2
 82 J4.4;PB;Z;-0.5;82 J4.3
 82 J4.4;PB;Z;-0.25;
 82 J4.4;PB;Z;-0.1;
@@ -87,7 +87,7 @@
 82 J4.5;RUN_EN;Y;-0.1;
 82 J4.5;RUN_EN;Y;0.1;
 82 J4.5;RUN_EN;Y;0.25;
-82 J4.5;RUN_EN;Y;0.5;Paire 2 | Paire 3
+82 J4.5;RUN_EN;Y;0.5;
 82 J4.5;RUN_EN;Z;-0.5;82 J4.4
 82 J4.5;RUN_EN;Z;-0.25;
 82 J4.5;RUN_EN;Z;-0.1;
@@ -291,12 +291,12 @@ Paire 2;TEMPB;X;-0.1;
 Paire 2;TEMPB;X;0.1;
 Paire 2;TEMPB;X;0.25;
 Paire 2;TEMPB;X;0.5;
-Paire 2;TEMPB;Y;-0.5;82 J4.5 | F7 J1
+Paire 2;TEMPB;Y;-0.5;F7 J1
 Paire 2;TEMPB;Y;-0.25;
 Paire 2;TEMPB;Y;-0.1;
 Paire 2;TEMPB;Y;0.1;
 Paire 2;TEMPB;Y;0.25;
-Paire 2;TEMPB;Y;0.5;
+Paire 2;TEMPB;Y;0.5;Corps creux
 Paire 2;TEMPB;Z;-0.5;Paire 3
 Paire 2;TEMPB;Z;-0.25;
 Paire 2;TEMPB;Z;-0.1;
@@ -310,7 +310,7 @@ Paire 3;GND;X;-0.1;
 Paire 3;GND;X;0.1;
 Paire 3;GND;X;0.25;
 Paire 3;GND;X;0.5;
-Paire 3;GND;Y;-0.5;82 J4.2 | 82 J4.3 | 82 J4.4 | 82 J4.5 | F7 J1
+Paire 3;GND;Y;-0.5;82 J4.5 | F7 J1
 Paire 3;GND;Y;-0.25;
 Paire 3;GND;Y;-0.1;
 Paire 3;GND;Y;0.1;

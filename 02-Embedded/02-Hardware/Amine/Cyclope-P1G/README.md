@@ -130,6 +130,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |91 · [Commande du fusible](91-uvlo/README.md)|592 cas LTspice, KiCad et Blender|Filtre efficace sur insertion, insuffisant en défaut prolongé ou sous contamination.|
 |92 · [Limitation directe de EN](92-limiteur/README.md)|2 304 cas LTspice, KiCad et Blender|Variante écartée. La polarité, les fuites et le seuil bas rendent le démarrage incertain.|
 |93 · [Protection intégrée](93-protection/README.md)|BQ24315, 1 225 cas LTspice, KiCad et Blender|Trois positions de moins. Retour vers USB, tension négative et mesure de cellule à traiter.|
-|94 · [Retrait USB et faisceau](94-retrait/README.md)|512 cas LTspice, cinq cartes par montage, 17 fils|Conserver la paire 90 pour le banc. Réserve de déplacement et blocage inverse à mesurer.|
+|94 · [Retrait USB et faisceau](94-retrait/README.md)|620 cas LTspice, cinq cartes par montage, 17 fils|Conserver la paire 90 pour le banc. Réserve de déplacement et blocage inverse à mesurer.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.

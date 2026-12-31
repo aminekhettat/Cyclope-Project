@@ -69,7 +69,8 @@ with open('sondes'+lot+'.csv','w') as f:
    else:pts += [(x,7.18,z)]
    pts += [(x,7.18,-8.6),(x,6.48,-9.55)]
   else:
-   pts += [(39.85,7.1,z),(55,7.1,z),(57.9,7.13+.10*j,z),(58.35,6.6+.62*j,z),(59.3,6.6+.62*j,[-.4,1.6][j]),(60.6,6.48,[-.4,1.6][j])]
+   pts[-1]=(39,6.65,z)
+   pts += [(39.85,7.21,z),(55,7.21,z),(57.9,7.13+.10*j,z),(58.35,6.6+.62*j,z),(59.3,6.6+.62*j,[-.4,1.6][j]),(60.6,6.48,[-.4,1.6][j])]
   dist=fil(old.name,pts,sign)
   if mat:old.data.materials.append(mat)
   w.writerow([start,end,round(dist,3),errors])
