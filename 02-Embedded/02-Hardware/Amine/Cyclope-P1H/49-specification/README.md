@@ -40,3 +40,5 @@ La [voie native AXP](../51-interruption/README.md) est prioritaire pour vérific
 La variante [H56](../56-double-surveillance/README.md) complète V2, V7 et V9. Elle surveille EN en plus de PG. Ne pas supposer que la détection de chute suffit pour mettre la caméra en sécurité. Vérifier la réaction sans code avant toute décision de schéma. Avec la protection SYS conservée, le [chiffrage de cette variante](../56-double-surveillance/budget.csv) compte 109 poses et 47 références. Ses [141 identifiants](../56-double-surveillance/reperes.csv) couvrent aussi deux options de montage et 30 points de test. L’allocation définit les fonctions à réaliser. Le choix du circuit reste conditionnel.
 
 [H57](../57-arret-camera/README.md) complète V2, V3, V7 et V18. Refuser une temporisation RC seule. Vérifier les retours vers les ALDO et la séquence même si le pilote passe en haute impédance.
+
+Pour V9, appliquer le [contrôle H58](../58-marquage/README.md) à la carte routée puis relire les Gerber. Chaque repère doit rester identifiable, quelle que soit sa longueur.

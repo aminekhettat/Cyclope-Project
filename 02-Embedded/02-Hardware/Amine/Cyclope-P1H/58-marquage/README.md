@@ -1,0 +1,9 @@
+# H58 · Contrôle des repères de la monocarte
+
+La [liste de marquage](marquage.csv) reprend la variante H56 avec surveillance SYS. Seule la première colonne est à imprimer. Les 109 composants montés, deux options R33 et C57 et 30 points de test ont chacun leur repère complet. Le contrôle compare les identifiants à la nomenclature et au plan de sondage. Les 3 mentions produit s’ajoutent aux 141 repères. Actualiser le référentiel dès que la variante ou la révision change.
+
+Depuis ce dossier, sous KiCad 9 avec pcbnew, exécuter `python3 -B essais.py` pour reproduire les [147 essais](essais.csv). La carte synthétique comporte des empreintes vides et superposées pour tester les champs de référence. Elle est enregistrée et relue en répertoire temporaire puis supprimée. Les 141 masquages unitaires sont tous détectés. Les autres cas couvrent la présence complète avant et après sauvegarde, une troncature créant un doublon, une référence sur F.Fab, une révision obsolète et un signal imprimé.
+
+Après routage, exécuter `python3 -B controle.py chemin/vers/Cyclope.kicad_pcb`. Le code de sortie doit être nul. Le contrôle attend des références visibles sur une des deux faces de sérigraphie, une hauteur de 1 mm minimum et un trait de 0,15 mm minimum selon l’hypothèse H56. Il contrôle les textes ordinaires et champs, avec les mentions produit en texte littéral. Les formes vectorielles, tableaux et textes convertis en traits demandent une revue visuelle.
+
+Avant fabrication, vérifier aussi le DRC de sérigraphie, le sens de lecture, la proximité entre repère et empreinte, le dégagement des pastilles et la lisibilité après soustraction du masque dans les Gerber des deux faces. Contrôler le blanc et le logo sans fond si sa place le permet. La carte temporaire ne donne aucune preuve de place disponible.
