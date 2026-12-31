@@ -1,0 +1,50 @@
+P1G F5 thermal cutoff. Seconds, 1 V/degC, 1 A/W. Run cleared until new manual action.
+.step param ibat list .01 .012 .014 .02 .03 .04 .05 .06 .1 .15 .2 .25 .32
+.step param amb list 25 35
+.step param h list 8 13
+.step param face list 0 1
+.step param support list 20 80
+.param contact=0 trip=36 lag=3 option57=0
+.param area={2*(102*18+102*31.4+31.4*18)*1u}
+.param surf=312u
+.param kval={if(option57==0,.026,3)}
+.param wall={if(option57==2,3,.2)}
+.param expo={if(face==0,.8,.55)}
+Vair air 0 {amb}
+Bhot hot 0 V=if(contact==0,0,if(max(V(sa),V(sb))>trip,1,0))
+Rmem q 0 1T
+Cmem q 0 .01
+Bhold 0 q I=if(V(hot)>.5,limit((1-V(q))*10,0,10),0)
+Brun run 0 V=if(V(q)>.5,0,1)
+Bamp amp 0 V=if(V(run)>.5,ibat,.0004)
+Bbat 0 bat I=.22*V(amp)**2
+Bpcb 0 pcb I=3.7*V(amp)-.22*V(amp)**2
+Bside a 0 V=if(contact==2,V(air),V(point))
+Bside2 b 0 V=if(contact==2,V(air),V(avant))
+Ra1 a sa {lag}
+Rb1 b sb {lag}
+Ca1 sa 0 1
+Cb1 sb 0 1
+Rpad pcb diff 4
+Rinsert diff paroi {4.4m/(kval*surf)}
+Rwall paroi point {1.2m/(wall*surf)}
+Rspread point avant {40*.2/wall}
+Rsupport pcb avant {support}
+Rint pcb bat 55
+Rbat bat arriere 9
+Rlong avant arriere 55
+Rlocal point air {1/(surf*h*expo)}
+Ra avant air {1/((area/2-surf)*h*expo)}
+Rb arriere air {2/(area*h*.75)}
+Cp pcb 0 7
+Cf avant 0 6.4
+Cl point 0 .6
+Cr arriere 0 7
+Cb bat 0 22
+.ic V(pcb)={amb} V(avant)={amb} V(arriere)={amb} V(bat)={amb} V(point)={amb} V(sa)={amb} V(sb)={amb} V(q)=0
+.tran 0 7200 0 2
+.save V(avant) V(point) V(arriere) V(bat) V(pcb)
+.meas tran pic MAX max(V(point),V(avant))
+.meas tran dos MAX V(arriere)
+.meas tran accu MAX V(bat)
+.end

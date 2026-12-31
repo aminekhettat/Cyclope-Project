@@ -1,0 +1,4 @@
+set -eu
+python3 schema.py
+python3 cuivre.py
+kicad-cli pcb drc --exit-code-violations --all-track-errors --schematic-parity -o drc.rpt KiCad/Tempe.kicad_pcb

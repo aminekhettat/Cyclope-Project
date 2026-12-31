@@ -78,3 +78,5 @@ IN21;F1 F5;Perte commune des deux décisions thermiques avec charge possible à 
 IN22;F1 F2 F5;Coupure sous vibration, échauffement local ou mesure du courant faussée;V1 V2 V5 mesurer la chute et le courant en quatre fils dans les deux sens avant et après vibrations et contrôle radiographique;;;;;;;;Ouvert;;;;
 IN23;F1 F8 F9;Annonce erronée de charge ou de réserve restante;V1 V8 V9 confronter courant et annonce après arrêt, reset, veille, blocage du bus et changement de sens avec un étalon;;;;;;;;Ouvert;;;;
 IN24;F1 F5 F6;Échauffement du transistor et perte de la commande de charge;V1 V5 V6 vérifier sur émulateur limité les tensions, courants et températures avec défaut résistif progressif;;;;;;;;Ouvert;;;;
+IN25;F5 F6 F7;Arrêt thermique perdu malgré une alarme locale;V5 V6 V7 ouvrir chaque conducteur puis demander la marche et contrôler EN à chaud;;;;;;;;Ouvert;;;;
+IN26;F5 F6;Surchauffe de la coque sous-estimée par la sonde;V5 V6 cartographier les points chauds après humidité et vibrations sur mannequin;;;;;;;;Ouvert;;;;

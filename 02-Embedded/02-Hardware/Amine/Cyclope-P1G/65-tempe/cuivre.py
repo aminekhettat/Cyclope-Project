@@ -1,0 +1,43 @@
+"""Deux couches. Origine locale en haut à gauche. Boîtier DGK de la carte principale."""
+from pathlib import Path
+src=Path('../56-jauge/cuivre.py').read_text().replace('Jauge','Tempe').replace('W,H=24,18','W,H=17,10')
+exec(src[:src.index('xy={')])
+xy={'U1':(8,5),'C1':(12.8,3.05),'R1':(14.5,4.55),'RT1':(14.5,6.6),
+    'R2':(10.3,1.3),'R3':(7.85,1.3),'R4':(5.2,1.3),'R5':(4.15,7.4),
+    'J1':(1.55,1.55),'J2':(1.55,5),'J3':(1.55,8.45)}
+s=src[src.index('root=ET'):src.index("track('GND'")]
+s=s.replace("fp=k.FootprintLoad(","fp=k.FootprintLoad('KiCad/Cyclope.pretty',model) if lib=='Cyclope' else k.FootprintLoad(").replace('("R1","R2","R3")','("R1","R2","R3","R4","R5")')
+exec(s)
+def tr(n,*p):track(n,.18,*p)
+tr('MR_N',(5.8,4.025),(7.2,4.025),(7.85,4.675),(10.2,4.675))
+tr('MR_N',(5.8,4.025),(5.8,3.25))
+via(5.8,3.25,'MR_N')
+track('MR_N',.18,(5.8,3.25),(5.8,4.2),(2.55,7.45),l=k.B_Cu)
+via(2.55,7.45,'MR_N')
+tr('MR_N',(1.55,8.45),(2.55,7.45))
+tr('TEMP',(5.8,5.325),(10.2,5.325),(13.215,5.325),(13.99,4.55))
+tr('TEMP',(13.215,5.325),(13.675,5.785),(13.675,6.6))
+tr('SYS',(10.2,4.025),(11.315,4.025),(12.29,3.05),(12.29,1.3),(10.81,1.3))
+tr('SYS',(12.29,1.3),(13.9,1.3),(15.01,2.41),(15.01,4.55))
+tr('SYS',(1.55,1.55),(2.65,1.55))
+via(2.65,1.55,'SYS')
+via(12.29,1.95,'SYS')
+track('SYS',.24,(2.65,1.55),(11.89,1.55),(12.29,1.95),l=k.B_Cu)
+tr('MID',(9.79,1.3),(8.36,1.3))
+tr('OPEN',(7.34,1.3),(5.71,1.3))
+tr('OPEN',(7.34,1.3),(7.34,2.5))
+via(7.34,2.5,'OPEN')
+track('OPEN',.18,(7.34,2.5),(10.2,5.36),(10.2,6.85),l=k.B_Cu)
+via(10.2,6.85,'OPEN')
+tr('OPEN',(10.2,6.85),(10.2,5.975))
+tr('HOT',(4.69,1.3),(4.69,2.55),(4.01,3.23),(4.01,6.75),(4.66,7.4))
+tr('HOT',(4.01,4.675),(5.8,4.675))
+for x,y in [(13.31,2.18),(5.8,6.85),(15.325,7.65),(3,5),(8,8.8),(12,8.8)]:via(x,y)
+tr('GND',(13.31,2.18),(13.31,3.05))
+tr('GND',(5.8,6.85),(5.8,5.975))
+tr('GND',(15.325,7.65),(15.325,6.6))
+tr('GND',(3.64,7.4),(3,6.76),(3,5),(1.55,5))
+board.GetDesignSettings().SetBoardThickness(mm(.8))
+for x,y,s in [(3.52,1.30,"+"),(3.35,4.0,"-"),(3.85,8.48,"M"),(9,8.5,"P1G 65")]:
+ t=k.PCB_TEXT(board);t.SetLayer(k.F_SilkS);t.SetText(s);t.SetPosition(pos(x,y));t.SetTextSize(k.VECTOR2I(mm(.85),mm(.85)));t.SetTextThickness(mm(.15));board.Add(t)
+exec(src[src.index('for layer in (k.F_Cu'):])
