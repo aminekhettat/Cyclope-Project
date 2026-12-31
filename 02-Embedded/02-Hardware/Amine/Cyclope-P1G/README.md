@@ -1,8 +1,10 @@
 # Cyclope GEN3 · Développement P1G
 
+**Contraintes obligatoires dès le lot 108** — [Quatre couches de cuivre maximum et formats impériaux de 0402 à 1206 inclus](108-contraintes/README.md). Les cartes principales 90 et 107 à huit couches sont exclues de la fabrication. Les conserver uniquement pour comparaison.
+
 **Banc uniquement.** Ne pas commander cette carte, brancher le capteur ou effectuer d’essais portés. Le travail de conception et la qualification se poursuivent. La référence de départ reste [P1E](../Cyclope-P1E/Dossier/LISEZ-MOI.md).
 
-## Configuration de banc à ouvrir en premier
+## Référence historique de banc à huit couches
 
 [Carte principale 90](90-fronts/KiCad/Marge/Principal.kicad_pro) · [Verrou avec surveillance 90](90-fronts/KiCad/Protege.kicad_pro) · [Deux sondes 67 de 10 kΩ](67-plages/Sonde/KiCad/Sonde.kicad_pro) · [Touches 21](21-humidite/KiCad/Limite/Touches.kicad_pro) · [Assemblage 3D](95-faisceau/Banc90.blend) · [Composants](90-fronts/ensemble.csv) · [17 fils](95-faisceau/cablage.csv)
 
@@ -146,5 +148,6 @@ Pour le banc de défauts caméra, comparer la [variante Filtre 71](71-rappels/RE
 |105 · [Autonomie et temps par image](105-chronometrage/README.md)|180 scénarios électriques et thermiques, firmware instrumenté|À 35 °C aucun profil étudié ne garantit le service sous le seuil nominal.|
 |106 · [Recadrage JPEG](106-jpeg/README.md)|27 images synthétiques, 324 cas LTspice et deux cartes KiCad|Coefficients préservés, volume radio variable. Essais caméra et téléphone requis.|
 |107 · [Retour ESD D−](107-retour-esd/README.md)|Carte principale routée et 192 cas LTspice|Une descente de masse supplémentaire. Contrôler la susceptibilité de CE_N.|
+|108 · [Contraintes de fabrication](108-contraintes/README.md)|Audit KiCad de 114 cartes|58 fichiers écartés. Contrôle bloquant pour les nouvelles cartes.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
