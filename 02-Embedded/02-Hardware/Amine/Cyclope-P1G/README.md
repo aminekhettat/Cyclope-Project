@@ -84,5 +84,6 @@
 |59 · [Protection D− et transmissions](59-paire/README.md)|KiCad, Blender et 168 cas LTspice|D2 en ligne dans les deux sens. La paire reste trop dispersée et les plans sont à reprendre.|
 |60 · [USB sur In5](60-usb/README.md)|KiCad et 360 cas LTspice|16 mm en parallèle sur référence vérifiée par échantillonnage. Onze vias de plus. Impédance à confirmer.|
 |61 · [Empilages JLCPCB et impédance](61-empilage/README.md)|10 contrôles KiCad, calcul de champ et 160 cas LTspice|Jeu de 125 µm étudié. Dispersion encore excessive sur 3313.|
+|62 · [Impédance et passage USB](62-marges/README.md)|KiCad, 288 cas LTspice, 1 944 positions Blender|1080 et jeu de 145 µm pour essai. Conserver la coque initiale si la fiche retenue passe.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
