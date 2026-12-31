@@ -1,0 +1,18 @@
+* AXP PWRON switch SW1 and TVS loading. Rwet is equivalent total shunt.
+.step param corner 0 11 1
+.step param load 0 3 1
+.param vi=table(mod(corner,4),0,1.8,1,2.5,2,3.3,3,4.2)
+.param pull=table(floor(corner/4),0,70k,1,100k,2,130k)
+.param rp=table(load,0,100Meg,1,1Meg,2,330k,3,100k)
+Vint vint 0 {vi}
+Rpwr vint pw {pull}
+Rwet pw 0 {rp}
+Cpw pw 0 100p
+Vbtn btn 0 PULSE(0 1 50u 10n 10n 50u 500u)
+S1 pw 0 btn 0 contact
+.model contact sw(Ron=2 Roff=1T Vt=.5)
+.meas tran hi find V(pw) at 245u
+.meas tran lo find V(pw) at 75u
+.meas tran front find V(pw) at 120u
+.tran 0 250u 0 500n
+.end

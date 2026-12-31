@@ -1,0 +1,24 @@
+* RTC GPIO1 on PMIC IRQ, R6 to V33 instead of ALDO4. Conditional sink model only.
+.step param corner 0 11 1
+.step param test 0 3 1
+.param ve=if(mod(corner,2),3.6,3)
+.param pull=if(mod(corner,4)>1,4747,4653)
+.param sink=table(floor(corner/4),0,100,1,500,2,1500)
+.param rail=if(test==3,0,ve)
+Vesp bus 0 {rail}
+Vpu src 0 {if(test==2,1.8,rail)}
+R6 src irq {pull}
+Cirq irq 0 100p
+Rleak irq 0 {if(test==1,30k,1Meg)}
+Vdrive cmd 0 PULSE(0 1 5u 10n 10n 10u 100u)
+Sirq irq 0 cmd 0 drive
+.model drive sw(Ron={sink} Roff=1T Vt=.5)
+Rint vint irq {if(test==3,100k,1T)}
+Vint vint 0 3.3
+.meas tran hi find V(irq) at 24u
+.meas tran lo find V(irq) at 13u
+.meas tran ir find I(Vpu) at 13u
+.meas tran retour find I(Vpu) at 24u
+.meas tran front find V(irq) at 16u
+.tran 0 25u 0 30n
+.end

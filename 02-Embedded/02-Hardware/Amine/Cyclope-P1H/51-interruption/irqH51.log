@@ -1,0 +1,413 @@
+LTspice 26.2.1 for Windows
+Circuit: irqH51.cir
+Start Time: Thu Dec 31 21:22:01 2026
+
+.step corner=0 test=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 test=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 test=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 test=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 test=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 test=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 test=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 test=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=8 test=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=9 test=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=10 test=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=11 test=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=8 test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=9 test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=10 test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=11 test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 test=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 test=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 test=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 test=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 test=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 test=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 test=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 test=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=8 test=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=9 test=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=10 test=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=11 test=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=0 test=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=1 test=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=2 test=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=3 test=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=4 test=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=5 test=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=6 test=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=7 test=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=8 test=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=9 test=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=10 test=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step corner=11 test=3
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+irqH51.cir
+
+
+Measurement: hi
+  step	V(irq)	at
+     1	2.98610568047	2.4e-05
+     2	3.58332681656	2.4e-05
+     3	2.98582625389	2.4e-05
+     4	3.58299160004	2.4e-05
+     5	2.98610568047	2.4e-05
+     6	3.58332681656	2.4e-05
+     7	2.98582625389	2.4e-05
+     8	3.58299160004	2.4e-05
+     9	2.98610568047	2.4e-05
+    10	3.58332681656	2.4e-05
+    11	2.98582625389	2.4e-05
+    12	3.58299160004	2.4e-05
+    13	2.59717774391	2.4e-05
+    14	3.11661314964	2.4e-05
+    15	2.59015154839	2.4e-05
+    16	3.10818195343	2.4e-05
+    17	2.59717774391	2.4e-05
+    18	3.11661314964	2.4e-05
+    19	2.59015154839	2.4e-05
+    20	3.10818195343	2.4e-05
+    21	2.59717774391	2.4e-05
+    22	3.11661314964	2.4e-05
+    23	2.59015154839	2.4e-05
+    24	3.10818195343	2.4e-05
+    25	1.79166340828	2.4e-05
+    26	1.79166340828	2.4e-05
+    27	1.79149580002	2.4e-05
+    28	1.79149580002	2.4e-05
+    29	1.79166340828	2.4e-05
+    30	1.79166340828	2.4e-05
+    31	1.79149580002	2.4e-05
+    32	1.79149580002	2.4e-05
+    33	1.79166340828	2.4e-05
+    34	1.79166340828	2.4e-05
+    35	1.79149580002	2.4e-05
+    36	1.79149580002	2.4e-05
+    37	0.146072566509	2.4e-05
+    38	0.146072566509	2.4e-05
+    39	0.148877084255	2.4e-05
+    40	0.148877084255	2.4e-05
+    41	0.146072566509	2.4e-05
+    42	0.146072566509	2.4e-05
+    43	0.148877084255	2.4e-05
+    44	0.148877084255	2.4e-05
+    45	0.146072566509	2.4e-05
+    46	0.146072566509	2.4e-05
+    47	0.148877084255	2.4e-05
+    48	0.148877084255	2.4e-05
+
+Measurement: lo
+  step	V(irq)	at
+     1	0.0631118491292	1.3e-05
+     2	0.0757342204452	1.3e-05
+     3	0.0618878938258	1.3e-05
+     4	0.0742654725909	1.3e-05
+     5	0.290961205959	1.3e-05
+     6	0.349153459072	1.3e-05
+     7	0.285748392344	1.3e-05
+     8	0.342898070812	1.3e-05
+     9	0.730521917343	1.3e-05
+    10	0.876626312733	1.3e-05
+    11	0.719525635242	1.3e-05
+    12	0.863430738449	1.3e-05
+    13	0.0629127323627	1.3e-05
+    14	0.0754952803254	1.3e-05
+    15	0.0616925545037	1.3e-05
+    16	0.0740310698748	1.3e-05
+    17	0.286776721478	1.3e-05
+    18	0.344132065773	1.3e-05
+    19	0.281631082296	1.3e-05
+    20	0.337957292795	1.3e-05
+    21	0.704705059528	1.3e-05
+    22	0.845646083355	1.3e-05
+    23	0.693978607655	1.3e-05
+    24	0.832774281502	1.3e-05
+    25	0.0378671102226	1.3e-05
+    26	0.0378671102226	1.3e-05
+    27	0.0371327362955	1.3e-05
+    28	0.0371327362955	1.3e-05
+    29	0.174576729536	1.3e-05
+    30	0.174576729536	1.3e-05
+    31	0.171449035406	1.3e-05
+    32	0.171449035406	1.3e-05
+    33	0.438313156366	1.3e-05
+    34	0.438313156366	1.3e-05
+    35	0.431715369225	1.3e-05
+    36	0.431715369225	1.3e-05
+    37	0.00322709511966	1.3e-05
+    38	0.00322709511966	1.3e-05
+    39	0.00322843855247	1.3e-05
+    40	0.00322843855247	1.3e-05
+    41	0.0148253636435	1.3e-05
+    42	0.0148253636435	1.3e-05
+    43	0.0148537624627	1.3e-05
+    44	0.0148537624627	1.3e-05
+    45	0.0369714014232	1.3e-05
+    46	0.0369714014232	1.3e-05
+    47	0.0371485240757	1.3e-05
+    48	0.0371485240757	1.3e-05
+
+Measurement: ir
+  step	I(Vpu)	at
+     1	-0.000631181639619	1.3e-05
+     2	-0.000757417990826	1.3e-05
+     3	-0.00061894080136	1.3e-05
+     4	-0.000742728996556	1.3e-05
+     5	-0.00058221333893	1.3e-05
+     6	-0.000698656018358	1.3e-05
+     7	-0.000571782526094	1.3e-05
+     8	-0.000686139042955	1.3e-05
+     9	-0.000487745128339	1.3e-05
+    10	-0.000585294154007	1.3e-05
+    11	-0.000480403279653	1.3e-05
+    12	-0.000576483958866	1.3e-05
+    13	-0.00063122442225	1.3e-05
+    14	-0.000757469329983	1.3e-05
+    15	-0.000618981954176	1.3e-05
+    16	-0.000742778356653	1.3e-05
+    17	-0.000583112647291	1.3e-05
+    18	-0.000699735188391	1.3e-05
+    19	-0.00057264987845	1.3e-05
+    20	-0.00068717985414	1.3e-05
+    21	-0.000493293569889	1.3e-05
+    22	-0.000591952295508	1.3e-05
+    23	-0.000485785014462	1.3e-05
+    24	-0.000582941982429	1.3e-05
+    25	-0.000378708995413	1.3e-05
+    26	-0.000378708995413	1.3e-05
+    27	-0.000371364498278	1.3e-05
+    28	-0.000371364498278	1.3e-05
+    29	-0.000349328009179	1.3e-05
+    30	-0.000349328009179	1.3e-05
+    31	-0.000343069521477	1.3e-05
+    32	-0.000343069521477	1.3e-05
+    33	-0.000292647077003	1.3e-05
+    34	-0.000292647077003	1.3e-05
+    35	-0.000288241979433	1.3e-05
+    36	-0.000288241979433	1.3e-05
+    37	6.93551498898e-07	1.3e-05
+    38	6.93551498898e-07	1.3e-05
+    39	6.80100811223e-07	1.3e-05
+    40	6.80100811223e-07	1.3e-05
+    41	3.18619458994e-06	1.3e-05
+    42	3.18619458994e-06	1.3e-05
+    43	3.12908400701e-06	1.3e-05
+    44	3.12908400701e-06	1.3e-05
+    45	7.94571315055e-06	1.3e-05
+    46	7.94571315055e-06	1.3e-05
+    47	7.82568440627e-06	1.3e-05
+    48	7.82568440627e-06	1.3e-05
+
+Measurement: retour
+  step	I(Vpu)	at
+     1	-2.98611371363e-06	2.4e-05
+     2	-3.5833370654e-06	2.4e-05
+     3	-2.98583519878e-06	2.4e-05
+     4	-3.5830030535e-06	2.4e-05
+     5	-2.98611348626e-06	2.4e-05
+     6	-3.58333683836e-06	2.4e-05
+     7	-2.98583497171e-06	2.4e-05
+     8	-3.58300259906e-06	2.4e-05
+     9	-2.98611303151e-06	2.4e-05
+    10	-3.58333636541e-06	2.4e-05
+    11	-2.98583449876e-06	2.4e-05
+    12	-3.5830020644e-06	2.4e-05
+    13	-8.65725960466e-05	2.4e-05
+    14	-0.000103887112346	2.4e-05
+    15	-8.6338390247e-05	2.4e-05
+    16	-0.000103606071207	2.4e-05
+    17	-8.65725960466e-05	2.4e-05
+    18	-0.000103887112346	2.4e-05
+    19	-8.6338390247e-05	2.4e-05
+    20	-0.000103606071207	2.4e-05
+    21	-8.65725960466e-05	2.4e-05
+    22	-0.000103887112346	2.4e-05
+    23	-8.6338390247e-05	2.4e-05
+    24	-0.000103606071207	2.4e-05
+    25	-1.7916668274e-06	2.4e-05
+    26	-1.7916668274e-06	2.4e-05
+    27	-1.79149982145e-06	2.4e-05
+    28	-1.79149982145e-06	2.4e-05
+    29	-1.79166671388e-06	2.4e-05
+    30	-1.79166671388e-06	2.4e-05
+    31	-1.79149970792e-06	2.4e-05
+    32	-1.79149970792e-06	2.4e-05
+    33	-1.79166656024e-06	2.4e-05
+    34	-1.79166656024e-06	2.4e-05
+    35	-1.79149944059e-06	2.4e-05
+    36	-1.79149944059e-06	2.4e-05
+    37	3.13932032441e-05	2.4e-05
+    38	3.13932032441e-05	2.4e-05
+    39	3.13623531838e-05	2.4e-05
+    40	3.13623531838e-05	2.4e-05
+    41	3.13932032441e-05	2.4e-05
+    42	3.13932032441e-05	2.4e-05
+    43	3.13623531838e-05	2.4e-05
+    44	3.13623531838e-05	2.4e-05
+    45	3.13932032441e-05	2.4e-05
+    46	3.13932032441e-05	2.4e-05
+    47	3.13623531838e-05	2.4e-05
+    48	3.13623531838e-05	2.4e-05
+
+Measurement: front
+  step	V(irq)	at
+     1	2.63735670813	1.6e-05
+     2	3.16482799083	1.6e-05
+     3	2.62202790043	1.6e-05
+     4	3.146433575	1.6e-05
+     5	2.6645410909	1.6e-05
+     6	3.19744933386	1.6e-05
+     7	2.64988006382	1.6e-05
+     8	3.17985596976	1.6e-05
+     9	2.71695705905	1.6e-05
+    10	3.26034838548	1.6e-05
+    11	2.7038215872	1.6e-05
+    12	3.24458583699	1.6e-05
+    13	2.37729855803	1.6e-05
+    14	2.85275812769	1.6e-05
+    15	2.36138095543	1.6e-05
+    16	2.83365719527	1.6e-05
+    17	2.39672098514	1.6e-05
+    18	2.87606504045	1.6e-05
+    19	2.38128004566	1.6e-05
+    20	2.85753603194	1.6e-05
+    21	2.43295791203	1.6e-05
+    22	2.9195494656	1.6e-05
+    23	2.41856470475	1.6e-05
+    24	2.90227768339	1.6e-05
+    25	1.58241399542	1.6e-05
+    26	1.58241399542	1.6e-05
+    27	1.5732167875	1.6e-05
+    28	1.5732167875	1.6e-05
+    29	1.59872466693	1.6e-05
+    30	1.59872466693	1.6e-05
+    31	1.58992798488	1.6e-05
+    32	1.58992798488	1.6e-05
+    33	1.63017419274	1.6e-05
+    34	1.63017419274	1.6e-05
+    35	1.62229291849	1.6e-05
+    36	1.62229291849	1.6e-05
+    37	0.130628346773	1.6e-05
+    38	0.130628346773	1.6e-05
+    39	0.132455514045	1.6e-05
+    40	0.132455514045	1.6e-05
+    41	0.131882301068	1.6e-05
+    42	0.131882301068	1.6e-05
+    43	0.133766198954	1.6e-05
+    44	0.133766198954	1.6e-05
+    45	0.134275290836	1.6e-05
+    46	0.134275290836	1.6e-05
+    47	0.136278453872	1.6e-05
+    48	0.136278453872	1.6e-05
+
+Total elapsed time: 34.169 seconds.

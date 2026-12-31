@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Prévention;Essai;État
+F7;IRQ au niveau bas hors alimentation;Activation PMIC dès 16 ms suivant profil;Qualifier personnalisation et VLOGIC;Mesurer rails au branchement et à l’arrêt forcé;Bloquant
+F7;Événement long ancien encore mémorisé;Mise en marche sans nouveau geste;Armer uniquement avec ligne relâchée et journal IRQ vidé;Réinjecter ancien bit après reset et coupure RTC;Bloquant
+F7;PMIC éteint après secours;Premier geste perdu au retour;Distinguer source et relâchement ou demander second geste;Essayer démarrage froid et touche bloquée avec et sans USB;Bloquant
+F8;Deux fronts accumulés;Clic perdu ou sélection erronée;Lire vite et invalider les cas ambigus;Mesurer latence au pire en flux radio;Ouvert
+F12;IRQ coincée ou I2C indisponible;Boucle de réveil et défaut perdu;Temporisation bornée et supervision locale;Ligne forcée et bus absent;Bloquant
+F2;Sortie PWROK trop faible;Démarrage refusé;Vérifier impédance et tension garanties;Charge étagée sur broche 29 et suivi EN;Bloquant
