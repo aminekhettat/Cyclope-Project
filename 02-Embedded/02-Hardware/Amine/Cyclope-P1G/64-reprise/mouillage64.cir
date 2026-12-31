@@ -1,0 +1,23 @@
+P1G F1 F5 inhibiting gate. VOL envelope, not a transistor model.
+.step param rs list 2200 1500 1330
+.step param fuite list 1G 20000 12000 10000 8200 1000
+.step param vol list 0 .15 .3
+.step param rail list 4.4 5.25
+.step param tol list .99 1.01
+Vusb usb 0 {rail}
+Vcomp vc 0 {rail*5.151/6.141}
+R117 vc gate 46530
+Rw usb gate {fuite}
+Rg gate 0 202k
+C105 gate 0 2.64u
+R120 gate out {rs*tol}
+Vlow low 0 {vol}
+S1 out low inhibit 0 sw
+.model sw SW(Ron=1 Roff=1G Vt=.5)
+Vp inhibit 0 PWL(0 0 1m 0 1.001m 1)
+.tran 0 51m 0 20u
+.save V(gate) I(R120)
+.meas tran pointe MAX I(R120) FROM 1m TO 20m
+.meas tran exposition INTEG if(V(gate)>.99,1,0) FROM 1m TO 51m
+.meas tran fin FIND V(gate) AT=51m
+.end

@@ -1,0 +1,58 @@
+P1G F1 F5 / CE and NTC closed-loop sensitivity. Only CE logic, not cell current.
+.step param rs list 2200 1500 1330
+.step param test 0 11 1
+.step param rail list 4.4 5.25
+.step param coin list 0 1
+.step param seuil list 1 2.5
+* TS bias 0 detected VIN, 1 only when CE low (counterexample), 2 late,
+* 3 hot then ambient, 4 cold then ambient, 5 ambient hot ambient, 6 short, 7 open,
+* 8 hot with 10k wet, 9 hot with 1k wet, 10 low headroom near full, 11 R101 open + hot
+.param ib=if(coin,78u,72u) beta=if(coin,3380,3950) r25=if(coin,10100,9900)
+.param vb=if(test==10,4.2,3) sys=4.4
+.param t0=table(test,0,25,1,25,2,25,3,50,4,-5,5,25,6,25,7,25,8,25,9,25,10,25,11,25)
+.param t1=if(test==5,50,if(test>7,if(test==10,25,50),25))
+.param r0=r25*exp(beta*(1/(273.15+t0)-1/298.15))
+.param r1=r25*exp(beta*(1/(273.15+t1)-1/298.15))
+Vcc vbus 0 PWL(0 0 1m 0 2m {if(test==10,4.31,rail)} 300m {if(test==10,4.31,rail)} 301m {rail})
+Vs sys 0 {sys}
+Bntc 0 ts I=if(V(vbus)>max(3.4,vb+.13),if(test==1,if(V(ce)<.4,ib,0),if(test==2,if(time>120m,ib,0),ib)),0)
+Bmax ts 0 I=max(0,(V(ts)-3.3)/10)
+Rts ts 0 R=if(test==6,1,if(test==7,1G,if(time<300m,r0,if(time<420m,r1,r25))))
+Cts ts 0 100p
+R121 vbus ref 2.2k
+Bshunt ref 0 I=max(0,(V(ref)-2.5)*10)
+R113 ref cold 10k
+R114 cold mid 10k
+R115 mid hot 10k
+R116 hot bas 5.1k
+R122 bas 0 1k
+R123 vbus vc 1k
+R124 vc 0 5.1k
+C106 vc 0 100n
+Biq vc 0 I=limit(V(vc)*.001,0,if(coin,100u,50u))
+R117 vc gate 47k
+R118 gate ret 100k
+R119 ret 0 100k
+R120 gate block {rs*if(coin,1.01,.99)}
+Rwet vbus gate {if(test==8,10000,if(test==9,1000,1T))}
+C105 gate 0 {if(coin,1.2,.5)*2.2u}
+Cblock block 0 12p
+Btrip trip 0 V=if(V(vc)<1.65,0,if(V(ts)<V(hot),1,if(V(ts)>V(cold),1,0)))
+Scomp block 0 trip 0 cmp
+.model cmp SW(Ron=75 Roff=1G Vt=.5)
+R101 sys ce {if(test==11,1T,10000)}
+R125 sys ce 5100
+Rint ce 0 285k
+S1 ce 0 gate 0 mos
+.model mos SW(Ron=200 Roff=1G Vt={seuil} Vh=.01)
+.tran 0 950m 0 200u
+.save V(ce) V(ts) V(vc) V(gate) V(block)
+.meas tran sonde FIND V(ts) AT=285m
+.meas tran minimum MIN V(ce) FROM 0 TO 290m
+.meas tran initial FIND V(ce) AT=290m
+.meas tran transitoire FIND V(ce) AT=410m
+.meas tran final FIND V(ce) AT=940m
+.meas tran grille FIND V(gate) AT=410m
+.meas tran pic MAX ((V(gate)-V(block))/{rs*if(coin,1.01,.99)}) FROM 300m TO 420m
+.meas tran duree INTEG if(V(ce)<1.4,1,0) FROM 300m TO 420m
+.end

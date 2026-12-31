@@ -86,5 +86,6 @@
 |61 · [Empilages JLCPCB et impédance](61-empilage/README.md)|10 contrôles KiCad, calcul de champ et 160 cas LTspice|Jeu de 125 µm étudié. Dispersion encore excessive sur 3313.|
 |62 · [Impédance et passage USB](62-marges/README.md)|KiCad, 288 cas LTspice, 1 944 positions Blender|1080 et jeu de 145 µm pour essai. Conserver la coque initiale si la fiche retenue passe.|
 |63 · [Inhibition de charge](63-inhibition/README.md)|KiCad, Blender et 1 912 cas LTspice|R125 de 5,1 kΩ couvre une ouverture simple. Le contact CE reste critique.|
+|64 · [Reprise thermique](64-reprise/README.md)|Deux cartes KiCad et 504 cas LTspice|R120 de 1,33 kΩ à essayer. Contrôler la polarisation de TS avec CE haut.|
 
 Le dossier 01 est un instantané de la revue. Les étapes suivantes documentent leurs propres mesures, sans écraser celles du témoin. Une ligne de l’AMDEC est clôturée uniquement lorsque les critères de son scénario sont effectivement démontrés et la preuve identifiée.
