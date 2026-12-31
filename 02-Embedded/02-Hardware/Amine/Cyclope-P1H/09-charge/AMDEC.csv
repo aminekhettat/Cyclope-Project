@@ -1,0 +1,6 @@
+ID;Défaillance;Effet;Disposition;Preuve requise;Allocation;État
+H09-1;Limitation persistante;Fin de charge inhibée;Surveiller alimentation et conserver minuterie;Mesurer courant et retrait DPM sur source qualifiée;HW;Ouvert
+H09-2;Seuil de fin élevé;Autonomie insuffisante;Qualifier le profil usine et la capacité utile;Mesurer Ah et Wh après charge à chaud et à froid sur A B R;HW et FW;Ouvert
+H09-3;Seuil chaud usine incompatible;Charge hors plage pack;Inhibition indépendante autonome;Tester température réelle et tolérances avant programme;HW;Ouvert
+H09-4;CTN décollée ou incorrecte;Défaut thermique silencieux;Faisceau détrompé sonde fixée et contrôle indépendant;Essais de vibration et gradient cellule sonde;CAO et HW;Ouvert
+H09-5;Réinsertion USB en fin de charge;Redémarrage produit;Verrou H08 indépendant de SYS et état charge;Oscillogrammes sur carte vierge avec et sans cellule;HW et FW;Ouvert

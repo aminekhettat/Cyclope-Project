@@ -21,3 +21,5 @@ Avant routage, présenter les jeux, les écarts et la nomenclature complète ré
 [H07 · TPS63802, pointes simultanées et validité des rails caméra](07-conversion/README.md)
 
 [H08 · Verrou, appui bloqué et rampes de démarrage](08-verrou/README.md)
+
+[H09 · Terminaison, reprise et sonde du pack sans logiciel](09-charge/README.md)
