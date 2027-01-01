@@ -1,0 +1,225 @@
+LTspice 26.2.1 for Windows
+Circuit: phaseH109.cir
+Start Time: Fri Jan  1 06:13:46 2027
+Options:method=gear reltol=.0005
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+reltol = 0.0005
+Instance "M0": Length shorter than recommended for a level 1 MOSFET.
+Instance "M0": Width narrower than recommended for a level 1 MOSFET.
+Instance "M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "M3": Length shorter than recommended for a level 1 MOSFET.
+Instance "M3": Width narrower than recommended for a level 1 MOSFET.
+Instance "M4": Length shorter than recommended for a level 1 MOSFET.
+Instance "M4": Width narrower than recommended for a level 1 MOSFET.
+Instance "M5": Length shorter than recommended for a level 1 MOSFET.
+Instance "M5": Width narrower than recommended for a level 1 MOSFET.
+Instance "M6": Length shorter than recommended for a level 1 MOSFET.
+Instance "M6": Width narrower than recommended for a level 1 MOSFET.
+Instance "M7": Length shorter than recommended for a level 1 MOSFET.
+Instance "M7": Width narrower than recommended for a level 1 MOSFET.
+Instance "M8": Length shorter than recommended for a level 1 MOSFET.
+Instance "M8": Width narrower than recommended for a level 1 MOSFET.
+Instance "M9": Length shorter than recommended for a level 1 MOSFET.
+Instance "M9": Width narrower than recommended for a level 1 MOSFET.
+Instance "M10": Length shorter than recommended for a level 1 MOSFET.
+Instance "M10": Width narrower than recommended for a level 1 MOSFET.
+Instance "M11": Length shorter than recommended for a level 1 MOSFET.
+Instance "M11": Width narrower than recommended for a level 1 MOSFET.
+Instance "M12": Length shorter than recommended for a level 1 MOSFET.
+Instance "M12": Width narrower than recommended for a level 1 MOSFET.
+Instance "M13": Length shorter than recommended for a level 1 MOSFET.
+Instance "M13": Width narrower than recommended for a level 1 MOSFET.
+Instance "M14": Length shorter than recommended for a level 1 MOSFET.
+Instance "M14": Width narrower than recommended for a level 1 MOSFET.
+Instance "M15": Length shorter than recommended for a level 1 MOSFET.
+Instance "M15": Width narrower than recommended for a level 1 MOSFET.
+Instance "M16": Length shorter than recommended for a level 1 MOSFET.
+Instance "M16": Width narrower than recommended for a level 1 MOSFET.
+Instance "M17": Length shorter than recommended for a level 1 MOSFET.
+Instance "M17": Width narrower than recommended for a level 1 MOSFET.
+Instance "M18": Length shorter than recommended for a level 1 MOSFET.
+Instance "M18": Width narrower than recommended for a level 1 MOSFET.
+Instance "M19": Length shorter than recommended for a level 1 MOSFET.
+Instance "M19": Width narrower than recommended for a level 1 MOSFET.
+Instance "M20": Length shorter than recommended for a level 1 MOSFET.
+Instance "M20": Width narrower than recommended for a level 1 MOSFET.
+Instance "M21": Length shorter than recommended for a level 1 MOSFET.
+Instance "M21": Width narrower than recommended for a level 1 MOSFET.
+Instance "M22": Length shorter than recommended for a level 1 MOSFET.
+Instance "M22": Width narrower than recommended for a level 1 MOSFET.
+Instance "M23": Length shorter than recommended for a level 1 MOSFET.
+Instance "M23": Width narrower than recommended for a level 1 MOSFET.
+Instance "M24": Length shorter than recommended for a level 1 MOSFET.
+Instance "M24": Width narrower than recommended for a level 1 MOSFET.
+Instance "M25": Length shorter than recommended for a level 1 MOSFET.
+Instance "M25": Width narrower than recommended for a level 1 MOSFET.
+Instance "M26": Length shorter than recommended for a level 1 MOSFET.
+Instance "M26": Width narrower than recommended for a level 1 MOSFET.
+Instance "M27": Length shorter than recommended for a level 1 MOSFET.
+Instance "M27": Width narrower than recommended for a level 1 MOSFET.
+Instance "M28": Length shorter than recommended for a level 1 MOSFET.
+Instance "M28": Width narrower than recommended for a level 1 MOSFET.
+Instance "M29": Length shorter than recommended for a level 1 MOSFET.
+Instance "M29": Width narrower than recommended for a level 1 MOSFET.
+Instance "M30": Length shorter than recommended for a level 1 MOSFET.
+Instance "M30": Width narrower than recommended for a level 1 MOSFET.
+Instance "M31": Length shorter than recommended for a level 1 MOSFET.
+Instance "M31": Width narrower than recommended for a level 1 MOSFET.
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+phaseH109.cir
+
+pic0: MAX(V(r0))=2.88399624825 FROM 3.2e-06 TO 5.9e-06
+avant0: MAX(V(r0))=0.00292476918548 FROM 0 TO 2.99e-06
+retour0: V(r0)=2.88399624825 at 1.99e-05
+courant0: MAX(I(Vsens0))=6.76969591495e-12 FROM 3.2e-06 TO 5.9e-06
+haut0: V(r0)=2.3072 AT 4.09258590336e-06
+bas0: V(r0)=.4 AT 2.00075074655e-05
+pic1: MAX(V(r1))=0.00298654590733 FROM 3.2e-06 TO 5.9e-06
+avant1: MAX(V(r1))=0.00292476918548 FROM 0 TO 2.99e-06
+retour1: V(r1)=0.00298501714133 at 1.99e-05
+courant1: MAX(I(Vsens1))=0.00222932430916 FROM 3.2e-06 TO 5.9e-06
+pic2: MAX(V(r2))=2.92739653587 FROM 3.2e-06 TO 5.9e-06
+avant2: MAX(V(r2))=0.00292476918548 FROM 0 TO 2.99e-06
+retour2: V(r2)=0.00298501714133 at 1.99e-05
+courant2: MAX(I(Vsens2))=0.100284546614 FROM 3.2e-06 TO 5.9e-06
+pic3: MAX(V(r3))=2.92739653587 FROM 3.2e-06 TO 5.9e-06
+avant3: MAX(V(r3))=0.00292476918548 FROM 0 TO 2.99e-06
+retour3: V(r3)=2.88399624825 at 1.99e-05
+courant3: MAX(I(Vsens3))=0.100284546614 FROM 3.2e-06 TO 5.9e-06
+pic4: MAX(V(r4))=2.72509527753 FROM 3.2e-06 TO 5.9e-06
+avant4: MAX(V(r4))=0.00292476918548 FROM 0 TO 2.99e-06
+retour4: V(r4)=2.88399624825 at 1.99e-05
+courant4: MAX(I(Vsens4))=6.45101343476e-12 FROM 3.2e-06 TO 5.9e-06
+haut4: V(r4)=2.3072 AT 5.04086255789e-06
+bas4: V(r4)=.4 AT 2.0075902493e-05
+pic5: MAX(V(r5))=0.00298557057977 FROM 3.2e-06 TO 5.9e-06
+avant5: MAX(V(r5))=0.00292476918548 FROM 0 TO 2.99e-06
+retour5: V(r5)=0.00298501714133 at 1.99e-05
+courant5: MAX(I(Vsens5))=0.00222859415226 FROM 3.2e-06 TO 5.9e-06
+pic6: MAX(V(r6))=1.60392391682 FROM 3.2e-06 TO 5.9e-06
+avant6: MAX(V(r6))=0.00292476918548 FROM 0 TO 2.99e-06
+retour6: V(r6)=0.00298501714133 at 1.99e-05
+courant6: MAX(I(Vsens6))=0.262626707554 FROM 3.2e-06 TO 5.9e-06
+pic7: MAX(V(r7))=1.60392391682 FROM 3.2e-06 TO 5.9e-06
+avant7: MAX(V(r7))=0.00292476918548 FROM 0 TO 2.99e-06
+retour7: V(r7)=2.88399624825 at 1.99e-05
+courant7: MAX(I(Vsens7))=0.262626707554 FROM 3.2e-06 TO 5.9e-06
+pic8: MAX(V(r8))=1.45627209268 FROM 3.2e-06 TO 5.9e-06
+avant8: MAX(V(r8))=0.00292476918548 FROM 0 TO 2.99e-06
+retour8: V(r8)=2.87250365395 at 1.99e-05
+courant8: MAX(I(Vsens8))=3.91259951125e-12 FROM 3.2e-06 TO 5.9e-06
+haut8: V(r8)=2.3072 AT 8.53137976345e-06
+bas8: V(r8)=.4 AT 2.03269450449e-05
+pic9: MAX(V(r9))=0.00298502622172 FROM 3.2e-06 TO 5.9e-06
+avant9: MAX(V(r9))=0.00292476918548 FROM 0 TO 2.99e-06
+retour9: V(r9)=0.00298501714133 at 1.99e-05
+courant9: MAX(I(Vsens9))=0.00222818576731 FROM 3.2e-06 TO 5.9e-06
+pic10: MAX(V(r10))=0.550197541714 FROM 3.2e-06 TO 5.9e-06
+avant10: MAX(V(r10))=0.00292476918548 FROM 0 TO 2.99e-06
+retour10: V(r10)=0.00298501714133 at 1.99e-05
+courant10: MAX(I(Vsens10))=0.175529614091 FROM 3.2e-06 TO 5.9e-06
+pic11: MAX(V(r11))=0.550197541714 FROM 3.2e-06 TO 5.9e-06
+avant11: MAX(V(r11))=0.00292476918548 FROM 0 TO 2.99e-06
+retour11: V(r11)=2.85992089213 at 1.99e-05
+courant11: MAX(I(Vsens11))=0.175529614091 FROM 3.2e-06 TO 5.9e-06
+pic12: MAX(V(r12))=0.865587863437 FROM 3.2e-06 TO 5.9e-06
+avant12: MAX(V(r12))=0.00292476918548 FROM 0 TO 2.99e-06
+retour12: V(r12)=2.67789758732 at 1.99e-05
+courant12: MAX(I(Vsens12))=2.73150086454e-12 FROM 3.2e-06 TO 5.9e-06
+haut12: V(r12)=2.3072 AT 1.35854907888e-05
+bas12: V(r12)=.4 AT 2.06685446842e-05
+pic13: MAX(V(r13))=0.00298501714133 FROM 3.2e-06 TO 5.9e-06
+avant13: MAX(V(r13))=0.00292476918548 FROM 0 TO 2.99e-06
+retour13: V(r13)=0.00298501714133 at 1.99e-05
+courant13: MAX(I(Vsens13))=0.00222817901522 FROM 3.2e-06 TO 5.9e-06
+pic14: MAX(V(r14))=0.291429638863 FROM 3.2e-06 TO 5.9e-06
+avant14: MAX(V(r14))=0.00292476918548 FROM 0 TO 2.99e-06
+retour14: V(r14)=0.00298501714133 at 1.99e-05
+courant14: MAX(I(Vsens14))=0.118337124586 FROM 3.2e-06 TO 5.9e-06
+pic15: MAX(V(r15))=0.291429638863 FROM 3.2e-06 TO 5.9e-06
+avant15: MAX(V(r15))=0.00292476918548 FROM 0 TO 2.99e-06
+retour15: V(r15)=2.58455586001 at 1.99e-05
+courant15: MAX(I(Vsens15))=0.118337124586 FROM 3.2e-06 TO 5.9e-06
+pic16: MAX(V(r16))=2.88399624825 FROM 3.2e-06 TO 5.9e-06
+avant16: MAX(V(r16))=0.00298580364324 FROM 0 TO 2.99e-06
+retour16: V(r16)=2.88399624825 at 1.99e-05
+courant16: MAX(I(Vsens16))=6.77147227179e-12 FROM 3.2e-06 TO 5.9e-06
+haut16: V(r16)=2.3072 AT 3.10323889622e-06
+bas16: V(r16)=.4 AT 2.00075074655e-05
+pic17: MAX(V(r17))=0.00298501714133 FROM 3.2e-06 TO 5.9e-06
+avant17: MAX(V(r17))=0.00298580364324 FROM 0 TO 2.99e-06
+retour17: V(r17)=0.00298501714133 at 1.99e-05
+courant17: MAX(I(Vsens17))=0.00222817901522 FROM 3.2e-06 TO 5.9e-06
+pic18: MAX(V(r18))=2.92786669731 FROM 3.2e-06 TO 5.9e-06
+avant18: MAX(V(r18))=0.00298580364324 FROM 0 TO 2.99e-06
+retour18: V(r18)=0.00298501714133 at 1.99e-05
+courant18: MAX(I(Vsens18))=0.100284047425 FROM 3.2e-06 TO 5.9e-06
+pic19: MAX(V(r19))=2.92786669731 FROM 3.2e-06 TO 5.9e-06
+avant19: MAX(V(r19))=0.00298580364324 FROM 0 TO 2.99e-06
+retour19: V(r19)=2.88399624825 at 1.99e-05
+courant19: MAX(I(Vsens19))=0.100284047425 FROM 3.2e-06 TO 5.9e-06
+pic20: MAX(V(r20))=2.84639795203 FROM 3.2e-06 TO 5.9e-06
+avant20: MAX(V(r20))=0.00298593635671 FROM 0 TO 2.99e-06
+retour20: V(r20)=2.88399624825 at 1.99e-05
+courant20: MAX(I(Vsens20))=6.69331257086e-12 FROM 3.2e-06 TO 5.9e-06
+haut20: V(r20)=2.3072 AT 4.08035678749e-06
+bas20: V(r20)=.4 AT 2.0075902493e-05
+pic21: MAX(V(r21))=0.00298501714133 FROM 3.2e-06 TO 5.9e-06
+avant21: MAX(V(r21))=0.00298593635671 FROM 0 TO 2.99e-06
+retour21: V(r21)=0.00298501714133 at 1.99e-05
+courant21: MAX(I(Vsens21))=0.00222817901522 FROM 3.2e-06 TO 5.9e-06
+pic22: MAX(V(r22))=1.87886762619 FROM 3.2e-06 TO 5.9e-06
+avant22: MAX(V(r22))=0.00298593635671 FROM 0 TO 2.99e-06
+retour22: V(r22)=0.00298501714133 at 1.99e-05
+courant22: MAX(I(Vsens22))=0.29217672348 FROM 3.2e-06 TO 5.9e-06
+pic23: MAX(V(r23))=1.87886762619 FROM 3.2e-06 TO 5.9e-06
+avant23: MAX(V(r23))=0.00298593635671 FROM 0 TO 2.99e-06
+retour23: V(r23)=2.88399624825 at 1.99e-05
+courant23: MAX(I(Vsens23))=0.29217672348 FROM 3.2e-06 TO 5.9e-06
+pic24: MAX(V(r24))=1.81973253877 FROM 3.2e-06 TO 5.9e-06
+avant24: MAX(V(r24))=0.00298504647799 FROM 0 TO 2.99e-06
+retour24: V(r24)=2.87542944348 at 1.99e-05
+courant24: MAX(I(Vsens24))=4.64001763699e-12 FROM 3.2e-06 TO 5.9e-06
+haut24: V(r24)=2.3072 AT 7.67840120228e-06
+bas24: V(r24)=.4 AT 2.03270894881e-05
+pic25: MAX(V(r25))=0.00298501714133 FROM 3.2e-06 TO 5.9e-06
+avant25: MAX(V(r25))=0.00298504647799 FROM 0 TO 2.99e-06
+retour25: V(r25)=0.00298501714133 at 1.99e-05
+courant25: MAX(I(Vsens25))=0.00222817901522 FROM 3.2e-06 TO 5.9e-06
+pic26: MAX(V(r26))=0.620272874832 FROM 3.2e-06 TO 5.9e-06
+avant26: MAX(V(r26))=0.00298504647799 FROM 0 TO 2.99e-06
+retour26: V(r26)=0.00298501714133 at 1.99e-05
+courant26: MAX(I(Vsens26))=0.196202933788 FROM 3.2e-06 TO 5.9e-06
+pic27: MAX(V(r27))=0.620272874832 FROM 3.2e-06 TO 5.9e-06
+avant27: MAX(V(r27))=0.00298504647799 FROM 0 TO 2.99e-06
+retour27: V(r27)=2.85992089213 at 1.99e-05
+courant27: MAX(I(Vsens27))=0.196202933788 FROM 3.2e-06 TO 5.9e-06
+pic28: MAX(V(r28))=1.08551246532 FROM 3.2e-06 TO 5.9e-06
+avant28: MAX(V(r28))=0.00298501714133 FROM 0 TO 2.99e-06
+retour28: V(r28)=2.7003539404 at 1.99e-05
+courant28: MAX(I(Vsens28))=3.17150140625e-12 FROM 3.2e-06 TO 5.9e-06
+haut28: V(r28)=2.3072 AT 1.28776378103e-05
+bas28: V(r28)=.4 AT 2.06710839542e-05
+pic29: MAX(V(r29))=0.00298501714133 FROM 3.2e-06 TO 5.9e-06
+avant29: MAX(V(r29))=0.00298501714133 FROM 0 TO 2.99e-06
+retour29: V(r29)=0.00298501714133 at 1.99e-05
+courant29: MAX(I(Vsens29))=0.00222817901522 FROM 3.2e-06 TO 5.9e-06
+pic30: MAX(V(r30))=0.313545107841 FROM 3.2e-06 TO 5.9e-06
+avant30: MAX(V(r30))=0.00298501714133 FROM 0 TO 2.99e-06
+retour30: V(r30)=0.00298501714133 at 1.99e-05
+courant30: MAX(I(Vsens30))=0.126954749227 FROM 3.2e-06 TO 5.9e-06
+pic31: MAX(V(r31))=0.313545107841 FROM 3.2e-06 TO 5.9e-06
+avant31: MAX(V(r31))=0.00298501714133 FROM 0 TO 2.99e-06
+retour31: V(r31)=2.58455586001 at 1.99e-05
+courant31: MAX(I(Vsens31))=0.126954749227 FROM 3.2e-06 TO 5.9e-06
+
+Total elapsed time: 10.447 seconds.

@@ -1,0 +1,761 @@
+* H109 RESETB/RUN. Time compressed. ARM2 at 3us. Fault from 3.2us to 6us.
+.options method=gear reltol=.0005
+.model od SW(Ron=65 Roff=1G Vt=.5)
+.model seuil SW(Ron=1 Roff=1G Vt=1.225 Vh=.645)
+.model fet NMOS(Level=1 Vto=.95 Kp=.65 Rs=.25 Rd=.25 Is=1p)
+Vcc v 0 2.884
+Vun un 0 1
+Vpin0 p0 0 PWL(0 1 4u 1 4.002u 0 20u 0 20.002u 1)
+Vq0 y0 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl0 c0 0 PWL(0 1 3.2u 1 3.202u 1 6u 1 6.002u 1)
+Sa0 y0 q0 c0 0 od
+Rq0 q0 0 4747
+Cq0 q0 0 60p
+Sq0 un z0 q0 0 seuil
+Rz0 z0 0 100k
+Bdrv0 d0 0 V=2.784*(1-V(z0))
+Rg0 d0 g0 180
+Cg0 g0 0 19p
+Cm0 g0 r0 2.3p
+Vsens0 r0 m0 0
+M0 m0 g0 0 0 fet W=10u L=10u
+Rpu0 v r0 1485
+Ri0 v r0 10000
+Cr0 r0 0 43.1p
+Sgpio0 r0 0 p0 0 od
+.save I(Vsens0) V(r0) V(q0) V(g0)
+.meas tran pic0 MAX V(r0) FROM 3.2u TO 5.9u
+.meas tran avant0 MAX V(r0) FROM 0 TO 2.99u
+.meas tran retour0 FIND V(r0) AT=19.9u
+.meas tran courant0 MAX I(Vsens0) FROM 3.2u TO 5.9u
+.meas tran haut0 WHEN V(r0)=2.3072 RISE=1
+.meas tran bas0 WHEN V(r0)=.4 FALL=1
+Vpin1 p1 0 PWL(0 1 3.2u 1 3.202u 0)
+Vq1 y1 0 PWL(0 0 3u 0 3.002u 0 6u 0 6.002u 0)
+Vctl1 c1 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa1 y1 q1 c1 0 od
+Rq1 q1 0 4747
+Cq1 q1 0 60p
+Sq1 un z1 q1 0 seuil
+Rz1 z1 0 100k
+Bdrv1 d1 0 V=2.784*(1-V(z1))
+Rg1 d1 g1 180
+Cg1 g1 0 19p
+Cm1 g1 r1 2.3p
+Vsens1 r1 m1 0
+M1 m1 g1 0 0 fet W=10u L=10u
+Rpu1 v r1 1485
+Ri1 v r1 10000
+Cr1 r1 0 43.1p
+Sgpio1 r1 0 p1 0 od
+.save I(Vsens1) V(r1) V(q1) V(g1)
+.meas tran pic1 MAX V(r1) FROM 3.2u TO 5.9u
+.meas tran avant1 MAX V(r1) FROM 0 TO 2.99u
+.meas tran retour1 FIND V(r1) AT=19.9u
+.meas tran courant1 MAX I(Vsens1) FROM 3.2u TO 5.9u
+Vpin2 p2 0 PWL(0 1 3.2u 1 3.202u 0)
+Vq2 y2 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 0)
+Vctl2 c2 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa2 y2 q2 c2 0 od
+Rq2 q2 0 4747
+Cq2 q2 0 60p
+Sq2 un z2 q2 0 seuil
+Rz2 z2 0 100k
+Bdrv2 d2 0 V=2.784*(1-V(z2))
+Rg2 d2 g2 180
+Cg2 g2 0 19p
+Cm2 g2 r2 2.3p
+Vsens2 r2 m2 0
+M2 m2 g2 0 0 fet W=10u L=10u
+Rpu2 v r2 1485
+Ri2 v r2 10000
+Cr2 r2 0 43.1p
+Sgpio2 r2 0 p2 0 od
+.save I(Vsens2) V(r2) V(q2) V(g2)
+.meas tran pic2 MAX V(r2) FROM 3.2u TO 5.9u
+.meas tran avant2 MAX V(r2) FROM 0 TO 2.99u
+.meas tran retour2 FIND V(r2) AT=19.9u
+.meas tran courant2 MAX I(Vsens2) FROM 3.2u TO 5.9u
+Vpin3 p3 0 PWL(0 1 3.2u 1 3.202u 0)
+Vq3 y3 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl3 c3 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa3 y3 q3 c3 0 od
+Rq3 q3 0 4747
+Cq3 q3 0 60p
+Sq3 un z3 q3 0 seuil
+Rz3 z3 0 100k
+Bdrv3 d3 0 V=2.784*(1-V(z3))
+Rg3 d3 g3 180
+Cg3 g3 0 19p
+Cm3 g3 r3 2.3p
+Vsens3 r3 m3 0
+M3 m3 g3 0 0 fet W=10u L=10u
+Rpu3 v r3 1485
+Ri3 v r3 10000
+Cr3 r3 0 43.1p
+Sgpio3 r3 0 p3 0 od
+.save I(Vsens3) V(r3) V(q3) V(g3)
+.meas tran pic3 MAX V(r3) FROM 3.2u TO 5.9u
+.meas tran avant3 MAX V(r3) FROM 0 TO 2.99u
+.meas tran retour3 FIND V(r3) AT=19.9u
+.meas tran courant3 MAX I(Vsens3) FROM 3.2u TO 5.9u
+Vpin4 p4 0 PWL(0 1 4u 1 4.002u 0 20u 0 20.002u 1)
+Vq4 y4 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl4 c4 0 PWL(0 1 3.2u 1 3.202u 1 6u 1 6.002u 1)
+Sa4 y4 q4 c4 0 od
+Rq4 q4 0 4747
+Cq4 q4 0 60p
+Sq4 un z4 q4 0 seuil
+Rz4 z4 0 100k
+Bdrv4 d4 0 V=2.784*(1-V(z4))
+Rg4 d4 g4 180
+Cg4 g4 0 19p
+Cm4 g4 r4 2.3p
+Vsens4 r4 m4 0
+M4 m4 g4 0 0 fet W=10u L=10u
+Rpu4 v r4 1485
+Ri4 v r4 10000
+Cr4 r4 0 513.1p
+Sgpio4 r4 0 p4 0 od
+.save I(Vsens4) V(r4) V(q4) V(g4)
+.meas tran pic4 MAX V(r4) FROM 3.2u TO 5.9u
+.meas tran avant4 MAX V(r4) FROM 0 TO 2.99u
+.meas tran retour4 FIND V(r4) AT=19.9u
+.meas tran courant4 MAX I(Vsens4) FROM 3.2u TO 5.9u
+.meas tran haut4 WHEN V(r4)=2.3072 RISE=1
+.meas tran bas4 WHEN V(r4)=.4 FALL=1
+Vpin5 p5 0 PWL(0 1 3.2u 1 3.202u 0)
+Vq5 y5 0 PWL(0 0 3u 0 3.002u 0 6u 0 6.002u 0)
+Vctl5 c5 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa5 y5 q5 c5 0 od
+Rq5 q5 0 4747
+Cq5 q5 0 60p
+Sq5 un z5 q5 0 seuil
+Rz5 z5 0 100k
+Bdrv5 d5 0 V=2.784*(1-V(z5))
+Rg5 d5 g5 180
+Cg5 g5 0 19p
+Cm5 g5 r5 2.3p
+Vsens5 r5 m5 0
+M5 m5 g5 0 0 fet W=10u L=10u
+Rpu5 v r5 1485
+Ri5 v r5 10000
+Cr5 r5 0 513.1p
+Sgpio5 r5 0 p5 0 od
+.save I(Vsens5) V(r5) V(q5) V(g5)
+.meas tran pic5 MAX V(r5) FROM 3.2u TO 5.9u
+.meas tran avant5 MAX V(r5) FROM 0 TO 2.99u
+.meas tran retour5 FIND V(r5) AT=19.9u
+.meas tran courant5 MAX I(Vsens5) FROM 3.2u TO 5.9u
+Vpin6 p6 0 PWL(0 1 3.2u 1 3.202u 0)
+Vq6 y6 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 0)
+Vctl6 c6 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa6 y6 q6 c6 0 od
+Rq6 q6 0 4747
+Cq6 q6 0 60p
+Sq6 un z6 q6 0 seuil
+Rz6 z6 0 100k
+Bdrv6 d6 0 V=2.784*(1-V(z6))
+Rg6 d6 g6 180
+Cg6 g6 0 19p
+Cm6 g6 r6 2.3p
+Vsens6 r6 m6 0
+M6 m6 g6 0 0 fet W=10u L=10u
+Rpu6 v r6 1485
+Ri6 v r6 10000
+Cr6 r6 0 513.1p
+Sgpio6 r6 0 p6 0 od
+.save I(Vsens6) V(r6) V(q6) V(g6)
+.meas tran pic6 MAX V(r6) FROM 3.2u TO 5.9u
+.meas tran avant6 MAX V(r6) FROM 0 TO 2.99u
+.meas tran retour6 FIND V(r6) AT=19.9u
+.meas tran courant6 MAX I(Vsens6) FROM 3.2u TO 5.9u
+Vpin7 p7 0 PWL(0 1 3.2u 1 3.202u 0)
+Vq7 y7 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl7 c7 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa7 y7 q7 c7 0 od
+Rq7 q7 0 4747
+Cq7 q7 0 60p
+Sq7 un z7 q7 0 seuil
+Rz7 z7 0 100k
+Bdrv7 d7 0 V=2.784*(1-V(z7))
+Rg7 d7 g7 180
+Cg7 g7 0 19p
+Cm7 g7 r7 2.3p
+Vsens7 r7 m7 0
+M7 m7 g7 0 0 fet W=10u L=10u
+Rpu7 v r7 1485
+Ri7 v r7 10000
+Cr7 r7 0 513.1p
+Sgpio7 r7 0 p7 0 od
+.save I(Vsens7) V(r7) V(q7) V(g7)
+.meas tran pic7 MAX V(r7) FROM 3.2u TO 5.9u
+.meas tran avant7 MAX V(r7) FROM 0 TO 2.99u
+.meas tran retour7 FIND V(r7) AT=19.9u
+.meas tran courant7 MAX I(Vsens7) FROM 3.2u TO 5.9u
+Vpin8 p8 0 PWL(0 1 4u 1 4.002u 0 20u 0 20.002u 1)
+Vq8 y8 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl8 c8 0 PWL(0 1 3.2u 1 3.202u 1 6u 1 6.002u 1)
+Sa8 y8 q8 c8 0 od
+Rq8 q8 0 4747
+Cq8 q8 0 60p
+Sq8 un z8 q8 0 seuil
+Rz8 z8 0 100k
+Bdrv8 d8 0 V=2.784*(1-V(z8))
+Rg8 d8 g8 180
+Cg8 g8 0 19p
+Cm8 g8 r8 2.3p
+Vsens8 r8 m8 0
+M8 m8 g8 0 0 fet W=10u L=10u
+Rpu8 v r8 1485
+Ri8 v r8 10000
+Cr8 r8 0 2243.1p
+Sgpio8 r8 0 p8 0 od
+.save I(Vsens8) V(r8) V(q8) V(g8)
+.meas tran pic8 MAX V(r8) FROM 3.2u TO 5.9u
+.meas tran avant8 MAX V(r8) FROM 0 TO 2.99u
+.meas tran retour8 FIND V(r8) AT=19.9u
+.meas tran courant8 MAX I(Vsens8) FROM 3.2u TO 5.9u
+.meas tran haut8 WHEN V(r8)=2.3072 RISE=1
+.meas tran bas8 WHEN V(r8)=.4 FALL=1
+Vpin9 p9 0 PWL(0 1 3.2u 1 3.202u 0)
+Vq9 y9 0 PWL(0 0 3u 0 3.002u 0 6u 0 6.002u 0)
+Vctl9 c9 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa9 y9 q9 c9 0 od
+Rq9 q9 0 4747
+Cq9 q9 0 60p
+Sq9 un z9 q9 0 seuil
+Rz9 z9 0 100k
+Bdrv9 d9 0 V=2.784*(1-V(z9))
+Rg9 d9 g9 180
+Cg9 g9 0 19p
+Cm9 g9 r9 2.3p
+Vsens9 r9 m9 0
+M9 m9 g9 0 0 fet W=10u L=10u
+Rpu9 v r9 1485
+Ri9 v r9 10000
+Cr9 r9 0 2243.1p
+Sgpio9 r9 0 p9 0 od
+.save I(Vsens9) V(r9) V(q9) V(g9)
+.meas tran pic9 MAX V(r9) FROM 3.2u TO 5.9u
+.meas tran avant9 MAX V(r9) FROM 0 TO 2.99u
+.meas tran retour9 FIND V(r9) AT=19.9u
+.meas tran courant9 MAX I(Vsens9) FROM 3.2u TO 5.9u
+Vpin10 p10 0 PWL(0 1 3.2u 1 3.202u 0)
+Vq10 y10 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 0)
+Vctl10 c10 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa10 y10 q10 c10 0 od
+Rq10 q10 0 4747
+Cq10 q10 0 60p
+Sq10 un z10 q10 0 seuil
+Rz10 z10 0 100k
+Bdrv10 d10 0 V=2.784*(1-V(z10))
+Rg10 d10 g10 180
+Cg10 g10 0 19p
+Cm10 g10 r10 2.3p
+Vsens10 r10 m10 0
+M10 m10 g10 0 0 fet W=10u L=10u
+Rpu10 v r10 1485
+Ri10 v r10 10000
+Cr10 r10 0 2243.1p
+Sgpio10 r10 0 p10 0 od
+.save I(Vsens10) V(r10) V(q10) V(g10)
+.meas tran pic10 MAX V(r10) FROM 3.2u TO 5.9u
+.meas tran avant10 MAX V(r10) FROM 0 TO 2.99u
+.meas tran retour10 FIND V(r10) AT=19.9u
+.meas tran courant10 MAX I(Vsens10) FROM 3.2u TO 5.9u
+Vpin11 p11 0 PWL(0 1 3.2u 1 3.202u 0)
+Vq11 y11 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl11 c11 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa11 y11 q11 c11 0 od
+Rq11 q11 0 4747
+Cq11 q11 0 60p
+Sq11 un z11 q11 0 seuil
+Rz11 z11 0 100k
+Bdrv11 d11 0 V=2.784*(1-V(z11))
+Rg11 d11 g11 180
+Cg11 g11 0 19p
+Cm11 g11 r11 2.3p
+Vsens11 r11 m11 0
+M11 m11 g11 0 0 fet W=10u L=10u
+Rpu11 v r11 1485
+Ri11 v r11 10000
+Cr11 r11 0 2243.1p
+Sgpio11 r11 0 p11 0 od
+.save I(Vsens11) V(r11) V(q11) V(g11)
+.meas tran pic11 MAX V(r11) FROM 3.2u TO 5.9u
+.meas tran avant11 MAX V(r11) FROM 0 TO 2.99u
+.meas tran retour11 FIND V(r11) AT=19.9u
+.meas tran courant11 MAX I(Vsens11) FROM 3.2u TO 5.9u
+Vpin12 p12 0 PWL(0 1 4u 1 4.002u 0 20u 0 20.002u 1)
+Vq12 y12 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl12 c12 0 PWL(0 1 3.2u 1 3.202u 1 6u 1 6.002u 1)
+Sa12 y12 q12 c12 0 od
+Rq12 q12 0 4747
+Cq12 q12 0 60p
+Sq12 un z12 q12 0 seuil
+Rz12 z12 0 100k
+Bdrv12 d12 0 V=2.784*(1-V(z12))
+Rg12 d12 g12 180
+Cg12 g12 0 19p
+Cm12 g12 r12 2.3p
+Vsens12 r12 m12 0
+M12 m12 g12 0 0 fet W=10u L=10u
+Rpu12 v r12 1485
+Ri12 v r12 10000
+Cr12 r12 0 4743.1p
+Sgpio12 r12 0 p12 0 od
+.save I(Vsens12) V(r12) V(q12) V(g12)
+.meas tran pic12 MAX V(r12) FROM 3.2u TO 5.9u
+.meas tran avant12 MAX V(r12) FROM 0 TO 2.99u
+.meas tran retour12 FIND V(r12) AT=19.9u
+.meas tran courant12 MAX I(Vsens12) FROM 3.2u TO 5.9u
+.meas tran haut12 WHEN V(r12)=2.3072 RISE=1
+.meas tran bas12 WHEN V(r12)=.4 FALL=1
+Vpin13 p13 0 PWL(0 1 3.2u 1 3.202u 0)
+Vq13 y13 0 PWL(0 0 3u 0 3.002u 0 6u 0 6.002u 0)
+Vctl13 c13 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa13 y13 q13 c13 0 od
+Rq13 q13 0 4747
+Cq13 q13 0 60p
+Sq13 un z13 q13 0 seuil
+Rz13 z13 0 100k
+Bdrv13 d13 0 V=2.784*(1-V(z13))
+Rg13 d13 g13 180
+Cg13 g13 0 19p
+Cm13 g13 r13 2.3p
+Vsens13 r13 m13 0
+M13 m13 g13 0 0 fet W=10u L=10u
+Rpu13 v r13 1485
+Ri13 v r13 10000
+Cr13 r13 0 4743.1p
+Sgpio13 r13 0 p13 0 od
+.save I(Vsens13) V(r13) V(q13) V(g13)
+.meas tran pic13 MAX V(r13) FROM 3.2u TO 5.9u
+.meas tran avant13 MAX V(r13) FROM 0 TO 2.99u
+.meas tran retour13 FIND V(r13) AT=19.9u
+.meas tran courant13 MAX I(Vsens13) FROM 3.2u TO 5.9u
+Vpin14 p14 0 PWL(0 1 3.2u 1 3.202u 0)
+Vq14 y14 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 0)
+Vctl14 c14 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa14 y14 q14 c14 0 od
+Rq14 q14 0 4747
+Cq14 q14 0 60p
+Sq14 un z14 q14 0 seuil
+Rz14 z14 0 100k
+Bdrv14 d14 0 V=2.784*(1-V(z14))
+Rg14 d14 g14 180
+Cg14 g14 0 19p
+Cm14 g14 r14 2.3p
+Vsens14 r14 m14 0
+M14 m14 g14 0 0 fet W=10u L=10u
+Rpu14 v r14 1485
+Ri14 v r14 10000
+Cr14 r14 0 4743.1p
+Sgpio14 r14 0 p14 0 od
+.save I(Vsens14) V(r14) V(q14) V(g14)
+.meas tran pic14 MAX V(r14) FROM 3.2u TO 5.9u
+.meas tran avant14 MAX V(r14) FROM 0 TO 2.99u
+.meas tran retour14 FIND V(r14) AT=19.9u
+.meas tran courant14 MAX I(Vsens14) FROM 3.2u TO 5.9u
+Vpin15 p15 0 PWL(0 1 3.2u 1 3.202u 0)
+Vq15 y15 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl15 c15 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa15 y15 q15 c15 0 od
+Rq15 q15 0 4747
+Cq15 q15 0 60p
+Sq15 un z15 q15 0 seuil
+Rz15 z15 0 100k
+Bdrv15 d15 0 V=2.784*(1-V(z15))
+Rg15 d15 g15 180
+Cg15 g15 0 19p
+Cm15 g15 r15 2.3p
+Vsens15 r15 m15 0
+M15 m15 g15 0 0 fet W=10u L=10u
+Rpu15 v r15 1485
+Ri15 v r15 10000
+Cr15 r15 0 4743.1p
+Sgpio15 r15 0 p15 0 od
+.save I(Vsens15) V(r15) V(q15) V(g15)
+.meas tran pic15 MAX V(r15) FROM 3.2u TO 5.9u
+.meas tran avant15 MAX V(r15) FROM 0 TO 2.99u
+.meas tran retour15 FIND V(r15) AT=19.9u
+.meas tran courant15 MAX I(Vsens15) FROM 3.2u TO 5.9u
+Vpin16 p16 0 PWL(0 1 2u 1 2.002u 0 20u 0 20.002u 1)
+Vq16 y16 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl16 c16 0 PWL(0 1 3.2u 1 3.202u 1 6u 1 6.002u 1)
+Sa16 y16 q16 c16 0 od
+Rq16 q16 0 4747
+Cq16 q16 0 60p
+Sq16 un z16 q16 0 seuil
+Rz16 z16 0 100k
+Bdrv16 d16 0 V=2.784*(1-V(z16))
+Rg16 d16 g16 180
+Cg16 g16 0 19p
+Cm16 g16 r16 2.3p
+Vsens16 r16 m16 0
+M16 m16 g16 0 0 fet W=10u L=10u
+Rpu16 v r16 1485
+Ri16 v r16 10000
+Cr16 r16 0 43.1p
+Sgpio16 r16 0 p16 0 od
+.save I(Vsens16) V(r16) V(q16) V(g16)
+.meas tran pic16 MAX V(r16) FROM 3.2u TO 5.9u
+.meas tran avant16 MAX V(r16) FROM 0 TO 2.99u
+.meas tran retour16 FIND V(r16) AT=19.9u
+.meas tran courant16 MAX I(Vsens16) FROM 3.2u TO 5.9u
+.meas tran haut16 WHEN V(r16)=2.3072 RISE=1
+.meas tran bas16 WHEN V(r16)=.4 FALL=1
+Vpin17 p17 0 PWL(0 1 2u 1 2.002u 0)
+Vq17 y17 0 PWL(0 0 3u 0 3.002u 0 6u 0 6.002u 0)
+Vctl17 c17 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa17 y17 q17 c17 0 od
+Rq17 q17 0 4747
+Cq17 q17 0 60p
+Sq17 un z17 q17 0 seuil
+Rz17 z17 0 100k
+Bdrv17 d17 0 V=2.784*(1-V(z17))
+Rg17 d17 g17 180
+Cg17 g17 0 19p
+Cm17 g17 r17 2.3p
+Vsens17 r17 m17 0
+M17 m17 g17 0 0 fet W=10u L=10u
+Rpu17 v r17 1485
+Ri17 v r17 10000
+Cr17 r17 0 43.1p
+Sgpio17 r17 0 p17 0 od
+.save I(Vsens17) V(r17) V(q17) V(g17)
+.meas tran pic17 MAX V(r17) FROM 3.2u TO 5.9u
+.meas tran avant17 MAX V(r17) FROM 0 TO 2.99u
+.meas tran retour17 FIND V(r17) AT=19.9u
+.meas tran courant17 MAX I(Vsens17) FROM 3.2u TO 5.9u
+Vpin18 p18 0 PWL(0 1 2u 1 2.002u 0)
+Vq18 y18 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 0)
+Vctl18 c18 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa18 y18 q18 c18 0 od
+Rq18 q18 0 4747
+Cq18 q18 0 60p
+Sq18 un z18 q18 0 seuil
+Rz18 z18 0 100k
+Bdrv18 d18 0 V=2.784*(1-V(z18))
+Rg18 d18 g18 180
+Cg18 g18 0 19p
+Cm18 g18 r18 2.3p
+Vsens18 r18 m18 0
+M18 m18 g18 0 0 fet W=10u L=10u
+Rpu18 v r18 1485
+Ri18 v r18 10000
+Cr18 r18 0 43.1p
+Sgpio18 r18 0 p18 0 od
+.save I(Vsens18) V(r18) V(q18) V(g18)
+.meas tran pic18 MAX V(r18) FROM 3.2u TO 5.9u
+.meas tran avant18 MAX V(r18) FROM 0 TO 2.99u
+.meas tran retour18 FIND V(r18) AT=19.9u
+.meas tran courant18 MAX I(Vsens18) FROM 3.2u TO 5.9u
+Vpin19 p19 0 PWL(0 1 2u 1 2.002u 0)
+Vq19 y19 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl19 c19 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa19 y19 q19 c19 0 od
+Rq19 q19 0 4747
+Cq19 q19 0 60p
+Sq19 un z19 q19 0 seuil
+Rz19 z19 0 100k
+Bdrv19 d19 0 V=2.784*(1-V(z19))
+Rg19 d19 g19 180
+Cg19 g19 0 19p
+Cm19 g19 r19 2.3p
+Vsens19 r19 m19 0
+M19 m19 g19 0 0 fet W=10u L=10u
+Rpu19 v r19 1485
+Ri19 v r19 10000
+Cr19 r19 0 43.1p
+Sgpio19 r19 0 p19 0 od
+.save I(Vsens19) V(r19) V(q19) V(g19)
+.meas tran pic19 MAX V(r19) FROM 3.2u TO 5.9u
+.meas tran avant19 MAX V(r19) FROM 0 TO 2.99u
+.meas tran retour19 FIND V(r19) AT=19.9u
+.meas tran courant19 MAX I(Vsens19) FROM 3.2u TO 5.9u
+Vpin20 p20 0 PWL(0 1 2u 1 2.002u 0 20u 0 20.002u 1)
+Vq20 y20 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl20 c20 0 PWL(0 1 3.2u 1 3.202u 1 6u 1 6.002u 1)
+Sa20 y20 q20 c20 0 od
+Rq20 q20 0 4747
+Cq20 q20 0 60p
+Sq20 un z20 q20 0 seuil
+Rz20 z20 0 100k
+Bdrv20 d20 0 V=2.784*(1-V(z20))
+Rg20 d20 g20 180
+Cg20 g20 0 19p
+Cm20 g20 r20 2.3p
+Vsens20 r20 m20 0
+M20 m20 g20 0 0 fet W=10u L=10u
+Rpu20 v r20 1485
+Ri20 v r20 10000
+Cr20 r20 0 513.1p
+Sgpio20 r20 0 p20 0 od
+.save I(Vsens20) V(r20) V(q20) V(g20)
+.meas tran pic20 MAX V(r20) FROM 3.2u TO 5.9u
+.meas tran avant20 MAX V(r20) FROM 0 TO 2.99u
+.meas tran retour20 FIND V(r20) AT=19.9u
+.meas tran courant20 MAX I(Vsens20) FROM 3.2u TO 5.9u
+.meas tran haut20 WHEN V(r20)=2.3072 RISE=1
+.meas tran bas20 WHEN V(r20)=.4 FALL=1
+Vpin21 p21 0 PWL(0 1 2u 1 2.002u 0)
+Vq21 y21 0 PWL(0 0 3u 0 3.002u 0 6u 0 6.002u 0)
+Vctl21 c21 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa21 y21 q21 c21 0 od
+Rq21 q21 0 4747
+Cq21 q21 0 60p
+Sq21 un z21 q21 0 seuil
+Rz21 z21 0 100k
+Bdrv21 d21 0 V=2.784*(1-V(z21))
+Rg21 d21 g21 180
+Cg21 g21 0 19p
+Cm21 g21 r21 2.3p
+Vsens21 r21 m21 0
+M21 m21 g21 0 0 fet W=10u L=10u
+Rpu21 v r21 1485
+Ri21 v r21 10000
+Cr21 r21 0 513.1p
+Sgpio21 r21 0 p21 0 od
+.save I(Vsens21) V(r21) V(q21) V(g21)
+.meas tran pic21 MAX V(r21) FROM 3.2u TO 5.9u
+.meas tran avant21 MAX V(r21) FROM 0 TO 2.99u
+.meas tran retour21 FIND V(r21) AT=19.9u
+.meas tran courant21 MAX I(Vsens21) FROM 3.2u TO 5.9u
+Vpin22 p22 0 PWL(0 1 2u 1 2.002u 0)
+Vq22 y22 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 0)
+Vctl22 c22 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa22 y22 q22 c22 0 od
+Rq22 q22 0 4747
+Cq22 q22 0 60p
+Sq22 un z22 q22 0 seuil
+Rz22 z22 0 100k
+Bdrv22 d22 0 V=2.784*(1-V(z22))
+Rg22 d22 g22 180
+Cg22 g22 0 19p
+Cm22 g22 r22 2.3p
+Vsens22 r22 m22 0
+M22 m22 g22 0 0 fet W=10u L=10u
+Rpu22 v r22 1485
+Ri22 v r22 10000
+Cr22 r22 0 513.1p
+Sgpio22 r22 0 p22 0 od
+.save I(Vsens22) V(r22) V(q22) V(g22)
+.meas tran pic22 MAX V(r22) FROM 3.2u TO 5.9u
+.meas tran avant22 MAX V(r22) FROM 0 TO 2.99u
+.meas tran retour22 FIND V(r22) AT=19.9u
+.meas tran courant22 MAX I(Vsens22) FROM 3.2u TO 5.9u
+Vpin23 p23 0 PWL(0 1 2u 1 2.002u 0)
+Vq23 y23 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl23 c23 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa23 y23 q23 c23 0 od
+Rq23 q23 0 4747
+Cq23 q23 0 60p
+Sq23 un z23 q23 0 seuil
+Rz23 z23 0 100k
+Bdrv23 d23 0 V=2.784*(1-V(z23))
+Rg23 d23 g23 180
+Cg23 g23 0 19p
+Cm23 g23 r23 2.3p
+Vsens23 r23 m23 0
+M23 m23 g23 0 0 fet W=10u L=10u
+Rpu23 v r23 1485
+Ri23 v r23 10000
+Cr23 r23 0 513.1p
+Sgpio23 r23 0 p23 0 od
+.save I(Vsens23) V(r23) V(q23) V(g23)
+.meas tran pic23 MAX V(r23) FROM 3.2u TO 5.9u
+.meas tran avant23 MAX V(r23) FROM 0 TO 2.99u
+.meas tran retour23 FIND V(r23) AT=19.9u
+.meas tran courant23 MAX I(Vsens23) FROM 3.2u TO 5.9u
+Vpin24 p24 0 PWL(0 1 2u 1 2.002u 0 20u 0 20.002u 1)
+Vq24 y24 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl24 c24 0 PWL(0 1 3.2u 1 3.202u 1 6u 1 6.002u 1)
+Sa24 y24 q24 c24 0 od
+Rq24 q24 0 4747
+Cq24 q24 0 60p
+Sq24 un z24 q24 0 seuil
+Rz24 z24 0 100k
+Bdrv24 d24 0 V=2.784*(1-V(z24))
+Rg24 d24 g24 180
+Cg24 g24 0 19p
+Cm24 g24 r24 2.3p
+Vsens24 r24 m24 0
+M24 m24 g24 0 0 fet W=10u L=10u
+Rpu24 v r24 1485
+Ri24 v r24 10000
+Cr24 r24 0 2243.1p
+Sgpio24 r24 0 p24 0 od
+.save I(Vsens24) V(r24) V(q24) V(g24)
+.meas tran pic24 MAX V(r24) FROM 3.2u TO 5.9u
+.meas tran avant24 MAX V(r24) FROM 0 TO 2.99u
+.meas tran retour24 FIND V(r24) AT=19.9u
+.meas tran courant24 MAX I(Vsens24) FROM 3.2u TO 5.9u
+.meas tran haut24 WHEN V(r24)=2.3072 RISE=1
+.meas tran bas24 WHEN V(r24)=.4 FALL=1
+Vpin25 p25 0 PWL(0 1 2u 1 2.002u 0)
+Vq25 y25 0 PWL(0 0 3u 0 3.002u 0 6u 0 6.002u 0)
+Vctl25 c25 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa25 y25 q25 c25 0 od
+Rq25 q25 0 4747
+Cq25 q25 0 60p
+Sq25 un z25 q25 0 seuil
+Rz25 z25 0 100k
+Bdrv25 d25 0 V=2.784*(1-V(z25))
+Rg25 d25 g25 180
+Cg25 g25 0 19p
+Cm25 g25 r25 2.3p
+Vsens25 r25 m25 0
+M25 m25 g25 0 0 fet W=10u L=10u
+Rpu25 v r25 1485
+Ri25 v r25 10000
+Cr25 r25 0 2243.1p
+Sgpio25 r25 0 p25 0 od
+.save I(Vsens25) V(r25) V(q25) V(g25)
+.meas tran pic25 MAX V(r25) FROM 3.2u TO 5.9u
+.meas tran avant25 MAX V(r25) FROM 0 TO 2.99u
+.meas tran retour25 FIND V(r25) AT=19.9u
+.meas tran courant25 MAX I(Vsens25) FROM 3.2u TO 5.9u
+Vpin26 p26 0 PWL(0 1 2u 1 2.002u 0)
+Vq26 y26 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 0)
+Vctl26 c26 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa26 y26 q26 c26 0 od
+Rq26 q26 0 4747
+Cq26 q26 0 60p
+Sq26 un z26 q26 0 seuil
+Rz26 z26 0 100k
+Bdrv26 d26 0 V=2.784*(1-V(z26))
+Rg26 d26 g26 180
+Cg26 g26 0 19p
+Cm26 g26 r26 2.3p
+Vsens26 r26 m26 0
+M26 m26 g26 0 0 fet W=10u L=10u
+Rpu26 v r26 1485
+Ri26 v r26 10000
+Cr26 r26 0 2243.1p
+Sgpio26 r26 0 p26 0 od
+.save I(Vsens26) V(r26) V(q26) V(g26)
+.meas tran pic26 MAX V(r26) FROM 3.2u TO 5.9u
+.meas tran avant26 MAX V(r26) FROM 0 TO 2.99u
+.meas tran retour26 FIND V(r26) AT=19.9u
+.meas tran courant26 MAX I(Vsens26) FROM 3.2u TO 5.9u
+Vpin27 p27 0 PWL(0 1 2u 1 2.002u 0)
+Vq27 y27 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl27 c27 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa27 y27 q27 c27 0 od
+Rq27 q27 0 4747
+Cq27 q27 0 60p
+Sq27 un z27 q27 0 seuil
+Rz27 z27 0 100k
+Bdrv27 d27 0 V=2.784*(1-V(z27))
+Rg27 d27 g27 180
+Cg27 g27 0 19p
+Cm27 g27 r27 2.3p
+Vsens27 r27 m27 0
+M27 m27 g27 0 0 fet W=10u L=10u
+Rpu27 v r27 1485
+Ri27 v r27 10000
+Cr27 r27 0 2243.1p
+Sgpio27 r27 0 p27 0 od
+.save I(Vsens27) V(r27) V(q27) V(g27)
+.meas tran pic27 MAX V(r27) FROM 3.2u TO 5.9u
+.meas tran avant27 MAX V(r27) FROM 0 TO 2.99u
+.meas tran retour27 FIND V(r27) AT=19.9u
+.meas tran courant27 MAX I(Vsens27) FROM 3.2u TO 5.9u
+Vpin28 p28 0 PWL(0 1 2u 1 2.002u 0 20u 0 20.002u 1)
+Vq28 y28 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl28 c28 0 PWL(0 1 3.2u 1 3.202u 1 6u 1 6.002u 1)
+Sa28 y28 q28 c28 0 od
+Rq28 q28 0 4747
+Cq28 q28 0 60p
+Sq28 un z28 q28 0 seuil
+Rz28 z28 0 100k
+Bdrv28 d28 0 V=2.784*(1-V(z28))
+Rg28 d28 g28 180
+Cg28 g28 0 19p
+Cm28 g28 r28 2.3p
+Vsens28 r28 m28 0
+M28 m28 g28 0 0 fet W=10u L=10u
+Rpu28 v r28 1485
+Ri28 v r28 10000
+Cr28 r28 0 4743.1p
+Sgpio28 r28 0 p28 0 od
+.save I(Vsens28) V(r28) V(q28) V(g28)
+.meas tran pic28 MAX V(r28) FROM 3.2u TO 5.9u
+.meas tran avant28 MAX V(r28) FROM 0 TO 2.99u
+.meas tran retour28 FIND V(r28) AT=19.9u
+.meas tran courant28 MAX I(Vsens28) FROM 3.2u TO 5.9u
+.meas tran haut28 WHEN V(r28)=2.3072 RISE=1
+.meas tran bas28 WHEN V(r28)=.4 FALL=1
+Vpin29 p29 0 PWL(0 1 2u 1 2.002u 0)
+Vq29 y29 0 PWL(0 0 3u 0 3.002u 0 6u 0 6.002u 0)
+Vctl29 c29 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa29 y29 q29 c29 0 od
+Rq29 q29 0 4747
+Cq29 q29 0 60p
+Sq29 un z29 q29 0 seuil
+Rz29 z29 0 100k
+Bdrv29 d29 0 V=2.784*(1-V(z29))
+Rg29 d29 g29 180
+Cg29 g29 0 19p
+Cm29 g29 r29 2.3p
+Vsens29 r29 m29 0
+M29 m29 g29 0 0 fet W=10u L=10u
+Rpu29 v r29 1485
+Ri29 v r29 10000
+Cr29 r29 0 4743.1p
+Sgpio29 r29 0 p29 0 od
+.save I(Vsens29) V(r29) V(q29) V(g29)
+.meas tran pic29 MAX V(r29) FROM 3.2u TO 5.9u
+.meas tran avant29 MAX V(r29) FROM 0 TO 2.99u
+.meas tran retour29 FIND V(r29) AT=19.9u
+.meas tran courant29 MAX I(Vsens29) FROM 3.2u TO 5.9u
+Vpin30 p30 0 PWL(0 1 2u 1 2.002u 0)
+Vq30 y30 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 0)
+Vctl30 c30 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa30 y30 q30 c30 0 od
+Rq30 q30 0 4747
+Cq30 q30 0 60p
+Sq30 un z30 q30 0 seuil
+Rz30 z30 0 100k
+Bdrv30 d30 0 V=2.784*(1-V(z30))
+Rg30 d30 g30 180
+Cg30 g30 0 19p
+Cm30 g30 r30 2.3p
+Vsens30 r30 m30 0
+M30 m30 g30 0 0 fet W=10u L=10u
+Rpu30 v r30 1485
+Ri30 v r30 10000
+Cr30 r30 0 4743.1p
+Sgpio30 r30 0 p30 0 od
+.save I(Vsens30) V(r30) V(q30) V(g30)
+.meas tran pic30 MAX V(r30) FROM 3.2u TO 5.9u
+.meas tran avant30 MAX V(r30) FROM 0 TO 2.99u
+.meas tran retour30 FIND V(r30) AT=19.9u
+.meas tran courant30 MAX I(Vsens30) FROM 3.2u TO 5.9u
+Vpin31 p31 0 PWL(0 1 2u 1 2.002u 0)
+Vq31 y31 0 PWL(0 0 3u 0 3.002u 3.465 6u 3.465 6.002u 3.465)
+Vctl31 c31 0 PWL(0 1 3.2u 1 3.202u 0 6u 0 6.002u 1)
+Sa31 y31 q31 c31 0 od
+Rq31 q31 0 4747
+Cq31 q31 0 60p
+Sq31 un z31 q31 0 seuil
+Rz31 z31 0 100k
+Bdrv31 d31 0 V=2.784*(1-V(z31))
+Rg31 d31 g31 180
+Cg31 g31 0 19p
+Cm31 g31 r31 2.3p
+Vsens31 r31 m31 0
+M31 m31 g31 0 0 fet W=10u L=10u
+Rpu31 v r31 1485
+Ri31 v r31 10000
+Cr31 r31 0 4743.1p
+Sgpio31 r31 0 p31 0 od
+.save I(Vsens31) V(r31) V(q31) V(g31)
+.meas tran pic31 MAX V(r31) FROM 3.2u TO 5.9u
+.meas tran avant31 MAX V(r31) FROM 0 TO 2.99u
+.meas tran retour31 FIND V(r31) AT=19.9u
+.meas tran courant31 MAX I(Vsens31) FROM 3.2u TO 5.9u
+.tran 0 23u 0 2n
+.end

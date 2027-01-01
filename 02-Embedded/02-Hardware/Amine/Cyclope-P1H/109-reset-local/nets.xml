@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/DVP.kicad_sch</source>
+    <date>2027-01-01T06:14:55+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope H109 • étude monocarte</title>
+        <company>Blind Systems</company>
+        <rev>P1H-109</rev>
+        <date/>
+        <source>DVP.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C109">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H109" part="C109_H109" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>07efd3dd-5c12-5200-b4a3-373cf387bdcb</tstamps>
+    </comp>
+    <comp ref="J0">
+      <value>INTERFACES</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H109" part="J0_H109" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ba036b39-c4f0-5b92-9600-fced068ce403</tstamps>
+    </comp>
+    <comp ref="R109">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25900</field>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H109" part="R109_H109" description=""/>
+      <property name="LCSC" value="C25900"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1138c075-bdea-50b6-a229-fbbf998f220e</tstamps>
+    </comp>
+    <comp ref="U109">
+      <value>SN74LVC1G132DCKR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-353_SC-70-5</footprint>
+      <fields>
+        <field name="LCSC">C205992</field>
+        <field name="MPN">SN74LVC1G132DCKR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-353_SC-70-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H109" part="U109_H109" description=""/>
+      <property name="LCSC" value="C205992"/>
+      <property name="MPN" value="SN74LVC1G132DCKR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4024cef8-acfe-58ec-8611-d11297103f56</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="H109" part="C109_H109">
+      <fields>
+        <field name="Reference">C109</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H109" part="J0_H109">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">INTERFACES</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="DOVDD" type="power_out"/>
+        <pin num="2" name="GND" type="power_out"/>
+        <pin num="3" name="EN_CORE" type="output"/>
+        <pin num="4" name="Q2" type="output"/>
+        <pin num="5" name="KILL_LOCAL" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="H109" part="R109_H109">
+      <fields>
+        <field name="Reference">R109</field>
+        <field name="Value">4k7</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H109" part="U109_H109">
+      <fields>
+        <field name="Reference">U109</field>
+        <field name="Value">SN74LVC1G132DCKR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="input"/>
+        <pin num="2" name="B" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="H109">
+      <uri>KiCad/H109.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/DOVDD" class="Default">
+      <node ref="C109" pin="1" pintype="passive"/>
+      <node ref="J0" pin="1" pinfunction="DOVDD" pintype="power_out"/>
+      <node ref="U109" pin="5" pinfunction="VCC" pintype="power_in"/>
+    </net>
+    <net code="2" name="/EN_CORE" class="Default">
+      <node ref="J0" pin="3" pinfunction="EN_CORE" pintype="output"/>
+      <node ref="U109" pin="2" pinfunction="B" pintype="input"/>
+    </net>
+    <net code="3" name="/GND" class="Default">
+      <node ref="C109" pin="2" pintype="passive"/>
+      <node ref="J0" pin="2" pinfunction="GND" pintype="power_out"/>
+      <node ref="R109" pin="2" pintype="passive"/>
+      <node ref="U109" pin="3" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="4" name="/KILL_LOCAL" class="Default">
+      <node ref="J0" pin="5" pinfunction="KILL_LOCAL" pintype="input"/>
+      <node ref="U109" pin="4" pinfunction="Y" pintype="output"/>
+    </net>
+    <net code="5" name="/Q2" class="Default">
+      <node ref="J0" pin="4" pinfunction="Q2" pintype="output"/>
+      <node ref="R109" pin="1" pintype="passive"/>
+      <node ref="U109" pin="1" pinfunction="A" pintype="input"/>
+    </net>
+  </nets>
+</export>

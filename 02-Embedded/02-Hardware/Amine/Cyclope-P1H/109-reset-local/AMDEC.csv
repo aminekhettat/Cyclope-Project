@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;V33 absent et DOVDD présent;Courant vers GPIO12 ou SCCB;Caractériser les injections H107 indépendamment du maintien de RESETB;Ouvert
+F4;GPIO12 se relâche avant KILL_LOCAL;Impulsion sur RESETB et OE vidéo;Essayer un effacement mémorisé avant la libération de la broche;Ouvert
+F7;Filtre chargé lors de la perte de GPIO12;Remontée parasite et impulsion de courant;Écarter le filtre seul et mesurer simultanément RESETB et OE;Ouvert
+F9;EN_CORE et Q2 restent hauts;Absence de repli local;Vérifier effacement réel et défaut de sortie coincée;Ouvert
+F18;Réapparition de Q2 sans nouvel ordre;Libération sans deux fronts;Vérifier la remise à zéro indépendante des deux bascules lors des pannes;Ouvert

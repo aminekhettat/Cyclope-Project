@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H109 · Maintien local du reset caméra](../109-reset-local/README.md)** · La porte tient le reset déjà inhibé. Le relais après libération de GPIO12 et la reprise de Q2 restent ouverts. Filtre RC écarté.
+
 **[H108 · Comparaison V33 et DOVDD](../108-comparaison-rails/README.md)** · Le comparateur réduit le courant de retour, mais la coupure reste tardive et RESETB peut remonter. Variante écartée.
 
 **[H107 · Isolation des commandes caméra](../107-isolation-commandes/README.md)** · Le délai de détection laisse passer un courant en panne rapide. RESETB reste à sécuriser. Aucun ajout produit.

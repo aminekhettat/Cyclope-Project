@@ -1,0 +1,1754 @@
+* H109 local Schmitt NAND versus direct complementary output
+.options reltol=.0005 method=gear
+.model od SW(Ron=65 Roff=1G Vt=.5)
+Vun un 0 1
+Vch ch 0 PWL(0 1 1u 1 1.002u 0 4u 0 4.002u 1)
+Vpin pin 0 PWL(0 1 1u 1 1.002u 0)
+Vback back 0 PWL(0 0 4u 0 4.002u 1)
+Voff off 0 PWL(0 1 1u 1 1.012u 0)
+.model fet0 NMOS(Level=1 Vto=0.45 Kp=1.2 Rs=.25 Rd=.25 Is=1p)
+.model seuil0 SW(Ron=1 Roff=1G Vt=1.55 Vh=0.39)
+.model fet1 NMOS(Level=1 Vto=0.95 Kp=0.65 Rs=.25 Rd=.25 Is=1p)
+.model seuil1 SW(Ron=1 Roff=1G Vt=1.225 Vh=0.645)
+Vio0 v0 0 2.716
+Vini0 ini0 0 0
+Vfin0 fin0 0 0
+Sa0 ini0 q0 pin 0 od
+Sb0 fin0 q0 back 0 od
+Rq0 q0 0 4653
+Cq0 q0 0 15p
+Sq0 un z0 q0 0 seuil0
+Rz0 z0 0 100k
+Bdrv0 d0 0 V=3.3*(1*V(pin)+V(back))
+Rg0 d0 g0 60
+Cg0 g0 0 19p
+Cm0 g0 r0 2.3p
+M0 r0 g0 0 0 fet0 W=1u L=1u
+Rpu0 v0 r0 1515
+Ri0 v0 r0 100000
+Cr0 r0 0 153.1p
+Sgpio0 r0 0 0 0 od
+.save V(r0) V(g0) V(q0)
+.meas tran avant0 FIND V(r0) AT=.99u
+.meas tran pic0 MAX V(r0) FROM 1u TO 3.99u
+.meas tran creux0 MIN V(r0) FROM 1u TO 3.99u
+.meas tran bas0 FIND V(r0) AT=3.99u
+.meas tran apres0 FIND V(r0) AT=4.9u
+Vio1 v1 0 2.716
+Vini1 ini1 0 0
+Vfin1 fin1 0 0
+Sa1 ini1 q1 pin 0 od
+Sb1 fin1 q1 back 0 od
+Rq1 q1 0 4653
+Cq1 q1 0 15p
+Sq1 un z1 q1 0 seuil0
+Rz1 z1 0 100k
+Bdrv1 d1 0 V=3.3*(1*V(pin)+V(back))
+Rg1 d1 g1 60
+Cg1 g1 0 19p
+Cm1 g1 r1 2.3p
+M1 r1 g1 0 0 fet0 W=1u L=1u
+Rpu1 v1 r1 1515
+Ri1 v1 r1 100000
+Cr1 r1 0 623.1p
+Sgpio1 r1 0 0 0 od
+.save V(r1) V(g1) V(q1)
+.meas tran avant1 FIND V(r1) AT=.99u
+.meas tran pic1 MAX V(r1) FROM 1u TO 3.99u
+.meas tran creux1 MIN V(r1) FROM 1u TO 3.99u
+.meas tran bas1 FIND V(r1) AT=3.99u
+.meas tran apres1 FIND V(r1) AT=4.9u
+Vio2 v2 0 2.716
+Vini2 ini2 0 0
+Vfin2 fin2 0 0
+Sa2 ini2 q2 pin 0 od
+Sb2 fin2 q2 back 0 od
+Rq2 q2 0 4653
+Cq2 q2 0 15p
+Sq2 un z2 q2 0 seuil0
+Rz2 z2 0 100k
+Bdrv2 d2 0 V=3.3*(1*V(pin)+V(back))
+Rg2 d2 g2 60
+Cg2 g2 0 19p
+Cm2 g2 r2 2.3p
+M2 r2 g2 0 0 fet0 W=1u L=1u
+Rpu2 v2 r2 1515
+Ri2 v2 r2 100000
+Cr2 r2 0 2353.1p
+Sgpio2 r2 0 0 0 od
+.save V(r2) V(g2) V(q2)
+.meas tran avant2 FIND V(r2) AT=.99u
+.meas tran pic2 MAX V(r2) FROM 1u TO 3.99u
+.meas tran creux2 MIN V(r2) FROM 1u TO 3.99u
+.meas tran bas2 FIND V(r2) AT=3.99u
+.meas tran apres2 FIND V(r2) AT=4.9u
+Vio3 v3 0 2.884
+Vini3 ini3 0 0
+Vfin3 fin3 0 0
+Sa3 ini3 q3 pin 0 od
+Sb3 fin3 q3 back 0 od
+Rq3 q3 0 4747
+Cq3 q3 0 60p
+Sq3 un z3 q3 0 seuil1
+Rz3 z3 0 100k
+Bdrv3 d3 0 V=3.3*(1*V(pin)+V(back))
+Rg3 d3 g3 180
+Cg3 g3 0 19p
+Cm3 g3 r3 2.3p
+M3 r3 g3 0 0 fet1 W=1u L=1u
+Rpu3 v3 r3 1485
+Ri3 v3 r3 10000
+Cr3 r3 0 43.1p
+Sgpio3 r3 0 0 0 od
+.save V(r3) V(g3) V(q3)
+.meas tran avant3 FIND V(r3) AT=.99u
+.meas tran pic3 MAX V(r3) FROM 1u TO 3.99u
+.meas tran creux3 MIN V(r3) FROM 1u TO 3.99u
+.meas tran bas3 FIND V(r3) AT=3.99u
+.meas tran apres3 FIND V(r3) AT=4.9u
+Vio4 v4 0 2.884
+Vini4 ini4 0 0
+Vfin4 fin4 0 0
+Sa4 ini4 q4 pin 0 od
+Sb4 fin4 q4 back 0 od
+Rq4 q4 0 4747
+Cq4 q4 0 60p
+Sq4 un z4 q4 0 seuil1
+Rz4 z4 0 100k
+Bdrv4 d4 0 V=3.3*(1*V(pin)+V(back))
+Rg4 d4 g4 180
+Cg4 g4 0 19p
+Cm4 g4 r4 2.3p
+M4 r4 g4 0 0 fet1 W=1u L=1u
+Rpu4 v4 r4 1485
+Ri4 v4 r4 10000
+Cr4 r4 0 513.1p
+Sgpio4 r4 0 0 0 od
+.save V(r4) V(g4) V(q4)
+.meas tran avant4 FIND V(r4) AT=.99u
+.meas tran pic4 MAX V(r4) FROM 1u TO 3.99u
+.meas tran creux4 MIN V(r4) FROM 1u TO 3.99u
+.meas tran bas4 FIND V(r4) AT=3.99u
+.meas tran apres4 FIND V(r4) AT=4.9u
+Vio5 v5 0 2.884
+Vini5 ini5 0 0
+Vfin5 fin5 0 0
+Sa5 ini5 q5 pin 0 od
+Sb5 fin5 q5 back 0 od
+Rq5 q5 0 4747
+Cq5 q5 0 60p
+Sq5 un z5 q5 0 seuil1
+Rz5 z5 0 100k
+Bdrv5 d5 0 V=3.3*(1*V(pin)+V(back))
+Rg5 d5 g5 180
+Cg5 g5 0 19p
+Cm5 g5 r5 2.3p
+M5 r5 g5 0 0 fet1 W=1u L=1u
+Rpu5 v5 r5 1485
+Ri5 v5 r5 10000
+Cr5 r5 0 2243.1p
+Sgpio5 r5 0 0 0 od
+.save V(r5) V(g5) V(q5)
+.meas tran avant5 FIND V(r5) AT=.99u
+.meas tran pic5 MAX V(r5) FROM 1u TO 3.99u
+.meas tran creux5 MIN V(r5) FROM 1u TO 3.99u
+.meas tran bas5 FIND V(r5) AT=3.99u
+.meas tran apres5 FIND V(r5) AT=4.9u
+Vio6 v6 0 2.716
+Vini6 ini6 0 3.465
+Vfin6 fin6 0 0
+Sa6 ini6 q6 pin 0 od
+Sb6 fin6 q6 back 0 od
+Rq6 q6 0 4653
+Cq6 q6 0 15p
+Sq6 un z6 q6 0 seuil0
+Rz6 z6 0 100k
+Bdrv6 d6 0 V=3.3*(0*V(pin)+V(back))
+Rg6 d6 g6 60
+Cg6 g6 0 19p
+Cm6 g6 r6 2.3p
+M6 r6 g6 0 0 fet0 W=1u L=1u
+Rpu6 v6 r6 1515
+Ri6 v6 r6 100000
+Cr6 r6 0 153.1p
+Sgpio6 r6 0 pin 0 od
+.save V(r6) V(g6) V(q6)
+.meas tran avant6 FIND V(r6) AT=.99u
+.meas tran pic6 MAX V(r6) FROM 1u TO 3.99u
+.meas tran creux6 MIN V(r6) FROM 1u TO 3.99u
+.meas tran bas6 FIND V(r6) AT=3.99u
+.meas tran apres6 FIND V(r6) AT=4.9u
+Vio7 v7 0 2.716
+Vini7 ini7 0 3.465
+Vfin7 fin7 0 0
+Sa7 ini7 q7 pin 0 od
+Sb7 fin7 q7 back 0 od
+Rq7 q7 0 4653
+Cq7 q7 0 15p
+Sq7 un z7 q7 0 seuil0
+Rz7 z7 0 100k
+Bdrv7 d7 0 V=3.3*(0*V(pin)+V(back))
+Rg7 d7 g7 60
+Cg7 g7 0 19p
+Cm7 g7 r7 2.3p
+M7 r7 g7 0 0 fet0 W=1u L=1u
+Rpu7 v7 r7 1515
+Ri7 v7 r7 100000
+Cr7 r7 0 623.1p
+Sgpio7 r7 0 pin 0 od
+.save V(r7) V(g7) V(q7)
+.meas tran avant7 FIND V(r7) AT=.99u
+.meas tran pic7 MAX V(r7) FROM 1u TO 3.99u
+.meas tran creux7 MIN V(r7) FROM 1u TO 3.99u
+.meas tran bas7 FIND V(r7) AT=3.99u
+.meas tran apres7 FIND V(r7) AT=4.9u
+Vio8 v8 0 2.716
+Vini8 ini8 0 3.465
+Vfin8 fin8 0 0
+Sa8 ini8 q8 pin 0 od
+Sb8 fin8 q8 back 0 od
+Rq8 q8 0 4653
+Cq8 q8 0 15p
+Sq8 un z8 q8 0 seuil0
+Rz8 z8 0 100k
+Bdrv8 d8 0 V=3.3*(0*V(pin)+V(back))
+Rg8 d8 g8 60
+Cg8 g8 0 19p
+Cm8 g8 r8 2.3p
+M8 r8 g8 0 0 fet0 W=1u L=1u
+Rpu8 v8 r8 1515
+Ri8 v8 r8 100000
+Cr8 r8 0 2353.1p
+Sgpio8 r8 0 pin 0 od
+.save V(r8) V(g8) V(q8)
+.meas tran avant8 FIND V(r8) AT=.99u
+.meas tran pic8 MAX V(r8) FROM 1u TO 3.99u
+.meas tran creux8 MIN V(r8) FROM 1u TO 3.99u
+.meas tran bas8 FIND V(r8) AT=3.99u
+.meas tran apres8 FIND V(r8) AT=4.9u
+Vio9 v9 0 2.884
+Vini9 ini9 0 3.465
+Vfin9 fin9 0 0
+Sa9 ini9 q9 pin 0 od
+Sb9 fin9 q9 back 0 od
+Rq9 q9 0 4747
+Cq9 q9 0 60p
+Sq9 un z9 q9 0 seuil1
+Rz9 z9 0 100k
+Bdrv9 d9 0 V=3.3*(0*V(pin)+V(back))
+Rg9 d9 g9 180
+Cg9 g9 0 19p
+Cm9 g9 r9 2.3p
+M9 r9 g9 0 0 fet1 W=1u L=1u
+Rpu9 v9 r9 1485
+Ri9 v9 r9 10000
+Cr9 r9 0 43.1p
+Sgpio9 r9 0 pin 0 od
+.save V(r9) V(g9) V(q9)
+.meas tran avant9 FIND V(r9) AT=.99u
+.meas tran pic9 MAX V(r9) FROM 1u TO 3.99u
+.meas tran creux9 MIN V(r9) FROM 1u TO 3.99u
+.meas tran bas9 FIND V(r9) AT=3.99u
+.meas tran apres9 FIND V(r9) AT=4.9u
+Vio10 v10 0 2.884
+Vini10 ini10 0 3.465
+Vfin10 fin10 0 0
+Sa10 ini10 q10 pin 0 od
+Sb10 fin10 q10 back 0 od
+Rq10 q10 0 4747
+Cq10 q10 0 60p
+Sq10 un z10 q10 0 seuil1
+Rz10 z10 0 100k
+Bdrv10 d10 0 V=3.3*(0*V(pin)+V(back))
+Rg10 d10 g10 180
+Cg10 g10 0 19p
+Cm10 g10 r10 2.3p
+M10 r10 g10 0 0 fet1 W=1u L=1u
+Rpu10 v10 r10 1485
+Ri10 v10 r10 10000
+Cr10 r10 0 513.1p
+Sgpio10 r10 0 pin 0 od
+.save V(r10) V(g10) V(q10)
+.meas tran avant10 FIND V(r10) AT=.99u
+.meas tran pic10 MAX V(r10) FROM 1u TO 3.99u
+.meas tran creux10 MIN V(r10) FROM 1u TO 3.99u
+.meas tran bas10 FIND V(r10) AT=3.99u
+.meas tran apres10 FIND V(r10) AT=4.9u
+Vio11 v11 0 2.884
+Vini11 ini11 0 3.465
+Vfin11 fin11 0 0
+Sa11 ini11 q11 pin 0 od
+Sb11 fin11 q11 back 0 od
+Rq11 q11 0 4747
+Cq11 q11 0 60p
+Sq11 un z11 q11 0 seuil1
+Rz11 z11 0 100k
+Bdrv11 d11 0 V=3.3*(0*V(pin)+V(back))
+Rg11 d11 g11 180
+Cg11 g11 0 19p
+Cm11 g11 r11 2.3p
+M11 r11 g11 0 0 fet1 W=1u L=1u
+Rpu11 v11 r11 1485
+Ri11 v11 r11 10000
+Cr11 r11 0 2243.1p
+Sgpio11 r11 0 pin 0 od
+.save V(r11) V(g11) V(q11)
+.meas tran avant11 FIND V(r11) AT=.99u
+.meas tran pic11 MAX V(r11) FROM 1u TO 3.99u
+.meas tran creux11 MIN V(r11) FROM 1u TO 3.99u
+.meas tran bas11 FIND V(r11) AT=3.99u
+.meas tran apres11 FIND V(r11) AT=4.9u
+Vio12 v12 0 2.716
+Vini12 ini12 0 3.465
+Vfin12 fin12 0 0
+Sa12 ini12 q12 pin 0 od
+Sb12 fin12 q12 back 0 od
+Rq12 q12 0 4653
+Cq12 q12 0 15p
+Sq12 un z12 q12 0 seuil0
+Rz12 z12 0 100k
+Bdrv12 d12 0 V=3.3*(0*V(pin)+V(back))
+Rg12 d12 g12 60
+Cg12 g12 0 19p
+Cm12 g12 r12 2.3p
+M12 r12 g12 0 0 fet0 W=1u L=1u
+Rpu12 v12 r12 1515
+Ri12 v12 r12 100000
+Cr12 r12 0 153.1p
+Sgpio12 r12 0 0 0 od
+.save V(r12) V(g12) V(q12)
+.meas tran avant12 FIND V(r12) AT=.99u
+.meas tran pic12 MAX V(r12) FROM 1u TO 3.99u
+.meas tran creux12 MIN V(r12) FROM 1u TO 3.99u
+.meas tran bas12 FIND V(r12) AT=3.99u
+.meas tran apres12 FIND V(r12) AT=4.9u
+Vio13 v13 0 2.716
+Vini13 ini13 0 3.465
+Vfin13 fin13 0 0
+Sa13 ini13 q13 pin 0 od
+Sb13 fin13 q13 back 0 od
+Rq13 q13 0 4653
+Cq13 q13 0 15p
+Sq13 un z13 q13 0 seuil0
+Rz13 z13 0 100k
+Bdrv13 d13 0 V=3.3*(0*V(pin)+V(back))
+Rg13 d13 g13 60
+Cg13 g13 0 19p
+Cm13 g13 r13 2.3p
+M13 r13 g13 0 0 fet0 W=1u L=1u
+Rpu13 v13 r13 1515
+Ri13 v13 r13 100000
+Cr13 r13 0 623.1p
+Sgpio13 r13 0 0 0 od
+.save V(r13) V(g13) V(q13)
+.meas tran avant13 FIND V(r13) AT=.99u
+.meas tran pic13 MAX V(r13) FROM 1u TO 3.99u
+.meas tran creux13 MIN V(r13) FROM 1u TO 3.99u
+.meas tran bas13 FIND V(r13) AT=3.99u
+.meas tran apres13 FIND V(r13) AT=4.9u
+Vio14 v14 0 2.716
+Vini14 ini14 0 3.465
+Vfin14 fin14 0 0
+Sa14 ini14 q14 pin 0 od
+Sb14 fin14 q14 back 0 od
+Rq14 q14 0 4653
+Cq14 q14 0 15p
+Sq14 un z14 q14 0 seuil0
+Rz14 z14 0 100k
+Bdrv14 d14 0 V=3.3*(0*V(pin)+V(back))
+Rg14 d14 g14 60
+Cg14 g14 0 19p
+Cm14 g14 r14 2.3p
+M14 r14 g14 0 0 fet0 W=1u L=1u
+Rpu14 v14 r14 1515
+Ri14 v14 r14 100000
+Cr14 r14 0 2353.1p
+Sgpio14 r14 0 0 0 od
+.save V(r14) V(g14) V(q14)
+.meas tran avant14 FIND V(r14) AT=.99u
+.meas tran pic14 MAX V(r14) FROM 1u TO 3.99u
+.meas tran creux14 MIN V(r14) FROM 1u TO 3.99u
+.meas tran bas14 FIND V(r14) AT=3.99u
+.meas tran apres14 FIND V(r14) AT=4.9u
+Vio15 v15 0 2.884
+Vini15 ini15 0 3.465
+Vfin15 fin15 0 0
+Sa15 ini15 q15 pin 0 od
+Sb15 fin15 q15 back 0 od
+Rq15 q15 0 4747
+Cq15 q15 0 60p
+Sq15 un z15 q15 0 seuil1
+Rz15 z15 0 100k
+Bdrv15 d15 0 V=3.3*(0*V(pin)+V(back))
+Rg15 d15 g15 180
+Cg15 g15 0 19p
+Cm15 g15 r15 2.3p
+M15 r15 g15 0 0 fet1 W=1u L=1u
+Rpu15 v15 r15 1485
+Ri15 v15 r15 10000
+Cr15 r15 0 43.1p
+Sgpio15 r15 0 0 0 od
+.save V(r15) V(g15) V(q15)
+.meas tran avant15 FIND V(r15) AT=.99u
+.meas tran pic15 MAX V(r15) FROM 1u TO 3.99u
+.meas tran creux15 MIN V(r15) FROM 1u TO 3.99u
+.meas tran bas15 FIND V(r15) AT=3.99u
+.meas tran apres15 FIND V(r15) AT=4.9u
+Vio16 v16 0 2.884
+Vini16 ini16 0 3.465
+Vfin16 fin16 0 0
+Sa16 ini16 q16 pin 0 od
+Sb16 fin16 q16 back 0 od
+Rq16 q16 0 4747
+Cq16 q16 0 60p
+Sq16 un z16 q16 0 seuil1
+Rz16 z16 0 100k
+Bdrv16 d16 0 V=3.3*(0*V(pin)+V(back))
+Rg16 d16 g16 180
+Cg16 g16 0 19p
+Cm16 g16 r16 2.3p
+M16 r16 g16 0 0 fet1 W=1u L=1u
+Rpu16 v16 r16 1485
+Ri16 v16 r16 10000
+Cr16 r16 0 513.1p
+Sgpio16 r16 0 0 0 od
+.save V(r16) V(g16) V(q16)
+.meas tran avant16 FIND V(r16) AT=.99u
+.meas tran pic16 MAX V(r16) FROM 1u TO 3.99u
+.meas tran creux16 MIN V(r16) FROM 1u TO 3.99u
+.meas tran bas16 FIND V(r16) AT=3.99u
+.meas tran apres16 FIND V(r16) AT=4.9u
+Vio17 v17 0 2.884
+Vini17 ini17 0 3.465
+Vfin17 fin17 0 0
+Sa17 ini17 q17 pin 0 od
+Sb17 fin17 q17 back 0 od
+Rq17 q17 0 4747
+Cq17 q17 0 60p
+Sq17 un z17 q17 0 seuil1
+Rz17 z17 0 100k
+Bdrv17 d17 0 V=3.3*(0*V(pin)+V(back))
+Rg17 d17 g17 180
+Cg17 g17 0 19p
+Cm17 g17 r17 2.3p
+M17 r17 g17 0 0 fet1 W=1u L=1u
+Rpu17 v17 r17 1485
+Ri17 v17 r17 10000
+Cr17 r17 0 2243.1p
+Sgpio17 r17 0 0 0 od
+.save V(r17) V(g17) V(q17)
+.meas tran avant17 FIND V(r17) AT=.99u
+.meas tran pic17 MAX V(r17) FROM 1u TO 3.99u
+.meas tran creux17 MIN V(r17) FROM 1u TO 3.99u
+.meas tran bas17 FIND V(r17) AT=3.99u
+.meas tran apres17 FIND V(r17) AT=4.9u
+Vio18 v18 0 2.716
+Vini18 ini18 0 0
+Vfin18 fin18 0 0
+Sa18 ini18 q18 pin 0 od
+Sb18 fin18 q18 back 0 od
+Rq18 q18 0 4653
+Cq18 q18 0 15p
+Sq18 un z18 q18 0 seuil0
+Rz18 z18 0 100k
+Bdrv18 d18 0 V=2.616*(1-V(z18)*1)
+Rg18 d18 g18 60
+Cg18 g18 0 19p
+Cm18 g18 r18 2.3p
+M18 r18 g18 0 0 fet0 W=1u L=1u
+Rpu18 v18 r18 1515
+Ri18 v18 r18 100000
+Cr18 r18 0 153.1p
+Sgpio18 r18 0 0 0 od
+.save V(r18) V(g18) V(q18)
+.meas tran avant18 FIND V(r18) AT=.99u
+.meas tran pic18 MAX V(r18) FROM 1u TO 3.99u
+.meas tran creux18 MIN V(r18) FROM 1u TO 3.99u
+.meas tran bas18 FIND V(r18) AT=3.99u
+.meas tran apres18 FIND V(r18) AT=4.9u
+Vio19 v19 0 2.716
+Vini19 ini19 0 0
+Vfin19 fin19 0 0
+Sa19 ini19 q19 pin 0 od
+Sb19 fin19 q19 back 0 od
+Rq19 q19 0 4653
+Cq19 q19 0 15p
+Sq19 un z19 q19 0 seuil0
+Rz19 z19 0 100k
+Bdrv19 d19 0 V=2.616*(1-V(z19)*1)
+Rg19 d19 g19 60
+Cg19 g19 0 19p
+Cm19 g19 r19 2.3p
+M19 r19 g19 0 0 fet0 W=1u L=1u
+Rpu19 v19 r19 1515
+Ri19 v19 r19 100000
+Cr19 r19 0 623.1p
+Sgpio19 r19 0 0 0 od
+.save V(r19) V(g19) V(q19)
+.meas tran avant19 FIND V(r19) AT=.99u
+.meas tran pic19 MAX V(r19) FROM 1u TO 3.99u
+.meas tran creux19 MIN V(r19) FROM 1u TO 3.99u
+.meas tran bas19 FIND V(r19) AT=3.99u
+.meas tran apres19 FIND V(r19) AT=4.9u
+Vio20 v20 0 2.716
+Vini20 ini20 0 0
+Vfin20 fin20 0 0
+Sa20 ini20 q20 pin 0 od
+Sb20 fin20 q20 back 0 od
+Rq20 q20 0 4653
+Cq20 q20 0 15p
+Sq20 un z20 q20 0 seuil0
+Rz20 z20 0 100k
+Bdrv20 d20 0 V=2.616*(1-V(z20)*1)
+Rg20 d20 g20 60
+Cg20 g20 0 19p
+Cm20 g20 r20 2.3p
+M20 r20 g20 0 0 fet0 W=1u L=1u
+Rpu20 v20 r20 1515
+Ri20 v20 r20 100000
+Cr20 r20 0 2353.1p
+Sgpio20 r20 0 0 0 od
+.save V(r20) V(g20) V(q20)
+.meas tran avant20 FIND V(r20) AT=.99u
+.meas tran pic20 MAX V(r20) FROM 1u TO 3.99u
+.meas tran creux20 MIN V(r20) FROM 1u TO 3.99u
+.meas tran bas20 FIND V(r20) AT=3.99u
+.meas tran apres20 FIND V(r20) AT=4.9u
+Vio21 v21 0 2.884
+Vini21 ini21 0 0
+Vfin21 fin21 0 0
+Sa21 ini21 q21 pin 0 od
+Sb21 fin21 q21 back 0 od
+Rq21 q21 0 4747
+Cq21 q21 0 60p
+Sq21 un z21 q21 0 seuil1
+Rz21 z21 0 100k
+Bdrv21 d21 0 V=2.784*(1-V(z21)*1)
+Rg21 d21 g21 180
+Cg21 g21 0 19p
+Cm21 g21 r21 2.3p
+M21 r21 g21 0 0 fet1 W=1u L=1u
+Rpu21 v21 r21 1485
+Ri21 v21 r21 10000
+Cr21 r21 0 43.1p
+Sgpio21 r21 0 0 0 od
+.save V(r21) V(g21) V(q21)
+.meas tran avant21 FIND V(r21) AT=.99u
+.meas tran pic21 MAX V(r21) FROM 1u TO 3.99u
+.meas tran creux21 MIN V(r21) FROM 1u TO 3.99u
+.meas tran bas21 FIND V(r21) AT=3.99u
+.meas tran apres21 FIND V(r21) AT=4.9u
+Vio22 v22 0 2.884
+Vini22 ini22 0 0
+Vfin22 fin22 0 0
+Sa22 ini22 q22 pin 0 od
+Sb22 fin22 q22 back 0 od
+Rq22 q22 0 4747
+Cq22 q22 0 60p
+Sq22 un z22 q22 0 seuil1
+Rz22 z22 0 100k
+Bdrv22 d22 0 V=2.784*(1-V(z22)*1)
+Rg22 d22 g22 180
+Cg22 g22 0 19p
+Cm22 g22 r22 2.3p
+M22 r22 g22 0 0 fet1 W=1u L=1u
+Rpu22 v22 r22 1485
+Ri22 v22 r22 10000
+Cr22 r22 0 513.1p
+Sgpio22 r22 0 0 0 od
+.save V(r22) V(g22) V(q22)
+.meas tran avant22 FIND V(r22) AT=.99u
+.meas tran pic22 MAX V(r22) FROM 1u TO 3.99u
+.meas tran creux22 MIN V(r22) FROM 1u TO 3.99u
+.meas tran bas22 FIND V(r22) AT=3.99u
+.meas tran apres22 FIND V(r22) AT=4.9u
+Vio23 v23 0 2.884
+Vini23 ini23 0 0
+Vfin23 fin23 0 0
+Sa23 ini23 q23 pin 0 od
+Sb23 fin23 q23 back 0 od
+Rq23 q23 0 4747
+Cq23 q23 0 60p
+Sq23 un z23 q23 0 seuil1
+Rz23 z23 0 100k
+Bdrv23 d23 0 V=2.784*(1-V(z23)*1)
+Rg23 d23 g23 180
+Cg23 g23 0 19p
+Cm23 g23 r23 2.3p
+M23 r23 g23 0 0 fet1 W=1u L=1u
+Rpu23 v23 r23 1485
+Ri23 v23 r23 10000
+Cr23 r23 0 2243.1p
+Sgpio23 r23 0 0 0 od
+.save V(r23) V(g23) V(q23)
+.meas tran avant23 FIND V(r23) AT=.99u
+.meas tran pic23 MAX V(r23) FROM 1u TO 3.99u
+.meas tran creux23 MIN V(r23) FROM 1u TO 3.99u
+.meas tran bas23 FIND V(r23) AT=3.99u
+.meas tran apres23 FIND V(r23) AT=4.9u
+Vio24 v24 0 2.716
+Vini24 ini24 0 3.465
+Vfin24 fin24 0 0
+Sa24 ini24 q24 pin 0 od
+Sb24 fin24 q24 back 0 od
+Rq24 q24 0 4653
+Cq24 q24 0 15p
+Sq24 un z24 q24 0 seuil0
+Rz24 z24 0 100k
+Bdrv24 d24 0 V=2.616*(1-V(z24)*1)
+Rg24 d24 g24 60
+Cg24 g24 0 19p
+Cm24 g24 r24 2.3p
+M24 r24 g24 0 0 fet0 W=1u L=1u
+Rpu24 v24 r24 1515
+Ri24 v24 r24 100000
+Cr24 r24 0 153.1p
+Sgpio24 r24 0 pin 0 od
+.save V(r24) V(g24) V(q24)
+.meas tran avant24 FIND V(r24) AT=.99u
+.meas tran pic24 MAX V(r24) FROM 1u TO 3.99u
+.meas tran creux24 MIN V(r24) FROM 1u TO 3.99u
+.meas tran bas24 FIND V(r24) AT=3.99u
+.meas tran apres24 FIND V(r24) AT=4.9u
+Vio25 v25 0 2.716
+Vini25 ini25 0 3.465
+Vfin25 fin25 0 0
+Sa25 ini25 q25 pin 0 od
+Sb25 fin25 q25 back 0 od
+Rq25 q25 0 4653
+Cq25 q25 0 15p
+Sq25 un z25 q25 0 seuil0
+Rz25 z25 0 100k
+Bdrv25 d25 0 V=2.616*(1-V(z25)*1)
+Rg25 d25 g25 60
+Cg25 g25 0 19p
+Cm25 g25 r25 2.3p
+M25 r25 g25 0 0 fet0 W=1u L=1u
+Rpu25 v25 r25 1515
+Ri25 v25 r25 100000
+Cr25 r25 0 623.1p
+Sgpio25 r25 0 pin 0 od
+.save V(r25) V(g25) V(q25)
+.meas tran avant25 FIND V(r25) AT=.99u
+.meas tran pic25 MAX V(r25) FROM 1u TO 3.99u
+.meas tran creux25 MIN V(r25) FROM 1u TO 3.99u
+.meas tran bas25 FIND V(r25) AT=3.99u
+.meas tran apres25 FIND V(r25) AT=4.9u
+Vio26 v26 0 2.716
+Vini26 ini26 0 3.465
+Vfin26 fin26 0 0
+Sa26 ini26 q26 pin 0 od
+Sb26 fin26 q26 back 0 od
+Rq26 q26 0 4653
+Cq26 q26 0 15p
+Sq26 un z26 q26 0 seuil0
+Rz26 z26 0 100k
+Bdrv26 d26 0 V=2.616*(1-V(z26)*1)
+Rg26 d26 g26 60
+Cg26 g26 0 19p
+Cm26 g26 r26 2.3p
+M26 r26 g26 0 0 fet0 W=1u L=1u
+Rpu26 v26 r26 1515
+Ri26 v26 r26 100000
+Cr26 r26 0 2353.1p
+Sgpio26 r26 0 pin 0 od
+.save V(r26) V(g26) V(q26)
+.meas tran avant26 FIND V(r26) AT=.99u
+.meas tran pic26 MAX V(r26) FROM 1u TO 3.99u
+.meas tran creux26 MIN V(r26) FROM 1u TO 3.99u
+.meas tran bas26 FIND V(r26) AT=3.99u
+.meas tran apres26 FIND V(r26) AT=4.9u
+Vio27 v27 0 2.884
+Vini27 ini27 0 3.465
+Vfin27 fin27 0 0
+Sa27 ini27 q27 pin 0 od
+Sb27 fin27 q27 back 0 od
+Rq27 q27 0 4747
+Cq27 q27 0 60p
+Sq27 un z27 q27 0 seuil1
+Rz27 z27 0 100k
+Bdrv27 d27 0 V=2.784*(1-V(z27)*1)
+Rg27 d27 g27 180
+Cg27 g27 0 19p
+Cm27 g27 r27 2.3p
+M27 r27 g27 0 0 fet1 W=1u L=1u
+Rpu27 v27 r27 1485
+Ri27 v27 r27 10000
+Cr27 r27 0 43.1p
+Sgpio27 r27 0 pin 0 od
+.save V(r27) V(g27) V(q27)
+.meas tran avant27 FIND V(r27) AT=.99u
+.meas tran pic27 MAX V(r27) FROM 1u TO 3.99u
+.meas tran creux27 MIN V(r27) FROM 1u TO 3.99u
+.meas tran bas27 FIND V(r27) AT=3.99u
+.meas tran apres27 FIND V(r27) AT=4.9u
+Vio28 v28 0 2.884
+Vini28 ini28 0 3.465
+Vfin28 fin28 0 0
+Sa28 ini28 q28 pin 0 od
+Sb28 fin28 q28 back 0 od
+Rq28 q28 0 4747
+Cq28 q28 0 60p
+Sq28 un z28 q28 0 seuil1
+Rz28 z28 0 100k
+Bdrv28 d28 0 V=2.784*(1-V(z28)*1)
+Rg28 d28 g28 180
+Cg28 g28 0 19p
+Cm28 g28 r28 2.3p
+M28 r28 g28 0 0 fet1 W=1u L=1u
+Rpu28 v28 r28 1485
+Ri28 v28 r28 10000
+Cr28 r28 0 513.1p
+Sgpio28 r28 0 pin 0 od
+.save V(r28) V(g28) V(q28)
+.meas tran avant28 FIND V(r28) AT=.99u
+.meas tran pic28 MAX V(r28) FROM 1u TO 3.99u
+.meas tran creux28 MIN V(r28) FROM 1u TO 3.99u
+.meas tran bas28 FIND V(r28) AT=3.99u
+.meas tran apres28 FIND V(r28) AT=4.9u
+Vio29 v29 0 2.884
+Vini29 ini29 0 3.465
+Vfin29 fin29 0 0
+Sa29 ini29 q29 pin 0 od
+Sb29 fin29 q29 back 0 od
+Rq29 q29 0 4747
+Cq29 q29 0 60p
+Sq29 un z29 q29 0 seuil1
+Rz29 z29 0 100k
+Bdrv29 d29 0 V=2.784*(1-V(z29)*1)
+Rg29 d29 g29 180
+Cg29 g29 0 19p
+Cm29 g29 r29 2.3p
+M29 r29 g29 0 0 fet1 W=1u L=1u
+Rpu29 v29 r29 1485
+Ri29 v29 r29 10000
+Cr29 r29 0 2243.1p
+Sgpio29 r29 0 pin 0 od
+.save V(r29) V(g29) V(q29)
+.meas tran avant29 FIND V(r29) AT=.99u
+.meas tran pic29 MAX V(r29) FROM 1u TO 3.99u
+.meas tran creux29 MIN V(r29) FROM 1u TO 3.99u
+.meas tran bas29 FIND V(r29) AT=3.99u
+.meas tran apres29 FIND V(r29) AT=4.9u
+Vio30 v30 0 2.716
+Vini30 ini30 0 3.465
+Vfin30 fin30 0 0
+Sa30 ini30 q30 pin 0 od
+Sb30 fin30 q30 back 0 od
+Rq30 q30 0 4653
+Cq30 q30 0 15p
+Sq30 un z30 q30 0 seuil0
+Rz30 z30 0 100k
+Bdrv30 d30 0 V=2.616*(1-V(z30)*1)
+Rg30 d30 g30 60
+Cg30 g30 0 19p
+Cm30 g30 r30 2.3p
+M30 r30 g30 0 0 fet0 W=1u L=1u
+Rpu30 v30 r30 1515
+Ri30 v30 r30 100000
+Cr30 r30 0 153.1p
+Sgpio30 r30 0 0 0 od
+.save V(r30) V(g30) V(q30)
+.meas tran avant30 FIND V(r30) AT=.99u
+.meas tran pic30 MAX V(r30) FROM 1u TO 3.99u
+.meas tran creux30 MIN V(r30) FROM 1u TO 3.99u
+.meas tran bas30 FIND V(r30) AT=3.99u
+.meas tran apres30 FIND V(r30) AT=4.9u
+.meas tran chute30 WHEN V(r30)=.4 FALL=1
+Vio31 v31 0 2.716
+Vini31 ini31 0 3.465
+Vfin31 fin31 0 0
+Sa31 ini31 q31 pin 0 od
+Sb31 fin31 q31 back 0 od
+Rq31 q31 0 4653
+Cq31 q31 0 15p
+Sq31 un z31 q31 0 seuil0
+Rz31 z31 0 100k
+Bdrv31 d31 0 V=2.616*(1-V(z31)*1)
+Rg31 d31 g31 60
+Cg31 g31 0 19p
+Cm31 g31 r31 2.3p
+M31 r31 g31 0 0 fet0 W=1u L=1u
+Rpu31 v31 r31 1515
+Ri31 v31 r31 100000
+Cr31 r31 0 623.1p
+Sgpio31 r31 0 0 0 od
+.save V(r31) V(g31) V(q31)
+.meas tran avant31 FIND V(r31) AT=.99u
+.meas tran pic31 MAX V(r31) FROM 1u TO 3.99u
+.meas tran creux31 MIN V(r31) FROM 1u TO 3.99u
+.meas tran bas31 FIND V(r31) AT=3.99u
+.meas tran apres31 FIND V(r31) AT=4.9u
+.meas tran chute31 WHEN V(r31)=.4 FALL=1
+Vio32 v32 0 2.716
+Vini32 ini32 0 3.465
+Vfin32 fin32 0 0
+Sa32 ini32 q32 pin 0 od
+Sb32 fin32 q32 back 0 od
+Rq32 q32 0 4653
+Cq32 q32 0 15p
+Sq32 un z32 q32 0 seuil0
+Rz32 z32 0 100k
+Bdrv32 d32 0 V=2.616*(1-V(z32)*1)
+Rg32 d32 g32 60
+Cg32 g32 0 19p
+Cm32 g32 r32 2.3p
+M32 r32 g32 0 0 fet0 W=1u L=1u
+Rpu32 v32 r32 1515
+Ri32 v32 r32 100000
+Cr32 r32 0 2353.1p
+Sgpio32 r32 0 0 0 od
+.save V(r32) V(g32) V(q32)
+.meas tran avant32 FIND V(r32) AT=.99u
+.meas tran pic32 MAX V(r32) FROM 1u TO 3.99u
+.meas tran creux32 MIN V(r32) FROM 1u TO 3.99u
+.meas tran bas32 FIND V(r32) AT=3.99u
+.meas tran apres32 FIND V(r32) AT=4.9u
+.meas tran chute32 WHEN V(r32)=.4 FALL=1
+Vio33 v33 0 2.884
+Vini33 ini33 0 3.465
+Vfin33 fin33 0 0
+Sa33 ini33 q33 pin 0 od
+Sb33 fin33 q33 back 0 od
+Rq33 q33 0 4747
+Cq33 q33 0 60p
+Sq33 un z33 q33 0 seuil1
+Rz33 z33 0 100k
+Bdrv33 d33 0 V=2.784*(1-V(z33)*1)
+Rg33 d33 g33 180
+Cg33 g33 0 19p
+Cm33 g33 r33 2.3p
+M33 r33 g33 0 0 fet1 W=1u L=1u
+Rpu33 v33 r33 1485
+Ri33 v33 r33 10000
+Cr33 r33 0 43.1p
+Sgpio33 r33 0 0 0 od
+.save V(r33) V(g33) V(q33)
+.meas tran avant33 FIND V(r33) AT=.99u
+.meas tran pic33 MAX V(r33) FROM 1u TO 3.99u
+.meas tran creux33 MIN V(r33) FROM 1u TO 3.99u
+.meas tran bas33 FIND V(r33) AT=3.99u
+.meas tran apres33 FIND V(r33) AT=4.9u
+.meas tran chute33 WHEN V(r33)=.4 FALL=1
+Vio34 v34 0 2.884
+Vini34 ini34 0 3.465
+Vfin34 fin34 0 0
+Sa34 ini34 q34 pin 0 od
+Sb34 fin34 q34 back 0 od
+Rq34 q34 0 4747
+Cq34 q34 0 60p
+Sq34 un z34 q34 0 seuil1
+Rz34 z34 0 100k
+Bdrv34 d34 0 V=2.784*(1-V(z34)*1)
+Rg34 d34 g34 180
+Cg34 g34 0 19p
+Cm34 g34 r34 2.3p
+M34 r34 g34 0 0 fet1 W=1u L=1u
+Rpu34 v34 r34 1485
+Ri34 v34 r34 10000
+Cr34 r34 0 513.1p
+Sgpio34 r34 0 0 0 od
+.save V(r34) V(g34) V(q34)
+.meas tran avant34 FIND V(r34) AT=.99u
+.meas tran pic34 MAX V(r34) FROM 1u TO 3.99u
+.meas tran creux34 MIN V(r34) FROM 1u TO 3.99u
+.meas tran bas34 FIND V(r34) AT=3.99u
+.meas tran apres34 FIND V(r34) AT=4.9u
+.meas tran chute34 WHEN V(r34)=.4 FALL=1
+Vio35 v35 0 2.884
+Vini35 ini35 0 3.465
+Vfin35 fin35 0 0
+Sa35 ini35 q35 pin 0 od
+Sb35 fin35 q35 back 0 od
+Rq35 q35 0 4747
+Cq35 q35 0 60p
+Sq35 un z35 q35 0 seuil1
+Rz35 z35 0 100k
+Bdrv35 d35 0 V=2.784*(1-V(z35)*1)
+Rg35 d35 g35 180
+Cg35 g35 0 19p
+Cm35 g35 r35 2.3p
+M35 r35 g35 0 0 fet1 W=1u L=1u
+Rpu35 v35 r35 1485
+Ri35 v35 r35 10000
+Cr35 r35 0 2243.1p
+Sgpio35 r35 0 0 0 od
+.save V(r35) V(g35) V(q35)
+.meas tran avant35 FIND V(r35) AT=.99u
+.meas tran pic35 MAX V(r35) FROM 1u TO 3.99u
+.meas tran creux35 MIN V(r35) FROM 1u TO 3.99u
+.meas tran bas35 FIND V(r35) AT=3.99u
+.meas tran apres35 FIND V(r35) AT=4.9u
+.meas tran chute35 WHEN V(r35)=.4 FALL=1
+Vio36 v36 0 2.716
+Vini36 ini36 0 0
+Vfin36 fin36 0 0
+Sa36 ini36 q36 un 0 od
+Sb36 fin36 q36 0 0 od
+Rq36 q36 0 4653
+Cq36 q36 0 15p
+Sq36 un z36 q36 0 seuil0
+Rz36 z36 0 100k
+Bdrv36 d36 0 V=2.616*(1-V(z36)*V(off))
+Rg36 d36 g36 60
+Cg36 g36 0 19p
+Cm36 g36 r36 2.3p
+M36 r36 g36 0 0 fet0 W=1u L=1u
+Rpu36 v36 r36 1515
+Ri36 v36 r36 100000
+Cr36 r36 0 153.1p
+Sgpio36 r36 0 0 0 od
+.save V(r36) V(g36) V(q36)
+.meas tran avant36 FIND V(r36) AT=.99u
+.meas tran pic36 MAX V(r36) FROM 1u TO 3.99u
+.meas tran creux36 MIN V(r36) FROM 1u TO 3.99u
+.meas tran bas36 FIND V(r36) AT=3.99u
+.meas tran apres36 FIND V(r36) AT=4.9u
+Vio37 v37 0 2.716
+Vini37 ini37 0 0
+Vfin37 fin37 0 0
+Sa37 ini37 q37 un 0 od
+Sb37 fin37 q37 0 0 od
+Rq37 q37 0 4653
+Cq37 q37 0 15p
+Sq37 un z37 q37 0 seuil0
+Rz37 z37 0 100k
+Bdrv37 d37 0 V=2.616*(1-V(z37)*V(off))
+Rg37 d37 g37 60
+Cg37 g37 0 19p
+Cm37 g37 r37 2.3p
+M37 r37 g37 0 0 fet0 W=1u L=1u
+Rpu37 v37 r37 1515
+Ri37 v37 r37 100000
+Cr37 r37 0 623.1p
+Sgpio37 r37 0 0 0 od
+.save V(r37) V(g37) V(q37)
+.meas tran avant37 FIND V(r37) AT=.99u
+.meas tran pic37 MAX V(r37) FROM 1u TO 3.99u
+.meas tran creux37 MIN V(r37) FROM 1u TO 3.99u
+.meas tran bas37 FIND V(r37) AT=3.99u
+.meas tran apres37 FIND V(r37) AT=4.9u
+Vio38 v38 0 2.716
+Vini38 ini38 0 0
+Vfin38 fin38 0 0
+Sa38 ini38 q38 un 0 od
+Sb38 fin38 q38 0 0 od
+Rq38 q38 0 4653
+Cq38 q38 0 15p
+Sq38 un z38 q38 0 seuil0
+Rz38 z38 0 100k
+Bdrv38 d38 0 V=2.616*(1-V(z38)*V(off))
+Rg38 d38 g38 60
+Cg38 g38 0 19p
+Cm38 g38 r38 2.3p
+M38 r38 g38 0 0 fet0 W=1u L=1u
+Rpu38 v38 r38 1515
+Ri38 v38 r38 100000
+Cr38 r38 0 2353.1p
+Sgpio38 r38 0 0 0 od
+.save V(r38) V(g38) V(q38)
+.meas tran avant38 FIND V(r38) AT=.99u
+.meas tran pic38 MAX V(r38) FROM 1u TO 3.99u
+.meas tran creux38 MIN V(r38) FROM 1u TO 3.99u
+.meas tran bas38 FIND V(r38) AT=3.99u
+.meas tran apres38 FIND V(r38) AT=4.9u
+Vio39 v39 0 2.884
+Vini39 ini39 0 0
+Vfin39 fin39 0 0
+Sa39 ini39 q39 un 0 od
+Sb39 fin39 q39 0 0 od
+Rq39 q39 0 4747
+Cq39 q39 0 60p
+Sq39 un z39 q39 0 seuil1
+Rz39 z39 0 100k
+Bdrv39 d39 0 V=2.784*(1-V(z39)*V(off))
+Rg39 d39 g39 180
+Cg39 g39 0 19p
+Cm39 g39 r39 2.3p
+M39 r39 g39 0 0 fet1 W=1u L=1u
+Rpu39 v39 r39 1485
+Ri39 v39 r39 10000
+Cr39 r39 0 43.1p
+Sgpio39 r39 0 0 0 od
+.save V(r39) V(g39) V(q39)
+.meas tran avant39 FIND V(r39) AT=.99u
+.meas tran pic39 MAX V(r39) FROM 1u TO 3.99u
+.meas tran creux39 MIN V(r39) FROM 1u TO 3.99u
+.meas tran bas39 FIND V(r39) AT=3.99u
+.meas tran apres39 FIND V(r39) AT=4.9u
+Vio40 v40 0 2.884
+Vini40 ini40 0 0
+Vfin40 fin40 0 0
+Sa40 ini40 q40 un 0 od
+Sb40 fin40 q40 0 0 od
+Rq40 q40 0 4747
+Cq40 q40 0 60p
+Sq40 un z40 q40 0 seuil1
+Rz40 z40 0 100k
+Bdrv40 d40 0 V=2.784*(1-V(z40)*V(off))
+Rg40 d40 g40 180
+Cg40 g40 0 19p
+Cm40 g40 r40 2.3p
+M40 r40 g40 0 0 fet1 W=1u L=1u
+Rpu40 v40 r40 1485
+Ri40 v40 r40 10000
+Cr40 r40 0 513.1p
+Sgpio40 r40 0 0 0 od
+.save V(r40) V(g40) V(q40)
+.meas tran avant40 FIND V(r40) AT=.99u
+.meas tran pic40 MAX V(r40) FROM 1u TO 3.99u
+.meas tran creux40 MIN V(r40) FROM 1u TO 3.99u
+.meas tran bas40 FIND V(r40) AT=3.99u
+.meas tran apres40 FIND V(r40) AT=4.9u
+Vio41 v41 0 2.884
+Vini41 ini41 0 0
+Vfin41 fin41 0 0
+Sa41 ini41 q41 un 0 od
+Sb41 fin41 q41 0 0 od
+Rq41 q41 0 4747
+Cq41 q41 0 60p
+Sq41 un z41 q41 0 seuil1
+Rz41 z41 0 100k
+Bdrv41 d41 0 V=2.784*(1-V(z41)*V(off))
+Rg41 d41 g41 180
+Cg41 g41 0 19p
+Cm41 g41 r41 2.3p
+M41 r41 g41 0 0 fet1 W=1u L=1u
+Rpu41 v41 r41 1485
+Ri41 v41 r41 10000
+Cr41 r41 0 2243.1p
+Sgpio41 r41 0 0 0 od
+.save V(r41) V(g41) V(q41)
+.meas tran avant41 FIND V(r41) AT=.99u
+.meas tran pic41 MAX V(r41) FROM 1u TO 3.99u
+.meas tran creux41 MIN V(r41) FROM 1u TO 3.99u
+.meas tran bas41 FIND V(r41) AT=3.99u
+.meas tran apres41 FIND V(r41) AT=4.9u
+Vio42 v42 0 2.716
+Vini42 ini42 0 3.465
+Vfin42 fin42 0 0
+Sa42 ini42 q42 un 0 od
+Sb42 fin42 q42 0 0 od
+Rq42 q42 0 4653
+Cq42 q42 0 15p
+Sq42 un z42 q42 0 seuil0
+Rz42 z42 0 100k
+Bdrv42 d42 0 V=2.616*(1-V(z42)*V(off))
+Rg42 d42 g42 60
+Cg42 g42 0 19p
+Cm42 g42 r42 2.3p
+M42 r42 g42 0 0 fet0 W=1u L=1u
+Rpu42 v42 r42 1515
+Ri42 v42 r42 100000
+Cr42 r42 0 153.1p
+Sgpio42 r42 0 pin 0 od
+.save V(r42) V(g42) V(q42)
+.meas tran avant42 FIND V(r42) AT=.99u
+.meas tran pic42 MAX V(r42) FROM 1u TO 3.99u
+.meas tran creux42 MIN V(r42) FROM 1u TO 3.99u
+.meas tran bas42 FIND V(r42) AT=3.99u
+.meas tran apres42 FIND V(r42) AT=4.9u
+Vio43 v43 0 2.716
+Vini43 ini43 0 3.465
+Vfin43 fin43 0 0
+Sa43 ini43 q43 un 0 od
+Sb43 fin43 q43 0 0 od
+Rq43 q43 0 4653
+Cq43 q43 0 15p
+Sq43 un z43 q43 0 seuil0
+Rz43 z43 0 100k
+Bdrv43 d43 0 V=2.616*(1-V(z43)*V(off))
+Rg43 d43 g43 60
+Cg43 g43 0 19p
+Cm43 g43 r43 2.3p
+M43 r43 g43 0 0 fet0 W=1u L=1u
+Rpu43 v43 r43 1515
+Ri43 v43 r43 100000
+Cr43 r43 0 623.1p
+Sgpio43 r43 0 pin 0 od
+.save V(r43) V(g43) V(q43)
+.meas tran avant43 FIND V(r43) AT=.99u
+.meas tran pic43 MAX V(r43) FROM 1u TO 3.99u
+.meas tran creux43 MIN V(r43) FROM 1u TO 3.99u
+.meas tran bas43 FIND V(r43) AT=3.99u
+.meas tran apres43 FIND V(r43) AT=4.9u
+Vio44 v44 0 2.716
+Vini44 ini44 0 3.465
+Vfin44 fin44 0 0
+Sa44 ini44 q44 un 0 od
+Sb44 fin44 q44 0 0 od
+Rq44 q44 0 4653
+Cq44 q44 0 15p
+Sq44 un z44 q44 0 seuil0
+Rz44 z44 0 100k
+Bdrv44 d44 0 V=2.616*(1-V(z44)*V(off))
+Rg44 d44 g44 60
+Cg44 g44 0 19p
+Cm44 g44 r44 2.3p
+M44 r44 g44 0 0 fet0 W=1u L=1u
+Rpu44 v44 r44 1515
+Ri44 v44 r44 100000
+Cr44 r44 0 2353.1p
+Sgpio44 r44 0 pin 0 od
+.save V(r44) V(g44) V(q44)
+.meas tran avant44 FIND V(r44) AT=.99u
+.meas tran pic44 MAX V(r44) FROM 1u TO 3.99u
+.meas tran creux44 MIN V(r44) FROM 1u TO 3.99u
+.meas tran bas44 FIND V(r44) AT=3.99u
+.meas tran apres44 FIND V(r44) AT=4.9u
+Vio45 v45 0 2.884
+Vini45 ini45 0 3.465
+Vfin45 fin45 0 0
+Sa45 ini45 q45 un 0 od
+Sb45 fin45 q45 0 0 od
+Rq45 q45 0 4747
+Cq45 q45 0 60p
+Sq45 un z45 q45 0 seuil1
+Rz45 z45 0 100k
+Bdrv45 d45 0 V=2.784*(1-V(z45)*V(off))
+Rg45 d45 g45 180
+Cg45 g45 0 19p
+Cm45 g45 r45 2.3p
+M45 r45 g45 0 0 fet1 W=1u L=1u
+Rpu45 v45 r45 1485
+Ri45 v45 r45 10000
+Cr45 r45 0 43.1p
+Sgpio45 r45 0 pin 0 od
+.save V(r45) V(g45) V(q45)
+.meas tran avant45 FIND V(r45) AT=.99u
+.meas tran pic45 MAX V(r45) FROM 1u TO 3.99u
+.meas tran creux45 MIN V(r45) FROM 1u TO 3.99u
+.meas tran bas45 FIND V(r45) AT=3.99u
+.meas tran apres45 FIND V(r45) AT=4.9u
+Vio46 v46 0 2.884
+Vini46 ini46 0 3.465
+Vfin46 fin46 0 0
+Sa46 ini46 q46 un 0 od
+Sb46 fin46 q46 0 0 od
+Rq46 q46 0 4747
+Cq46 q46 0 60p
+Sq46 un z46 q46 0 seuil1
+Rz46 z46 0 100k
+Bdrv46 d46 0 V=2.784*(1-V(z46)*V(off))
+Rg46 d46 g46 180
+Cg46 g46 0 19p
+Cm46 g46 r46 2.3p
+M46 r46 g46 0 0 fet1 W=1u L=1u
+Rpu46 v46 r46 1485
+Ri46 v46 r46 10000
+Cr46 r46 0 513.1p
+Sgpio46 r46 0 pin 0 od
+.save V(r46) V(g46) V(q46)
+.meas tran avant46 FIND V(r46) AT=.99u
+.meas tran pic46 MAX V(r46) FROM 1u TO 3.99u
+.meas tran creux46 MIN V(r46) FROM 1u TO 3.99u
+.meas tran bas46 FIND V(r46) AT=3.99u
+.meas tran apres46 FIND V(r46) AT=4.9u
+Vio47 v47 0 2.884
+Vini47 ini47 0 3.465
+Vfin47 fin47 0 0
+Sa47 ini47 q47 un 0 od
+Sb47 fin47 q47 0 0 od
+Rq47 q47 0 4747
+Cq47 q47 0 60p
+Sq47 un z47 q47 0 seuil1
+Rz47 z47 0 100k
+Bdrv47 d47 0 V=2.784*(1-V(z47)*V(off))
+Rg47 d47 g47 180
+Cg47 g47 0 19p
+Cm47 g47 r47 2.3p
+M47 r47 g47 0 0 fet1 W=1u L=1u
+Rpu47 v47 r47 1485
+Ri47 v47 r47 10000
+Cr47 r47 0 2243.1p
+Sgpio47 r47 0 pin 0 od
+.save V(r47) V(g47) V(q47)
+.meas tran avant47 FIND V(r47) AT=.99u
+.meas tran pic47 MAX V(r47) FROM 1u TO 3.99u
+.meas tran creux47 MIN V(r47) FROM 1u TO 3.99u
+.meas tran bas47 FIND V(r47) AT=3.99u
+.meas tran apres47 FIND V(r47) AT=4.9u
+Vio48 v48 0 2.716
+Vini48 ini48 0 3.465
+Vfin48 fin48 0 0
+Sa48 ini48 q48 un 0 od
+Sb48 fin48 q48 0 0 od
+Rq48 q48 0 4653
+Cq48 q48 0 15p
+Sq48 un z48 q48 0 seuil0
+Rz48 z48 0 100k
+Bdrv48 d48 0 V=2.616*(1-V(z48)*V(off))
+Rg48 d48 g48 60
+Cg48 g48 0 19p
+Cm48 g48 r48 2.3p
+M48 r48 g48 0 0 fet0 W=1u L=1u
+Rpu48 v48 r48 1515
+Ri48 v48 r48 100000
+Cr48 r48 0 153.1p
+Sgpio48 r48 0 0 0 od
+.save V(r48) V(g48) V(q48)
+.meas tran avant48 FIND V(r48) AT=.99u
+.meas tran pic48 MAX V(r48) FROM 1u TO 3.99u
+.meas tran creux48 MIN V(r48) FROM 1u TO 3.99u
+.meas tran bas48 FIND V(r48) AT=3.99u
+.meas tran apres48 FIND V(r48) AT=4.9u
+.meas tran chute48 WHEN V(r48)=.4 FALL=1
+Vio49 v49 0 2.716
+Vini49 ini49 0 3.465
+Vfin49 fin49 0 0
+Sa49 ini49 q49 un 0 od
+Sb49 fin49 q49 0 0 od
+Rq49 q49 0 4653
+Cq49 q49 0 15p
+Sq49 un z49 q49 0 seuil0
+Rz49 z49 0 100k
+Bdrv49 d49 0 V=2.616*(1-V(z49)*V(off))
+Rg49 d49 g49 60
+Cg49 g49 0 19p
+Cm49 g49 r49 2.3p
+M49 r49 g49 0 0 fet0 W=1u L=1u
+Rpu49 v49 r49 1515
+Ri49 v49 r49 100000
+Cr49 r49 0 623.1p
+Sgpio49 r49 0 0 0 od
+.save V(r49) V(g49) V(q49)
+.meas tran avant49 FIND V(r49) AT=.99u
+.meas tran pic49 MAX V(r49) FROM 1u TO 3.99u
+.meas tran creux49 MIN V(r49) FROM 1u TO 3.99u
+.meas tran bas49 FIND V(r49) AT=3.99u
+.meas tran apres49 FIND V(r49) AT=4.9u
+.meas tran chute49 WHEN V(r49)=.4 FALL=1
+Vio50 v50 0 2.716
+Vini50 ini50 0 3.465
+Vfin50 fin50 0 0
+Sa50 ini50 q50 un 0 od
+Sb50 fin50 q50 0 0 od
+Rq50 q50 0 4653
+Cq50 q50 0 15p
+Sq50 un z50 q50 0 seuil0
+Rz50 z50 0 100k
+Bdrv50 d50 0 V=2.616*(1-V(z50)*V(off))
+Rg50 d50 g50 60
+Cg50 g50 0 19p
+Cm50 g50 r50 2.3p
+M50 r50 g50 0 0 fet0 W=1u L=1u
+Rpu50 v50 r50 1515
+Ri50 v50 r50 100000
+Cr50 r50 0 2353.1p
+Sgpio50 r50 0 0 0 od
+.save V(r50) V(g50) V(q50)
+.meas tran avant50 FIND V(r50) AT=.99u
+.meas tran pic50 MAX V(r50) FROM 1u TO 3.99u
+.meas tran creux50 MIN V(r50) FROM 1u TO 3.99u
+.meas tran bas50 FIND V(r50) AT=3.99u
+.meas tran apres50 FIND V(r50) AT=4.9u
+.meas tran chute50 WHEN V(r50)=.4 FALL=1
+Vio51 v51 0 2.884
+Vini51 ini51 0 3.465
+Vfin51 fin51 0 0
+Sa51 ini51 q51 un 0 od
+Sb51 fin51 q51 0 0 od
+Rq51 q51 0 4747
+Cq51 q51 0 60p
+Sq51 un z51 q51 0 seuil1
+Rz51 z51 0 100k
+Bdrv51 d51 0 V=2.784*(1-V(z51)*V(off))
+Rg51 d51 g51 180
+Cg51 g51 0 19p
+Cm51 g51 r51 2.3p
+M51 r51 g51 0 0 fet1 W=1u L=1u
+Rpu51 v51 r51 1485
+Ri51 v51 r51 10000
+Cr51 r51 0 43.1p
+Sgpio51 r51 0 0 0 od
+.save V(r51) V(g51) V(q51)
+.meas tran avant51 FIND V(r51) AT=.99u
+.meas tran pic51 MAX V(r51) FROM 1u TO 3.99u
+.meas tran creux51 MIN V(r51) FROM 1u TO 3.99u
+.meas tran bas51 FIND V(r51) AT=3.99u
+.meas tran apres51 FIND V(r51) AT=4.9u
+.meas tran chute51 WHEN V(r51)=.4 FALL=1
+Vio52 v52 0 2.884
+Vini52 ini52 0 3.465
+Vfin52 fin52 0 0
+Sa52 ini52 q52 un 0 od
+Sb52 fin52 q52 0 0 od
+Rq52 q52 0 4747
+Cq52 q52 0 60p
+Sq52 un z52 q52 0 seuil1
+Rz52 z52 0 100k
+Bdrv52 d52 0 V=2.784*(1-V(z52)*V(off))
+Rg52 d52 g52 180
+Cg52 g52 0 19p
+Cm52 g52 r52 2.3p
+M52 r52 g52 0 0 fet1 W=1u L=1u
+Rpu52 v52 r52 1485
+Ri52 v52 r52 10000
+Cr52 r52 0 513.1p
+Sgpio52 r52 0 0 0 od
+.save V(r52) V(g52) V(q52)
+.meas tran avant52 FIND V(r52) AT=.99u
+.meas tran pic52 MAX V(r52) FROM 1u TO 3.99u
+.meas tran creux52 MIN V(r52) FROM 1u TO 3.99u
+.meas tran bas52 FIND V(r52) AT=3.99u
+.meas tran apres52 FIND V(r52) AT=4.9u
+.meas tran chute52 WHEN V(r52)=.4 FALL=1
+Vio53 v53 0 2.884
+Vini53 ini53 0 3.465
+Vfin53 fin53 0 0
+Sa53 ini53 q53 un 0 od
+Sb53 fin53 q53 0 0 od
+Rq53 q53 0 4747
+Cq53 q53 0 60p
+Sq53 un z53 q53 0 seuil1
+Rz53 z53 0 100k
+Bdrv53 d53 0 V=2.784*(1-V(z53)*V(off))
+Rg53 d53 g53 180
+Cg53 g53 0 19p
+Cm53 g53 r53 2.3p
+M53 r53 g53 0 0 fet1 W=1u L=1u
+Rpu53 v53 r53 1485
+Ri53 v53 r53 10000
+Cr53 r53 0 2243.1p
+Sgpio53 r53 0 0 0 od
+.save V(r53) V(g53) V(q53)
+.meas tran avant53 FIND V(r53) AT=.99u
+.meas tran pic53 MAX V(r53) FROM 1u TO 3.99u
+.meas tran creux53 MIN V(r53) FROM 1u TO 3.99u
+.meas tran bas53 FIND V(r53) AT=3.99u
+.meas tran apres53 FIND V(r53) AT=4.9u
+.meas tran chute53 WHEN V(r53)=.4 FALL=1
+Vio54 v54 0 2.716
+Vini54 ini54 0 0
+Vfin54 fin54 0 0
+Sa54 ini54 q54 un 0 od
+Sb54 fin54 q54 back 0 od
+Rq54 q54 0 4653
+Cq54 q54 0 15p
+Sq54 un z54 q54 0 seuil0
+Rz54 z54 0 100k
+Bdrv54 d54 0 V=2.616*(1-V(z54)*1)
+Rg54 d54 g54 60
+Cg54 g54 0 19p
+Cm54 g54 r54 2.3p
+M54 r54 g54 0 0 fet0 W=1u L=1u
+Rpu54 v54 r54 1515
+Ri54 v54 r54 100000
+Cr54 r54 0 153.1p
+Sgpio54 r54 0 0 0 od
+.save V(r54) V(g54) V(q54)
+.meas tran avant54 FIND V(r54) AT=.99u
+.meas tran pic54 MAX V(r54) FROM 1u TO 3.99u
+.meas tran creux54 MIN V(r54) FROM 1u TO 3.99u
+.meas tran bas54 FIND V(r54) AT=3.99u
+.meas tran apres54 FIND V(r54) AT=4.9u
+Vio55 v55 0 2.716
+Vini55 ini55 0 0
+Vfin55 fin55 0 0
+Sa55 ini55 q55 un 0 od
+Sb55 fin55 q55 back 0 od
+Rq55 q55 0 4653
+Cq55 q55 0 15p
+Sq55 un z55 q55 0 seuil0
+Rz55 z55 0 100k
+Bdrv55 d55 0 V=2.616*(1-V(z55)*1)
+Rg55 d55 g55 60
+Cg55 g55 0 19p
+Cm55 g55 r55 2.3p
+M55 r55 g55 0 0 fet0 W=1u L=1u
+Rpu55 v55 r55 1515
+Ri55 v55 r55 100000
+Cr55 r55 0 623.1p
+Sgpio55 r55 0 0 0 od
+.save V(r55) V(g55) V(q55)
+.meas tran avant55 FIND V(r55) AT=.99u
+.meas tran pic55 MAX V(r55) FROM 1u TO 3.99u
+.meas tran creux55 MIN V(r55) FROM 1u TO 3.99u
+.meas tran bas55 FIND V(r55) AT=3.99u
+.meas tran apres55 FIND V(r55) AT=4.9u
+Vio56 v56 0 2.716
+Vini56 ini56 0 0
+Vfin56 fin56 0 0
+Sa56 ini56 q56 un 0 od
+Sb56 fin56 q56 back 0 od
+Rq56 q56 0 4653
+Cq56 q56 0 15p
+Sq56 un z56 q56 0 seuil0
+Rz56 z56 0 100k
+Bdrv56 d56 0 V=2.616*(1-V(z56)*1)
+Rg56 d56 g56 60
+Cg56 g56 0 19p
+Cm56 g56 r56 2.3p
+M56 r56 g56 0 0 fet0 W=1u L=1u
+Rpu56 v56 r56 1515
+Ri56 v56 r56 100000
+Cr56 r56 0 2353.1p
+Sgpio56 r56 0 0 0 od
+.save V(r56) V(g56) V(q56)
+.meas tran avant56 FIND V(r56) AT=.99u
+.meas tran pic56 MAX V(r56) FROM 1u TO 3.99u
+.meas tran creux56 MIN V(r56) FROM 1u TO 3.99u
+.meas tran bas56 FIND V(r56) AT=3.99u
+.meas tran apres56 FIND V(r56) AT=4.9u
+Vio57 v57 0 2.884
+Vini57 ini57 0 0
+Vfin57 fin57 0 0
+Sa57 ini57 q57 un 0 od
+Sb57 fin57 q57 back 0 od
+Rq57 q57 0 4747
+Cq57 q57 0 60p
+Sq57 un z57 q57 0 seuil1
+Rz57 z57 0 100k
+Bdrv57 d57 0 V=2.784*(1-V(z57)*1)
+Rg57 d57 g57 180
+Cg57 g57 0 19p
+Cm57 g57 r57 2.3p
+M57 r57 g57 0 0 fet1 W=1u L=1u
+Rpu57 v57 r57 1485
+Ri57 v57 r57 10000
+Cr57 r57 0 43.1p
+Sgpio57 r57 0 0 0 od
+.save V(r57) V(g57) V(q57)
+.meas tran avant57 FIND V(r57) AT=.99u
+.meas tran pic57 MAX V(r57) FROM 1u TO 3.99u
+.meas tran creux57 MIN V(r57) FROM 1u TO 3.99u
+.meas tran bas57 FIND V(r57) AT=3.99u
+.meas tran apres57 FIND V(r57) AT=4.9u
+Vio58 v58 0 2.884
+Vini58 ini58 0 0
+Vfin58 fin58 0 0
+Sa58 ini58 q58 un 0 od
+Sb58 fin58 q58 back 0 od
+Rq58 q58 0 4747
+Cq58 q58 0 60p
+Sq58 un z58 q58 0 seuil1
+Rz58 z58 0 100k
+Bdrv58 d58 0 V=2.784*(1-V(z58)*1)
+Rg58 d58 g58 180
+Cg58 g58 0 19p
+Cm58 g58 r58 2.3p
+M58 r58 g58 0 0 fet1 W=1u L=1u
+Rpu58 v58 r58 1485
+Ri58 v58 r58 10000
+Cr58 r58 0 513.1p
+Sgpio58 r58 0 0 0 od
+.save V(r58) V(g58) V(q58)
+.meas tran avant58 FIND V(r58) AT=.99u
+.meas tran pic58 MAX V(r58) FROM 1u TO 3.99u
+.meas tran creux58 MIN V(r58) FROM 1u TO 3.99u
+.meas tran bas58 FIND V(r58) AT=3.99u
+.meas tran apres58 FIND V(r58) AT=4.9u
+Vio59 v59 0 2.884
+Vini59 ini59 0 0
+Vfin59 fin59 0 0
+Sa59 ini59 q59 un 0 od
+Sb59 fin59 q59 back 0 od
+Rq59 q59 0 4747
+Cq59 q59 0 60p
+Sq59 un z59 q59 0 seuil1
+Rz59 z59 0 100k
+Bdrv59 d59 0 V=2.784*(1-V(z59)*1)
+Rg59 d59 g59 180
+Cg59 g59 0 19p
+Cm59 g59 r59 2.3p
+M59 r59 g59 0 0 fet1 W=1u L=1u
+Rpu59 v59 r59 1485
+Ri59 v59 r59 10000
+Cr59 r59 0 2243.1p
+Sgpio59 r59 0 0 0 od
+.save V(r59) V(g59) V(q59)
+.meas tran avant59 FIND V(r59) AT=.99u
+.meas tran pic59 MAX V(r59) FROM 1u TO 3.99u
+.meas tran creux59 MIN V(r59) FROM 1u TO 3.99u
+.meas tran bas59 FIND V(r59) AT=3.99u
+.meas tran apres59 FIND V(r59) AT=4.9u
+Vio60 v60 0 2.716
+Vini60 ini60 0 3.465
+Vfin60 fin60 0 3.465
+Sa60 ini60 q60 un 0 od
+Sb60 fin60 q60 back 0 od
+Rq60 q60 0 4653
+Cq60 q60 0 15p
+Sq60 un z60 q60 0 seuil0
+Rz60 z60 0 100k
+Bdrv60 d60 0 V=2.616*(1-V(z60)*1)
+Rg60 d60 g60 60
+Cg60 g60 0 19p
+Cm60 g60 r60 2.3p
+M60 r60 g60 0 0 fet0 W=1u L=1u
+Rpu60 v60 r60 1515
+Ri60 v60 r60 100000
+Cr60 r60 0 153.1p
+Sgpio60 r60 0 pin 0 od
+.save V(r60) V(g60) V(q60)
+.meas tran avant60 FIND V(r60) AT=.99u
+.meas tran pic60 MAX V(r60) FROM 1u TO 3.99u
+.meas tran creux60 MIN V(r60) FROM 1u TO 3.99u
+.meas tran bas60 FIND V(r60) AT=3.99u
+.meas tran apres60 FIND V(r60) AT=4.9u
+Vio61 v61 0 2.716
+Vini61 ini61 0 3.465
+Vfin61 fin61 0 3.465
+Sa61 ini61 q61 un 0 od
+Sb61 fin61 q61 back 0 od
+Rq61 q61 0 4653
+Cq61 q61 0 15p
+Sq61 un z61 q61 0 seuil0
+Rz61 z61 0 100k
+Bdrv61 d61 0 V=2.616*(1-V(z61)*1)
+Rg61 d61 g61 60
+Cg61 g61 0 19p
+Cm61 g61 r61 2.3p
+M61 r61 g61 0 0 fet0 W=1u L=1u
+Rpu61 v61 r61 1515
+Ri61 v61 r61 100000
+Cr61 r61 0 623.1p
+Sgpio61 r61 0 pin 0 od
+.save V(r61) V(g61) V(q61)
+.meas tran avant61 FIND V(r61) AT=.99u
+.meas tran pic61 MAX V(r61) FROM 1u TO 3.99u
+.meas tran creux61 MIN V(r61) FROM 1u TO 3.99u
+.meas tran bas61 FIND V(r61) AT=3.99u
+.meas tran apres61 FIND V(r61) AT=4.9u
+Vio62 v62 0 2.716
+Vini62 ini62 0 3.465
+Vfin62 fin62 0 3.465
+Sa62 ini62 q62 un 0 od
+Sb62 fin62 q62 back 0 od
+Rq62 q62 0 4653
+Cq62 q62 0 15p
+Sq62 un z62 q62 0 seuil0
+Rz62 z62 0 100k
+Bdrv62 d62 0 V=2.616*(1-V(z62)*1)
+Rg62 d62 g62 60
+Cg62 g62 0 19p
+Cm62 g62 r62 2.3p
+M62 r62 g62 0 0 fet0 W=1u L=1u
+Rpu62 v62 r62 1515
+Ri62 v62 r62 100000
+Cr62 r62 0 2353.1p
+Sgpio62 r62 0 pin 0 od
+.save V(r62) V(g62) V(q62)
+.meas tran avant62 FIND V(r62) AT=.99u
+.meas tran pic62 MAX V(r62) FROM 1u TO 3.99u
+.meas tran creux62 MIN V(r62) FROM 1u TO 3.99u
+.meas tran bas62 FIND V(r62) AT=3.99u
+.meas tran apres62 FIND V(r62) AT=4.9u
+Vio63 v63 0 2.884
+Vini63 ini63 0 3.465
+Vfin63 fin63 0 3.465
+Sa63 ini63 q63 un 0 od
+Sb63 fin63 q63 back 0 od
+Rq63 q63 0 4747
+Cq63 q63 0 60p
+Sq63 un z63 q63 0 seuil1
+Rz63 z63 0 100k
+Bdrv63 d63 0 V=2.784*(1-V(z63)*1)
+Rg63 d63 g63 180
+Cg63 g63 0 19p
+Cm63 g63 r63 2.3p
+M63 r63 g63 0 0 fet1 W=1u L=1u
+Rpu63 v63 r63 1485
+Ri63 v63 r63 10000
+Cr63 r63 0 43.1p
+Sgpio63 r63 0 pin 0 od
+.save V(r63) V(g63) V(q63)
+.meas tran avant63 FIND V(r63) AT=.99u
+.meas tran pic63 MAX V(r63) FROM 1u TO 3.99u
+.meas tran creux63 MIN V(r63) FROM 1u TO 3.99u
+.meas tran bas63 FIND V(r63) AT=3.99u
+.meas tran apres63 FIND V(r63) AT=4.9u
+Vio64 v64 0 2.884
+Vini64 ini64 0 3.465
+Vfin64 fin64 0 3.465
+Sa64 ini64 q64 un 0 od
+Sb64 fin64 q64 back 0 od
+Rq64 q64 0 4747
+Cq64 q64 0 60p
+Sq64 un z64 q64 0 seuil1
+Rz64 z64 0 100k
+Bdrv64 d64 0 V=2.784*(1-V(z64)*1)
+Rg64 d64 g64 180
+Cg64 g64 0 19p
+Cm64 g64 r64 2.3p
+M64 r64 g64 0 0 fet1 W=1u L=1u
+Rpu64 v64 r64 1485
+Ri64 v64 r64 10000
+Cr64 r64 0 513.1p
+Sgpio64 r64 0 pin 0 od
+.save V(r64) V(g64) V(q64)
+.meas tran avant64 FIND V(r64) AT=.99u
+.meas tran pic64 MAX V(r64) FROM 1u TO 3.99u
+.meas tran creux64 MIN V(r64) FROM 1u TO 3.99u
+.meas tran bas64 FIND V(r64) AT=3.99u
+.meas tran apres64 FIND V(r64) AT=4.9u
+Vio65 v65 0 2.884
+Vini65 ini65 0 3.465
+Vfin65 fin65 0 3.465
+Sa65 ini65 q65 un 0 od
+Sb65 fin65 q65 back 0 od
+Rq65 q65 0 4747
+Cq65 q65 0 60p
+Sq65 un z65 q65 0 seuil1
+Rz65 z65 0 100k
+Bdrv65 d65 0 V=2.784*(1-V(z65)*1)
+Rg65 d65 g65 180
+Cg65 g65 0 19p
+Cm65 g65 r65 2.3p
+M65 r65 g65 0 0 fet1 W=1u L=1u
+Rpu65 v65 r65 1485
+Ri65 v65 r65 10000
+Cr65 r65 0 2243.1p
+Sgpio65 r65 0 pin 0 od
+.save V(r65) V(g65) V(q65)
+.meas tran avant65 FIND V(r65) AT=.99u
+.meas tran pic65 MAX V(r65) FROM 1u TO 3.99u
+.meas tran creux65 MIN V(r65) FROM 1u TO 3.99u
+.meas tran bas65 FIND V(r65) AT=3.99u
+.meas tran apres65 FIND V(r65) AT=4.9u
+Vio66 v66 0 2.716
+Vini66 ini66 0 3.465
+Vfin66 fin66 0 3.465
+Sa66 ini66 q66 un 0 od
+Sb66 fin66 q66 back 0 od
+Rq66 q66 0 4653
+Cq66 q66 0 15p
+Sq66 un z66 q66 0 seuil0
+Rz66 z66 0 100k
+Bdrv66 d66 0 V=2.616*(1-V(z66)*1)
+Rg66 d66 g66 60
+Cg66 g66 0 19p
+Cm66 g66 r66 2.3p
+M66 r66 g66 0 0 fet0 W=1u L=1u
+Rpu66 v66 r66 1515
+Ri66 v66 r66 100000
+Cr66 r66 0 153.1p
+Sgpio66 r66 0 0 0 od
+.save V(r66) V(g66) V(q66)
+.meas tran avant66 FIND V(r66) AT=.99u
+.meas tran pic66 MAX V(r66) FROM 1u TO 3.99u
+.meas tran creux66 MIN V(r66) FROM 1u TO 3.99u
+.meas tran bas66 FIND V(r66) AT=3.99u
+.meas tran apres66 FIND V(r66) AT=4.9u
+Vio67 v67 0 2.716
+Vini67 ini67 0 3.465
+Vfin67 fin67 0 3.465
+Sa67 ini67 q67 un 0 od
+Sb67 fin67 q67 back 0 od
+Rq67 q67 0 4653
+Cq67 q67 0 15p
+Sq67 un z67 q67 0 seuil0
+Rz67 z67 0 100k
+Bdrv67 d67 0 V=2.616*(1-V(z67)*1)
+Rg67 d67 g67 60
+Cg67 g67 0 19p
+Cm67 g67 r67 2.3p
+M67 r67 g67 0 0 fet0 W=1u L=1u
+Rpu67 v67 r67 1515
+Ri67 v67 r67 100000
+Cr67 r67 0 623.1p
+Sgpio67 r67 0 0 0 od
+.save V(r67) V(g67) V(q67)
+.meas tran avant67 FIND V(r67) AT=.99u
+.meas tran pic67 MAX V(r67) FROM 1u TO 3.99u
+.meas tran creux67 MIN V(r67) FROM 1u TO 3.99u
+.meas tran bas67 FIND V(r67) AT=3.99u
+.meas tran apres67 FIND V(r67) AT=4.9u
+Vio68 v68 0 2.716
+Vini68 ini68 0 3.465
+Vfin68 fin68 0 3.465
+Sa68 ini68 q68 un 0 od
+Sb68 fin68 q68 back 0 od
+Rq68 q68 0 4653
+Cq68 q68 0 15p
+Sq68 un z68 q68 0 seuil0
+Rz68 z68 0 100k
+Bdrv68 d68 0 V=2.616*(1-V(z68)*1)
+Rg68 d68 g68 60
+Cg68 g68 0 19p
+Cm68 g68 r68 2.3p
+M68 r68 g68 0 0 fet0 W=1u L=1u
+Rpu68 v68 r68 1515
+Ri68 v68 r68 100000
+Cr68 r68 0 2353.1p
+Sgpio68 r68 0 0 0 od
+.save V(r68) V(g68) V(q68)
+.meas tran avant68 FIND V(r68) AT=.99u
+.meas tran pic68 MAX V(r68) FROM 1u TO 3.99u
+.meas tran creux68 MIN V(r68) FROM 1u TO 3.99u
+.meas tran bas68 FIND V(r68) AT=3.99u
+.meas tran apres68 FIND V(r68) AT=4.9u
+Vio69 v69 0 2.884
+Vini69 ini69 0 3.465
+Vfin69 fin69 0 3.465
+Sa69 ini69 q69 un 0 od
+Sb69 fin69 q69 back 0 od
+Rq69 q69 0 4747
+Cq69 q69 0 60p
+Sq69 un z69 q69 0 seuil1
+Rz69 z69 0 100k
+Bdrv69 d69 0 V=2.784*(1-V(z69)*1)
+Rg69 d69 g69 180
+Cg69 g69 0 19p
+Cm69 g69 r69 2.3p
+M69 r69 g69 0 0 fet1 W=1u L=1u
+Rpu69 v69 r69 1485
+Ri69 v69 r69 10000
+Cr69 r69 0 43.1p
+Sgpio69 r69 0 0 0 od
+.save V(r69) V(g69) V(q69)
+.meas tran avant69 FIND V(r69) AT=.99u
+.meas tran pic69 MAX V(r69) FROM 1u TO 3.99u
+.meas tran creux69 MIN V(r69) FROM 1u TO 3.99u
+.meas tran bas69 FIND V(r69) AT=3.99u
+.meas tran apres69 FIND V(r69) AT=4.9u
+Vio70 v70 0 2.884
+Vini70 ini70 0 3.465
+Vfin70 fin70 0 3.465
+Sa70 ini70 q70 un 0 od
+Sb70 fin70 q70 back 0 od
+Rq70 q70 0 4747
+Cq70 q70 0 60p
+Sq70 un z70 q70 0 seuil1
+Rz70 z70 0 100k
+Bdrv70 d70 0 V=2.784*(1-V(z70)*1)
+Rg70 d70 g70 180
+Cg70 g70 0 19p
+Cm70 g70 r70 2.3p
+M70 r70 g70 0 0 fet1 W=1u L=1u
+Rpu70 v70 r70 1485
+Ri70 v70 r70 10000
+Cr70 r70 0 513.1p
+Sgpio70 r70 0 0 0 od
+.save V(r70) V(g70) V(q70)
+.meas tran avant70 FIND V(r70) AT=.99u
+.meas tran pic70 MAX V(r70) FROM 1u TO 3.99u
+.meas tran creux70 MIN V(r70) FROM 1u TO 3.99u
+.meas tran bas70 FIND V(r70) AT=3.99u
+.meas tran apres70 FIND V(r70) AT=4.9u
+Vio71 v71 0 2.884
+Vini71 ini71 0 3.465
+Vfin71 fin71 0 3.465
+Sa71 ini71 q71 un 0 od
+Sb71 fin71 q71 back 0 od
+Rq71 q71 0 4747
+Cq71 q71 0 60p
+Sq71 un z71 q71 0 seuil1
+Rz71 z71 0 100k
+Bdrv71 d71 0 V=2.784*(1-V(z71)*1)
+Rg71 d71 g71 180
+Cg71 g71 0 19p
+Cm71 g71 r71 2.3p
+M71 r71 g71 0 0 fet1 W=1u L=1u
+Rpu71 v71 r71 1485
+Ri71 v71 r71 10000
+Cr71 r71 0 2243.1p
+Sgpio71 r71 0 0 0 od
+.save V(r71) V(g71) V(q71)
+.meas tran avant71 FIND V(r71) AT=.99u
+.meas tran pic71 MAX V(r71) FROM 1u TO 3.99u
+.meas tran creux71 MIN V(r71) FROM 1u TO 3.99u
+.meas tran bas71 FIND V(r71) AT=3.99u
+.meas tran apres71 FIND V(r71) AT=4.9u
+.tran 0 5u 0 .5n
+.end

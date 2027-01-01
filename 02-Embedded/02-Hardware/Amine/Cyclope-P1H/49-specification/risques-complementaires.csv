@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H109-1;F3;109-reset-local/AMDEC.csv;V33 absent et DOVDD présent;Ouvert
+H109-2;F4;109-reset-local/AMDEC.csv;GPIO12 se relâche avant KILL_LOCAL;Ouvert
+H109-3;F7;109-reset-local/AMDEC.csv;Filtre chargé lors de la perte de GPIO12;Ouvert
+H109-4;F9;109-reset-local/AMDEC.csv;EN_CORE et Q2 restent hauts;Ouvert
+H109-5;F18;109-reset-local/AMDEC.csv;Réapparition de Q2 sans nouvel ordre;Ouvert
 H108-1;F3;108-comparaison-rails/AMDEC.csv;Détection tardive du croisement;Ouvert
 H108-2;F4;108-comparaison-rails/AMDEC.csv;KILL retombe avant le basculement;Ouvert
 H108-3;F7;108-comparaison-rails/AMDEC.csv;Charge supplémentaire des voies de repos;Ouvert
