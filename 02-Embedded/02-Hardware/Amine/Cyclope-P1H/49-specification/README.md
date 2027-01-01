@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H83 · Défauts successifs](../83-ovp/exigences.md)** · Distinguer une inhibition temporaire de l’acquittement du défaut de surintensité. Vérifier la combinaison des deux sur carte vierge et en veille.
+
 **[H82 · Chaîne amont USB](../82-entree/exigences.md)** · Vérifier simultanément D5, C36, les pentes sur IN et les deux entrées de commande de U2 avant validation des protections.
 
 **[A81 · Réception mécanique](../81-prise/exigences.md)** · Vérifier séparément la prise, la pression de branchement, le retrait et la fermeture sur la même face, dissipateur fixé. Inclure les accessoires captifs dans M50.

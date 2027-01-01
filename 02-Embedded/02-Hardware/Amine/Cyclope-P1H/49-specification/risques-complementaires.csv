@@ -1,4 +1,8 @@
 Repère;Fonction;Source;Mode;État
+H83-1;F1;83-ovp/AMDEC.csv;Ouverture des 316 ohms du pont de fenêtre;Bloquant
+H83-2;F2;83-ovp/AMDEC.csv;Sorties directes sur EN pendant un front rapide;Écartée
+H83-3;F7;83-ovp/AMDEC.csv;EN sous le seuil de réinitialisation pendant une anomalie USB;Bloquant
+H83-4;F9;83-ovp/AMDEC.csv;Pont commun ou sortie ouverte sur carte vierge;Ouvert
 H82-1;F1;82-entree/AMDEC.csv;TVS haute tension inactive sur oscillation de faible amplitude;Bloquant
 H82-2;F2;82-entree/AMDEC.csv;EN/UVLO au-dessus de 6,5 V avant déclenchement de la TVS;Bloquant
 H82-3;F5;82-entree/AMDEC.csv;Résistance d’amortissement hors tenue impulsionnelle;Ouvert

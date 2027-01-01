@@ -1,0 +1,102 @@
+LTspice 26.2.1 for Windows
+Circuit: rapideH83.cir
+Start Time: Fri Jan  1 02:51:49 2027
+Options:method=gear reltol=.003
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+reltol = 0.003
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+dd1: Emission coefficient, N=0.001, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+rapideH83.cir
+ti3701H83.lib
+
+init1: V(e1)=1.43265688419 at 0.00039
+peak1: MAX(V(e1))=5.76687097549 FROM 0.0004 TO 0.0005
+trip1: V(e1)=1.076 AT 0.00040841397329
+hold1: V(e1)=0.022216880694 at 0.00049
+back1: V(e1)=1.43265688419 at 0.00089
+shock1: MAX(V(e1))=7.92867326736 FROM 0.0009 TO 0.001
+off1: V(e1)=0.0271221194416 at 0.00099
+sink1: MAX(I(Rs1))=0.0780307650566 FROM 0 TO 0.0014
+last1: V(e1)=1.43265688419 at 0.00139
+init2: V(e2)=1.43265688419 at 0.00039
+peak2: MAX(V(e2))=4.39105558395 FROM 0.0004 TO 0.0005
+trip2: V(e2)=1.076 AT 0.000410478820569
+hold2: V(e2)=0.721510529518 at 0.00049
+back2: V(e2)=1.43265688419 at 0.00089
+shock2: MAX(V(e2))=5.85588407516 FROM 0.0009 TO 0.001
+off2: V(e2)=0.98943901062 at 0.00099
+sink2: MAX(I(Rs2))=0.00571304420009 FROM 0 TO 0.0014
+last2: V(e2)=1.43265688419 at 0.00139
+init3: V(e3)=1.43263192162 at 0.00039
+peak3: MAX(V(e3))=3.20002818108 FROM 0.0004 TO 0.0005
+trip3: V(e3)=1.076 AT 0.000412234221006
+hold3: V(e3)=0.721510529518 at 0.00049
+back3: V(e3)=1.43265688419 at 0.00089
+shock3: MAX(V(e3))=4.07160758972 FROM 0.0009 TO 0.001
+off3: V(e3)=0.98943901062 at 0.00099
+sink3: MAX(I(Rs3))=0.00397327588871 FROM 0 TO 0.0014
+last3: V(e3)=1.43265688419 at 0.00139
+init4: V(e4)=1.42474575204 at 0.00039
+peak4: MAX(V(e4))=2.37183117867 FROM 0.0004 TO 0.0005
+trip4: V(e4)=1.076 AT 0.000414898626813
+hold4: V(e4)=0.721510529518 at 0.00049
+back4: V(e4)=1.43262964736 at 0.00089
+shock4: MAX(V(e4))=2.84078240395 FROM 0.0009 TO 0.001
+off4: V(e4)=0.98943901062 at 0.00099
+sink4: MAX(I(Rs4))=0.00277248816565 FROM 0 TO 0.0014
+last4: V(e4)=1.43262882131 at 0.00139
+
+Total elapsed time: 37.854 seconds.

@@ -1,0 +1,75 @@
+* Nominal TI window, passive delay on EN only. Independent OVLO still required.
+.include ti3701H83.lib
+Vbus bus 0 PWL(0 0 100u 5 400u 5 400.2u 20 500u 20 502u 5 900u 5 900.3u 27.5 1m 27.5 1.003m 5 1.4m 5)
+Ra bus a1 12.1k
+Rb a1 b1 316
+Rc b1 0 1k
+.options method=gear reltol=.003
+Rtop1 bus e1 24.9k
+Rbot1 e1 0 10k
+Ce1 e1 0 5p
+Rs1 e1 s1 .1
+Xwin1 0 a1 b1 s1 s1 bus TPS3701_TRANS
+.meas tran init1 FIND V(e1) AT=390u
+.meas tran peak1 MAX V(e1) FROM 400u TO 500u
+.meas tran trip1 WHEN V(e1)=1.076 FALL=1 TD=400u
+.meas tran hold1 FIND V(e1) AT=490u
+.meas tran back1 FIND V(e1) AT=890u
+.meas tran shock1 MAX V(e1) FROM 900u TO 1m
+.meas tran off1 FIND V(e1) AT=990u
+.meas tran sink1 MAX I(Rs1)
+.meas tran last1 FIND V(e1) AT=1.39m
+Rtop2 bus e2 24.9k
+Rbot2 e2 0 10k
+Ce2 e2 0 1n
+Rs2 e2 s2 1k
+Ra2 bus a2 12.1k
+Rb2 a2 b2 316
+Rc2 b2 0 1k
+Xwin2 0 a2 b2 s2 s2 bus TPS3701_TRANS
+.meas tran init2 FIND V(e2) AT=390u
+.meas tran peak2 MAX V(e2) FROM 400u TO 500u
+.meas tran trip2 WHEN V(e2)=1.076 FALL=1 TD=400u
+.meas tran hold2 FIND V(e2) AT=490u
+.meas tran back2 FIND V(e2) AT=890u
+.meas tran shock2 MAX V(e2) FROM 900u TO 1m
+.meas tran off2 FIND V(e2) AT=990u
+.meas tran sink2 MAX I(Rs2)
+.meas tran last2 FIND V(e2) AT=1.39m
+Rtop3 bus e3 24.9k
+Rbot3 e3 0 10k
+Ce3 e3 0 2.2n
+Rs3 e3 s3 1k
+Ra3 bus a3 12.1k
+Rb3 a3 b3 316
+Rc3 b3 0 1k
+Xwin3 0 a3 b3 s3 s3 bus TPS3701_TRANS
+.meas tran init3 FIND V(e3) AT=390u
+.meas tran peak3 MAX V(e3) FROM 400u TO 500u
+.meas tran trip3 WHEN V(e3)=1.076 FALL=1 TD=400u
+.meas tran hold3 FIND V(e3) AT=490u
+.meas tran back3 FIND V(e3) AT=890u
+.meas tran shock3 MAX V(e3) FROM 900u TO 1m
+.meas tran off3 FIND V(e3) AT=990u
+.meas tran sink3 MAX I(Rs3)
+.meas tran last3 FIND V(e3) AT=1.39m
+Rtop4 bus e4 24.9k
+Rbot4 e4 0 10k
+Ce4 e4 0 4.7n
+Rs4 e4 s4 1k
+Ra4 bus a4 12.1k
+Rb4 a4 b4 316
+Rc4 b4 0 1k
+Xwin4 0 a4 b4 s4 s4 bus TPS3701_TRANS
+.meas tran init4 FIND V(e4) AT=390u
+.meas tran peak4 MAX V(e4) FROM 400u TO 500u
+.meas tran trip4 WHEN V(e4)=1.076 FALL=1 TD=400u
+.meas tran hold4 FIND V(e4) AT=490u
+.meas tran back4 FIND V(e4) AT=890u
+.meas tran shock4 MAX V(e4) FROM 900u TO 1m
+.meas tran off4 FIND V(e4) AT=990u
+.meas tran sink4 MAX I(Rs4)
+.meas tran last4 FIND V(e4) AT=1.39m
+.save V(bus) V(e1) V(e2) V(e3) V(e4) I(Rs1) I(Rs2) I(Rs3) I(Rs4)
+.tran 0 1.4m 0 300n
+.end

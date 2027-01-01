@@ -1,0 +1,5 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F1;Ouverture des 316 ohms du pont de fenêtre;Autorisation possible à 5,6 V;Conserver une coupure indépendante et vérifier en injection de défaut;Bloquant
+F2;Sorties directes sur EN pendant un front rapide;EN ou sortie du superviseur au-delà des limites;Écarter la commande directe, vérifier pentes et courants sur interface retenue;Écartée
+F7;EN sous le seuil de réinitialisation pendant une anomalie USB;Réarmement du disjoncteur au retour de la source;Séparer inhibition temporaire et acquittement du défaut, tester deux défauts successifs et maintien en veille;Bloquant
+F9;Pont commun ou sortie ouverte sur carte vierge;Protection dépendante du démarrage logiciel;Essai sans firmware avec défauts de pont et d’alimentation du superviseur;Ouvert
