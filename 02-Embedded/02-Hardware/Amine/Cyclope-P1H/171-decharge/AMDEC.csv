@@ -1,0 +1,4 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;ESP_EN bas désactive les trois voies ensemble;Ordre électrique de disparition des rails dépendant du module;Vérifier les contraintes OV3660 sur perte simultanée et mesurer au module à capacité dissymétrique;Ouvert
+F3;Décharge QOD affaiblie lorsque AL1 ou AL2 tombe;Tension résiduelle avant un nouveau départ;Garder les sources stables pendant la coupure commandée puis qualifier la perte brutale séparément;Ouvert
+F7;Déclaration de repos sur délai seul ou mesure périmée;Redémarrage malgré injection ou rail actif;Interdire le réarmement sans confirmation aval fraîche des trois voies et sans nouveau geste;Ouvert

@@ -1,0 +1,48 @@
+2fdff9d5347e14c0dcbc1cdba0b8321b26dbb65d2fb23c06f80e1168789f847d
+LTspice 26.2.1 for Windows
+Circuit: Nappe.cir
+Start Time: Fri Jan  1 21:22:24 2027
+Options:method=gear reltol=.001 numdgt=8
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+Files loaded:
+Nappe.cir
+TLV75515P_TRANS.lib
+
+dv_actif: V(jd,ret)=1.48577491452 at 0.0009
+dv_avant: V(jd,ret)=1.50709355602 at 0.00199
+dv_demi: V(jd,ret)=0.206786549552 at 0.0025
+dv_une: V(jd,ret)=0.0281762801492 at 0.003
+dv_deux: V(jd,ret)=0.000414275508911 at 0.004
+dv_fin: V(jd,ret)=-8.26154448686e-05 at 0.01
+dv_s300: V(jd,ret)=300m AT 0.00240653857414
+dv_s95: V(jd,ret)=95m AT 0.00269529521959
+dv_reste: MAX(V(jd,ret))=0.000414275508911 FROM 0.004 TO 0.01
+av_actif: V(ja,ga)=2.78284105617 at 0.0009
+av_avant: V(ja,ga)=2.7998391448 at 0.00199
+av_demi: V(ja,ga)=1.26539205248 at 0.0045
+av_une: V(ja,ga)=0.571096152544 at 0.005
+av_deux: V(ja,ga)=0.116255849117 at 0.006
+av_fin: V(ja,ga)=0.000107744629224 at 0.01
+av_s300: V(ja,ga)=300m AT 0.00540453270473
+av_s95: V(ja,ga)=95m AT 0.00612696525937
+av_reste: MAX(V(ja,ga))=0.116255849117 FROM 0.006 TO 0.01
+io_actif: V(ji,ret)=2.78728651769 at 0.0009
+io_avant: V(ji,ret)=2.79895558383 at 0.00199
+io_demi: V(ji,ret)=1.21788130992 at 0.0065
+io_une: V(ji,ret)=0.528398925409 at 0.007
+io_deux: V(ji,ret)=0.0994271792067 at 0.008
+io_fin: V(ji,ret)=0.00346115207443 at 0.01
+io_s300: V(ji,ret)=300m AT 0.00733892888685
+io_s95: V(ji,ret)=95m AT 0.00802725769505
+io_reste: MAX(V(ji,ret))=0.0994271792067 FROM 0.008 TO 0.01
+
+Total elapsed time: 89.858 seconds.
