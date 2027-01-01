@@ -1,0 +1,1991 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T00:31:08+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.7637 mm",
+                    "pos": {
+                        "x": 111.535,
+                        "y": 63.365
+                    },
+                    "uuid": "59725f74-b6aa-4029-809a-40eeceb7388a"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.6700 mm",
+                    "pos": {
+                        "x": 112.075,
+                        "y": 63.905
+                    },
+                    "uuid": "9cc2f940-d44d-4b3e-ac2c-9713393a2204"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 0.5388 mm",
+                    "pos": {
+                        "x": 119.619,
+                        "y": 81.533
+                    },
+                    "uuid": "01cdb7b7-2782-4dfe-b11b-374c468a60c2"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 13.4120 mm",
+                    "pos": {
+                        "x": 106.207,
+                        "y": 81.533
+                    },
+                    "uuid": "36cad38e-8d22-41ea-82c4-6548f76113a8"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 0.0354 mm",
+                    "pos": {
+                        "x": 103.1,
+                        "y": 81.65
+                    },
+                    "uuid": "7498e0ab-e27d-43fe-a7a0-40af1997227c"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 2.2500 mm",
+                    "pos": {
+                        "x": 100.85,
+                        "y": 81.65
+                    },
+                    "uuid": "8644eba2-7d6d-4b8d-9da6-aedf886c60b1"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 2.9400 mm",
+                    "pos": {
+                        "x": 103.125,
+                        "y": 81.675
+                    },
+                    "uuid": "929b8ce4-82b2-4db9-86de-e6d1c842113b"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 0.2008 mm",
+                    "pos": {
+                        "x": 106.065,
+                        "y": 81.675
+                    },
+                    "uuid": "a0e666dc-d59f-43a9-90ce-8138a19d276a"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 0.1725 mm",
+                    "pos": {
+                        "x": 103.35,
+                        "y": 82.46
+                    },
+                    "uuid": "331937b1-9356-4768-8942-18928312085c"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 2.5880 mm",
+                    "pos": {
+                        "x": 103.472,
+                        "y": 82.338
+                    },
+                    "uuid": "3bcbc7b5-830b-4849-8deb-a76a9852a85a"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 1.8500 mm",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 82.46
+                    },
+                    "uuid": "c9e6cdb6-f5a5-49bf-a902-19dec3a43caa"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 0.2574 mm",
+                    "pos": {
+                        "x": 106.06,
+                        "y": 82.338
+                    },
+                    "uuid": "d404b7e0-299c-4dd0-89af-5cb8404ca161"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 3.3820 mm",
+                    "pos": {
+                        "x": 102.905,
+                        "y": 82.115
+                    },
+                    "uuid": "3cbfecc9-7148-459f-b3af-15daa0233d3a"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 0.1952 mm",
+                    "pos": {
+                        "x": 106.287,
+                        "y": 82.115
+                    },
+                    "uuid": "770a1466-372d-4795-8fb8-402144cf363f"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 1.3000 mm",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 82.22
+                    },
+                    "uuid": "8370d8d7-40e5-458d-9aea-15ebae7f0614"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 0.1485 mm",
+                    "pos": {
+                        "x": 102.8,
+                        "y": 82.22
+                    },
+                    "uuid": "ccad134f-a574-49fc-acdc-9ac0726bdd5a"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 14.3480 mm",
+                    "pos": {
+                        "x": 106.425,
+                        "y": 81.977
+                    },
+                    "uuid": "cf9df5b6-3843-4999-b924-371126fc2d7b"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 13.9790 mm",
+                    "pos": {
+                        "x": 106.316,
+                        "y": 81.755
+                    },
+                    "uuid": "3770a2fb-fc8d-40bc-a3f8-1efd06c32786"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 1.0000 mm",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 81.95
+                    },
+                    "uuid": "7d796e5e-a9bf-437f-ad95-c65955ed8dfb"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 0.0778 mm",
+                    "pos": {
+                        "x": 102.5,
+                        "y": 81.95
+                    },
+                    "uuid": "893704a2-96fc-4015-a9e9-65365a4703a0"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 0.5020 mm",
+                    "pos": {
+                        "x": 120.295,
+                        "y": 81.755
+                    },
+                    "uuid": "d9fb2b85-3807-4070-bc0a-8812ad2ddbfb"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 0.1980 mm",
+                    "pos": {
+                        "x": 106.176,
+                        "y": 81.895
+                    },
+                    "uuid": "df6f0581-e178-4ca6-bbcc-60f2bc61068a"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 3.6210 mm",
+                    "pos": {
+                        "x": 102.555,
+                        "y": 81.895
+                    },
+                    "uuid": "f4160c93-3ec5-494c-a951-6d9504b83be4"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 1.5712 mm",
+                    "pos": {
+                        "x": 115.389,
+                        "y": 81.311
+                    },
+                    "uuid": "135d83e3-a0d6-4e7a-a841-48df0a2d5025"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 0.2036 mm",
+                    "pos": {
+                        "x": 105.954,
+                        "y": 81.455
+                    },
+                    "uuid": "18ce031a-152b-498a-8441-16f8fd8ec4bb"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 0.2192 mm",
+                    "pos": {
+                        "x": 103.769,
+                        "y": 81.3
+                    },
+                    "uuid": "51d368b0-e728-454a-893a-323048240b2a"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 2.0300 mm",
+                    "pos": {
+                        "x": 103.924,
+                        "y": 81.455
+                    },
+                    "uuid": "531de612-dc41-4000-8bfc-f10e5fdd264c"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 9.2910 mm",
+                    "pos": {
+                        "x": 106.098,
+                        "y": 81.311
+                    },
+                    "uuid": "7a60155d-ba66-4ac1-8a96-84542417f197"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Largeur piste (configuration des contraintes du PCB largeur min 0.1300 mm; réelle 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [VRTC] sur F.Cu, long. 1.0300 mm",
+                    "pos": {
+                        "x": 121.985,
+                        "y": 66.535
+                    },
+                    "uuid": "481cb321-74ca-469f-a7f6-fcb8a333d816"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.1556 mm",
+                    "pos": {
+                        "x": 93.45,
+                        "y": 63.365
+                    },
+                    "uuid": "05d573d6-4ba6-42ce-adf9-1de3b9030704"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.4100 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.1414 mm",
+                    "pos": {
+                        "x": 83.5,
+                        "y": 63.575
+                    },
+                    "uuid": "0dfb9f0b-ba21-448c-aa61-a76213ef37c8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.1556 mm",
+                    "pos": {
+                        "x": 105.85,
+                        "y": 63.475
+                    },
+                    "uuid": "23578be5-7d21-46b6-bb2e-44436d43b69e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.4100 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 3.4500 mm",
+                    "pos": {
+                        "x": 83.6,
+                        "y": 63.475
+                    },
+                    "uuid": "35147e67-f6ea-44e7-8a47-7032e7521fe0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3100 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.7637 mm",
+                    "pos": {
+                        "x": 111.535,
+                        "y": 63.365
+                    },
+                    "uuid": "59725f74-b6aa-4029-809a-40eeceb7388a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.4100 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 12.2900 mm",
+                    "pos": {
+                        "x": 93.56,
+                        "y": 63.475
+                    },
+                    "uuid": "5a3b06fa-99c3-405d-95ab-a82d744a2431"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3650 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.2051 mm",
+                    "pos": {
+                        "x": 78.75,
+                        "y": 63.43
+                    },
+                    "uuid": "67c34ecb-26eb-4910-b0a3-aceefa1174ad"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3650 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.6800 mm",
+                    "pos": {
+                        "x": 78.07,
+                        "y": 63.43
+                    },
+                    "uuid": "6d114639-eca1-46ba-990b-93333477cf20"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.1556 mm",
+                    "pos": {
+                        "x": 87.05,
+                        "y": 63.475
+                    },
+                    "uuid": "79686843-b57a-4bd4-8c22-7d79b08ccc8f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 1.3900 mm",
+                    "pos": {
+                        "x": 105.96,
+                        "y": 63.365
+                    },
+                    "uuid": "7a69b5ff-c682-49f3-aa39-b0b50a901be9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.4100 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 2.0400 mm",
+                    "pos": {
+                        "x": 107.46,
+                        "y": 63.475
+                    },
+                    "uuid": "904e0f05-f59f-4f2f-ab7c-2fcc4f7fbf1e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.1556 mm",
+                    "pos": {
+                        "x": 107.35,
+                        "y": 63.365
+                    },
+                    "uuid": "9840f83e-1579-46b6-b79c-e39110d0822a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3650 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.4525 mm",
+                    "pos": {
+                        "x": 77.75,
+                        "y": 63.75
+                    },
+                    "uuid": "9ca2e8d2-1e08-4662-9a83-1dc445bfc5e5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 1.9250 mm",
+                    "pos": {
+                        "x": 109.61,
+                        "y": 63.365
+                    },
+                    "uuid": "9f123c48-4037-47f3-b207-e0cfbaa12480"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.1556 mm",
+                    "pos": {
+                        "x": 109.5,
+                        "y": 63.475
+                    },
+                    "uuid": "d1ad4d64-e3c6-419d-8848-2fbf7f4ee07c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 6.2900 mm",
+                    "pos": {
+                        "x": 87.16,
+                        "y": 63.365
+                    },
+                    "uuid": "d91fc667-3db1-4b19-8c4e-64b35a3e2819"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [VRTC] sur In2.Cu, long. 0.2970 mm",
+                    "pos": {
+                        "x": 86.85,
+                        "y": 63.575
+                    },
+                    "uuid": "1ab8c63a-61dd-4adf-87a6-b69ab9718610"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [VRTC] sur In2.Cu, long. 15.1225 mm",
+                    "pos": {
+                        "x": 105.36,
+                        "y": 63.365
+                    },
+                    "uuid": "2aa6ef9e-b891-42c7-9ce7-f3e1f3fc2a5f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [VRTC] sur In2.Cu, long. 6.4000 mm",
+                    "pos": {
+                        "x": 87.06,
+                        "y": 63.365
+                    },
+                    "uuid": "481e7177-2230-4f1c-84fe-8d08d74aecb7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [VRTC] sur In2.Cu, long. 0.2970 mm",
+                    "pos": {
+                        "x": 105.15,
+                        "y": 63.575
+                    },
+                    "uuid": "50316a03-be24-4040-8c83-8aab58f522ab"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [VRTC] sur In2.Cu, long. 2.0966 mm",
+                    "pos": {
+                        "x": 120.4825,
+                        "y": 63.365
+                    },
+                    "uuid": "a7da96bd-bcec-491b-844d-77c13214cd4e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0.5000 mm; réel 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [VRTC] sur In2.Cu, long. 0.2970 mm",
+                    "pos": {
+                        "x": 93.46,
+                        "y": 63.365
+                    },
+                    "uuid": "a7ea8c0e-be90-4d14-8145-d069ca7a832c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1200 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 2.9800 mm",
+                    "pos": {
+                        "x": 98.52,
+                        "y": 82.22
+                    },
+                    "uuid": "22ea2aa8-2d9e-4c8a-b861-148cbf3ade47"
+                },
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 1.8500 mm",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 82.46
+                    },
+                    "uuid": "c9e6cdb6-f5a5-49bf-a902-19dec3a43caa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1400 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 2.9800 mm",
+                    "pos": {
+                        "x": 98.52,
+                        "y": 82.22
+                    },
+                    "uuid": "22ea2aa8-2d9e-4c8a-b861-148cbf3ade47"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 1.6263 mm",
+                    "pos": {
+                        "x": 97.9,
+                        "y": 80.8
+                    },
+                    "uuid": "89704229-2da9-4770-be78-c216111e9b02"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 2.9800 mm",
+                    "pos": {
+                        "x": 98.52,
+                        "y": 82.22
+                    },
+                    "uuid": "22ea2aa8-2d9e-4c8a-b861-148cbf3ade47"
+                },
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 3.7900 mm",
+                    "pos": {
+                        "x": 97.71,
+                        "y": 82.46
+                    },
+                    "uuid": "f0c694a6-2ff7-475a-84d0-b9127733e8b2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1400 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 2.9800 mm",
+                    "pos": {
+                        "x": 98.52,
+                        "y": 82.22
+                    },
+                    "uuid": "22ea2aa8-2d9e-4c8a-b861-148cbf3ade47"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 2.4500 mm",
+                    "pos": {
+                        "x": 99.05,
+                        "y": 81.95
+                    },
+                    "uuid": "eee9fa3f-5843-49e4-a630-30ade64d4ca4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1130 mm)",
+            "items": [
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 0.1725 mm",
+                    "pos": {
+                        "x": 103.35,
+                        "y": 82.46
+                    },
+                    "uuid": "331937b1-9356-4768-8942-18928312085c"
+                },
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 3.3820 mm",
+                    "pos": {
+                        "x": 102.905,
+                        "y": 82.115
+                    },
+                    "uuid": "3cbfecc9-7148-459f-b3af-15daa0233d3a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1130 mm)",
+            "items": [
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 2.5880 mm",
+                    "pos": {
+                        "x": 103.472,
+                        "y": 82.338
+                    },
+                    "uuid": "3bcbc7b5-830b-4849-8deb-a76a9852a85a"
+                },
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 3.3820 mm",
+                    "pos": {
+                        "x": 102.905,
+                        "y": 82.115
+                    },
+                    "uuid": "3cbfecc9-7148-459f-b3af-15daa0233d3a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 3.3820 mm",
+                    "pos": {
+                        "x": 102.905,
+                        "y": 82.115
+                    },
+                    "uuid": "3cbfecc9-7148-459f-b3af-15daa0233d3a"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 3.6210 mm",
+                    "pos": {
+                        "x": 102.555,
+                        "y": 81.895
+                    },
+                    "uuid": "f4160c93-3ec5-494c-a951-6d9504b83be4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1130 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 3.3820 mm",
+                    "pos": {
+                        "x": 102.905,
+                        "y": 82.115
+                    },
+                    "uuid": "3cbfecc9-7148-459f-b3af-15daa0233d3a"
+                },
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 0.2574 mm",
+                    "pos": {
+                        "x": 106.06,
+                        "y": 82.338
+                    },
+                    "uuid": "d404b7e0-299c-4dd0-89af-5cb8404ca161"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 3.3820 mm",
+                    "pos": {
+                        "x": 102.905,
+                        "y": 82.115
+                    },
+                    "uuid": "3cbfecc9-7148-459f-b3af-15daa0233d3a"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 0.1980 mm",
+                    "pos": {
+                        "x": 106.176,
+                        "y": 81.895
+                    },
+                    "uuid": "df6f0581-e178-4ca6-bbcc-60f2bc61068a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 1.5839 mm",
+                    "pos": {
+                        "x": 97.4,
+                        "y": 81.1
+                    },
+                    "uuid": "3e059bb1-62af-461c-bcbf-1bf98579a2c5"
+                },
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 3.7900 mm",
+                    "pos": {
+                        "x": 97.71,
+                        "y": 82.46
+                    },
+                    "uuid": "f0c694a6-2ff7-475a-84d0-b9127733e8b2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 0.2192 mm",
+                    "pos": {
+                        "x": 103.769,
+                        "y": 81.3
+                    },
+                    "uuid": "51d368b0-e728-454a-893a-323048240b2a"
+                },
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 2.9400 mm",
+                    "pos": {
+                        "x": 103.125,
+                        "y": 81.675
+                    },
+                    "uuid": "929b8ce4-82b2-4db9-86de-e6d1c842113b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1241 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 2.0300 mm",
+                    "pos": {
+                        "x": 103.924,
+                        "y": 81.455
+                    },
+                    "uuid": "531de612-dc41-4000-8bfc-f10e5fdd264c"
+                },
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 0.2008 mm",
+                    "pos": {
+                        "x": 106.065,
+                        "y": 81.675
+                    },
+                    "uuid": "a0e666dc-d59f-43a9-90ce-8138a19d276a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 2.0300 mm",
+                    "pos": {
+                        "x": 103.924,
+                        "y": 81.455
+                    },
+                    "uuid": "531de612-dc41-4000-8bfc-f10e5fdd264c"
+                },
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 2.9400 mm",
+                    "pos": {
+                        "x": 103.125,
+                        "y": 81.675
+                    },
+                    "uuid": "929b8ce4-82b2-4db9-86de-e6d1c842113b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 9.2910 mm",
+                    "pos": {
+                        "x": 106.098,
+                        "y": 81.311
+                    },
+                    "uuid": "7a60155d-ba66-4ac1-8a96-84542417f197"
+                },
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 0.2008 mm",
+                    "pos": {
+                        "x": 106.065,
+                        "y": 81.675
+                    },
+                    "uuid": "a0e666dc-d59f-43a9-90ce-8138a19d276a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 13.4120 mm",
+                    "pos": {
+                        "x": 106.207,
+                        "y": 81.533
+                    },
+                    "uuid": "36cad38e-8d22-41ea-82c4-6548f76113a8"
+                },
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 9.2910 mm",
+                    "pos": {
+                        "x": 106.098,
+                        "y": 81.311
+                    },
+                    "uuid": "7a60155d-ba66-4ac1-8a96-84542417f197"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1241 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 0.1952 mm",
+                    "pos": {
+                        "x": 106.287,
+                        "y": 82.115
+                    },
+                    "uuid": "770a1466-372d-4795-8fb8-402144cf363f"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 3.6210 mm",
+                    "pos": {
+                        "x": 102.555,
+                        "y": 81.895
+                    },
+                    "uuid": "f4160c93-3ec5-494c-a951-6d9504b83be4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1241 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 0.1952 mm",
+                    "pos": {
+                        "x": 106.287,
+                        "y": 82.115
+                    },
+                    "uuid": "770a1466-372d-4795-8fb8-402144cf363f"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 0.1980 mm",
+                    "pos": {
+                        "x": 106.176,
+                        "y": 81.895
+                    },
+                    "uuid": "df6f0581-e178-4ca6-bbcc-60f2bc61068a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 13.9790 mm",
+                    "pos": {
+                        "x": 106.316,
+                        "y": 81.755
+                    },
+                    "uuid": "3770a2fb-fc8d-40bc-a3f8-1efd06c32786"
+                },
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 0.1952 mm",
+                    "pos": {
+                        "x": 106.287,
+                        "y": 82.115
+                    },
+                    "uuid": "770a1466-372d-4795-8fb8-402144cf363f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1300 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 1.3000 mm",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 82.22
+                    },
+                    "uuid": "8370d8d7-40e5-458d-9aea-15ebae7f0614"
+                },
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 1.8500 mm",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 82.46
+                    },
+                    "uuid": "c9e6cdb6-f5a5-49bf-a902-19dec3a43caa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1200 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 1.3000 mm",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 82.22
+                    },
+                    "uuid": "8370d8d7-40e5-458d-9aea-15ebae7f0614"
+                },
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 3.7900 mm",
+                    "pos": {
+                        "x": 97.71,
+                        "y": 82.46
+                    },
+                    "uuid": "f0c694a6-2ff7-475a-84d0-b9127733e8b2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 0.1485 mm",
+                    "pos": {
+                        "x": 102.8,
+                        "y": 82.22
+                    },
+                    "uuid": "ccad134f-a574-49fc-acdc-9ac0726bdd5a"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 3.6210 mm",
+                    "pos": {
+                        "x": 102.555,
+                        "y": 81.895
+                    },
+                    "uuid": "f4160c93-3ec5-494c-a951-6d9504b83be4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1300 mm)",
+            "items": [
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 1.8500 mm",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 82.46
+                    },
+                    "uuid": "c9e6cdb6-f5a5-49bf-a902-19dec3a43caa"
+                },
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 0.1485 mm",
+                    "pos": {
+                        "x": 102.8,
+                        "y": 82.22
+                    },
+                    "uuid": "ccad134f-a574-49fc-acdc-9ac0726bdd5a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1241 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 14.3480 mm",
+                    "pos": {
+                        "x": 106.425,
+                        "y": 81.977
+                    },
+                    "uuid": "cf9df5b6-3843-4999-b924-371126fc2d7b"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 0.1980 mm",
+                    "pos": {
+                        "x": 106.176,
+                        "y": 81.895
+                    },
+                    "uuid": "df6f0581-e178-4ca6-bbcc-60f2bc61068a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 13.9790 mm",
+                    "pos": {
+                        "x": 106.316,
+                        "y": 81.755
+                    },
+                    "uuid": "3770a2fb-fc8d-40bc-a3f8-1efd06c32786"
+                },
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 14.3480 mm",
+                    "pos": {
+                        "x": 106.425,
+                        "y": 81.977
+                    },
+                    "uuid": "cf9df5b6-3843-4999-b924-371126fc2d7b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 14.3480 mm",
+                    "pos": {
+                        "x": 106.425,
+                        "y": 81.977
+                    },
+                    "uuid": "cf9df5b6-3843-4999-b924-371126fc2d7b"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 0.5020 mm",
+                    "pos": {
+                        "x": 120.295,
+                        "y": 81.755
+                    },
+                    "uuid": "d9fb2b85-3807-4070-bc0a-8812ad2ddbfb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 0.5388 mm",
+                    "pos": {
+                        "x": 119.619,
+                        "y": 81.533
+                    },
+                    "uuid": "01cdb7b7-2782-4dfe-b11b-374c468a60c2"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 13.9790 mm",
+                    "pos": {
+                        "x": 106.316,
+                        "y": 81.755
+                    },
+                    "uuid": "3770a2fb-fc8d-40bc-a3f8-1efd06c32786"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 13.4120 mm",
+                    "pos": {
+                        "x": 106.207,
+                        "y": 81.533
+                    },
+                    "uuid": "36cad38e-8d22-41ea-82c4-6548f76113a8"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 0.1980 mm",
+                    "pos": {
+                        "x": 106.176,
+                        "y": 81.895
+                    },
+                    "uuid": "df6f0581-e178-4ca6-bbcc-60f2bc61068a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1241 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 0.2036 mm",
+                    "pos": {
+                        "x": 105.954,
+                        "y": 81.455
+                    },
+                    "uuid": "18ce031a-152b-498a-8441-16f8fd8ec4bb"
+                },
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 13.4120 mm",
+                    "pos": {
+                        "x": 106.207,
+                        "y": 81.533
+                    },
+                    "uuid": "36cad38e-8d22-41ea-82c4-6548f76113a8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 13.4120 mm",
+                    "pos": {
+                        "x": 106.207,
+                        "y": 81.533
+                    },
+                    "uuid": "36cad38e-8d22-41ea-82c4-6548f76113a8"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 13.9790 mm",
+                    "pos": {
+                        "x": 106.316,
+                        "y": 81.755
+                    },
+                    "uuid": "3770a2fb-fc8d-40bc-a3f8-1efd06c32786"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 1.5712 mm",
+                    "pos": {
+                        "x": 115.389,
+                        "y": 81.311
+                    },
+                    "uuid": "135d83e3-a0d6-4e7a-a841-48df0a2d5025"
+                },
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 13.4120 mm",
+                    "pos": {
+                        "x": 106.207,
+                        "y": 81.533
+                    },
+                    "uuid": "36cad38e-8d22-41ea-82c4-6548f76113a8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 0.0354 mm",
+                    "pos": {
+                        "x": 103.1,
+                        "y": 81.65
+                    },
+                    "uuid": "7498e0ab-e27d-43fe-a7a0-40af1997227c"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 3.6210 mm",
+                    "pos": {
+                        "x": 102.555,
+                        "y": 81.895
+                    },
+                    "uuid": "f4160c93-3ec5-494c-a951-6d9504b83be4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1241 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 13.9790 mm",
+                    "pos": {
+                        "x": 106.316,
+                        "y": 81.755
+                    },
+                    "uuid": "3770a2fb-fc8d-40bc-a3f8-1efd06c32786"
+                },
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 0.2008 mm",
+                    "pos": {
+                        "x": 106.065,
+                        "y": 81.675
+                    },
+                    "uuid": "a0e666dc-d59f-43a9-90ce-8138a19d276a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1350 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 2.2500 mm",
+                    "pos": {
+                        "x": 100.85,
+                        "y": 81.65
+                    },
+                    "uuid": "8644eba2-7d6d-4b8d-9da6-aedf886c60b1"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 0.0778 mm",
+                    "pos": {
+                        "x": 102.5,
+                        "y": 81.95
+                    },
+                    "uuid": "893704a2-96fc-4015-a9e9-65365a4703a0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1241 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 0.2008 mm",
+                    "pos": {
+                        "x": 106.065,
+                        "y": 81.675
+                    },
+                    "uuid": "a0e666dc-d59f-43a9-90ce-8138a19d276a"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 0.1980 mm",
+                    "pos": {
+                        "x": 106.176,
+                        "y": 81.895
+                    },
+                    "uuid": "df6f0581-e178-4ca6-bbcc-60f2bc61068a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1350 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 2.2500 mm",
+                    "pos": {
+                        "x": 100.85,
+                        "y": 81.65
+                    },
+                    "uuid": "8644eba2-7d6d-4b8d-9da6-aedf886c60b1"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 3.6210 mm",
+                    "pos": {
+                        "x": 102.555,
+                        "y": 81.895
+                    },
+                    "uuid": "f4160c93-3ec5-494c-a951-6d9504b83be4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 2.9400 mm",
+                    "pos": {
+                        "x": 103.125,
+                        "y": 81.675
+                    },
+                    "uuid": "929b8ce4-82b2-4db9-86de-e6d1c842113b"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 3.6210 mm",
+                    "pos": {
+                        "x": 102.555,
+                        "y": 81.895
+                    },
+                    "uuid": "f4160c93-3ec5-494c-a951-6d9504b83be4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 0.2036 mm",
+                    "pos": {
+                        "x": 105.954,
+                        "y": 81.455
+                    },
+                    "uuid": "18ce031a-152b-498a-8441-16f8fd8ec4bb"
+                },
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 2.9400 mm",
+                    "pos": {
+                        "x": 103.125,
+                        "y": 81.675
+                    },
+                    "uuid": "929b8ce4-82b2-4db9-86de-e6d1c842113b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1241 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 2.9400 mm",
+                    "pos": {
+                        "x": 103.125,
+                        "y": 81.675
+                    },
+                    "uuid": "929b8ce4-82b2-4db9-86de-e6d1c842113b"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 0.1980 mm",
+                    "pos": {
+                        "x": 106.176,
+                        "y": 81.895
+                    },
+                    "uuid": "df6f0581-e178-4ca6-bbcc-60f2bc61068a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1100 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 0.2008 mm",
+                    "pos": {
+                        "x": 106.065,
+                        "y": 81.675
+                    },
+                    "uuid": "a0e666dc-d59f-43a9-90ce-8138a19d276a"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 3.6210 mm",
+                    "pos": {
+                        "x": 102.555,
+                        "y": 81.895
+                    },
+                    "uuid": "f4160c93-3ec5-494c-a951-6d9504b83be4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1241 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 0.2036 mm",
+                    "pos": {
+                        "x": 105.954,
+                        "y": 81.455
+                    },
+                    "uuid": "18ce031a-152b-498a-8441-16f8fd8ec4bb"
+                },
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 0.2008 mm",
+                    "pos": {
+                        "x": 106.065,
+                        "y": 81.675
+                    },
+                    "uuid": "a0e666dc-d59f-43a9-90ce-8138a19d276a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1483 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] de D6 sur B.Cu",
+                    "pos": {
+                        "x": 111.725,
+                        "y": 64.224999
+                    },
+                    "uuid": "34a2ec22-afff-4642-b14e-8074c1ec93ca"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.7637 mm",
+                    "pos": {
+                        "x": 111.535,
+                        "y": 63.365
+                    },
+                    "uuid": "59725f74-b6aa-4029-809a-40eeceb7388a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.6700 mm",
+                    "pos": {
+                        "x": 112.075,
+                        "y": 63.905
+                    },
+                    "uuid": "9cc2f940-d44d-4b3e-ac2c-9713393a2204"
+                },
+                {
+                    "description": "Pad 1 [PWRON] de D6 sur B.Cu",
+                    "pos": {
+                        "x": 112.425,
+                        "y": 64.224999
+                    },
+                    "uuid": "c3e333ad-2715-4807-8c81-0be53bda486a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] de D6 sur B.Cu",
+                    "pos": {
+                        "x": 111.725,
+                        "y": 64.224999
+                    },
+                    "uuid": "34a2ec22-afff-4642-b14e-8074c1ec93ca"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 0.6700 mm",
+                    "pos": {
+                        "x": 112.075,
+                        "y": 63.905
+                    },
+                    "uuid": "9cc2f940-d44d-4b3e-ac2c-9713393a2204"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [V33] de C110 sur F.Cu",
+                    "pos": {
+                        "x": 121.607499,
+                        "y": 67.015
+                    },
+                    "uuid": "478ce52e-7827-434a-a19b-d9c48c3a3836"
+                },
+                {
+                    "description": "Piste [VRTC] sur F.Cu, long. 1.0300 mm",
+                    "pos": {
+                        "x": 121.985,
+                        "y": 66.535
+                    },
+                    "uuid": "481cb321-74ca-469f-a7f6-fcb8a333d816"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Piste [VRTC] sur F.Cu, long. 1.0300 mm",
+                    "pos": {
+                        "x": 121.985,
+                        "y": 66.535
+                    },
+                    "uuid": "481cb321-74ca-469f-a7f6-fcb8a333d816"
+                },
+                {
+                    "description": "Pad 2 [GND] de C110 sur F.Cu",
+                    "pos": {
+                        "x": 121.607499,
+                        "y": 66.055
+                    },
+                    "uuid": "e8bde5fd-707b-408f-ad79-b89d9af31083"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

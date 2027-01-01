@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H238 · Profils Druid et CadMustNeo](238-druid/README.md)
+
 [H237 · Quatre placements reroutés et contrôles KiCad](237-placements/README.md)
 
 [H235 · Sections finies à garantir sur BAT, USB5 et VBUS](235-coupes/README.md)

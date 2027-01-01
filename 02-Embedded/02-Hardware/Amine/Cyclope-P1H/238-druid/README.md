@@ -1,0 +1,38 @@
+# H238 · Druid 1.2.0 et recuit CadMustNeo sur H227
+
+**Garder H227. Aucune copie n’est libérable.** Les trois projets sont complets et indépendants. Les profils ont été appliqués séparément sur duplications temporaires avec le même fichier projet. Ils restent externes aux projets conservés pour ne pas remplacer leurs contraintes au chargement.
+
+| Projet | DRC initial | Druid JLCPCB | Druid PCBWay | Vias sous 0,125 / 0,150 mm de couronne | Masse In1, mm² |
+|---|---:|---:|---:|---:|---:|
+| [H227](../227-sda/Liaisons/Cyclope.kicad_pro) | 96 | 966 | 732 | 318 / 318 | 859,385 |
+| [A · JLCPCB](A/Cyclope.kicad_pro) | 96 | 964 | 730 | 255 / 318 | 856,542 |
+| [B · PCBWay](B/Cyclope.kicad_pro) | 96 | 964 | 730 | 312 / 312 | 858,792 |
+| [C · CadMustNeo](C/Cyclope.kicad_pro) | 96 | 966 | 732 | 318 / 318 | 859,385 |
+| [H237 A à D](../237-placements/README.md), chacune | 96 | 966 | 732 | 318 / 318 | Voir H237 |
+
+[Rapports séparés](test-reports) et [exemple des empreintes SHA256](test-reports/A/Profils.csv). Zéro connexion restante, zéro écart de parité sur les 24 DRC et zéro violation ERC sur les trois nouvelles copies. Les 96 défauts initiaux sont conservés comme critères de refus. Certaines catégories atteignent 199 entrées même quand davantage d’objets sont concernés. Les colonnes DRC comptent les signalements retournés, sans sommer les profils. Le [recomptage](Audit.csv) mesure les 318 vias directement sur chaque carte. La couronne nominale vaut la moitié de la différence entre diamètre et perçage. Ce calcul ne prédit pas la couronne après fabrication.
+
+## Règles à retenir et arbitrages
+
+Les fichiers lus dans `~/.local/share/kicad/9.0/Druid-1.2.0` sont `JLCPCB/JLCPCB.kicad_dru` et `PCBWay/PCBWay.kicad_dru`. Leurs en-têtes donnent quatre couches, 1 oz externe et 0,5 oz interne. Les règles personnalisées peuvent prendre le dessus localement dans KiCad. Le DRC initial reste donc obligatoire et indépendant.
+
+- **A.** Les [capacités JLCPCB](https://jlcpcb.com/capabilities/pcb-capabilities) annoncent un supplément pour un trou de 0,20 mm et un diamètre inférieur à 0,45 mm. Les vias initiaux de 0,40 mm présentent déjà 0,20 mm de différence avec le trou, au-dessus des 0,15 mm préférés. La règle Druid « Avoid 4-Wire Kelvin Test » reste un objectif économique. Le coût et le test exacts restent à confirmer. Les 63 passages élargis ne font pas disparaître le supplément potentiel. Position de trou ±0,075 mm, tolérance PTH −0,08/+0,13 mm et métallisation moyenne de 18 µm. Il manque la borne minimale garantie des fûts.
+- **B.** [PCBWay](https://www.pcbway.com/capabilities.html) publie 0,15 mm de couronne pour les pastilles avec via central et ±0,08 mm pour les trous métallisés. Druid demande 0,15 mm sur les vias. Garder cette contrainte pour l’essai. Six sites acceptent 0,50 mm avec le criblage conservateur. Les 312 restants exigent reprise ou confirmation technique. Le profil de 0,5 oz interne ne prouve pas l’offre de cet empilage à 1 mm. Voir [H230](../230-fabricabilite/README.md) pour les seuils par classe et les 34 conflits si le cuivre interne passe à 35 µm.
+- **A et B.** Les déports de 30 µm sur ARM_N et ESP_EN écartent deux pistes des pattes métalliques de J1. Le nombre d’écarts d’isolement passe de 33 à 31 sous chaque profil, dont cinq écarts historiques en classe Default. Aucun changement de largeur ou de trou. Les [candidats A](A-Vias.csv) et [B](B-Vias.csv) évaluent simultanément les voisins au diamètre cible, avec 0,154 mm d’écart entre réseaux, 0,501 mm au bord et 0,050 mm au cuivre de pastille du même réseau. Ce filtre prudent ne démontre pas une impossibilité d’élargir d’autres vias. Les [diamètres retenus](Anneaux.csv) ont été relus après remplissage.
+- **Marquages.** 168 textes échouent sur l’épaisseur dans les deux profils et sur la hauteur pour JLCPCB. Garder les références et points de test. L’augmentation de l’encre implique un nouveau placement des marquages et une vérification face au masque. Les 84 écarts entre trous et les 49 écarts d’isolement de trou dans le profil PCBWay restent ouverts. Le rayon du contour, les défauts de courant et la masse totale de [H231](../231-decision/README.md) restent bloquants.
+
+## C · Recuit réellement exécuté
+
+Le [lanceur](recuit.py) copie uniquement les quatre modules de calcul installés dans un répertoire jetable et appelle `CadMustNeo.annealer.run_sa`. Chaque empreinte de code est enregistrée. Le moteur utilise le générateur Python initialisé avec 2382027 et PYTHONHASHSEED vaut 0. Paramètres enregistrés dans [Trajet-Recuit.json](Trajet-Recuit.json), avec 80 mouvements par température, 120 itérations maximales par phase initiale, un réchauffement et un départ.
+
+Le [premier essai](Propositions.csv) sur huit éléments donne des mouvements incompatibles avec les zones réservées. Le moteur n’a reconnu aucune exclusion dans l’empreinte radio. Le [second essai](Local-Propositions.csv) restreint les mouvements aux deux points de test BTN2 et BTN3. Les essais TS et Couloir, également conservés, montrent que les pénalités ne suffisent pas à retenir les pièces dans la fenêtre. La dernière exécution enregistre les [états intermédiaires compatibles](Etapes.csv) par rappel du moteur. Le minimum final du coût ferait passer TP9 en (98,975 / 68,275), à environ 0,247 mm de l’axe TS pour un rayon de pastille de 0,5 mm. Risque de court-circuit de la sonde. Rejeter ce point.
+
+Retenir l’état intermédiaire qui avance TP8 de 50 µm vers le haut et conserve TP9. Seule la fin de BTN2 est reroutée. Sa longueur augmente de 0,035 mm. La diminution de 0,202 % du coût final du moteur concerne la proposition rejetée. Aucun bénéfice industriel démontré pour C.
+
+L’[audit](audit.py) vérifie que les 166 empreintes gardent leur brochage, que les quatre couches et l’épaisseur restent identiques, et que seul TP8 bouge sur C. Il retrouve le rectangle d’exclusion de U4, de (74 / 41,95) à (122 / 62,95) mm, sans intersection de piste, via ou des treize réseaux d’alimentation contrôlés. Le WROOM, les interfaces, les alimentations et les condensateurs restent fixes. Les [surfaces](Surfaces.csv) de C sont identiques à celles de H227 sur ces réseaux. La masse In1 reste d’un seul tenant, sans piste signal. La [projection des axes](Retours.csv) sur In1 n’est pas un calcul d’impédance. Elle est inchangée pour USB et les horloges surveillées. Sur A, la projection de BTN2 hors masse augmente de 0,104 mm. Les élargissements d’antipastilles restent à examiner.
+
+## Reproduction et limites d’utilisation
+
+Sous jetable.py à priorité basse et avec les dépendances H232, exécuter `python3 cpu.py base python3 profils.py H227`, puis `PYTHONHASHSEED=0 python3 cpu.py trajectoire python3 recuit.py local Trajet`, `bash suite.sh A B C` et `python3 cpu.py audit python3 audit.py`. Pour les quatre copies précédentes utiliser `python3 cpu.py H237-A python3 profils.py H237-A` en adaptant la lettre.
+
+Les modules installés ont été inspectés localement. JLCPCB Tools version 2026.12.10 propose la préparation de nomenclature. Le code de KiCadToPCBWay prépare un transfert et une ouverture de navigateur. Aucun appel à ces actions. Les [guides de préparation](../237-placements/README.md) sont indépendants des profils de règles. Aucun dossier de production transmis.
