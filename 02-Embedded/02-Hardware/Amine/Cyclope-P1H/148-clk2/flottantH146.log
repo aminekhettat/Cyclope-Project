@@ -1,0 +1,177 @@
+LTspice 26.2.1 for Windows
+Circuit: Z:\home\akhettat\Documents\Projects\Cyclope-BG\02-Embedded\02-Hardware\Amine\Cyclope-P1H\146-pwrok\flottantH146.cir
+Start Time: Fri Jan  1 12:46:00 2027
+Options:plotwinsize=0
+
+.step test=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=6
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=7
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=8
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=9
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=10
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=11
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=12
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=13
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=14
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=15
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Z:\home\akhettat\Documents\Projects\Cyclope-BG\02-Embedded\02-Hardware\Amine\Cyclope-P1H\146-pwrok\flottantH146.cir
+
+
+Measurement: enhi
+  step	V(en)	at
+     1	1.7590559721	5e-05
+     2	3.22486400604	5e-05
+     3	1.4334872961	5e-05
+     4	2.62741589546	5e-05
+     5	1.7590559721	5e-05
+     6	3.22486400604	5e-05
+     7	1.43348670006	5e-05
+     8	2.62741494179	5e-05
+     9	1.75832867622	5e-05
+    10	3.22367405891	5e-05
+    11	1.43319404125	5e-05
+    12	2.62815141678	5e-05
+    13	1.75832867622	5e-05
+    14	3.22367405891	5e-05
+    15	1.43319344521	5e-05
+    16	2.6281504631	5e-05
+
+Measurement: sensehi
+  step	V(sense)	at
+     1	0.624088823795	5e-05
+     2	1.14209651947	5e-05
+     3	0.50903481245	5e-05
+     4	0.930962026119	5e-05
+     5	0.624088823795	5e-05
+     6	1.14209651947	5e-05
+     7	0.509034574032	5e-05
+     8	0.930961549282	5e-05
+     9	0.602972209454	5e-05
+    10	1.10750222206	5e-05
+    11	0.491025775671	5e-05
+    12	0.902459084988	5e-05
+    13	0.602972209454	5e-05
+    14	1.10750222206	5e-05
+    15	0.491025537252	5e-05
+    16	0.902458667755	5e-05
+
+Measurement: enlo
+  step	V(en)	at
+     1	0.00378904002719	0.000299
+     2	0.00379032618366	0.000299
+     3	0.00378904002719	0.000299
+     4	0.00379032618366	0.000299
+     5	0.00379035423975	0.000299
+     6	0.00379273784347	0.000299
+     7	0.00379011058249	0.000299
+     8	0.0037922905758	0.000299
+     9	-0.00371094420552	0.000299
+    10	-0.00370965013281	0.000299
+    11	-0.00371094420552	0.000299
+    12	-0.00370965013281	0.000299
+    13	-0.00370952102821	0.000299
+    14	-0.00370704359375	0.000299
+    15	-0.00370978366118	0.000299
+    16	-0.00370752450544	0.000299
+
+Measurement: senselo
+  step	V(sense)	at
+     1	0.00378804421052	0.000299
+     2	0.00378849869594	0.000299
+     3	0.00378804421052	0.000299
+     4	0.00378849869594	0.000299
+     5	0.00378852209542	0.000299
+     6	0.00378937553614	0.000299
+     7	0.00378843338694	0.000299
+     8	0.00378921278752	0.000299
+     9	-0.00371196423657	0.000299
+    10	-0.00371151883155	0.000299
+    11	-0.00371196423657	0.000299
+    12	-0.00371151883155	0.000299
+    13	-0.00371146039106	0.000299
+    14	-0.00371059589088	0.000299
+    15	-0.0037115534069	0.000299
+    16	-0.00371076609008	0.000299
+
+Measurement: tfall
+  step	V(en)=1.03
+     1	5.5781638261e-05
+     2	6.11661840445e-05
+     3	5.3962066392e-05
+     4	5.93465664399e-05
+     5	6.05209652103e-05
+     6	7.11915266639e-05
+     7	5.69150219771e-05
+     8	6.75855836601e-05
+     9	5.57738588622e-05
+    10	6.11654191612e-05
+    11	5.39566974206e-05
+    12	5.93482162779e-05
+    13	6.05134163814e-05
+    14	7.12080325316e-05
+    15	5.69088356298e-05
+    16	6.76034510187e-05
+
+Measurement: treset
+  step	V(sense)=0.3969
+     1	5.55702245724e-05
+     2	6.0954826572e-05
+     3	5.37485296091e-05
+     4	5.91352091895e-05
+     5	5.96004029836e-05
+     6	7.02709626105e-05
+     7	5.59944337053e-05
+     8	6.6665019911e-05
+     9	5.52204931322e-05
+    10	6.06121622204e-05
+    11	5.33992239936e-05
+    12	5.87949569048e-05
+    13	5.89165697334e-05
+    14	6.96111823836e-05
+    15	5.53118879032e-05
+    16	6.6006600183e-05
+
+Total elapsed time: 6.630 seconds.

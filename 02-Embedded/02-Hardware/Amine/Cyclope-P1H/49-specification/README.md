@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H148 · Accès BOOT](../148-clk2/README.md)** · 4 ouvertures.
+
 **[H147 · ARM_N](../147-armn/README.md)** · 4 ouvertures, CLK2 et GPIO12 restent à raccorder.
 
 **[H146 · PWROK](../146-pwrok/README.md)** · 5 ouvertures, séquence de reset à qualifier.
