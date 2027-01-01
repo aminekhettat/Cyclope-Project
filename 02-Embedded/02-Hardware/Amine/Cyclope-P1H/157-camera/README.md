@@ -52,3 +52,33 @@ La boucle 294,2 mΩ donne une marge IO de −4,62 mV à la consigne 2,8 V avec d
 L’hypothèse 2,8 V à 1 % sert à chiffrer le besoin de précision, sans preuve qu’un tri initial reste valable en température. L’hypothèse 2,9 V à 3 % monte à 2,987 V à vide et laisse seulement 13 mV sous 3 V. Aucun de ces réglages n’est retenu. Aucun seuil n’a été assoupli. Le [TXU0104](https://www.ti.com/lit/ds/symlink/txu0104.pdf) admet une plage d’alimentation plus large que la cible IO. La conformité des seuils, du [portillon XCLK](https://assets.nexperia.com/documents/data-sheet/74LVC1G08.pdf) et des autres circuits reste à établir au point de charge.
 
 Le choix entre surveillance aval matérielle et multiplexage analogique est soumis à arbitrage. Une confirmation par les seuls points de test resterait une fonction du banc. Le circuit actuel ne peut pas exécuter le contrôle aval indépendant en usage autonome.
+
+## Copie de routage à architecture constante
+
+Le [projet d’essai](Essai/Cyclope.kicad_pro) porte encore le marquage H156. [cuivre.py](cuivre.py) élargit [106 tronçons complets](Segments.csv) sur les axes existants en conservant la largeur ailleurs. Les contrôles retrouvent les 166 implantations et les 319 vias, dont 68 GND et 28 V33. Aucun nouveau via, aucun gain sur le nombre. Le plan GND est identique et la différence symétrique V33 vaut 0,00000036 mm². Les [3,68 mg supplémentaires](Masse.csv) portent le scénario haut à environ 55,558 g. Aucun changement de volume, de montage ni de connecteur. Les réserves mécaniques de H156 persistent.
+
+| Profil KiCad | H156 Angle | H157 Essai |
+|---|---:|---:|
+| ERC | 0 | [0](erc.json) |
+| DRC initial | 107 | [107](reference.json) |
+| Expérimental | 0 | [0](essai.json) |
+| Jeu 0,1016 mm | 0 | [0](1016.json) |
+| Jeu 0,11 mm | 32 | [32](110.json) |
+
+Les identifiants des objets en infraction sont vérifiés dans chaque profil. Zéro connexion ouverte et zéro divergence schéma-carte. Les pistes de commande et les signaux DVP ne changent pas. Le couplage parasite au cuivre plus large reste à évaluer.
+
+[Extraction](extraction.py) à 0,16 / 0,08 / 0,04 mm puis [comparaison](comparer.py). La première ligne de chaque fichier de Calculs donne l’empreinte du PCB. Les six réseaux et sept ports ont une dernière variation inférieure à 0,37 %. Les résistances initiales caméra sont communes à H155 et H156. [Résultats détaillés](Comparaison.csv) et [168 comparaisons de pertes par port](Pertes.csv) à courant identique.
+
+| Trajet | Initial à 20 °C, mΩ | Essai à 20 °C, mΩ | Gain |
+|---|---:|---:|---:|
+| AL1 | 160,91 | 145,46 | 9,6 % |
+| AL2 | 270,46 | 262,09 | 3,1 % |
+| DOVDD vers J2 | 73,25 | 51,40 | 29,8 % |
+| DOVDD vers traducteurs | 43,61 | 32,36 | 25,8 % |
+| AVDD | 21,16 | 17,96 | 15,1 % |
+| DVDD | 162,25 | 157,07 | 3,2 % |
+| VIN_D | 14,80 | 8,25 | 44,3 % |
+
+[LTspice après élargissement](Rails_bis.csv) et [72 cas statiques supplémentaires](Fenetre_bis.csv). Sur la boucle longue au coin bas, le gain de 0,60 mV en IO donne 2,69592 V, encore insuffisant. Avec la boucle courte, 2,70352 V ne couvre pas une incertitude de mesure de 5 mV. Dans la pointe H156 forcée sans TX sur boucle longue, les déficits sont de 55,94 mV en IO et 13,63 mV au cœur. Le [banc après élargissement](elargi.cir) place les charges auxiliaires au commutateur. La réduction de résistance jusqu’aux traducteurs n’est donc pas créditée au capteur. Au cœur, le modèle TI nominal ne remplace pas le contrôle au minimum garanti du LDO.
+
+**Décision.** Garder Essai comme témoin d’optimisation et H156 Angle comme référence. Une augmentation des largeurs seule ne ferme pas la marge. Reproduction sur copie via [rejouer.sh](rejouer.sh) dans jetable.py avec l’environnement de H156. Les calculs complets sont réutilisés si leur empreinte correspond.
