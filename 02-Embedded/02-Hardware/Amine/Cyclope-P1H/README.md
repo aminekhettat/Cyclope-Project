@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H123 · Départs PMIC et vidéo DVP](123-departs/README.md)
+
 [H122 · Plans et découplage caméra](122-couloirs/README.md)
 
 [H121 · Schéma complet et premier routage monocarte H72](121-monocarte/README.md)

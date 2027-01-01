@@ -5,6 +5,7 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
+ 'H123':('123-departs','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Video.csv','Puissance.csv','AMDEC.csv'),
  'H122':('122-couloirs','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Proximite.csv','AMDEC.csv'),
  'H121':('121-monocarte','exigences.md','BOM.csv','Schema.pdf','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Montage.blend','Jeux.csv','Masse.csv','AMDEC.csv'),
  'H119':('119-butee','exigences.md','Plage.blend','plage.rpt','solution.rpt','verification.txt','jeux_plage.csv','plage.csv','chaine.csv','AMDEC.csv'),
@@ -141,6 +142,7 @@ for n in range(1,19):
  if n in (3,4,7,9,18):labels[n]+=' H119'
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H121'
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H122'
+ if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H123'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]
 for label,(folder,*files) in mapping.items():

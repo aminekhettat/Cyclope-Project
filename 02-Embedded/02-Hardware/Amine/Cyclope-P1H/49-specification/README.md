@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H123 · Départs et vidéo](../123-departs/README.md)** · Onze voies reliées, connexions ouvertes.
+
 **[H122 · Plans et découplage caméra](../122-couloirs/README.md)** · 75 connexions ouvertes, dont BAT et trois branches de VSYS.
 
 **[H121 · Schéma complet et premier routage monocarte H72](../121-monocarte/README.md)** · 120 connexions ouvertes et 50 g non démontrés.
