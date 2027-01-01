@@ -1,0 +1,18 @@
+Cyclope H137 PWDN pulled up with Q2 off - coupling sensitivity, no clamps
+.step param cs list 0.2p 1p 2p
+.step param cx list 0.1p 0.5p
+.step param cl list 5p 20p
+.step param skew list 0 20n
+Vio d 0 2.8
+Vsda s 0 PWL(0 3.3 {500n+skew} 3.3 {510n+skew} 0)
+Vx x 0 PULSE(3.3 0 0 2n 2n 18.833333333n 41.666666667n)
+R39 d r 1.5k
+Clumped r 0 {cl}
+Csda r s {cs}
+Cxclk r x {cx}
+.options plotwinsize=0
+.tran 0 600n 0 100p
+.meas TRAN vmin MIN V(r) FROM 490n TO 600n
+.meas TRAN vmax MAX V(r) FROM 400n TO 600n
+.meas TRAN vclock MIN V(r) FROM 400n TO 490n
+.end

@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H143 · ARM38](../143-arm/README.md)** · 8 ouvertures, R112.1 isolée.
+
 **[H142 · CLR2_N](../142-clr2/README.md)** · 9 ouvertures, U601.13 reliée à U110.4.
 
 **[H141 · Commande RUN](../141-run/README.md)** · 10 ouvertures, cinq pastilles RUN reliées.
