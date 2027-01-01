@@ -1,1232 +1,481 @@
 ** Drc report for Cyclope.kicad_pcb **
-** Created on 2027-01-01T07:51:27+0100 **
+** Created on 2027-01-01T07:54:56+0100 **
 ** Report includes: Erreurs, Avertissements **
 
-** Found 328 DRC violations **
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(87.1050 mm, 77.9250 mm): Champ référence de R113
-    @(87.1250 mm, 78.0230 mm): Champ référence de TP17
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(87.1250 mm, 76.5750 mm): Cercle de TP17 sur F.Silkscreen
-    @(87.1050 mm, 76.9250 mm): Champ référence de R112
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(87.1050 mm, 77.9250 mm): Champ référence de R113
-    @(86.9514 mm, 77.7150 mm): Segment de R112 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(86.9514 mm, 79.4750 mm): Segment de R113 sur F.Silkscreen
-    @(86.4750 mm, 80.5550 mm): Champ référence de R151
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(86.9514 mm, 79.4750 mm): Segment de R113 sur F.Silkscreen
-    @(86.0050 mm, 79.8250 mm): Champ référence de R15
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(86.4750 mm, 80.5550 mm): Champ référence de R151
-    @(86.0050 mm, 79.8250 mm): Champ référence de R15
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(84.4250 mm, 77.0050 mm): Champ référence de R19
-    @(84.4750 mm, 78.9050 mm): Champ référence de R163
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(87.1050 mm, 76.9250 mm): Champ référence de R112
-    @(85.9750 mm, 77.1586 mm): Segment de R19 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(83.0250 mm, 78.9750 mm): Champ référence de U95
-    @(84.4750 mm, 78.9050 mm): Champ référence de R163
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(82.1850 mm, 79.8250 mm): Champ référence de C601
-    @(84.0850 mm, 79.8250 mm): Champ référence de C110
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(83.0250 mm, 78.9750 mm): Champ référence de U95
-    @(84.0850 mm, 79.8250 mm): Champ référence de C110
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(86.0050 mm, 79.8250 mm): Champ référence de R15
-    @(84.0850 mm, 79.8250 mm): Champ référence de C110
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(84.0850 mm, 79.8250 mm): Champ référence de C110
-    @(84.4750 mm, 78.9050 mm): Champ référence de R163
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(87.1250 mm, 78.0230 mm): Champ référence de TP17
-    @(86.9514 mm, 77.7150 mm): Segment de R112 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(87.1250 mm, 78.0230 mm): Champ référence de TP17
-    @(86.9514 mm, 78.4750 mm): Segment de R112 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(85.8514 mm, 81.3750 mm): Segment de R15 sur F.Silkscreen
-    @(86.4750 mm, 80.5550 mm): Champ référence de R151
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(82.3750 mm, 75.6850 mm): Segment de D481 sur F.Silkscreen
-    @(82.0050 mm, 75.6250 mm): Champ référence de R14
+** Found 112 DRC violations **
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
     @(83.5750 mm, 73.7250 mm): Segment de D481 sur F.Silkscreen
-    @(84.1050 mm, 75.0750 mm): Champ référence de R20
+    @(84.1500 mm, 74.6000 mm): Champ référence de R14
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(85.6750 mm, 73.2050 mm): Champ référence de C112
-    @(85.0250 mm, 74.0250 mm): Champ référence de U96
+    @(86.9850 mm, 69.5600 mm): Segment de U153 sur F.Silkscreen
+    @(87.2000 mm, 69.8500 mm): Champ référence de R24
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(113.5750 mm, 74.7850 mm): Champ référence de C5
-    @(113.7428 mm, 75.1450 mm): Segment de C7 sur F.Silkscreen
+    @(85.0000 mm, 72.0500 mm): Champ référence de D481
+    @(86.9850 mm, 71.5100 mm): Segment de U153 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(112.9450 mm, 76.3150 mm): Cercle de U3 sur F.Silkscreen
-    @(113.6350 mm, 75.9450 mm): Champ référence de C7
+    @(85.0000 mm, 72.0500 mm): Champ référence de D481
+    @(85.8500 mm, 73.3500 mm): Champ référence de U96
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(113.5750 mm, 74.7850 mm): Champ référence de C5
-    @(113.7428 mm, 74.4250 mm): Segment de C7 sur F.Silkscreen
+    @(87.6150 mm, 73.3456 mm): Segment de C112 sur F.Silkscreen
+    @(87.7500 mm, 72.6000 mm): Champ référence de R19
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(111.8250 mm, 66.9850 mm): Champ référence de C25
-    @(110.9850 mm, 67.8250 mm): Champ référence de C20
+    @(85.1772 mm, 82.3450 mm): Segment de C113 sur F.Silkscreen
+    @(85.3000 mm, 82.5500 mm): Champ référence de C94
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(111.8250 mm, 66.9850 mm): Champ référence de C25
-    @(111.0050 mm, 68.4350 mm): Champ référence de C30
+    @(86.9514 mm, 78.4750 mm): Segment de R112 sur F.Silkscreen
+    @(87.3000 mm, 78.0500 mm): Champ référence de R15
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(111.0050 mm, 68.4350 mm): Champ référence de C30
-    @(110.9850 mm, 67.8250 mm): Champ référence de C20
+    @(87.2000 mm, 80.2500 mm): Champ référence de C12
+    @(88.0250 mm, 80.7086 mm): Segment de R151 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(111.0050 mm, 68.4350 mm): Champ référence de C30
-    @(111.3250 mm, 69.0050 mm): Champ référence de R5
+    @(87.2650 mm, 80.7086 mm): Segment de R151 sur F.Silkscreen
+    @(87.2000 mm, 80.2500 mm): Champ référence de C12
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(111.9250 mm, 69.3250 mm): Champ référence de C10
-    @(111.3250 mm, 69.0050 mm): Champ référence de R5
+    @(85.1772 mm, 81.6250 mm): Segment de C113 sur F.Silkscreen
+    @(84.3500 mm, 81.1500 mm): Champ référence de U95
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(110.8772 mm, 69.3450 mm): Segment de C20 sur F.Silkscreen
-    @(111.9250 mm, 69.3250 mm): Champ référence de C10
+    @(87.2000 mm, 80.2500 mm): Champ référence de C12
+    @(85.8514 mm, 80.6150 mm): Segment de R15 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(111.0050 mm, 68.4350 mm): Champ référence de C30
-    @(111.9250 mm, 69.3250 mm): Champ référence de C10
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(110.8772 mm, 69.3450 mm): Segment de C20 sur F.Silkscreen
-    @(111.3250 mm, 69.0050 mm): Champ référence de R5
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(111.3250 mm, 69.0050 mm): Champ référence de R5
     @(110.8772 mm, 68.6250 mm): Segment de C20 sur F.Silkscreen
+    @(111.2500 mm, 68.3500 mm): Champ référence de R5
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(111.1456 mm, 67.5150 mm): Segment de C30 sur F.Silkscreen
-    @(110.9850 mm, 67.8250 mm): Champ référence de C20
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(111.9250 mm, 69.3250 mm): Champ référence de C10
-    @(112.8750 mm, 69.1586 mm): Segment de R5 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(115.5750 mm, 72.5350 mm): Champ référence de C56
-    @(116.4850 mm, 73.3750 mm): Champ référence de C28
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(116.5750 mm, 73.1050 mm): Champ référence de R89
-    @(116.4850 mm, 73.3750 mm): Champ référence de C28
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(116.5750 mm, 73.1050 mm): Champ référence de R89
-    @(116.3772 mm, 74.1750 mm): Segment de C28 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(116.5750 mm, 73.1050 mm): Champ référence de R89
-    @(116.3750 mm, 72.6428 mm): Segment de C56 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.3050 mm, 69.0750 mm): Champ référence de R35
-    @(79.2350 mm, 71.4850 mm): Segment de D9 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.3050 mm, 69.0750 mm): Champ référence de R35
-    @(80.3250 mm, 68.7250 mm): Cercle de TP22 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(81.6500 mm, 65.9750 mm): Champ référence de U152
-    @(80.3250 mm, 67.2770 mm): Champ référence de TP22
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(79.1650 mm, 67.5600 mm): Segment de U151 sur F.Silkscreen
-    @(80.3250 mm, 67.2770 mm): Champ référence de TP22
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.3250 mm, 67.2770 mm): Champ référence de TP22
-    @(80.9850 mm, 67.5600 mm): Segment de U151 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(81.6750 mm, 74.4250 mm): Champ référence de D481
-    @(82.0050 mm, 75.6250 mm): Champ référence de R14
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(82.2950 mm, 72.6850 mm): Champ référence de C18
-    @(82.3750 mm, 73.7250 mm): Segment de D481 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(81.6750 mm, 74.4250 mm): Champ référence de D481
-    @(80.0250 mm, 75.8770 mm): Champ référence de TP25
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(82.0050 mm, 75.6250 mm): Champ référence de R14
-    @(80.0250 mm, 75.8770 mm): Champ référence de TP25
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.6272 mm, 80.1950 mm): Segment de C301 sur F.Silkscreen
-    @(82.1850 mm, 79.8250 mm): Champ référence de C601
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.6272 mm, 79.4750 mm): Segment de C301 sur F.Silkscreen
-    @(82.1850 mm, 79.8250 mm): Champ référence de C601
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(83.0250 mm, 78.9750 mm): Champ référence de U95
-    @(80.7350 mm, 78.6750 mm): Champ référence de C301
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.7600 mm, 76.1300 mm): Segment de U161 sur F.Silkscreen
-    @(80.0250 mm, 75.8770 mm): Champ référence de TP25
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.6550 mm, 77.6750 mm): Champ référence de R23
-    @(80.0250 mm, 77.3250 mm): Cercle de TP25 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.5014 mm, 78.4650 mm): Segment de R23 sur F.Silkscreen
-    @(80.7350 mm, 78.6750 mm): Champ référence de C301
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(81.6750 mm, 74.4250 mm): Champ référence de D481
-    @(80.0250 mm, 73.0700 mm): Champ référence de U161
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(82.2950 mm, 72.6850 mm): Champ référence de C18
-    @(82.6750 mm, 72.1250 mm): Cercle de TP26 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.0250 mm, 73.0700 mm): Champ référence de U161
-    @(78.9750 mm, 72.6850 mm): Champ référence de C92
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(79.1350 mm, 73.9000 mm): Polygone de U161 sur F.Silkscreen
-    @(78.9750 mm, 72.6850 mm): Champ référence de C92
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(78.4950 mm, 72.7928 mm): Segment de C96 sur F.Silkscreen
-    @(78.9750 mm, 72.6850 mm): Champ référence de C92
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(78.7750 mm, 72.7928 mm): Segment de C94 sur F.Silkscreen
-    @(78.9750 mm, 72.6850 mm): Champ référence de C92
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(79.7750 mm, 72.7928 mm): Segment de C92 sur F.Silkscreen
-    @(80.0250 mm, 73.0700 mm): Champ référence de U161
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(79.4950 mm, 72.7928 mm): Segment de C94 sur F.Silkscreen
-    @(80.0250 mm, 73.0700 mm): Champ référence de U161
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.3050 mm, 70.0750 mm): Champ référence de R37
-    @(80.1514 mm, 69.8650 mm): Segment de R35 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.3050 mm, 70.0750 mm): Champ référence de R37
-    @(79.2350 mm, 71.4850 mm): Segment de D9 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.0250 mm, 73.0700 mm): Champ référence de U161
-    @(80.4950 mm, 72.7928 mm): Segment de C92 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(78.0250 mm, 79.2850 mm): Champ référence de C156
-    @(77.3250 mm, 77.3050 mm): Champ référence de R40
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(76.3250 mm, 76.3850 mm): Champ référence de C155
-    @(76.5250 mm, 74.5350 mm): Champ référence de C113
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(76.5250 mm, 74.5350 mm): Champ référence de C113
-    @(76.9750 mm, 72.6850 mm): Champ référence de C96
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(77.1250 mm, 76.4928 mm): Segment de C155 sur F.Silkscreen
-    @(77.3250 mm, 77.3050 mm): Champ référence de R40
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(77.9750 mm, 72.6850 mm): Champ référence de C94
-    @(77.7750 mm, 72.7928 mm): Segment de C96 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(86.8250 mm, 64.5270 mm): Champ référence de TP23
-    @(87.1550 mm, 65.2150 mm): Champ référence de R25
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(86.8250 mm, 65.9750 mm): Cercle de TP23 sur F.Silkscreen
-    @(87.1550 mm, 65.2150 mm): Champ référence de R25
+    @(110.9500 mm, 65.7500 mm): Champ référence de C2
+    @(110.7137 mm, 65.2900 mm): Segment de C2 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
     @(87.3086 mm, 67.1150 mm): Segment de R24 sur F.Silkscreen
-    @(86.0750 mm, 67.5500 mm): Champ référence de U153
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(87.3086 mm, 64.4250 mm): Segment de R25 sur F.Silkscreen
-    @(86.8250 mm, 64.5270 mm): Champ référence de TP23
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(87.1550 mm, 68.6650 mm): Champ référence de R24
-    @(85.1650 mm, 68.3900 mm): Segment de U153 sur F.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(87.1550 mm, 68.6650 mm): Champ référence de R24
-    @(86.9850 mm, 68.3900 mm): Segment de U153 sur F.Silkscreen
+    @(87.0500 mm, 67.5500 mm): Champ référence de U97
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
     @(87.3086 mm, 67.8750 mm): Segment de R24 sur F.Silkscreen
-    @(86.0750 mm, 67.5500 mm): Champ référence de U153
+    @(87.0500 mm, 67.5500 mm): Champ référence de U97
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(81.6750 mm, 74.4250 mm): Champ référence de D481
-    @(82.2950 mm, 72.6850 mm): Champ référence de C18
+    @(86.9514 mm, 77.7150 mm): Segment de R112 sur F.Silkscreen
+    @(87.3000 mm, 78.0500 mm): Champ référence de R15
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(121.1250 mm, 64.5770 mm): Champ référence de TP29
-    @(120.4428 mm, 64.1250 mm): Segment de C27 sur F.Silkscreen
+    @(120.9000 mm, 67.4500 mm): Champ référence de C27
+    @(120.1750 mm, 67.7750 mm): Cercle de U56 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(120.4428 mm, 64.8450 mm): Segment de C27 sur F.Silkscreen
-    @(121.1250 mm, 64.5770 mm): Champ référence de TP29
+    @(123.8500 mm, 68.0500 mm): Champ référence de U56
+    @(124.0650 mm, 68.4400 mm): Segment de U110 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(120.3350 mm, 65.6450 mm): Champ référence de C27
-    @(121.1250 mm, 66.0250 mm): Cercle de TP29 sur F.Silkscreen
+    @(123.8500 mm, 68.0500 mm): Champ référence de U56
+    @(124.0650 mm, 68.4900 mm): Segment de U110 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(124.9750 mm, 67.6000 mm): Champ référence de U110
-    @(124.7100 mm, 67.1300 mm): Segment de U109 sur F.Silkscreen
+    @(116.5000 mm, 65.0500 mm): Champ référence de C26
+    @(116.4772 mm, 64.5950 mm): Segment de C26 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(117.3650 mm, 73.2586 mm): Segment de R89 sur F.Silkscreen
-    @(116.4850 mm, 73.3750 mm): Champ référence de C28
+    @(123.8500 mm, 68.0500 mm): Champ référence de U56
+    @(123.5250 mm, 68.4900 mm): Polygone de U110 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(119.0514 mm, 71.7150 mm): Segment de R56 sur F.Silkscreen
-    @(119.2050 mm, 71.9250 mm): Champ référence de R85
+    @(115.8500 mm, 72.8000 mm): Champ référence de C56
+    @(116.3750 mm, 72.6428 mm): Segment de C56 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(119.2050 mm, 70.9250 mm): Champ référence de R56
-    @(121.2250 mm, 70.0270 mm): Champ référence de TP24
+    @(116.1500 mm, 79.8500 mm): Champ référence de U3
+    @(116.6137 mm, 80.2700 mm): Segment de C9 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.2450 mm, 65.0350 mm): Champ référence de C154
-    @(79.9250 mm, 65.0350 mm): Champ référence de C17
+    @(83.2772 mm, 81.5750 mm): Segment de C301 sur F.Silkscreen
+    @(84.3500 mm, 81.1500 mm): Champ référence de U95
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.2450 mm, 65.0350 mm): Champ référence de C154
-    @(80.4450 mm, 64.9272 mm): Segment de C22 sur B.Silkscreen
+    @(82.3000 mm, 82.5500 mm): Champ référence de C110
+    @(83.2772 mm, 82.2950 mm): Segment de C301 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(79.9250 mm, 65.0350 mm): Champ référence de C17
-    @(79.4450 mm, 65.1428 mm): Segment de C154 sur B.Silkscreen
+    @(82.3000 mm, 77.7500 mm): Champ référence de C301
+    @(82.1450 mm, 77.7850 mm): Cercle de U95 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(79.9250 mm, 65.0350 mm): Champ référence de C17
-    @(79.7250 mm, 64.9272 mm): Segment de C22 sur B.Silkscreen
+    @(77.6500 mm, 67.5500 mm): Champ référence de D9
+    @(77.4250 mm, 67.6428 mm): Segment de C151 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(90.6250 mm, 80.4250 mm): Cercle de TP1 sur B.Silkscreen
-    @(90.6550 mm, 80.7750 mm): Champ référence de R26
+    @(77.6500 mm, 67.5500 mm): Champ référence de D9
+    @(78.1450 mm, 67.6428 mm): Segment de C151 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(90.6550 mm, 80.7750 mm): Champ référence de R26
-    @(92.6750 mm, 80.5270 mm): Champ référence de TP2
+    @(79.4650 mm, 64.4400 mm): Segment de U151 sur F.Silkscreen
+    @(81.5000 mm, 64.0500 mm): Champ référence de TP22
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(82.9350 mm, 83.0950 mm): Champ référence de C482
-    @(84.8350 mm, 83.0950 mm): Champ référence de C153
+    @(81.2850 mm, 67.5100 mm): Segment de U151 sur F.Silkscreen
+    @(82.6000 mm, 68.0500 mm): Champ référence de U152
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(84.8350 mm, 83.0950 mm): Champ référence de C153
-    @(86.7550 mm, 82.9650 mm): Champ référence de R152
+    @(81.2850 mm, 67.5600 mm): Segment de U151 sur F.Silkscreen
+    @(82.6000 mm, 68.0500 mm): Champ référence de U152
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(88.7050 mm, 83.1150 mm): Champ référence de R36
-    @(86.7550 mm, 82.9650 mm): Champ référence de R152
+    @(81.2850 mm, 67.5600 mm): Segment de U151 sur F.Silkscreen
+    @(80.5500 mm, 66.7000 mm): Champ référence de R35
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(93.0750 mm, 73.4770 mm): Champ référence de TP15
-    @(93.0500 mm, 74.2000 mm): Champ référence de J3
+    @(81.7000 mm, 69.5500 mm): Champ référence de R37
+    @(80.3250 mm, 68.7250 mm): Cercle de TP22 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(93.0750 mm, 73.4770 mm): Champ référence de TP15
-    @(91.0250 mm, 73.4770 mm): Champ référence de TP14
+    @(77.7650 mm, 69.2000 mm): Segment de D9 sur F.Silkscreen
+    @(77.4500 mm, 70.1000 mm): Champ référence de U151
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(91.0250 mm, 73.4770 mm): Champ référence de TP14
-    @(92.1000 mm, 73.8536 mm): Segment de J3 sur B.Silkscreen
+    @(80.1500 mm, 79.2000 mm): Champ référence de R40
+    @(80.5014 mm, 78.4650 mm): Segment de R23 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(91.8500 mm, 73.5000 mm): Segment de J3 sur B.Silkscreen
-    @(91.0250 mm, 73.4770 mm): Champ référence de TP14
+    @(80.7600 mm, 76.1300 mm): Segment de U161 sur F.Silkscreen
+    @(78.3000 mm, 76.1500 mm): Champ référence de TP25
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(91.6000 mm, 73.8536 mm): Segment de J3 sur B.Silkscreen
-    @(91.0250 mm, 73.4770 mm): Champ référence de TP14
+    @(85.3000 mm, 76.7500 mm): Champ référence de R20
+    @(83.9514 mm, 76.6250 mm): Segment de R20 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(91.0250 mm, 73.4770 mm): Champ référence de TP14
-    @(91.2900 mm, 72.8100 mm): Segment de J3 sur B.Silkscreen
+    @(85.3000 mm, 76.7500 mm): Champ référence de R20
+    @(85.2150 mm, 77.1586 mm): Segment de R19 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(93.0750 mm, 73.4770 mm): Champ référence de TP15
-    @(95.1250 mm, 73.6770 mm): Champ référence de TP16
+    @(85.3000 mm, 76.7500 mm): Champ référence de R20
+    @(85.9750 mm, 77.1586 mm): Segment de R19 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(92.2600 mm, 68.2900 mm): Segment de J3 sur B.Silkscreen
-    @(93.6050 mm, 68.4650 mm): Champ référence de R39
+    @(80.4500 mm, 75.5000 mm): Champ référence de R23
+    @(80.7600 mm, 76.1300 mm): Segment de U161 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(92.6600 mm, 68.7900 mm): Segment de J3 sur B.Silkscreen
-    @(93.6050 mm, 68.4650 mm): Champ référence de R39
+    @(80.1500 mm, 79.2000 mm): Champ référence de R40
+    @(80.6272 mm, 80.1950 mm): Segment de C96 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(93.6050 mm, 68.4650 mm): Champ référence de R39
-    @(95.5050 mm, 68.4650 mm): Champ référence de R110
+    @(78.9500 mm, 79.2000 mm): Champ référence de C93
+    @(79.1450 mm, 79.3928 mm): Segment de C95 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(93.8400 mm, 68.2900 mm): Segment de J3 sur B.Silkscreen
-    @(93.6050 mm, 68.4650 mm): Champ référence de R39
+    @(78.6772 mm, 82.0950 mm): Segment de C152 sur F.Silkscreen
+    @(78.4000 mm, 82.5500 mm): Champ référence de C152
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(93.8400 mm, 68.2900 mm): Segment de J3 sur B.Silkscreen
-    @(95.5050 mm, 68.4650 mm): Champ référence de R110
+    @(77.4500 mm, 73.8000 mm): Champ référence de U161
+    @(77.3250 mm, 74.6428 mm): Segment de C93 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(93.4400 mm, 68.7900 mm): Segment de J3 sur B.Silkscreen
-    @(93.6050 mm, 68.4650 mm): Champ référence de R39
+    @(79.4257 mm, 73.9100 mm): Segment de U161 sur F.Silkscreen
+    @(79.5000 mm, 73.4500 mm): Champ référence de C91
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(91.4750 mm, 66.4850 mm): Champ référence de C21
-    @(92.5250 mm, 66.9086 mm): Segment de R38 sur B.Silkscreen
+    @(79.1350 mm, 73.9000 mm): Polygone de U161 sur F.Silkscreen
+    @(79.5000 mm, 73.4500 mm): Champ référence de C91
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(91.3100 mm, 68.2900 mm): Segment de J3 sur B.Silkscreen
-    @(90.6250 mm, 68.3230 mm): Champ référence de TP27
+    @(77.4500 mm, 73.8000 mm): Champ référence de U161
+    @(77.7750 mm, 72.7928 mm): Segment de C92 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(91.4750 mm, 66.4850 mm): Champ référence de C21
-    @(91.7650 mm, 66.9086 mm): Segment de R38 sur B.Silkscreen
+    @(77.7650 mm, 71.4850 mm): Segment de D9 sur F.Silkscreen
+    @(77.4500 mm, 70.1000 mm): Champ référence de U151
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(91.4750 mm, 66.4850 mm): Champ référence de C21
-    @(90.6250 mm, 66.8750 mm): Cercle de TP27 sur B.Silkscreen
+    @(79.0500 mm, 68.6000 mm): Champ référence de C19
+    @(79.2350 mm, 71.4850 mm): Segment de D9 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(93.4514 mm, 66.9150 mm): Segment de R39 sur B.Silkscreen
-    @(93.3150 mm, 66.7550 mm): Champ référence de R38
+    @(80.4500 mm, 75.5000 mm): Champ référence de R23
+    @(80.7600 mm, 74.8300 mm): Segment de U161 sur F.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(93.4514 mm, 67.6750 mm): Segment de R39 sur B.Silkscreen
-    @(93.3150 mm, 66.7550 mm): Champ référence de R38
+    @(80.1514 mm, 71.6250 mm): Segment de R37 sur F.Silkscreen
+    @(79.5000 mm, 72.0500 mm): Champ référence de C92
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(95.6250 mm, 69.2350 mm): Champ référence de C19
-    @(95.5050 mm, 68.4650 mm): Champ référence de R110
+    @(99.3000 mm, 82.5500 mm): Champ référence de R95
+    @(100.8750 mm, 81.9750 mm): Cercle de TP6 sur B.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.7350 mm, 66.5950 mm): Champ référence de C93
-    @(98.4250 mm, 66.5270 mm): Champ référence de TP8
+    @(99.3000 mm, 82.5500 mm): Champ référence de R95
+    @(98.4014 mm, 82.3250 mm): Segment de R95 sur B.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(98.2000 mm, 66.5500 mm): Segment de SW3 sur B.Silkscreen
-    @(98.4250 mm, 66.5270 mm): Champ référence de TP8
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.5250 mm, 72.7770 mm): Champ référence de TP18
-    @(98.5650 mm, 72.3586 mm): Segment de R153 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.5250 mm, 72.7770 mm): Champ référence de TP18
-    @(99.3250 mm, 72.3586 mm): Segment de R153 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(95.6250 mm, 69.2350 mm): Champ référence de C19
-    @(95.8600 mm, 69.4600 mm): Segment de J3 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.3750 mm, 69.8514 mm): Segment de R3 sur B.Silkscreen
-    @(100.4350 mm, 70.1450 mm): Champ référence de C37
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(98.4250 mm, 67.9750 mm): Cercle de TP8 sur B.Silkscreen
-    @(99.7350 mm, 67.5950 mm): Champ référence de C91
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(80.2450 mm, 65.0350 mm): Champ référence de C154
-    @(80.7250 mm, 64.9272 mm): Segment de C17 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(105.1050 mm, 69.8250 mm): Champ référence de R17
-    @(105.2586 mm, 69.6150 mm): Segment de R16 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(105.1050 mm, 69.8250 mm): Champ référence de R17
-    @(105.2586 mm, 69.3750 mm): Segment de R4 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(110.2050 mm, 67.7750 mm): Champ référence de C35
-    @(110.4086 mm, 67.5650 mm): Segment de R2 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(117.0750 mm, 68.5250 mm): Champ référence de C3
-    @(116.7250 mm, 68.5750 mm): Cercle de TP28 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(118.2000 mm, 66.5500 mm): Segment de SW1 sur B.Silkscreen
-    @(113.9750 mm, 66.2250 mm): Champ référence de C4
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(115.2750 mm, 72.2250 mm): Champ référence de D1
-    @(115.0000 mm, 72.7050 mm): Champ référence de J1
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(123.8014 mm, 67.1650 mm): Segment de R109 sur B.Silkscreen
-    @(123.9750 mm, 67.4730 mm): Champ référence de TP30
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(123.8014 mm, 67.9250 mm): Segment de R109 sur B.Silkscreen
-    @(123.9750 mm, 67.4730 mm): Champ référence de TP30
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(122.9950 mm, 77.6750 mm): Champ référence de U81
-    @(124.7650 mm, 77.4150 mm): Segment de Q2 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(122.9950 mm, 77.6750 mm): Champ référence de U81
-    @(123.2450 mm, 77.4150 mm): Segment de Q2 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(109.4750 mm, 71.5050 mm): Champ référence de C34
-    @(109.3400 mm, 72.3137 mm): Segment de C6 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(105.1050 mm, 70.8250 mm): Champ référence de R18
-    @(105.2586 mm, 70.6150 mm): Segment de R17 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(106.9250 mm, 72.5750 mm): Champ référence de C6
-    @(106.4750 mm, 72.1270 mm): Champ référence de TP7
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(106.4750 mm, 73.5750 mm): Cercle de TP7 sur B.Silkscreen
-    @(106.4750 mm, 74.2770 mm): Champ référence de TP11
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(106.9250 mm, 72.5750 mm): Champ référence de C6
-    @(106.4750 mm, 73.5750 mm): Cercle de TP7 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(96.5750 mm, 77.0514 mm): Segment de R13 sur B.Silkscreen
-    @(96.6550 mm, 77.4750 mm): Champ référence de R27
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(98.5550 mm, 77.6250 mm): Champ référence de R32
-    @(96.6550 mm, 77.4750 mm): Champ référence de R27
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(96.8086 mm, 79.0250 mm): Segment de R27 sur B.Silkscreen
-    @(96.7750 mm, 78.9770 mm): Champ référence de TP4
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(98.5550 mm, 77.6250 mm): Champ référence de R32
     @(99.2250 mm, 77.2750 mm): Cercle de TP20 sur B.Silkscreen
+    @(98.8500 mm, 78.6500 mm): Champ référence de TP6
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(97.4250 mm, 75.2250 mm): Cercle de TP19 sur B.Silkscreen
-    @(99.2250 mm, 75.8270 mm): Champ référence de TP20
+    @(96.9000 mm, 76.6500 mm): Champ référence de TP19
+    @(96.5750 mm, 77.0514 mm): Segment de R13 sur B.Silkscreen
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.4050 mm, 74.5750 mm): Champ référence de R33
-    @(99.5250 mm, 74.2250 mm): Cercle de TP18 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.5586 mm, 75.3650 mm): Segment de R33 sur B.Silkscreen
-    @(99.2250 mm, 75.8270 mm): Champ référence de TP20
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.5586 mm, 76.1250 mm): Segment de R33 sur B.Silkscreen
-    @(99.2250 mm, 75.8270 mm): Champ référence de TP20
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(100.8750 mm, 80.5270 mm): Champ référence de TP6
-    @(100.9250 mm, 80.5250 mm): Cercle de U601 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(98.7086 mm, 79.1750 mm): Segment de R32 sur B.Silkscreen
-    @(98.8250 mm, 78.9770 mm): Champ référence de TP5
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(106.7750 mm, 76.3270 mm): Champ référence de TP21
-    @(104.7250 mm, 76.3270 mm): Champ référence de TP12
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(106.7750 mm, 76.3270 mm): Champ référence de TP21
-    @(106.4750 mm, 75.7250 mm): Cercle de TP11 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
+    @(96.9000 mm, 76.6500 mm): Champ référence de TP19
     @(95.8150 mm, 77.0514 mm): Segment de R13 sur B.Silkscreen
-    @(96.6550 mm, 77.4750 mm): Champ référence de R27
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
-    @(94.7250 mm, 80.5270 mm): Champ référence de TP3
-    @(92.6750 mm, 80.5270 mm): Champ référence de TP2
+    @(95.8600 mm, 69.4600 mm): Segment de J3 sur B.Silkscreen
+    @(97.0000 mm, 69.8500 mm): Champ référence de R153
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(110.3000 mm, 76.4500 mm): Segment de J1 sur B.Silkscreen
+    @(111.3500 mm, 77.1500 mm): Champ référence de TP7
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(104.9000 mm, 79.3500 mm): Champ référence de R28
+    @(104.7514 mm, 78.9150 mm): Segment de R28 sur B.Silkscreen
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(104.9000 mm, 79.3500 mm): Champ référence de R28
+    @(104.7514 mm, 79.6750 mm): Segment de R28 sur B.Silkscreen
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(86.6000 mm, 82.5500 mm): Champ référence de R36
+    @(86.6014 mm, 82.1750 mm): Segment de R152 sur B.Silkscreen
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(90.2400 mm, 69.4600 mm): Segment de J3 sur B.Silkscreen
+    @(90.2500 mm, 70.0500 mm): Champ référence de J3
 [silk_overlap]: Recouvrement de sérigraphie
     Règle: configuration des contraintes de la sérigraphie; warning
     @(92.9250 mm, 80.5250 mm): Cercle de U301 sur B.Silkscreen
-    @(92.6750 mm, 80.5270 mm): Champ référence de TP2
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(93.0750 mm, 73.4770 mm): Champ référence de TP15
-    @(91.6000 mm, 73.8536 mm): Segment de J3 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(93.0750 mm, 73.4770 mm): Champ référence de TP15
-    @(91.8500 mm, 73.5000 mm): Segment de J3 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(93.0750 mm, 73.4770 mm): Champ référence de TP15
-    @(92.1000 mm, 73.8536 mm): Segment de J3 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(92.6050 mm, 75.2750 mm): Champ référence de R12
-    @(91.0250 mm, 74.9250 mm): Cercle de TP14 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(90.6250 mm, 76.1270 mm): Champ référence de TP9
-    @(92.6050 mm, 75.2750 mm): Champ référence de R12
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(92.6050 mm, 75.2750 mm): Champ référence de R12
-    @(93.0750 mm, 74.9250 mm): Cercle de TP15 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(97.4250 mm, 73.7770 mm): Champ référence de TP19
-    @(95.1250 mm, 73.6770 mm): Champ référence de TP16
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.4050 mm, 74.5750 mm): Champ référence de R33
-    @(97.4250 mm, 73.7770 mm): Champ référence de TP19
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(100.1150 mm, 72.2050 mm): Champ référence de R153
-    @(99.5250 mm, 74.2250 mm): Cercle de TP18 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(93.0500 mm, 74.2000 mm): Champ référence de J3
-    @(93.0750 mm, 74.9250 mm): Cercle de TP15 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.5250 mm, 72.7770 mm): Champ référence de TP18
-    @(100.8750 mm, 73.9850 mm): Champ référence de C36
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(100.8750 mm, 73.9850 mm): Champ référence de C36
-    @(100.1150 mm, 72.2050 mm): Champ référence de R153
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.4050 mm, 74.5750 mm): Champ référence de R33
-    @(100.8750 mm, 73.9850 mm): Champ référence de C36
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(100.8750 mm, 73.9850 mm): Champ référence de C36
-    @(100.6650 mm, 74.1086 mm): Segment de R34 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(100.8750 mm, 73.9850 mm): Champ référence de C36
-    @(102.2750 mm, 74.5270 mm): Champ référence de TP13
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(101.4250 mm, 74.1086 mm): Segment de R34 sur B.Silkscreen
-    @(102.2750 mm, 74.5270 mm): Champ référence de TP13
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.5250 mm, 72.7770 mm): Champ référence de TP18
-    @(100.1150 mm, 72.2050 mm): Champ référence de R153
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(102.2150 mm, 73.9550 mm): Champ référence de R34
-    @(102.2750 mm, 74.5270 mm): Champ référence de TP13
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(102.2150 mm, 73.9550 mm): Champ référence de R34
-    @(101.6750 mm, 73.8772 mm): Segment de C36 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(102.2150 mm, 73.9550 mm): Champ référence de R34
-    @(102.3950 mm, 73.8772 mm): Segment de C36 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(101.7750 mm, 70.9750 mm): Champ référence de U2
-    @(100.4350 mm, 70.1450 mm): Champ référence de C37
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(108.2050 mm, 66.1750 mm): Champ référence de R21
-    @(108.2000 mm, 66.5500 mm): Segment de SW2 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(102.0850 mm, 66.9950 mm): Champ référence de C161
-    @(102.9250 mm, 67.3750 mm): Champ référence de D7
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(102.4450 mm, 64.5428 mm): Segment de C152 sur B.Silkscreen
-    @(102.2950 mm, 64.4350 mm): Champ référence de C109
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(105.2586 mm, 68.6150 mm): Segment de R4 sur B.Silkscreen
-    @(105.1050 mm, 68.8250 mm): Champ référence de R16
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(105.1050 mm, 70.8250 mm): Champ référence de R18
-    @(105.2586 mm, 70.3750 mm): Segment de R16 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(106.4750 mm, 72.1270 mm): Champ référence de TP7
-    @(104.4250 mm, 72.7770 mm): Champ référence de TP10
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(105.2586 mm, 72.3750 mm): Segment de R18 sur B.Silkscreen
-    @(104.4250 mm, 72.7770 mm): Champ référence de TP10
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(104.7250 mm, 76.3270 mm): Champ référence de TP12
-    @(106.4750 mm, 75.7250 mm): Cercle de TP11 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(102.0850 mm, 66.9950 mm): Champ référence de C161
-    @(99.7350 mm, 67.5950 mm): Champ référence de C91
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.7350 mm, 66.5950 mm): Champ référence de C93
-    @(101.2050 mm, 66.3250 mm): Champ référence de R22
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(102.0850 mm, 66.9950 mm): Champ référence de C161
-    @(101.2050 mm, 66.3250 mm): Champ référence de R22
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(101.3586 mm, 67.1150 mm): Segment de R22 sur B.Silkscreen
-    @(102.0850 mm, 66.9950 mm): Champ référence de C161
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.7350 mm, 65.5950 mm): Champ référence de C95
-    @(99.6272 mm, 66.0750 mm): Segment de C91 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.6272 mm, 65.7950 mm): Segment de C93 sur B.Silkscreen
-    @(99.7350 mm, 65.5950 mm): Champ référence de C95
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.7350 mm, 65.5950 mm): Champ référence de C95
-    @(99.6272 mm, 65.0750 mm): Segment de C93 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.7350 mm, 65.5950 mm): Champ référence de C95
-    @(101.2050 mm, 66.3250 mm): Champ référence de R22
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(101.9772 mm, 65.4750 mm): Segment de C161 sur B.Silkscreen
-    @(102.2950 mm, 64.4350 mm): Champ référence de C109
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(102.2950 mm, 64.4350 mm): Champ référence de C109
-    @(101.2050 mm, 66.3250 mm): Champ référence de R22
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.7350 mm, 66.5950 mm): Champ référence de C93
-    @(99.6272 mm, 66.7950 mm): Segment de C91 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(99.7350 mm, 66.5950 mm): Champ référence de C93
-    @(99.6272 mm, 66.0750 mm): Segment de C91 sur B.Silkscreen
-[silk_overlap]: Recouvrement de sérigraphie
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(101.9772 mm, 66.1950 mm): Segment de C161 sur B.Silkscreen
-    @(101.2050 mm, 66.3250 mm): Champ référence de R22
+    @(92.4500 mm, 80.7500 mm): Champ référence de TP1
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(81.6750 mm, 74.4250 mm): Champ référence de D481
+    @(77.6500 mm, 67.5500 mm): Champ référence de D9
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(111.0050 mm, 75.8250 mm): Champ référence de R9
+    @(111.2500 mm, 68.3500 mm): Champ référence de R5
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(87.1050 mm, 77.9250 mm): Champ référence de R113
+    @(80.4500 mm, 75.5000 mm): Champ référence de R23
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(110.0050 mm, 79.7750 mm): Champ référence de R11
+    @(82.6000 mm, 68.0500 mm): Champ référence de U152
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(111.8250 mm, 66.9850 mm): Champ référence de C25
+    @(85.3000 mm, 82.5500 mm): Champ référence de C94
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(80.3050 mm, 69.0750 mm): Champ référence de R35
+    @(81.0000 mm, 80.9500 mm): Champ référence de C95
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(82.0050 mm, 75.6250 mm): Champ référence de R14
+    @(84.3500 mm, 81.1500 mm): Champ référence de U95
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(82.1850 mm, 79.8250 mm): Champ référence de C601
+    @(119.6500 mm, 70.9500 mm): Champ référence de U1
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(80.0250 mm, 75.8770 mm): Champ référence de TP25
+    @(87.3000 mm, 78.0500 mm): Champ référence de R15
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(87.1550 mm, 65.2150 mm): Champ référence de R25
+    @(88.8000 mm, 82.5500 mm): Champ référence de C113
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(78.0250 mm, 79.2850 mm): Champ référence de C156
+    @(87.2000 mm, 80.2500 mm): Champ référence de C12
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(121.2250 mm, 70.0270 mm): Champ référence de TP24
+    @(86.8000 mm, 75.3500 mm): Champ référence de R163
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(121.1250 mm, 64.5770 mm): Champ référence de TP29
+    @(82.6000 mm, 79.9500 mm): Champ référence de C96
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(82.6750 mm, 70.6770 mm): Champ référence de TP26
+    @(80.1500 mm, 79.2000 mm): Champ référence de R40
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(107.8750 mm, 69.3050 mm): Champ référence de C31
+    @(78.9500 mm, 79.2000 mm): Champ référence de C93
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(84.4250 mm, 77.0050 mm): Champ référence de R19
+    @(84.1500 mm, 74.6000 mm): Champ référence de R14
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(78.9750 mm, 72.6850 mm): Champ référence de C92
+    @(87.0500 mm, 67.5500 mm): Champ référence de U97
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(86.4750 mm, 80.5550 mm): Champ référence de R151
+    @(78.3000 mm, 76.1500 mm): Champ référence de TP25
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(107.6750 mm, 78.5050 mm): Champ référence de C33
+    @(85.3000 mm, 76.7500 mm): Champ référence de R20
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(111.3250 mm, 69.0050 mm): Champ référence de R5
+    @(81.8500 mm, 74.9000 mm): Champ référence de TP26
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(107.6750 mm, 72.4050 mm): Champ référence de C32
+    @(79.5000 mm, 73.4500 mm): Champ référence de C91
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(80.3050 mm, 70.0750 mm): Champ référence de R37
+    @(79.0500 mm, 68.6000 mm): Champ référence de C19
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(113.5750 mm, 74.7850 mm): Champ référence de C5
+    @(82.3000 mm, 82.5500 mm): Champ référence de C110
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(84.0850 mm, 79.8250 mm): Champ référence de C110
+    @(82.5000 mm, 70.9500 mm): Champ référence de C18
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(87.1550 mm, 68.6650 mm): Champ référence de R24
+    @(82.3000 mm, 77.7500 mm): Champ référence de C301
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(84.4750 mm, 78.9050 mm): Champ référence de R163
+    @(80.5500 mm, 66.7000 mm): Champ référence de R35
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(83.0250 mm, 78.9750 mm): Champ référence de U95
+    @(77.4500 mm, 73.8000 mm): Champ référence de U161
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(120.3350 mm, 65.6450 mm): Champ référence de C27
+    @(81.7000 mm, 69.5500 mm): Champ référence de R37
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(80.0250 mm, 73.0700 mm): Champ référence de U161
+    @(79.5000 mm, 72.0500 mm): Champ référence de C92
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(86.0050 mm, 79.8250 mm): Champ référence de R15
+    @(87.7500 mm, 72.6000 mm): Champ référence de R19
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(85.0250 mm, 74.0250 mm): Champ référence de U96
+    @(85.8500 mm, 73.3500 mm): Champ référence de U96
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(121.2250 mm, 68.9750 mm): Champ référence de U56
+    @(101.5500 mm, 64.1500 mm): Champ référence de D7
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(84.1050 mm, 75.0750 mm): Champ référence de R20
+    @(96.6500 mm, 67.4500 mm): Champ référence de TP8
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(86.0750 mm, 67.5500 mm): Champ référence de U153
+    @(100.1500 mm, 72.2000 mm): Champ référence de R33
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(85.6750 mm, 73.2050 mm): Champ référence de C112
+    @(107.7500 mm, 67.2500 mm): Champ référence de R6
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(80.6550 mm, 77.6750 mm): Champ référence de R23
+    @(102.3500 mm, 81.7000 mm): Champ référence de TP20
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(116.5750 mm, 73.1050 mm): Champ référence de R89
+    @(95.0500 mm, 80.6500 mm): Champ référence de TP2
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(119.2050 mm, 70.9250 mm): Champ référence de R56
+    @(92.4500 mm, 77.5500 mm): Champ référence de TP3
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(80.7350 mm, 78.6750 mm): Champ référence de C301
+    @(99.3500 mm, 64.1500 mm): Champ référence de D8
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(116.7250 mm, 68.5750 mm): Champ référence de U1
+    @(99.3000 mm, 82.5500 mm): Champ référence de R95
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(114.2250 mm, 77.9750 mm): Champ référence de U3
+    @(102.9500 mm, 77.5500 mm): Champ référence de TP5
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(87.1050 mm, 76.9250 mm): Champ référence de R112
+    @(97.3500 mm, 78.6500 mm): Champ référence de TP4
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(77.3250 mm, 77.3050 mm): Champ référence de R40
+    @(94.5500 mm, 77.0000 mm): Champ référence de R27
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(111.9250 mm, 69.3250 mm): Champ référence de C10
+    @(104.9000 mm, 79.3500 mm): Champ référence de R28
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(116.4850 mm, 73.3750 mm): Champ référence de C28
+    @(96.9000 mm, 76.6500 mm): Champ référence de TP19
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(81.6500 mm, 65.9750 mm): Champ référence de U152
+    @(100.1500 mm, 80.0000 mm): Champ référence de R32
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(82.2950 mm, 72.6850 mm): Champ référence de C18
+    @(99.7500 mm, 68.1500 mm): Champ référence de R3
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(111.0050 mm, 68.4350 mm): Champ référence de C30
+    @(98.8500 mm, 78.6500 mm): Champ référence de TP6
 [silk_over_copper]: Sérigraphie tronquée par masque de soudure
     Forçage local; warning
-    @(87.1250 mm, 78.0230 mm): Champ référence de TP17
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(86.8250 mm, 64.5270 mm): Champ référence de TP23
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(80.3250 mm, 67.2770 mm): Champ référence de TP22
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(77.9750 mm, 72.6850 mm): Champ référence de C94
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(119.2050 mm, 71.9250 mm): Champ référence de R85
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(82.6750 mm, 69.5750 mm): Champ référence de U97
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(116.8750 mm, 79.3250 mm): Champ référence de C9
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(110.9850 mm, 67.8250 mm): Champ référence de C20
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(100.8750 mm, 73.9850 mm): Champ référence de C36
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(112.2750 mm, 72.2750 mm): Champ référence de D4
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(108.2050 mm, 66.1750 mm): Champ référence de R21
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(118.4750 mm, 72.2250 mm): Champ référence de D5
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(80.2450 mm, 65.0350 mm): Champ référence de C154
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(99.7350 mm, 67.5950 mm): Champ référence de C91
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(93.3150 mm, 66.7550 mm): Champ référence de R38
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(96.6550 mm, 77.4750 mm): Champ référence de R27
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(100.8750 mm, 80.5270 mm): Champ référence de TP6
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(94.7250 mm, 80.5270 mm): Champ référence de TP3
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(102.9250 mm, 67.3750 mm): Champ référence de D7
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(90.6250 mm, 68.3230 mm): Champ référence de TP27
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(105.1050 mm, 69.8250 mm): Champ référence de R17
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(99.7350 mm, 65.5950 mm): Champ référence de C95
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(90.6550 mm, 80.7750 mm): Champ référence de R26
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(105.1050 mm, 70.8250 mm): Champ référence de R18
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(99.5250 mm, 72.7770 mm): Champ référence de TP18
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(99.4050 mm, 74.5750 mm): Champ référence de R33
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(93.0750 mm, 73.4770 mm): Champ référence de TP15
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(91.0250 mm, 73.4770 mm): Champ référence de TP14
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(102.2150 mm, 73.9550 mm): Champ référence de R34
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(106.4750 mm, 74.2770 mm): Champ référence de TP11
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(95.0250 mm, 77.2050 mm): Champ référence de R13
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(123.9750 mm, 67.4730 mm): Champ référence de TP30
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(92.6750 mm, 80.5270 mm): Champ référence de TP2
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(113.6750 mm, 72.2250 mm): Champ référence de D2
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(103.2450 mm, 64.4350 mm): Champ référence de C152
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(79.9250 mm, 65.0350 mm): Champ référence de C17
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(116.7250 mm, 70.0230 mm): Champ référence de TP28
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(98.5550 mm, 77.6250 mm): Champ référence de R32
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(117.0750 mm, 68.5250 mm): Champ référence de C3
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(91.4750 mm, 66.4850 mm): Champ référence de C21
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(110.2050 mm, 67.7750 mm): Champ référence de C35
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(98.8250 mm, 78.9770 mm): Champ référence de TP5
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(95.6250 mm, 69.2350 mm): Champ référence de C19
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(116.9250 mm, 72.2250 mm): Champ référence de D3
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(106.9250 mm, 72.5750 mm): Champ référence de C6
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(99.2250 mm, 75.8270 mm): Champ référence de TP20
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(104.4250 mm, 72.7770 mm): Champ référence de TP10
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(101.2050 mm, 66.3250 mm): Champ référence de R22
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(78.9250 mm, 65.0350 mm): Champ référence de C22
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(104.7250 mm, 76.3270 mm): Champ référence de TP12
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(98.4250 mm, 66.5270 mm): Champ référence de TP8
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(102.2750 mm, 74.5270 mm): Champ référence de TP13
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(101.9750 mm, 78.9750 mm): Champ référence de U601
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(99.7350 mm, 66.5950 mm): Champ référence de C93
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(100.4350 mm, 70.1450 mm): Champ référence de C37
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(106.4750 mm, 72.1270 mm): Champ référence de TP7
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(105.1050 mm, 68.8250 mm): Champ référence de R16
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(93.9750 mm, 78.9750 mm): Champ référence de U301
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(102.1250 mm, 68.5750 mm): Champ référence de D8
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(102.0850 mm, 66.9950 mm): Champ référence de C161
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(122.9950 mm, 77.6750 mm): Champ référence de U81
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(115.0000 mm, 72.7050 mm): Champ référence de J1
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(113.9750 mm, 66.2250 mm): Champ référence de C4
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(102.2950 mm, 64.4350 mm): Champ référence de C109
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(106.7750 mm, 76.3270 mm): Champ référence de TP21
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(112.9150 mm, 67.4550 mm): Champ référence de R1
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(101.7750 mm, 70.9750 mm): Champ référence de U2
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(92.6050 mm, 75.2750 mm): Champ référence de R12
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(93.0500 mm, 74.2000 mm): Champ référence de J3
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(112.0750 mm, 64.2250 mm): Champ référence de D6
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(115.2750 mm, 72.2250 mm): Champ référence de D1
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(96.7750 mm, 78.9770 mm): Champ référence de TP4
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(95.5050 mm, 68.4650 mm): Champ référence de R110
-[silk_over_copper]: Sérigraphie tronquée par masque de soudure
-    Forçage local; warning
-    @(109.4750 mm, 71.5050 mm): Champ référence de C34
-[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(76.5000 mm, 63.0000 mm): Segment sur Edge.Cuts
-    @(110.9750 mm, 62.8750 mm): Champ référence de C2
-[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(76.5000 mm, 63.0000 mm): Segment sur Edge.Cuts
-    @(118.4850 mm, 63.1750 mm): Champ référence de C1
-[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(76.5000 mm, 83.4500 mm): Segment sur Edge.Cuts
-    @(76.3250 mm, 76.3850 mm): Champ référence de C155
-[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(76.5000 mm, 83.4500 mm): Segment sur Edge.Cuts
-    @(76.5250 mm, 74.5350 mm): Champ référence de C113
-[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(107.0000 mm, 83.4500 mm): Segment sur Edge.Cuts
-    @(87.1850 mm, 83.1450 mm): Champ référence de C12
-[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(76.5000 mm, 83.4500 mm): Segment sur Edge.Cuts
-    @(76.9750 mm, 72.6850 mm): Champ référence de C96
-[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(76.5000 mm, 83.4500 mm): Segment sur Edge.Cuts
-    @(76.3250 mm, 67.5350 mm): Champ référence de C151
-[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(76.5000 mm, 63.0000 mm): Segment sur Edge.Cuts
-    @(116.5850 mm, 63.0750 mm): Champ référence de C26
-[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(107.0000 mm, 83.4500 mm): Segment sur Edge.Cuts
-    @(82.9350 mm, 83.0950 mm): Champ référence de C482
-[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(107.0000 mm, 83.4500 mm): Segment sur Edge.Cuts
-    @(84.8350 mm, 83.0950 mm): Champ référence de C153
-[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(107.0000 mm, 83.4500 mm): Segment sur Edge.Cuts
-    @(98.5550 mm, 83.1150 mm): Champ référence de R95
-[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(76.5000 mm, 63.0000 mm): Segment sur Edge.Cuts
-    @(103.2450 mm, 64.4350 mm): Champ référence de C152
-[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(76.5000 mm, 63.0000 mm): Segment sur Edge.Cuts
-    @(102.2950 mm, 64.4350 mm): Champ référence de C109
-[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
-    Règle: configuration des contraintes de la sérigraphie; warning
-    @(107.0000 mm, 83.4500 mm): Segment sur Edge.Cuts
-    @(88.7050 mm, 83.1150 mm): Champ référence de R36
+    @(86.6000 mm, 82.5500 mm): Champ référence de R36
 
-** Found 133 unconnected pads **
+** Found 120 unconnected pads **
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(80.8150 mm, 70.2450 mm): Pad 2 [ADC_IO] de R35 sur F.Cu
+    @(79.7950 mm, 71.2450 mm): Pad 1 [ADC_IO] de R37 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(106.7500 mm, 66.9800 mm): Pad 38 [ADC_IO] de U4 sur F.Cu
+    @(80.8150 mm, 70.2450 mm): Pad 2 [ADC_IO] de R35 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(79.8000 mm, 70.2500 mm): Piste [AL1] sur F.Cu, long. 1.0000 mm
+    @(81.0650 mm, 80.0350 mm): Pad 2 [AL1] de C481 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(117.7250 mm, 71.0050 mm): Pad 18 [AL1] de U1 sur F.Cu
     @(80.3500 mm, 68.7000 mm): Piste [AL1] sur F.Cu, long. 0.9899 mm
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(88.2000 mm, 80.7000 mm): Piste [AL2] sur F.Cu, long. 0.2121 mm
+    @(82.8000 mm, 66.4000 mm): Piste [AL2] sur F.Cu, long. 0.8485 mm
+    @(87.1250 mm, 65.9750 mm): Pad 1 [AL2] de TP23 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(84.3550 mm, 81.9350 mm): Pad 1 [AL2] de C153 sur B.Cu
+    @(88.1950 mm, 81.9450 mm): Pad 1 [AL2] de R36 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
     @(118.1250 mm, 71.0050 mm): Pad 19 [AL2] de U1 sur F.Cu
+    @(87.1250 mm, 65.9750 mm): Pad 1 [AL2] de TP23 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(86.5950 mm, 78.0950 mm): Pad 1 [ARM38] de R112 sur F.Cu
-    @(85.4500 mm, 79.4000 mm): Piste [ARM38] sur F.Cu, long. 0.2000 mm
+    @(85.6450 mm, 79.4150 mm): Pad 1 [ARM38] de R163 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(106.7500 mm, 75.8500 mm): Piste [ARM38] sur F.Cu, long. 0.8485 mm
+    @(86.5950 mm, 78.0950 mm): Pad 1 [ARM38] de R112 sur F.Cu
+    @(103.1250 mm, 79.4750 mm): Pad 12 [ARM38] de U601 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103.1250 mm, 79.4750 mm): Pad 12 [ARM38] de U601 sur B.Cu
+    @(106.7500 mm, 75.8700 mm): Pad 31 [ARM38] de U4 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
     @(126.1125 mm, 74.0500 mm): Pad 6 [ARM38] de U111 sur F.Cu
+    @(106.7500 mm, 75.8700 mm): Pad 31 [ARM38] de U4 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(100.8250 mm, 79.4750 mm): Pad 3 [ARM_N] de U601 sur B.Cu
     @(126.1125 mm, 75.9500 mm): Pad 4 [ARM_N] de U111 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(82.3250 mm, 79.3750 mm): Pad 4 [A_D2] de U95 sur F.Cu
-    @(88.4000 mm, 77.0000 mm): Pad 3 [A_D2] de J2 sur B.Cu
+    @(82.3250 mm, 78.5750 mm): Pad 2 [A_D0] de U95 sur F.Cu
+    @(88.4000 mm, 75.5000 mm): Pad 6 [A_D0] de J2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(82.3250 mm, 78.9750 mm): Pad 3 [A_D1] de U95 sur F.Cu
+    @(88.4000 mm, 76.5000 mm): Pad 4 [A_D1] de J2 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(82.3250 mm, 79.7750 mm): Pad 5 [A_D3] de U95 sur F.Cu
     @(88.4000 mm, 76.0000 mm): Pad 5 [A_D3] de J2 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(84.3250 mm, 74.4250 mm): Pad 4 [A_D6] de U96 sur F.Cu
-    @(88.4000 mm, 73.0000 mm): Pad 11 [A_D6] de J2 sur B.Cu
+    @(84.3250 mm, 73.6250 mm): Pad 2 [A_D4] de U96 sur F.Cu
+    @(88.4000 mm, 75.0000 mm): Pad 7 [A_D4] de J2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(84.3250 mm, 74.8250 mm): Pad 5 [A_D7] de U96 sur F.Cu
+    @(88.4000 mm, 72.0000 mm): Pad 13 [A_D7] de J2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(81.9750 mm, 69.1750 mm): Pad 2 [A_HREF] de U97 sur F.Cu
+    @(88.4000 mm, 70.5000 mm): Pad 16 [A_HREF] de J2 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(81.9750 mm, 69.9750 mm): Pad 4 [A_PCLK] de U97 sur F.Cu
@@ -1245,12 +494,8 @@
     @(106.7500 mm, 80.9500 mm): Pad 27 [BOOT] de U4 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(116.2500 mm, 74.3050 mm): Pad A5 [CC1] de J1 sur B.Cu
-    @(117.2750 mm, 72.2250 mm): Pad 1 [CC1] de D3 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(117.2750 mm, 72.2250 mm): Pad 1 [CC1] de D3 sur B.Cu
-    @(111.7450 mm, 67.9650 mm): Pad 1 [CC1] de R1 sur B.Cu
+    @(106.7500 mm, 70.7900 mm): Pad 35 [BTN3] de U4 sur F.Cu
+    @(101.7150 mm, 67.4950 mm): Pad 1 [BTN3] de R22 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(110.7650 mm, 67.9450 mm): Pad 1 [CC2] de R2 sur B.Cu
@@ -1277,8 +522,12 @@
     @(126.1125 mm, 70.9500 mm): Pad 4 [CLR2_N] de U110 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
+    @(80.1050 mm, 80.0350 mm): Pad 1 [CT1] de C481 sur B.Cu
+    @(81.5125 mm, 66.9500 mm): Pad 4 [CT1] de U151 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
     @(82.4550 mm, 81.9350 mm): Pad 1 [CT2] de C482 sur B.Cu
-    @(85.0000 mm, 64.8375 mm): Pad 4 [CT2] de U152 sur F.Cu
+    @(85.3000 mm, 64.8375 mm): Pad 4 [CT2] de U152 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(83.7250 mm, 78.5750 mm): Pad 10 [D0] de U95 sur F.Cu
@@ -1297,88 +546,12 @@
     @(89.2500 mm, 72.0600 mm): Pad 7 [D3] de U4 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(85.7250 mm, 74.0250 mm): Pad 9 [D5] de U96 sur F.Cu
-    @(89.2500 mm, 74.6000 mm): Pad 9 [D5] de U4 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
     @(85.7250 mm, 74.4250 mm): Pad 8 [D6] de U96 sur F.Cu
     @(89.2500 mm, 75.8700 mm): Pad 10 [D6] de U4 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(85.7250 mm, 74.8250 mm): Pad 7 [D7] de U96 sur F.Cu
-    @(89.2500 mm, 77.1400 mm): Pad 11 [D7] de U4 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
     @(84.6150 mm, 76.2450 mm): Pad 2 [DM] de R20 sur F.Cu
     @(89.2500 mm, 79.6800 mm): Pad 13 [DM] de U4 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(82.3250 mm, 78.1750 mm): Pad 1 [DOVDD] de U95 sur F.Cu
-    @(80.9125 mm, 74.3700 mm): Pad 5 [DOVDD] de U161 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(84.3250 mm, 73.2250 mm): Pad 1 [DOVDD] de U96 sur F.Cu
-    @(80.9000 mm, 67.5000 mm): Piste [DOVDD] sur B.Cu, long. 6.4000 mm
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(84.3250 mm, 73.2250 mm): Pad 1 [DOVDD] de U96 sur F.Cu
-    @(88.4000 mm, 71.5000 mm): Pad 14 [DOVDD] de J2 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(86.6450 mm, 67.4950 mm): Pad 2 [DOVDD] de R24 sur F.Cu
-    @(86.6450 mm, 64.0450 mm): Pad 2 [DOVDD] de R25 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(86.6450 mm, 67.4950 mm): Pad 2 [DOVDD] de R24 sur F.Cu
-    @(88.4000 mm, 71.5000 mm): Pad 14 [DOVDD] de J2 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(86.6450 mm, 67.4950 mm): Pad 2 [DOVDD] de R24 sur F.Cu
-    @(92.1450 mm, 66.2450 mm): Pad 2 [DOVDD] de R38 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(88.4000 mm, 71.5000 mm): Pad 14 [DOVDD] de J2 sur B.Cu
-    @(91.0250 mm, 74.9250 mm): Pad 1 [DOVDD] de TP14 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(94.1150 mm, 67.2950 mm): Pad 2 [DOVDD] de R39 sur B.Cu
-    @(94.9950 mm, 67.2950 mm): Pad 1 [DOVDD] de R110 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(94.1150 mm, 67.2950 mm): Pad 2 [DOVDD] de R39 sur B.Cu
-    @(92.1450 mm, 66.2450 mm): Pad 2 [DOVDD] de R38 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(94.9950 mm, 67.2950 mm): Pad 1 [DOVDD] de R110 sur B.Cu
-    @(96.7850 mm, 68.7550 mm): Pad 1 [DOVDD] de C19 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(99.2550 mm, 64.4350 mm): Pad 1 [DOVDD] de C95 sur B.Cu
-    @(99.2550 mm, 65.4350 mm): Pad 1 [DOVDD] de C93 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(99.2550 mm, 65.4350 mm): Pad 1 [DOVDD] de C93 sur B.Cu
-    @(99.2550 mm, 66.4350 mm): Pad 1 [DOVDD] de C91 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(99.2550 mm, 66.4350 mm): Pad 1 [DOVDD] de C91 sur B.Cu
-    @(96.7850 mm, 68.7550 mm): Pad 1 [DOVDD] de C19 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(101.1350 mm, 64.9150 mm): Pad 1 [DOVDD] de C109 sur B.Cu
-    @(101.6050 mm, 65.8350 mm): Pad 1 [DOVDD] de C161 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(101.1350 mm, 64.9150 mm): Pad 1 [DOVDD] de C109 sur B.Cu
-    @(99.2550 mm, 64.4350 mm): Pad 1 [DOVDD] de C95 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(102.0850 mm, 64.9150 mm): Pad 1 [DOVDD] de C152 sur B.Cu
-    @(101.1350 mm, 64.9150 mm): Pad 1 [DOVDD] de C109 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(124.8625 mm, 65.3700 mm): Pad 5 [DOVDD] de U109 sur F.Cu
-    @(102.0850 mm, 64.9150 mm): Pad 1 [DOVDD] de C152 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(85.5950 mm, 76.4950 mm): Pad 2 [DP] de R19 sur F.Cu
@@ -1393,10 +566,6 @@
     @(99.0650 mm, 78.7950 mm): Pad 1 [DRV] de R32 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(81.8000 mm, 72.8500 mm): Piste [DVDD] sur F.Cu, long. 1.8500 mm
-    @(87.2125 mm, 69.0000 mm): Pad 5 [DVDD] de U153 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
     @(87.2125 mm, 69.0000 mm): Pad 5 [DVDD] de U153 sur F.Cu
     @(88.4000 mm, 71.0000 mm): Pad 15 [DVDD] de J2 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
@@ -1405,7 +574,7 @@
     @(88.4000 mm, 71.0000 mm): Pad 15 [DVDD] de J2 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(85.0000 mm, 67.1125 mm): Pad 3 [EN_A] de U152 sur F.Cu
+    @(85.3000 mm, 67.1125 mm): Pad 3 [EN_A] de U152 sur F.Cu
     @(92.8250 mm, 77.9750 mm): Pad 6 [EN_A] de U301 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
@@ -1425,7 +594,7 @@
     @(121.1250 mm, 66.0250 mm): Pad 1 [EN_CORE] de TP29 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(78.9375 mm, 66.9500 mm): Pad 3 [EN_IO] de U151 sur F.Cu
+    @(79.2375 mm, 66.9500 mm): Pad 3 [EN_IO] de U151 sur F.Cu
     @(92.8250 mm, 79.4750 mm): Pad 3 [EN_IO] de U301 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
@@ -1453,80 +622,88 @@
     @(121.9750 mm, 74.0250 mm): Pad 2 [ESP_EN] de U81 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(78.4950 mm, 76.7950 mm): Pad 2 [GATE_PWDN] de R40 sur F.Cu
+    @(78.5150 mm, 77.1950 mm): Pad 2 [GATE_PWDN] de R40 sur F.Cu
     @(123.0675 mm, 79.9250 mm): Pad 1 [GATE_PWDN] de Q2 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
+    @(95.1000 mm, 79.4500 mm): Piste [GND] sur B.Cu, long. 0.6000 mm
     @(93.9750 mm, 78.9750 mm): Pad 15 [GND] de U301 sur B.Cu
-    @(95.1000 mm, 79.4500 mm): Piste [GND] sur B.Cu, long. 0.8500 mm
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(101.7000 mm, 77.6000 mm): Piste [GND] sur B.Cu, long. 0.3000 mm
     @(101.9750 mm, 78.9750 mm): Pad 15 [GND] de U601 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
+    @(118.5250 mm, 68.3050 mm): Pad 2 [GND] de C3 sur B.Cu
     @(116.7250 mm, 68.5750 mm): Pad 41 [GND] de U1 sur F.Cu
-    @(118.7500 mm, 69.4500 mm): Piste [GND] sur B.Cu, long. 0.4500 mm
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(121.2250 mm, 68.9750 mm): Pad 7 [GND] de U56 sur F.Cu
     @(122.2000 mm, 68.9750 mm): Pad 5 [GND] de U56 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(99.5500 mm, 73.0500 mm): Piste [GPIO12] sur B.Cu, long. 2.9000 mm
+    @(99.3450 mm, 65.7950 mm): Pad 2 [GPIO12] de R110 sur B.Cu
+    @(97.3650 mm, 82.2000 mm): Pad 20 [GPIO12] de U4 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
     @(123.8375 mm, 70.9500 mm): Pad 3 [GPIO12] de U110 sur F.Cu
+    @(99.3450 mm, 65.7950 mm): Pad 2 [GPIO12] de R110 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(98.6350 mm, 82.2000 mm): Pad 21 [GPIO13] de U4 sur F.Cu
     @(123.0675 mm, 78.0250 mm): Pad 2 [GPIO13] de Q2 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(102.6500 mm, 72.9500 mm): Piste [GPIO44] sur F.Cu, long. 3.1820 mm
-    @(101.0450 mm, 74.4650 mm): Pad 1 [GPIO44] de R34 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
     @(83.3750 mm, 69.1750 mm): Pad 10 [HREF] de U97 sur F.Cu
     @(93.5550 mm, 82.2000 mm): Pad 17 [HREF] de U4 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(108.2000 mm, 68.3000 mm): Piste [IRQ] sur B.Cu, long. 1.3500 mm
+    @(92.2850 mm, 82.2000 mm): Pad 16 [IO46_PD] de U4 sur F.Cu
+    @(97.1650 mm, 78.6450 mm): Pad 1 [IO46_PD] de R27 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(108.1950 mm, 68.2950 mm): Pad 1 [IRQ] de R6 sur B.Cu
+    @(106.7500 mm, 65.7000 mm): Piste [IRQ] sur F.Cu, long. 0.8485 mm
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(108.1950 mm, 68.2950 mm): Pad 1 [IRQ] de R6 sur B.Cu
     @(115.7250 mm, 66.1450 mm): Pad 38 [IRQ] de U1 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(78.5000 mm, 69.2125 mm): Pad 2 [LED_A] de D9 sur F.Cu
+    @(81.1650 mm, 78.8450 mm): Pad 2 [LED_A] de R23 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(88.4000 mm, 72.5000 mm): Pad 12 [MCLK] de J2 sur B.Cu
+    @(98.0450 mm, 78.7950 mm): Pad 2 [MCLK] de R32 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(90.6250 mm, 66.8750 mm): Pad 1 [MCLK] de TP27 sur B.Cu
+    @(88.4000 mm, 72.5000 mm): Pad 12 [MCLK] de J2 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(79.1375 mm, 74.3700 mm): Pad 1 [MCLK_ESP] de U161 sur F.Cu
     @(96.0950 mm, 82.2000 mm): Pad 19 [MCLK_ESP] de U4 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(105.6150 mm, 71.9950 mm): Pad 1 [OV] de R18 sur B.Cu
-    @(104.6000 mm, 71.0000 mm): Piste [OV] sur B.Cu, long. 0.7000 mm
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
     @(83.3750 mm, 69.9750 mm): Pad 8 [PCLK] de U97 sur F.Cu
     @(89.2500 mm, 78.4100 mm): Pad 12 [PCLK] de U4 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(113.3250 mm, 78.9750 mm): Pad 5 [PG_MR] de U3 sur F.Cu
-    @(109.4950 mm, 80.9450 mm): Pad 1 [PG_MR] de R11 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(113.3250 mm, 78.9750 mm): Pad 5 [PG_MR] de U3 sur F.Cu
-    @(121.2250 mm, 71.4750 mm): Pad 1 [PG_MR] de TP24 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(121.2250 mm, 71.4750 mm): Pad 1 [PG_MR] de TP24 sur F.Cu
-    @(123.9750 mm, 74.0250 mm): Pad 3 [PG_MR] de U81 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(122.2000 mm, 68.3250 mm): Pad 6 [PG_MR] de U56 sur F.Cu
-    @(121.2250 mm, 71.4750 mm): Pad 1 [PG_MR] de TP24 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(93.0950 mm, 67.2950 mm): Pad 1 [PWDN] de R39 sur B.Cu
+    @(96.7950 mm, 68.7650 mm): Pad 1 [PWDN] de R39 sur B.Cu
     @(88.4000 mm, 70.0000 mm): Pad 17 [PWDN] de J2 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(124.9425 mm, 78.9750 mm): Pad 3 [PWDN] de Q2 sur B.Cu
-    @(93.0950 mm, 67.2950 mm): Pad 1 [PWDN] de R39 sur B.Cu
+    @(96.7950 mm, 68.7650 mm): Pad 1 [PWDN] de R39 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(116.7250 mm, 68.5750 mm): Pad 1 [PWROK] de TP28 sur B.Cu
+    @(117.7450 mm, 73.6150 mm): Pad 1 [PWROK] de R89 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(119.1550 mm, 67.1750 mm): Pad 29 [PWROK] de U1 sur F.Cu
+    @(116.7250 mm, 68.5750 mm): Pad 1 [PWROK] de TP28 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(112.4250 mm, 64.2250 mm): Pad 1 [PWRON] de D6 sur B.Cu
@@ -1573,43 +750,31 @@
     @(98.9450 mm, 72.7150 mm): Pad 1 [REQ_D] de R153 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(87.6450 mm, 81.0650 mm): Pad 1 [REQ_IO] de R151 sur F.Cu
-    @(93.7250 mm, 80.3750 mm): Pad 1 [REQ_IO] de U301 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
     @(93.7250 mm, 80.3750 mm): Pad 1 [REQ_IO] de U301 sur B.Cu
     @(106.7500 mm, 74.6000 mm): Pad 32 [REQ_IO] de U4 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(82.6750 mm, 68.7250 mm): Pad 12 [RESETB] de U97 sur F.Cu
-    @(82.6750 mm, 72.1250 mm): Pad 1 [RESETB] de TP26 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(83.0250 mm, 78.1250 mm): Pad 12 [RESETB] de U95 sur F.Cu
-    @(85.0250 mm, 73.1750 mm): Pad 12 [RESETB] de U96 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(85.0250 mm, 73.1750 mm): Pad 12 [RESETB] de U96 sur F.Cu
-    @(82.6750 mm, 72.1250 mm): Pad 1 [RESETB] de TP26 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(85.0250 mm, 73.1750 mm): Pad 12 [RESETB] de U96 sur F.Cu
-    @(88.4000 mm, 69.0000 mm): Pad 19 [RESETB] de J2 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
     @(88.4000 mm, 69.0000 mm): Pad 19 [RESETB] de J2 sur B.Cu
     @(92.1450 mm, 67.2650 mm): Pad 1 [RESETB] de R38 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(88.4000 mm, 69.0000 mm): Pad 19 [RESETB] de J2 sur B.Cu
+    @(85.0500 mm, 73.1500 mm): Piste [RESETB] sur F.Cu, long. 1.4849 mm
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(122.9425 mm, 78.4250 mm): Pad 3 [RESETB] de Q1 sur F.Cu
     @(92.1450 mm, 67.2650 mm): Pad 1 [RESETB] de R38 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
+    @(77.4950 mm, 77.1950 mm): Pad 1 [RUN] de R40 sur F.Cu
     @(80.0250 mm, 77.3250 mm): Pad 1 [RUN] de TP25 sur F.Cu
-    @(79.1375 mm, 75.0200 mm): Pad 2 [RUN] de U161 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(80.0500 mm, 77.3500 mm): Piste [RUN] sur F.Cu, long. 0.6364 mm
+    @(79.1375 mm, 75.0200 mm): Pad 2 [RUN] de U161 sur F.Cu
+    @(80.0250 mm, 77.3250 mm): Pad 1 [RUN] de TP25 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(80.0250 mm, 77.3250 mm): Pad 1 [RUN] de TP25 sur F.Cu
     @(100.8250 mm, 78.4750 mm): Pad 5 [RUN] de U601 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
@@ -1617,8 +782,12 @@
     @(126.1125 mm, 69.0500 mm): Pad 6 [RUN] de U110 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
+    @(100.8500 mm, 76.4000 mm): Piste [SCK] sur F.Cu, long. 0.4243 mm
+    @(103.7150 mm, 82.2000 mm): Pad 25 [SCK] de U4 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
     @(114.9250 mm, 66.1450 mm): Pad 40 [SCK] de U1 sur F.Cu
-    @(103.8500 mm, 78.0000 mm): Piste [SCK] sur F.Cu, long. 3.7000 mm
+    @(100.5500 mm, 75.8000 mm): Piste [SCK] sur F.Cu, long. 0.4243 mm
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(99.5250 mm, 74.2250 mm): Pad 1 [SDA] de TP18 sur B.Cu
@@ -1633,20 +802,16 @@
     @(99.5250 mm, 74.2250 mm): Pad 1 [SDA] de TP18 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(88.4000 mm, 68.5000 mm): Piste [SIO_C] sur B.Cu, long. 2.1500 mm
+    @(87.6650 mm, 67.4950 mm): Pad 1 [SIO_C] de R24 sur F.Cu
+    @(88.4000 mm, 68.5000 mm): Pad 20 [SIO_C] de J2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(88.4000 mm, 68.5000 mm): Pad 20 [SIO_C] de J2 sur B.Cu
     @(101.1750 mm, 82.2000 mm): Pad 23 [SIO_C] de U4 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(87.6650 mm, 64.0450 mm): Pad 1 [SIO_D] de R25 sur F.Cu
-    @(88.4000 mm, 67.5000 mm): Pad 22 [SIO_D] de J2 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(88.4000 mm, 67.5000 mm): Pad 22 [SIO_D] de J2 sur B.Cu
     @(99.9050 mm, 82.2000 mm): Pad 22 [SIO_D] de U4 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(90.6250 mm, 80.4250 mm): Pad 1 [TP1_RX] de TP1 sur B.Cu
-    @(99.9150 mm, 75.7450 mm): Pad 1 [TP1_RX] de R33 sur B.Cu
+    @(90.2500 mm, 69.4500 mm): Piste [SIO_D] sur B.Cu, long. 0.9000 mm
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(93.0500 mm, 72.5750 mm): Pad 2 [TS] de J3 sur B.Cu
@@ -1657,16 +822,12 @@
     @(106.7500 mm, 68.2500 mm): Pad 37 [UART_TX] de U4 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
+    @(114.0250 mm, 72.2250 mm): Pad 1 [USB_DM] de D2 sur B.Cu
     @(114.7500 mm, 74.3050 mm): Pad A7 [USB_DM] de J1 sur B.Cu
-    @(115.7500 mm, 74.3050 mm): Pad B7 [USB_DM] de J1 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(104.6000 mm, 69.0000 mm): Piste [UV] sur B.Cu, long. 0.7778 mm
-    @(105.6150 mm, 69.9950 mm): Pad 1 [UV] de R16 sur B.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(78.1500 mm, 73.1500 mm): Piste [V33] sur F.Cu, long. 0.5500 mm
-    @(77.6850 mm, 75.0150 mm): Pad 1 [V33] de C113 sur F.Cu
+    @(115.6500 mm, 74.4000 mm): Piste [USB_DM] sur B.Cu, long. 0.7000 mm
+    @(114.7500 mm, 74.3050 mm): Pad A7 [USB_DM] de J1 sur B.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(117.7450 mm, 72.5950 mm): Pad 2 [V33_EN] de R89 sur F.Cu
@@ -1677,20 +838,20 @@
     @(117.7450 mm, 72.5950 mm): Pad 2 [V33_EN] de R89 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(77.4850 mm, 76.8650 mm): Pad 1 [VIN_D] de C155 sur F.Cu
-    @(82.9750 mm, 75.1250 mm): Pad 1 [VIN_D] de D481 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(82.9750 mm, 75.1250 mm): Pad 1 [VIN_D] de D481 sur F.Cu
-    @(84.9375 mm, 69.0000 mm): Pad 1 [VIN_D] de U153 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(116.0050 mm, 74.5350 mm): Pad 1 [VLOGIC] de C28 sur F.Cu
-    @(116.5250 mm, 71.0050 mm): Pad 15 [VLOGIC] de U1 sur F.Cu
+    @(116.1250 mm, 66.1450 mm): Pad 37 [VBUS] de U1 sur F.Cu
+    @(114.7000 mm, 65.2000 mm): Piste [VBUS] sur B.Cu, long. 0.2828 mm
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(116.5250 mm, 71.0050 mm): Pad 15 [VLOGIC] de U1 sur F.Cu
-    @(112.4950 mm, 69.5150 mm): Pad 1 [VLOGIC] de R5 sur F.Cu
+    @(115.6500 mm, 69.1500 mm): Piste [VLOGIC] sur B.Cu, long. 0.7778 mm
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(116.1050 mm, 64.2350 mm): Pad 1 [VMID] de C26 sur F.Cu
+    @(116.5250 mm, 66.1450 mm): Pad 36 [VMID] de U1 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(112.9850 mm, 67.4650 mm): Pad 1 [VREF] de C25 sur F.Cu
+    @(114.2950 mm, 67.1750 mm): Pad 2 [VREF] de U1 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(80.1450 mm, 78.8450 mm): Pad 1 [VRTC] de R23 sur F.Cu
@@ -1705,24 +866,20 @@
     @(94.8250 mm, 82.2000 mm): Pad 18 [VSYNC] de U4 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
+    @(114.2950 mm, 68.7750 mm): Pad 6 [VSYS] de U1 sur F.Cu
     @(114.2950 mm, 69.1750 mm): Pad 7 [VSYS] de U1 sur F.Cu
-    @(115.7250 mm, 71.0050 mm): Pad 13 [VSYS] de U1 sur F.Cu
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(114.5250 mm, 73.1050 mm): Pad 1 [VSYS] de C5 sur F.Cu
-    @(114.1150 mm, 74.7850 mm): Pad 1 [VSYS] de C7 sur F.Cu
+    @(114.2950 mm, 69.1750 mm): Pad 7 [VSYS] de U1 sur F.Cu
+    @(114.0500 mm, 71.3000 mm): Piste [VSYS] sur B.Cu, long. 0.4243 mm
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(117.3250 mm, 71.0050 mm): Pad 17 [VSYS] de U1 sur F.Cu
-    @(115.7250 mm, 71.0050 mm): Pad 13 [VSYS] de U1 sur F.Cu
+    @(117.1500 mm, 71.3000 mm): Piste [VSYS] sur B.Cu, long. 3.1000 mm
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
-    @(118.7500 mm, 67.8500 mm): Piste [VSYS] sur B.Cu, long. 2.8284 mm
     @(119.1550 mm, 69.1750 mm): Pad 24 [VSYS] de U1 sur F.Cu
-[unconnected_items]: Connexion manquante entre les éléments
-    Forçage local; error
-    @(118.7550 mm, 67.5750 mm): Pad 1 [VSYS] de C3 sur B.Cu
-    @(117.3250 mm, 66.1450 mm): Pad 34 [VSYS] de U1 sur F.Cu
+    @(120.1500 mm, 68.3000 mm): Piste [VSYS] sur B.Cu, long. 4.2426 mm
 [unconnected_items]: Connexion manquante entre les éléments
     Forçage local; error
     @(119.1550 mm, 69.5750 mm): Pad 23 [VSYS] de U1 sur F.Cu

@@ -51,7 +51,9 @@ def block(h,l,u,v,w):
 for h in range(2):
  block(h,36.7,59,-14,-12.2)
  for x in [6.5,56.5]:
-  for z in [4,-10]:block(h,x,x+1.5,z,z+2)
+  for z in [4,-10]:block(h,x-.3,x+1.8,z-.3,z+2.3)
+for x in [26,36,46]:block(1,x-2.85,x+2.85,2.7,7)
+block(0,37.75,39.25,2.35,3.85)
 block(1,6.5,12.15,-8.6,4)
 for r,(h,*_) in fixed.items():
  block(h,*(box(fs[r]) if r!='U4' else [18.15,37.85,-13.18,7]))

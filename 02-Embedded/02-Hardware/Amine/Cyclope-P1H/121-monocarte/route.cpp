@@ -211,7 +211,12 @@ int main(int argc,char**argv){
  int iters=argc>1?atoi(argv[1]):50;
  for(int i=0;i<iters;i++){
   penalty=min(450,10+i*7);
-  auto rank=[](Net* a){return a->name=="LX1"||a->name=="LX2"?0:a->plane?1:a->w?2:a->name=="USB_DP"||a->name=="USB_DM"?3:4;}; stable_sort(order.begin(),order.end(),[&](Net* a,Net* b){return rank(a)<rank(b);});
+  auto rank=[](Net* a){return a->name=="LX1"||a->name=="LX2"?0:a->plane?1:a->w?2:a->name=="USB_DP"||a->name=="USB_DM"?3:4;}; stable_sort(order.begin(),order.end(),[&](Net* a,Net* b){auto length=[](Net* n){
+    long long total=0;
+    for(auto [p,q]:n->links)total+=octile(abs(X(p)-X(q)),abs(Y(p)-Y(q)))+380*(Z(p)!=Z(q));
+    return total/max(size_t(1),n->links.size());
+   };
+   return make_tuple(rank(a),length(a),a->name)<make_tuple(rank(b),length(b),b->name);});
   for(Net* n:order){
    auto &a=*n;
    if(i&&!a.clash&&!a.missed)continue;
