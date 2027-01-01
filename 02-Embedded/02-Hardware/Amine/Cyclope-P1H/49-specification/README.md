@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H108 · Comparaison V33 et DOVDD](../108-comparaison-rails/README.md)** · Le comparateur réduit le courant de retour, mais la coupure reste tardive et RESETB peut remonter. Variante écartée.
+
 **[H107 · Isolation des commandes caméra](../107-isolation-commandes/README.md)** · Le délai de détection laisse passer un courant en panne rapide. RESETB reste à sécuriser. Aucun ajout produit.
 
 **[H106 · Perte du cœur et retour vers V33](../106-effacement/README.md)** · Qualifier les défauts de DVDD en aval de J2 et les injections via les commandes. Vérifier U81 pendant la pointe de capture, y compris aux limites de seuil.

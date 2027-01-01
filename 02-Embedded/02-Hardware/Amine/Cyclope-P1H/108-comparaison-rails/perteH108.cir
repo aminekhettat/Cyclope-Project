@@ -1,0 +1,724 @@
+* H108 DOVDD held. Delayed disconnect at raw threshold or after extra 100mV input differential
+.options reltol=.0001
+C0 v0 0 16u IC=3.3
+R0 v0 0 1
+V0 a0 0 PWL(0 1 2.618496718844398u 1 2.619496718844398u 0)
+B0 q0 0 V=4*max(0,(2.884-V(v0)-0.15)/1554.5)*V(a0)
+G0 0 v0 q0 0 1
+.save V(v0) V(q0) V(a0)
+.meas tran pic0 MAX V(q0)
+.meas tran charge0 INTEG V(q0)
+.meas tran coupure0 WHEN V(a0)=.5 FALL=1
+.meas tran tension0 FIND V(v0) WHEN V(a0)=.5 FALL=1
+C1 v1 0 16u IC=3.3
+R1 v1 0 1
+V1 a1 0 PWL(0 1 3.754981324064303u 1 3.7559813240643027u 0)
+B1 q1 0 V=4*max(0,(2.884-V(v1)-0.15)/1554.5)*V(a1)
+G1 0 v1 q1 0 1
+.save V(v1) V(q1) V(a1)
+.meas tran pic1 MAX V(q1)
+.meas tran charge1 INTEG V(q1)
+.meas tran coupure1 WHEN V(a1)=.5 FALL=1
+.meas tran tension1 FIND V(v1) WHEN V(a1)=.5 FALL=1
+C2 v2 0 16u IC=3.3
+R2 v2 0 1
+V2 a2 0 PWL(0 1 3.3584967188443984u 1 3.3594967188443983u 0)
+B2 q2 0 V=4*max(0,(2.884-V(v2)-0.15)/1554.5)*V(a2)
+G2 0 v2 q2 0 1
+.save V(v2) V(q2) V(a2)
+.meas tran pic2 MAX V(q2)
+.meas tran charge2 INTEG V(q2)
+.meas tran coupure2 WHEN V(a2)=.5 FALL=1
+.meas tran tension2 FIND V(v2) WHEN V(a2)=.5 FALL=1
+C3 v3 0 16u IC=3.3
+R3 v3 0 1
+V3 a3 0 PWL(0 1 4.494981324064303u 1 4.495981324064303u 0)
+B3 q3 0 V=4*max(0,(2.884-V(v3)-0.15)/1554.5)*V(a3)
+G3 0 v3 q3 0 1
+.save V(v3) V(q3) V(a3)
+.meas tran pic3 MAX V(q3)
+.meas tran charge3 INTEG V(q3)
+.meas tran coupure3 WHEN V(a3)=.5 FALL=1
+.meas tran tension3 FIND V(v3) WHEN V(a3)=.5 FALL=1
+C4 v4 0 16u IC=3.3
+R4 v4 0 1
+V4 a4 0 PWL(0 1 4.358496718844398u 1 4.359496718844398u 0)
+B4 q4 0 V=4*max(0,(2.884-V(v4)-0.15)/1554.5)*V(a4)
+G4 0 v4 q4 0 1
+.save V(v4) V(q4) V(a4)
+.meas tran pic4 MAX V(q4)
+.meas tran charge4 INTEG V(q4)
+.meas tran coupure4 WHEN V(a4)=.5 FALL=1
+.meas tran tension4 FIND V(v4) WHEN V(a4)=.5 FALL=1
+C5 v5 0 16u IC=3.3
+R5 v5 0 1
+V5 a5 0 PWL(0 1 5.494981324064303u 1 5.495981324064303u 0)
+B5 q5 0 V=4*max(0,(2.884-V(v5)-0.15)/1554.5)*V(a5)
+G5 0 v5 q5 0 1
+.save V(v5) V(q5) V(a5)
+.meas tran pic5 MAX V(q5)
+.meas tran charge5 INTEG V(q5)
+.meas tran coupure5 WHEN V(a5)=.5 FALL=1
+.meas tran tension5 FIND V(v5) WHEN V(a5)=.5 FALL=1
+C6 v6 0 16u IC=3.3
+R6 v6 0 1
+V6 a6 0 PWL(0 1 3.0153835555938886u 1 3.0163835555938885u 0)
+B6 q6 0 V=4*max(0,(2.884-V(v6)-0.15)/1554.5)*V(a6)
+G6 0 v6 q6 0 1
+.save V(v6) V(q6) V(a6)
+.meas tran pic6 MAX V(q6)
+.meas tran charge6 INTEG V(q6)
+.meas tran coupure6 WHEN V(a6)=.5 FALL=1
+.meas tran tension6 FIND V(v6) WHEN V(a6)=.5 FALL=1
+C7 v7 0 16u IC=3.3
+R7 v7 0 1
+V7 a7 0 PWL(0 1 4.179060566130231u 1 4.180060566130232u 0)
+B7 q7 0 V=4*max(0,(2.884-V(v7)-0.15)/1554.5)*V(a7)
+G7 0 v7 q7 0 1
+.save V(v7) V(q7) V(a7)
+.meas tran pic7 MAX V(q7)
+.meas tran charge7 INTEG V(q7)
+.meas tran coupure7 WHEN V(a7)=.5 FALL=1
+.meas tran tension7 FIND V(v7) WHEN V(a7)=.5 FALL=1
+C8 v8 0 16u IC=3.3
+R8 v8 0 1
+V8 a8 0 PWL(0 1 3.7553835555938884u 1 3.7563835555938883u 0)
+B8 q8 0 V=4*max(0,(2.884-V(v8)-0.15)/1554.5)*V(a8)
+G8 0 v8 q8 0 1
+.save V(v8) V(q8) V(a8)
+.meas tran pic8 MAX V(q8)
+.meas tran charge8 INTEG V(q8)
+.meas tran coupure8 WHEN V(a8)=.5 FALL=1
+.meas tran tension8 FIND V(v8) WHEN V(a8)=.5 FALL=1
+C9 v9 0 16u IC=3.3
+R9 v9 0 1
+V9 a9 0 PWL(0 1 4.919060566130232u 1 4.920060566130232u 0)
+B9 q9 0 V=4*max(0,(2.884-V(v9)-0.15)/1554.5)*V(a9)
+G9 0 v9 q9 0 1
+.save V(v9) V(q9) V(a9)
+.meas tran pic9 MAX V(q9)
+.meas tran charge9 INTEG V(q9)
+.meas tran coupure9 WHEN V(a9)=.5 FALL=1
+.meas tran tension9 FIND V(v9) WHEN V(a9)=.5 FALL=1
+C10 v10 0 16u IC=3.3
+R10 v10 0 1
+V10 a10 0 PWL(0 1 4.755383555593888u 1 4.756383555593889u 0)
+B10 q10 0 V=4*max(0,(2.884-V(v10)-0.15)/1554.5)*V(a10)
+G10 0 v10 q10 0 1
+.save V(v10) V(q10) V(a10)
+.meas tran pic10 MAX V(q10)
+.meas tran charge10 INTEG V(q10)
+.meas tran coupure10 WHEN V(a10)=.5 FALL=1
+.meas tran tension10 FIND V(v10) WHEN V(a10)=.5 FALL=1
+C11 v11 0 16u IC=3.3
+R11 v11 0 1
+V11 a11 0 PWL(0 1 5.919060566130232u 1 5.920060566130232u 0)
+B11 q11 0 V=4*max(0,(2.884-V(v11)-0.15)/1554.5)*V(a11)
+G11 0 v11 q11 0 1
+.save V(v11) V(q11) V(a11)
+.meas tran pic11 MAX V(q11)
+.meas tran charge11 INTEG V(q11)
+.meas tran coupure11 WHEN V(a11)=.5 FALL=1
+.meas tran tension11 FIND V(v11) WHEN V(a11)=.5 FALL=1
+C12 v12 0 16u IC=3.3
+R12 v12 0 1
+V12 a12 0 PWL(0 1 2.618496718844398u 1 2.619496718844398u 0)
+B12 q12 0 V=4*max(0,(2.884-V(v12)-0.3)/1554.5)*V(a12)
+G12 0 v12 q12 0 1
+.save V(v12) V(q12) V(a12)
+.meas tran pic12 MAX V(q12)
+.meas tran charge12 INTEG V(q12)
+.meas tran coupure12 WHEN V(a12)=.5 FALL=1
+.meas tran tension12 FIND V(v12) WHEN V(a12)=.5 FALL=1
+C13 v13 0 16u IC=3.3
+R13 v13 0 1
+V13 a13 0 PWL(0 1 3.754981324064303u 1 3.7559813240643027u 0)
+B13 q13 0 V=4*max(0,(2.884-V(v13)-0.3)/1554.5)*V(a13)
+G13 0 v13 q13 0 1
+.save V(v13) V(q13) V(a13)
+.meas tran pic13 MAX V(q13)
+.meas tran charge13 INTEG V(q13)
+.meas tran coupure13 WHEN V(a13)=.5 FALL=1
+.meas tran tension13 FIND V(v13) WHEN V(a13)=.5 FALL=1
+C14 v14 0 16u IC=3.3
+R14 v14 0 1
+V14 a14 0 PWL(0 1 3.3584967188443984u 1 3.3594967188443983u 0)
+B14 q14 0 V=4*max(0,(2.884-V(v14)-0.3)/1554.5)*V(a14)
+G14 0 v14 q14 0 1
+.save V(v14) V(q14) V(a14)
+.meas tran pic14 MAX V(q14)
+.meas tran charge14 INTEG V(q14)
+.meas tran coupure14 WHEN V(a14)=.5 FALL=1
+.meas tran tension14 FIND V(v14) WHEN V(a14)=.5 FALL=1
+C15 v15 0 16u IC=3.3
+R15 v15 0 1
+V15 a15 0 PWL(0 1 4.494981324064303u 1 4.495981324064303u 0)
+B15 q15 0 V=4*max(0,(2.884-V(v15)-0.3)/1554.5)*V(a15)
+G15 0 v15 q15 0 1
+.save V(v15) V(q15) V(a15)
+.meas tran pic15 MAX V(q15)
+.meas tran charge15 INTEG V(q15)
+.meas tran coupure15 WHEN V(a15)=.5 FALL=1
+.meas tran tension15 FIND V(v15) WHEN V(a15)=.5 FALL=1
+C16 v16 0 16u IC=3.3
+R16 v16 0 1
+V16 a16 0 PWL(0 1 4.358496718844398u 1 4.359496718844398u 0)
+B16 q16 0 V=4*max(0,(2.884-V(v16)-0.3)/1554.5)*V(a16)
+G16 0 v16 q16 0 1
+.save V(v16) V(q16) V(a16)
+.meas tran pic16 MAX V(q16)
+.meas tran charge16 INTEG V(q16)
+.meas tran coupure16 WHEN V(a16)=.5 FALL=1
+.meas tran tension16 FIND V(v16) WHEN V(a16)=.5 FALL=1
+C17 v17 0 16u IC=3.3
+R17 v17 0 1
+V17 a17 0 PWL(0 1 5.494981324064303u 1 5.495981324064303u 0)
+B17 q17 0 V=4*max(0,(2.884-V(v17)-0.3)/1554.5)*V(a17)
+G17 0 v17 q17 0 1
+.save V(v17) V(q17) V(a17)
+.meas tran pic17 MAX V(q17)
+.meas tran charge17 INTEG V(q17)
+.meas tran coupure17 WHEN V(a17)=.5 FALL=1
+.meas tran tension17 FIND V(v17) WHEN V(a17)=.5 FALL=1
+C18 v18 0 16u IC=3.3
+R18 v18 0 1
+V18 a18 0 PWL(0 1 3.0153835555938886u 1 3.0163835555938885u 0)
+B18 q18 0 V=4*max(0,(2.884-V(v18)-0.3)/1554.5)*V(a18)
+G18 0 v18 q18 0 1
+.save V(v18) V(q18) V(a18)
+.meas tran pic18 MAX V(q18)
+.meas tran charge18 INTEG V(q18)
+.meas tran coupure18 WHEN V(a18)=.5 FALL=1
+.meas tran tension18 FIND V(v18) WHEN V(a18)=.5 FALL=1
+C19 v19 0 16u IC=3.3
+R19 v19 0 1
+V19 a19 0 PWL(0 1 4.179060566130231u 1 4.180060566130232u 0)
+B19 q19 0 V=4*max(0,(2.884-V(v19)-0.3)/1554.5)*V(a19)
+G19 0 v19 q19 0 1
+.save V(v19) V(q19) V(a19)
+.meas tran pic19 MAX V(q19)
+.meas tran charge19 INTEG V(q19)
+.meas tran coupure19 WHEN V(a19)=.5 FALL=1
+.meas tran tension19 FIND V(v19) WHEN V(a19)=.5 FALL=1
+C20 v20 0 16u IC=3.3
+R20 v20 0 1
+V20 a20 0 PWL(0 1 3.7553835555938884u 1 3.7563835555938883u 0)
+B20 q20 0 V=4*max(0,(2.884-V(v20)-0.3)/1554.5)*V(a20)
+G20 0 v20 q20 0 1
+.save V(v20) V(q20) V(a20)
+.meas tran pic20 MAX V(q20)
+.meas tran charge20 INTEG V(q20)
+.meas tran coupure20 WHEN V(a20)=.5 FALL=1
+.meas tran tension20 FIND V(v20) WHEN V(a20)=.5 FALL=1
+C21 v21 0 16u IC=3.3
+R21 v21 0 1
+V21 a21 0 PWL(0 1 4.919060566130232u 1 4.920060566130232u 0)
+B21 q21 0 V=4*max(0,(2.884-V(v21)-0.3)/1554.5)*V(a21)
+G21 0 v21 q21 0 1
+.save V(v21) V(q21) V(a21)
+.meas tran pic21 MAX V(q21)
+.meas tran charge21 INTEG V(q21)
+.meas tran coupure21 WHEN V(a21)=.5 FALL=1
+.meas tran tension21 FIND V(v21) WHEN V(a21)=.5 FALL=1
+C22 v22 0 16u IC=3.3
+R22 v22 0 1
+V22 a22 0 PWL(0 1 4.755383555593888u 1 4.756383555593889u 0)
+B22 q22 0 V=4*max(0,(2.884-V(v22)-0.3)/1554.5)*V(a22)
+G22 0 v22 q22 0 1
+.save V(v22) V(q22) V(a22)
+.meas tran pic22 MAX V(q22)
+.meas tran charge22 INTEG V(q22)
+.meas tran coupure22 WHEN V(a22)=.5 FALL=1
+.meas tran tension22 FIND V(v22) WHEN V(a22)=.5 FALL=1
+C23 v23 0 16u IC=3.3
+R23 v23 0 1
+V23 a23 0 PWL(0 1 5.919060566130232u 1 5.920060566130232u 0)
+B23 q23 0 V=4*max(0,(2.884-V(v23)-0.3)/1554.5)*V(a23)
+G23 0 v23 q23 0 1
+.save V(v23) V(q23) V(a23)
+.meas tran pic23 MAX V(q23)
+.meas tran charge23 INTEG V(q23)
+.meas tran coupure23 WHEN V(a23)=.5 FALL=1
+.meas tran tension23 FIND V(v23) WHEN V(a23)=.5 FALL=1
+C24 v24 0 44u IC=3.3
+R24 v24 0 6
+V24 a24 0 PWL(0 1 32.975195860932565u 1 32.97619586093256u 0)
+B24 q24 0 V=4*max(0,(2.884-V(v24)-0.15)/1554.5)*V(a24)
+G24 0 v24 q24 0 1
+.save V(v24) V(q24) V(a24)
+.meas tran pic24 MAX V(q24)
+.meas tran charge24 INTEG V(q24)
+.meas tran coupure24 WHEN V(a24)=.5 FALL=1
+.meas tran tension24 FIND V(v24) WHEN V(a24)=.5 FALL=1
+C25 v25 0 44u IC=3.3
+R25 v25 0 6
+V25 a25 0 PWL(0 1 51.727191847061u 1 51.728191847061u 0)
+B25 q25 0 V=4*max(0,(2.884-V(v25)-0.15)/1554.5)*V(a25)
+G25 0 v25 q25 0 1
+.save V(v25) V(q25) V(a25)
+.meas tran pic25 MAX V(q25)
+.meas tran charge25 INTEG V(q25)
+.meas tran coupure25 WHEN V(a25)=.5 FALL=1
+.meas tran tension25 FIND V(v25) WHEN V(a25)=.5 FALL=1
+C26 v26 0 44u IC=3.3
+R26 v26 0 6
+V26 a26 0 PWL(0 1 33.71519586093257u 1 33.716195860932565u 0)
+B26 q26 0 V=4*max(0,(2.884-V(v26)-0.15)/1554.5)*V(a26)
+G26 0 v26 q26 0 1
+.save V(v26) V(q26) V(a26)
+.meas tran pic26 MAX V(q26)
+.meas tran charge26 INTEG V(q26)
+.meas tran coupure26 WHEN V(a26)=.5 FALL=1
+.meas tran tension26 FIND V(v26) WHEN V(a26)=.5 FALL=1
+C27 v27 0 44u IC=3.3
+R27 v27 0 6
+V27 a27 0 PWL(0 1 52.467191847061u 1 52.468191847061u 0)
+B27 q27 0 V=4*max(0,(2.884-V(v27)-0.15)/1554.5)*V(a27)
+G27 0 v27 q27 0 1
+.save V(v27) V(q27) V(a27)
+.meas tran pic27 MAX V(q27)
+.meas tran charge27 INTEG V(q27)
+.meas tran coupure27 WHEN V(a27)=.5 FALL=1
+.meas tran tension27 FIND V(v27) WHEN V(a27)=.5 FALL=1
+C28 v28 0 44u IC=3.3
+R28 v28 0 6
+V28 a28 0 PWL(0 1 34.71519586093257u 1 34.716195860932565u 0)
+B28 q28 0 V=4*max(0,(2.884-V(v28)-0.15)/1554.5)*V(a28)
+G28 0 v28 q28 0 1
+.save V(v28) V(q28) V(a28)
+.meas tran pic28 MAX V(q28)
+.meas tran charge28 INTEG V(q28)
+.meas tran coupure28 WHEN V(a28)=.5 FALL=1
+.meas tran tension28 FIND V(v28) WHEN V(a28)=.5 FALL=1
+C29 v29 0 44u IC=3.3
+R29 v29 0 6
+V29 a29 0 PWL(0 1 53.467191847061u 1 53.468191847061u 0)
+B29 q29 0 V=4*max(0,(2.884-V(v29)-0.15)/1554.5)*V(a29)
+G29 0 v29 q29 0 1
+.save V(v29) V(q29) V(a29)
+.meas tran pic29 MAX V(q29)
+.meas tran charge29 INTEG V(q29)
+.meas tran coupure29 WHEN V(a29)=.5 FALL=1
+.meas tran tension29 FIND V(v29) WHEN V(a29)=.5 FALL=1
+C30 v30 0 44u IC=3.3
+R30 v30 0 6
+V30 a30 0 PWL(0 1 39.523828667299156u 1 39.524828667299154u 0)
+B30 q30 0 V=4*max(0,(2.884-V(v30)-0.15)/1554.5)*V(a30)
+G30 0 v30 q30 0 1
+.save V(v30) V(q30) V(a30)
+.meas tran pic30 MAX V(q30)
+.meas tran charge30 INTEG V(q30)
+.meas tran coupure30 WHEN V(a30)=.5 FALL=1
+.meas tran tension30 FIND V(v30) WHEN V(a30)=.5 FALL=1
+C31 v31 0 44u IC=3.3
+R31 v31 0 6
+V31 a31 0 PWL(0 1 58.72449934114883u 1 58.725499341148826u 0)
+B31 q31 0 V=4*max(0,(2.884-V(v31)-0.15)/1554.5)*V(a31)
+G31 0 v31 q31 0 1
+.save V(v31) V(q31) V(a31)
+.meas tran pic31 MAX V(q31)
+.meas tran charge31 INTEG V(q31)
+.meas tran coupure31 WHEN V(a31)=.5 FALL=1
+.meas tran tension31 FIND V(v31) WHEN V(a31)=.5 FALL=1
+C32 v32 0 44u IC=3.3
+R32 v32 0 6
+V32 a32 0 PWL(0 1 40.26382866729916u 1 40.264828667299156u 0)
+B32 q32 0 V=4*max(0,(2.884-V(v32)-0.15)/1554.5)*V(a32)
+G32 0 v32 q32 0 1
+.save V(v32) V(q32) V(a32)
+.meas tran pic32 MAX V(q32)
+.meas tran charge32 INTEG V(q32)
+.meas tran coupure32 WHEN V(a32)=.5 FALL=1
+.meas tran tension32 FIND V(v32) WHEN V(a32)=.5 FALL=1
+C33 v33 0 44u IC=3.3
+R33 v33 0 6
+V33 a33 0 PWL(0 1 59.46449934114883u 1 59.46549934114883u 0)
+B33 q33 0 V=4*max(0,(2.884-V(v33)-0.15)/1554.5)*V(a33)
+G33 0 v33 q33 0 1
+.save V(v33) V(q33) V(a33)
+.meas tran pic33 MAX V(q33)
+.meas tran charge33 INTEG V(q33)
+.meas tran coupure33 WHEN V(a33)=.5 FALL=1
+.meas tran tension33 FIND V(v33) WHEN V(a33)=.5 FALL=1
+C34 v34 0 44u IC=3.3
+R34 v34 0 6
+V34 a34 0 PWL(0 1 41.26382866729916u 1 41.264828667299156u 0)
+B34 q34 0 V=4*max(0,(2.884-V(v34)-0.15)/1554.5)*V(a34)
+G34 0 v34 q34 0 1
+.save V(v34) V(q34) V(a34)
+.meas tran pic34 MAX V(q34)
+.meas tran charge34 INTEG V(q34)
+.meas tran coupure34 WHEN V(a34)=.5 FALL=1
+.meas tran tension34 FIND V(v34) WHEN V(a34)=.5 FALL=1
+C35 v35 0 44u IC=3.3
+R35 v35 0 6
+V35 a35 0 PWL(0 1 60.46449934114883u 1 60.46549934114883u 0)
+B35 q35 0 V=4*max(0,(2.884-V(v35)-0.15)/1554.5)*V(a35)
+G35 0 v35 q35 0 1
+.save V(v35) V(q35) V(a35)
+.meas tran pic35 MAX V(q35)
+.meas tran charge35 INTEG V(q35)
+.meas tran coupure35 WHEN V(a35)=.5 FALL=1
+.meas tran tension35 FIND V(v35) WHEN V(a35)=.5 FALL=1
+C36 v36 0 44u IC=3.3
+R36 v36 0 6
+V36 a36 0 PWL(0 1 32.975195860932565u 1 32.97619586093256u 0)
+B36 q36 0 V=4*max(0,(2.884-V(v36)-0.3)/1554.5)*V(a36)
+G36 0 v36 q36 0 1
+.save V(v36) V(q36) V(a36)
+.meas tran pic36 MAX V(q36)
+.meas tran charge36 INTEG V(q36)
+.meas tran coupure36 WHEN V(a36)=.5 FALL=1
+.meas tran tension36 FIND V(v36) WHEN V(a36)=.5 FALL=1
+C37 v37 0 44u IC=3.3
+R37 v37 0 6
+V37 a37 0 PWL(0 1 51.727191847061u 1 51.728191847061u 0)
+B37 q37 0 V=4*max(0,(2.884-V(v37)-0.3)/1554.5)*V(a37)
+G37 0 v37 q37 0 1
+.save V(v37) V(q37) V(a37)
+.meas tran pic37 MAX V(q37)
+.meas tran charge37 INTEG V(q37)
+.meas tran coupure37 WHEN V(a37)=.5 FALL=1
+.meas tran tension37 FIND V(v37) WHEN V(a37)=.5 FALL=1
+C38 v38 0 44u IC=3.3
+R38 v38 0 6
+V38 a38 0 PWL(0 1 33.71519586093257u 1 33.716195860932565u 0)
+B38 q38 0 V=4*max(0,(2.884-V(v38)-0.3)/1554.5)*V(a38)
+G38 0 v38 q38 0 1
+.save V(v38) V(q38) V(a38)
+.meas tran pic38 MAX V(q38)
+.meas tran charge38 INTEG V(q38)
+.meas tran coupure38 WHEN V(a38)=.5 FALL=1
+.meas tran tension38 FIND V(v38) WHEN V(a38)=.5 FALL=1
+C39 v39 0 44u IC=3.3
+R39 v39 0 6
+V39 a39 0 PWL(0 1 52.467191847061u 1 52.468191847061u 0)
+B39 q39 0 V=4*max(0,(2.884-V(v39)-0.3)/1554.5)*V(a39)
+G39 0 v39 q39 0 1
+.save V(v39) V(q39) V(a39)
+.meas tran pic39 MAX V(q39)
+.meas tran charge39 INTEG V(q39)
+.meas tran coupure39 WHEN V(a39)=.5 FALL=1
+.meas tran tension39 FIND V(v39) WHEN V(a39)=.5 FALL=1
+C40 v40 0 44u IC=3.3
+R40 v40 0 6
+V40 a40 0 PWL(0 1 34.71519586093257u 1 34.716195860932565u 0)
+B40 q40 0 V=4*max(0,(2.884-V(v40)-0.3)/1554.5)*V(a40)
+G40 0 v40 q40 0 1
+.save V(v40) V(q40) V(a40)
+.meas tran pic40 MAX V(q40)
+.meas tran charge40 INTEG V(q40)
+.meas tran coupure40 WHEN V(a40)=.5 FALL=1
+.meas tran tension40 FIND V(v40) WHEN V(a40)=.5 FALL=1
+C41 v41 0 44u IC=3.3
+R41 v41 0 6
+V41 a41 0 PWL(0 1 53.467191847061u 1 53.468191847061u 0)
+B41 q41 0 V=4*max(0,(2.884-V(v41)-0.3)/1554.5)*V(a41)
+G41 0 v41 q41 0 1
+.save V(v41) V(q41) V(a41)
+.meas tran pic41 MAX V(q41)
+.meas tran charge41 INTEG V(q41)
+.meas tran coupure41 WHEN V(a41)=.5 FALL=1
+.meas tran tension41 FIND V(v41) WHEN V(a41)=.5 FALL=1
+C42 v42 0 44u IC=3.3
+R42 v42 0 6
+V42 a42 0 PWL(0 1 39.523828667299156u 1 39.524828667299154u 0)
+B42 q42 0 V=4*max(0,(2.884-V(v42)-0.3)/1554.5)*V(a42)
+G42 0 v42 q42 0 1
+.save V(v42) V(q42) V(a42)
+.meas tran pic42 MAX V(q42)
+.meas tran charge42 INTEG V(q42)
+.meas tran coupure42 WHEN V(a42)=.5 FALL=1
+.meas tran tension42 FIND V(v42) WHEN V(a42)=.5 FALL=1
+C43 v43 0 44u IC=3.3
+R43 v43 0 6
+V43 a43 0 PWL(0 1 58.72449934114883u 1 58.725499341148826u 0)
+B43 q43 0 V=4*max(0,(2.884-V(v43)-0.3)/1554.5)*V(a43)
+G43 0 v43 q43 0 1
+.save V(v43) V(q43) V(a43)
+.meas tran pic43 MAX V(q43)
+.meas tran charge43 INTEG V(q43)
+.meas tran coupure43 WHEN V(a43)=.5 FALL=1
+.meas tran tension43 FIND V(v43) WHEN V(a43)=.5 FALL=1
+C44 v44 0 44u IC=3.3
+R44 v44 0 6
+V44 a44 0 PWL(0 1 40.26382866729916u 1 40.264828667299156u 0)
+B44 q44 0 V=4*max(0,(2.884-V(v44)-0.3)/1554.5)*V(a44)
+G44 0 v44 q44 0 1
+.save V(v44) V(q44) V(a44)
+.meas tran pic44 MAX V(q44)
+.meas tran charge44 INTEG V(q44)
+.meas tran coupure44 WHEN V(a44)=.5 FALL=1
+.meas tran tension44 FIND V(v44) WHEN V(a44)=.5 FALL=1
+C45 v45 0 44u IC=3.3
+R45 v45 0 6
+V45 a45 0 PWL(0 1 59.46449934114883u 1 59.46549934114883u 0)
+B45 q45 0 V=4*max(0,(2.884-V(v45)-0.3)/1554.5)*V(a45)
+G45 0 v45 q45 0 1
+.save V(v45) V(q45) V(a45)
+.meas tran pic45 MAX V(q45)
+.meas tran charge45 INTEG V(q45)
+.meas tran coupure45 WHEN V(a45)=.5 FALL=1
+.meas tran tension45 FIND V(v45) WHEN V(a45)=.5 FALL=1
+C46 v46 0 44u IC=3.3
+R46 v46 0 6
+V46 a46 0 PWL(0 1 41.26382866729916u 1 41.264828667299156u 0)
+B46 q46 0 V=4*max(0,(2.884-V(v46)-0.3)/1554.5)*V(a46)
+G46 0 v46 q46 0 1
+.save V(v46) V(q46) V(a46)
+.meas tran pic46 MAX V(q46)
+.meas tran charge46 INTEG V(q46)
+.meas tran coupure46 WHEN V(a46)=.5 FALL=1
+.meas tran tension46 FIND V(v46) WHEN V(a46)=.5 FALL=1
+C47 v47 0 44u IC=3.3
+R47 v47 0 6
+V47 a47 0 PWL(0 1 60.46449934114883u 1 60.46549934114883u 0)
+B47 q47 0 V=4*max(0,(2.884-V(v47)-0.3)/1554.5)*V(a47)
+G47 0 v47 q47 0 1
+.save V(v47) V(q47) V(a47)
+.meas tran pic47 MAX V(q47)
+.meas tran charge47 INTEG V(q47)
+.meas tran coupure47 WHEN V(a47)=.5 FALL=1
+.meas tran tension47 FIND V(v47) WHEN V(a47)=.5 FALL=1
+C48 v48 0 44u IC=3.3
+R48 v48 0 33
+V48 a48 0 PWL(0 1 178.39357723512913u 1 178.39457723512913u 0)
+B48 q48 0 V=4*max(0,(2.884-V(v48)-0.15)/1554.5)*V(a48)
+G48 0 v48 q48 0 1
+.save V(v48) V(q48) V(a48)
+.meas tran pic48 MAX V(q48)
+.meas tran charge48 INTEG V(q48)
+.meas tran coupure48 WHEN V(a48)=.5 FALL=1
+.meas tran tension48 FIND V(v48) WHEN V(a48)=.5 FALL=1
+C49 v49 0 44u IC=3.3
+R49 v49 0 33
+V49 a49 0 PWL(0 1 281.52955515883554u 1 281.5305551588355u 0)
+B49 q49 0 V=4*max(0,(2.884-V(v49)-0.15)/1554.5)*V(a49)
+G49 0 v49 q49 0 1
+.save V(v49) V(q49) V(a49)
+.meas tran pic49 MAX V(q49)
+.meas tran charge49 INTEG V(q49)
+.meas tran coupure49 WHEN V(a49)=.5 FALL=1
+.meas tran tension49 FIND V(v49) WHEN V(a49)=.5 FALL=1
+C50 v50 0 44u IC=3.3
+R50 v50 0 33
+V50 a50 0 PWL(0 1 179.13357723512914u 1 179.13457723512914u 0)
+B50 q50 0 V=4*max(0,(2.884-V(v50)-0.15)/1554.5)*V(a50)
+G50 0 v50 q50 0 1
+.save V(v50) V(q50) V(a50)
+.meas tran pic50 MAX V(q50)
+.meas tran charge50 INTEG V(q50)
+.meas tran coupure50 WHEN V(a50)=.5 FALL=1
+.meas tran tension50 FIND V(v50) WHEN V(a50)=.5 FALL=1
+C51 v51 0 44u IC=3.3
+R51 v51 0 33
+V51 a51 0 PWL(0 1 282.26955515883554u 1 282.2705551588355u 0)
+B51 q51 0 V=4*max(0,(2.884-V(v51)-0.15)/1554.5)*V(a51)
+G51 0 v51 q51 0 1
+.save V(v51) V(q51) V(a51)
+.meas tran pic51 MAX V(q51)
+.meas tran charge51 INTEG V(q51)
+.meas tran coupure51 WHEN V(a51)=.5 FALL=1
+.meas tran tension51 FIND V(v51) WHEN V(a51)=.5 FALL=1
+C52 v52 0 44u IC=3.3
+R52 v52 0 33
+V52 a52 0 PWL(0 1 180.13357723512914u 1 180.13457723512914u 0)
+B52 q52 0 V=4*max(0,(2.884-V(v52)-0.15)/1554.5)*V(a52)
+G52 0 v52 q52 0 1
+.save V(v52) V(q52) V(a52)
+.meas tran pic52 MAX V(q52)
+.meas tran charge52 INTEG V(q52)
+.meas tran coupure52 WHEN V(a52)=.5 FALL=1
+.meas tran tension52 FIND V(v52) WHEN V(a52)=.5 FALL=1
+C53 v53 0 44u IC=3.3
+R53 v53 0 33
+V53 a53 0 PWL(0 1 283.26955515883554u 1 283.2705551588355u 0)
+B53 q53 0 V=4*max(0,(2.884-V(v53)-0.15)/1554.5)*V(a53)
+G53 0 v53 q53 0 1
+.save V(v53) V(q53) V(a53)
+.meas tran pic53 MAX V(q53)
+.meas tran charge53 INTEG V(q53)
+.meas tran coupure53 WHEN V(a53)=.5 FALL=1
+.meas tran tension53 FIND V(v53) WHEN V(a53)=.5 FALL=1
+C54 v54 0 44u IC=3.3
+R54 v54 0 33
+V54 a54 0 PWL(0 1 214.41105767014537u 1 214.41205767014537u 0)
+B54 q54 0 V=4*max(0,(2.884-V(v54)-0.15)/1554.5)*V(a54)
+G54 0 v54 q54 0 1
+.save V(v54) V(q54) V(a54)
+.meas tran pic54 MAX V(q54)
+.meas tran charge54 INTEG V(q54)
+.meas tran coupure54 WHEN V(a54)=.5 FALL=1
+.meas tran tension54 FIND V(v54) WHEN V(a54)=.5 FALL=1
+C55 v55 0 44u IC=3.3
+R55 v55 0 33
+V55 a55 0 PWL(0 1 320.0147463763186u 1 320.0157463763186u 0)
+B55 q55 0 V=4*max(0,(2.884-V(v55)-0.15)/1554.5)*V(a55)
+G55 0 v55 q55 0 1
+.save V(v55) V(q55) V(a55)
+.meas tran pic55 MAX V(q55)
+.meas tran charge55 INTEG V(q55)
+.meas tran coupure55 WHEN V(a55)=.5 FALL=1
+.meas tran tension55 FIND V(v55) WHEN V(a55)=.5 FALL=1
+C56 v56 0 44u IC=3.3
+R56 v56 0 33
+V56 a56 0 PWL(0 1 215.15105767014538u 1 215.15205767014538u 0)
+B56 q56 0 V=4*max(0,(2.884-V(v56)-0.15)/1554.5)*V(a56)
+G56 0 v56 q56 0 1
+.save V(v56) V(q56) V(a56)
+.meas tran pic56 MAX V(q56)
+.meas tran charge56 INTEG V(q56)
+.meas tran coupure56 WHEN V(a56)=.5 FALL=1
+.meas tran tension56 FIND V(v56) WHEN V(a56)=.5 FALL=1
+C57 v57 0 44u IC=3.3
+R57 v57 0 33
+V57 a57 0 PWL(0 1 320.7547463763186u 1 320.7557463763186u 0)
+B57 q57 0 V=4*max(0,(2.884-V(v57)-0.15)/1554.5)*V(a57)
+G57 0 v57 q57 0 1
+.save V(v57) V(q57) V(a57)
+.meas tran pic57 MAX V(q57)
+.meas tran charge57 INTEG V(q57)
+.meas tran coupure57 WHEN V(a57)=.5 FALL=1
+.meas tran tension57 FIND V(v57) WHEN V(a57)=.5 FALL=1
+C58 v58 0 44u IC=3.3
+R58 v58 0 33
+V58 a58 0 PWL(0 1 216.15105767014538u 1 216.15205767014538u 0)
+B58 q58 0 V=4*max(0,(2.884-V(v58)-0.15)/1554.5)*V(a58)
+G58 0 v58 q58 0 1
+.save V(v58) V(q58) V(a58)
+.meas tran pic58 MAX V(q58)
+.meas tran charge58 INTEG V(q58)
+.meas tran coupure58 WHEN V(a58)=.5 FALL=1
+.meas tran tension58 FIND V(v58) WHEN V(a58)=.5 FALL=1
+C59 v59 0 44u IC=3.3
+R59 v59 0 33
+V59 a59 0 PWL(0 1 321.7547463763186u 1 321.7557463763186u 0)
+B59 q59 0 V=4*max(0,(2.884-V(v59)-0.15)/1554.5)*V(a59)
+G59 0 v59 q59 0 1
+.save V(v59) V(q59) V(a59)
+.meas tran pic59 MAX V(q59)
+.meas tran charge59 INTEG V(q59)
+.meas tran coupure59 WHEN V(a59)=.5 FALL=1
+.meas tran tension59 FIND V(v59) WHEN V(a59)=.5 FALL=1
+C60 v60 0 44u IC=3.3
+R60 v60 0 33
+V60 a60 0 PWL(0 1 178.39357723512913u 1 178.39457723512913u 0)
+B60 q60 0 V=4*max(0,(2.884-V(v60)-0.3)/1554.5)*V(a60)
+G60 0 v60 q60 0 1
+.save V(v60) V(q60) V(a60)
+.meas tran pic60 MAX V(q60)
+.meas tran charge60 INTEG V(q60)
+.meas tran coupure60 WHEN V(a60)=.5 FALL=1
+.meas tran tension60 FIND V(v60) WHEN V(a60)=.5 FALL=1
+C61 v61 0 44u IC=3.3
+R61 v61 0 33
+V61 a61 0 PWL(0 1 281.52955515883554u 1 281.5305551588355u 0)
+B61 q61 0 V=4*max(0,(2.884-V(v61)-0.3)/1554.5)*V(a61)
+G61 0 v61 q61 0 1
+.save V(v61) V(q61) V(a61)
+.meas tran pic61 MAX V(q61)
+.meas tran charge61 INTEG V(q61)
+.meas tran coupure61 WHEN V(a61)=.5 FALL=1
+.meas tran tension61 FIND V(v61) WHEN V(a61)=.5 FALL=1
+C62 v62 0 44u IC=3.3
+R62 v62 0 33
+V62 a62 0 PWL(0 1 179.13357723512914u 1 179.13457723512914u 0)
+B62 q62 0 V=4*max(0,(2.884-V(v62)-0.3)/1554.5)*V(a62)
+G62 0 v62 q62 0 1
+.save V(v62) V(q62) V(a62)
+.meas tran pic62 MAX V(q62)
+.meas tran charge62 INTEG V(q62)
+.meas tran coupure62 WHEN V(a62)=.5 FALL=1
+.meas tran tension62 FIND V(v62) WHEN V(a62)=.5 FALL=1
+C63 v63 0 44u IC=3.3
+R63 v63 0 33
+V63 a63 0 PWL(0 1 282.26955515883554u 1 282.2705551588355u 0)
+B63 q63 0 V=4*max(0,(2.884-V(v63)-0.3)/1554.5)*V(a63)
+G63 0 v63 q63 0 1
+.save V(v63) V(q63) V(a63)
+.meas tran pic63 MAX V(q63)
+.meas tran charge63 INTEG V(q63)
+.meas tran coupure63 WHEN V(a63)=.5 FALL=1
+.meas tran tension63 FIND V(v63) WHEN V(a63)=.5 FALL=1
+C64 v64 0 44u IC=3.3
+R64 v64 0 33
+V64 a64 0 PWL(0 1 180.13357723512914u 1 180.13457723512914u 0)
+B64 q64 0 V=4*max(0,(2.884-V(v64)-0.3)/1554.5)*V(a64)
+G64 0 v64 q64 0 1
+.save V(v64) V(q64) V(a64)
+.meas tran pic64 MAX V(q64)
+.meas tran charge64 INTEG V(q64)
+.meas tran coupure64 WHEN V(a64)=.5 FALL=1
+.meas tran tension64 FIND V(v64) WHEN V(a64)=.5 FALL=1
+C65 v65 0 44u IC=3.3
+R65 v65 0 33
+V65 a65 0 PWL(0 1 283.26955515883554u 1 283.2705551588355u 0)
+B65 q65 0 V=4*max(0,(2.884-V(v65)-0.3)/1554.5)*V(a65)
+G65 0 v65 q65 0 1
+.save V(v65) V(q65) V(a65)
+.meas tran pic65 MAX V(q65)
+.meas tran charge65 INTEG V(q65)
+.meas tran coupure65 WHEN V(a65)=.5 FALL=1
+.meas tran tension65 FIND V(v65) WHEN V(a65)=.5 FALL=1
+C66 v66 0 44u IC=3.3
+R66 v66 0 33
+V66 a66 0 PWL(0 1 214.41105767014537u 1 214.41205767014537u 0)
+B66 q66 0 V=4*max(0,(2.884-V(v66)-0.3)/1554.5)*V(a66)
+G66 0 v66 q66 0 1
+.save V(v66) V(q66) V(a66)
+.meas tran pic66 MAX V(q66)
+.meas tran charge66 INTEG V(q66)
+.meas tran coupure66 WHEN V(a66)=.5 FALL=1
+.meas tran tension66 FIND V(v66) WHEN V(a66)=.5 FALL=1
+C67 v67 0 44u IC=3.3
+R67 v67 0 33
+V67 a67 0 PWL(0 1 320.0147463763186u 1 320.0157463763186u 0)
+B67 q67 0 V=4*max(0,(2.884-V(v67)-0.3)/1554.5)*V(a67)
+G67 0 v67 q67 0 1
+.save V(v67) V(q67) V(a67)
+.meas tran pic67 MAX V(q67)
+.meas tran charge67 INTEG V(q67)
+.meas tran coupure67 WHEN V(a67)=.5 FALL=1
+.meas tran tension67 FIND V(v67) WHEN V(a67)=.5 FALL=1
+C68 v68 0 44u IC=3.3
+R68 v68 0 33
+V68 a68 0 PWL(0 1 215.15105767014538u 1 215.15205767014538u 0)
+B68 q68 0 V=4*max(0,(2.884-V(v68)-0.3)/1554.5)*V(a68)
+G68 0 v68 q68 0 1
+.save V(v68) V(q68) V(a68)
+.meas tran pic68 MAX V(q68)
+.meas tran charge68 INTEG V(q68)
+.meas tran coupure68 WHEN V(a68)=.5 FALL=1
+.meas tran tension68 FIND V(v68) WHEN V(a68)=.5 FALL=1
+C69 v69 0 44u IC=3.3
+R69 v69 0 33
+V69 a69 0 PWL(0 1 320.7547463763186u 1 320.7557463763186u 0)
+B69 q69 0 V=4*max(0,(2.884-V(v69)-0.3)/1554.5)*V(a69)
+G69 0 v69 q69 0 1
+.save V(v69) V(q69) V(a69)
+.meas tran pic69 MAX V(q69)
+.meas tran charge69 INTEG V(q69)
+.meas tran coupure69 WHEN V(a69)=.5 FALL=1
+.meas tran tension69 FIND V(v69) WHEN V(a69)=.5 FALL=1
+C70 v70 0 44u IC=3.3
+R70 v70 0 33
+V70 a70 0 PWL(0 1 216.15105767014538u 1 216.15205767014538u 0)
+B70 q70 0 V=4*max(0,(2.884-V(v70)-0.3)/1554.5)*V(a70)
+G70 0 v70 q70 0 1
+.save V(v70) V(q70) V(a70)
+.meas tran pic70 MAX V(q70)
+.meas tran charge70 INTEG V(q70)
+.meas tran coupure70 WHEN V(a70)=.5 FALL=1
+.meas tran tension70 FIND V(v70) WHEN V(a70)=.5 FALL=1
+C71 v71 0 44u IC=3.3
+R71 v71 0 33
+V71 a71 0 PWL(0 1 321.7547463763186u 1 321.7557463763186u 0)
+B71 q71 0 V=4*max(0,(2.884-V(v71)-0.3)/1554.5)*V(a71)
+G71 0 v71 q71 0 1
+.save V(v71) V(q71) V(a71)
+.meas tran pic71 MAX V(q71)
+.meas tran charge71 INTEG V(q71)
+.meas tran coupure71 WHEN V(a71)=.5 FALL=1
+.meas tran tension71 FIND V(v71) WHEN V(a71)=.5 FALL=1
+.tran 0 700u 0 .025u uic
+.end

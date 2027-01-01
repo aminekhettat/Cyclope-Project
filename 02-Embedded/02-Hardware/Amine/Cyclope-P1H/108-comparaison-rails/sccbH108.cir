@@ -1,0 +1,364 @@
+* H107 SCCB - open drain release
+.options reltol=.0001
+V0 u0 0 2.673
+R0 u0 p0 1485
+Ra0 p0 e0 4.5
+C0 p0 0 26.5p
+Ca0 e0 0 26.5p
+Rz0 e0 0 R=if(time<100n,65,1G)
+.save V(e0) V(p0)
+.meas tran bas0 FIND V(p0) AT=50n
+.meas tran tr0 TRIG V(e0) VAL=0.8019 RISE=1 TARG V(e0) VAL=1.8711 RISE=1
+.meas tran haut0 WHEN V(e0)=2.59875 RISE=1
+V1 u1 0 2.673
+R1 u1 p1 1485
+Ra1 p1 e1 4.5
+C1 p1 0 26.5p
+Ca1 e1 0 26.5p
+Rz1 p1 0 R=if(time<100n,150,1G)
+.save V(e1) V(p1)
+.meas tran bas1 FIND V(e1) AT=50n
+.meas tran tr1 TRIG V(e1) VAL=0.8019 RISE=1 TARG V(e1) VAL=1.8711 RISE=1
+.meas tran haut1 WHEN V(e1)=2.59875 RISE=1
+V2 u2 0 2.673
+R2 u2 p2 1485
+Ra2 p2 e2 4.5
+C2 p2 0 26.5p
+Ca2 e2 0 26.5p
+Rz2 p2 0 R=if(time<100n,250,1G)
+.save V(e2) V(p2)
+.meas tran bas2 FIND V(e2) AT=50n
+.meas tran tr2 TRIG V(e2) VAL=0.8019 RISE=1 TARG V(e2) VAL=1.8711 RISE=1
+.meas tran haut2 WHEN V(e2)=2.59875 RISE=1
+V3 u3 0 2.673
+R3 u3 p3 1515
+Ra3 p3 e3 4.5
+C3 p3 0 26.5p
+Ca3 e3 0 26.5p
+Rz3 e3 0 R=if(time<100n,65,1G)
+.save V(e3) V(p3)
+.meas tran bas3 FIND V(p3) AT=50n
+.meas tran tr3 TRIG V(e3) VAL=0.8019 RISE=1 TARG V(e3) VAL=1.8711 RISE=1
+.meas tran haut3 WHEN V(e3)=2.59875 RISE=1
+V4 u4 0 2.673
+R4 u4 p4 1515
+Ra4 p4 e4 4.5
+C4 p4 0 26.5p
+Ca4 e4 0 26.5p
+Rz4 p4 0 R=if(time<100n,150,1G)
+.save V(e4) V(p4)
+.meas tran bas4 FIND V(e4) AT=50n
+.meas tran tr4 TRIG V(e4) VAL=0.8019 RISE=1 TARG V(e4) VAL=1.8711 RISE=1
+.meas tran haut4 WHEN V(e4)=2.59875 RISE=1
+V5 u5 0 2.673
+R5 u5 p5 1515
+Ra5 p5 e5 4.5
+C5 p5 0 26.5p
+Ca5 e5 0 26.5p
+Rz5 p5 0 R=if(time<100n,250,1G)
+.save V(e5) V(p5)
+.meas tran bas5 FIND V(e5) AT=50n
+.meas tran tr5 TRIG V(e5) VAL=0.8019 RISE=1 TARG V(e5) VAL=1.8711 RISE=1
+.meas tran haut5 WHEN V(e5)=2.59875 RISE=1
+V6 u6 0 2.884
+R6 u6 p6 1485
+Ra6 p6 e6 4.5
+C6 p6 0 26.5p
+Ca6 e6 0 26.5p
+Rz6 e6 0 R=if(time<100n,65,1G)
+.save V(e6) V(p6)
+.meas tran bas6 FIND V(p6) AT=50n
+.meas tran tr6 TRIG V(e6) VAL=0.8652 RISE=1 TARG V(e6) VAL=2.0187999999999997 RISE=1
+.meas tran haut6 WHEN V(e6)=2.59875 RISE=1
+V7 u7 0 2.884
+R7 u7 p7 1485
+Ra7 p7 e7 4.5
+C7 p7 0 26.5p
+Ca7 e7 0 26.5p
+Rz7 p7 0 R=if(time<100n,150,1G)
+.save V(e7) V(p7)
+.meas tran bas7 FIND V(e7) AT=50n
+.meas tran tr7 TRIG V(e7) VAL=0.8652 RISE=1 TARG V(e7) VAL=2.0187999999999997 RISE=1
+.meas tran haut7 WHEN V(e7)=2.59875 RISE=1
+V8 u8 0 2.884
+R8 u8 p8 1485
+Ra8 p8 e8 4.5
+C8 p8 0 26.5p
+Ca8 e8 0 26.5p
+Rz8 p8 0 R=if(time<100n,250,1G)
+.save V(e8) V(p8)
+.meas tran bas8 FIND V(e8) AT=50n
+.meas tran tr8 TRIG V(e8) VAL=0.8652 RISE=1 TARG V(e8) VAL=2.0187999999999997 RISE=1
+.meas tran haut8 WHEN V(e8)=2.59875 RISE=1
+V9 u9 0 2.884
+R9 u9 p9 1515
+Ra9 p9 e9 4.5
+C9 p9 0 26.5p
+Ca9 e9 0 26.5p
+Rz9 e9 0 R=if(time<100n,65,1G)
+.save V(e9) V(p9)
+.meas tran bas9 FIND V(p9) AT=50n
+.meas tran tr9 TRIG V(e9) VAL=0.8652 RISE=1 TARG V(e9) VAL=2.0187999999999997 RISE=1
+.meas tran haut9 WHEN V(e9)=2.59875 RISE=1
+V10 u10 0 2.884
+R10 u10 p10 1515
+Ra10 p10 e10 4.5
+C10 p10 0 26.5p
+Ca10 e10 0 26.5p
+Rz10 p10 0 R=if(time<100n,150,1G)
+.save V(e10) V(p10)
+.meas tran bas10 FIND V(e10) AT=50n
+.meas tran tr10 TRIG V(e10) VAL=0.8652 RISE=1 TARG V(e10) VAL=2.0187999999999997 RISE=1
+.meas tran haut10 WHEN V(e10)=2.59875 RISE=1
+V11 u11 0 2.884
+R11 u11 p11 1515
+Ra11 p11 e11 4.5
+C11 p11 0 26.5p
+Ca11 e11 0 26.5p
+Rz11 p11 0 R=if(time<100n,250,1G)
+.save V(e11) V(p11)
+.meas tran bas11 FIND V(e11) AT=50n
+.meas tran tr11 TRIG V(e11) VAL=0.8652 RISE=1 TARG V(e11) VAL=2.0187999999999997 RISE=1
+.meas tran haut11 WHEN V(e11)=2.59875 RISE=1
+V12 u12 0 2.673
+R12 u12 p12 1485
+Ra12 p12 e12 4.5
+C12 p12 0 46.5p
+Ca12 e12 0 46.5p
+Rz12 e12 0 R=if(time<100n,65,1G)
+.save V(e12) V(p12)
+.meas tran bas12 FIND V(p12) AT=50n
+.meas tran tr12 TRIG V(e12) VAL=0.8019 RISE=1 TARG V(e12) VAL=1.8711 RISE=1
+.meas tran haut12 WHEN V(e12)=2.59875 RISE=1
+V13 u13 0 2.673
+R13 u13 p13 1485
+Ra13 p13 e13 4.5
+C13 p13 0 46.5p
+Ca13 e13 0 46.5p
+Rz13 p13 0 R=if(time<100n,150,1G)
+.save V(e13) V(p13)
+.meas tran bas13 FIND V(e13) AT=50n
+.meas tran tr13 TRIG V(e13) VAL=0.8019 RISE=1 TARG V(e13) VAL=1.8711 RISE=1
+.meas tran haut13 WHEN V(e13)=2.59875 RISE=1
+V14 u14 0 2.673
+R14 u14 p14 1485
+Ra14 p14 e14 4.5
+C14 p14 0 46.5p
+Ca14 e14 0 46.5p
+Rz14 p14 0 R=if(time<100n,250,1G)
+.save V(e14) V(p14)
+.meas tran bas14 FIND V(e14) AT=50n
+.meas tran tr14 TRIG V(e14) VAL=0.8019 RISE=1 TARG V(e14) VAL=1.8711 RISE=1
+.meas tran haut14 WHEN V(e14)=2.59875 RISE=1
+V15 u15 0 2.673
+R15 u15 p15 1515
+Ra15 p15 e15 4.5
+C15 p15 0 46.5p
+Ca15 e15 0 46.5p
+Rz15 e15 0 R=if(time<100n,65,1G)
+.save V(e15) V(p15)
+.meas tran bas15 FIND V(p15) AT=50n
+.meas tran tr15 TRIG V(e15) VAL=0.8019 RISE=1 TARG V(e15) VAL=1.8711 RISE=1
+.meas tran haut15 WHEN V(e15)=2.59875 RISE=1
+V16 u16 0 2.673
+R16 u16 p16 1515
+Ra16 p16 e16 4.5
+C16 p16 0 46.5p
+Ca16 e16 0 46.5p
+Rz16 p16 0 R=if(time<100n,150,1G)
+.save V(e16) V(p16)
+.meas tran bas16 FIND V(e16) AT=50n
+.meas tran tr16 TRIG V(e16) VAL=0.8019 RISE=1 TARG V(e16) VAL=1.8711 RISE=1
+.meas tran haut16 WHEN V(e16)=2.59875 RISE=1
+V17 u17 0 2.673
+R17 u17 p17 1515
+Ra17 p17 e17 4.5
+C17 p17 0 46.5p
+Ca17 e17 0 46.5p
+Rz17 p17 0 R=if(time<100n,250,1G)
+.save V(e17) V(p17)
+.meas tran bas17 FIND V(e17) AT=50n
+.meas tran tr17 TRIG V(e17) VAL=0.8019 RISE=1 TARG V(e17) VAL=1.8711 RISE=1
+.meas tran haut17 WHEN V(e17)=2.59875 RISE=1
+V18 u18 0 2.884
+R18 u18 p18 1485
+Ra18 p18 e18 4.5
+C18 p18 0 46.5p
+Ca18 e18 0 46.5p
+Rz18 e18 0 R=if(time<100n,65,1G)
+.save V(e18) V(p18)
+.meas tran bas18 FIND V(p18) AT=50n
+.meas tran tr18 TRIG V(e18) VAL=0.8652 RISE=1 TARG V(e18) VAL=2.0187999999999997 RISE=1
+.meas tran haut18 WHEN V(e18)=2.59875 RISE=1
+V19 u19 0 2.884
+R19 u19 p19 1485
+Ra19 p19 e19 4.5
+C19 p19 0 46.5p
+Ca19 e19 0 46.5p
+Rz19 p19 0 R=if(time<100n,150,1G)
+.save V(e19) V(p19)
+.meas tran bas19 FIND V(e19) AT=50n
+.meas tran tr19 TRIG V(e19) VAL=0.8652 RISE=1 TARG V(e19) VAL=2.0187999999999997 RISE=1
+.meas tran haut19 WHEN V(e19)=2.59875 RISE=1
+V20 u20 0 2.884
+R20 u20 p20 1485
+Ra20 p20 e20 4.5
+C20 p20 0 46.5p
+Ca20 e20 0 46.5p
+Rz20 p20 0 R=if(time<100n,250,1G)
+.save V(e20) V(p20)
+.meas tran bas20 FIND V(e20) AT=50n
+.meas tran tr20 TRIG V(e20) VAL=0.8652 RISE=1 TARG V(e20) VAL=2.0187999999999997 RISE=1
+.meas tran haut20 WHEN V(e20)=2.59875 RISE=1
+V21 u21 0 2.884
+R21 u21 p21 1515
+Ra21 p21 e21 4.5
+C21 p21 0 46.5p
+Ca21 e21 0 46.5p
+Rz21 e21 0 R=if(time<100n,65,1G)
+.save V(e21) V(p21)
+.meas tran bas21 FIND V(p21) AT=50n
+.meas tran tr21 TRIG V(e21) VAL=0.8652 RISE=1 TARG V(e21) VAL=2.0187999999999997 RISE=1
+.meas tran haut21 WHEN V(e21)=2.59875 RISE=1
+V22 u22 0 2.884
+R22 u22 p22 1515
+Ra22 p22 e22 4.5
+C22 p22 0 46.5p
+Ca22 e22 0 46.5p
+Rz22 p22 0 R=if(time<100n,150,1G)
+.save V(e22) V(p22)
+.meas tran bas22 FIND V(e22) AT=50n
+.meas tran tr22 TRIG V(e22) VAL=0.8652 RISE=1 TARG V(e22) VAL=2.0187999999999997 RISE=1
+.meas tran haut22 WHEN V(e22)=2.59875 RISE=1
+V23 u23 0 2.884
+R23 u23 p23 1515
+Ra23 p23 e23 4.5
+C23 p23 0 46.5p
+Ca23 e23 0 46.5p
+Rz23 p23 0 R=if(time<100n,250,1G)
+.save V(e23) V(p23)
+.meas tran bas23 FIND V(e23) AT=50n
+.meas tran tr23 TRIG V(e23) VAL=0.8652 RISE=1 TARG V(e23) VAL=2.0187999999999997 RISE=1
+.meas tran haut23 WHEN V(e23)=2.59875 RISE=1
+V24 u24 0 2.673
+R24 u24 p24 1485
+Ra24 p24 e24 4.5
+C24 p24 0 69.0p
+Ca24 e24 0 69.0p
+Rz24 e24 0 R=if(time<100n,65,1G)
+.save V(e24) V(p24)
+.meas tran bas24 FIND V(p24) AT=50n
+.meas tran tr24 TRIG V(e24) VAL=0.8019 RISE=1 TARG V(e24) VAL=1.8711 RISE=1
+.meas tran haut24 WHEN V(e24)=2.59875 RISE=1
+V25 u25 0 2.673
+R25 u25 p25 1485
+Ra25 p25 e25 4.5
+C25 p25 0 69.0p
+Ca25 e25 0 69.0p
+Rz25 p25 0 R=if(time<100n,150,1G)
+.save V(e25) V(p25)
+.meas tran bas25 FIND V(e25) AT=50n
+.meas tran tr25 TRIG V(e25) VAL=0.8019 RISE=1 TARG V(e25) VAL=1.8711 RISE=1
+.meas tran haut25 WHEN V(e25)=2.59875 RISE=1
+V26 u26 0 2.673
+R26 u26 p26 1485
+Ra26 p26 e26 4.5
+C26 p26 0 69.0p
+Ca26 e26 0 69.0p
+Rz26 p26 0 R=if(time<100n,250,1G)
+.save V(e26) V(p26)
+.meas tran bas26 FIND V(e26) AT=50n
+.meas tran tr26 TRIG V(e26) VAL=0.8019 RISE=1 TARG V(e26) VAL=1.8711 RISE=1
+.meas tran haut26 WHEN V(e26)=2.59875 RISE=1
+V27 u27 0 2.673
+R27 u27 p27 1515
+Ra27 p27 e27 4.5
+C27 p27 0 69.0p
+Ca27 e27 0 69.0p
+Rz27 e27 0 R=if(time<100n,65,1G)
+.save V(e27) V(p27)
+.meas tran bas27 FIND V(p27) AT=50n
+.meas tran tr27 TRIG V(e27) VAL=0.8019 RISE=1 TARG V(e27) VAL=1.8711 RISE=1
+.meas tran haut27 WHEN V(e27)=2.59875 RISE=1
+V28 u28 0 2.673
+R28 u28 p28 1515
+Ra28 p28 e28 4.5
+C28 p28 0 69.0p
+Ca28 e28 0 69.0p
+Rz28 p28 0 R=if(time<100n,150,1G)
+.save V(e28) V(p28)
+.meas tran bas28 FIND V(e28) AT=50n
+.meas tran tr28 TRIG V(e28) VAL=0.8019 RISE=1 TARG V(e28) VAL=1.8711 RISE=1
+.meas tran haut28 WHEN V(e28)=2.59875 RISE=1
+V29 u29 0 2.673
+R29 u29 p29 1515
+Ra29 p29 e29 4.5
+C29 p29 0 69.0p
+Ca29 e29 0 69.0p
+Rz29 p29 0 R=if(time<100n,250,1G)
+.save V(e29) V(p29)
+.meas tran bas29 FIND V(e29) AT=50n
+.meas tran tr29 TRIG V(e29) VAL=0.8019 RISE=1 TARG V(e29) VAL=1.8711 RISE=1
+.meas tran haut29 WHEN V(e29)=2.59875 RISE=1
+V30 u30 0 2.884
+R30 u30 p30 1485
+Ra30 p30 e30 4.5
+C30 p30 0 69.0p
+Ca30 e30 0 69.0p
+Rz30 e30 0 R=if(time<100n,65,1G)
+.save V(e30) V(p30)
+.meas tran bas30 FIND V(p30) AT=50n
+.meas tran tr30 TRIG V(e30) VAL=0.8652 RISE=1 TARG V(e30) VAL=2.0187999999999997 RISE=1
+.meas tran haut30 WHEN V(e30)=2.59875 RISE=1
+V31 u31 0 2.884
+R31 u31 p31 1485
+Ra31 p31 e31 4.5
+C31 p31 0 69.0p
+Ca31 e31 0 69.0p
+Rz31 p31 0 R=if(time<100n,150,1G)
+.save V(e31) V(p31)
+.meas tran bas31 FIND V(e31) AT=50n
+.meas tran tr31 TRIG V(e31) VAL=0.8652 RISE=1 TARG V(e31) VAL=2.0187999999999997 RISE=1
+.meas tran haut31 WHEN V(e31)=2.59875 RISE=1
+V32 u32 0 2.884
+R32 u32 p32 1485
+Ra32 p32 e32 4.5
+C32 p32 0 69.0p
+Ca32 e32 0 69.0p
+Rz32 p32 0 R=if(time<100n,250,1G)
+.save V(e32) V(p32)
+.meas tran bas32 FIND V(e32) AT=50n
+.meas tran tr32 TRIG V(e32) VAL=0.8652 RISE=1 TARG V(e32) VAL=2.0187999999999997 RISE=1
+.meas tran haut32 WHEN V(e32)=2.59875 RISE=1
+V33 u33 0 2.884
+R33 u33 p33 1515
+Ra33 p33 e33 4.5
+C33 p33 0 69.0p
+Ca33 e33 0 69.0p
+Rz33 e33 0 R=if(time<100n,65,1G)
+.save V(e33) V(p33)
+.meas tran bas33 FIND V(p33) AT=50n
+.meas tran tr33 TRIG V(e33) VAL=0.8652 RISE=1 TARG V(e33) VAL=2.0187999999999997 RISE=1
+.meas tran haut33 WHEN V(e33)=2.59875 RISE=1
+V34 u34 0 2.884
+R34 u34 p34 1515
+Ra34 p34 e34 4.5
+C34 p34 0 69.0p
+Ca34 e34 0 69.0p
+Rz34 p34 0 R=if(time<100n,150,1G)
+.save V(e34) V(p34)
+.meas tran bas34 FIND V(e34) AT=50n
+.meas tran tr34 TRIG V(e34) VAL=0.8652 RISE=1 TARG V(e34) VAL=2.0187999999999997 RISE=1
+.meas tran haut34 WHEN V(e34)=2.59875 RISE=1
+V35 u35 0 2.884
+R35 u35 p35 1515
+Ra35 p35 e35 4.5
+C35 p35 0 69.0p
+Ca35 e35 0 69.0p
+Rz35 p35 0 R=if(time<100n,250,1G)
+.save V(e35) V(p35)
+.meas tran bas35 FIND V(e35) AT=50n
+.meas tran tr35 TRIG V(e35) VAL=0.8652 RISE=1 TARG V(e35) VAL=2.0187999999999997 RISE=1
+.meas tran haut35 WHEN V(e35)=2.59875 RISE=1
+.tran 0 1u 0 .5n
+.end

@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;Détection tardive du croisement;Injection dans V33;Mesurer le courant et le retard sur rampe et obtenir les limites de broche;Ouvert
+F4;KILL retombe avant le basculement;RESETB libéré transitoirement;Contrôler la continuité du maintien sur perte et retour de SYS;Ouvert
+F7;Charge supplémentaire des voies de repos;Acquittement ou haut hors fenêtre;Mesurer SIOD et SIOC aux deux extrémités de la nappe;Ouvert
+F9;RUN_N bloque le repli de la voie RESETB;RESETB haut pendant panne;Vérifier la table complète des pertes avec la logique réellement alimentée;Ouvert
+F18;Réapparition de SEL sans effacement;PWDN de nouveau bas sans ordre;Effacer les deux bascules sur perte et exiger deux nouveaux fronts;Ouvert

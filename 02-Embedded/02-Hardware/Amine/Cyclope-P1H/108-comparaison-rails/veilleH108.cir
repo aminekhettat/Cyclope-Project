@@ -1,0 +1,365 @@
+* H108 PWDN and RESETB, us referenced to ARM1 at t=10us. No ARM2.
+Vio u 0 2.884
+.options reltol=.0001
+Rpu0 u p0 1485
+Cp0 p0 0 93p
+Rp0 p0 0 R=if(time<10u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru0 u r0 1485
+Cr0 r0 0 93p
+Rk0 r0 0 R=if(time<300u,3,if(time<140u,1G,3))
+Rg0 r0 0 R=if(time<10u,1G,if(time<90u,70,1G))
+Ra0 r0 0 R=if(time<300u,1G,if(time<141u,4.5,1G))
+.save V(r0) V(p0)
+.meas tran pwd0 WHEN V(p0)=0.8 FALL=1
+.meas tran deb0 MAX V(r0) FROM 0 TO 89u
+.meas tran pic0 MAX V(r0) FROM 90u TO 92u
+.meas tran repli0 FIND V(r0) AT=120u
+.meas tran reveil0 FIND V(p0) AT=155u
+.meas tran rst0 FIND V(r0) AT=155u
+Rpu1 u p1 1485
+Cp1 p1 0 93p
+Rp1 p1 0 R=if(time<10u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru1 u r1 1485
+Cr1 r1 0 93p
+Rk1 r1 0 R=if(time<90u,3,if(time<140u,1G,3))
+Rg1 r1 0 R=if(time<10u,1G,if(time<90u,70,1G))
+Ra1 r1 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r1) V(p1)
+.meas tran pwd1 WHEN V(p1)=0.8 FALL=1
+.meas tran deb1 MAX V(r1) FROM 0 TO 89u
+.meas tran pic1 MAX V(r1) FROM 90u TO 92u
+.meas tran repli1 FIND V(r1) AT=120u
+.meas tran reveil1 FIND V(p1) AT=155u
+.meas tran rst1 FIND V(r1) AT=155u
+Rpu2 u p2 1485
+Cp2 p2 0 93p
+Rp2 p2 0 R=if(time<10u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru2 u r2 1485
+Cr2 r2 0 93p
+Rk2 r2 0 R=if(time<90u,3,if(time<140u,1G,3))
+Rg2 r2 0 R=if(time<10u,1G,if(time<90u,70,1G))
+Ra2 r2 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r2) V(p2)
+.meas tran pwd2 WHEN V(p2)=0.8 FALL=1
+.meas tran deb2 MAX V(r2) FROM 0 TO 89u
+.meas tran pic2 MAX V(r2) FROM 90u TO 92u
+.meas tran repli2 FIND V(r2) AT=120u
+.meas tran reveil2 FIND V(p2) AT=155u
+.meas tran rst2 FIND V(r2) AT=155u
+Rpu3 u p3 1485
+Cp3 p3 0 93p
+Rp3 p3 0 R=if(time<10u,1G,if(time<90u,70,if(time<142u,1G,70)))
+Rru3 u r3 1485
+Cr3 r3 0 93p
+Rk3 r3 0 R=if(time<90u,3,if(time<300u,1G,3))
+Rg3 r3 0 R=if(time<10u,1G,if(time<90u,70,1G))
+Ra3 r3 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r3) V(p3)
+.meas tran pwd3 WHEN V(p3)=0.8 FALL=1
+.meas tran deb3 MAX V(r3) FROM 0 TO 89u
+.meas tran pic3 MAX V(r3) FROM 90u TO 92u
+.meas tran repli3 FIND V(r3) AT=120u
+.meas tran reveil3 FIND V(p3) AT=155u
+.meas tran rst3 FIND V(r3) AT=155u
+Rpu4 u p4 1485
+Cp4 p4 0 93p
+Rp4 p4 0 R=if(time<10u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru4 u r4 1485
+Cr4 r4 0 93p
+Rk4 r4 0 R=if(time<300u,3,if(time<140u,1G,3))
+Rg4 r4 0 R=if(time<10u,1G,if(time<90u,70,1G))
+Ra4 r4 0 R=if(time<300u,1G,if(time<141u,4.5,1G))
+.save V(r4) V(p4)
+.meas tran pwd4 WHEN V(p4)=0.8 FALL=1
+.meas tran deb4 MAX V(r4) FROM 0 TO 89u
+.meas tran pic4 MAX V(r4) FROM 90u TO 92u
+.meas tran repli4 FIND V(r4) AT=120u
+.meas tran reveil4 FIND V(p4) AT=155u
+.meas tran rst4 FIND V(r4) AT=155u
+Rpu5 u p5 1485
+Cp5 p5 0 93p
+Rp5 p5 0 R=if(time<10u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru5 u r5 1485
+Cr5 r5 0 93p
+Rk5 r5 0 R=if(time<90u,3,if(time<140u,1G,3))
+Rg5 r5 0 R=if(time<10u,1G,if(time<90u,70,1G))
+Ra5 r5 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r5) V(p5)
+.meas tran pwd5 WHEN V(p5)=0.8 FALL=1
+.meas tran deb5 MAX V(r5) FROM 0 TO 89u
+.meas tran pic5 MAX V(r5) FROM 90u TO 92u
+.meas tran repli5 FIND V(r5) AT=120u
+.meas tran reveil5 FIND V(p5) AT=155u
+.meas tran rst5 FIND V(r5) AT=155u
+Rpu6 u p6 1485
+Cp6 p6 0 93p
+Rp6 p6 0 R=if(time<10u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru6 u r6 1485
+Cr6 r6 0 93p
+Rk6 r6 0 R=if(time<90u,3,if(time<140u,1G,3))
+Rg6 r6 0 R=if(time<10u,1G,if(time<90u,70,1G))
+Ra6 r6 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r6) V(p6)
+.meas tran pwd6 WHEN V(p6)=0.8 FALL=1
+.meas tran deb6 MAX V(r6) FROM 0 TO 89u
+.meas tran pic6 MAX V(r6) FROM 90u TO 92u
+.meas tran repli6 FIND V(r6) AT=120u
+.meas tran reveil6 FIND V(p6) AT=155u
+.meas tran rst6 FIND V(r6) AT=155u
+Rpu7 u p7 1485
+Cp7 p7 0 93p
+Rp7 p7 0 R=if(time<10u,1G,if(time<90u,70,if(time<142u,1G,70)))
+Rru7 u r7 1485
+Cr7 r7 0 93p
+Rk7 r7 0 R=if(time<90u,3,if(time<300u,1G,3))
+Rg7 r7 0 R=if(time<10u,1G,if(time<90u,70,1G))
+Ra7 r7 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r7) V(p7)
+.meas tran pwd7 WHEN V(p7)=0.8 FALL=1
+.meas tran deb7 MAX V(r7) FROM 0 TO 89u
+.meas tran pic7 MAX V(r7) FROM 90u TO 92u
+.meas tran repli7 FIND V(r7) AT=120u
+.meas tran reveil7 FIND V(p7) AT=155u
+.meas tran rst7 FIND V(r7) AT=155u
+Rpu8 u p8 1485
+Cp8 p8 0 93p
+Rp8 p8 0 R=if(time<10u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru8 u r8 1485
+Cr8 r8 0 93p
+Rk8 r8 0 R=if(time<300u,3,if(time<140u,1G,3))
+Rg8 r8 0 R=if(time<10u,1G,if(time<90u,70,1G))
+Ra8 r8 0 R=if(time<300u,1G,if(time<141u,4.5,1G))
+.save V(r8) V(p8)
+.meas tran pwd8 WHEN V(p8)=0.8 FALL=1
+.meas tran deb8 MAX V(r8) FROM 0 TO 89u
+.meas tran pic8 MAX V(r8) FROM 90u TO 92u
+.meas tran repli8 FIND V(r8) AT=120u
+.meas tran reveil8 FIND V(p8) AT=155u
+.meas tran rst8 FIND V(r8) AT=155u
+Rpu9 u p9 1485
+Cp9 p9 0 93p
+Rp9 p9 0 R=if(time<10u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru9 u r9 1485
+Cr9 r9 0 93p
+Rk9 r9 0 R=if(time<90u,3,if(time<140u,1G,3))
+Rg9 r9 0 R=if(time<10u,1G,if(time<90u,70,1G))
+Ra9 r9 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r9) V(p9)
+.meas tran pwd9 WHEN V(p9)=0.8 FALL=1
+.meas tran deb9 MAX V(r9) FROM 0 TO 89u
+.meas tran pic9 MAX V(r9) FROM 90u TO 92u
+.meas tran repli9 FIND V(r9) AT=120u
+.meas tran reveil9 FIND V(p9) AT=155u
+.meas tran rst9 FIND V(r9) AT=155u
+Rpu10 u p10 1485
+Cp10 p10 0 93p
+Rp10 p10 0 R=if(time<10u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru10 u r10 1485
+Cr10 r10 0 93p
+Rk10 r10 0 R=if(time<90u,3,if(time<140u,1G,3))
+Rg10 r10 0 R=if(time<10u,1G,if(time<90u,70,1G))
+Ra10 r10 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r10) V(p10)
+.meas tran pwd10 WHEN V(p10)=0.8 FALL=1
+.meas tran deb10 MAX V(r10) FROM 0 TO 89u
+.meas tran pic10 MAX V(r10) FROM 90u TO 92u
+.meas tran repli10 FIND V(r10) AT=120u
+.meas tran reveil10 FIND V(p10) AT=155u
+.meas tran rst10 FIND V(r10) AT=155u
+Rpu11 u p11 1485
+Cp11 p11 0 93p
+Rp11 p11 0 R=if(time<10u,1G,if(time<90u,70,if(time<142u,1G,70)))
+Rru11 u r11 1485
+Cr11 r11 0 93p
+Rk11 r11 0 R=if(time<90u,3,if(time<300u,1G,3))
+Rg11 r11 0 R=if(time<10u,1G,if(time<90u,70,1G))
+Ra11 r11 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r11) V(p11)
+.meas tran pwd11 WHEN V(p11)=0.8 FALL=1
+.meas tran deb11 MAX V(r11) FROM 0 TO 89u
+.meas tran pic11 MAX V(r11) FROM 90u TO 92u
+.meas tran repli11 FIND V(r11) AT=120u
+.meas tran reveil11 FIND V(p11) AT=155u
+.meas tran rst11 FIND V(r11) AT=155u
+Rpu12 u p12 1485
+Cp12 p12 0 93p
+Rp12 p12 0 R=if(time<22u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru12 u r12 1485
+Cr12 r12 0 93p
+Rk12 r12 0 R=if(time<300u,3,if(time<140u,1G,3))
+Rg12 r12 0 R=if(time<22u,1G,if(time<90u,70,1G))
+Ra12 r12 0 R=if(time<300u,1G,if(time<141u,4.5,1G))
+.save V(r12) V(p12)
+.meas tran pwd12 WHEN V(p12)=0.8 FALL=1
+.meas tran deb12 MAX V(r12) FROM 0 TO 89u
+.meas tran pic12 MAX V(r12) FROM 90u TO 92u
+.meas tran repli12 FIND V(r12) AT=120u
+.meas tran reveil12 FIND V(p12) AT=155u
+.meas tran rst12 FIND V(r12) AT=155u
+Rpu13 u p13 1485
+Cp13 p13 0 93p
+Rp13 p13 0 R=if(time<22u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru13 u r13 1485
+Cr13 r13 0 93p
+Rk13 r13 0 R=if(time<90u,3,if(time<140u,1G,3))
+Rg13 r13 0 R=if(time<22u,1G,if(time<90u,70,1G))
+Ra13 r13 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r13) V(p13)
+.meas tran pwd13 WHEN V(p13)=0.8 FALL=1
+.meas tran deb13 MAX V(r13) FROM 0 TO 89u
+.meas tran pic13 MAX V(r13) FROM 90u TO 92u
+.meas tran repli13 FIND V(r13) AT=120u
+.meas tran reveil13 FIND V(p13) AT=155u
+.meas tran rst13 FIND V(r13) AT=155u
+Rpu14 u p14 1485
+Cp14 p14 0 93p
+Rp14 p14 0 R=if(time<22u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru14 u r14 1485
+Cr14 r14 0 93p
+Rk14 r14 0 R=if(time<90u,3,if(time<140u,1G,3))
+Rg14 r14 0 R=if(time<22u,1G,if(time<90u,70,1G))
+Ra14 r14 0 R=if(time<91u,1G,if(time<90u,4.5,1G))
+.save V(r14) V(p14)
+.meas tran pwd14 WHEN V(p14)=0.8 FALL=1
+.meas tran deb14 MAX V(r14) FROM 0 TO 89u
+.meas tran pic14 MAX V(r14) FROM 90u TO 92u
+.meas tran repli14 FIND V(r14) AT=120u
+.meas tran reveil14 FIND V(p14) AT=155u
+.meas tran rst14 FIND V(r14) AT=155u
+Rpu15 u p15 1485
+Cp15 p15 0 93p
+Rp15 p15 0 R=if(time<22u,1G,if(time<90u,70,if(time<142u,1G,70)))
+Rru15 u r15 1485
+Cr15 r15 0 93p
+Rk15 r15 0 R=if(time<90u,3,if(time<300u,1G,3))
+Rg15 r15 0 R=if(time<22u,1G,if(time<90u,70,1G))
+Ra15 r15 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r15) V(p15)
+.meas tran pwd15 WHEN V(p15)=0.8 FALL=1
+.meas tran deb15 MAX V(r15) FROM 0 TO 89u
+.meas tran pic15 MAX V(r15) FROM 90u TO 92u
+.meas tran repli15 FIND V(r15) AT=120u
+.meas tran reveil15 FIND V(p15) AT=155u
+.meas tran rst15 FIND V(r15) AT=155u
+Rpu16 u p16 1485
+Cp16 p16 0 93p
+Rp16 p16 0 R=if(time<45u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru16 u r16 1485
+Cr16 r16 0 93p
+Rk16 r16 0 R=if(time<300u,3,if(time<140u,1G,3))
+Rg16 r16 0 R=if(time<45u,1G,if(time<90u,70,1G))
+Ra16 r16 0 R=if(time<300u,1G,if(time<141u,4.5,1G))
+.save V(r16) V(p16)
+.meas tran pwd16 WHEN V(p16)=0.8 FALL=1
+.meas tran deb16 MAX V(r16) FROM 0 TO 89u
+.meas tran pic16 MAX V(r16) FROM 90u TO 92u
+.meas tran repli16 FIND V(r16) AT=120u
+.meas tran reveil16 FIND V(p16) AT=155u
+.meas tran rst16 FIND V(r16) AT=155u
+Rpu17 u p17 1485
+Cp17 p17 0 93p
+Rp17 p17 0 R=if(time<45u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru17 u r17 1485
+Cr17 r17 0 93p
+Rk17 r17 0 R=if(time<90u,3,if(time<140u,1G,3))
+Rg17 r17 0 R=if(time<45u,1G,if(time<90u,70,1G))
+Ra17 r17 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r17) V(p17)
+.meas tran pwd17 WHEN V(p17)=0.8 FALL=1
+.meas tran deb17 MAX V(r17) FROM 0 TO 89u
+.meas tran pic17 MAX V(r17) FROM 90u TO 92u
+.meas tran repli17 FIND V(r17) AT=120u
+.meas tran reveil17 FIND V(p17) AT=155u
+.meas tran rst17 FIND V(r17) AT=155u
+Rpu18 u p18 1485
+Cp18 p18 0 93p
+Rp18 p18 0 R=if(time<45u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru18 u r18 1485
+Cr18 r18 0 93p
+Rk18 r18 0 R=if(time<90u,3,if(time<140u,1G,3))
+Rg18 r18 0 R=if(time<45u,1G,if(time<90u,70,1G))
+Ra18 r18 0 R=if(time<91u,1G,if(time<90u,4.5,1G))
+.save V(r18) V(p18)
+.meas tran pwd18 WHEN V(p18)=0.8 FALL=1
+.meas tran deb18 MAX V(r18) FROM 0 TO 89u
+.meas tran pic18 MAX V(r18) FROM 90u TO 92u
+.meas tran repli18 FIND V(r18) AT=120u
+.meas tran reveil18 FIND V(p18) AT=155u
+.meas tran rst18 FIND V(r18) AT=155u
+Rpu19 u p19 1485
+Cp19 p19 0 93p
+Rp19 p19 0 R=if(time<45u,1G,if(time<90u,70,if(time<142u,1G,70)))
+Rru19 u r19 1485
+Cr19 r19 0 93p
+Rk19 r19 0 R=if(time<90u,3,if(time<300u,1G,3))
+Rg19 r19 0 R=if(time<45u,1G,if(time<90u,70,1G))
+Ra19 r19 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r19) V(p19)
+.meas tran pwd19 WHEN V(p19)=0.8 FALL=1
+.meas tran deb19 MAX V(r19) FROM 0 TO 89u
+.meas tran pic19 MAX V(r19) FROM 90u TO 92u
+.meas tran repli19 FIND V(r19) AT=120u
+.meas tran reveil19 FIND V(p19) AT=155u
+.meas tran rst19 FIND V(r19) AT=155u
+Rpu20 u p20 1485
+Cp20 p20 0 93p
+Rp20 p20 0 R=if(time<70u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru20 u r20 1485
+Cr20 r20 0 93p
+Rk20 r20 0 R=if(time<300u,3,if(time<140u,1G,3))
+Rg20 r20 0 R=if(time<70u,1G,if(time<90u,70,1G))
+Ra20 r20 0 R=if(time<300u,1G,if(time<141u,4.5,1G))
+.save V(r20) V(p20)
+.meas tran pwd20 WHEN V(p20)=0.8 FALL=1
+.meas tran deb20 MAX V(r20) FROM 0 TO 89u
+.meas tran pic20 MAX V(r20) FROM 90u TO 92u
+.meas tran repli20 FIND V(r20) AT=120u
+.meas tran reveil20 FIND V(p20) AT=155u
+.meas tran rst20 FIND V(r20) AT=155u
+Rpu21 u p21 1485
+Cp21 p21 0 93p
+Rp21 p21 0 R=if(time<70u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru21 u r21 1485
+Cr21 r21 0 93p
+Rk21 r21 0 R=if(time<90u,3,if(time<140u,1G,3))
+Rg21 r21 0 R=if(time<70u,1G,if(time<90u,70,1G))
+Ra21 r21 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r21) V(p21)
+.meas tran pwd21 WHEN V(p21)=0.8 FALL=1
+.meas tran deb21 MAX V(r21) FROM 0 TO 89u
+.meas tran pic21 MAX V(r21) FROM 90u TO 92u
+.meas tran repli21 FIND V(r21) AT=120u
+.meas tran reveil21 FIND V(p21) AT=155u
+.meas tran rst21 FIND V(r21) AT=155u
+Rpu22 u p22 1485
+Cp22 p22 0 93p
+Rp22 p22 0 R=if(time<70u,1G,if(time<90u,70,if(time<300u,1G,70)))
+Rru22 u r22 1485
+Cr22 r22 0 93p
+Rk22 r22 0 R=if(time<90u,3,if(time<140u,1G,3))
+Rg22 r22 0 R=if(time<70u,1G,if(time<90u,70,1G))
+Ra22 r22 0 R=if(time<91u,1G,if(time<90u,4.5,1G))
+.save V(r22) V(p22)
+.meas tran pwd22 WHEN V(p22)=0.8 FALL=1
+.meas tran deb22 MAX V(r22) FROM 0 TO 89u
+.meas tran pic22 MAX V(r22) FROM 90u TO 92u
+.meas tran repli22 FIND V(r22) AT=120u
+.meas tran reveil22 FIND V(p22) AT=155u
+.meas tran rst22 FIND V(r22) AT=155u
+Rpu23 u p23 1485
+Cp23 p23 0 93p
+Rp23 p23 0 R=if(time<70u,1G,if(time<90u,70,if(time<142u,1G,70)))
+Rru23 u r23 1485
+Cr23 r23 0 93p
+Rk23 r23 0 R=if(time<90u,3,if(time<300u,1G,3))
+Rg23 r23 0 R=if(time<70u,1G,if(time<90u,70,1G))
+Ra23 r23 0 R=if(time<91u,1G,if(time<141u,4.5,1G))
+.save V(r23) V(p23)
+.meas tran pwd23 WHEN V(p23)=0.8 FALL=1
+.meas tran deb23 MAX V(r23) FROM 0 TO 89u
+.meas tran pic23 MAX V(r23) FROM 90u TO 92u
+.meas tran repli23 FIND V(r23) AT=120u
+.meas tran reveil23 FIND V(p23) AT=155u
+.meas tran rst23 FIND V(r23) AT=155u
+.tran 0 160u 0 5n
+.end
