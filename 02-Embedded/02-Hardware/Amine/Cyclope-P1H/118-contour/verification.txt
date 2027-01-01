@@ -1,0 +1,25 @@
+droit 3 235 0
+local 2 235 0
+avance 2 235 0
+court 2 235 0
+axe13 0 235 0
+axe14 0 235 0
+axe15 20 234 0
+axe16 42 234 0
+axe16.5 51 234 0
+12.5 10.08 0.02354 0.03261
+13 11.13 0.02599 0.03574
+14 13.23 0.0309 0.04202
+Integration CAM1 acier [(3.0, 'Flanc'), (3.0, 'Flanc.001'), (3.75, 'Carte'), (4.0807, 'Cadre')]
+Integration CAM1 contacts [(-0.05, 'J2'), (0.85, 'Flanc.001'), (1.55, 'Carte'), (2.55, 'Traducteurs')]
+Integration CAM1 support [(1.9164, 'Cadre'), (1.9164, 'Cadre.001'), (1.9164, 'Face'), (1.9164, 'Face.001')]
+Integration J2 [(-0.05, 'CAM1 contacts'), (-0.0, 'Carte'), (0.04, 'CAM1 flex'), (1.0, 'Traducteurs')]
+Cyclope-P1 CAM1 acier [(3.0, 'Flanc'), (3.0, 'Flanc.001'), (3.75, 'Carte'), (4.0807, 'Cadre')]
+Cyclope-P1 CAM1 contacts [(-0.05, 'J2'), (0.85, 'Flanc.001'), (1.55, 'Carte'), (2.55, 'Traducteurs')]
+Cyclope-P1 CAM1 support [(1.9164, 'Cadre'), (1.9164, 'Cadre.001'), (1.9164, 'Face'), (1.9164, 'Face.001')]
+Cyclope-P1 J2 [(-0.05, 'CAM1 contacts'), (-0.0, 'Carte'), (0.04, 'CAM1 flex'), (1.0, 'Traducteurs')]
+Acces CAM1 acier [(1.25, 'PCB unique'), (2.1506, 'Appui 24'), (2.1714, 'Appui 24.001'), (2.5739, 'Appui 25')]
+Acces CAM1 contacts [(-0.45, 'J2'), (0.15, 'Levier'), (1.55, 'PCB unique'), (2.7956, 'J3 hypothèse')]
+Acces CAM1 support [(1.45, 'PCB unique'), (2.2727, 'Appui 24'), (2.2924, 'Appui 24.001'), (2.6768, 'Appui 25')]
+Acces J2 [(-0.45, 'CAM1 contacts'), (-0.36, 'CAM1 flex'), (-0.0, 'Levier'), (0.0, 'PCB unique')]
+Acces Levier [(-0.0, 'J2'), (0.15, 'CAM1 contacts'), (0.24, 'CAM1 flex'), (2.0, 'PCB unique')]
