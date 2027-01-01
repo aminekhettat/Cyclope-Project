@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H184 · Contrôle indépendant des fronts IO](184-fronts/README.md)
+
 [H183 · Programmer SCCB hors acquisition](183-creneau/README.md)
 
 [H182 · Sept élargissements AL1 et contrôle V33](182-couloir/README.md)
