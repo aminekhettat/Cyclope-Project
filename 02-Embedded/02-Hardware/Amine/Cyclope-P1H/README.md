@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H192 · Repli après perte d’une commande de coupure](192-repli/README.md)
+
 [H191 · Coupures disponibles après une panne](191-secours/README.md)
 
 [H190 · Cycle B1, armement et coupure caméra](190-cycle/README.md)
