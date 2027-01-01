@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H93 · Commandes caméra](../93-commandes/README.md)** · Réserver I²C1 au capteur. Garder GPIO12, 13, 14 et 21 en drain ouvert sans rappel interne. Contrôler les transitions depuis le reset et la veille avant libération du routage.
+
 **[H92 · Cadence caméra](../92-horloges/README.md)** · Vérifier la fréquence réelle dès la première impulsion, la source S3 et les six réglages PLL avant réveil et après tout changement de format. Interdire la simple substitution de 24 MHz dans le pilote actuel.
 
 **[H91 · Force des sorties caméra](../91-force/README.md)** · Vérifier la force réellement appliquée avant et après sortie de veille, contrôler les retours SIOD et vidéo sur le même profil et inhiber la capture sur erreur.

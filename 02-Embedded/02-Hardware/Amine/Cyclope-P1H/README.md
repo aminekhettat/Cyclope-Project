@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H93 · GPIO et retours hors tension du bus caméra](93-commandes/README.md)
+
 [H92 · Horloges XCLK et PCLK, profil JPEG XGA](92-horloges/README.md)
 
 [H91 · Force des sorties au démarrage et marge de lecture SCCB](91-force/README.md)

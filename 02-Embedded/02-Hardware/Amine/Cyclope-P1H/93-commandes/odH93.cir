@@ -1,0 +1,28 @@
+* Four external 1.5k pullups on IO. V33 valid. Pulldown path from DOVDD to GND.
+.step param k 0 17 1
+.param host=if(k<9,3.094,3.465) idx=k-9*floor(k/9)
+.param rb=table(floor(idx/3),0,150,1,1k,2,100k) ri=table(idx-3*floor(idx/3),0,30000,1,45000,2,90000)
+Vh h 0 {host}
+.subckt path h io params: n=2 pp=0
+Rpass io 0 {rb}
+Crail io 0 1u ic=0
+Rup h pad {if(pp,30,ri)}
+Rext pad io 1500
+Bother h io I=(n-1)*V(h,io)/(ri+1500)
+.ends
+Xtwo h a path
+Xfour h b path n=4
+Xhigh h c path n=1 pp=1
+Rpd d 0 {rb}
+Cd d 0 1u ic=0
+Ileak 0 d 4u
+Rfight h e 30
+Rreset e 0 15
+.save V(a) V(b) V(c) V(d) V(e)
+.tran 0 10m 0 5u uic
+.meas tran two FIND V(a) AT=9.999m
+.meas tran four FIND V(b) AT=9.999m
+.meas tran high FIND V(c) AT=9.999m
+.meas tran leak FIND V(d) AT=9.999m
+.meas tran fight FIND V(e) AT=9.999m
+.end

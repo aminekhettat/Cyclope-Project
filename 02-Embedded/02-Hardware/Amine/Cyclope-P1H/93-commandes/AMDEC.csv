@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;DOVDD absent et rappel interne actif;Alimentation parasite;Mesurer le courant et le rail depuis le reset puis en veille;Ouvert
+F4;RESETB ou PWDN en sortie haute;Conflit ou injection;Exclure ces GPIO du pilote caméra et observer leurs transitions;Ouvert
+F7;Suppression du bus sous tension;Impulsion haute;Conserver le port puis vérifier le démontage isolé;Ouvert
+F9;Échec partiel API;Broche dans un état antérieur;Injecter chaque panne et vérifier la mise en sécurité externe sur cible;Ouvert
+F18;Régression du pilote;Retour du rappel interne;Rejouer les tests et capturer les quatre lignes à chaque mise à jour;Ouvert
