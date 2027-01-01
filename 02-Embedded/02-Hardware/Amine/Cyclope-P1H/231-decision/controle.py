@@ -5,7 +5,7 @@ def lire(name):
 for link in re.findall(r'\]\(([^)]+)\)',Path('README.md').read_text()):
  if not link.startswith('https://'):assert Path(link).exists(),link
 assert len(lire('Thermique'))==128 and len(lire('Masse'))==9
-assert len(lire('Registre'))==239 and sum(r['Fonction']=='F3' for r in lire('Registre'))==125
+assert len(lire('Registre'))==241 and sum(r['Fonction']=='F3' for r in lire('Registre'))==126
 assert len(lire('../175-nappe/Correspondance'))==24
 assert len(lire('../230-fabricabilite/Ecarts'))==96
 assert '2.70381474721' in Path('../229-coincidence/Pause.txt').read_text()
@@ -58,4 +58,9 @@ assert all(float(t['Garde_uV'])<0 for t in d if t['Point']=='bas')
 b=lire('../236-marge-io/CaptureJ-bref')
 assert len(b)==2 and all(abs(float(t['Ecart_uV']))<5 for t in b)
 assert sum(t['Phase']=='bref' for t in lire('../236-marge-io/CaptureJ-partiel'))==6
-print('Contrôles H230 à H238 terminés')
+assert len(lire('../239-seuils/Frontiere'))==864 and len(lire('../239-seuils/AvantTX'))==864
+assert len(lire('../239-seuils/Capture'))==576
+t=lire('../239-seuils/Observations')
+assert len(t)==1728 and sum(int(v['Coupure']) for v in t)==1055 and not any(int(v['Reactivation']) for v in t)
+assert sum(float(v['IO_V'])<2.705 for v in lire('../239-seuils/Capture'))==497
+print('Contrôles H230 à H239 terminés')
