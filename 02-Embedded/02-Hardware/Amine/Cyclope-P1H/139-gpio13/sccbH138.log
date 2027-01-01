@@ -1,0 +1,141 @@
+LTspice 26.2.1 for Windows
+Circuit: Z:\home\akhettat\.cache\cyclope-validation\h138\sccbH138.cir
+Start Time: Fri Jan  1 11:37:09 2027
+Options:plotwinsize=0
+
+.step cap=3.5e-11 leak=1e-06 bias=1000000000000
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step cap=7.5e-11 leak=1e-06 bias=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step cap=1.2e-10 leak=1e-06 bias=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step cap=3.5e-11 leak=2e-05 bias=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step cap=7.5e-11 leak=2e-05 bias=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step cap=1.2e-10 leak=2e-05 bias=1000000000000
+Direct Newton iteration succeeded in finding operating point.
+
+.step cap=3.5e-11 leak=1e-06 bias=45000
+Direct Newton iteration succeeded in finding operating point.
+
+.step cap=7.5e-11 leak=1e-06 bias=45000
+Direct Newton iteration succeeded in finding operating point.
+
+.step cap=1.2e-10 leak=1e-06 bias=45000
+Direct Newton iteration succeeded in finding operating point.
+
+.step cap=3.5e-11 leak=2e-05 bias=45000
+Direct Newton iteration succeeded in finding operating point.
+
+.step cap=7.5e-11 leak=2e-05 bias=45000
+Direct Newton iteration succeeded in finding operating point.
+
+.step cap=1.2e-10 leak=2e-05 bias=45000
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Z:\home\akhettat\.cache\cyclope-validation\h138\sccbH138.cir
+
+
+Measurement: low24
+  step	V(b24)	at
+     1	0.136119544506	9e-07
+     2	0.136119544506	9e-07
+     3	0.136119544506	9e-07
+     4	0.134675785899	9e-07
+     5	0.134675785899	9e-07
+     6	0.134675785899	9e-07
+     7	0.135890081525	9e-07
+     8	0.135890081525	9e-07
+     9	0.135890081525	9e-07
+    10	0.134448751807	9e-07
+    11	0.134448751807	9e-07
+    12	0.134448751807	9e-07
+
+Measurement: sample24
+  step	V(b24)	at
+     1	2.71251916885	1.401e-06
+     2	2.63754364377	1.401e-06
+     3	2.42816460133	1.401e-06
+     4	2.68374872208	1.401e-06
+     5	2.60956837143	1.401e-06
+     6	2.40241003036	1.401e-06
+     7	2.62446987629	1.401e-06
+     8	2.56000133907	1.401e-06
+     9	2.36924207211	1.401e-06
+    10	2.59663331509	1.401e-06
+    11	2.53284865246	1.401e-06
+    12	2.34411239624	1.401e-06
+
+Measurement: high24
+  step	V(b24)	at
+     1	2.71388339996	2.99e-06
+     2	2.71388339996	2.99e-06
+     3	2.71383774281	2.99e-06
+     4	2.68509840965	2.99e-06
+     5	2.68509840965	2.99e-06
+     6	2.68505322933	2.99e-06
+     7	2.62549185753	2.99e-06
+     8	2.62549185753	2.99e-06
+     9	2.62546145916	2.99e-06
+    10	2.59764456749	2.99e-06
+    11	2.59764456749	2.99e-06
+    12	2.59761428833	2.99e-06
+
+Measurement: low25
+  step	V(b25)	at
+     1	0.136121764779	9e-07
+     2	0.136121764779	9e-07
+     3	0.136121764779	9e-07
+     4	0.134678006172	9e-07
+     5	0.134678006172	9e-07
+     6	0.134678006172	9e-07
+     7	0.135892286897	9e-07
+     8	0.135892286897	9e-07
+     9	0.135892286897	9e-07
+    10	0.134450957179	9e-07
+    11	0.134450957179	9e-07
+    12	0.134450957179	9e-07
+
+Measurement: sample25
+  step	V(b25)	at
+     1	2.71256327629	1.401e-06
+     2	2.63758650982	1.401e-06
+     3	2.4282040596	1.401e-06
+     4	2.6837927103	1.401e-06
+     5	2.60961104835	1.401e-06
+     6	2.40244960785	1.401e-06
+     7	2.62451255322	1.401e-06
+     8	2.56004301301	1.401e-06
+     9	2.3692804575	1.401e-06
+    10	2.5966758728	1.401e-06
+    11	2.53289013729	1.401e-06
+    12	2.34415102005	1.401e-06
+
+Measurement: high25
+  step	V(b25)	at
+     1	2.7139275074	2.99e-06
+     2	2.7139275074	2.99e-06
+     3	2.71388185024	2.99e-06
+     4	2.68514251709	2.99e-06
+     5	2.68514251709	2.99e-06
+     6	2.68509733677	2.99e-06
+     7	2.62553453445	2.99e-06
+     8	2.62553453445	2.99e-06
+     9	2.62550401688	2.99e-06
+    10	2.59768724442	2.99e-06
+    11	2.597687006	2.99e-06
+    12	2.59765684605	2.99e-06
+
+Total elapsed time: 10.413 seconds.

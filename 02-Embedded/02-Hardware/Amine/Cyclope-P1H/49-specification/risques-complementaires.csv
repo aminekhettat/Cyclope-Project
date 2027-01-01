@@ -1,4 +1,55 @@
 Repère;Fonction;Source;Mode;État
+H139-1;F1;139-gpio13/AMDEC.csv;USB asymétrique et protection non validée;Ouvert
+H139-2;F2;139-gpio13/AMDEC.csv;Chutes BAT et VSYS sous pointe;Ouvert
+H139-3;F3;139-gpio13/AMDEC.csv;Reset et séquence EN_IO à qualifier;Ouvert
+H139-4;F4;139-gpio13/AMDEC.csv;Retours et retards vidéo mal maîtrisés;Ouvert
+H139-5;F5;139-gpio13/AMDEC.csv;Interfaces thermiques non qualifiées;Ouvert
+H139-6;F6;139-gpio13/AMDEC.csv;Encombrement et masse aux tolérances;Ouvert
+H139-7;F7;139-gpio13/AMDEC.csv;Activation parasite de EN_IO;Ouvert
+H139-8;F8;139-gpio13/AMDEC.csv;Guide et boutons proches du capot;Ouvert
+H139-9;F9;139-gpio13/AMDEC.csv;Retour de conflits de sérigraphie après déplacement;Ouvert
+H139-10;F18;139-gpio13/AMDEC.csv;Autotest impossible sur carte ouverte;Ouvert
+H139-11;F7;139-gpio13/AMDEC.csv;Détours et discontinuité de commande;Ouvert
+H139-12;F3;139-gpio13/AMDEC.csv;Niveau ou temporisation SCCB hors marge;Ouvert
+H139-13;F9;139-gpio13/AMDEC.csv;Reprise de via au voisinage de SIO_D;Ouvert
+H139-14;F1;139-gpio13/AMDEC.csv;Déplacement des protections D3 et D5 et du retour de masse;Ouvert
+H139-15;F2;139-gpio13/AMDEC.csv;Réduction de la surface du plan V33 et détour VSYS;Ouvert
+H139-16;F7;139-gpio13/AMDEC.csv;VLOGIC continu avec deux vias et C28 au dos;Ouvert
+H139-17;F9;139-gpio13/AMDEC.csv;Repères éloignés ou masqués par le montage;Ouvert
+H139-18;F3;139-gpio13/AMDEC.csv;Chutes AVDD et DOVDD incertaines;Ouvert
+H139-19;F4;139-gpio13/AMDEC.csv;Horloge voisine de DOVDD et de D7;Ouvert
+H139-20;F7;139-gpio13/AMDEC.csv;REQ_D voisin de BTN3 ou ADC_A perturbé;Ouvert
+H139-21;F8;139-gpio13/AMDEC.csv;R23 au dos sous le trajet de la nappe;Ouvert
+H139-22;F2;139-gpio13/AMDEC.csv;Réduction du plan 3,3 V sous les commandes;Ouvert
+H139-23;F7;139-gpio13/AMDEC.csv;Bus direct à 3,3 V sans garantie des entrées AXP;Ouvert
+H139-24;F9;139-gpio13/AMDEC.csv;TP19 déplacé vers la face de U1;Ouvert
+H139-25;F4;139-gpio13/AMDEC.csv;RESETB partagé à forte capacité;Ouvert
+H139-26;F7;139-gpio13/AMDEC.csv;Commande PWROK absente de R89;Ouvert
+H139-27;F9;139-gpio13/AMDEC.csv;TP1 et TP17 déplacés et R33 non montée;Ouvert
+H139-28;F5;139-gpio13/AMDEC.csv;Rappel IO46 insuffisant face aux fuites;Ouvert
+H139-29;F3;139-gpio13/AMDEC.csv;Tension à U151 surestimée par R35;Ouvert
+H139-30;F2;139-gpio13/AMDEC.csv;Réduction de la section utile de V33 et modification de VBUS;Ouvert
+H139-31;F4;139-gpio13/AMDEC.csv;Couplage vers ADC_IO ou SCK après déplacement des pistes;Ouvert
+H139-32;F3;139-gpio13/AMDEC.csv;Perte de tension entre le pont R36 et la caméra;Ouvert
+H139-33;F1;139-gpio13/AMDEC.csv;Rétrécissement de VBUS près du via AL2;Ouvert
+H139-34;F2;139-gpio13/AMDEC.csv;Réduction de la largeur VSYS sur deux passages;Ouvert
+H139-35;F3;139-gpio13/AMDEC.csv;EN_CORE haut avec DOVDD absent;Ouvert
+H139-36;F7;139-gpio13/AMDEC.csv;Impulsion sur EN_CORE au reset;Ouvert
+H139-37;F2;139-gpio13/AMDEC.csv;Répartition du courant V33 modifiée près de J2;Ouvert
+H139-38;F9;139-gpio13/AMDEC.csv;Via ESP_EN recouvrant TP4 sur essai intermédiaire;Ouvert
+H139-39;F3;139-gpio13/AMDEC.csv;Couplage vers REQ_A en haute impédance;Ouvert
+H139-40;F1;139-gpio13/AMDEC.csv;USB_DP et USB_DM éloignés sur une partie du trajet;Ouvert
+H139-41;F9;139-gpio13/AMDEC.csv;Pointe TP4 proche de la nappe;Ouvert
+H139-42;F9;139-gpio13/AMDEC.csv;Deux anneaux à 0,055 mm des enveloppes de R152;Ouvert
+H139-43;F3;139-gpio13/AMDEC.csv;Couplage entre EN_A et EN_CORE;Ouvert
+H139-44;F4;139-gpio13/AMDEC.csv;Reprise du cuivre PCLK, VSYNC et HREF;Ouvert
+H139-45;F2;139-gpio13/AMDEC.csv;Rupture du pont arrière V33 ou forte impédance;Ouvert
+H139-46;F4;139-gpio13/AMDEC.csv;Perturbation de RESETB par SCK;Ouvert
+H139-47;F2;139-gpio13/AMDEC.csv;Déviation de TS près du via RESETB;Ouvert
+H139-48;F3;139-gpio13/AMDEC.csv;PWDN perturbé par SDA et MCLK_ESP ou transition de GPIO13;Ouvert
+H139-49;F2;139-gpio13/AMDEC.csv;Réduction de la surface V33 autour du bus AXP;Ouvert
+H139-50;F2;139-gpio13/AMDEC.csv;Couplage entre TS et RESETB après reprise SCCB;Ouvert
+H139-51;F3;139-gpio13/AMDEC.csv;Couplage GPIO13 vers EN_CORE ou ESP_EN;Ouvert
 H138-1;F1;138-sccb/AMDEC.csv;USB asymétrique et protection non validée;Ouvert
 H138-2;F2;138-sccb/AMDEC.csv;Chutes BAT et VSYS sous pointe;Ouvert
 H138-3;F3;138-sccb/AMDEC.csv;Reset et séquence EN_IO à qualifier;Ouvert
