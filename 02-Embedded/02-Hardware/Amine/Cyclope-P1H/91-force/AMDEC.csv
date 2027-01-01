@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;Drain SIOD insuffisant;Niveau bas élevé et marge de retour réduite;Mesurer le niveau bas sur lecture caméra et le courant aux six valeurs de rappel avant toute substitution;Ouvert
+F4;Force de sortie excessive;Refranchissement PCLK et erreurs de trame;Comparer les quatre réglages au démarrage puis après changement de mode sur les onze voies;Ouvert
+F4;Force insuffisante;Données lentes ou ACK perdu;Vérifier SIOD et les deux extrémités de nappe avec le même réglage;Ouvert
+F7;Erreur après sortie de veille;Flux actif alors que la vérification échoue;Vérifier le chemin matériel d’inhibition sur panne de chaque lecture et écriture;Ouvert
+F9;Écriture avec bits bas inattendus;Modification FSIN ou STROBE;Refuser le profil et relever la valeur réelle sans réessai automatique;Ouvert
+F18;Confusion entre force et résistance;Mauvais choix de série ou de rappel;Extraire les formes d’onde réelles pour chaque réglage et documenter la variante de module;Ouvert

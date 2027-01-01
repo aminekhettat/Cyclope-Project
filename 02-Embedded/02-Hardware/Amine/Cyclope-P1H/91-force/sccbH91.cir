@@ -1,0 +1,612 @@
+* H91 sensor pulls SIOD low, then releases it.
+Vcmd cmd 0 PWL(0 0 1u 0 1.002u 1 3u 1 3.002u 0)
+.model m0 SW(Ron=25 Roff=1T Vt=.5)
+.model m1 SW(Ron=50 Roff=1T Vt=.5)
+.model m2 SW(Ron=100 Roff=1T Vt=.5)
+.model m3 SW(Ron=150 Roff=1T Vt=.5)
+.model m4 SW(Ron=250 Roff=1T Vt=.5)
+Vio0 io0 0 2.673
+Rp0 io0 p0 1010.0
+Cp0 p0 0 35p
+Ip0 p0 0 1u
+Sp0 p0 0 cmd 0 m0
+.save V(p0)
+Rp1 io0 p1 1010.0
+Cp1 p1 0 35p
+Ip1 p1 0 1u
+Sp1 p1 0 cmd 0 m1
+.save V(p1)
+Rp2 io0 p2 1010.0
+Cp2 p2 0 35p
+Ip2 p2 0 1u
+Sp2 p2 0 cmd 0 m2
+.save V(p2)
+Rp3 io0 p3 1010.0
+Cp3 p3 0 35p
+Ip3 p3 0 1u
+Sp3 p3 0 cmd 0 m3
+.save V(p3)
+Rp4 io0 p4 1010.0
+Cp4 p4 0 35p
+Ip4 p4 0 1u
+Sp4 p4 0 cmd 0 m4
+.save V(p4)
+Rp5 io0 p5 1010.0
+Cp5 p5 0 75p
+Ip5 p5 0 1u
+Sp5 p5 0 cmd 0 m0
+.save V(p5)
+Rp6 io0 p6 1010.0
+Cp6 p6 0 75p
+Ip6 p6 0 1u
+Sp6 p6 0 cmd 0 m1
+.save V(p6)
+Rp7 io0 p7 1010.0
+Cp7 p7 0 75p
+Ip7 p7 0 1u
+Sp7 p7 0 cmd 0 m2
+.save V(p7)
+Rp8 io0 p8 1010.0
+Cp8 p8 0 75p
+Ip8 p8 0 1u
+Sp8 p8 0 cmd 0 m3
+.save V(p8)
+Rp9 io0 p9 1010.0
+Cp9 p9 0 75p
+Ip9 p9 0 1u
+Sp9 p9 0 cmd 0 m4
+.save V(p9)
+Rp10 io0 p10 1010.0
+Cp10 p10 0 90p
+Ip10 p10 0 1u
+Sp10 p10 0 cmd 0 m0
+.save V(p10)
+Rp11 io0 p11 1010.0
+Cp11 p11 0 90p
+Ip11 p11 0 1u
+Sp11 p11 0 cmd 0 m1
+.save V(p11)
+Rp12 io0 p12 1010.0
+Cp12 p12 0 90p
+Ip12 p12 0 1u
+Sp12 p12 0 cmd 0 m2
+.save V(p12)
+Rp13 io0 p13 1010.0
+Cp13 p13 0 90p
+Ip13 p13 0 1u
+Sp13 p13 0 cmd 0 m3
+.save V(p13)
+Rp14 io0 p14 1010.0
+Cp14 p14 0 90p
+Ip14 p14 0 1u
+Sp14 p14 0 cmd 0 m4
+.save V(p14)
+Rp15 io0 p15 1010.0
+Cp15 p15 0 120p
+Ip15 p15 0 1u
+Sp15 p15 0 cmd 0 m0
+.save V(p15)
+Rp16 io0 p16 1010.0
+Cp16 p16 0 120p
+Ip16 p16 0 1u
+Sp16 p16 0 cmd 0 m1
+.save V(p16)
+Rp17 io0 p17 1010.0
+Cp17 p17 0 120p
+Ip17 p17 0 1u
+Sp17 p17 0 cmd 0 m2
+.save V(p17)
+Rp18 io0 p18 1010.0
+Cp18 p18 0 120p
+Ip18 p18 0 1u
+Sp18 p18 0 cmd 0 m3
+.save V(p18)
+Rp19 io0 p19 1010.0
+Cp19 p19 0 120p
+Ip19 p19 0 1u
+Sp19 p19 0 cmd 0 m4
+.save V(p19)
+Rp20 io0 p20 1515.0
+Cp20 p20 0 35p
+Ip20 p20 0 1u
+Sp20 p20 0 cmd 0 m0
+.save V(p20)
+Rp21 io0 p21 1515.0
+Cp21 p21 0 35p
+Ip21 p21 0 1u
+Sp21 p21 0 cmd 0 m1
+.save V(p21)
+Rp22 io0 p22 1515.0
+Cp22 p22 0 35p
+Ip22 p22 0 1u
+Sp22 p22 0 cmd 0 m2
+.save V(p22)
+Rp23 io0 p23 1515.0
+Cp23 p23 0 35p
+Ip23 p23 0 1u
+Sp23 p23 0 cmd 0 m3
+.save V(p23)
+Rp24 io0 p24 1515.0
+Cp24 p24 0 35p
+Ip24 p24 0 1u
+Sp24 p24 0 cmd 0 m4
+.save V(p24)
+Rp25 io0 p25 1515.0
+Cp25 p25 0 75p
+Ip25 p25 0 1u
+Sp25 p25 0 cmd 0 m0
+.save V(p25)
+Rp26 io0 p26 1515.0
+Cp26 p26 0 75p
+Ip26 p26 0 1u
+Sp26 p26 0 cmd 0 m1
+.save V(p26)
+Rp27 io0 p27 1515.0
+Cp27 p27 0 75p
+Ip27 p27 0 1u
+Sp27 p27 0 cmd 0 m2
+.save V(p27)
+Rp28 io0 p28 1515.0
+Cp28 p28 0 75p
+Ip28 p28 0 1u
+Sp28 p28 0 cmd 0 m3
+.save V(p28)
+Rp29 io0 p29 1515.0
+Cp29 p29 0 75p
+Ip29 p29 0 1u
+Sp29 p29 0 cmd 0 m4
+.save V(p29)
+Rp30 io0 p30 1515.0
+Cp30 p30 0 90p
+Ip30 p30 0 1u
+Sp30 p30 0 cmd 0 m0
+.save V(p30)
+Rp31 io0 p31 1515.0
+Cp31 p31 0 90p
+Ip31 p31 0 1u
+Sp31 p31 0 cmd 0 m1
+.save V(p31)
+Rp32 io0 p32 1515.0
+Cp32 p32 0 90p
+Ip32 p32 0 1u
+Sp32 p32 0 cmd 0 m2
+.save V(p32)
+Rp33 io0 p33 1515.0
+Cp33 p33 0 90p
+Ip33 p33 0 1u
+Sp33 p33 0 cmd 0 m3
+.save V(p33)
+Rp34 io0 p34 1515.0
+Cp34 p34 0 90p
+Ip34 p34 0 1u
+Sp34 p34 0 cmd 0 m4
+.save V(p34)
+Rp35 io0 p35 1515.0
+Cp35 p35 0 120p
+Ip35 p35 0 1u
+Sp35 p35 0 cmd 0 m0
+.save V(p35)
+Rp36 io0 p36 1515.0
+Cp36 p36 0 120p
+Ip36 p36 0 1u
+Sp36 p36 0 cmd 0 m1
+.save V(p36)
+Rp37 io0 p37 1515.0
+Cp37 p37 0 120p
+Ip37 p37 0 1u
+Sp37 p37 0 cmd 0 m2
+.save V(p37)
+Rp38 io0 p38 1515.0
+Cp38 p38 0 120p
+Ip38 p38 0 1u
+Sp38 p38 0 cmd 0 m3
+.save V(p38)
+Rp39 io0 p39 1515.0
+Cp39 p39 0 120p
+Ip39 p39 0 1u
+Sp39 p39 0 cmd 0 m4
+.save V(p39)
+Rp40 io0 p40 2222.0
+Cp40 p40 0 35p
+Ip40 p40 0 1u
+Sp40 p40 0 cmd 0 m0
+.save V(p40)
+Rp41 io0 p41 2222.0
+Cp41 p41 0 35p
+Ip41 p41 0 1u
+Sp41 p41 0 cmd 0 m1
+.save V(p41)
+Rp42 io0 p42 2222.0
+Cp42 p42 0 35p
+Ip42 p42 0 1u
+Sp42 p42 0 cmd 0 m2
+.save V(p42)
+Rp43 io0 p43 2222.0
+Cp43 p43 0 35p
+Ip43 p43 0 1u
+Sp43 p43 0 cmd 0 m3
+.save V(p43)
+Rp44 io0 p44 2222.0
+Cp44 p44 0 35p
+Ip44 p44 0 1u
+Sp44 p44 0 cmd 0 m4
+.save V(p44)
+Rp45 io0 p45 2222.0
+Cp45 p45 0 75p
+Ip45 p45 0 1u
+Sp45 p45 0 cmd 0 m0
+.save V(p45)
+Rp46 io0 p46 2222.0
+Cp46 p46 0 75p
+Ip46 p46 0 1u
+Sp46 p46 0 cmd 0 m1
+.save V(p46)
+Rp47 io0 p47 2222.0
+Cp47 p47 0 75p
+Ip47 p47 0 1u
+Sp47 p47 0 cmd 0 m2
+.save V(p47)
+Rp48 io0 p48 2222.0
+Cp48 p48 0 75p
+Ip48 p48 0 1u
+Sp48 p48 0 cmd 0 m3
+.save V(p48)
+Rp49 io0 p49 2222.0
+Cp49 p49 0 75p
+Ip49 p49 0 1u
+Sp49 p49 0 cmd 0 m4
+.save V(p49)
+Rp50 io0 p50 2222.0
+Cp50 p50 0 90p
+Ip50 p50 0 1u
+Sp50 p50 0 cmd 0 m0
+.save V(p50)
+Rp51 io0 p51 2222.0
+Cp51 p51 0 90p
+Ip51 p51 0 1u
+Sp51 p51 0 cmd 0 m1
+.save V(p51)
+Rp52 io0 p52 2222.0
+Cp52 p52 0 90p
+Ip52 p52 0 1u
+Sp52 p52 0 cmd 0 m2
+.save V(p52)
+Rp53 io0 p53 2222.0
+Cp53 p53 0 90p
+Ip53 p53 0 1u
+Sp53 p53 0 cmd 0 m3
+.save V(p53)
+Rp54 io0 p54 2222.0
+Cp54 p54 0 90p
+Ip54 p54 0 1u
+Sp54 p54 0 cmd 0 m4
+.save V(p54)
+Rp55 io0 p55 2222.0
+Cp55 p55 0 120p
+Ip55 p55 0 1u
+Sp55 p55 0 cmd 0 m0
+.save V(p55)
+Rp56 io0 p56 2222.0
+Cp56 p56 0 120p
+Ip56 p56 0 1u
+Sp56 p56 0 cmd 0 m1
+.save V(p56)
+Rp57 io0 p57 2222.0
+Cp57 p57 0 120p
+Ip57 p57 0 1u
+Sp57 p57 0 cmd 0 m2
+.save V(p57)
+Rp58 io0 p58 2222.0
+Cp58 p58 0 120p
+Ip58 p58 0 1u
+Sp58 p58 0 cmd 0 m3
+.save V(p58)
+Rp59 io0 p59 2222.0
+Cp59 p59 0 120p
+Ip59 p59 0 1u
+Sp59 p59 0 cmd 0 m4
+.save V(p59)
+Vio1 io1 0 2.884
+Rp60 io1 p60 990.0
+Cp60 p60 0 35p
+Ip60 p60 0 1u
+Sp60 p60 0 cmd 0 m0
+.save V(p60)
+Rp61 io1 p61 990.0
+Cp61 p61 0 35p
+Ip61 p61 0 1u
+Sp61 p61 0 cmd 0 m1
+.save V(p61)
+Rp62 io1 p62 990.0
+Cp62 p62 0 35p
+Ip62 p62 0 1u
+Sp62 p62 0 cmd 0 m2
+.save V(p62)
+Rp63 io1 p63 990.0
+Cp63 p63 0 35p
+Ip63 p63 0 1u
+Sp63 p63 0 cmd 0 m3
+.save V(p63)
+Rp64 io1 p64 990.0
+Cp64 p64 0 35p
+Ip64 p64 0 1u
+Sp64 p64 0 cmd 0 m4
+.save V(p64)
+Rp65 io1 p65 990.0
+Cp65 p65 0 75p
+Ip65 p65 0 1u
+Sp65 p65 0 cmd 0 m0
+.save V(p65)
+Rp66 io1 p66 990.0
+Cp66 p66 0 75p
+Ip66 p66 0 1u
+Sp66 p66 0 cmd 0 m1
+.save V(p66)
+Rp67 io1 p67 990.0
+Cp67 p67 0 75p
+Ip67 p67 0 1u
+Sp67 p67 0 cmd 0 m2
+.save V(p67)
+Rp68 io1 p68 990.0
+Cp68 p68 0 75p
+Ip68 p68 0 1u
+Sp68 p68 0 cmd 0 m3
+.save V(p68)
+Rp69 io1 p69 990.0
+Cp69 p69 0 75p
+Ip69 p69 0 1u
+Sp69 p69 0 cmd 0 m4
+.save V(p69)
+Rp70 io1 p70 990.0
+Cp70 p70 0 90p
+Ip70 p70 0 1u
+Sp70 p70 0 cmd 0 m0
+.save V(p70)
+Rp71 io1 p71 990.0
+Cp71 p71 0 90p
+Ip71 p71 0 1u
+Sp71 p71 0 cmd 0 m1
+.save V(p71)
+Rp72 io1 p72 990.0
+Cp72 p72 0 90p
+Ip72 p72 0 1u
+Sp72 p72 0 cmd 0 m2
+.save V(p72)
+Rp73 io1 p73 990.0
+Cp73 p73 0 90p
+Ip73 p73 0 1u
+Sp73 p73 0 cmd 0 m3
+.save V(p73)
+Rp74 io1 p74 990.0
+Cp74 p74 0 90p
+Ip74 p74 0 1u
+Sp74 p74 0 cmd 0 m4
+.save V(p74)
+Rp75 io1 p75 990.0
+Cp75 p75 0 120p
+Ip75 p75 0 1u
+Sp75 p75 0 cmd 0 m0
+.save V(p75)
+Rp76 io1 p76 990.0
+Cp76 p76 0 120p
+Ip76 p76 0 1u
+Sp76 p76 0 cmd 0 m1
+.save V(p76)
+Rp77 io1 p77 990.0
+Cp77 p77 0 120p
+Ip77 p77 0 1u
+Sp77 p77 0 cmd 0 m2
+.save V(p77)
+Rp78 io1 p78 990.0
+Cp78 p78 0 120p
+Ip78 p78 0 1u
+Sp78 p78 0 cmd 0 m3
+.save V(p78)
+Rp79 io1 p79 990.0
+Cp79 p79 0 120p
+Ip79 p79 0 1u
+Sp79 p79 0 cmd 0 m4
+.save V(p79)
+Rp80 io1 p80 1485.0
+Cp80 p80 0 35p
+Ip80 p80 0 1u
+Sp80 p80 0 cmd 0 m0
+.save V(p80)
+Rp81 io1 p81 1485.0
+Cp81 p81 0 35p
+Ip81 p81 0 1u
+Sp81 p81 0 cmd 0 m1
+.save V(p81)
+Rp82 io1 p82 1485.0
+Cp82 p82 0 35p
+Ip82 p82 0 1u
+Sp82 p82 0 cmd 0 m2
+.save V(p82)
+Rp83 io1 p83 1485.0
+Cp83 p83 0 35p
+Ip83 p83 0 1u
+Sp83 p83 0 cmd 0 m3
+.save V(p83)
+Rp84 io1 p84 1485.0
+Cp84 p84 0 35p
+Ip84 p84 0 1u
+Sp84 p84 0 cmd 0 m4
+.save V(p84)
+Rp85 io1 p85 1485.0
+Cp85 p85 0 75p
+Ip85 p85 0 1u
+Sp85 p85 0 cmd 0 m0
+.save V(p85)
+Rp86 io1 p86 1485.0
+Cp86 p86 0 75p
+Ip86 p86 0 1u
+Sp86 p86 0 cmd 0 m1
+.save V(p86)
+Rp87 io1 p87 1485.0
+Cp87 p87 0 75p
+Ip87 p87 0 1u
+Sp87 p87 0 cmd 0 m2
+.save V(p87)
+Rp88 io1 p88 1485.0
+Cp88 p88 0 75p
+Ip88 p88 0 1u
+Sp88 p88 0 cmd 0 m3
+.save V(p88)
+Rp89 io1 p89 1485.0
+Cp89 p89 0 75p
+Ip89 p89 0 1u
+Sp89 p89 0 cmd 0 m4
+.save V(p89)
+Rp90 io1 p90 1485.0
+Cp90 p90 0 90p
+Ip90 p90 0 1u
+Sp90 p90 0 cmd 0 m0
+.save V(p90)
+Rp91 io1 p91 1485.0
+Cp91 p91 0 90p
+Ip91 p91 0 1u
+Sp91 p91 0 cmd 0 m1
+.save V(p91)
+Rp92 io1 p92 1485.0
+Cp92 p92 0 90p
+Ip92 p92 0 1u
+Sp92 p92 0 cmd 0 m2
+.save V(p92)
+Rp93 io1 p93 1485.0
+Cp93 p93 0 90p
+Ip93 p93 0 1u
+Sp93 p93 0 cmd 0 m3
+.save V(p93)
+Rp94 io1 p94 1485.0
+Cp94 p94 0 90p
+Ip94 p94 0 1u
+Sp94 p94 0 cmd 0 m4
+.save V(p94)
+Rp95 io1 p95 1485.0
+Cp95 p95 0 120p
+Ip95 p95 0 1u
+Sp95 p95 0 cmd 0 m0
+.save V(p95)
+Rp96 io1 p96 1485.0
+Cp96 p96 0 120p
+Ip96 p96 0 1u
+Sp96 p96 0 cmd 0 m1
+.save V(p96)
+Rp97 io1 p97 1485.0
+Cp97 p97 0 120p
+Ip97 p97 0 1u
+Sp97 p97 0 cmd 0 m2
+.save V(p97)
+Rp98 io1 p98 1485.0
+Cp98 p98 0 120p
+Ip98 p98 0 1u
+Sp98 p98 0 cmd 0 m3
+.save V(p98)
+Rp99 io1 p99 1485.0
+Cp99 p99 0 120p
+Ip99 p99 0 1u
+Sp99 p99 0 cmd 0 m4
+.save V(p99)
+Rp100 io1 p100 2178.0
+Cp100 p100 0 35p
+Ip100 p100 0 1u
+Sp100 p100 0 cmd 0 m0
+.save V(p100)
+Rp101 io1 p101 2178.0
+Cp101 p101 0 35p
+Ip101 p101 0 1u
+Sp101 p101 0 cmd 0 m1
+.save V(p101)
+Rp102 io1 p102 2178.0
+Cp102 p102 0 35p
+Ip102 p102 0 1u
+Sp102 p102 0 cmd 0 m2
+.save V(p102)
+Rp103 io1 p103 2178.0
+Cp103 p103 0 35p
+Ip103 p103 0 1u
+Sp103 p103 0 cmd 0 m3
+.save V(p103)
+Rp104 io1 p104 2178.0
+Cp104 p104 0 35p
+Ip104 p104 0 1u
+Sp104 p104 0 cmd 0 m4
+.save V(p104)
+Rp105 io1 p105 2178.0
+Cp105 p105 0 75p
+Ip105 p105 0 1u
+Sp105 p105 0 cmd 0 m0
+.save V(p105)
+Rp106 io1 p106 2178.0
+Cp106 p106 0 75p
+Ip106 p106 0 1u
+Sp106 p106 0 cmd 0 m1
+.save V(p106)
+Rp107 io1 p107 2178.0
+Cp107 p107 0 75p
+Ip107 p107 0 1u
+Sp107 p107 0 cmd 0 m2
+.save V(p107)
+Rp108 io1 p108 2178.0
+Cp108 p108 0 75p
+Ip108 p108 0 1u
+Sp108 p108 0 cmd 0 m3
+.save V(p108)
+Rp109 io1 p109 2178.0
+Cp109 p109 0 75p
+Ip109 p109 0 1u
+Sp109 p109 0 cmd 0 m4
+.save V(p109)
+Rp110 io1 p110 2178.0
+Cp110 p110 0 90p
+Ip110 p110 0 1u
+Sp110 p110 0 cmd 0 m0
+.save V(p110)
+Rp111 io1 p111 2178.0
+Cp111 p111 0 90p
+Ip111 p111 0 1u
+Sp111 p111 0 cmd 0 m1
+.save V(p111)
+Rp112 io1 p112 2178.0
+Cp112 p112 0 90p
+Ip112 p112 0 1u
+Sp112 p112 0 cmd 0 m2
+.save V(p112)
+Rp113 io1 p113 2178.0
+Cp113 p113 0 90p
+Ip113 p113 0 1u
+Sp113 p113 0 cmd 0 m3
+.save V(p113)
+Rp114 io1 p114 2178.0
+Cp114 p114 0 90p
+Ip114 p114 0 1u
+Sp114 p114 0 cmd 0 m4
+.save V(p114)
+Rp115 io1 p115 2178.0
+Cp115 p115 0 120p
+Ip115 p115 0 1u
+Sp115 p115 0 cmd 0 m0
+.save V(p115)
+Rp116 io1 p116 2178.0
+Cp116 p116 0 120p
+Ip116 p116 0 1u
+Sp116 p116 0 cmd 0 m1
+.save V(p116)
+Rp117 io1 p117 2178.0
+Cp117 p117 0 120p
+Ip117 p117 0 1u
+Sp117 p117 0 cmd 0 m2
+.save V(p117)
+Rp118 io1 p118 2178.0
+Cp118 p118 0 120p
+Ip118 p118 0 1u
+Sp118 p118 0 cmd 0 m3
+.save V(p118)
+Rp119 io1 p119 2178.0
+Cp119 p119 0 120p
+Ip119 p119 0 1u
+Sp119 p119 0 cmd 0 m4
+.save V(p119)
+.options plotwinsize=0
+.tran 0 5u 0 1n
+.end

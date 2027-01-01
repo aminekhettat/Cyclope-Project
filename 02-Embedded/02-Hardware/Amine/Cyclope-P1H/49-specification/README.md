@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H91 · Force des sorties caméra](../91-force/README.md)** · Vérifier la force réellement appliquée avant et après sortie de veille, contrôler les retours SIOD et vidéo sur le même profil et inhiber la capture sur erreur.
+
 **[H90 · Repos volontaire](../90-repos/README.md)** · Vérifier le niveau des onze entrées vidéo avant et après libération, la suppression des rappels avant reprise et le recours immédiat à la protection matérielle si le logiciel échoue.
 
 **[H89 · Perte de DOVDD](../89-maintien/README.md)** · Vérifier la différence de tension entre chaque broche et DOVDD lors de la coupure, y compris si la broche est en haute impédance. Mesurer les retours et la diaphonie des réseaux éventuels.

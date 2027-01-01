@@ -1,0 +1,8 @@
+Étape;Action;Critère;Preuve
+1;Vérifier le marquage du module, la nappe et l’alimentation avant firmware;Fiche fournisseur et brochage J2 confirmés, haute impédance du WROOM avant mise en service;À obtenir
+2;Mesurer le profil 4× de référence lors d’une initialisation contrôlée;Capturer RESETB PWDN XCLK VIO et SCCB, confirmer identité 3660 et chronologie de H85;À obtenir
+3;Repartir du reset avec chaque profil 1× 2× 3× 4× en conservant format PLL et nappe;Vérifier 302C avant et après sortie de veille puis après chaque changement de mode;À obtenir
+4;Distinguer lecture de registre et écriture en observant les phases pilotées par chaque côté;Relever ACK éventuel, tAA, tLOW, tHIGH, temps de montée et de descente, marges du point réel d’échantillonnage;À obtenir
+5;Acquérir les onze voies au capteur et au WROOM sur mire alternée puis statique avec radio active et inactive;Niveaux garantis et réserves temporelles positives, zéro double franchissement et absence de trame erronée sur la série documentée;À obtenir
+6;Injecter un échec avant et après sortie de veille sur émulateur puis banc limité;Inhibition indépendante du bus, aucune relance automatique et conservation de la cause;À obtenir
+7;Recharger le profil d’origine par réinitialisation contrôlée;Relire C3 et confirmer le retour aux mesures initiales avant sortie du banc;À obtenir

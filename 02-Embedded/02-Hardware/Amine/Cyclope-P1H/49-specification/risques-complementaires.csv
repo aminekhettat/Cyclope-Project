@@ -1,4 +1,10 @@
 Repère;Fonction;Source;Mode;État
+H91-1;F3;91-force/AMDEC.csv;Drain SIOD insuffisant;Ouvert
+H91-2;F4;91-force/AMDEC.csv;Force de sortie excessive;Ouvert
+H91-3;F4;91-force/AMDEC.csv;Force insuffisante;Ouvert
+H91-4;F7;91-force/AMDEC.csv;Erreur après sortie de veille;Ouvert
+H91-5;F9;91-force/AMDEC.csv;Écriture avec bits bas inattendus;Ouvert
+H91-6;F18;91-force/AMDEC.csv;Confusion entre force et résistance;Ouvert
 H90-1;F4;90-repos/AMDEC.csv;Numérotation D0 ambiguë;Ouvert
 H90-2;F4;90-repos/AMDEC.csv;Ligne haute à la disparition de DOVDD;Ouvert
 H90-3;F7;90-repos/AMDEC.csv;Rappel interne absent ou perdu en veille;Ouvert
