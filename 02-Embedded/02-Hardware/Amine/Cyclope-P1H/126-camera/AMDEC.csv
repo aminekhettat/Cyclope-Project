@@ -15,4 +15,8 @@ F9;Reprise de via au voisinage de SIO_D;Court-circuit vers V33 dans Z5;Variante 
 F1;Déplacement des protections D3 et D5 et du retour de masse;Excursion de tension au branchement ou sous décharge;Mesurer le résiduel aux broches et tester les deux orientations du connecteur avec le protocole ESD retenu;Ouvert
 F2;Réduction de la surface du plan V33 et détour VSYS;Sous-tension pendant émission;Revoir les passages près de U1 et vérifier sous pointe à batterie basse;Ouvert
 F7;VLOGIC continu avec deux vias et C28 au dos;Perturbation en transition;Mesurer les rails au démarrage et à la coupure, batterie et USB;Ouvert
-F9;Repères éloignés ou masqués par le montage;Erreur de mesure ou d’assemblage;Reprendre les 37 cas du contrôle Fab, vérifier les 30 TP avec la carte assemblée et utiliser Plan.html;Ouvert
+F9;Repères éloignés ou masqués par le montage;Erreur de mesure ou d’assemblage;Reprendre les 36 cas du contrôle Fab, vérifier les 30 TP avec la carte assemblée et utiliser Plan.html;Ouvert
+F3;AL2 et DOVDD partiellement raccordés;Sous-alimentation ou injection par une entrée;Fermer AL2 vers U1 et DOVDD vers C109 puis vérifier charges et courants inverses dans les deux sens;Ouvert
+F4;Horloge voisine de DOVDD et de D7;Erreur de capture;Mesurer le front à J2 et le décalage à la réception avec les trois traducteurs et la nappe réelle;Ouvert
+F7;REQ_D interrompu ou ADC_A perturbé;Autorisation indue du rail;Maintenir les sorties inhibées puis vérifier les défauts de mesure et les seuils en dynamique;Ouvert
+F8;R23 au dos sous le trajet de la nappe;Frottement ou dommage lors du montage;Vérifier le jeu nominal de 0,900 mm aux extrêmes de montage et en vibration;Ouvert
