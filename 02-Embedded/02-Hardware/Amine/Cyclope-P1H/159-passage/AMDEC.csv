@@ -3,3 +3,5 @@ F3;Jeu faible entre SDA et EN_CORE;Activation parasite ou affaissement caméra;C
 F3;Retour commun déplacé par les deux perçages;Mesure amont faussement favorable;Extraire les plans remplis puis comparer simultanément J2 et les références locales au banc;Ouvert
 F2;Sortie ESP_EN décalée dans la couronne;Rupture après édition ou perçage;Contrôler l’accrochage du segment dans KiCad et faire confirmer les tolérances de métallisation;Ouvert
 F9;Bord à 0,25 mm;Cuivre exposé après fraisage;Reprendre les passages VRTC et CHGLED puis exiger une revue du contour par le fabricant;Ouvert
+F3;Boucle J2 et nappe trop résistive pendant la capture;IO sous 2,70 V ou garde épuisée;Relever la résistance par voie et le courant logique synchronisé puis rejouer Domaine.csv sur batterie et USB;Ouvert
+F2;Seuil à vide appliqué à une cellule en charge;Arrêt ou réarmement erroné;Identifier la résistance du pack et vérifier le seuil sous charge avec hystérésis et essais de retrait USB;Ouvert

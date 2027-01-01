@@ -45,3 +45,19 @@ AL1 atteint à lui seul 174,0 mΩ à 70 °C. L’hypothèse U151 est de 175 mΩ.
 ## Reproduction
 
 Dans une copie d’étude propre avec les dépendances de H156 à H158, lancer sous jetable.py à priorité basse `bash suite.sh` puis `bash simulation.sh`. Le premier script exige une destination sans matrices 159 préexistantes, car les extractions refusent tout écrasement. Le second contrôle le modèle et la signature du circuit avant de réutiliser un résultat. Le [journal](ChargeCPU.csv) conserve les admissions sur cinq secondes, les suspensions du seul calcul local et les reprises. Les fichiers sources et témoins précédents restent intacts.
+
+## Domaine de fonctionnement sans substitution
+
+[216 configurations](Domaine.csv) à cuivre 70 °C. Pour chacune, le [calcul](domaine.py) croise six répartitions du courant logique et trois états SCCB. Il évalue les tensions à résistance de nappe nulle puis à 100 mΩ. La relation affine à courant imposé donne une borne de boucle pour chaque rail. Le programme reteste les deux côtés de la borne lorsque les autres critères passent. La concentration de tout le courant logique sur un circuit est un essai de sensibilité. Les valeurs sont des hypothèses et des critères de banc, pas des limites garanties sur le module.
+
+**Résultat.** Avec la garde de 5 mV sur IO et logique, 50 configurations passent à 40 mΩ et 42 à 80 mΩ. Aucune configuration Capture ne passe à 80 mΩ. À 40 mΩ les huit cas Capture favorables utilisent uniquement la batterie et supposent 6 mA auxiliaires au total. Aucun cas Pointe ne passe à ces deux valeurs. La somme des trois rappels simultanément bas peut déjà atteindre 5,49 mA. Il resterait alors seulement 0,51 mA dans les 6 mA pour le reste de la logique. Il faut mesurer la charge réelle.
+
+| Capture sans TX, cellule 3,70 V et 140 mΩ | Boucle J2 et nappe max à 25 °C sur batterie | Sous USB 500 mA |
+|---|---:|---:|
+| 6 mA auxiliaires | 47,5 mΩ | 37,7 mΩ |
+| 10 mA auxiliaires | 21,9 mΩ | 12,0 mΩ |
+| 18 mA auxiliaires | Échec même sans nappe | Échec même sans nappe |
+
+Pour le scénario à 6 mA, la borne basse calculée de tension à vide pour maintenir SYS à 3,20 V sur batterie passe de 3,323 à 3,458 V avec TX pour une cellule de 140 mΩ. À 400 mΩ elle passe de 3,399 à 3,619 V. La dichotomie sur 3,0 à 4,2 V a une résolution de 0,15 mV. Lorsque USB suffit à alimenter SYS, la valeur 3,0 V indique seulement la borne inférieure du balayage. Ne pas programmer ces valeurs comme seuils de coupure. La tension mesurée en charge, les transitoires, l’hystérésis, la protection du pack et les températures nécessitent une qualification distincte. Le calcul du complément USB ne modélise pas la fin de charge à 4,2 V.
+
+**Point de reprise.** Conserver la séquence conditionnelle de H157. Sur banc à prévoir, relever le courant réel des cinq circuits locaux et des rappels en acquisition et en acquittement, la résistance quatre fils de chaque conducteur avec J2, puis le décalage entre les masses locales. Si ces valeurs sortent du domaine, une qualification de la solution à consigne inchangée exigera une reprise de la distribution. Le choix du contrôle aval reste soumis à arbitrage. Reproduction par `python3 cpu.py domaine python3 domaine.py` dans le même environnement.
