@@ -1,0 +1,317 @@
+LTspice 26.2.1 for Windows
+Circuit: Z:\home\akhettat\.cache\cyclope-validation\tmp.j6yUVbDzxr\02-Embedded\02-Hardware\Amine\Cyclope-P1H\154-chgled\ledH154.cir
+Start Time: Fri Jan  1 13:50:43 2027
+
+.step supply=1.8 vf=1.8 cas=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.5 vf=1.8 cas=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3 vf=1.8 cas=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 vf=1.8 cas=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.8 vf=2 cas=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.5 vf=2 cas=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3 vf=2 cas=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 vf=2 cas=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.8 vf=2.4 cas=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.5 vf=2.4 cas=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3 vf=2.4 cas=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 vf=2.4 cas=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.8 vf=1.8 cas=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.5 vf=1.8 cas=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3 vf=1.8 cas=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 vf=1.8 cas=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.8 vf=2 cas=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.5 vf=2 cas=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3 vf=2 cas=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 vf=2 cas=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.8 vf=2.4 cas=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.5 vf=2.4 cas=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3 vf=2.4 cas=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 vf=2.4 cas=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.8 vf=1.8 cas=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.5 vf=1.8 cas=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3 vf=1.8 cas=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 vf=1.8 cas=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.8 vf=2 cas=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.5 vf=2 cas=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3 vf=2 cas=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 vf=2 cas=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=1.8 vf=2.4 cas=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=2.5 vf=2.4 cas=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3 vf=2.4 cas=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step supply=3.3 vf=2.4 cas=2
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Z:\home\akhettat\.cache\cyclope-validation\tmp.j6yUVbDzxr\02-Embedded\02-Hardware\Amine\Cyclope-P1H\154-chgled\ledH154.cir
+
+
+Measurement: led_a
+  step	AVG(I(R23))	FROM	TO
+     1	0.000217211534618	2e-05	4.9e-05
+     2	0.000636853015749	2e-05	4.9e-05
+     3	0.000949046383087	2e-05	4.9e-05
+     4	0.00113830076797	2e-05	4.9e-05
+     5	0.000109883163532	2e-05	4.9e-05
+     6	0.000513795297593	2e-05	4.9e-05
+     7	0.000823533245723	2e-05	4.9e-05
+     8	0.00101197144249	2e-05	4.9e-05
+     9	1.21119262531e-06	2e-05	4.9e-05
+    10	0.000274352030829	2e-05	4.9e-05
+    11	0.000575049320382	2e-05	4.9e-05
+    12	0.000760989903938	2e-05	4.9e-05
+    13	0.000217142891788	2e-05	4.9e-05
+    14	0.000636632204987	2e-05	4.9e-05
+    15	0.000948711815488	2e-05	4.9e-05
+    16	0.00113789719762	2e-05	4.9e-05
+    17	0.000109852466267	2e-05	4.9e-05
+    18	0.000513619277626	2e-05	4.9e-05
+    19	0.000823244423373	2e-05	4.9e-05
+    20	0.00101161393104	2e-05	4.9e-05
+    21	1.21117727758e-06	2e-05	4.9e-05
+    22	0.000274262827588	2e-05	4.9e-05
+    23	0.000574851018925	2e-05	4.9e-05
+    24	0.000760723894928	2e-05	4.9e-05
+    25	0.000217129403609	2e-05	4.9e-05
+    26	0.00063658884028	2e-05	4.9e-05
+    27	0.000948646101046	2e-05	4.9e-05
+    28	0.00113781791879	2e-05	4.9e-05
+    29	0.000109846434498	2e-05	4.9e-05
+    30	0.000513584702276	2e-05	4.9e-05
+    31	0.000823187690688	2e-05	4.9e-05
+    32	0.0010115437326	2e-05	4.9e-05
+    33	1.21117420804e-06	2e-05	4.9e-05
+    34	0.000274245307082	2e-05	4.9e-05
+    35	0.000574812067964	2e-05	4.9e-05
+    36	0.000760671643278	2e-05	4.9e-05
+
+Measurement: eteinte_a
+  step	AVG(I(R23))	FROM	TO
+     1	-2.07981776814e-17	0.00028	0.000299
+     2	-6.48573123957e-17	0.00028	0.000299
+     3	7.48691047922e-14	0.00028	0.000299
+     4	2.32346898211e-14	0.00028	0.000299
+     5	-3.73846848027e-17	0.00028	0.000299
+     6	-9.03730063395e-17	0.00028	0.000299
+     7	-5.05012132306e-14	0.00028	0.000299
+     8	2.7604424845e-13	0.00028	0.000299
+     9	-5.4771003254e-17	0.00028	0.000299
+    10	-4.57618894911e-17	0.00028	0.000299
+    11	1.44451126476e-13	0.00028	0.000299
+    12	1.6449649649e-13	0.00028	0.000299
+    13	4.51295956711e-17	0.00028	0.000299
+    14	9.0194493005e-18	0.00028	0.000299
+    15	7.23082681767e-18	0.00028	0.000299
+    16	3.85442922726e-17	0.00028	0.000299
+    17	-1.3026616476e-17	0.00028	0.000299
+    18	1.09812957363e-17	0.00028	0.000299
+    19	-1.3446647007e-17	0.00028	0.000299
+    20	3.01022884298e-17	0.00028	0.000299
+    21	1.52470628892e-17	0.00028	0.000299
+    22	-2.54008099412e-18	0.00028	0.000299
+    23	-2.81531435518e-17	0.00028	0.000299
+    24	-2.1750183267e-17	0.00028	0.000299
+    25	5.34387362333e-17	0.00028	0.000299
+    26	2.4888295776e-17	0.00028	0.000299
+    27	3.79263420479e-17	0.00028	0.000299
+    28	2.04705519352e-17	0.00028	0.000299
+    29	-4.95211550121e-18	0.00028	0.000299
+    30	2.34743830299e-17	0.00028	0.000299
+    31	4.72094450071e-17	0.00028	0.000299
+    32	3.92420448618e-17	0.00028	0.000299
+    33	-2.51650552138e-18	0.00028	0.000299
+    34	3.24803251042e-17	0.00028	0.000299
+    35	2.8826783036e-17	0.00028	0.000299
+    36	3.43722569907e-17	0.00028	0.000299
+
+Measurement: chute
+  step	AVG(V(rtc,r))	FROM	TO
+     1	0	2e-05	4.9e-05
+     2	0	2e-05	4.9e-05
+     3	0	2e-05	4.9e-05
+     4	0	2e-05	4.9e-05
+     5	0	2e-05	4.9e-05
+     6	0	2e-05	4.9e-05
+     7	0	2e-05	4.9e-05
+     8	0	2e-05	4.9e-05
+     9	0	2e-05	4.9e-05
+    10	0	2e-05	4.9e-05
+    11	0	2e-05	4.9e-05
+    12	0	2e-05	4.9e-05
+    13	8.15391540527e-05	2e-05	4.9e-05
+    14	0.000239372253418	2e-05	4.9e-05
+    15	0.000356674194336	2e-05	4.9e-05
+    16	0.000427722930908	2e-05	4.9e-05
+    17	4.12464141846e-05	2e-05	4.9e-05
+    18	0.000193119049072	2e-05	4.9e-05
+    19	0.000309467315674	2e-05	4.9e-05
+    20	0.000380277633667	2e-05	4.9e-05
+    21	3.57627868652e-07	2e-05	4.9e-05
+    22	0.000102996826172	2e-05	4.9e-05
+    23	0.000216007232666	2e-05	4.9e-05
+    24	0.000285863876343	2e-05	4.9e-05
+    25	9.76324081421e-05	2e-05	4.9e-05
+    26	0.000286340713501	2e-05	4.9e-05
+    27	0.000426769256592	2e-05	4.9e-05
+    28	0.000511646270752	2e-05	4.9e-05
+    29	4.9352645874e-05	2e-05	4.9e-05
+    30	0.000231027603149	2e-05	4.9e-05
+    31	0.000370264053345	2e-05	4.9e-05
+    32	0.000454902648926	2e-05	4.9e-05
+    33	4.76837158203e-07	2e-05	4.9e-05
+    34	0.000123262405395	2e-05	4.9e-05
+    35	0.000258445739746	2e-05	4.9e-05
+    36	0.000342130661011	2e-05	4.9e-05
+
+Measurement: retour
+  step	AVG(V(cathode,chg))	FROM	TO
+     1	4.20504463419e-11	2e-05	4.9e-05
+     2	0	2e-05	4.9e-05
+     3	9.63437146154e-11	2e-05	4.9e-05
+     4	5.13833144615e-10	2e-05	4.9e-05
+     5	0	2e-05	4.9e-05
+     6	0	2e-05	4.9e-05
+     7	1.92687429231e-10	2e-05	4.9e-05
+     8	1.13200430802e-10	2e-05	4.9e-05
+     9	0	2e-05	4.9e-05
+    10	0	2e-05	4.9e-05
+    11	1.92687429231e-10	2e-05	4.9e-05
+    12	0	2e-05	4.9e-05
+    13	4.00929711759e-05	2e-05	4.9e-05
+    14	0.00011754654998	2e-05	4.9e-05
+    15	0.000175169540633	2e-05	4.9e-05
+    16	0.00021009977559	2e-05	4.9e-05
+    17	2.02830415219e-05	2e-05	4.9e-05
+    18	9.48337838054e-05	2e-05	4.9e-05
+    19	0.000152003020048	2e-05	4.9e-05
+    20	0.000186783088867	2e-05	4.9e-05
+    21	2.2363383323e-07	2e-05	4.9e-05
+    22	5.06397336721e-05	2e-05	4.9e-05
+    23	0.000106140198884	2e-05	4.9e-05
+    24	0.000140460208058	2e-05	4.9e-05
+    25	4.79684573741e-05	2e-05	4.9e-05
+    26	0.000140635680527	2e-05	4.9e-05
+    27	0.000209575327829	2e-05	4.9e-05
+    28	0.000251367510749	2e-05	4.9e-05
+    29	2.42674723268e-05	2e-05	4.9e-05
+    30	0.000113461255335	2e-05	4.9e-05
+    31	0.000181859037999	2e-05	4.9e-05
+    32	0.000223471249311	2e-05	4.9e-05
+    33	2.67580617219e-07	2e-05	4.9e-05
+    34	6.0586258769e-05	2e-05	4.9e-05
+    35	0.000126987792038	2e-05	4.9e-05
+    36	0.000168047845364	2e-05	4.9e-05
+
+Measurement: cuivre
+  step	chute+retour
+     1	4.20504463419e-11
+     2	0
+     3	9.63437146154e-11
+     4	5.13833144615e-10
+     5	0
+     6	0
+     7	1.92687429231e-10
+     8	1.13200430802e-10
+     9	0
+    10	0
+    11	1.92687429231e-10
+    12	0
+    13	0.000121632125229
+    14	0.000356918803398
+    15	0.000531843734969
+    16	0.000637822706498
+    17	6.15294557065e-05
+    18	0.000287952832878
+    19	0.000461470335722
+    20	0.000567060722534
+    21	5.81261701882e-07
+    22	0.000153636559844
+    23	0.00032214743155
+    24	0.000426324084401
+    25	0.000145600865516
+    26	0.000426976394028
+    27	0.00063634458442
+    28	0.000763013781501
+    29	7.36201182008e-05
+    30	0.000344488858484
+    31	0.000552123091344
+    32	0.000678373898237
+    33	7.44417775422e-07
+    34	0.000183848664165
+    35	0.000385433531784
+    36	0.000510178506374
+
+Total elapsed time: 0.945 seconds.

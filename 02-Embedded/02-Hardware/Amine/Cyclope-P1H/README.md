@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H154 · Premier routage complet, qualification en cours](154-chgled/README.md)
+
 [H153 · VRTC relié, CHGLED encore ouvert](153-vrtc/README.md)
 
 [H152 · GPIO12 sur copie](152-gpio12/README.md)

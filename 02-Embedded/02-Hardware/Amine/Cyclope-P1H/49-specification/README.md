@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H154 · Premier routage complet](../154-chgled/README.md)** · Zéro liaison ouverte. Les 108 écarts au profil de référence et la qualification de la charge bloquent la fabrication. L’indication de charge relève du matériel sans intervention de l’ESP32. Vérifier la luminosité dès le démarrage sur carte vierge.
+
 **[H151 · Essai GPIO12](../151-passage/README.md)** · 3 ouvertures. Référence maintenue en H150.
 
 **[H150 · Distribution 3,3 V](../150-v33/README.md)** · 3 ouvertures, comparaison des 28 vias et calcul local de résistance.
