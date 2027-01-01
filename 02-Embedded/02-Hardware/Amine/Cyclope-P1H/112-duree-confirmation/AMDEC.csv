@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;V33 disparaît avec C112 chargé;Retours vers CLK2 et GPIO38;Qualifier R113 et mesurer courant et charge sur les deux broches en défaut réel;Ouvert
+F4;GPIO12 remonte après le début de confirmation sans préparation;RUN créé à tort et RESETB libéré;Vérifier la préparation par une condition indépendante avant de libérer le capteur;Ouvert
+F7;Salve longue de rapport cyclique élevé;Accumulation dans C112 et validation non demandée;Définir l’enveloppe de perturbation sur carte et qualifier une décharge active;Ouvert
+F9;GPIO38 reste haut juste avant la libération de GPIO12;CLK2 peut franchir le seuil après la fin de CLR2;Contrôler le retour bas et balayer la phase de perte de commande;Ouvert
+F18;Confirmation trop brève ou charge résiduelle;Absence de nouveau front ou activation tardive;Interdire les reprises automatiques et mesurer CLK2 au banc;Ouvert

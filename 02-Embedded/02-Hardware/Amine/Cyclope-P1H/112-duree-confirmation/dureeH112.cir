@@ -1,0 +1,911 @@
+* H112 WROOM ARM38. Stable rails. GPIO12 release represented after threshold crossing.
+.options method=gear reltol=.0005
+Vun un 0 1
+Vclear clear 0 PWL(0 1 1u 1 1.002u 0)
+Vreq req 0 PWL(0 0 45u 0 45.002u 1 105u 1 105.002u 0 125u 0 125.002u 1 175u 1 175.002u 0)
+.model ent0 SW(Ron=1 Roff=1G Vt=1.4 Vh=0.2)
+.model ent1 SW(Ron=1 Roff=1G Vt=1.505 Vh=0.815)
+Varm0 arm0 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 47u 0 47.002u 1 97u 1 97.002u 0)
+Bd0 data0 0 V=if(V(req)>.5,V(run0),1)
+Aone0 data0 0 arm0 0 clear na0 run0 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz0 z0 0 V=1-V(req)*V(run0)
+By0 y0 0 V=(1-V(z0))*3.465
+Bu0 u0 0 V=V(arm0)*3.465
+Ra0 y0 va0 4653
+Ca0 va0 0 4465p
+Sa0 un ha0 va0 0 ent0
+Rza0 ha0 0 100k
+Rb0 u0 vb0 990
+Cb0 vb0 0 4465p
+Sb0 un hb0 vb0 0 ent0
+Rzb0 hb0 0 100k
+Rc0 u0 vc0 4653
+Cc0 vc0 0 4465p
+Sc0 un hc0 vc0 0 ent0
+Rzc0 hc0 0 100k
+Atref0 arm0 0 ha0 0 z0 nbref0 qref0 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref0)
+.meas tran picref0 MAX V(qref0) FROM 2u TO 104u
+.meas tran finref0 MAX V(qref0) FROM 106u TO 174u
+.meas tran tref0 WHEN V(qref0)=.5 RISE=1
+Atplus0 hb0 0 ha0 0 z0 nbplus0 qplus0 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus0)
+.meas tran picplus0 MAX V(qplus0) FROM 2u TO 104u
+.meas tran finplus0 MAX V(qplus0) FROM 106u TO 174u
+.meas tran tplus0 WHEN V(qplus0)=.5 RISE=1
+Atdepl0 arm0 0 hc0 0 z0 nbdepl0 qdepl0 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl0)
+.meas tran picdepl0 MAX V(qdepl0) FROM 2u TO 104u
+.meas tran findepl0 MAX V(qdepl0) FROM 106u TO 174u
+.meas tran tdepl0 WHEN V(qdepl0)=.5 RISE=1
+.save V(vc0) V(hc0)
+.meas tran vmax0 MAX V(vc0) FROM 45u TO 104u
+Varm1 arm1 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 47u 0 47.002u 1 97u 1 97.002u 0)
+Bd1 data1 0 V=if(V(req)>.5,V(run1),1)
+Aone1 data1 0 arm1 0 clear na1 run1 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz1 z1 0 V=1-V(req)*V(run1)
+By1 y1 0 V=(1-V(z1))*3.094
+Bu1 u1 0 V=V(arm1)*3.094
+Ra1 y1 va1 4747
+Ca1 va1 0 4935p
+Sa1 un ha1 va1 0 ent1
+Rza1 ha1 0 100k
+Rb1 u1 vb1 1010
+Cb1 vb1 0 4935p
+Sb1 un hb1 vb1 0 ent1
+Rzb1 hb1 0 100k
+Rc1 u1 vc1 4747
+Cc1 vc1 0 4935p
+Sc1 un hc1 vc1 0 ent1
+Rzc1 hc1 0 100k
+Atref1 arm1 0 ha1 0 z1 nbref1 qref1 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref1)
+.meas tran picref1 MAX V(qref1) FROM 2u TO 104u
+.meas tran finref1 MAX V(qref1) FROM 106u TO 174u
+.meas tran tref1 WHEN V(qref1)=.5 RISE=1
+Atplus1 hb1 0 ha1 0 z1 nbplus1 qplus1 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus1)
+.meas tran picplus1 MAX V(qplus1) FROM 2u TO 104u
+.meas tran finplus1 MAX V(qplus1) FROM 106u TO 174u
+.meas tran tplus1 WHEN V(qplus1)=.5 RISE=1
+Atdepl1 arm1 0 hc1 0 z1 nbdepl1 qdepl1 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl1)
+.meas tran picdepl1 MAX V(qdepl1) FROM 2u TO 104u
+.meas tran findepl1 MAX V(qdepl1) FROM 106u TO 174u
+.meas tran tdepl1 WHEN V(qdepl1)=.5 RISE=1
+.save V(vc1) V(hc1)
+.meas tran vmax1 MAX V(vc1) FROM 45u TO 104u
+Varm2 arm2 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 47u 0 47.002u 1 52u 1 52.002u 0)
+Bd2 data2 0 V=if(V(req)>.5,V(run2),1)
+Aone2 data2 0 arm2 0 clear na2 run2 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz2 z2 0 V=1-V(req)*V(run2)
+By2 y2 0 V=(1-V(z2))*3.465
+Bu2 u2 0 V=V(arm2)*3.465
+Ra2 y2 va2 4653
+Ca2 va2 0 4465p
+Sa2 un ha2 va2 0 ent0
+Rza2 ha2 0 100k
+Rb2 u2 vb2 990
+Cb2 vb2 0 4465p
+Sb2 un hb2 vb2 0 ent0
+Rzb2 hb2 0 100k
+Rc2 u2 vc2 4653
+Cc2 vc2 0 4465p
+Sc2 un hc2 vc2 0 ent0
+Rzc2 hc2 0 100k
+Atref2 arm2 0 ha2 0 z2 nbref2 qref2 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref2)
+.meas tran picref2 MAX V(qref2) FROM 2u TO 104u
+.meas tran finref2 MAX V(qref2) FROM 106u TO 174u
+Atplus2 hb2 0 ha2 0 z2 nbplus2 qplus2 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus2)
+.meas tran picplus2 MAX V(qplus2) FROM 2u TO 104u
+.meas tran finplus2 MAX V(qplus2) FROM 106u TO 174u
+Atdepl2 arm2 0 hc2 0 z2 nbdepl2 qdepl2 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl2)
+.meas tran picdepl2 MAX V(qdepl2) FROM 2u TO 104u
+.meas tran findepl2 MAX V(qdepl2) FROM 106u TO 174u
+.save V(vc2) V(hc2)
+.meas tran vmax2 MAX V(vc2) FROM 45u TO 104u
+Varm3 arm3 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 47u 0 47.002u 1 52u 1 52.002u 0)
+Bd3 data3 0 V=if(V(req)>.5,V(run3),1)
+Aone3 data3 0 arm3 0 clear na3 run3 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz3 z3 0 V=1-V(req)*V(run3)
+By3 y3 0 V=(1-V(z3))*3.094
+Bu3 u3 0 V=V(arm3)*3.094
+Ra3 y3 va3 4747
+Ca3 va3 0 4935p
+Sa3 un ha3 va3 0 ent1
+Rza3 ha3 0 100k
+Rb3 u3 vb3 1010
+Cb3 vb3 0 4935p
+Sb3 un hb3 vb3 0 ent1
+Rzb3 hb3 0 100k
+Rc3 u3 vc3 4747
+Cc3 vc3 0 4935p
+Sc3 un hc3 vc3 0 ent1
+Rzc3 hc3 0 100k
+Atref3 arm3 0 ha3 0 z3 nbref3 qref3 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref3)
+.meas tran picref3 MAX V(qref3) FROM 2u TO 104u
+.meas tran finref3 MAX V(qref3) FROM 106u TO 174u
+Atplus3 hb3 0 ha3 0 z3 nbplus3 qplus3 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus3)
+.meas tran picplus3 MAX V(qplus3) FROM 2u TO 104u
+.meas tran finplus3 MAX V(qplus3) FROM 106u TO 174u
+Atdepl3 arm3 0 hc3 0 z3 nbdepl3 qdepl3 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl3)
+.meas tran picdepl3 MAX V(qdepl3) FROM 2u TO 104u
+.meas tran findepl3 MAX V(qdepl3) FROM 106u TO 174u
+.save V(vc3) V(hc3)
+.meas tran vmax3 MAX V(vc3) FROM 45u TO 104u
+Varm4 arm4 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 46u 0 46.002u 1 46.5u 1 46.502u 0 47u 0 47.002u 1 97u 1 97.002u 0)
+Bd4 data4 0 V=if(V(req)>.5,V(run4),1)
+Aone4 data4 0 arm4 0 clear na4 run4 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz4 z4 0 V=1-V(req)*V(run4)
+By4 y4 0 V=(1-V(z4))*3.465
+Bu4 u4 0 V=V(arm4)*3.465
+Ra4 y4 va4 4653
+Ca4 va4 0 4465p
+Sa4 un ha4 va4 0 ent0
+Rza4 ha4 0 100k
+Rb4 u4 vb4 990
+Cb4 vb4 0 4465p
+Sb4 un hb4 vb4 0 ent0
+Rzb4 hb4 0 100k
+Rc4 u4 vc4 4653
+Cc4 vc4 0 4465p
+Sc4 un hc4 vc4 0 ent0
+Rzc4 hc4 0 100k
+Atref4 arm4 0 ha4 0 z4 nbref4 qref4 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref4)
+.meas tran picref4 MAX V(qref4) FROM 2u TO 104u
+.meas tran finref4 MAX V(qref4) FROM 106u TO 174u
+Atplus4 hb4 0 ha4 0 z4 nbplus4 qplus4 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus4)
+.meas tran picplus4 MAX V(qplus4) FROM 2u TO 104u
+.meas tran finplus4 MAX V(qplus4) FROM 106u TO 174u
+Atdepl4 arm4 0 hc4 0 z4 nbdepl4 qdepl4 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl4)
+.meas tran picdepl4 MAX V(qdepl4) FROM 2u TO 104u
+.meas tran findepl4 MAX V(qdepl4) FROM 106u TO 174u
+.save V(vc4) V(hc4)
+.meas tran vmax4 MAX V(vc4) FROM 45u TO 104u
+Varm5 arm5 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 46u 0 46.002u 1 46.5u 1 46.502u 0 47u 0 47.002u 1 97u 1 97.002u 0)
+Bd5 data5 0 V=if(V(req)>.5,V(run5),1)
+Aone5 data5 0 arm5 0 clear na5 run5 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz5 z5 0 V=1-V(req)*V(run5)
+By5 y5 0 V=(1-V(z5))*3.094
+Bu5 u5 0 V=V(arm5)*3.094
+Ra5 y5 va5 4747
+Ca5 va5 0 4935p
+Sa5 un ha5 va5 0 ent1
+Rza5 ha5 0 100k
+Rb5 u5 vb5 1010
+Cb5 vb5 0 4935p
+Sb5 un hb5 vb5 0 ent1
+Rzb5 hb5 0 100k
+Rc5 u5 vc5 4747
+Cc5 vc5 0 4935p
+Sc5 un hc5 vc5 0 ent1
+Rzc5 hc5 0 100k
+Atref5 arm5 0 ha5 0 z5 nbref5 qref5 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref5)
+.meas tran picref5 MAX V(qref5) FROM 2u TO 104u
+.meas tran finref5 MAX V(qref5) FROM 106u TO 174u
+Atplus5 hb5 0 ha5 0 z5 nbplus5 qplus5 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus5)
+.meas tran picplus5 MAX V(qplus5) FROM 2u TO 104u
+.meas tran finplus5 MAX V(qplus5) FROM 106u TO 174u
+Atdepl5 arm5 0 hc5 0 z5 nbdepl5 qdepl5 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl5)
+.meas tran picdepl5 MAX V(qdepl5) FROM 2u TO 104u
+.meas tran findepl5 MAX V(qdepl5) FROM 106u TO 174u
+.save V(vc5) V(hc5)
+.meas tran vmax5 MAX V(vc5) FROM 45u TO 104u
+Varm6 arm6 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 57.65u 0 57.652u 1 58.15u 1 58.152u 0)
+Bd6 data6 0 V=if(V(req)>.5,V(run6),1)
+Aone6 data6 0 arm6 0 clear na6 run6 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz6 z6 0 V=1-V(req)*V(run6)
+By6 y6 0 V=(1-V(z6))*3.465
+Bu6 u6 0 V=V(arm6)*3.465
+Ra6 y6 va6 4653
+Ca6 va6 0 4465p
+Sa6 un ha6 va6 0 ent0
+Rza6 ha6 0 100k
+Rb6 u6 vb6 990
+Cb6 vb6 0 4465p
+Sb6 un hb6 vb6 0 ent0
+Rzb6 hb6 0 100k
+Rc6 u6 vc6 4653
+Cc6 vc6 0 4465p
+Sc6 un hc6 vc6 0 ent0
+Rzc6 hc6 0 100k
+Atref6 arm6 0 ha6 0 z6 nbref6 qref6 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref6)
+.meas tran picref6 MAX V(qref6) FROM 2u TO 104u
+.meas tran finref6 MAX V(qref6) FROM 106u TO 174u
+Atplus6 hb6 0 ha6 0 z6 nbplus6 qplus6 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus6)
+.meas tran picplus6 MAX V(qplus6) FROM 2u TO 104u
+.meas tran finplus6 MAX V(qplus6) FROM 106u TO 174u
+Atdepl6 arm6 0 hc6 0 z6 nbdepl6 qdepl6 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl6)
+.meas tran picdepl6 MAX V(qdepl6) FROM 2u TO 104u
+.meas tran findepl6 MAX V(qdepl6) FROM 106u TO 174u
+.save V(vc6) V(hc6)
+.meas tran vmax6 MAX V(vc6) FROM 45u TO 104u
+Varm7 arm7 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 57.65u 0 57.652u 1 58.15u 1 58.152u 0)
+Bd7 data7 0 V=if(V(req)>.5,V(run7),1)
+Aone7 data7 0 arm7 0 clear na7 run7 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz7 z7 0 V=1-V(req)*V(run7)
+By7 y7 0 V=(1-V(z7))*3.094
+Bu7 u7 0 V=V(arm7)*3.094
+Ra7 y7 va7 4747
+Ca7 va7 0 4935p
+Sa7 un ha7 va7 0 ent1
+Rza7 ha7 0 100k
+Rb7 u7 vb7 1010
+Cb7 vb7 0 4935p
+Sb7 un hb7 vb7 0 ent1
+Rzb7 hb7 0 100k
+Rc7 u7 vc7 4747
+Cc7 vc7 0 4935p
+Sc7 un hc7 vc7 0 ent1
+Rzc7 hc7 0 100k
+Atref7 arm7 0 ha7 0 z7 nbref7 qref7 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref7)
+.meas tran picref7 MAX V(qref7) FROM 2u TO 104u
+.meas tran finref7 MAX V(qref7) FROM 106u TO 174u
+Atplus7 hb7 0 ha7 0 z7 nbplus7 qplus7 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus7)
+.meas tran picplus7 MAX V(qplus7) FROM 2u TO 104u
+.meas tran finplus7 MAX V(qplus7) FROM 106u TO 174u
+Atdepl7 arm7 0 hc7 0 z7 nbdepl7 qdepl7 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl7)
+.meas tran picdepl7 MAX V(qdepl7) FROM 2u TO 104u
+.meas tran findepl7 MAX V(qdepl7) FROM 106u TO 174u
+.save V(vc7) V(hc7)
+.meas tran vmax7 MAX V(vc7) FROM 45u TO 104u
+Varm8 arm8 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 77.7u 0 77.702u 1 78.2u 1 78.202u 0)
+Bd8 data8 0 V=if(V(req)>.5,V(run8),1)
+Aone8 data8 0 arm8 0 clear na8 run8 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz8 z8 0 V=1-V(req)*V(run8)
+By8 y8 0 V=(1-V(z8))*3.465
+Bu8 u8 0 V=V(arm8)*3.465
+Ra8 y8 va8 4653
+Ca8 va8 0 4465p
+Sa8 un ha8 va8 0 ent0
+Rza8 ha8 0 100k
+Rb8 u8 vb8 990
+Cb8 vb8 0 4465p
+Sb8 un hb8 vb8 0 ent0
+Rzb8 hb8 0 100k
+Rc8 u8 vc8 4653
+Cc8 vc8 0 4465p
+Sc8 un hc8 vc8 0 ent0
+Rzc8 hc8 0 100k
+Atref8 arm8 0 ha8 0 z8 nbref8 qref8 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref8)
+.meas tran picref8 MAX V(qref8) FROM 2u TO 104u
+.meas tran finref8 MAX V(qref8) FROM 106u TO 174u
+Atplus8 hb8 0 ha8 0 z8 nbplus8 qplus8 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus8)
+.meas tran picplus8 MAX V(qplus8) FROM 2u TO 104u
+.meas tran finplus8 MAX V(qplus8) FROM 106u TO 174u
+Atdepl8 arm8 0 hc8 0 z8 nbdepl8 qdepl8 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl8)
+.meas tran picdepl8 MAX V(qdepl8) FROM 2u TO 104u
+.meas tran findepl8 MAX V(qdepl8) FROM 106u TO 174u
+.save V(vc8) V(hc8)
+.meas tran vmax8 MAX V(vc8) FROM 45u TO 104u
+Varm9 arm9 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 77.7u 0 77.702u 1 78.2u 1 78.202u 0)
+Bd9 data9 0 V=if(V(req)>.5,V(run9),1)
+Aone9 data9 0 arm9 0 clear na9 run9 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz9 z9 0 V=1-V(req)*V(run9)
+By9 y9 0 V=(1-V(z9))*3.094
+Bu9 u9 0 V=V(arm9)*3.094
+Ra9 y9 va9 4747
+Ca9 va9 0 4935p
+Sa9 un ha9 va9 0 ent1
+Rza9 ha9 0 100k
+Rb9 u9 vb9 1010
+Cb9 vb9 0 4935p
+Sb9 un hb9 vb9 0 ent1
+Rzb9 hb9 0 100k
+Rc9 u9 vc9 4747
+Cc9 vc9 0 4935p
+Sc9 un hc9 vc9 0 ent1
+Rzc9 hc9 0 100k
+Atref9 arm9 0 ha9 0 z9 nbref9 qref9 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref9)
+.meas tran picref9 MAX V(qref9) FROM 2u TO 104u
+.meas tran finref9 MAX V(qref9) FROM 106u TO 174u
+Atplus9 hb9 0 ha9 0 z9 nbplus9 qplus9 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus9)
+.meas tran picplus9 MAX V(qplus9) FROM 2u TO 104u
+.meas tran finplus9 MAX V(qplus9) FROM 106u TO 174u
+Atdepl9 arm9 0 hc9 0 z9 nbdepl9 qdepl9 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl9)
+.meas tran picdepl9 MAX V(qdepl9) FROM 2u TO 104u
+.meas tran findepl9 MAX V(qdepl9) FROM 106u TO 174u
+.save V(vc9) V(hc9)
+.meas tran vmax9 MAX V(vc9) FROM 45u TO 104u
+Varm10 arm10 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 47.0u 0 47.002u 1 47.5u 1 47.502u 0 48.0u 0 48.002u 1 48.5u 1 48.502u 0 49.0u 0 49.002u 1 49.5u 1 49.502u 0 50.0u 0 50.002u 1 50.5u 1 50.502u 0 51.0u 0 51.002u 1 51.5u 1 51.502u 0 52.0u 0 52.002u 1 52.5u 1 52.502u 0 53.0u 0 53.002u 1 53.5u 1 53.502u 0 54.0u 0 54.002u 1 54.5u 1 54.502u 0 55.0u 0 55.002u 1 55.5u 1 55.502u 0 56.0u 0 56.002u 1 56.5u 1 56.502u 0 57.0u 0 57.002u 1 57.5u 1 57.502u 0 58.0u 0 58.002u 1 58.5u 1 58.502u 0 59.0u 0 59.002u 1 59.5u 1 59.502u 0 60.0u 0 60.002u 1 60.5u 1 60.502u 0 61.0u 0 61.002u 1 61.5u 1 61.502u 0 62.0u 0 62.002u 1 62.5u 1 62.502u 0 63.0u 0 63.002u 1 63.5u 1 63.502u 0 64.0u 0 64.002u 1 64.5u 1 64.502u 0 65.0u 0 65.002u 1 65.5u 1 65.502u 0 66.0u 0 66.002u 1 66.5u 1 66.502u 0 67.0u 0 67.002u 1 67.5u 1 67.502u 0 68.0u 0 68.002u 1 68.5u 1 68.502u 0 69.0u 0 69.002u 1 69.5u 1 69.502u 0 70.0u 0 70.002u 1 70.5u 1 70.502u 0 71.0u 0 71.002u 1 71.5u 1 71.502u 0 72.0u 0 72.002u 1 72.5u 1 72.502u 0 73.0u 0 73.002u 1 73.5u 1 73.502u 0 74.0u 0 74.002u 1 74.5u 1 74.502u 0 75.0u 0 75.002u 1 75.5u 1 75.502u 0 76.0u 0 76.002u 1 76.5u 1 76.502u 0 77.0u 0 77.002u 1 77.5u 1 77.502u 0 78.0u 0 78.002u 1 78.5u 1 78.502u 0 79.0u 0 79.002u 1 79.5u 1 79.502u 0 80.0u 0 80.002u 1 80.5u 1 80.502u 0 81.0u 0 81.002u 1 81.5u 1 81.502u 0 82.0u 0 82.002u 1 82.5u 1 82.502u 0 83.0u 0 83.002u 1 83.5u 1 83.502u 0 84.0u 0 84.002u 1 84.5u 1 84.502u 0 85.0u 0 85.002u 1 85.5u 1 85.502u 0 86.0u 0 86.002u 1 86.5u 1 86.502u 0 87.0u 0 87.002u 1 87.5u 1 87.502u 0 88.0u 0 88.002u 1 88.5u 1 88.502u 0 89.0u 0 89.002u 1 89.5u 1 89.502u 0 90.0u 0 90.002u 1 90.5u 1 90.502u 0 91.0u 0 91.002u 1 91.5u 1 91.502u 0)
+Bd10 data10 0 V=if(V(req)>.5,V(run10),1)
+Aone10 data10 0 arm10 0 clear na10 run10 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz10 z10 0 V=1-V(req)*V(run10)
+By10 y10 0 V=(1-V(z10))*3.465
+Bu10 u10 0 V=V(arm10)*3.465
+Ra10 y10 va10 4653
+Ca10 va10 0 4465p
+Sa10 un ha10 va10 0 ent0
+Rza10 ha10 0 100k
+Rb10 u10 vb10 990
+Cb10 vb10 0 4465p
+Sb10 un hb10 vb10 0 ent0
+Rzb10 hb10 0 100k
+Rc10 u10 vc10 4653
+Cc10 vc10 0 4465p
+Sc10 un hc10 vc10 0 ent0
+Rzc10 hc10 0 100k
+Atref10 arm10 0 ha10 0 z10 nbref10 qref10 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref10)
+.meas tran picref10 MAX V(qref10) FROM 2u TO 104u
+.meas tran finref10 MAX V(qref10) FROM 106u TO 174u
+Atplus10 hb10 0 ha10 0 z10 nbplus10 qplus10 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus10)
+.meas tran picplus10 MAX V(qplus10) FROM 2u TO 104u
+.meas tran finplus10 MAX V(qplus10) FROM 106u TO 174u
+Atdepl10 arm10 0 hc10 0 z10 nbdepl10 qdepl10 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl10)
+.meas tran picdepl10 MAX V(qdepl10) FROM 2u TO 104u
+.meas tran findepl10 MAX V(qdepl10) FROM 106u TO 174u
+.save V(vc10) V(hc10)
+.meas tran vmax10 MAX V(vc10) FROM 45u TO 104u
+Varm11 arm11 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 47.0u 0 47.002u 1 47.5u 1 47.502u 0 48.0u 0 48.002u 1 48.5u 1 48.502u 0 49.0u 0 49.002u 1 49.5u 1 49.502u 0 50.0u 0 50.002u 1 50.5u 1 50.502u 0 51.0u 0 51.002u 1 51.5u 1 51.502u 0 52.0u 0 52.002u 1 52.5u 1 52.502u 0 53.0u 0 53.002u 1 53.5u 1 53.502u 0 54.0u 0 54.002u 1 54.5u 1 54.502u 0 55.0u 0 55.002u 1 55.5u 1 55.502u 0 56.0u 0 56.002u 1 56.5u 1 56.502u 0 57.0u 0 57.002u 1 57.5u 1 57.502u 0 58.0u 0 58.002u 1 58.5u 1 58.502u 0 59.0u 0 59.002u 1 59.5u 1 59.502u 0 60.0u 0 60.002u 1 60.5u 1 60.502u 0 61.0u 0 61.002u 1 61.5u 1 61.502u 0 62.0u 0 62.002u 1 62.5u 1 62.502u 0 63.0u 0 63.002u 1 63.5u 1 63.502u 0 64.0u 0 64.002u 1 64.5u 1 64.502u 0 65.0u 0 65.002u 1 65.5u 1 65.502u 0 66.0u 0 66.002u 1 66.5u 1 66.502u 0 67.0u 0 67.002u 1 67.5u 1 67.502u 0 68.0u 0 68.002u 1 68.5u 1 68.502u 0 69.0u 0 69.002u 1 69.5u 1 69.502u 0 70.0u 0 70.002u 1 70.5u 1 70.502u 0 71.0u 0 71.002u 1 71.5u 1 71.502u 0 72.0u 0 72.002u 1 72.5u 1 72.502u 0 73.0u 0 73.002u 1 73.5u 1 73.502u 0 74.0u 0 74.002u 1 74.5u 1 74.502u 0 75.0u 0 75.002u 1 75.5u 1 75.502u 0 76.0u 0 76.002u 1 76.5u 1 76.502u 0 77.0u 0 77.002u 1 77.5u 1 77.502u 0 78.0u 0 78.002u 1 78.5u 1 78.502u 0 79.0u 0 79.002u 1 79.5u 1 79.502u 0 80.0u 0 80.002u 1 80.5u 1 80.502u 0 81.0u 0 81.002u 1 81.5u 1 81.502u 0 82.0u 0 82.002u 1 82.5u 1 82.502u 0 83.0u 0 83.002u 1 83.5u 1 83.502u 0 84.0u 0 84.002u 1 84.5u 1 84.502u 0 85.0u 0 85.002u 1 85.5u 1 85.502u 0 86.0u 0 86.002u 1 86.5u 1 86.502u 0 87.0u 0 87.002u 1 87.5u 1 87.502u 0 88.0u 0 88.002u 1 88.5u 1 88.502u 0 89.0u 0 89.002u 1 89.5u 1 89.502u 0 90.0u 0 90.002u 1 90.5u 1 90.502u 0 91.0u 0 91.002u 1 91.5u 1 91.502u 0)
+Bd11 data11 0 V=if(V(req)>.5,V(run11),1)
+Aone11 data11 0 arm11 0 clear na11 run11 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz11 z11 0 V=1-V(req)*V(run11)
+By11 y11 0 V=(1-V(z11))*3.094
+Bu11 u11 0 V=V(arm11)*3.094
+Ra11 y11 va11 4747
+Ca11 va11 0 4935p
+Sa11 un ha11 va11 0 ent1
+Rza11 ha11 0 100k
+Rb11 u11 vb11 1010
+Cb11 vb11 0 4935p
+Sb11 un hb11 vb11 0 ent1
+Rzb11 hb11 0 100k
+Rc11 u11 vc11 4747
+Cc11 vc11 0 4935p
+Sc11 un hc11 vc11 0 ent1
+Rzc11 hc11 0 100k
+Atref11 arm11 0 ha11 0 z11 nbref11 qref11 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref11)
+.meas tran picref11 MAX V(qref11) FROM 2u TO 104u
+.meas tran finref11 MAX V(qref11) FROM 106u TO 174u
+Atplus11 hb11 0 ha11 0 z11 nbplus11 qplus11 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus11)
+.meas tran picplus11 MAX V(qplus11) FROM 2u TO 104u
+.meas tran finplus11 MAX V(qplus11) FROM 106u TO 174u
+Atdepl11 arm11 0 hc11 0 z11 nbdepl11 qdepl11 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl11)
+.meas tran picdepl11 MAX V(qdepl11) FROM 2u TO 104u
+.meas tran findepl11 MAX V(qdepl11) FROM 106u TO 174u
+.save V(vc11) V(hc11)
+.meas tran vmax11 MAX V(vc11) FROM 45u TO 104u
+Varm12 arm12 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 47.0u 0 47.002u 1 47.9u 1 47.902u 0 48.0u 0 48.002u 1 48.9u 1 48.902u 0 49.0u 0 49.002u 1 49.9u 1 49.902u 0 50.0u 0 50.002u 1 50.9u 1 50.902u 0 51.0u 0 51.002u 1 51.9u 1 51.902u 0 52.0u 0 52.002u 1 52.9u 1 52.902u 0 53.0u 0 53.002u 1 53.9u 1 53.902u 0 54.0u 0 54.002u 1 54.9u 1 54.902u 0 55.0u 0 55.002u 1 55.9u 1 55.902u 0 56.0u 0 56.002u 1 56.9u 1 56.902u 0 57.0u 0 57.002u 1 57.9u 1 57.902u 0 58.0u 0 58.002u 1 58.9u 1 58.902u 0 59.0u 0 59.002u 1 59.9u 1 59.902u 0 60.0u 0 60.002u 1 60.9u 1 60.902u 0 61.0u 0 61.002u 1 61.9u 1 61.902u 0 62.0u 0 62.002u 1 62.9u 1 62.902u 0 63.0u 0 63.002u 1 63.9u 1 63.902u 0 64.0u 0 64.002u 1 64.9u 1 64.902u 0 65.0u 0 65.002u 1 65.9u 1 65.902u 0 66.0u 0 66.002u 1 66.9u 1 66.902u 0 67.0u 0 67.002u 1 67.9u 1 67.902u 0 68.0u 0 68.002u 1 68.9u 1 68.902u 0 69.0u 0 69.002u 1 69.9u 1 69.902u 0 70.0u 0 70.002u 1 70.9u 1 70.902u 0 71.0u 0 71.002u 1 71.9u 1 71.902u 0 72.0u 0 72.002u 1 72.9u 1 72.902u 0 73.0u 0 73.002u 1 73.9u 1 73.902u 0 74.0u 0 74.002u 1 74.9u 1 74.902u 0 75.0u 0 75.002u 1 75.9u 1 75.902u 0 76.0u 0 76.002u 1 76.9u 1 76.902u 0 77.0u 0 77.002u 1 77.9u 1 77.902u 0 78.0u 0 78.002u 1 78.9u 1 78.902u 0 79.0u 0 79.002u 1 79.9u 1 79.902u 0 80.0u 0 80.002u 1 80.9u 1 80.902u 0 81.0u 0 81.002u 1 81.9u 1 81.902u 0 82.0u 0 82.002u 1 82.9u 1 82.902u 0 83.0u 0 83.002u 1 83.9u 1 83.902u 0 84.0u 0 84.002u 1 84.9u 1 84.902u 0 85.0u 0 85.002u 1 85.9u 1 85.902u 0 86.0u 0 86.002u 1 86.9u 1 86.902u 0 87.0u 0 87.002u 1 87.9u 1 87.902u 0 88.0u 0 88.002u 1 88.9u 1 88.902u 0 89.0u 0 89.002u 1 89.9u 1 89.902u 0 90.0u 0 90.002u 1 90.9u 1 90.902u 0 91.0u 0 91.002u 1 91.9u 1 91.902u 0)
+Bd12 data12 0 V=if(V(req)>.5,V(run12),1)
+Aone12 data12 0 arm12 0 clear na12 run12 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz12 z12 0 V=1-V(req)*V(run12)
+By12 y12 0 V=(1-V(z12))*3.465
+Bu12 u12 0 V=V(arm12)*3.465
+Ra12 y12 va12 4653
+Ca12 va12 0 4465p
+Sa12 un ha12 va12 0 ent0
+Rza12 ha12 0 100k
+Rb12 u12 vb12 990
+Cb12 vb12 0 4465p
+Sb12 un hb12 vb12 0 ent0
+Rzb12 hb12 0 100k
+Rc12 u12 vc12 4653
+Cc12 vc12 0 4465p
+Sc12 un hc12 vc12 0 ent0
+Rzc12 hc12 0 100k
+Atref12 arm12 0 ha12 0 z12 nbref12 qref12 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref12)
+.meas tran picref12 MAX V(qref12) FROM 2u TO 104u
+.meas tran finref12 MAX V(qref12) FROM 106u TO 174u
+Atplus12 hb12 0 ha12 0 z12 nbplus12 qplus12 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus12)
+.meas tran picplus12 MAX V(qplus12) FROM 2u TO 104u
+.meas tran finplus12 MAX V(qplus12) FROM 106u TO 174u
+Atdepl12 arm12 0 hc12 0 z12 nbdepl12 qdepl12 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl12)
+.meas tran picdepl12 MAX V(qdepl12) FROM 2u TO 104u
+.meas tran findepl12 MAX V(qdepl12) FROM 106u TO 174u
+.save V(vc12) V(hc12)
+.meas tran vmax12 MAX V(vc12) FROM 45u TO 104u
+Varm13 arm13 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 47.0u 0 47.002u 1 47.9u 1 47.902u 0 48.0u 0 48.002u 1 48.9u 1 48.902u 0 49.0u 0 49.002u 1 49.9u 1 49.902u 0 50.0u 0 50.002u 1 50.9u 1 50.902u 0 51.0u 0 51.002u 1 51.9u 1 51.902u 0 52.0u 0 52.002u 1 52.9u 1 52.902u 0 53.0u 0 53.002u 1 53.9u 1 53.902u 0 54.0u 0 54.002u 1 54.9u 1 54.902u 0 55.0u 0 55.002u 1 55.9u 1 55.902u 0 56.0u 0 56.002u 1 56.9u 1 56.902u 0 57.0u 0 57.002u 1 57.9u 1 57.902u 0 58.0u 0 58.002u 1 58.9u 1 58.902u 0 59.0u 0 59.002u 1 59.9u 1 59.902u 0 60.0u 0 60.002u 1 60.9u 1 60.902u 0 61.0u 0 61.002u 1 61.9u 1 61.902u 0 62.0u 0 62.002u 1 62.9u 1 62.902u 0 63.0u 0 63.002u 1 63.9u 1 63.902u 0 64.0u 0 64.002u 1 64.9u 1 64.902u 0 65.0u 0 65.002u 1 65.9u 1 65.902u 0 66.0u 0 66.002u 1 66.9u 1 66.902u 0 67.0u 0 67.002u 1 67.9u 1 67.902u 0 68.0u 0 68.002u 1 68.9u 1 68.902u 0 69.0u 0 69.002u 1 69.9u 1 69.902u 0 70.0u 0 70.002u 1 70.9u 1 70.902u 0 71.0u 0 71.002u 1 71.9u 1 71.902u 0 72.0u 0 72.002u 1 72.9u 1 72.902u 0 73.0u 0 73.002u 1 73.9u 1 73.902u 0 74.0u 0 74.002u 1 74.9u 1 74.902u 0 75.0u 0 75.002u 1 75.9u 1 75.902u 0 76.0u 0 76.002u 1 76.9u 1 76.902u 0 77.0u 0 77.002u 1 77.9u 1 77.902u 0 78.0u 0 78.002u 1 78.9u 1 78.902u 0 79.0u 0 79.002u 1 79.9u 1 79.902u 0 80.0u 0 80.002u 1 80.9u 1 80.902u 0 81.0u 0 81.002u 1 81.9u 1 81.902u 0 82.0u 0 82.002u 1 82.9u 1 82.902u 0 83.0u 0 83.002u 1 83.9u 1 83.902u 0 84.0u 0 84.002u 1 84.9u 1 84.902u 0 85.0u 0 85.002u 1 85.9u 1 85.902u 0 86.0u 0 86.002u 1 86.9u 1 86.902u 0 87.0u 0 87.002u 1 87.9u 1 87.902u 0 88.0u 0 88.002u 1 88.9u 1 88.902u 0 89.0u 0 89.002u 1 89.9u 1 89.902u 0 90.0u 0 90.002u 1 90.9u 1 90.902u 0 91.0u 0 91.002u 1 91.9u 1 91.902u 0)
+Bd13 data13 0 V=if(V(req)>.5,V(run13),1)
+Aone13 data13 0 arm13 0 clear na13 run13 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz13 z13 0 V=1-V(req)*V(run13)
+By13 y13 0 V=(1-V(z13))*3.094
+Bu13 u13 0 V=V(arm13)*3.094
+Ra13 y13 va13 4747
+Ca13 va13 0 4935p
+Sa13 un ha13 va13 0 ent1
+Rza13 ha13 0 100k
+Rb13 u13 vb13 1010
+Cb13 vb13 0 4935p
+Sb13 un hb13 vb13 0 ent1
+Rzb13 hb13 0 100k
+Rc13 u13 vc13 4747
+Cc13 vc13 0 4935p
+Sc13 un hc13 vc13 0 ent1
+Rzc13 hc13 0 100k
+Atref13 arm13 0 ha13 0 z13 nbref13 qref13 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref13)
+.meas tran picref13 MAX V(qref13) FROM 2u TO 104u
+.meas tran finref13 MAX V(qref13) FROM 106u TO 174u
+Atplus13 hb13 0 ha13 0 z13 nbplus13 qplus13 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus13)
+.meas tran picplus13 MAX V(qplus13) FROM 2u TO 104u
+.meas tran finplus13 MAX V(qplus13) FROM 106u TO 174u
+Atdepl13 arm13 0 hc13 0 z13 nbdepl13 qdepl13 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl13)
+.meas tran picdepl13 MAX V(qdepl13) FROM 2u TO 104u
+.meas tran findepl13 MAX V(qdepl13) FROM 106u TO 174u
+.save V(vc13) V(hc13)
+.meas tran vmax13 MAX V(vc13) FROM 45u TO 104u
+Varm14 arm14 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 47.0u 0 47.002u 1 47.5u 1 47.502u 0 52.0u 0 52.002u 1 52.5u 1 52.502u 0 57.0u 0 57.002u 1 57.5u 1 57.502u 0 62.0u 0 62.002u 1 62.5u 1 62.502u 0 67.0u 0 67.002u 1 67.5u 1 67.502u 0 72.0u 0 72.002u 1 72.5u 1 72.502u 0 77.0u 0 77.002u 1 77.5u 1 77.502u 0 82.0u 0 82.002u 1 82.5u 1 82.502u 0 87.0u 0 87.002u 1 87.5u 1 87.502u 0 92.0u 0 92.002u 1 92.5u 1 92.502u 0)
+Bd14 data14 0 V=if(V(req)>.5,V(run14),1)
+Aone14 data14 0 arm14 0 clear na14 run14 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz14 z14 0 V=1-V(req)*V(run14)
+By14 y14 0 V=(1-V(z14))*3.465
+Bu14 u14 0 V=V(arm14)*3.465
+Ra14 y14 va14 4653
+Ca14 va14 0 4465p
+Sa14 un ha14 va14 0 ent0
+Rza14 ha14 0 100k
+Rb14 u14 vb14 990
+Cb14 vb14 0 4465p
+Sb14 un hb14 vb14 0 ent0
+Rzb14 hb14 0 100k
+Rc14 u14 vc14 4653
+Cc14 vc14 0 4465p
+Sc14 un hc14 vc14 0 ent0
+Rzc14 hc14 0 100k
+Atref14 arm14 0 ha14 0 z14 nbref14 qref14 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref14)
+.meas tran picref14 MAX V(qref14) FROM 2u TO 104u
+.meas tran finref14 MAX V(qref14) FROM 106u TO 174u
+Atplus14 hb14 0 ha14 0 z14 nbplus14 qplus14 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus14)
+.meas tran picplus14 MAX V(qplus14) FROM 2u TO 104u
+.meas tran finplus14 MAX V(qplus14) FROM 106u TO 174u
+Atdepl14 arm14 0 hc14 0 z14 nbdepl14 qdepl14 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl14)
+.meas tran picdepl14 MAX V(qdepl14) FROM 2u TO 104u
+.meas tran findepl14 MAX V(qdepl14) FROM 106u TO 174u
+.save V(vc14) V(hc14)
+.meas tran vmax14 MAX V(vc14) FROM 45u TO 104u
+Varm15 arm15 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 47.0u 0 47.002u 1 47.5u 1 47.502u 0 52.0u 0 52.002u 1 52.5u 1 52.502u 0 57.0u 0 57.002u 1 57.5u 1 57.502u 0 62.0u 0 62.002u 1 62.5u 1 62.502u 0 67.0u 0 67.002u 1 67.5u 1 67.502u 0 72.0u 0 72.002u 1 72.5u 1 72.502u 0 77.0u 0 77.002u 1 77.5u 1 77.502u 0 82.0u 0 82.002u 1 82.5u 1 82.502u 0 87.0u 0 87.002u 1 87.5u 1 87.502u 0 92.0u 0 92.002u 1 92.5u 1 92.502u 0)
+Bd15 data15 0 V=if(V(req)>.5,V(run15),1)
+Aone15 data15 0 arm15 0 clear na15 run15 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz15 z15 0 V=1-V(req)*V(run15)
+By15 y15 0 V=(1-V(z15))*3.094
+Bu15 u15 0 V=V(arm15)*3.094
+Ra15 y15 va15 4747
+Ca15 va15 0 4935p
+Sa15 un ha15 va15 0 ent1
+Rza15 ha15 0 100k
+Rb15 u15 vb15 1010
+Cb15 vb15 0 4935p
+Sb15 un hb15 vb15 0 ent1
+Rzb15 hb15 0 100k
+Rc15 u15 vc15 4747
+Cc15 vc15 0 4935p
+Sc15 un hc15 vc15 0 ent1
+Rzc15 hc15 0 100k
+Atref15 arm15 0 ha15 0 z15 nbref15 qref15 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref15)
+.meas tran picref15 MAX V(qref15) FROM 2u TO 104u
+.meas tran finref15 MAX V(qref15) FROM 106u TO 174u
+Atplus15 hb15 0 ha15 0 z15 nbplus15 qplus15 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus15)
+.meas tran picplus15 MAX V(qplus15) FROM 2u TO 104u
+.meas tran finplus15 MAX V(qplus15) FROM 106u TO 174u
+Atdepl15 arm15 0 hc15 0 z15 nbdepl15 qdepl15 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl15)
+.meas tran picdepl15 MAX V(qdepl15) FROM 2u TO 104u
+.meas tran findepl15 MAX V(qdepl15) FROM 106u TO 174u
+.save V(vc15) V(hc15)
+.meas tran vmax15 MAX V(vc15) FROM 45u TO 104u
+Varm16 arm16 0 PWL(0 0 47u 0 47.002u 1 97u 1 97.002u 0)
+Bd16 data16 0 V=if(V(req)>.5,V(run16),1)
+Aone16 data16 0 arm16 0 clear na16 run16 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz16 z16 0 V=1-V(req)*V(run16)
+By16 y16 0 V=(1-V(z16))*3.465
+Bu16 u16 0 V=V(arm16)*3.465
+Ra16 y16 va16 4653
+Ca16 va16 0 4465p
+Sa16 un ha16 va16 0 ent0
+Rza16 ha16 0 100k
+Rb16 u16 vb16 990
+Cb16 vb16 0 4465p
+Sb16 un hb16 vb16 0 ent0
+Rzb16 hb16 0 100k
+Rc16 u16 vc16 4653
+Cc16 vc16 0 4465p
+Sc16 un hc16 vc16 0 ent0
+Rzc16 hc16 0 100k
+Atref16 arm16 0 ha16 0 z16 nbref16 qref16 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref16)
+.meas tran picref16 MAX V(qref16) FROM 2u TO 104u
+.meas tran finref16 MAX V(qref16) FROM 106u TO 174u
+Atplus16 hb16 0 ha16 0 z16 nbplus16 qplus16 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus16)
+.meas tran picplus16 MAX V(qplus16) FROM 2u TO 104u
+.meas tran finplus16 MAX V(qplus16) FROM 106u TO 174u
+Atdepl16 arm16 0 hc16 0 z16 nbdepl16 qdepl16 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl16)
+.meas tran picdepl16 MAX V(qdepl16) FROM 2u TO 104u
+.meas tran findepl16 MAX V(qdepl16) FROM 106u TO 174u
+.save V(vc16) V(hc16)
+.meas tran vmax16 MAX V(vc16) FROM 45u TO 104u
+Varm17 arm17 0 PWL(0 0 47u 0 47.002u 1 97u 1 97.002u 0)
+Bd17 data17 0 V=if(V(req)>.5,V(run17),1)
+Aone17 data17 0 arm17 0 clear na17 run17 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz17 z17 0 V=1-V(req)*V(run17)
+By17 y17 0 V=(1-V(z17))*3.094
+Bu17 u17 0 V=V(arm17)*3.094
+Ra17 y17 va17 4747
+Ca17 va17 0 4935p
+Sa17 un ha17 va17 0 ent1
+Rza17 ha17 0 100k
+Rb17 u17 vb17 1010
+Cb17 vb17 0 4935p
+Sb17 un hb17 vb17 0 ent1
+Rzb17 hb17 0 100k
+Rc17 u17 vc17 4747
+Cc17 vc17 0 4935p
+Sc17 un hc17 vc17 0 ent1
+Rzc17 hc17 0 100k
+Atref17 arm17 0 ha17 0 z17 nbref17 qref17 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref17)
+.meas tran picref17 MAX V(qref17) FROM 2u TO 104u
+.meas tran finref17 MAX V(qref17) FROM 106u TO 174u
+Atplus17 hb17 0 ha17 0 z17 nbplus17 qplus17 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus17)
+.meas tran picplus17 MAX V(qplus17) FROM 2u TO 104u
+.meas tran finplus17 MAX V(qplus17) FROM 106u TO 174u
+Atdepl17 arm17 0 hc17 0 z17 nbdepl17 qdepl17 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl17)
+.meas tran picdepl17 MAX V(qdepl17) FROM 2u TO 104u
+.meas tran findepl17 MAX V(qdepl17) FROM 106u TO 174u
+.save V(vc17) V(hc17)
+.meas tran vmax17 MAX V(vc17) FROM 45u TO 104u
+Varm18 arm18 0 PWL(0 0 5u 0 5.002u 1 125u 1 125.002u 0)
+Bd18 data18 0 V=if(V(req)>.5,V(run18),1)
+Aone18 data18 0 arm18 0 clear na18 run18 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz18 z18 0 V=1-V(req)*V(run18)
+By18 y18 0 V=(1-V(z18))*3.465
+Bu18 u18 0 V=V(arm18)*3.465
+Ra18 y18 va18 4653
+Ca18 va18 0 4465p
+Sa18 un ha18 va18 0 ent0
+Rza18 ha18 0 100k
+Rb18 u18 vb18 990
+Cb18 vb18 0 4465p
+Sb18 un hb18 vb18 0 ent0
+Rzb18 hb18 0 100k
+Rc18 u18 vc18 4653
+Cc18 vc18 0 4465p
+Sc18 un hc18 vc18 0 ent0
+Rzc18 hc18 0 100k
+Atref18 arm18 0 ha18 0 z18 nbref18 qref18 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref18)
+.meas tran picref18 MAX V(qref18) FROM 2u TO 104u
+.meas tran finref18 MAX V(qref18) FROM 106u TO 174u
+Atplus18 hb18 0 ha18 0 z18 nbplus18 qplus18 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus18)
+.meas tran picplus18 MAX V(qplus18) FROM 2u TO 104u
+.meas tran finplus18 MAX V(qplus18) FROM 106u TO 174u
+Atdepl18 arm18 0 hc18 0 z18 nbdepl18 qdepl18 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl18)
+.meas tran picdepl18 MAX V(qdepl18) FROM 2u TO 104u
+.meas tran findepl18 MAX V(qdepl18) FROM 106u TO 174u
+.save V(vc18) V(hc18)
+.meas tran vmax18 MAX V(vc18) FROM 45u TO 104u
+Varm19 arm19 0 PWL(0 0 5u 0 5.002u 1 125u 1 125.002u 0)
+Bd19 data19 0 V=if(V(req)>.5,V(run19),1)
+Aone19 data19 0 arm19 0 clear na19 run19 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz19 z19 0 V=1-V(req)*V(run19)
+By19 y19 0 V=(1-V(z19))*3.094
+Bu19 u19 0 V=V(arm19)*3.094
+Ra19 y19 va19 4747
+Ca19 va19 0 4935p
+Sa19 un ha19 va19 0 ent1
+Rza19 ha19 0 100k
+Rb19 u19 vb19 1010
+Cb19 vb19 0 4935p
+Sb19 un hb19 vb19 0 ent1
+Rzb19 hb19 0 100k
+Rc19 u19 vc19 4747
+Cc19 vc19 0 4935p
+Sc19 un hc19 vc19 0 ent1
+Rzc19 hc19 0 100k
+Atref19 arm19 0 ha19 0 z19 nbref19 qref19 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref19)
+.meas tran picref19 MAX V(qref19) FROM 2u TO 104u
+.meas tran finref19 MAX V(qref19) FROM 106u TO 174u
+Atplus19 hb19 0 ha19 0 z19 nbplus19 qplus19 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus19)
+.meas tran picplus19 MAX V(qplus19) FROM 2u TO 104u
+.meas tran finplus19 MAX V(qplus19) FROM 106u TO 174u
+Atdepl19 arm19 0 hc19 0 z19 nbdepl19 qdepl19 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl19)
+.meas tran picdepl19 MAX V(qdepl19) FROM 2u TO 104u
+.meas tran findepl19 MAX V(qdepl19) FROM 106u TO 174u
+.save V(vc19) V(hc19)
+.meas tran vmax19 MAX V(vc19) FROM 45u TO 104u
+Varm20 arm20 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0)
+Bd20 data20 0 V=if(V(req)>.5,V(run20),1)
+Aone20 data20 0 arm20 0 clear na20 run20 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz20 z20 0 V=1-V(req)*V(run20)
+By20 y20 0 V=(1-V(z20))*3.465
+Bu20 u20 0 V=V(arm20)*3.465
+Ra20 y20 va20 4653
+Ca20 va20 0 4465p
+Sa20 un ha20 va20 0 ent0
+Rza20 ha20 0 100k
+Rb20 u20 vb20 990
+Cb20 vb20 0 4465p
+Sb20 un hb20 vb20 0 ent0
+Rzb20 hb20 0 100k
+Rc20 u20 vc20 4653
+Cc20 vc20 0 4465p
+Sc20 un hc20 vc20 0 ent0
+Rzc20 hc20 0 100k
+Atref20 arm20 0 ha20 0 z20 nbref20 qref20 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref20)
+.meas tran picref20 MAX V(qref20) FROM 2u TO 104u
+.meas tran finref20 MAX V(qref20) FROM 106u TO 174u
+Atplus20 hb20 0 ha20 0 z20 nbplus20 qplus20 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus20)
+.meas tran picplus20 MAX V(qplus20) FROM 2u TO 104u
+.meas tran finplus20 MAX V(qplus20) FROM 106u TO 174u
+Atdepl20 arm20 0 hc20 0 z20 nbdepl20 qdepl20 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl20)
+.meas tran picdepl20 MAX V(qdepl20) FROM 2u TO 104u
+.meas tran findepl20 MAX V(qdepl20) FROM 106u TO 174u
+.save V(vc20) V(hc20)
+.meas tran vmax20 MAX V(vc20) FROM 45u TO 104u
+Varm21 arm21 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0)
+Bd21 data21 0 V=if(V(req)>.5,V(run21),1)
+Aone21 data21 0 arm21 0 clear na21 run21 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz21 z21 0 V=1-V(req)*V(run21)
+By21 y21 0 V=(1-V(z21))*3.094
+Bu21 u21 0 V=V(arm21)*3.094
+Ra21 y21 va21 4747
+Ca21 va21 0 4935p
+Sa21 un ha21 va21 0 ent1
+Rza21 ha21 0 100k
+Rb21 u21 vb21 1010
+Cb21 vb21 0 4935p
+Sb21 un hb21 vb21 0 ent1
+Rzb21 hb21 0 100k
+Rc21 u21 vc21 4747
+Cc21 vc21 0 4935p
+Sc21 un hc21 vc21 0 ent1
+Rzc21 hc21 0 100k
+Atref21 arm21 0 ha21 0 z21 nbref21 qref21 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref21)
+.meas tran picref21 MAX V(qref21) FROM 2u TO 104u
+.meas tran finref21 MAX V(qref21) FROM 106u TO 174u
+Atplus21 hb21 0 ha21 0 z21 nbplus21 qplus21 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus21)
+.meas tran picplus21 MAX V(qplus21) FROM 2u TO 104u
+.meas tran finplus21 MAX V(qplus21) FROM 106u TO 174u
+Atdepl21 arm21 0 hc21 0 z21 nbdepl21 qdepl21 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl21)
+.meas tran picdepl21 MAX V(qdepl21) FROM 2u TO 104u
+.meas tran findepl21 MAX V(qdepl21) FROM 106u TO 174u
+.save V(vc21) V(hc21)
+.meas tran vmax21 MAX V(vc21) FROM 45u TO 104u
+Varm22 arm22 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 47u 0 47.002u 1 97u 1 97.002u 0 138u 0 138.002u 1 138.5u 1 138.502u 0)
+Bd22 data22 0 V=if(V(req)>.5,V(run22),1)
+Aone22 data22 0 arm22 0 clear na22 run22 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz22 z22 0 V=1-V(req)*V(run22)
+By22 y22 0 V=(1-V(z22))*3.465
+Bu22 u22 0 V=V(arm22)*3.465
+Ra22 y22 va22 4653
+Ca22 va22 0 4465p
+Sa22 un ha22 va22 0 ent0
+Rza22 ha22 0 100k
+Rb22 u22 vb22 990
+Cb22 vb22 0 4465p
+Sb22 un hb22 vb22 0 ent0
+Rzb22 hb22 0 100k
+Rc22 u22 vc22 4653
+Cc22 vc22 0 4465p
+Sc22 un hc22 vc22 0 ent0
+Rzc22 hc22 0 100k
+Atref22 arm22 0 ha22 0 z22 nbref22 qref22 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref22)
+.meas tran picref22 MAX V(qref22) FROM 2u TO 104u
+.meas tran finref22 MAX V(qref22) FROM 106u TO 174u
+Atplus22 hb22 0 ha22 0 z22 nbplus22 qplus22 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus22)
+.meas tran picplus22 MAX V(qplus22) FROM 2u TO 104u
+.meas tran finplus22 MAX V(qplus22) FROM 106u TO 174u
+Atdepl22 arm22 0 hc22 0 z22 nbdepl22 qdepl22 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl22)
+.meas tran picdepl22 MAX V(qdepl22) FROM 2u TO 104u
+.meas tran findepl22 MAX V(qdepl22) FROM 106u TO 174u
+.save V(vc22) V(hc22)
+.meas tran vmax22 MAX V(vc22) FROM 45u TO 104u
+Varm23 arm23 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 47u 0 47.002u 1 97u 1 97.002u 0 138u 0 138.002u 1 138.5u 1 138.502u 0)
+Bd23 data23 0 V=if(V(req)>.5,V(run23),1)
+Aone23 data23 0 arm23 0 clear na23 run23 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz23 z23 0 V=1-V(req)*V(run23)
+By23 y23 0 V=(1-V(z23))*3.094
+Bu23 u23 0 V=V(arm23)*3.094
+Ra23 y23 va23 4747
+Ca23 va23 0 4935p
+Sa23 un ha23 va23 0 ent1
+Rza23 ha23 0 100k
+Rb23 u23 vb23 1010
+Cb23 vb23 0 4935p
+Sb23 un hb23 vb23 0 ent1
+Rzb23 hb23 0 100k
+Rc23 u23 vc23 4747
+Cc23 vc23 0 4935p
+Sc23 un hc23 vc23 0 ent1
+Rzc23 hc23 0 100k
+Atref23 arm23 0 ha23 0 z23 nbref23 qref23 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref23)
+.meas tran picref23 MAX V(qref23) FROM 2u TO 104u
+.meas tran finref23 MAX V(qref23) FROM 106u TO 174u
+Atplus23 hb23 0 ha23 0 z23 nbplus23 qplus23 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus23)
+.meas tran picplus23 MAX V(qplus23) FROM 2u TO 104u
+.meas tran finplus23 MAX V(qplus23) FROM 106u TO 174u
+Atdepl23 arm23 0 hc23 0 z23 nbdepl23 qdepl23 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl23)
+.meas tran picdepl23 MAX V(qdepl23) FROM 2u TO 104u
+.meas tran findepl23 MAX V(qdepl23) FROM 106u TO 174u
+.save V(vc23) V(hc23)
+.meas tran vmax23 MAX V(vc23) FROM 45u TO 104u
+Varm24 arm24 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 47u 0 47.002u 1 48u 1 48.002u 0)
+Bd24 data24 0 V=if(V(req)>.5,V(run24),1)
+Aone24 data24 0 arm24 0 clear na24 run24 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz24 z24 0 V=1-V(req)*V(run24)
+By24 y24 0 V=(1-V(z24))*3.465
+Bu24 u24 0 V=V(arm24)*3.465
+Ra24 y24 va24 4653
+Ca24 va24 0 4465p
+Sa24 un ha24 va24 0 ent0
+Rza24 ha24 0 100k
+Rb24 u24 vb24 990
+Cb24 vb24 0 4465p
+Sb24 un hb24 vb24 0 ent0
+Rzb24 hb24 0 100k
+Rc24 u24 vc24 4653
+Cc24 vc24 0 4465p
+Sc24 un hc24 vc24 0 ent0
+Rzc24 hc24 0 100k
+Atref24 arm24 0 ha24 0 z24 nbref24 qref24 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref24)
+.meas tran picref24 MAX V(qref24) FROM 2u TO 104u
+.meas tran finref24 MAX V(qref24) FROM 106u TO 174u
+Atplus24 hb24 0 ha24 0 z24 nbplus24 qplus24 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus24)
+.meas tran picplus24 MAX V(qplus24) FROM 2u TO 104u
+.meas tran finplus24 MAX V(qplus24) FROM 106u TO 174u
+Atdepl24 arm24 0 hc24 0 z24 nbdepl24 qdepl24 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl24)
+.meas tran picdepl24 MAX V(qdepl24) FROM 2u TO 104u
+.meas tran findepl24 MAX V(qdepl24) FROM 106u TO 174u
+.save V(vc24) V(hc24)
+.meas tran vmax24 MAX V(vc24) FROM 45u TO 104u
+Varm25 arm25 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 47u 0 47.002u 1 48u 1 48.002u 0)
+Bd25 data25 0 V=if(V(req)>.5,V(run25),1)
+Aone25 data25 0 arm25 0 clear na25 run25 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz25 z25 0 V=1-V(req)*V(run25)
+By25 y25 0 V=(1-V(z25))*3.094
+Bu25 u25 0 V=V(arm25)*3.094
+Ra25 y25 va25 4747
+Ca25 va25 0 4935p
+Sa25 un ha25 va25 0 ent1
+Rza25 ha25 0 100k
+Rb25 u25 vb25 1010
+Cb25 vb25 0 4935p
+Sb25 un hb25 vb25 0 ent1
+Rzb25 hb25 0 100k
+Rc25 u25 vc25 4747
+Cc25 vc25 0 4935p
+Sc25 un hc25 vc25 0 ent1
+Rzc25 hc25 0 100k
+Atref25 arm25 0 ha25 0 z25 nbref25 qref25 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref25)
+.meas tran picref25 MAX V(qref25) FROM 2u TO 104u
+.meas tran finref25 MAX V(qref25) FROM 106u TO 174u
+Atplus25 hb25 0 ha25 0 z25 nbplus25 qplus25 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus25)
+.meas tran picplus25 MAX V(qplus25) FROM 2u TO 104u
+.meas tran finplus25 MAX V(qplus25) FROM 106u TO 174u
+Atdepl25 arm25 0 hc25 0 z25 nbdepl25 qdepl25 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl25)
+.meas tran picdepl25 MAX V(qdepl25) FROM 2u TO 104u
+.meas tran findepl25 MAX V(qdepl25) FROM 106u TO 174u
+.save V(vc25) V(hc25)
+.meas tran vmax25 MAX V(vc25) FROM 45u TO 104u
+Varm26 arm26 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 60u 0 60.002u 1 100u 1 100.002u 0)
+Bd26 data26 0 V=if(V(req)>.5,V(run26),1)
+Aone26 data26 0 arm26 0 clear na26 run26 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz26 z26 0 V=1-V(req)*V(run26)
+By26 y26 0 V=(1-V(z26))*3.465
+Bu26 u26 0 V=V(arm26)*3.465
+Ra26 y26 va26 4653
+Ca26 va26 0 4465p
+Sa26 un ha26 va26 0 ent0
+Rza26 ha26 0 100k
+Rb26 u26 vb26 990
+Cb26 vb26 0 4465p
+Sb26 un hb26 vb26 0 ent0
+Rzb26 hb26 0 100k
+Rc26 u26 vc26 4653
+Cc26 vc26 0 4465p
+Sc26 un hc26 vc26 0 ent0
+Rzc26 hc26 0 100k
+Atref26 arm26 0 ha26 0 z26 nbref26 qref26 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref26)
+.meas tran picref26 MAX V(qref26) FROM 2u TO 104u
+.meas tran finref26 MAX V(qref26) FROM 106u TO 174u
+Atplus26 hb26 0 ha26 0 z26 nbplus26 qplus26 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus26)
+.meas tran picplus26 MAX V(qplus26) FROM 2u TO 104u
+.meas tran finplus26 MAX V(qplus26) FROM 106u TO 174u
+Atdepl26 arm26 0 hc26 0 z26 nbdepl26 qdepl26 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl26)
+.meas tran picdepl26 MAX V(qdepl26) FROM 2u TO 104u
+.meas tran findepl26 MAX V(qdepl26) FROM 106u TO 174u
+.save V(vc26) V(hc26)
+.meas tran vmax26 MAX V(vc26) FROM 45u TO 104u
+Varm27 arm27 0 PWL(0 0 5u 0 5.002u 1 6u 1 6.002u 0 60u 0 60.002u 1 100u 1 100.002u 0)
+Bd27 data27 0 V=if(V(req)>.5,V(run27),1)
+Aone27 data27 0 arm27 0 clear na27 run27 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz27 z27 0 V=1-V(req)*V(run27)
+By27 y27 0 V=(1-V(z27))*3.094
+Bu27 u27 0 V=V(arm27)*3.094
+Ra27 y27 va27 4747
+Ca27 va27 0 4935p
+Sa27 un ha27 va27 0 ent1
+Rza27 ha27 0 100k
+Rb27 u27 vb27 1010
+Cb27 vb27 0 4935p
+Sb27 un hb27 vb27 0 ent1
+Rzb27 hb27 0 100k
+Rc27 u27 vc27 4747
+Cc27 vc27 0 4935p
+Sc27 un hc27 vc27 0 ent1
+Rzc27 hc27 0 100k
+Atref27 arm27 0 ha27 0 z27 nbref27 qref27 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qref27)
+.meas tran picref27 MAX V(qref27) FROM 2u TO 104u
+.meas tran finref27 MAX V(qref27) FROM 106u TO 174u
+Atplus27 hb27 0 ha27 0 z27 nbplus27 qplus27 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qplus27)
+.meas tran picplus27 MAX V(qplus27) FROM 2u TO 104u
+.meas tran finplus27 MAX V(qplus27) FROM 106u TO 174u
+Atdepl27 arm27 0 hc27 0 z27 nbdepl27 qdepl27 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(qdepl27)
+.meas tran picdepl27 MAX V(qdepl27) FROM 2u TO 104u
+.meas tran findepl27 MAX V(qdepl27) FROM 106u TO 174u
+.save V(vc27) V(hc27)
+.meas tran vmax27 MAX V(vc27) FROM 45u TO 104u
+.tran 0 180u 0 10n
+.end

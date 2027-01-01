@@ -1,0 +1,609 @@
+* H112 WROOM loaded output envelope. GPIO12 released at 100us. RUN prepared.
+.options method=gear reltol=.0002
+Vun un 0 1
+Vclear clear 0 PWL(0 1 100u 1 100.002u 0 1950u 0 1950.002u 1 2050u 1 2050.002u 0)
+Vnorm norm 0 PWL(0 0 5u 0 5.005u 1 6u 1 6.005u 0 102u 0 102.005u 1 1702u 1 1702.005u 0)
+Vcourt court 0 PULSE(0 1 102u 5n 5n 44.995u 10m)
+Vmoy moy 0 PULSE(0 1 102u 5n 5n 99.995u 10m)
+Vtrain train 0 PULSE(0 1 102u 2n 2n 898n 1u 45)
+Vlong lg 0 PULSE(0 1 102u 2n 2n 8.998u 10u 100)
+Vstuck st 0 PWL(0 0 5u 0 5.002u 1)
+Vret ret 0 PWL(0 0 102u 0 102.005u 1 1702u 1 1702.005u 0 2060u 0 2060.005u 1 2650u 1 2650.005u 0)
+.model ent0 SW(Ron=1 Roff=1G Vt=0.945 Vh=0.255)
+.model ent1 SW(Ron=1 Roff=1G Vt=1.505 Vh=0.815)
+B0 a0 0 V=0.1+(3.465-0.1)*V(norm)
+R0 a0 h0 4653.0
+C0 h0 0 4465p
+Rx0 h0 k0 4653
+Ck0 k0 0 5p
+I0 k0 0 -1u
+S0 un clk0 k0 0 ent0
+Rz0 clk0 0 100k
+At0 norm 0 clk0 0 clear nb0 q0 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k0) V(q0)
+.meas tran pic0 MAX V(k0) FROM 1u TO 1900u
+.meas tran ok0 MAX V(q0) FROM 100u TO 1900u
+.meas tran apres0 MAX V(q0) FROM 2051u TO 2750u
+.meas tran repos0 FIND V(k0) AT=1999u
+.meas tran t0 WHEN V(q0)=.5 RISE=1
+B1 a1 0 V=0.1+(3.465-0.1)*V(court)
+R1 a1 h1 4653.0
+C1 h1 0 4465p
+Rx1 h1 k1 4653
+Ck1 k1 0 5p
+I1 k1 0 -1u
+S1 un clk1 k1 0 ent0
+Rz1 clk1 0 100k
+At1 court 0 clk1 0 clear nb1 q1 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k1) V(q1)
+.meas tran pic1 MAX V(k1) FROM 1u TO 1900u
+.meas tran ok1 MAX V(q1) FROM 100u TO 1900u
+.meas tran apres1 MAX V(q1) FROM 2051u TO 2750u
+.meas tran repos1 FIND V(k1) AT=1999u
+B2 a2 0 V=0.1+(3.465-0.1)*V(moy)
+R2 a2 h2 4653.0
+C2 h2 0 4465p
+Rx2 h2 k2 4653
+Ck2 k2 0 5p
+I2 k2 0 -1u
+S2 un clk2 k2 0 ent0
+Rz2 clk2 0 100k
+At2 moy 0 clk2 0 clear nb2 q2 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k2) V(q2)
+.meas tran pic2 MAX V(k2) FROM 1u TO 1900u
+.meas tran ok2 MAX V(q2) FROM 100u TO 1900u
+.meas tran apres2 MAX V(q2) FROM 2051u TO 2750u
+.meas tran repos2 FIND V(k2) AT=1999u
+B3 a3 0 V=0.1+(3.465-0.1)*V(train)
+R3 a3 h3 4653.0
+C3 h3 0 4465p
+Rx3 h3 k3 4653
+Ck3 k3 0 5p
+I3 k3 0 -1u
+S3 un clk3 k3 0 ent0
+Rz3 clk3 0 100k
+At3 train 0 clk3 0 clear nb3 q3 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k3) V(q3)
+.meas tran pic3 MAX V(k3) FROM 1u TO 1900u
+.meas tran ok3 MAX V(q3) FROM 100u TO 1900u
+.meas tran apres3 MAX V(q3) FROM 2051u TO 2750u
+.meas tran repos3 FIND V(k3) AT=1999u
+B4 a4 0 V=0.1+(3.465-0.1)*V(lg)
+R4 a4 h4 4653.0
+C4 h4 0 4465p
+Rx4 h4 k4 4653
+Ck4 k4 0 5p
+I4 k4 0 -1u
+S4 un clk4 k4 0 ent0
+Rz4 clk4 0 100k
+At4 lg 0 clk4 0 clear nb4 q4 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k4) V(q4)
+.meas tran pic4 MAX V(k4) FROM 1u TO 1900u
+.meas tran ok4 MAX V(q4) FROM 100u TO 1900u
+.meas tran apres4 MAX V(q4) FROM 2051u TO 2750u
+.meas tran repos4 FIND V(k4) AT=1999u
+B5 a5 0 V=0.1+(3.465-0.1)*V(st)
+R5 a5 h5 4653.0
+C5 h5 0 4465p
+Rx5 h5 k5 4653
+Ck5 k5 0 5p
+I5 k5 0 -1u
+S5 un clk5 k5 0 ent0
+Rz5 clk5 0 100k
+At5 st 0 clk5 0 clear nb5 q5 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k5) V(q5)
+.meas tran pic5 MAX V(k5) FROM 1u TO 1900u
+.meas tran ok5 MAX V(q5) FROM 100u TO 1900u
+.meas tran apres5 MAX V(q5) FROM 2051u TO 2750u
+.meas tran repos5 FIND V(k5) AT=1999u
+B6 a6 0 V=0.1+(3.465-0.1)*V(ret)
+R6 a6 h6 4653.0
+C6 h6 0 4465p
+Rx6 h6 k6 4653
+Ck6 k6 0 5p
+I6 k6 0 -1u
+S6 un clk6 k6 0 ent0
+Rz6 clk6 0 100k
+At6 ret 0 clk6 0 clear nb6 q6 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k6) V(q6)
+.meas tran pic6 MAX V(k6) FROM 1u TO 1900u
+.meas tran ok6 MAX V(q6) FROM 100u TO 1900u
+.meas tran apres6 MAX V(q6) FROM 2051u TO 2750u
+.meas tran repos6 FIND V(k6) AT=1999u
+B7 a7 0 V=0+(2.4752-0)*V(norm)
+R7 a7 h7 4747.0
+C7 h7 0 4935p
+Rx7 h7 k7 4747
+Ck7 k7 0 15p
+I7 k7 0 1u
+S7 un clk7 k7 0 ent1
+Rz7 clk7 0 100k
+At7 norm 0 clk7 0 clear nb7 q7 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k7) V(q7)
+.meas tran pic7 MAX V(k7) FROM 1u TO 1900u
+.meas tran ok7 MAX V(q7) FROM 100u TO 1900u
+.meas tran apres7 MAX V(q7) FROM 2051u TO 2750u
+.meas tran repos7 FIND V(k7) AT=1999u
+.meas tran t7 WHEN V(q7)=.5 RISE=1
+B8 a8 0 V=0+(2.4752-0)*V(court)
+R8 a8 h8 4747.0
+C8 h8 0 4935p
+Rx8 h8 k8 4747
+Ck8 k8 0 15p
+I8 k8 0 1u
+S8 un clk8 k8 0 ent1
+Rz8 clk8 0 100k
+At8 court 0 clk8 0 clear nb8 q8 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k8) V(q8)
+.meas tran pic8 MAX V(k8) FROM 1u TO 1900u
+.meas tran ok8 MAX V(q8) FROM 100u TO 1900u
+.meas tran apres8 MAX V(q8) FROM 2051u TO 2750u
+.meas tran repos8 FIND V(k8) AT=1999u
+B9 a9 0 V=0+(2.4752-0)*V(moy)
+R9 a9 h9 4747.0
+C9 h9 0 4935p
+Rx9 h9 k9 4747
+Ck9 k9 0 15p
+I9 k9 0 1u
+S9 un clk9 k9 0 ent1
+Rz9 clk9 0 100k
+At9 moy 0 clk9 0 clear nb9 q9 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k9) V(q9)
+.meas tran pic9 MAX V(k9) FROM 1u TO 1900u
+.meas tran ok9 MAX V(q9) FROM 100u TO 1900u
+.meas tran apres9 MAX V(q9) FROM 2051u TO 2750u
+.meas tran repos9 FIND V(k9) AT=1999u
+B10 a10 0 V=0+(2.4752-0)*V(train)
+R10 a10 h10 4747.0
+C10 h10 0 4935p
+Rx10 h10 k10 4747
+Ck10 k10 0 15p
+I10 k10 0 1u
+S10 un clk10 k10 0 ent1
+Rz10 clk10 0 100k
+At10 train 0 clk10 0 clear nb10 q10 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k10) V(q10)
+.meas tran pic10 MAX V(k10) FROM 1u TO 1900u
+.meas tran ok10 MAX V(q10) FROM 100u TO 1900u
+.meas tran apres10 MAX V(q10) FROM 2051u TO 2750u
+.meas tran repos10 FIND V(k10) AT=1999u
+B11 a11 0 V=0+(2.4752-0)*V(lg)
+R11 a11 h11 4747.0
+C11 h11 0 4935p
+Rx11 h11 k11 4747
+Ck11 k11 0 15p
+I11 k11 0 1u
+S11 un clk11 k11 0 ent1
+Rz11 clk11 0 100k
+At11 lg 0 clk11 0 clear nb11 q11 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k11) V(q11)
+.meas tran pic11 MAX V(k11) FROM 1u TO 1900u
+.meas tran ok11 MAX V(q11) FROM 100u TO 1900u
+.meas tran apres11 MAX V(q11) FROM 2051u TO 2750u
+.meas tran repos11 FIND V(k11) AT=1999u
+B12 a12 0 V=0+(2.4752-0)*V(st)
+R12 a12 h12 4747.0
+C12 h12 0 4935p
+Rx12 h12 k12 4747
+Ck12 k12 0 15p
+I12 k12 0 1u
+S12 un clk12 k12 0 ent1
+Rz12 clk12 0 100k
+At12 st 0 clk12 0 clear nb12 q12 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k12) V(q12)
+.meas tran pic12 MAX V(k12) FROM 1u TO 1900u
+.meas tran ok12 MAX V(q12) FROM 100u TO 1900u
+.meas tran apres12 MAX V(q12) FROM 2051u TO 2750u
+.meas tran repos12 FIND V(k12) AT=1999u
+B13 a13 0 V=0+(2.4752-0)*V(ret)
+R13 a13 h13 4747.0
+C13 h13 0 4935p
+Rx13 h13 k13 4747
+Ck13 k13 0 15p
+I13 k13 0 1u
+S13 un clk13 k13 0 ent1
+Rz13 clk13 0 100k
+At13 ret 0 clk13 0 clear nb13 q13 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k13) V(q13)
+.meas tran pic13 MAX V(k13) FROM 1u TO 1900u
+.meas tran ok13 MAX V(q13) FROM 100u TO 1900u
+.meas tran apres13 MAX V(q13) FROM 2051u TO 2750u
+.meas tran repos13 FIND V(k13) AT=1999u
+B14 a14 0 V=0.1+(3.465-0.1)*V(norm)
+R14 a14 h14 46530.0
+C14 h14 0 4465p
+Rx14 h14 k14 4653
+Ck14 k14 0 5p
+I14 k14 0 -1u
+S14 un clk14 k14 0 ent0
+Rz14 clk14 0 100k
+At14 norm 0 clk14 0 clear nb14 q14 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k14) V(q14)
+.meas tran pic14 MAX V(k14) FROM 1u TO 1900u
+.meas tran ok14 MAX V(q14) FROM 100u TO 1900u
+.meas tran apres14 MAX V(q14) FROM 2051u TO 2750u
+.meas tran repos14 FIND V(k14) AT=1999u
+.meas tran t14 WHEN V(q14)=.5 RISE=1
+B15 a15 0 V=0.1+(3.465-0.1)*V(court)
+R15 a15 h15 46530.0
+C15 h15 0 4465p
+Rx15 h15 k15 4653
+Ck15 k15 0 5p
+I15 k15 0 -1u
+S15 un clk15 k15 0 ent0
+Rz15 clk15 0 100k
+At15 court 0 clk15 0 clear nb15 q15 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k15) V(q15)
+.meas tran pic15 MAX V(k15) FROM 1u TO 1900u
+.meas tran ok15 MAX V(q15) FROM 100u TO 1900u
+.meas tran apres15 MAX V(q15) FROM 2051u TO 2750u
+.meas tran repos15 FIND V(k15) AT=1999u
+B16 a16 0 V=0.1+(3.465-0.1)*V(moy)
+R16 a16 h16 46530.0
+C16 h16 0 4465p
+Rx16 h16 k16 4653
+Ck16 k16 0 5p
+I16 k16 0 -1u
+S16 un clk16 k16 0 ent0
+Rz16 clk16 0 100k
+At16 moy 0 clk16 0 clear nb16 q16 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k16) V(q16)
+.meas tran pic16 MAX V(k16) FROM 1u TO 1900u
+.meas tran ok16 MAX V(q16) FROM 100u TO 1900u
+.meas tran apres16 MAX V(q16) FROM 2051u TO 2750u
+.meas tran repos16 FIND V(k16) AT=1999u
+B17 a17 0 V=0.1+(3.465-0.1)*V(train)
+R17 a17 h17 46530.0
+C17 h17 0 4465p
+Rx17 h17 k17 4653
+Ck17 k17 0 5p
+I17 k17 0 -1u
+S17 un clk17 k17 0 ent0
+Rz17 clk17 0 100k
+At17 train 0 clk17 0 clear nb17 q17 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k17) V(q17)
+.meas tran pic17 MAX V(k17) FROM 1u TO 1900u
+.meas tran ok17 MAX V(q17) FROM 100u TO 1900u
+.meas tran apres17 MAX V(q17) FROM 2051u TO 2750u
+.meas tran repos17 FIND V(k17) AT=1999u
+B18 a18 0 V=0.1+(3.465-0.1)*V(lg)
+R18 a18 h18 46530.0
+C18 h18 0 4465p
+Rx18 h18 k18 4653
+Ck18 k18 0 5p
+I18 k18 0 -1u
+S18 un clk18 k18 0 ent0
+Rz18 clk18 0 100k
+At18 lg 0 clk18 0 clear nb18 q18 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k18) V(q18)
+.meas tran pic18 MAX V(k18) FROM 1u TO 1900u
+.meas tran ok18 MAX V(q18) FROM 100u TO 1900u
+.meas tran apres18 MAX V(q18) FROM 2051u TO 2750u
+.meas tran repos18 FIND V(k18) AT=1999u
+B19 a19 0 V=0.1+(3.465-0.1)*V(st)
+R19 a19 h19 46530.0
+C19 h19 0 4465p
+Rx19 h19 k19 4653
+Ck19 k19 0 5p
+I19 k19 0 -1u
+S19 un clk19 k19 0 ent0
+Rz19 clk19 0 100k
+At19 st 0 clk19 0 clear nb19 q19 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k19) V(q19)
+.meas tran pic19 MAX V(k19) FROM 1u TO 1900u
+.meas tran ok19 MAX V(q19) FROM 100u TO 1900u
+.meas tran apres19 MAX V(q19) FROM 2051u TO 2750u
+.meas tran repos19 FIND V(k19) AT=1999u
+B20 a20 0 V=0.1+(3.465-0.1)*V(ret)
+R20 a20 h20 46530.0
+C20 h20 0 4465p
+Rx20 h20 k20 4653
+Ck20 k20 0 5p
+I20 k20 0 -1u
+S20 un clk20 k20 0 ent0
+Rz20 clk20 0 100k
+At20 ret 0 clk20 0 clear nb20 q20 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k20) V(q20)
+.meas tran pic20 MAX V(k20) FROM 1u TO 1900u
+.meas tran ok20 MAX V(q20) FROM 100u TO 1900u
+.meas tran apres20 MAX V(q20) FROM 2051u TO 2750u
+.meas tran repos20 FIND V(k20) AT=1999u
+B21 a21 0 V=0+(2.4752-0)*V(norm)
+R21 a21 h21 47470.0
+C21 h21 0 4935p
+Rx21 h21 k21 4747
+Ck21 k21 0 15p
+I21 k21 0 1u
+S21 un clk21 k21 0 ent1
+Rz21 clk21 0 100k
+At21 norm 0 clk21 0 clear nb21 q21 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k21) V(q21)
+.meas tran pic21 MAX V(k21) FROM 1u TO 1900u
+.meas tran ok21 MAX V(q21) FROM 100u TO 1900u
+.meas tran apres21 MAX V(q21) FROM 2051u TO 2750u
+.meas tran repos21 FIND V(k21) AT=1999u
+.meas tran t21 WHEN V(q21)=.5 RISE=1
+B22 a22 0 V=0+(2.4752-0)*V(court)
+R22 a22 h22 47470.0
+C22 h22 0 4935p
+Rx22 h22 k22 4747
+Ck22 k22 0 15p
+I22 k22 0 1u
+S22 un clk22 k22 0 ent1
+Rz22 clk22 0 100k
+At22 court 0 clk22 0 clear nb22 q22 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k22) V(q22)
+.meas tran pic22 MAX V(k22) FROM 1u TO 1900u
+.meas tran ok22 MAX V(q22) FROM 100u TO 1900u
+.meas tran apres22 MAX V(q22) FROM 2051u TO 2750u
+.meas tran repos22 FIND V(k22) AT=1999u
+B23 a23 0 V=0+(2.4752-0)*V(moy)
+R23 a23 h23 47470.0
+C23 h23 0 4935p
+Rx23 h23 k23 4747
+Ck23 k23 0 15p
+I23 k23 0 1u
+S23 un clk23 k23 0 ent1
+Rz23 clk23 0 100k
+At23 moy 0 clk23 0 clear nb23 q23 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k23) V(q23)
+.meas tran pic23 MAX V(k23) FROM 1u TO 1900u
+.meas tran ok23 MAX V(q23) FROM 100u TO 1900u
+.meas tran apres23 MAX V(q23) FROM 2051u TO 2750u
+.meas tran repos23 FIND V(k23) AT=1999u
+B24 a24 0 V=0+(2.4752-0)*V(train)
+R24 a24 h24 47470.0
+C24 h24 0 4935p
+Rx24 h24 k24 4747
+Ck24 k24 0 15p
+I24 k24 0 1u
+S24 un clk24 k24 0 ent1
+Rz24 clk24 0 100k
+At24 train 0 clk24 0 clear nb24 q24 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k24) V(q24)
+.meas tran pic24 MAX V(k24) FROM 1u TO 1900u
+.meas tran ok24 MAX V(q24) FROM 100u TO 1900u
+.meas tran apres24 MAX V(q24) FROM 2051u TO 2750u
+.meas tran repos24 FIND V(k24) AT=1999u
+B25 a25 0 V=0+(2.4752-0)*V(lg)
+R25 a25 h25 47470.0
+C25 h25 0 4935p
+Rx25 h25 k25 4747
+Ck25 k25 0 15p
+I25 k25 0 1u
+S25 un clk25 k25 0 ent1
+Rz25 clk25 0 100k
+At25 lg 0 clk25 0 clear nb25 q25 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k25) V(q25)
+.meas tran pic25 MAX V(k25) FROM 1u TO 1900u
+.meas tran ok25 MAX V(q25) FROM 100u TO 1900u
+.meas tran apres25 MAX V(q25) FROM 2051u TO 2750u
+.meas tran repos25 FIND V(k25) AT=1999u
+B26 a26 0 V=0+(2.4752-0)*V(st)
+R26 a26 h26 47470.0
+C26 h26 0 4935p
+Rx26 h26 k26 4747
+Ck26 k26 0 15p
+I26 k26 0 1u
+S26 un clk26 k26 0 ent1
+Rz26 clk26 0 100k
+At26 st 0 clk26 0 clear nb26 q26 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k26) V(q26)
+.meas tran pic26 MAX V(k26) FROM 1u TO 1900u
+.meas tran ok26 MAX V(q26) FROM 100u TO 1900u
+.meas tran apres26 MAX V(q26) FROM 2051u TO 2750u
+.meas tran repos26 FIND V(k26) AT=1999u
+B27 a27 0 V=0+(2.4752-0)*V(ret)
+R27 a27 h27 47470.0
+C27 h27 0 4935p
+Rx27 h27 k27 4747
+Ck27 k27 0 15p
+I27 k27 0 1u
+S27 un clk27 k27 0 ent1
+Rz27 clk27 0 100k
+At27 ret 0 clk27 0 clear nb27 q27 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k27) V(q27)
+.meas tran pic27 MAX V(k27) FROM 1u TO 1900u
+.meas tran ok27 MAX V(q27) FROM 100u TO 1900u
+.meas tran apres27 MAX V(q27) FROM 2051u TO 2750u
+.meas tran repos27 FIND V(k27) AT=1999u
+B28 a28 0 V=0.1+(3.465-0.1)*V(norm)
+R28 a28 h28 99000.0
+C28 h28 0 4465p
+Rx28 h28 k28 4653
+Ck28 k28 0 5p
+I28 k28 0 -1u
+S28 un clk28 k28 0 ent0
+Rz28 clk28 0 100k
+At28 norm 0 clk28 0 clear nb28 q28 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k28) V(q28)
+.meas tran pic28 MAX V(k28) FROM 1u TO 1900u
+.meas tran ok28 MAX V(q28) FROM 100u TO 1900u
+.meas tran apres28 MAX V(q28) FROM 2051u TO 2750u
+.meas tran repos28 FIND V(k28) AT=1999u
+.meas tran t28 WHEN V(q28)=.5 RISE=1
+B29 a29 0 V=0.1+(3.465-0.1)*V(court)
+R29 a29 h29 99000.0
+C29 h29 0 4465p
+Rx29 h29 k29 4653
+Ck29 k29 0 5p
+I29 k29 0 -1u
+S29 un clk29 k29 0 ent0
+Rz29 clk29 0 100k
+At29 court 0 clk29 0 clear nb29 q29 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k29) V(q29)
+.meas tran pic29 MAX V(k29) FROM 1u TO 1900u
+.meas tran ok29 MAX V(q29) FROM 100u TO 1900u
+.meas tran apres29 MAX V(q29) FROM 2051u TO 2750u
+.meas tran repos29 FIND V(k29) AT=1999u
+B30 a30 0 V=0.1+(3.465-0.1)*V(moy)
+R30 a30 h30 99000.0
+C30 h30 0 4465p
+Rx30 h30 k30 4653
+Ck30 k30 0 5p
+I30 k30 0 -1u
+S30 un clk30 k30 0 ent0
+Rz30 clk30 0 100k
+At30 moy 0 clk30 0 clear nb30 q30 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k30) V(q30)
+.meas tran pic30 MAX V(k30) FROM 1u TO 1900u
+.meas tran ok30 MAX V(q30) FROM 100u TO 1900u
+.meas tran apres30 MAX V(q30) FROM 2051u TO 2750u
+.meas tran repos30 FIND V(k30) AT=1999u
+B31 a31 0 V=0.1+(3.465-0.1)*V(train)
+R31 a31 h31 99000.0
+C31 h31 0 4465p
+Rx31 h31 k31 4653
+Ck31 k31 0 5p
+I31 k31 0 -1u
+S31 un clk31 k31 0 ent0
+Rz31 clk31 0 100k
+At31 train 0 clk31 0 clear nb31 q31 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k31) V(q31)
+.meas tran pic31 MAX V(k31) FROM 1u TO 1900u
+.meas tran ok31 MAX V(q31) FROM 100u TO 1900u
+.meas tran apres31 MAX V(q31) FROM 2051u TO 2750u
+.meas tran repos31 FIND V(k31) AT=1999u
+B32 a32 0 V=0.1+(3.465-0.1)*V(lg)
+R32 a32 h32 99000.0
+C32 h32 0 4465p
+Rx32 h32 k32 4653
+Ck32 k32 0 5p
+I32 k32 0 -1u
+S32 un clk32 k32 0 ent0
+Rz32 clk32 0 100k
+At32 lg 0 clk32 0 clear nb32 q32 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k32) V(q32)
+.meas tran pic32 MAX V(k32) FROM 1u TO 1900u
+.meas tran ok32 MAX V(q32) FROM 100u TO 1900u
+.meas tran apres32 MAX V(q32) FROM 2051u TO 2750u
+.meas tran repos32 FIND V(k32) AT=1999u
+B33 a33 0 V=0.1+(3.465-0.1)*V(st)
+R33 a33 h33 99000.0
+C33 h33 0 4465p
+Rx33 h33 k33 4653
+Ck33 k33 0 5p
+I33 k33 0 -1u
+S33 un clk33 k33 0 ent0
+Rz33 clk33 0 100k
+At33 st 0 clk33 0 clear nb33 q33 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k33) V(q33)
+.meas tran pic33 MAX V(k33) FROM 1u TO 1900u
+.meas tran ok33 MAX V(q33) FROM 100u TO 1900u
+.meas tran apres33 MAX V(q33) FROM 2051u TO 2750u
+.meas tran repos33 FIND V(k33) AT=1999u
+B34 a34 0 V=0.1+(3.465-0.1)*V(ret)
+R34 a34 h34 99000.0
+C34 h34 0 4465p
+Rx34 h34 k34 4653
+Ck34 k34 0 5p
+I34 k34 0 -1u
+S34 un clk34 k34 0 ent0
+Rz34 clk34 0 100k
+At34 ret 0 clk34 0 clear nb34 q34 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k34) V(q34)
+.meas tran pic34 MAX V(k34) FROM 1u TO 1900u
+.meas tran ok34 MAX V(q34) FROM 100u TO 1900u
+.meas tran apres34 MAX V(q34) FROM 2051u TO 2750u
+.meas tran repos34 FIND V(k34) AT=1999u
+B35 a35 0 V=0+(2.4752-0)*V(norm)
+R35 a35 h35 101000.0
+C35 h35 0 4935p
+Rx35 h35 k35 4747
+Ck35 k35 0 15p
+I35 k35 0 1u
+S35 un clk35 k35 0 ent1
+Rz35 clk35 0 100k
+At35 norm 0 clk35 0 clear nb35 q35 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k35) V(q35)
+.meas tran pic35 MAX V(k35) FROM 1u TO 1900u
+.meas tran ok35 MAX V(q35) FROM 100u TO 1900u
+.meas tran apres35 MAX V(q35) FROM 2051u TO 2750u
+.meas tran repos35 FIND V(k35) AT=1999u
+.meas tran t35 WHEN V(q35)=.5 RISE=1
+B36 a36 0 V=0+(2.4752-0)*V(court)
+R36 a36 h36 101000.0
+C36 h36 0 4935p
+Rx36 h36 k36 4747
+Ck36 k36 0 15p
+I36 k36 0 1u
+S36 un clk36 k36 0 ent1
+Rz36 clk36 0 100k
+At36 court 0 clk36 0 clear nb36 q36 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k36) V(q36)
+.meas tran pic36 MAX V(k36) FROM 1u TO 1900u
+.meas tran ok36 MAX V(q36) FROM 100u TO 1900u
+.meas tran apres36 MAX V(q36) FROM 2051u TO 2750u
+.meas tran repos36 FIND V(k36) AT=1999u
+B37 a37 0 V=0+(2.4752-0)*V(moy)
+R37 a37 h37 101000.0
+C37 h37 0 4935p
+Rx37 h37 k37 4747
+Ck37 k37 0 15p
+I37 k37 0 1u
+S37 un clk37 k37 0 ent1
+Rz37 clk37 0 100k
+At37 moy 0 clk37 0 clear nb37 q37 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k37) V(q37)
+.meas tran pic37 MAX V(k37) FROM 1u TO 1900u
+.meas tran ok37 MAX V(q37) FROM 100u TO 1900u
+.meas tran apres37 MAX V(q37) FROM 2051u TO 2750u
+.meas tran repos37 FIND V(k37) AT=1999u
+B38 a38 0 V=0+(2.4752-0)*V(train)
+R38 a38 h38 101000.0
+C38 h38 0 4935p
+Rx38 h38 k38 4747
+Ck38 k38 0 15p
+I38 k38 0 1u
+S38 un clk38 k38 0 ent1
+Rz38 clk38 0 100k
+At38 train 0 clk38 0 clear nb38 q38 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k38) V(q38)
+.meas tran pic38 MAX V(k38) FROM 1u TO 1900u
+.meas tran ok38 MAX V(q38) FROM 100u TO 1900u
+.meas tran apres38 MAX V(q38) FROM 2051u TO 2750u
+.meas tran repos38 FIND V(k38) AT=1999u
+B39 a39 0 V=0+(2.4752-0)*V(lg)
+R39 a39 h39 101000.0
+C39 h39 0 4935p
+Rx39 h39 k39 4747
+Ck39 k39 0 15p
+I39 k39 0 1u
+S39 un clk39 k39 0 ent1
+Rz39 clk39 0 100k
+At39 lg 0 clk39 0 clear nb39 q39 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k39) V(q39)
+.meas tran pic39 MAX V(k39) FROM 1u TO 1900u
+.meas tran ok39 MAX V(q39) FROM 100u TO 1900u
+.meas tran apres39 MAX V(q39) FROM 2051u TO 2750u
+.meas tran repos39 FIND V(k39) AT=1999u
+B40 a40 0 V=0+(2.4752-0)*V(st)
+R40 a40 h40 101000.0
+C40 h40 0 4935p
+Rx40 h40 k40 4747
+Ck40 k40 0 15p
+I40 k40 0 1u
+S40 un clk40 k40 0 ent1
+Rz40 clk40 0 100k
+At40 st 0 clk40 0 clear nb40 q40 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k40) V(q40)
+.meas tran pic40 MAX V(k40) FROM 1u TO 1900u
+.meas tran ok40 MAX V(q40) FROM 100u TO 1900u
+.meas tran apres40 MAX V(q40) FROM 2051u TO 2750u
+.meas tran repos40 FIND V(k40) AT=1999u
+B41 a41 0 V=0+(2.4752-0)*V(ret)
+R41 a41 h41 101000.0
+C41 h41 0 4935p
+Rx41 h41 k41 4747
+Ck41 k41 0 15p
+I41 k41 0 1u
+S41 un clk41 k41 0 ent1
+Rz41 clk41 0 100k
+At41 ret 0 clk41 0 clear nb41 q41 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(k41) V(q41)
+.meas tran pic41 MAX V(k41) FROM 1u TO 1900u
+.meas tran ok41 MAX V(q41) FROM 100u TO 1900u
+.meas tran apres41 MAX V(q41) FROM 2051u TO 2750u
+.meas tran repos41 FIND V(k41) AT=1999u
+.tran 0 2800u 0 100n
+.end

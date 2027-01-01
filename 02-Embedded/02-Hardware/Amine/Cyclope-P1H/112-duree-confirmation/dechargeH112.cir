@@ -1,0 +1,943 @@
+* H112 charge and reverse discharge to GPIO38. R=0 means branch omitted.
+.options method=gear reltol=.0005
+Vact act 0 PWL(0 0 1u 0 1.002u 1 91u 1 91.002u 0)
+Vprobe probe 0 PWL(0 0 1u 0 1.002u 1 91u 1 91.002u 0)
+Vlost lost 0 PWL(0 0 0.1u 0 0.10200000000000001u 1 91u 1 91.002u 0)
+.model pin0 SW(Ron=20 Roff=1G Vt=.5)
+.model d0 D(Ron=5 Roff=1G Vfwd=0.15)
+.model pin1 SW(Ron=65 Roff=1G Vt=.5)
+.model d1 D(Ron=5 Roff=1G Vfwd=0.35)
+Vb50 b50 0 PWL(0 0 47.0u 0 47.002u 1 47.5u 1 47.502u 0 48.0u 0 48.002u 1 48.5u 1 48.502u 0 49.0u 0 49.002u 1 49.5u 1 49.502u 0 50.0u 0 50.002u 1 50.5u 1 50.502u 0 51.0u 0 51.002u 1 51.5u 1 51.502u 0 52.0u 0 52.002u 1 52.5u 1 52.502u 0 53.0u 0 53.002u 1 53.5u 1 53.502u 0 54.0u 0 54.002u 1 54.5u 1 54.502u 0 55.0u 0 55.002u 1 55.5u 1 55.502u 0 56.0u 0 56.002u 1 56.5u 1 56.502u 0 57.0u 0 57.002u 1 57.5u 1 57.502u 0 58.0u 0 58.002u 1 58.5u 1 58.502u 0 59.0u 0 59.002u 1 59.5u 1 59.502u 0 60.0u 0 60.002u 1 60.5u 1 60.502u 0 61.0u 0 61.002u 1 61.5u 1 61.502u 0 62.0u 0 62.002u 1 62.5u 1 62.502u 0 63.0u 0 63.002u 1 63.5u 1 63.502u 0 64.0u 0 64.002u 1 64.5u 1 64.502u 0 65.0u 0 65.002u 1 65.5u 1 65.502u 0 66.0u 0 66.002u 1 66.5u 1 66.502u 0 67.0u 0 67.002u 1 67.5u 1 67.502u 0 68.0u 0 68.002u 1 68.5u 1 68.502u 0 69.0u 0 69.002u 1 69.5u 1 69.502u 0 70.0u 0 70.002u 1 70.5u 1 70.502u 0 71.0u 0 71.002u 1 71.5u 1 71.502u 0 72.0u 0 72.002u 1 72.5u 1 72.502u 0 73.0u 0 73.002u 1 73.5u 1 73.502u 0 74.0u 0 74.002u 1 74.5u 1 74.502u 0 75.0u 0 75.002u 1 75.5u 1 75.502u 0 76.0u 0 76.002u 1 76.5u 1 76.502u 0 77.0u 0 77.002u 1 77.5u 1 77.502u 0 78.0u 0 78.002u 1 78.5u 1 78.502u 0 79.0u 0 79.002u 1 79.5u 1 79.502u 0 80.0u 0 80.002u 1 80.5u 1 80.502u 0 81.0u 0 81.002u 1 81.5u 1 81.502u 0 82.0u 0 82.002u 1 82.5u 1 82.502u 0 83.0u 0 83.002u 1 83.5u 1 83.502u 0 84.0u 0 84.002u 1 84.5u 1 84.502u 0 85.0u 0 85.002u 1 85.5u 1 85.502u 0 86.0u 0 86.002u 1 86.5u 1 86.502u 0 87.0u 0 87.002u 1 87.5u 1 87.502u 0 88.0u 0 88.002u 1 88.5u 1 88.502u 0 89.0u 0 89.002u 1 89.5u 1 89.502u 0 90.0u 0 90.002u 1 90.5u 1 90.502u 0)
+Vb90 b90 0 PWL(0 0 47.0u 0 47.002u 1 47.9u 1 47.902u 0 48.0u 0 48.002u 1 48.9u 1 48.902u 0 49.0u 0 49.002u 1 49.9u 1 49.902u 0 50.0u 0 50.002u 1 50.9u 1 50.902u 0 51.0u 0 51.002u 1 51.9u 1 51.902u 0 52.0u 0 52.002u 1 52.9u 1 52.902u 0 53.0u 0 53.002u 1 53.9u 1 53.902u 0 54.0u 0 54.002u 1 54.9u 1 54.902u 0 55.0u 0 55.002u 1 55.9u 1 55.902u 0 56.0u 0 56.002u 1 56.9u 1 56.902u 0 57.0u 0 57.002u 1 57.9u 1 57.902u 0 58.0u 0 58.002u 1 58.9u 1 58.902u 0 59.0u 0 59.002u 1 59.9u 1 59.902u 0 60.0u 0 60.002u 1 60.9u 1 60.902u 0 61.0u 0 61.002u 1 61.9u 1 61.902u 0 62.0u 0 62.002u 1 62.9u 1 62.902u 0 63.0u 0 63.002u 1 63.9u 1 63.902u 0 64.0u 0 64.002u 1 64.9u 1 64.902u 0 65.0u 0 65.002u 1 65.9u 1 65.902u 0 66.0u 0 66.002u 1 66.9u 1 66.902u 0 67.0u 0 67.002u 1 67.9u 1 67.902u 0 68.0u 0 68.002u 1 68.9u 1 68.902u 0 69.0u 0 69.002u 1 69.9u 1 69.902u 0 70.0u 0 70.002u 1 70.9u 1 70.902u 0 71.0u 0 71.002u 1 71.9u 1 71.902u 0 72.0u 0 72.002u 1 72.9u 1 72.902u 0 73.0u 0 73.002u 1 73.9u 1 73.902u 0 74.0u 0 74.002u 1 74.9u 1 74.902u 0 75.0u 0 75.002u 1 75.9u 1 75.902u 0 76.0u 0 76.002u 1 76.9u 1 76.902u 0 77.0u 0 77.002u 1 77.9u 1 77.902u 0 78.0u 0 78.002u 1 78.9u 1 78.902u 0 79.0u 0 79.002u 1 79.9u 1 79.902u 0 80.0u 0 80.002u 1 80.9u 1 80.902u 0 81.0u 0 81.002u 1 81.9u 1 81.902u 0 82.0u 0 82.002u 1 82.9u 1 82.902u 0 83.0u 0 83.002u 1 83.9u 1 83.902u 0 84.0u 0 84.002u 1 84.9u 1 84.902u 0 85.0u 0 85.002u 1 85.9u 1 85.902u 0 86.0u 0 86.002u 1 86.9u 1 86.902u 0 87.0u 0 87.002u 1 87.9u 1 87.902u 0 88.0u 0 88.002u 1 88.9u 1 88.902u 0 89.0u 0 89.002u 1 89.9u 1 89.902u 0 90.0u 0 90.002u 1 90.9u 1 90.902u 0)
+Vb99 b99 0 PWL(0 0 47.0u 0 47.002u 1 47.99u 1 47.992000000000004u 0 48.0u 0 48.002u 1 48.99u 1 48.992000000000004u 0 49.0u 0 49.002u 1 49.99u 1 49.992000000000004u 0 50.0u 0 50.002u 1 50.99u 1 50.992000000000004u 0 51.0u 0 51.002u 1 51.99u 1 51.992000000000004u 0 52.0u 0 52.002u 1 52.99u 1 52.992000000000004u 0 53.0u 0 53.002u 1 53.99u 1 53.992000000000004u 0 54.0u 0 54.002u 1 54.99u 1 54.992000000000004u 0 55.0u 0 55.002u 1 55.99u 1 55.992000000000004u 0 56.0u 0 56.002u 1 56.99u 1 56.992000000000004u 0 57.0u 0 57.002u 1 57.99u 1 57.992000000000004u 0 58.0u 0 58.002u 1 58.99u 1 58.992000000000004u 0 59.0u 0 59.002u 1 59.99u 1 59.992000000000004u 0 60.0u 0 60.002u 1 60.99u 1 60.992000000000004u 0 61.0u 0 61.002u 1 61.99u 1 61.992000000000004u 0 62.0u 0 62.002u 1 62.99u 1 62.992000000000004u 0 63.0u 0 63.002u 1 63.99u 1 63.992000000000004u 0 64.0u 0 64.002u 1 64.99u 1 64.99199999999999u 0 65.0u 0 65.002u 1 65.99u 1 65.99199999999999u 0 66.0u 0 66.002u 1 66.99u 1 66.99199999999999u 0 67.0u 0 67.002u 1 67.99u 1 67.99199999999999u 0 68.0u 0 68.002u 1 68.99u 1 68.99199999999999u 0 69.0u 0 69.002u 1 69.99u 1 69.99199999999999u 0 70.0u 0 70.002u 1 70.99u 1 70.99199999999999u 0 71.0u 0 71.002u 1 71.99u 1 71.99199999999999u 0 72.0u 0 72.002u 1 72.99u 1 72.99199999999999u 0 73.0u 0 73.002u 1 73.99u 1 73.99199999999999u 0 74.0u 0 74.002u 1 74.99u 1 74.99199999999999u 0 75.0u 0 75.002u 1 75.99u 1 75.99199999999999u 0 76.0u 0 76.002u 1 76.99u 1 76.99199999999999u 0 77.0u 0 77.002u 1 77.99u 1 77.99199999999999u 0 78.0u 0 78.002u 1 78.99u 1 78.99199999999999u 0 79.0u 0 79.002u 1 79.99u 1 79.99199999999999u 0 80.0u 0 80.002u 1 80.99u 1 80.99199999999999u 0 81.0u 0 81.002u 1 81.99u 1 81.99199999999999u 0 82.0u 0 82.002u 1 82.99u 1 82.99199999999999u 0 83.0u 0 83.002u 1 83.99u 1 83.99199999999999u 0 84.0u 0 84.002u 1 84.99u 1 84.99199999999999u 0 85.0u 0 85.002u 1 85.99u 1 85.99199999999999u 0 86.0u 0 86.002u 1 86.99u 1 86.99199999999999u 0 87.0u 0 87.002u 1 87.99u 1 87.99199999999999u 0 88.0u 0 88.002u 1 88.99u 1 88.99199999999999u 0 89.0u 0 89.002u 1 89.99u 1 89.99199999999999u 0 90.0u 0 90.002u 1 90.99u 1 90.99199999999999u 0)
+B0 u0 0 V=V(act)*3.465
+S0 u0 a0 one 0 pin0
+Rp0 a0 0 4747
+Ca0 a0 0 15p
+R0 a0 h0 4653
+C0 h0 0 4465p
+Rsh0 h0 k0 1G
+D0 k0 a0 d0
+Vrail0 rail0 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl0 a0 0 I=max(0,(V(a0)-V(rail0)-.3)/25)
+Bch0 h0 0 I=max(0,(V(h0)-V(rail0)-.3)/25)
+Bs0 ret0 0 V=max(0,(V(a0)-V(rail0)-.3)/25)+max(0,(V(h0)-V(rail0)-.3)/25)
+.save V(h0) V(a0) V(ret0) I(Rsh0)
+.meas tran pic0 MAX V(h0) FROM 1u TO 91u
+.meas tran ligne0 MAX V(a0) FROM 91.1u TO 93u
+.meas tran diode0 MAX I(Rsh0) FROM 90.99u TO 99u
+.meas tran injection0 MAX V(ret0) FROM 91u TO 99u
+.meas tran charge0 INTEG V(ret0) FROM 91u TO 160u
+.meas tran residu0 FIND V(h0) AT=160u
+.meas tran monte0 WHEN V(h0)=1.2 RISE=1
+.meas tran chute0 WHEN V(h0)=.69 FALL=1 TD=90u
+B1 u1 0 V=V(act)*3.465
+S1 u1 a1 lost 0 pin0
+Rp1 a1 0 4747
+Ca1 a1 0 15p
+R1 a1 h1 4653
+C1 h1 0 4465p
+Rsh1 h1 k1 1G
+D1 k1 a1 d0
+Vrail1 rail1 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl1 a1 0 I=max(0,(V(a1)-V(rail1)-.3)/25)
+Bch1 h1 0 I=max(0,(V(h1)-V(rail1)-.3)/25)
+Bs1 ret1 0 V=max(0,(V(a1)-V(rail1)-.3)/25)+max(0,(V(h1)-V(rail1)-.3)/25)
+.save V(h1) V(a1) V(ret1) I(Rsh1)
+.meas tran pic1 MAX V(h1) FROM 1u TO 91u
+.meas tran ligne1 MAX V(a1) FROM 91.1u TO 93u
+.meas tran diode1 MAX I(Rsh1) FROM 90.99u TO 99u
+.meas tran injection1 MAX V(ret1) FROM 91u TO 99u
+.meas tran charge1 INTEG V(ret1) FROM 91u TO 160u
+.meas tran residu1 FIND V(h1) AT=160u
+B2 u2 0 V=V(act)*3.465
+S2 u2 a2 lost 0 pin0
+Rp2 a2 0 4747
+Ca2 a2 0 15p
+R2 a2 h2 4653
+C2 h2 0 4465p
+Rsh2 h2 k2 1G
+D2 k2 a2 d0
+Vrail2 rail2 0 PWL(0 3.465 91u 3.465 91.002u 0)
+Bcl2 a2 0 I=max(0,(V(a2)-V(rail2)-.3)/25)
+Bch2 h2 0 I=max(0,(V(h2)-V(rail2)-.3)/25)
+Bs2 ret2 0 V=max(0,(V(a2)-V(rail2)-.3)/25)+max(0,(V(h2)-V(rail2)-.3)/25)
+.save V(h2) V(a2) V(ret2) I(Rsh2)
+.meas tran pic2 MAX V(h2) FROM 1u TO 91u
+.meas tran ligne2 MAX V(a2) FROM 91.1u TO 93u
+.meas tran diode2 MAX I(Rsh2) FROM 90.99u TO 99u
+.meas tran injection2 MAX V(ret2) FROM 91u TO 99u
+.meas tran charge2 INTEG V(ret2) FROM 91u TO 160u
+.meas tran residu2 FIND V(h2) AT=160u
+B3 u3 0 V=V(b90)*3.465
+S3 u3 a3 one 0 pin0
+Rp3 a3 0 4747
+Ca3 a3 0 15p
+R3 a3 h3 4653
+C3 h3 0 4465p
+Rsh3 h3 k3 1G
+D3 k3 a3 d0
+Vrail3 rail3 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl3 a3 0 I=max(0,(V(a3)-V(rail3)-.3)/25)
+Bch3 h3 0 I=max(0,(V(h3)-V(rail3)-.3)/25)
+Bs3 ret3 0 V=max(0,(V(a3)-V(rail3)-.3)/25)+max(0,(V(h3)-V(rail3)-.3)/25)
+.save V(h3) V(a3) V(ret3) I(Rsh3)
+.meas tran pic3 MAX V(h3) FROM 1u TO 91u
+.meas tran ligne3 MAX V(a3) FROM 91.1u TO 93u
+.meas tran diode3 MAX I(Rsh3) FROM 90.99u TO 99u
+.meas tran injection3 MAX V(ret3) FROM 91u TO 99u
+.meas tran charge3 INTEG V(ret3) FROM 91u TO 160u
+.meas tran residu3 FIND V(h3) AT=160u
+B4 u4 0 V=V(b99)*3.465
+S4 u4 a4 one 0 pin0
+Rp4 a4 0 4747
+Ca4 a4 0 15p
+R4 a4 h4 4653
+C4 h4 0 4465p
+Rsh4 h4 k4 1G
+D4 k4 a4 d0
+Vrail4 rail4 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl4 a4 0 I=max(0,(V(a4)-V(rail4)-.3)/25)
+Bch4 h4 0 I=max(0,(V(h4)-V(rail4)-.3)/25)
+Bs4 ret4 0 V=max(0,(V(a4)-V(rail4)-.3)/25)+max(0,(V(h4)-V(rail4)-.3)/25)
+.save V(h4) V(a4) V(ret4) I(Rsh4)
+.meas tran pic4 MAX V(h4) FROM 1u TO 91u
+.meas tran ligne4 MAX V(a4) FROM 91.1u TO 93u
+.meas tran diode4 MAX I(Rsh4) FROM 90.99u TO 99u
+.meas tran injection4 MAX V(ret4) FROM 91u TO 99u
+.meas tran charge4 INTEG V(ret4) FROM 91u TO 160u
+.meas tran residu4 FIND V(h4) AT=160u
+B5 u5 0 V=V(b50)*3.465
+S5 u5 a5 one 0 pin0
+Rp5 a5 0 4747
+Ca5 a5 0 15p
+R5 a5 h5 4653
+C5 h5 0 4465p
+Rsh5 h5 k5 1G
+D5 k5 a5 d0
+Vrail5 rail5 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl5 a5 0 I=max(0,(V(a5)-V(rail5)-.3)/25)
+Bch5 h5 0 I=max(0,(V(h5)-V(rail5)-.3)/25)
+Bs5 ret5 0 V=max(0,(V(a5)-V(rail5)-.3)/25)+max(0,(V(h5)-V(rail5)-.3)/25)
+.save V(h5) V(a5) V(ret5) I(Rsh5)
+.meas tran pic5 MAX V(h5) FROM 1u TO 91u
+.meas tran ligne5 MAX V(a5) FROM 91.1u TO 93u
+.meas tran diode5 MAX I(Rsh5) FROM 90.99u TO 99u
+.meas tran injection5 MAX V(ret5) FROM 91u TO 99u
+.meas tran charge5 INTEG V(ret5) FROM 91u TO 160u
+.meas tran residu5 FIND V(h5) AT=160u
+B6 u6 0 V=V(act)*3.094
+S6 u6 a6 one 0 pin1
+Rp6 a6 0 4653
+Ca6 a6 0 60p
+R6 a6 h6 4747
+C6 h6 0 4935p
+Rsh6 h6 k6 1G
+D6 k6 a6 d1
+Vrail6 rail6 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl6 a6 0 I=max(0,(V(a6)-V(rail6)-.3)/25)
+Bch6 h6 0 I=max(0,(V(h6)-V(rail6)-.3)/25)
+Bs6 ret6 0 V=max(0,(V(a6)-V(rail6)-.3)/25)+max(0,(V(h6)-V(rail6)-.3)/25)
+.save V(h6) V(a6) V(ret6) I(Rsh6)
+.meas tran pic6 MAX V(h6) FROM 1u TO 91u
+.meas tran ligne6 MAX V(a6) FROM 91.1u TO 93u
+.meas tran diode6 MAX I(Rsh6) FROM 90.99u TO 99u
+.meas tran injection6 MAX V(ret6) FROM 91u TO 99u
+.meas tran charge6 INTEG V(ret6) FROM 91u TO 160u
+.meas tran residu6 FIND V(h6) AT=160u
+.meas tran monte6 WHEN V(h6)=2.32 RISE=1
+.meas tran chute6 WHEN V(h6)=.69 FALL=1 TD=90u
+B7 u7 0 V=V(act)*3.094
+S7 u7 a7 lost 0 pin1
+Rp7 a7 0 4653
+Ca7 a7 0 60p
+R7 a7 h7 4747
+C7 h7 0 4935p
+Rsh7 h7 k7 1G
+D7 k7 a7 d1
+Vrail7 rail7 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl7 a7 0 I=max(0,(V(a7)-V(rail7)-.3)/25)
+Bch7 h7 0 I=max(0,(V(h7)-V(rail7)-.3)/25)
+Bs7 ret7 0 V=max(0,(V(a7)-V(rail7)-.3)/25)+max(0,(V(h7)-V(rail7)-.3)/25)
+.save V(h7) V(a7) V(ret7) I(Rsh7)
+.meas tran pic7 MAX V(h7) FROM 1u TO 91u
+.meas tran ligne7 MAX V(a7) FROM 91.1u TO 93u
+.meas tran diode7 MAX I(Rsh7) FROM 90.99u TO 99u
+.meas tran injection7 MAX V(ret7) FROM 91u TO 99u
+.meas tran charge7 INTEG V(ret7) FROM 91u TO 160u
+.meas tran residu7 FIND V(h7) AT=160u
+B8 u8 0 V=V(act)*3.094
+S8 u8 a8 lost 0 pin1
+Rp8 a8 0 4653
+Ca8 a8 0 60p
+R8 a8 h8 4747
+C8 h8 0 4935p
+Rsh8 h8 k8 1G
+D8 k8 a8 d1
+Vrail8 rail8 0 PWL(0 3.094 91u 3.094 91.002u 0)
+Bcl8 a8 0 I=max(0,(V(a8)-V(rail8)-.3)/25)
+Bch8 h8 0 I=max(0,(V(h8)-V(rail8)-.3)/25)
+Bs8 ret8 0 V=max(0,(V(a8)-V(rail8)-.3)/25)+max(0,(V(h8)-V(rail8)-.3)/25)
+.save V(h8) V(a8) V(ret8) I(Rsh8)
+.meas tran pic8 MAX V(h8) FROM 1u TO 91u
+.meas tran ligne8 MAX V(a8) FROM 91.1u TO 93u
+.meas tran diode8 MAX I(Rsh8) FROM 90.99u TO 99u
+.meas tran injection8 MAX V(ret8) FROM 91u TO 99u
+.meas tran charge8 INTEG V(ret8) FROM 91u TO 160u
+.meas tran residu8 FIND V(h8) AT=160u
+B9 u9 0 V=V(b90)*3.094
+S9 u9 a9 one 0 pin1
+Rp9 a9 0 4653
+Ca9 a9 0 60p
+R9 a9 h9 4747
+C9 h9 0 4935p
+Rsh9 h9 k9 1G
+D9 k9 a9 d1
+Vrail9 rail9 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl9 a9 0 I=max(0,(V(a9)-V(rail9)-.3)/25)
+Bch9 h9 0 I=max(0,(V(h9)-V(rail9)-.3)/25)
+Bs9 ret9 0 V=max(0,(V(a9)-V(rail9)-.3)/25)+max(0,(V(h9)-V(rail9)-.3)/25)
+.save V(h9) V(a9) V(ret9) I(Rsh9)
+.meas tran pic9 MAX V(h9) FROM 1u TO 91u
+.meas tran ligne9 MAX V(a9) FROM 91.1u TO 93u
+.meas tran diode9 MAX I(Rsh9) FROM 90.99u TO 99u
+.meas tran injection9 MAX V(ret9) FROM 91u TO 99u
+.meas tran charge9 INTEG V(ret9) FROM 91u TO 160u
+.meas tran residu9 FIND V(h9) AT=160u
+B10 u10 0 V=V(b99)*3.094
+S10 u10 a10 one 0 pin1
+Rp10 a10 0 4653
+Ca10 a10 0 60p
+R10 a10 h10 4747
+C10 h10 0 4935p
+Rsh10 h10 k10 1G
+D10 k10 a10 d1
+Vrail10 rail10 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl10 a10 0 I=max(0,(V(a10)-V(rail10)-.3)/25)
+Bch10 h10 0 I=max(0,(V(h10)-V(rail10)-.3)/25)
+Bs10 ret10 0 V=max(0,(V(a10)-V(rail10)-.3)/25)+max(0,(V(h10)-V(rail10)-.3)/25)
+.save V(h10) V(a10) V(ret10) I(Rsh10)
+.meas tran pic10 MAX V(h10) FROM 1u TO 91u
+.meas tran ligne10 MAX V(a10) FROM 91.1u TO 93u
+.meas tran diode10 MAX I(Rsh10) FROM 90.99u TO 99u
+.meas tran injection10 MAX V(ret10) FROM 91u TO 99u
+.meas tran charge10 INTEG V(ret10) FROM 91u TO 160u
+.meas tran residu10 FIND V(h10) AT=160u
+B11 u11 0 V=V(b50)*3.094
+S11 u11 a11 one 0 pin1
+Rp11 a11 0 4653
+Ca11 a11 0 60p
+R11 a11 h11 4747
+C11 h11 0 4935p
+Rsh11 h11 k11 1G
+D11 k11 a11 d1
+Vrail11 rail11 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl11 a11 0 I=max(0,(V(a11)-V(rail11)-.3)/25)
+Bch11 h11 0 I=max(0,(V(h11)-V(rail11)-.3)/25)
+Bs11 ret11 0 V=max(0,(V(a11)-V(rail11)-.3)/25)+max(0,(V(h11)-V(rail11)-.3)/25)
+.save V(h11) V(a11) V(ret11) I(Rsh11)
+.meas tran pic11 MAX V(h11) FROM 1u TO 91u
+.meas tran ligne11 MAX V(a11) FROM 91.1u TO 93u
+.meas tran diode11 MAX I(Rsh11) FROM 90.99u TO 99u
+.meas tran injection11 MAX V(ret11) FROM 91u TO 99u
+.meas tran charge11 INTEG V(ret11) FROM 91u TO 160u
+.meas tran residu11 FIND V(h11) AT=160u
+B12 u12 0 V=V(act)*3.465
+S12 u12 a12 one 0 pin0
+Rp12 a12 0 4747
+Ca12 a12 0 15p
+R12 a12 h12 4653
+C12 h12 0 4465p
+Rsh12 h12 k12 100
+D12 k12 a12 d0
+Vrail12 rail12 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl12 a12 0 I=max(0,(V(a12)-V(rail12)-.3)/25)
+Bch12 h12 0 I=max(0,(V(h12)-V(rail12)-.3)/25)
+Bs12 ret12 0 V=max(0,(V(a12)-V(rail12)-.3)/25)+max(0,(V(h12)-V(rail12)-.3)/25)
+.save V(h12) V(a12) V(ret12) I(Rsh12)
+.meas tran pic12 MAX V(h12) FROM 1u TO 91u
+.meas tran ligne12 MAX V(a12) FROM 91.1u TO 93u
+.meas tran diode12 MAX I(Rsh12) FROM 90.99u TO 99u
+.meas tran injection12 MAX V(ret12) FROM 91u TO 99u
+.meas tran charge12 INTEG V(ret12) FROM 91u TO 160u
+.meas tran residu12 FIND V(h12) AT=160u
+.meas tran monte12 WHEN V(h12)=1.2 RISE=1
+.meas tran chute12 WHEN V(h12)=.69 FALL=1 TD=90u
+B13 u13 0 V=V(act)*3.465
+S13 u13 a13 lost 0 pin0
+Rp13 a13 0 4747
+Ca13 a13 0 15p
+R13 a13 h13 4653
+C13 h13 0 4465p
+Rsh13 h13 k13 100
+D13 k13 a13 d0
+Vrail13 rail13 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl13 a13 0 I=max(0,(V(a13)-V(rail13)-.3)/25)
+Bch13 h13 0 I=max(0,(V(h13)-V(rail13)-.3)/25)
+Bs13 ret13 0 V=max(0,(V(a13)-V(rail13)-.3)/25)+max(0,(V(h13)-V(rail13)-.3)/25)
+.save V(h13) V(a13) V(ret13) I(Rsh13)
+.meas tran pic13 MAX V(h13) FROM 1u TO 91u
+.meas tran ligne13 MAX V(a13) FROM 91.1u TO 93u
+.meas tran diode13 MAX I(Rsh13) FROM 90.99u TO 99u
+.meas tran injection13 MAX V(ret13) FROM 91u TO 99u
+.meas tran charge13 INTEG V(ret13) FROM 91u TO 160u
+.meas tran residu13 FIND V(h13) AT=160u
+B14 u14 0 V=V(act)*3.465
+S14 u14 a14 lost 0 pin0
+Rp14 a14 0 4747
+Ca14 a14 0 15p
+R14 a14 h14 4653
+C14 h14 0 4465p
+Rsh14 h14 k14 100
+D14 k14 a14 d0
+Vrail14 rail14 0 PWL(0 3.465 91u 3.465 91.002u 0)
+Bcl14 a14 0 I=max(0,(V(a14)-V(rail14)-.3)/25)
+Bch14 h14 0 I=max(0,(V(h14)-V(rail14)-.3)/25)
+Bs14 ret14 0 V=max(0,(V(a14)-V(rail14)-.3)/25)+max(0,(V(h14)-V(rail14)-.3)/25)
+.save V(h14) V(a14) V(ret14) I(Rsh14)
+.meas tran pic14 MAX V(h14) FROM 1u TO 91u
+.meas tran ligne14 MAX V(a14) FROM 91.1u TO 93u
+.meas tran diode14 MAX I(Rsh14) FROM 90.99u TO 99u
+.meas tran injection14 MAX V(ret14) FROM 91u TO 99u
+.meas tran charge14 INTEG V(ret14) FROM 91u TO 160u
+.meas tran residu14 FIND V(h14) AT=160u
+B15 u15 0 V=V(b90)*3.465
+S15 u15 a15 one 0 pin0
+Rp15 a15 0 4747
+Ca15 a15 0 15p
+R15 a15 h15 4653
+C15 h15 0 4465p
+Rsh15 h15 k15 100
+D15 k15 a15 d0
+Vrail15 rail15 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl15 a15 0 I=max(0,(V(a15)-V(rail15)-.3)/25)
+Bch15 h15 0 I=max(0,(V(h15)-V(rail15)-.3)/25)
+Bs15 ret15 0 V=max(0,(V(a15)-V(rail15)-.3)/25)+max(0,(V(h15)-V(rail15)-.3)/25)
+.save V(h15) V(a15) V(ret15) I(Rsh15)
+.meas tran pic15 MAX V(h15) FROM 1u TO 91u
+.meas tran ligne15 MAX V(a15) FROM 91.1u TO 93u
+.meas tran diode15 MAX I(Rsh15) FROM 90.99u TO 99u
+.meas tran injection15 MAX V(ret15) FROM 91u TO 99u
+.meas tran charge15 INTEG V(ret15) FROM 91u TO 160u
+.meas tran residu15 FIND V(h15) AT=160u
+B16 u16 0 V=V(b99)*3.465
+S16 u16 a16 one 0 pin0
+Rp16 a16 0 4747
+Ca16 a16 0 15p
+R16 a16 h16 4653
+C16 h16 0 4465p
+Rsh16 h16 k16 100
+D16 k16 a16 d0
+Vrail16 rail16 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl16 a16 0 I=max(0,(V(a16)-V(rail16)-.3)/25)
+Bch16 h16 0 I=max(0,(V(h16)-V(rail16)-.3)/25)
+Bs16 ret16 0 V=max(0,(V(a16)-V(rail16)-.3)/25)+max(0,(V(h16)-V(rail16)-.3)/25)
+.save V(h16) V(a16) V(ret16) I(Rsh16)
+.meas tran pic16 MAX V(h16) FROM 1u TO 91u
+.meas tran ligne16 MAX V(a16) FROM 91.1u TO 93u
+.meas tran diode16 MAX I(Rsh16) FROM 90.99u TO 99u
+.meas tran injection16 MAX V(ret16) FROM 91u TO 99u
+.meas tran charge16 INTEG V(ret16) FROM 91u TO 160u
+.meas tran residu16 FIND V(h16) AT=160u
+B17 u17 0 V=V(b50)*3.465
+S17 u17 a17 one 0 pin0
+Rp17 a17 0 4747
+Ca17 a17 0 15p
+R17 a17 h17 4653
+C17 h17 0 4465p
+Rsh17 h17 k17 100
+D17 k17 a17 d0
+Vrail17 rail17 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl17 a17 0 I=max(0,(V(a17)-V(rail17)-.3)/25)
+Bch17 h17 0 I=max(0,(V(h17)-V(rail17)-.3)/25)
+Bs17 ret17 0 V=max(0,(V(a17)-V(rail17)-.3)/25)+max(0,(V(h17)-V(rail17)-.3)/25)
+.save V(h17) V(a17) V(ret17) I(Rsh17)
+.meas tran pic17 MAX V(h17) FROM 1u TO 91u
+.meas tran ligne17 MAX V(a17) FROM 91.1u TO 93u
+.meas tran diode17 MAX I(Rsh17) FROM 90.99u TO 99u
+.meas tran injection17 MAX V(ret17) FROM 91u TO 99u
+.meas tran charge17 INTEG V(ret17) FROM 91u TO 160u
+.meas tran residu17 FIND V(h17) AT=160u
+B18 u18 0 V=V(act)*3.094
+S18 u18 a18 one 0 pin1
+Rp18 a18 0 4653
+Ca18 a18 0 60p
+R18 a18 h18 4747
+C18 h18 0 4935p
+Rsh18 h18 k18 100
+D18 k18 a18 d1
+Vrail18 rail18 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl18 a18 0 I=max(0,(V(a18)-V(rail18)-.3)/25)
+Bch18 h18 0 I=max(0,(V(h18)-V(rail18)-.3)/25)
+Bs18 ret18 0 V=max(0,(V(a18)-V(rail18)-.3)/25)+max(0,(V(h18)-V(rail18)-.3)/25)
+.save V(h18) V(a18) V(ret18) I(Rsh18)
+.meas tran pic18 MAX V(h18) FROM 1u TO 91u
+.meas tran ligne18 MAX V(a18) FROM 91.1u TO 93u
+.meas tran diode18 MAX I(Rsh18) FROM 90.99u TO 99u
+.meas tran injection18 MAX V(ret18) FROM 91u TO 99u
+.meas tran charge18 INTEG V(ret18) FROM 91u TO 160u
+.meas tran residu18 FIND V(h18) AT=160u
+.meas tran monte18 WHEN V(h18)=2.32 RISE=1
+.meas tran chute18 WHEN V(h18)=.69 FALL=1 TD=90u
+B19 u19 0 V=V(act)*3.094
+S19 u19 a19 lost 0 pin1
+Rp19 a19 0 4653
+Ca19 a19 0 60p
+R19 a19 h19 4747
+C19 h19 0 4935p
+Rsh19 h19 k19 100
+D19 k19 a19 d1
+Vrail19 rail19 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl19 a19 0 I=max(0,(V(a19)-V(rail19)-.3)/25)
+Bch19 h19 0 I=max(0,(V(h19)-V(rail19)-.3)/25)
+Bs19 ret19 0 V=max(0,(V(a19)-V(rail19)-.3)/25)+max(0,(V(h19)-V(rail19)-.3)/25)
+.save V(h19) V(a19) V(ret19) I(Rsh19)
+.meas tran pic19 MAX V(h19) FROM 1u TO 91u
+.meas tran ligne19 MAX V(a19) FROM 91.1u TO 93u
+.meas tran diode19 MAX I(Rsh19) FROM 90.99u TO 99u
+.meas tran injection19 MAX V(ret19) FROM 91u TO 99u
+.meas tran charge19 INTEG V(ret19) FROM 91u TO 160u
+.meas tran residu19 FIND V(h19) AT=160u
+B20 u20 0 V=V(act)*3.094
+S20 u20 a20 lost 0 pin1
+Rp20 a20 0 4653
+Ca20 a20 0 60p
+R20 a20 h20 4747
+C20 h20 0 4935p
+Rsh20 h20 k20 100
+D20 k20 a20 d1
+Vrail20 rail20 0 PWL(0 3.094 91u 3.094 91.002u 0)
+Bcl20 a20 0 I=max(0,(V(a20)-V(rail20)-.3)/25)
+Bch20 h20 0 I=max(0,(V(h20)-V(rail20)-.3)/25)
+Bs20 ret20 0 V=max(0,(V(a20)-V(rail20)-.3)/25)+max(0,(V(h20)-V(rail20)-.3)/25)
+.save V(h20) V(a20) V(ret20) I(Rsh20)
+.meas tran pic20 MAX V(h20) FROM 1u TO 91u
+.meas tran ligne20 MAX V(a20) FROM 91.1u TO 93u
+.meas tran diode20 MAX I(Rsh20) FROM 90.99u TO 99u
+.meas tran injection20 MAX V(ret20) FROM 91u TO 99u
+.meas tran charge20 INTEG V(ret20) FROM 91u TO 160u
+.meas tran residu20 FIND V(h20) AT=160u
+B21 u21 0 V=V(b90)*3.094
+S21 u21 a21 one 0 pin1
+Rp21 a21 0 4653
+Ca21 a21 0 60p
+R21 a21 h21 4747
+C21 h21 0 4935p
+Rsh21 h21 k21 100
+D21 k21 a21 d1
+Vrail21 rail21 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl21 a21 0 I=max(0,(V(a21)-V(rail21)-.3)/25)
+Bch21 h21 0 I=max(0,(V(h21)-V(rail21)-.3)/25)
+Bs21 ret21 0 V=max(0,(V(a21)-V(rail21)-.3)/25)+max(0,(V(h21)-V(rail21)-.3)/25)
+.save V(h21) V(a21) V(ret21) I(Rsh21)
+.meas tran pic21 MAX V(h21) FROM 1u TO 91u
+.meas tran ligne21 MAX V(a21) FROM 91.1u TO 93u
+.meas tran diode21 MAX I(Rsh21) FROM 90.99u TO 99u
+.meas tran injection21 MAX V(ret21) FROM 91u TO 99u
+.meas tran charge21 INTEG V(ret21) FROM 91u TO 160u
+.meas tran residu21 FIND V(h21) AT=160u
+B22 u22 0 V=V(b99)*3.094
+S22 u22 a22 one 0 pin1
+Rp22 a22 0 4653
+Ca22 a22 0 60p
+R22 a22 h22 4747
+C22 h22 0 4935p
+Rsh22 h22 k22 100
+D22 k22 a22 d1
+Vrail22 rail22 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl22 a22 0 I=max(0,(V(a22)-V(rail22)-.3)/25)
+Bch22 h22 0 I=max(0,(V(h22)-V(rail22)-.3)/25)
+Bs22 ret22 0 V=max(0,(V(a22)-V(rail22)-.3)/25)+max(0,(V(h22)-V(rail22)-.3)/25)
+.save V(h22) V(a22) V(ret22) I(Rsh22)
+.meas tran pic22 MAX V(h22) FROM 1u TO 91u
+.meas tran ligne22 MAX V(a22) FROM 91.1u TO 93u
+.meas tran diode22 MAX I(Rsh22) FROM 90.99u TO 99u
+.meas tran injection22 MAX V(ret22) FROM 91u TO 99u
+.meas tran charge22 INTEG V(ret22) FROM 91u TO 160u
+.meas tran residu22 FIND V(h22) AT=160u
+B23 u23 0 V=V(b50)*3.094
+S23 u23 a23 one 0 pin1
+Rp23 a23 0 4653
+Ca23 a23 0 60p
+R23 a23 h23 4747
+C23 h23 0 4935p
+Rsh23 h23 k23 100
+D23 k23 a23 d1
+Vrail23 rail23 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl23 a23 0 I=max(0,(V(a23)-V(rail23)-.3)/25)
+Bch23 h23 0 I=max(0,(V(h23)-V(rail23)-.3)/25)
+Bs23 ret23 0 V=max(0,(V(a23)-V(rail23)-.3)/25)+max(0,(V(h23)-V(rail23)-.3)/25)
+.save V(h23) V(a23) V(ret23) I(Rsh23)
+.meas tran pic23 MAX V(h23) FROM 1u TO 91u
+.meas tran ligne23 MAX V(a23) FROM 91.1u TO 93u
+.meas tran diode23 MAX I(Rsh23) FROM 90.99u TO 99u
+.meas tran injection23 MAX V(ret23) FROM 91u TO 99u
+.meas tran charge23 INTEG V(ret23) FROM 91u TO 160u
+.meas tran residu23 FIND V(h23) AT=160u
+B24 u24 0 V=V(act)*3.465
+S24 u24 a24 one 0 pin0
+Rp24 a24 0 4747
+Ca24 a24 0 15p
+R24 a24 h24 4653
+C24 h24 0 4465p
+Rsh24 h24 k24 220
+D24 k24 a24 d0
+Vrail24 rail24 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl24 a24 0 I=max(0,(V(a24)-V(rail24)-.3)/25)
+Bch24 h24 0 I=max(0,(V(h24)-V(rail24)-.3)/25)
+Bs24 ret24 0 V=max(0,(V(a24)-V(rail24)-.3)/25)+max(0,(V(h24)-V(rail24)-.3)/25)
+.save V(h24) V(a24) V(ret24) I(Rsh24)
+.meas tran pic24 MAX V(h24) FROM 1u TO 91u
+.meas tran ligne24 MAX V(a24) FROM 91.1u TO 93u
+.meas tran diode24 MAX I(Rsh24) FROM 90.99u TO 99u
+.meas tran injection24 MAX V(ret24) FROM 91u TO 99u
+.meas tran charge24 INTEG V(ret24) FROM 91u TO 160u
+.meas tran residu24 FIND V(h24) AT=160u
+.meas tran monte24 WHEN V(h24)=1.2 RISE=1
+.meas tran chute24 WHEN V(h24)=.69 FALL=1 TD=90u
+B25 u25 0 V=V(act)*3.465
+S25 u25 a25 lost 0 pin0
+Rp25 a25 0 4747
+Ca25 a25 0 15p
+R25 a25 h25 4653
+C25 h25 0 4465p
+Rsh25 h25 k25 220
+D25 k25 a25 d0
+Vrail25 rail25 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl25 a25 0 I=max(0,(V(a25)-V(rail25)-.3)/25)
+Bch25 h25 0 I=max(0,(V(h25)-V(rail25)-.3)/25)
+Bs25 ret25 0 V=max(0,(V(a25)-V(rail25)-.3)/25)+max(0,(V(h25)-V(rail25)-.3)/25)
+.save V(h25) V(a25) V(ret25) I(Rsh25)
+.meas tran pic25 MAX V(h25) FROM 1u TO 91u
+.meas tran ligne25 MAX V(a25) FROM 91.1u TO 93u
+.meas tran diode25 MAX I(Rsh25) FROM 90.99u TO 99u
+.meas tran injection25 MAX V(ret25) FROM 91u TO 99u
+.meas tran charge25 INTEG V(ret25) FROM 91u TO 160u
+.meas tran residu25 FIND V(h25) AT=160u
+B26 u26 0 V=V(act)*3.465
+S26 u26 a26 lost 0 pin0
+Rp26 a26 0 4747
+Ca26 a26 0 15p
+R26 a26 h26 4653
+C26 h26 0 4465p
+Rsh26 h26 k26 220
+D26 k26 a26 d0
+Vrail26 rail26 0 PWL(0 3.465 91u 3.465 91.002u 0)
+Bcl26 a26 0 I=max(0,(V(a26)-V(rail26)-.3)/25)
+Bch26 h26 0 I=max(0,(V(h26)-V(rail26)-.3)/25)
+Bs26 ret26 0 V=max(0,(V(a26)-V(rail26)-.3)/25)+max(0,(V(h26)-V(rail26)-.3)/25)
+.save V(h26) V(a26) V(ret26) I(Rsh26)
+.meas tran pic26 MAX V(h26) FROM 1u TO 91u
+.meas tran ligne26 MAX V(a26) FROM 91.1u TO 93u
+.meas tran diode26 MAX I(Rsh26) FROM 90.99u TO 99u
+.meas tran injection26 MAX V(ret26) FROM 91u TO 99u
+.meas tran charge26 INTEG V(ret26) FROM 91u TO 160u
+.meas tran residu26 FIND V(h26) AT=160u
+B27 u27 0 V=V(b90)*3.465
+S27 u27 a27 one 0 pin0
+Rp27 a27 0 4747
+Ca27 a27 0 15p
+R27 a27 h27 4653
+C27 h27 0 4465p
+Rsh27 h27 k27 220
+D27 k27 a27 d0
+Vrail27 rail27 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl27 a27 0 I=max(0,(V(a27)-V(rail27)-.3)/25)
+Bch27 h27 0 I=max(0,(V(h27)-V(rail27)-.3)/25)
+Bs27 ret27 0 V=max(0,(V(a27)-V(rail27)-.3)/25)+max(0,(V(h27)-V(rail27)-.3)/25)
+.save V(h27) V(a27) V(ret27) I(Rsh27)
+.meas tran pic27 MAX V(h27) FROM 1u TO 91u
+.meas tran ligne27 MAX V(a27) FROM 91.1u TO 93u
+.meas tran diode27 MAX I(Rsh27) FROM 90.99u TO 99u
+.meas tran injection27 MAX V(ret27) FROM 91u TO 99u
+.meas tran charge27 INTEG V(ret27) FROM 91u TO 160u
+.meas tran residu27 FIND V(h27) AT=160u
+B28 u28 0 V=V(b99)*3.465
+S28 u28 a28 one 0 pin0
+Rp28 a28 0 4747
+Ca28 a28 0 15p
+R28 a28 h28 4653
+C28 h28 0 4465p
+Rsh28 h28 k28 220
+D28 k28 a28 d0
+Vrail28 rail28 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl28 a28 0 I=max(0,(V(a28)-V(rail28)-.3)/25)
+Bch28 h28 0 I=max(0,(V(h28)-V(rail28)-.3)/25)
+Bs28 ret28 0 V=max(0,(V(a28)-V(rail28)-.3)/25)+max(0,(V(h28)-V(rail28)-.3)/25)
+.save V(h28) V(a28) V(ret28) I(Rsh28)
+.meas tran pic28 MAX V(h28) FROM 1u TO 91u
+.meas tran ligne28 MAX V(a28) FROM 91.1u TO 93u
+.meas tran diode28 MAX I(Rsh28) FROM 90.99u TO 99u
+.meas tran injection28 MAX V(ret28) FROM 91u TO 99u
+.meas tran charge28 INTEG V(ret28) FROM 91u TO 160u
+.meas tran residu28 FIND V(h28) AT=160u
+B29 u29 0 V=V(b50)*3.465
+S29 u29 a29 one 0 pin0
+Rp29 a29 0 4747
+Ca29 a29 0 15p
+R29 a29 h29 4653
+C29 h29 0 4465p
+Rsh29 h29 k29 220
+D29 k29 a29 d0
+Vrail29 rail29 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl29 a29 0 I=max(0,(V(a29)-V(rail29)-.3)/25)
+Bch29 h29 0 I=max(0,(V(h29)-V(rail29)-.3)/25)
+Bs29 ret29 0 V=max(0,(V(a29)-V(rail29)-.3)/25)+max(0,(V(h29)-V(rail29)-.3)/25)
+.save V(h29) V(a29) V(ret29) I(Rsh29)
+.meas tran pic29 MAX V(h29) FROM 1u TO 91u
+.meas tran ligne29 MAX V(a29) FROM 91.1u TO 93u
+.meas tran diode29 MAX I(Rsh29) FROM 90.99u TO 99u
+.meas tran injection29 MAX V(ret29) FROM 91u TO 99u
+.meas tran charge29 INTEG V(ret29) FROM 91u TO 160u
+.meas tran residu29 FIND V(h29) AT=160u
+B30 u30 0 V=V(act)*3.094
+S30 u30 a30 one 0 pin1
+Rp30 a30 0 4653
+Ca30 a30 0 60p
+R30 a30 h30 4747
+C30 h30 0 4935p
+Rsh30 h30 k30 220
+D30 k30 a30 d1
+Vrail30 rail30 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl30 a30 0 I=max(0,(V(a30)-V(rail30)-.3)/25)
+Bch30 h30 0 I=max(0,(V(h30)-V(rail30)-.3)/25)
+Bs30 ret30 0 V=max(0,(V(a30)-V(rail30)-.3)/25)+max(0,(V(h30)-V(rail30)-.3)/25)
+.save V(h30) V(a30) V(ret30) I(Rsh30)
+.meas tran pic30 MAX V(h30) FROM 1u TO 91u
+.meas tran ligne30 MAX V(a30) FROM 91.1u TO 93u
+.meas tran diode30 MAX I(Rsh30) FROM 90.99u TO 99u
+.meas tran injection30 MAX V(ret30) FROM 91u TO 99u
+.meas tran charge30 INTEG V(ret30) FROM 91u TO 160u
+.meas tran residu30 FIND V(h30) AT=160u
+.meas tran monte30 WHEN V(h30)=2.32 RISE=1
+.meas tran chute30 WHEN V(h30)=.69 FALL=1 TD=90u
+B31 u31 0 V=V(act)*3.094
+S31 u31 a31 lost 0 pin1
+Rp31 a31 0 4653
+Ca31 a31 0 60p
+R31 a31 h31 4747
+C31 h31 0 4935p
+Rsh31 h31 k31 220
+D31 k31 a31 d1
+Vrail31 rail31 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl31 a31 0 I=max(0,(V(a31)-V(rail31)-.3)/25)
+Bch31 h31 0 I=max(0,(V(h31)-V(rail31)-.3)/25)
+Bs31 ret31 0 V=max(0,(V(a31)-V(rail31)-.3)/25)+max(0,(V(h31)-V(rail31)-.3)/25)
+.save V(h31) V(a31) V(ret31) I(Rsh31)
+.meas tran pic31 MAX V(h31) FROM 1u TO 91u
+.meas tran ligne31 MAX V(a31) FROM 91.1u TO 93u
+.meas tran diode31 MAX I(Rsh31) FROM 90.99u TO 99u
+.meas tran injection31 MAX V(ret31) FROM 91u TO 99u
+.meas tran charge31 INTEG V(ret31) FROM 91u TO 160u
+.meas tran residu31 FIND V(h31) AT=160u
+B32 u32 0 V=V(act)*3.094
+S32 u32 a32 lost 0 pin1
+Rp32 a32 0 4653
+Ca32 a32 0 60p
+R32 a32 h32 4747
+C32 h32 0 4935p
+Rsh32 h32 k32 220
+D32 k32 a32 d1
+Vrail32 rail32 0 PWL(0 3.094 91u 3.094 91.002u 0)
+Bcl32 a32 0 I=max(0,(V(a32)-V(rail32)-.3)/25)
+Bch32 h32 0 I=max(0,(V(h32)-V(rail32)-.3)/25)
+Bs32 ret32 0 V=max(0,(V(a32)-V(rail32)-.3)/25)+max(0,(V(h32)-V(rail32)-.3)/25)
+.save V(h32) V(a32) V(ret32) I(Rsh32)
+.meas tran pic32 MAX V(h32) FROM 1u TO 91u
+.meas tran ligne32 MAX V(a32) FROM 91.1u TO 93u
+.meas tran diode32 MAX I(Rsh32) FROM 90.99u TO 99u
+.meas tran injection32 MAX V(ret32) FROM 91u TO 99u
+.meas tran charge32 INTEG V(ret32) FROM 91u TO 160u
+.meas tran residu32 FIND V(h32) AT=160u
+B33 u33 0 V=V(b90)*3.094
+S33 u33 a33 one 0 pin1
+Rp33 a33 0 4653
+Ca33 a33 0 60p
+R33 a33 h33 4747
+C33 h33 0 4935p
+Rsh33 h33 k33 220
+D33 k33 a33 d1
+Vrail33 rail33 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl33 a33 0 I=max(0,(V(a33)-V(rail33)-.3)/25)
+Bch33 h33 0 I=max(0,(V(h33)-V(rail33)-.3)/25)
+Bs33 ret33 0 V=max(0,(V(a33)-V(rail33)-.3)/25)+max(0,(V(h33)-V(rail33)-.3)/25)
+.save V(h33) V(a33) V(ret33) I(Rsh33)
+.meas tran pic33 MAX V(h33) FROM 1u TO 91u
+.meas tran ligne33 MAX V(a33) FROM 91.1u TO 93u
+.meas tran diode33 MAX I(Rsh33) FROM 90.99u TO 99u
+.meas tran injection33 MAX V(ret33) FROM 91u TO 99u
+.meas tran charge33 INTEG V(ret33) FROM 91u TO 160u
+.meas tran residu33 FIND V(h33) AT=160u
+B34 u34 0 V=V(b99)*3.094
+S34 u34 a34 one 0 pin1
+Rp34 a34 0 4653
+Ca34 a34 0 60p
+R34 a34 h34 4747
+C34 h34 0 4935p
+Rsh34 h34 k34 220
+D34 k34 a34 d1
+Vrail34 rail34 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl34 a34 0 I=max(0,(V(a34)-V(rail34)-.3)/25)
+Bch34 h34 0 I=max(0,(V(h34)-V(rail34)-.3)/25)
+Bs34 ret34 0 V=max(0,(V(a34)-V(rail34)-.3)/25)+max(0,(V(h34)-V(rail34)-.3)/25)
+.save V(h34) V(a34) V(ret34) I(Rsh34)
+.meas tran pic34 MAX V(h34) FROM 1u TO 91u
+.meas tran ligne34 MAX V(a34) FROM 91.1u TO 93u
+.meas tran diode34 MAX I(Rsh34) FROM 90.99u TO 99u
+.meas tran injection34 MAX V(ret34) FROM 91u TO 99u
+.meas tran charge34 INTEG V(ret34) FROM 91u TO 160u
+.meas tran residu34 FIND V(h34) AT=160u
+B35 u35 0 V=V(b50)*3.094
+S35 u35 a35 one 0 pin1
+Rp35 a35 0 4653
+Ca35 a35 0 60p
+R35 a35 h35 4747
+C35 h35 0 4935p
+Rsh35 h35 k35 220
+D35 k35 a35 d1
+Vrail35 rail35 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl35 a35 0 I=max(0,(V(a35)-V(rail35)-.3)/25)
+Bch35 h35 0 I=max(0,(V(h35)-V(rail35)-.3)/25)
+Bs35 ret35 0 V=max(0,(V(a35)-V(rail35)-.3)/25)+max(0,(V(h35)-V(rail35)-.3)/25)
+.save V(h35) V(a35) V(ret35) I(Rsh35)
+.meas tran pic35 MAX V(h35) FROM 1u TO 91u
+.meas tran ligne35 MAX V(a35) FROM 91.1u TO 93u
+.meas tran diode35 MAX I(Rsh35) FROM 90.99u TO 99u
+.meas tran injection35 MAX V(ret35) FROM 91u TO 99u
+.meas tran charge35 INTEG V(ret35) FROM 91u TO 160u
+.meas tran residu35 FIND V(h35) AT=160u
+B36 u36 0 V=V(act)*3.465
+S36 u36 a36 one 0 pin0
+Rp36 a36 0 4747
+Ca36 a36 0 15p
+R36 a36 h36 4653
+C36 h36 0 4465p
+Rsh36 h36 k36 330
+D36 k36 a36 d0
+Vrail36 rail36 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl36 a36 0 I=max(0,(V(a36)-V(rail36)-.3)/25)
+Bch36 h36 0 I=max(0,(V(h36)-V(rail36)-.3)/25)
+Bs36 ret36 0 V=max(0,(V(a36)-V(rail36)-.3)/25)+max(0,(V(h36)-V(rail36)-.3)/25)
+.save V(h36) V(a36) V(ret36) I(Rsh36)
+.meas tran pic36 MAX V(h36) FROM 1u TO 91u
+.meas tran ligne36 MAX V(a36) FROM 91.1u TO 93u
+.meas tran diode36 MAX I(Rsh36) FROM 90.99u TO 99u
+.meas tran injection36 MAX V(ret36) FROM 91u TO 99u
+.meas tran charge36 INTEG V(ret36) FROM 91u TO 160u
+.meas tran residu36 FIND V(h36) AT=160u
+.meas tran monte36 WHEN V(h36)=1.2 RISE=1
+.meas tran chute36 WHEN V(h36)=.69 FALL=1 TD=90u
+B37 u37 0 V=V(act)*3.465
+S37 u37 a37 lost 0 pin0
+Rp37 a37 0 4747
+Ca37 a37 0 15p
+R37 a37 h37 4653
+C37 h37 0 4465p
+Rsh37 h37 k37 330
+D37 k37 a37 d0
+Vrail37 rail37 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl37 a37 0 I=max(0,(V(a37)-V(rail37)-.3)/25)
+Bch37 h37 0 I=max(0,(V(h37)-V(rail37)-.3)/25)
+Bs37 ret37 0 V=max(0,(V(a37)-V(rail37)-.3)/25)+max(0,(V(h37)-V(rail37)-.3)/25)
+.save V(h37) V(a37) V(ret37) I(Rsh37)
+.meas tran pic37 MAX V(h37) FROM 1u TO 91u
+.meas tran ligne37 MAX V(a37) FROM 91.1u TO 93u
+.meas tran diode37 MAX I(Rsh37) FROM 90.99u TO 99u
+.meas tran injection37 MAX V(ret37) FROM 91u TO 99u
+.meas tran charge37 INTEG V(ret37) FROM 91u TO 160u
+.meas tran residu37 FIND V(h37) AT=160u
+B38 u38 0 V=V(act)*3.465
+S38 u38 a38 lost 0 pin0
+Rp38 a38 0 4747
+Ca38 a38 0 15p
+R38 a38 h38 4653
+C38 h38 0 4465p
+Rsh38 h38 k38 330
+D38 k38 a38 d0
+Vrail38 rail38 0 PWL(0 3.465 91u 3.465 91.002u 0)
+Bcl38 a38 0 I=max(0,(V(a38)-V(rail38)-.3)/25)
+Bch38 h38 0 I=max(0,(V(h38)-V(rail38)-.3)/25)
+Bs38 ret38 0 V=max(0,(V(a38)-V(rail38)-.3)/25)+max(0,(V(h38)-V(rail38)-.3)/25)
+.save V(h38) V(a38) V(ret38) I(Rsh38)
+.meas tran pic38 MAX V(h38) FROM 1u TO 91u
+.meas tran ligne38 MAX V(a38) FROM 91.1u TO 93u
+.meas tran diode38 MAX I(Rsh38) FROM 90.99u TO 99u
+.meas tran injection38 MAX V(ret38) FROM 91u TO 99u
+.meas tran charge38 INTEG V(ret38) FROM 91u TO 160u
+.meas tran residu38 FIND V(h38) AT=160u
+B39 u39 0 V=V(b90)*3.465
+S39 u39 a39 one 0 pin0
+Rp39 a39 0 4747
+Ca39 a39 0 15p
+R39 a39 h39 4653
+C39 h39 0 4465p
+Rsh39 h39 k39 330
+D39 k39 a39 d0
+Vrail39 rail39 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl39 a39 0 I=max(0,(V(a39)-V(rail39)-.3)/25)
+Bch39 h39 0 I=max(0,(V(h39)-V(rail39)-.3)/25)
+Bs39 ret39 0 V=max(0,(V(a39)-V(rail39)-.3)/25)+max(0,(V(h39)-V(rail39)-.3)/25)
+.save V(h39) V(a39) V(ret39) I(Rsh39)
+.meas tran pic39 MAX V(h39) FROM 1u TO 91u
+.meas tran ligne39 MAX V(a39) FROM 91.1u TO 93u
+.meas tran diode39 MAX I(Rsh39) FROM 90.99u TO 99u
+.meas tran injection39 MAX V(ret39) FROM 91u TO 99u
+.meas tran charge39 INTEG V(ret39) FROM 91u TO 160u
+.meas tran residu39 FIND V(h39) AT=160u
+B40 u40 0 V=V(b99)*3.465
+S40 u40 a40 one 0 pin0
+Rp40 a40 0 4747
+Ca40 a40 0 15p
+R40 a40 h40 4653
+C40 h40 0 4465p
+Rsh40 h40 k40 330
+D40 k40 a40 d0
+Vrail40 rail40 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl40 a40 0 I=max(0,(V(a40)-V(rail40)-.3)/25)
+Bch40 h40 0 I=max(0,(V(h40)-V(rail40)-.3)/25)
+Bs40 ret40 0 V=max(0,(V(a40)-V(rail40)-.3)/25)+max(0,(V(h40)-V(rail40)-.3)/25)
+.save V(h40) V(a40) V(ret40) I(Rsh40)
+.meas tran pic40 MAX V(h40) FROM 1u TO 91u
+.meas tran ligne40 MAX V(a40) FROM 91.1u TO 93u
+.meas tran diode40 MAX I(Rsh40) FROM 90.99u TO 99u
+.meas tran injection40 MAX V(ret40) FROM 91u TO 99u
+.meas tran charge40 INTEG V(ret40) FROM 91u TO 160u
+.meas tran residu40 FIND V(h40) AT=160u
+B41 u41 0 V=V(b50)*3.465
+S41 u41 a41 one 0 pin0
+Rp41 a41 0 4747
+Ca41 a41 0 15p
+R41 a41 h41 4653
+C41 h41 0 4465p
+Rsh41 h41 k41 330
+D41 k41 a41 d0
+Vrail41 rail41 0 PWL(0 3.465 91u 3.465 91.002u 3.465)
+Bcl41 a41 0 I=max(0,(V(a41)-V(rail41)-.3)/25)
+Bch41 h41 0 I=max(0,(V(h41)-V(rail41)-.3)/25)
+Bs41 ret41 0 V=max(0,(V(a41)-V(rail41)-.3)/25)+max(0,(V(h41)-V(rail41)-.3)/25)
+.save V(h41) V(a41) V(ret41) I(Rsh41)
+.meas tran pic41 MAX V(h41) FROM 1u TO 91u
+.meas tran ligne41 MAX V(a41) FROM 91.1u TO 93u
+.meas tran diode41 MAX I(Rsh41) FROM 90.99u TO 99u
+.meas tran injection41 MAX V(ret41) FROM 91u TO 99u
+.meas tran charge41 INTEG V(ret41) FROM 91u TO 160u
+.meas tran residu41 FIND V(h41) AT=160u
+B42 u42 0 V=V(act)*3.094
+S42 u42 a42 one 0 pin1
+Rp42 a42 0 4653
+Ca42 a42 0 60p
+R42 a42 h42 4747
+C42 h42 0 4935p
+Rsh42 h42 k42 330
+D42 k42 a42 d1
+Vrail42 rail42 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl42 a42 0 I=max(0,(V(a42)-V(rail42)-.3)/25)
+Bch42 h42 0 I=max(0,(V(h42)-V(rail42)-.3)/25)
+Bs42 ret42 0 V=max(0,(V(a42)-V(rail42)-.3)/25)+max(0,(V(h42)-V(rail42)-.3)/25)
+.save V(h42) V(a42) V(ret42) I(Rsh42)
+.meas tran pic42 MAX V(h42) FROM 1u TO 91u
+.meas tran ligne42 MAX V(a42) FROM 91.1u TO 93u
+.meas tran diode42 MAX I(Rsh42) FROM 90.99u TO 99u
+.meas tran injection42 MAX V(ret42) FROM 91u TO 99u
+.meas tran charge42 INTEG V(ret42) FROM 91u TO 160u
+.meas tran residu42 FIND V(h42) AT=160u
+.meas tran monte42 WHEN V(h42)=2.32 RISE=1
+.meas tran chute42 WHEN V(h42)=.69 FALL=1 TD=90u
+B43 u43 0 V=V(act)*3.094
+S43 u43 a43 lost 0 pin1
+Rp43 a43 0 4653
+Ca43 a43 0 60p
+R43 a43 h43 4747
+C43 h43 0 4935p
+Rsh43 h43 k43 330
+D43 k43 a43 d1
+Vrail43 rail43 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl43 a43 0 I=max(0,(V(a43)-V(rail43)-.3)/25)
+Bch43 h43 0 I=max(0,(V(h43)-V(rail43)-.3)/25)
+Bs43 ret43 0 V=max(0,(V(a43)-V(rail43)-.3)/25)+max(0,(V(h43)-V(rail43)-.3)/25)
+.save V(h43) V(a43) V(ret43) I(Rsh43)
+.meas tran pic43 MAX V(h43) FROM 1u TO 91u
+.meas tran ligne43 MAX V(a43) FROM 91.1u TO 93u
+.meas tran diode43 MAX I(Rsh43) FROM 90.99u TO 99u
+.meas tran injection43 MAX V(ret43) FROM 91u TO 99u
+.meas tran charge43 INTEG V(ret43) FROM 91u TO 160u
+.meas tran residu43 FIND V(h43) AT=160u
+B44 u44 0 V=V(act)*3.094
+S44 u44 a44 lost 0 pin1
+Rp44 a44 0 4653
+Ca44 a44 0 60p
+R44 a44 h44 4747
+C44 h44 0 4935p
+Rsh44 h44 k44 330
+D44 k44 a44 d1
+Vrail44 rail44 0 PWL(0 3.094 91u 3.094 91.002u 0)
+Bcl44 a44 0 I=max(0,(V(a44)-V(rail44)-.3)/25)
+Bch44 h44 0 I=max(0,(V(h44)-V(rail44)-.3)/25)
+Bs44 ret44 0 V=max(0,(V(a44)-V(rail44)-.3)/25)+max(0,(V(h44)-V(rail44)-.3)/25)
+.save V(h44) V(a44) V(ret44) I(Rsh44)
+.meas tran pic44 MAX V(h44) FROM 1u TO 91u
+.meas tran ligne44 MAX V(a44) FROM 91.1u TO 93u
+.meas tran diode44 MAX I(Rsh44) FROM 90.99u TO 99u
+.meas tran injection44 MAX V(ret44) FROM 91u TO 99u
+.meas tran charge44 INTEG V(ret44) FROM 91u TO 160u
+.meas tran residu44 FIND V(h44) AT=160u
+B45 u45 0 V=V(b90)*3.094
+S45 u45 a45 one 0 pin1
+Rp45 a45 0 4653
+Ca45 a45 0 60p
+R45 a45 h45 4747
+C45 h45 0 4935p
+Rsh45 h45 k45 330
+D45 k45 a45 d1
+Vrail45 rail45 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl45 a45 0 I=max(0,(V(a45)-V(rail45)-.3)/25)
+Bch45 h45 0 I=max(0,(V(h45)-V(rail45)-.3)/25)
+Bs45 ret45 0 V=max(0,(V(a45)-V(rail45)-.3)/25)+max(0,(V(h45)-V(rail45)-.3)/25)
+.save V(h45) V(a45) V(ret45) I(Rsh45)
+.meas tran pic45 MAX V(h45) FROM 1u TO 91u
+.meas tran ligne45 MAX V(a45) FROM 91.1u TO 93u
+.meas tran diode45 MAX I(Rsh45) FROM 90.99u TO 99u
+.meas tran injection45 MAX V(ret45) FROM 91u TO 99u
+.meas tran charge45 INTEG V(ret45) FROM 91u TO 160u
+.meas tran residu45 FIND V(h45) AT=160u
+B46 u46 0 V=V(b99)*3.094
+S46 u46 a46 one 0 pin1
+Rp46 a46 0 4653
+Ca46 a46 0 60p
+R46 a46 h46 4747
+C46 h46 0 4935p
+Rsh46 h46 k46 330
+D46 k46 a46 d1
+Vrail46 rail46 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl46 a46 0 I=max(0,(V(a46)-V(rail46)-.3)/25)
+Bch46 h46 0 I=max(0,(V(h46)-V(rail46)-.3)/25)
+Bs46 ret46 0 V=max(0,(V(a46)-V(rail46)-.3)/25)+max(0,(V(h46)-V(rail46)-.3)/25)
+.save V(h46) V(a46) V(ret46) I(Rsh46)
+.meas tran pic46 MAX V(h46) FROM 1u TO 91u
+.meas tran ligne46 MAX V(a46) FROM 91.1u TO 93u
+.meas tran diode46 MAX I(Rsh46) FROM 90.99u TO 99u
+.meas tran injection46 MAX V(ret46) FROM 91u TO 99u
+.meas tran charge46 INTEG V(ret46) FROM 91u TO 160u
+.meas tran residu46 FIND V(h46) AT=160u
+B47 u47 0 V=V(b50)*3.094
+S47 u47 a47 one 0 pin1
+Rp47 a47 0 4653
+Ca47 a47 0 60p
+R47 a47 h47 4747
+C47 h47 0 4935p
+Rsh47 h47 k47 330
+D47 k47 a47 d1
+Vrail47 rail47 0 PWL(0 3.094 91u 3.094 91.002u 3.094)
+Bcl47 a47 0 I=max(0,(V(a47)-V(rail47)-.3)/25)
+Bch47 h47 0 I=max(0,(V(h47)-V(rail47)-.3)/25)
+Bs47 ret47 0 V=max(0,(V(a47)-V(rail47)-.3)/25)+max(0,(V(h47)-V(rail47)-.3)/25)
+.save V(h47) V(a47) V(ret47) I(Rsh47)
+.meas tran pic47 MAX V(h47) FROM 1u TO 91u
+.meas tran ligne47 MAX V(a47) FROM 91.1u TO 93u
+.meas tran diode47 MAX I(Rsh47) FROM 90.99u TO 99u
+.meas tran injection47 MAX V(ret47) FROM 91u TO 99u
+.meas tran charge47 INTEG V(ret47) FROM 91u TO 160u
+.meas tran residu47 FIND V(h47) AT=160u
+Vone one 0 1
+.tran 0 165u 0 10n
+.end

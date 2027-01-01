@@ -1,0 +1,497 @@
+* H112 logic plus physical timing node. Assumes healthy rails and measured XCLK valid from 5100us.
+.options method=gear reltol=.0002
+Vun un 0 1
+Vclear clear 0 PWL(0 1 1u 1 1.01u 0 9300u 0 9300.01u 1)
+Vpacket packet 0 PULSE(0 1 7202u 5n 5n 8.995u 10u 100)
+Vsalve salve 0 PULSE(0 1 7202u 2n 2n 898n 1u 45)
+.model ent0 SW(Ron=1 Roff=1G Vt=0.945 Vh=0.255)
+.model pin0 SW(Ron=20 Roff=1G Vt=.5)
+.model ent1 SW(Ron=1 Roff=1G Vt=1.505 Vh=0.815)
+.model pin1 SW(Ron=65 Roff=1G Vt=.5)
+Vcmd0 cmd0 0 PWL(0 0 5050u 0 5050.002u 1 5051u 1 5051.002u 0 7202u 0 7202.002u 1 8802u 1 8802.002u 0)
+Vreq0 req0 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0)
+Ba0 a0 0 V=max(V(cmd0),V(zero))
+B0 u0 0 V=0.1+(3.465-0.1)*V(a0)
+R0 u0 h0 46530
+C0 h0 0 4465p
+Rx0 h0 k0 4653
+Ck0 k0 0 5p
+I0 k0 0 -1u
+S0 un clk0 k0 0 ent0
+Rz0 clk0 0 100k
+Bd0 data0 0 V=if(V(req0)>.5,V(run0),1)
+Aone0 data0 0 a0 0 clear na0 run0 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz0 z0 0 V=1-V(req0)*V(run0)
+Atwo0 a0 0 clk0 0 z0 nb0 q0 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill0 rst0 0 nb0 0 pin0
+Rr0 io0 rst0 1485
+Vio0 io0 0 2.884
+Cr0 rst0 0 50p
+.save V(rst0) V(k0) V(q0) V(run0)
+.meas tran avant0 MAX V(rst0) FROM 1u TO 7202u
+.meas tran pic0 MAX V(rst0) FROM 7202u TO 8999u
+.meas tran apres0 MAX V(rst0) FROM 9001u TO 11100u
+.meas tran fin0 FIND V(k0) AT=11000u
+.meas tran haut0 WHEN V(rst0)=2.3 RISE=1
+Vcmd1 cmd1 0 PWL(0 0 5050u 0 5050.002u 1 5051u 1 5051.002u 0 7201u 0 7201.002u 1 7201.5u 1 7201.502u 0 7202u 0 7202.002u 1 8802u 1 8802.002u 0)
+Vreq1 req1 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0)
+Ba1 a1 0 V=max(V(cmd1),V(zero))
+B1 u1 0 V=0.1+(3.465-0.1)*V(a1)
+R1 u1 h1 46530
+C1 h1 0 4465p
+Rx1 h1 k1 4653
+Ck1 k1 0 5p
+I1 k1 0 -1u
+S1 un clk1 k1 0 ent0
+Rz1 clk1 0 100k
+Bd1 data1 0 V=if(V(req1)>.5,V(run1),1)
+Aone1 data1 0 a1 0 clear na1 run1 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz1 z1 0 V=1-V(req1)*V(run1)
+Atwo1 a1 0 clk1 0 z1 nb1 q1 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill1 rst1 0 nb1 0 pin0
+Rr1 io1 rst1 1485
+Vio1 io1 0 2.884
+Cr1 rst1 0 50p
+.save V(rst1) V(k1) V(q1) V(run1)
+.meas tran avant1 MAX V(rst1) FROM 1u TO 7202u
+.meas tran pic1 MAX V(rst1) FROM 7202u TO 8999u
+.meas tran apres1 MAX V(rst1) FROM 9001u TO 11100u
+.meas tran fin1 FIND V(k1) AT=11000u
+.meas tran haut1 WHEN V(rst1)=2.3 RISE=1
+Vcmd2 cmd2 0 PWL(0 0 5050u 0 5050.002u 1 11100u 1 11100.002u 0)
+Vreq2 req2 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0)
+Ba2 a2 0 V=max(V(cmd2),V(zero))
+B2 u2 0 V=0.1+(3.465-0.1)*V(a2)
+R2 u2 h2 46530
+C2 h2 0 4465p
+Rx2 h2 k2 4653
+Ck2 k2 0 5p
+I2 k2 0 -1u
+S2 un clk2 k2 0 ent0
+Rz2 clk2 0 100k
+Bd2 data2 0 V=if(V(req2)>.5,V(run2),1)
+Aone2 data2 0 a2 0 clear na2 run2 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz2 z2 0 V=1-V(req2)*V(run2)
+Atwo2 a2 0 clk2 0 z2 nb2 q2 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill2 rst2 0 nb2 0 pin0
+Rr2 io2 rst2 1485
+Vio2 io2 0 2.884
+Cr2 rst2 0 50p
+.save V(rst2) V(k2) V(q2) V(run2)
+.meas tran avant2 MAX V(rst2) FROM 1u TO 7202u
+.meas tran pic2 MAX V(rst2) FROM 7202u TO 8999u
+.meas tran apres2 MAX V(rst2) FROM 9001u TO 11100u
+.meas tran fin2 FIND V(k2) AT=11000u
+Vcmd3 cmd3 0 PWL(0 0 7202u 0 7202.002u 1 8802u 1 8802.002u 0)
+Vreq3 req3 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0)
+Ba3 a3 0 V=max(V(cmd3),V(zero))
+B3 u3 0 V=0.1+(3.465-0.1)*V(a3)
+R3 u3 h3 46530
+C3 h3 0 4465p
+Rx3 h3 k3 4653
+Ck3 k3 0 5p
+I3 k3 0 -1u
+S3 un clk3 k3 0 ent0
+Rz3 clk3 0 100k
+Bd3 data3 0 V=if(V(req3)>.5,V(run3),1)
+Aone3 data3 0 a3 0 clear na3 run3 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz3 z3 0 V=1-V(req3)*V(run3)
+Atwo3 a3 0 clk3 0 z3 nb3 q3 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill3 rst3 0 nb3 0 pin0
+Rr3 io3 rst3 1485
+Vio3 io3 0 2.884
+Cr3 rst3 0 50p
+.save V(rst3) V(k3) V(q3) V(run3)
+.meas tran avant3 MAX V(rst3) FROM 1u TO 7202u
+.meas tran pic3 MAX V(rst3) FROM 7202u TO 8999u
+.meas tran apres3 MAX V(rst3) FROM 9001u TO 11100u
+.meas tran fin3 FIND V(k3) AT=11000u
+Vcmd4 cmd4 0 PWL(0 0 7202u 0 7202.002u 1 8802u 1 8802.002u 0)
+Vreq4 req4 0 PWL(0 0 7203u 0 7203.002u 1 9000u 1 9000.002u 0)
+Ba4 a4 0 V=max(V(cmd4),V(zero))
+B4 u4 0 V=0.1+(3.465-0.1)*V(a4)
+R4 u4 h4 46530
+C4 h4 0 4465p
+Rx4 h4 k4 4653
+Ck4 k4 0 5p
+I4 k4 0 -1u
+S4 un clk4 k4 0 ent0
+Rz4 clk4 0 100k
+Bd4 data4 0 V=if(V(req4)>.5,V(run4),1)
+Aone4 data4 0 a4 0 clear na4 run4 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz4 z4 0 V=1-V(req4)*V(run4)
+Atwo4 a4 0 clk4 0 z4 nb4 q4 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill4 rst4 0 nb4 0 pin0
+Rr4 io4 rst4 1485
+Vio4 io4 0 2.884
+Cr4 rst4 0 50p
+.save V(rst4) V(k4) V(q4) V(run4)
+.meas tran avant4 MAX V(rst4) FROM 1u TO 7202u
+.meas tran pic4 MAX V(rst4) FROM 7202u TO 8999u
+.meas tran apres4 MAX V(rst4) FROM 9001u TO 11100u
+.meas tran fin4 FIND V(k4) AT=11000u
+Vcmd5 cmd5 0 PWL(0 0 5050u 0 5050.002u 1 5051u 1 5051.002u 0 7202u 0 7202.002u 1 8802u 1 8802.002u 0 9150u 0 9150.002u 1 11000u 1 11000.002u 0)
+Vreq5 req5 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0 9100u 0 9100.002u 1 11100u 1 11100.002u 0)
+Ba5 a5 0 V=max(V(cmd5),V(zero))
+B5 u5 0 V=0.1+(3.465-0.1)*V(a5)
+R5 u5 h5 46530
+C5 h5 0 4465p
+Rx5 h5 k5 4653
+Ck5 k5 0 5p
+I5 k5 0 -1u
+S5 un clk5 k5 0 ent0
+Rz5 clk5 0 100k
+Bd5 data5 0 V=if(V(req5)>.5,V(run5),1)
+Aone5 data5 0 a5 0 clear na5 run5 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz5 z5 0 V=1-V(req5)*V(run5)
+Atwo5 a5 0 clk5 0 z5 nb5 q5 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill5 rst5 0 nb5 0 pin0
+Rr5 io5 rst5 1485
+Vio5 io5 0 2.884
+Cr5 rst5 0 50p
+.save V(rst5) V(k5) V(q5) V(run5)
+.meas tran avant5 MAX V(rst5) FROM 1u TO 7202u
+.meas tran pic5 MAX V(rst5) FROM 7202u TO 8999u
+.meas tran apres5 MAX V(rst5) FROM 9001u TO 11100u
+.meas tran fin5 FIND V(k5) AT=11000u
+Vcmd6 cmd6 0 PWL(0 0 5050u 0 5050.002u 1 5051u 1 5051.002u 0 7212.7u 0 7212.702u 1 7213.2u 1 7213.202u 0)
+Vreq6 req6 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0)
+Ba6 a6 0 V=max(V(cmd6),V(zero))
+B6 u6 0 V=0.1+(3.465-0.1)*V(a6)
+R6 u6 h6 46530
+C6 h6 0 4465p
+Rx6 h6 k6 4653
+Ck6 k6 0 5p
+I6 k6 0 -1u
+S6 un clk6 k6 0 ent0
+Rz6 clk6 0 100k
+Bd6 data6 0 V=if(V(req6)>.5,V(run6),1)
+Aone6 data6 0 a6 0 clear na6 run6 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz6 z6 0 V=1-V(req6)*V(run6)
+Atwo6 a6 0 clk6 0 z6 nb6 q6 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill6 rst6 0 nb6 0 pin0
+Rr6 io6 rst6 1485
+Vio6 io6 0 2.884
+Cr6 rst6 0 50p
+.save V(rst6) V(k6) V(q6) V(run6)
+.meas tran avant6 MAX V(rst6) FROM 1u TO 7202u
+.meas tran pic6 MAX V(rst6) FROM 7202u TO 8999u
+.meas tran apres6 MAX V(rst6) FROM 9001u TO 11100u
+.meas tran fin6 FIND V(k6) AT=11000u
+Vcmd7 cmd7 0 PWL(0 0 5050u 0 5050.002u 1 5051u 1 5051.002u 0)
+Vreq7 req7 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0)
+Ba7 a7 0 V=max(V(cmd7),V(packet))
+B7 u7 0 V=0.1+(3.465-0.1)*V(a7)
+R7 u7 h7 46530
+C7 h7 0 4465p
+Rx7 h7 k7 4653
+Ck7 k7 0 5p
+I7 k7 0 -1u
+S7 un clk7 k7 0 ent0
+Rz7 clk7 0 100k
+Bd7 data7 0 V=if(V(req7)>.5,V(run7),1)
+Aone7 data7 0 a7 0 clear na7 run7 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz7 z7 0 V=1-V(req7)*V(run7)
+Atwo7 a7 0 clk7 0 z7 nb7 q7 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill7 rst7 0 nb7 0 pin0
+Rr7 io7 rst7 1485
+Vio7 io7 0 2.884
+Cr7 rst7 0 50p
+.save V(rst7) V(k7) V(q7) V(run7)
+.meas tran avant7 MAX V(rst7) FROM 1u TO 7202u
+.meas tran pic7 MAX V(rst7) FROM 7202u TO 8999u
+.meas tran apres7 MAX V(rst7) FROM 9001u TO 11100u
+.meas tran fin7 FIND V(k7) AT=11000u
+Vcmd8 cmd8 0 PWL(0 0 5050u 0 5050.002u 1 5051u 1 5051.002u 0)
+Vreq8 req8 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0)
+Ba8 a8 0 V=max(V(cmd8),V(salve))
+B8 u8 0 V=0.1+(3.465-0.1)*V(a8)
+R8 u8 h8 46530
+C8 h8 0 4465p
+Rx8 h8 k8 4653
+Ck8 k8 0 5p
+I8 k8 0 -1u
+S8 un clk8 k8 0 ent0
+Rz8 clk8 0 100k
+Bd8 data8 0 V=if(V(req8)>.5,V(run8),1)
+Aone8 data8 0 a8 0 clear na8 run8 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz8 z8 0 V=1-V(req8)*V(run8)
+Atwo8 a8 0 clk8 0 z8 nb8 q8 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill8 rst8 0 nb8 0 pin0
+Rr8 io8 rst8 1485
+Vio8 io8 0 2.884
+Cr8 rst8 0 50p
+.save V(rst8) V(k8) V(q8) V(run8)
+.meas tran avant8 MAX V(rst8) FROM 1u TO 7202u
+.meas tran pic8 MAX V(rst8) FROM 7202u TO 8999u
+.meas tran apres8 MAX V(rst8) FROM 9001u TO 11100u
+.meas tran fin8 FIND V(k8) AT=11000u
+Vcmd9 cmd9 0 PWL(0 0 5050u 0 5050.002u 1 5051u 1 5051.002u 0 7202u 0 7202.002u 1 8802u 1 8802.002u 0)
+Vreq9 req9 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0 9100u 0 9100.002u 1 11100u 1 11100.002u 0)
+Ba9 a9 0 V=max(V(cmd9),V(zero))
+B9 u9 0 V=0.1+(3.465-0.1)*V(a9)
+R9 u9 h9 46530
+C9 h9 0 4465p
+Rx9 h9 k9 4653
+Ck9 k9 0 5p
+I9 k9 0 -1u
+S9 un clk9 k9 0 ent0
+Rz9 clk9 0 100k
+Bd9 data9 0 V=if(V(req9)>.5,V(run9),1)
+Aone9 data9 0 a9 0 clear na9 run9 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz9 z9 0 V=1-V(req9)*V(run9)
+Atwo9 a9 0 clk9 0 z9 nb9 q9 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill9 rst9 0 nb9 0 pin0
+Rr9 io9 rst9 1485
+Vio9 io9 0 2.884
+Cr9 rst9 0 50p
+.save V(rst9) V(k9) V(q9) V(run9)
+.meas tran avant9 MAX V(rst9) FROM 1u TO 7202u
+.meas tran pic9 MAX V(rst9) FROM 7202u TO 8999u
+.meas tran apres9 MAX V(rst9) FROM 9001u TO 11100u
+.meas tran fin9 FIND V(k9) AT=11000u
+Vcmd10 cmd10 0 PWL(0 0 5050u 0 5050.002u 1 5051u 1 5051.002u 0 7202u 0 7202.002u 1 8802u 1 8802.002u 0)
+Vreq10 req10 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0)
+Ba10 a10 0 V=max(V(cmd10),V(zero))
+B10 u10 0 V=0+(2.4752-0)*V(a10)
+R10 u10 h10 47470
+C10 h10 0 4935p
+Rx10 h10 k10 4747
+Ck10 k10 0 15p
+I10 k10 0 1u
+S10 un clk10 k10 0 ent1
+Rz10 clk10 0 100k
+Bd10 data10 0 V=if(V(req10)>.5,V(run10),1)
+Aone10 data10 0 a10 0 clear na10 run10 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz10 z10 0 V=1-V(req10)*V(run10)
+Atwo10 a10 0 clk10 0 z10 nb10 q10 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill10 rst10 0 nb10 0 pin1
+Rr10 io10 rst10 1515
+Vio10 io10 0 2.673
+Cr10 rst10 0 160p
+.save V(rst10) V(k10) V(q10) V(run10)
+.meas tran avant10 MAX V(rst10) FROM 1u TO 7202u
+.meas tran pic10 MAX V(rst10) FROM 7202u TO 8999u
+.meas tran apres10 MAX V(rst10) FROM 9001u TO 11100u
+.meas tran fin10 FIND V(k10) AT=11000u
+.meas tran haut10 WHEN V(rst10)=2.3 RISE=1
+Vcmd11 cmd11 0 PWL(0 0 5050u 0 5050.002u 1 5051u 1 5051.002u 0 7201u 0 7201.002u 1 7201.5u 1 7201.502u 0 7202u 0 7202.002u 1 8802u 1 8802.002u 0)
+Vreq11 req11 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0)
+Ba11 a11 0 V=max(V(cmd11),V(zero))
+B11 u11 0 V=0+(2.4752-0)*V(a11)
+R11 u11 h11 47470
+C11 h11 0 4935p
+Rx11 h11 k11 4747
+Ck11 k11 0 15p
+I11 k11 0 1u
+S11 un clk11 k11 0 ent1
+Rz11 clk11 0 100k
+Bd11 data11 0 V=if(V(req11)>.5,V(run11),1)
+Aone11 data11 0 a11 0 clear na11 run11 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz11 z11 0 V=1-V(req11)*V(run11)
+Atwo11 a11 0 clk11 0 z11 nb11 q11 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill11 rst11 0 nb11 0 pin1
+Rr11 io11 rst11 1515
+Vio11 io11 0 2.673
+Cr11 rst11 0 160p
+.save V(rst11) V(k11) V(q11) V(run11)
+.meas tran avant11 MAX V(rst11) FROM 1u TO 7202u
+.meas tran pic11 MAX V(rst11) FROM 7202u TO 8999u
+.meas tran apres11 MAX V(rst11) FROM 9001u TO 11100u
+.meas tran fin11 FIND V(k11) AT=11000u
+.meas tran haut11 WHEN V(rst11)=2.3 RISE=1
+Vcmd12 cmd12 0 PWL(0 0 5050u 0 5050.002u 1 11100u 1 11100.002u 0)
+Vreq12 req12 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0)
+Ba12 a12 0 V=max(V(cmd12),V(zero))
+B12 u12 0 V=0+(2.4752-0)*V(a12)
+R12 u12 h12 47470
+C12 h12 0 4935p
+Rx12 h12 k12 4747
+Ck12 k12 0 15p
+I12 k12 0 1u
+S12 un clk12 k12 0 ent1
+Rz12 clk12 0 100k
+Bd12 data12 0 V=if(V(req12)>.5,V(run12),1)
+Aone12 data12 0 a12 0 clear na12 run12 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz12 z12 0 V=1-V(req12)*V(run12)
+Atwo12 a12 0 clk12 0 z12 nb12 q12 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill12 rst12 0 nb12 0 pin1
+Rr12 io12 rst12 1515
+Vio12 io12 0 2.673
+Cr12 rst12 0 160p
+.save V(rst12) V(k12) V(q12) V(run12)
+.meas tran avant12 MAX V(rst12) FROM 1u TO 7202u
+.meas tran pic12 MAX V(rst12) FROM 7202u TO 8999u
+.meas tran apres12 MAX V(rst12) FROM 9001u TO 11100u
+.meas tran fin12 FIND V(k12) AT=11000u
+Vcmd13 cmd13 0 PWL(0 0 7202u 0 7202.002u 1 8802u 1 8802.002u 0)
+Vreq13 req13 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0)
+Ba13 a13 0 V=max(V(cmd13),V(zero))
+B13 u13 0 V=0+(2.4752-0)*V(a13)
+R13 u13 h13 47470
+C13 h13 0 4935p
+Rx13 h13 k13 4747
+Ck13 k13 0 15p
+I13 k13 0 1u
+S13 un clk13 k13 0 ent1
+Rz13 clk13 0 100k
+Bd13 data13 0 V=if(V(req13)>.5,V(run13),1)
+Aone13 data13 0 a13 0 clear na13 run13 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz13 z13 0 V=1-V(req13)*V(run13)
+Atwo13 a13 0 clk13 0 z13 nb13 q13 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill13 rst13 0 nb13 0 pin1
+Rr13 io13 rst13 1515
+Vio13 io13 0 2.673
+Cr13 rst13 0 160p
+.save V(rst13) V(k13) V(q13) V(run13)
+.meas tran avant13 MAX V(rst13) FROM 1u TO 7202u
+.meas tran pic13 MAX V(rst13) FROM 7202u TO 8999u
+.meas tran apres13 MAX V(rst13) FROM 9001u TO 11100u
+.meas tran fin13 FIND V(k13) AT=11000u
+Vcmd14 cmd14 0 PWL(0 0 7202u 0 7202.002u 1 8802u 1 8802.002u 0)
+Vreq14 req14 0 PWL(0 0 7203u 0 7203.002u 1 9000u 1 9000.002u 0)
+Ba14 a14 0 V=max(V(cmd14),V(zero))
+B14 u14 0 V=0+(2.4752-0)*V(a14)
+R14 u14 h14 47470
+C14 h14 0 4935p
+Rx14 h14 k14 4747
+Ck14 k14 0 15p
+I14 k14 0 1u
+S14 un clk14 k14 0 ent1
+Rz14 clk14 0 100k
+Bd14 data14 0 V=if(V(req14)>.5,V(run14),1)
+Aone14 data14 0 a14 0 clear na14 run14 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz14 z14 0 V=1-V(req14)*V(run14)
+Atwo14 a14 0 clk14 0 z14 nb14 q14 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill14 rst14 0 nb14 0 pin1
+Rr14 io14 rst14 1515
+Vio14 io14 0 2.673
+Cr14 rst14 0 160p
+.save V(rst14) V(k14) V(q14) V(run14)
+.meas tran avant14 MAX V(rst14) FROM 1u TO 7202u
+.meas tran pic14 MAX V(rst14) FROM 7202u TO 8999u
+.meas tran apres14 MAX V(rst14) FROM 9001u TO 11100u
+.meas tran fin14 FIND V(k14) AT=11000u
+Vcmd15 cmd15 0 PWL(0 0 5050u 0 5050.002u 1 5051u 1 5051.002u 0 7202u 0 7202.002u 1 8802u 1 8802.002u 0 9150u 0 9150.002u 1 11000u 1 11000.002u 0)
+Vreq15 req15 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0 9100u 0 9100.002u 1 11100u 1 11100.002u 0)
+Ba15 a15 0 V=max(V(cmd15),V(zero))
+B15 u15 0 V=0+(2.4752-0)*V(a15)
+R15 u15 h15 47470
+C15 h15 0 4935p
+Rx15 h15 k15 4747
+Ck15 k15 0 15p
+I15 k15 0 1u
+S15 un clk15 k15 0 ent1
+Rz15 clk15 0 100k
+Bd15 data15 0 V=if(V(req15)>.5,V(run15),1)
+Aone15 data15 0 a15 0 clear na15 run15 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz15 z15 0 V=1-V(req15)*V(run15)
+Atwo15 a15 0 clk15 0 z15 nb15 q15 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill15 rst15 0 nb15 0 pin1
+Rr15 io15 rst15 1515
+Vio15 io15 0 2.673
+Cr15 rst15 0 160p
+.save V(rst15) V(k15) V(q15) V(run15)
+.meas tran avant15 MAX V(rst15) FROM 1u TO 7202u
+.meas tran pic15 MAX V(rst15) FROM 7202u TO 8999u
+.meas tran apres15 MAX V(rst15) FROM 9001u TO 11100u
+.meas tran fin15 FIND V(k15) AT=11000u
+Vcmd16 cmd16 0 PWL(0 0 5050u 0 5050.002u 1 5051u 1 5051.002u 0 7212.7u 0 7212.702u 1 7213.2u 1 7213.202u 0)
+Vreq16 req16 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0)
+Ba16 a16 0 V=max(V(cmd16),V(zero))
+B16 u16 0 V=0+(2.4752-0)*V(a16)
+R16 u16 h16 47470
+C16 h16 0 4935p
+Rx16 h16 k16 4747
+Ck16 k16 0 15p
+I16 k16 0 1u
+S16 un clk16 k16 0 ent1
+Rz16 clk16 0 100k
+Bd16 data16 0 V=if(V(req16)>.5,V(run16),1)
+Aone16 data16 0 a16 0 clear na16 run16 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz16 z16 0 V=1-V(req16)*V(run16)
+Atwo16 a16 0 clk16 0 z16 nb16 q16 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill16 rst16 0 nb16 0 pin1
+Rr16 io16 rst16 1515
+Vio16 io16 0 2.673
+Cr16 rst16 0 160p
+.save V(rst16) V(k16) V(q16) V(run16)
+.meas tran avant16 MAX V(rst16) FROM 1u TO 7202u
+.meas tran pic16 MAX V(rst16) FROM 7202u TO 8999u
+.meas tran apres16 MAX V(rst16) FROM 9001u TO 11100u
+.meas tran fin16 FIND V(k16) AT=11000u
+Vcmd17 cmd17 0 PWL(0 0 5050u 0 5050.002u 1 5051u 1 5051.002u 0)
+Vreq17 req17 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0)
+Ba17 a17 0 V=max(V(cmd17),V(packet))
+B17 u17 0 V=0+(2.4752-0)*V(a17)
+R17 u17 h17 47470
+C17 h17 0 4935p
+Rx17 h17 k17 4747
+Ck17 k17 0 15p
+I17 k17 0 1u
+S17 un clk17 k17 0 ent1
+Rz17 clk17 0 100k
+Bd17 data17 0 V=if(V(req17)>.5,V(run17),1)
+Aone17 data17 0 a17 0 clear na17 run17 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz17 z17 0 V=1-V(req17)*V(run17)
+Atwo17 a17 0 clk17 0 z17 nb17 q17 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill17 rst17 0 nb17 0 pin1
+Rr17 io17 rst17 1515
+Vio17 io17 0 2.673
+Cr17 rst17 0 160p
+.save V(rst17) V(k17) V(q17) V(run17)
+.meas tran avant17 MAX V(rst17) FROM 1u TO 7202u
+.meas tran pic17 MAX V(rst17) FROM 7202u TO 8999u
+.meas tran apres17 MAX V(rst17) FROM 9001u TO 11100u
+.meas tran fin17 FIND V(k17) AT=11000u
+Vcmd18 cmd18 0 PWL(0 0 5050u 0 5050.002u 1 5051u 1 5051.002u 0)
+Vreq18 req18 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0)
+Ba18 a18 0 V=max(V(cmd18),V(salve))
+B18 u18 0 V=0+(2.4752-0)*V(a18)
+R18 u18 h18 47470
+C18 h18 0 4935p
+Rx18 h18 k18 4747
+Ck18 k18 0 15p
+I18 k18 0 1u
+S18 un clk18 k18 0 ent1
+Rz18 clk18 0 100k
+Bd18 data18 0 V=if(V(req18)>.5,V(run18),1)
+Aone18 data18 0 a18 0 clear na18 run18 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz18 z18 0 V=1-V(req18)*V(run18)
+Atwo18 a18 0 clk18 0 z18 nb18 q18 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill18 rst18 0 nb18 0 pin1
+Rr18 io18 rst18 1515
+Vio18 io18 0 2.673
+Cr18 rst18 0 160p
+.save V(rst18) V(k18) V(q18) V(run18)
+.meas tran avant18 MAX V(rst18) FROM 1u TO 7202u
+.meas tran pic18 MAX V(rst18) FROM 7202u TO 8999u
+.meas tran apres18 MAX V(rst18) FROM 9001u TO 11100u
+.meas tran fin18 FIND V(k18) AT=11000u
+Vcmd19 cmd19 0 PWL(0 0 5050u 0 5050.002u 1 5051u 1 5051.002u 0 7202u 0 7202.002u 1 8802u 1 8802.002u 0)
+Vreq19 req19 0 PWL(0 0 7200u 0 7200.002u 1 9000u 1 9000.002u 0 9100u 0 9100.002u 1 11100u 1 11100.002u 0)
+Ba19 a19 0 V=max(V(cmd19),V(zero))
+B19 u19 0 V=0+(2.4752-0)*V(a19)
+R19 u19 h19 47470
+C19 h19 0 4935p
+Rx19 h19 k19 4747
+Ck19 k19 0 15p
+I19 k19 0 1u
+S19 un clk19 k19 0 ent1
+Rz19 clk19 0 100k
+Bd19 data19 0 V=if(V(req19)>.5,V(run19),1)
+Aone19 data19 0 a19 0 clear na19 run19 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz19 z19 0 V=1-V(req19)*V(run19)
+Atwo19 a19 0 clk19 0 z19 nb19 q19 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill19 rst19 0 nb19 0 pin1
+Rr19 io19 rst19 1515
+Vio19 io19 0 2.673
+Cr19 rst19 0 160p
+.save V(rst19) V(k19) V(q19) V(run19)
+.meas tran avant19 MAX V(rst19) FROM 1u TO 7202u
+.meas tran pic19 MAX V(rst19) FROM 7202u TO 8999u
+.meas tran apres19 MAX V(rst19) FROM 9001u TO 11100u
+.meas tran fin19 FIND V(k19) AT=11000u
+Vzero zero 0 0
+.tran 0 11200u 0 1u
+.end

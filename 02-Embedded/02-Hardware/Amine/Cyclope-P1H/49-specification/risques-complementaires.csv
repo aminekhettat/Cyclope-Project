@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H112-1;F3;112-duree-confirmation/AMDEC.csv;V33 disparaît avec C112 chargé;Ouvert
+H112-2;F4;112-duree-confirmation/AMDEC.csv;GPIO12 remonte après le début de confirmation sans préparation;Ouvert
+H112-3;F7;112-duree-confirmation/AMDEC.csv;Salve longue de rapport cyclique élevé;Ouvert
+H112-4;F9;112-duree-confirmation/AMDEC.csv;GPIO38 reste haut juste avant la libération de GPIO12;Ouvert
+H112-5;F18;112-duree-confirmation/AMDEC.csv;Confirmation trop brève ou charge résiduelle;Ouvert
 H111-1;F3;111-double-condition/AMDEC.csv;Disparition de V33 avec DOVDD présent;Ouvert
 H111-2;F4;111-double-condition/AMDEC.csv;GPIO12 relâché après le début du second ordre;Ouvert
 H111-3;F7;111-double-condition/AMDEC.csv;CLK2 résiduel ou front proche de ARM38;Ouvert

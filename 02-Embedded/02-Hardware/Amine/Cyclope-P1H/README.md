@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H112 · Durée de confirmation caméra](112-duree-confirmation/README.md)
+
 [H111 · Deux conditions pour RESETB](111-double-condition/README.md)
 
 [H110 · Effacement commun de la caméra](110-effacement-gpio12/README.md)

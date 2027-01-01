@@ -1,0 +1,427 @@
+* H112 separate clamp currents. Worst precharge then loss of WROOM drive, modeled V33 forced.
+.options method=gear reltol=.0002
+Vdrive ctl 0 PWL(0 1 1u 1 1.002u 0)
+.model pin0 SW(Ron=20 Roff=1G Vt=.5)
+.model pin1 SW(Ron=65 Roff=1G Vt=.5)
+V0 src0 0 3.465
+Bv0 v0 0 V=3.465*exp(-max(0,time-1u)/0.002u)
+S0 src0 a0 ctl 0 pin0
+Rp0 a0 0 4747
+Ca0 a0 0 15p
+R0 a0 h0 46530
+C0 h0 0 4465p
+Rx0 h0 k0 0.05
+Ck0 k0 0 5p
+Bk0 qk0 0 V=max(0,(V(k0)-V(v0)-0.15)/15)
+Gk0 k0 0 qk0 0 1
+.save V(qk0)
+.meas tran pick0 MAX V(qk0)
+.meas tran chk0 INTEG V(qk0)
+Ba0 qa0 0 V=max(0,(V(a0)-V(v0)-0.15)/15)
+Ga0 a0 0 qa0 0 1
+.save V(qa0)
+.meas tran pica0 MAX V(qa0)
+.meas tran cha0 INTEG V(qa0)
+.save V(h0) V(k0)
+.meas tran fin0 FIND V(k0) AT=151u
+V1 src1 0 3.465
+Bv1 v1 0 V=3.465*exp(-max(0,time-1u)/1.6u)
+S1 src1 a1 ctl 0 pin0
+Rp1 a1 0 4747
+Ca1 a1 0 15p
+R1 a1 h1 46530
+C1 h1 0 4465p
+Rx1 h1 k1 0.05
+Ck1 k1 0 5p
+Bk1 qk1 0 V=max(0,(V(k1)-V(v1)-0.15)/15)
+Gk1 k1 0 qk1 0 1
+.save V(qk1)
+.meas tran pick1 MAX V(qk1)
+.meas tran chk1 INTEG V(qk1)
+Ba1 qa1 0 V=max(0,(V(a1)-V(v1)-0.15)/15)
+Ga1 a1 0 qa1 0 1
+.save V(qa1)
+.meas tran pica1 MAX V(qa1)
+.meas tran cha1 INTEG V(qa1)
+.save V(h1) V(k1)
+.meas tran fin1 FIND V(k1) AT=151u
+V2 src2 0 3.465
+Bv2 v2 0 V=3.465*exp(-max(0,time-1u)/16u)
+S2 src2 a2 ctl 0 pin0
+Rp2 a2 0 4747
+Ca2 a2 0 15p
+R2 a2 h2 46530
+C2 h2 0 4465p
+Rx2 h2 k2 0.05
+Ck2 k2 0 5p
+Bk2 qk2 0 V=max(0,(V(k2)-V(v2)-0.15)/15)
+Gk2 k2 0 qk2 0 1
+.save V(qk2)
+.meas tran pick2 MAX V(qk2)
+.meas tran chk2 INTEG V(qk2)
+Ba2 qa2 0 V=max(0,(V(a2)-V(v2)-0.15)/15)
+Ga2 a2 0 qa2 0 1
+.save V(qa2)
+.meas tran pica2 MAX V(qa2)
+.meas tran cha2 INTEG V(qa2)
+.save V(h2) V(k2)
+.meas tran fin2 FIND V(k2) AT=151u
+V3 src3 0 3.465
+Bv3 v3 0 V=3.465*exp(-max(0,time-1u)/264u)
+S3 src3 a3 ctl 0 pin0
+Rp3 a3 0 4747
+Ca3 a3 0 15p
+R3 a3 h3 46530
+C3 h3 0 4465p
+Rx3 h3 k3 0.05
+Ck3 k3 0 5p
+Bk3 qk3 0 V=max(0,(V(k3)-V(v3)-0.15)/15)
+Gk3 k3 0 qk3 0 1
+.save V(qk3)
+.meas tran pick3 MAX V(qk3)
+.meas tran chk3 INTEG V(qk3)
+Ba3 qa3 0 V=max(0,(V(a3)-V(v3)-0.15)/15)
+Ga3 a3 0 qa3 0 1
+.save V(qa3)
+.meas tran pica3 MAX V(qa3)
+.meas tran cha3 INTEG V(qa3)
+.save V(h3) V(k3)
+.meas tran fin3 FIND V(k3) AT=151u
+V4 src4 0 3.465
+Bv4 v4 0 V=3.465*exp(-max(0,time-1u)/1452u)
+S4 src4 a4 ctl 0 pin0
+Rp4 a4 0 4747
+Ca4 a4 0 15p
+R4 a4 h4 46530
+C4 h4 0 4465p
+Rx4 h4 k4 0.05
+Ck4 k4 0 5p
+Bk4 qk4 0 V=max(0,(V(k4)-V(v4)-0.15)/15)
+Gk4 k4 0 qk4 0 1
+.save V(qk4)
+.meas tran pick4 MAX V(qk4)
+.meas tran chk4 INTEG V(qk4)
+Ba4 qa4 0 V=max(0,(V(a4)-V(v4)-0.15)/15)
+Ga4 a4 0 qa4 0 1
+.save V(qa4)
+.meas tran pica4 MAX V(qa4)
+.meas tran cha4 INTEG V(qa4)
+.save V(h4) V(k4)
+.meas tran fin4 FIND V(k4) AT=151u
+V5 src5 0 3.094
+Bv5 v5 0 V=3.094*exp(-max(0,time-1u)/0.002u)
+S5 src5 a5 ctl 0 pin1
+Rp5 a5 0 4653
+Ca5 a5 0 60p
+R5 a5 h5 47470
+C5 h5 0 4935p
+Rx5 h5 k5 0.05
+Ck5 k5 0 15p
+Bk5 qk5 0 V=max(0,(V(k5)-V(v5)-0.3)/35)
+Gk5 k5 0 qk5 0 1
+.save V(qk5)
+.meas tran pick5 MAX V(qk5)
+.meas tran chk5 INTEG V(qk5)
+Ba5 qa5 0 V=max(0,(V(a5)-V(v5)-0.3)/35)
+Ga5 a5 0 qa5 0 1
+.save V(qa5)
+.meas tran pica5 MAX V(qa5)
+.meas tran cha5 INTEG V(qa5)
+.save V(h5) V(k5)
+.meas tran fin5 FIND V(k5) AT=151u
+V6 src6 0 3.094
+Bv6 v6 0 V=3.094*exp(-max(0,time-1u)/1.6u)
+S6 src6 a6 ctl 0 pin1
+Rp6 a6 0 4653
+Ca6 a6 0 60p
+R6 a6 h6 47470
+C6 h6 0 4935p
+Rx6 h6 k6 0.05
+Ck6 k6 0 15p
+Bk6 qk6 0 V=max(0,(V(k6)-V(v6)-0.3)/35)
+Gk6 k6 0 qk6 0 1
+.save V(qk6)
+.meas tran pick6 MAX V(qk6)
+.meas tran chk6 INTEG V(qk6)
+Ba6 qa6 0 V=max(0,(V(a6)-V(v6)-0.3)/35)
+Ga6 a6 0 qa6 0 1
+.save V(qa6)
+.meas tran pica6 MAX V(qa6)
+.meas tran cha6 INTEG V(qa6)
+.save V(h6) V(k6)
+.meas tran fin6 FIND V(k6) AT=151u
+V7 src7 0 3.094
+Bv7 v7 0 V=3.094*exp(-max(0,time-1u)/16u)
+S7 src7 a7 ctl 0 pin1
+Rp7 a7 0 4653
+Ca7 a7 0 60p
+R7 a7 h7 47470
+C7 h7 0 4935p
+Rx7 h7 k7 0.05
+Ck7 k7 0 15p
+Bk7 qk7 0 V=max(0,(V(k7)-V(v7)-0.3)/35)
+Gk7 k7 0 qk7 0 1
+.save V(qk7)
+.meas tran pick7 MAX V(qk7)
+.meas tran chk7 INTEG V(qk7)
+Ba7 qa7 0 V=max(0,(V(a7)-V(v7)-0.3)/35)
+Ga7 a7 0 qa7 0 1
+.save V(qa7)
+.meas tran pica7 MAX V(qa7)
+.meas tran cha7 INTEG V(qa7)
+.save V(h7) V(k7)
+.meas tran fin7 FIND V(k7) AT=151u
+V8 src8 0 3.094
+Bv8 v8 0 V=3.094*exp(-max(0,time-1u)/264u)
+S8 src8 a8 ctl 0 pin1
+Rp8 a8 0 4653
+Ca8 a8 0 60p
+R8 a8 h8 47470
+C8 h8 0 4935p
+Rx8 h8 k8 0.05
+Ck8 k8 0 15p
+Bk8 qk8 0 V=max(0,(V(k8)-V(v8)-0.3)/35)
+Gk8 k8 0 qk8 0 1
+.save V(qk8)
+.meas tran pick8 MAX V(qk8)
+.meas tran chk8 INTEG V(qk8)
+Ba8 qa8 0 V=max(0,(V(a8)-V(v8)-0.3)/35)
+Ga8 a8 0 qa8 0 1
+.save V(qa8)
+.meas tran pica8 MAX V(qa8)
+.meas tran cha8 INTEG V(qa8)
+.save V(h8) V(k8)
+.meas tran fin8 FIND V(k8) AT=151u
+V9 src9 0 3.094
+Bv9 v9 0 V=3.094*exp(-max(0,time-1u)/1452u)
+S9 src9 a9 ctl 0 pin1
+Rp9 a9 0 4653
+Ca9 a9 0 60p
+R9 a9 h9 47470
+C9 h9 0 4935p
+Rx9 h9 k9 0.05
+Ck9 k9 0 15p
+Bk9 qk9 0 V=max(0,(V(k9)-V(v9)-0.3)/35)
+Gk9 k9 0 qk9 0 1
+.save V(qk9)
+.meas tran pick9 MAX V(qk9)
+.meas tran chk9 INTEG V(qk9)
+Ba9 qa9 0 V=max(0,(V(a9)-V(v9)-0.3)/35)
+Ga9 a9 0 qa9 0 1
+.save V(qa9)
+.meas tran pica9 MAX V(qa9)
+.meas tran cha9 INTEG V(qa9)
+.save V(h9) V(k9)
+.meas tran fin9 FIND V(k9) AT=151u
+V10 src10 0 3.465
+Bv10 v10 0 V=3.465*exp(-max(0,time-1u)/0.002u)
+S10 src10 a10 ctl 0 pin0
+Rp10 a10 0 4747
+Ca10 a10 0 15p
+R10 a10 h10 46530
+C10 h10 0 4465p
+Rx10 h10 k10 4653.0
+Ck10 k10 0 5p
+Bk10 qk10 0 V=max(0,(V(k10)-V(v10)-0.15)/15)
+Gk10 k10 0 qk10 0 1
+.save V(qk10)
+.meas tran pick10 MAX V(qk10)
+.meas tran chk10 INTEG V(qk10)
+Ba10 qa10 0 V=max(0,(V(a10)-V(v10)-0.15)/15)
+Ga10 a10 0 qa10 0 1
+.save V(qa10)
+.meas tran pica10 MAX V(qa10)
+.meas tran cha10 INTEG V(qa10)
+.save V(h10) V(k10)
+.meas tran fin10 FIND V(k10) AT=151u
+V11 src11 0 3.465
+Bv11 v11 0 V=3.465*exp(-max(0,time-1u)/1.6u)
+S11 src11 a11 ctl 0 pin0
+Rp11 a11 0 4747
+Ca11 a11 0 15p
+R11 a11 h11 46530
+C11 h11 0 4465p
+Rx11 h11 k11 4653.0
+Ck11 k11 0 5p
+Bk11 qk11 0 V=max(0,(V(k11)-V(v11)-0.15)/15)
+Gk11 k11 0 qk11 0 1
+.save V(qk11)
+.meas tran pick11 MAX V(qk11)
+.meas tran chk11 INTEG V(qk11)
+Ba11 qa11 0 V=max(0,(V(a11)-V(v11)-0.15)/15)
+Ga11 a11 0 qa11 0 1
+.save V(qa11)
+.meas tran pica11 MAX V(qa11)
+.meas tran cha11 INTEG V(qa11)
+.save V(h11) V(k11)
+.meas tran fin11 FIND V(k11) AT=151u
+V12 src12 0 3.465
+Bv12 v12 0 V=3.465*exp(-max(0,time-1u)/16u)
+S12 src12 a12 ctl 0 pin0
+Rp12 a12 0 4747
+Ca12 a12 0 15p
+R12 a12 h12 46530
+C12 h12 0 4465p
+Rx12 h12 k12 4653.0
+Ck12 k12 0 5p
+Bk12 qk12 0 V=max(0,(V(k12)-V(v12)-0.15)/15)
+Gk12 k12 0 qk12 0 1
+.save V(qk12)
+.meas tran pick12 MAX V(qk12)
+.meas tran chk12 INTEG V(qk12)
+Ba12 qa12 0 V=max(0,(V(a12)-V(v12)-0.15)/15)
+Ga12 a12 0 qa12 0 1
+.save V(qa12)
+.meas tran pica12 MAX V(qa12)
+.meas tran cha12 INTEG V(qa12)
+.save V(h12) V(k12)
+.meas tran fin12 FIND V(k12) AT=151u
+V13 src13 0 3.465
+Bv13 v13 0 V=3.465*exp(-max(0,time-1u)/264u)
+S13 src13 a13 ctl 0 pin0
+Rp13 a13 0 4747
+Ca13 a13 0 15p
+R13 a13 h13 46530
+C13 h13 0 4465p
+Rx13 h13 k13 4653.0
+Ck13 k13 0 5p
+Bk13 qk13 0 V=max(0,(V(k13)-V(v13)-0.15)/15)
+Gk13 k13 0 qk13 0 1
+.save V(qk13)
+.meas tran pick13 MAX V(qk13)
+.meas tran chk13 INTEG V(qk13)
+Ba13 qa13 0 V=max(0,(V(a13)-V(v13)-0.15)/15)
+Ga13 a13 0 qa13 0 1
+.save V(qa13)
+.meas tran pica13 MAX V(qa13)
+.meas tran cha13 INTEG V(qa13)
+.save V(h13) V(k13)
+.meas tran fin13 FIND V(k13) AT=151u
+V14 src14 0 3.465
+Bv14 v14 0 V=3.465*exp(-max(0,time-1u)/1452u)
+S14 src14 a14 ctl 0 pin0
+Rp14 a14 0 4747
+Ca14 a14 0 15p
+R14 a14 h14 46530
+C14 h14 0 4465p
+Rx14 h14 k14 4653.0
+Ck14 k14 0 5p
+Bk14 qk14 0 V=max(0,(V(k14)-V(v14)-0.15)/15)
+Gk14 k14 0 qk14 0 1
+.save V(qk14)
+.meas tran pick14 MAX V(qk14)
+.meas tran chk14 INTEG V(qk14)
+Ba14 qa14 0 V=max(0,(V(a14)-V(v14)-0.15)/15)
+Ga14 a14 0 qa14 0 1
+.save V(qa14)
+.meas tran pica14 MAX V(qa14)
+.meas tran cha14 INTEG V(qa14)
+.save V(h14) V(k14)
+.meas tran fin14 FIND V(k14) AT=151u
+V15 src15 0 3.094
+Bv15 v15 0 V=3.094*exp(-max(0,time-1u)/0.002u)
+S15 src15 a15 ctl 0 pin1
+Rp15 a15 0 4653
+Ca15 a15 0 60p
+R15 a15 h15 47470
+C15 h15 0 4935p
+Rx15 h15 k15 4653.0
+Ck15 k15 0 15p
+Bk15 qk15 0 V=max(0,(V(k15)-V(v15)-0.3)/35)
+Gk15 k15 0 qk15 0 1
+.save V(qk15)
+.meas tran pick15 MAX V(qk15)
+.meas tran chk15 INTEG V(qk15)
+Ba15 qa15 0 V=max(0,(V(a15)-V(v15)-0.3)/35)
+Ga15 a15 0 qa15 0 1
+.save V(qa15)
+.meas tran pica15 MAX V(qa15)
+.meas tran cha15 INTEG V(qa15)
+.save V(h15) V(k15)
+.meas tran fin15 FIND V(k15) AT=151u
+V16 src16 0 3.094
+Bv16 v16 0 V=3.094*exp(-max(0,time-1u)/1.6u)
+S16 src16 a16 ctl 0 pin1
+Rp16 a16 0 4653
+Ca16 a16 0 60p
+R16 a16 h16 47470
+C16 h16 0 4935p
+Rx16 h16 k16 4653.0
+Ck16 k16 0 15p
+Bk16 qk16 0 V=max(0,(V(k16)-V(v16)-0.3)/35)
+Gk16 k16 0 qk16 0 1
+.save V(qk16)
+.meas tran pick16 MAX V(qk16)
+.meas tran chk16 INTEG V(qk16)
+Ba16 qa16 0 V=max(0,(V(a16)-V(v16)-0.3)/35)
+Ga16 a16 0 qa16 0 1
+.save V(qa16)
+.meas tran pica16 MAX V(qa16)
+.meas tran cha16 INTEG V(qa16)
+.save V(h16) V(k16)
+.meas tran fin16 FIND V(k16) AT=151u
+V17 src17 0 3.094
+Bv17 v17 0 V=3.094*exp(-max(0,time-1u)/16u)
+S17 src17 a17 ctl 0 pin1
+Rp17 a17 0 4653
+Ca17 a17 0 60p
+R17 a17 h17 47470
+C17 h17 0 4935p
+Rx17 h17 k17 4653.0
+Ck17 k17 0 15p
+Bk17 qk17 0 V=max(0,(V(k17)-V(v17)-0.3)/35)
+Gk17 k17 0 qk17 0 1
+.save V(qk17)
+.meas tran pick17 MAX V(qk17)
+.meas tran chk17 INTEG V(qk17)
+Ba17 qa17 0 V=max(0,(V(a17)-V(v17)-0.3)/35)
+Ga17 a17 0 qa17 0 1
+.save V(qa17)
+.meas tran pica17 MAX V(qa17)
+.meas tran cha17 INTEG V(qa17)
+.save V(h17) V(k17)
+.meas tran fin17 FIND V(k17) AT=151u
+V18 src18 0 3.094
+Bv18 v18 0 V=3.094*exp(-max(0,time-1u)/264u)
+S18 src18 a18 ctl 0 pin1
+Rp18 a18 0 4653
+Ca18 a18 0 60p
+R18 a18 h18 47470
+C18 h18 0 4935p
+Rx18 h18 k18 4653.0
+Ck18 k18 0 15p
+Bk18 qk18 0 V=max(0,(V(k18)-V(v18)-0.3)/35)
+Gk18 k18 0 qk18 0 1
+.save V(qk18)
+.meas tran pick18 MAX V(qk18)
+.meas tran chk18 INTEG V(qk18)
+Ba18 qa18 0 V=max(0,(V(a18)-V(v18)-0.3)/35)
+Ga18 a18 0 qa18 0 1
+.save V(qa18)
+.meas tran pica18 MAX V(qa18)
+.meas tran cha18 INTEG V(qa18)
+.save V(h18) V(k18)
+.meas tran fin18 FIND V(k18) AT=151u
+V19 src19 0 3.094
+Bv19 v19 0 V=3.094*exp(-max(0,time-1u)/1452u)
+S19 src19 a19 ctl 0 pin1
+Rp19 a19 0 4653
+Ca19 a19 0 60p
+R19 a19 h19 47470
+C19 h19 0 4935p
+Rx19 h19 k19 4653.0
+Ck19 k19 0 15p
+Bk19 qk19 0 V=max(0,(V(k19)-V(v19)-0.3)/35)
+Gk19 k19 0 qk19 0 1
+.save V(qk19)
+.meas tran pick19 MAX V(qk19)
+.meas tran chk19 INTEG V(qk19)
+Ba19 qa19 0 V=max(0,(V(a19)-V(v19)-0.3)/35)
+Ga19 a19 0 qa19 0 1
+.save V(qa19)
+.meas tran pica19 MAX V(qa19)
+.meas tran cha19 INTEG V(qa19)
+.save V(h19) V(k19)
+.meas tran fin19 FIND V(k19) AT=151u
+.tran 0 155u 0 10n
+.end
