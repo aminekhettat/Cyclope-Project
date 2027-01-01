@@ -17,7 +17,8 @@ def limite(z,args):
  lo,hi=f(2.6),f(3.11)
  # Réseau RC réciproque, vérification numérique de la croissance des pics.
  mid=f(2.89)
- assert lo<=mid<=hi
+ if lo>mid or mid>hi:inversions.append(max(lo-mid,mid-hi))
+ assert lo<=mid+1e-12 and mid<=hi+1e-12,(args,lo,mid,hi)
  if lo>0:return 2.6
  if hi<=0:return 3.11
  x=brentq(f,2.6,3.11,xtol=1e-10)
@@ -27,7 +28,7 @@ def ecrire(n,h,tab):
  with open(n+'.csv','w') as f:
   w=csv.writer(f,delimiter=';',lineterminator='\n');w.writerow(h.split());w.writerows(tab)
 zs=[c.Z,[matrice('../198-coeur',h) for h in range(2)],[matrice('.',h) for h in range(2)]]
-rows=[];ex=[]
+rows=[];ex=[];inversions=[]
 for args in itertools.product((.47,1.),(.1,1.,4.7),(1.,10.,100.),(0,1,80)):
  data=np.array([[limite(z,args) for z in rev] for rev in zs])
  a,b,d=data[:,1]
@@ -41,6 +42,7 @@ assert len(rows)==54
 key='C155_uF Cmodule_uF R_ohm Charge_mA '
 ecrire('Seuils',key+'Seuil179_V Seuil198_V Seuil201_V Delta198_mV Delta201_mV Ecart_maillage_max_mV',rows)
 ecrire('Intervalles',key+'Vin_V Pic179_mV Pic198_mV Pic201_mV',ex)
+print("Inversions numériques",len(inversions),max(inversions,default=0))
 print('Intervalles',len(ex),'écart maille max mV',max(x[-1] for x in rows))
 print('Pire perte de seuil',min(rows,key=lambda x:x[-2]))
 for x in ex:print(x)
