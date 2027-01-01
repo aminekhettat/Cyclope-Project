@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H113 · Préparation au front descendant](../113-temporisation/README.md)** · Le front descendant corrige le cas tardif sans ajout. La temporisation rejette la salve de 1 ms mais ne garantit pas la coupure sur perte de V33.
+
 **[H112 · Durée de confirmation caméra](../112-duree-confirmation/README.md)** · Le RC déplacé rejette le parasite isolé mais accepte une salve longue. Un relâchement tardif de GPIO12 reste dangereux.
 
 **[H111 · Deux conditions pour RESETB](../111-double-condition/README.md)** · Le parasite H110 est rejeté dans le banc. Une coïncidence avec la perte de GPIO12 reste dangereuse.

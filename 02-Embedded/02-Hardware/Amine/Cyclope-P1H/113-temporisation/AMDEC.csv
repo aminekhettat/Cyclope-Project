@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;V33 sous le seuil après basculement de Q2;La sortie de U113 redescend sans effacer Q2;Observer simultanément les deux CLR et RESETB et exiger une nouvelle autorisation après perte;Ouvert
+F4;GPIO38 reste haut juste avant la confirmation;Expiration du délai sans ordre neuf;Qualifier une inhibition matérielle sur faute et tester une perte à toutes les phases;Ouvert
+F7;Creux MR trop court pour être reconnu;Les impulsions fusionnent;Caractériser les seuils et la largeur minimale au composant et tester des trains de plus de 28 ms;Ouvert
+F9;Retour de tension avec RUN et ARM38 hauts;Nouveau front CLK2 sans commande;Ne pas se contenter du superviseur en entrée horloge et surveiller les états latents;Ouvert
+F18;Mesure logicielle effectuée après une libération précoce;Commande refusée trop tard;Vérifier la chronologie physique de RUN et des sorties aux deux extrémités de la nappe;Ouvert

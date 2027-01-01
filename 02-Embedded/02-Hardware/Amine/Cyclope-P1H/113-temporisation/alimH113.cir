@@ -1,0 +1,389 @@
+* H113 open drain. Compare CLK2 pullup to RUN and V33. MR internal bias and rapid collapse.
+.options method=gear reltol=.0002
+Vzero zero 0 0
+Vone un 0 1
+Vrun run 0 PWL(0 0 10u 0 10.04u 1 50u 1 50.04u 0)
+Vact act 0 PWL(0 1 20u 1 20.002u 0 40u 0 40.002u 1)
+Vpre pre 0 PWL(0 0 10.15u 0 10.152u 1 20u 1 20.002u 0 40u 0 40.002u 1)
+Bv0 v0 0 V=3.465
+Br0 u0 0 V=V(run)*V(v0)
+Rdriver0 u0 r0 35
+Rload0 r0 0 100k
+Rout0 v0 k0 9900
+Co0 k0 0 15p
+Rsw0 k0 0 R=if(V(act)>.5,50,1G)
+Bcl0 k0 0 I=max(0,(V(k0)-V(v0)-.3)/25)
+Bret0 q0 0 V=max(0,(V(k0)-V(v0)-.3)/25)
+Rmr0 v0 arm0 70000
+Rpd0 arm0 0 4747
+Rgpio0 arm0 0 65
+.save V(k0) V(q0) V(arm0) I(Rout0) I(Rmr0)
+.meas tran veille0 FIND I(Rout0) AT=5u
+.meas tran courant0 FIND I(Rmr0) AT=5u
+.meas tran avant0 MAX V(k0) FROM 10u TO 12u
+.meas tran haut0 FIND V(k0) AT=29u
+.meas tran fuite0 MAX V(q0) FROM 30u TO 49u
+.meas tran fin0 FIND V(k0) AT=80u
+Bv1 v1 0 V=3.465
+Br1 u1 0 V=V(run)*V(v1)
+Rdriver1 u1 r1 35
+Rload1 r1 0 100k
+Rout1 v1 k1 9900
+Co1 k1 0 15p
+Rsw1 k1 0 R=if(V(act)>.5,50,1G)
+Bcl1 k1 0 I=max(0,(V(k1)-V(v1)-.3)/25)
+Bret1 q1 0 V=max(0,(V(k1)-V(v1)-.3)/25)
+Rmr1 v1 arm1 70000
+Rpd1 arm1 0 4747
+Rgpio1 arm1 0 1000000000.0
+.save V(k1) V(q1) V(arm1) I(Rout1) I(Rmr1)
+.meas tran veille1 FIND I(Rout1) AT=5u
+.meas tran courant1 FIND I(Rmr1) AT=5u
+.meas tran avant1 MAX V(k1) FROM 10u TO 12u
+.meas tran haut1 FIND V(k1) AT=29u
+.meas tran fuite1 MAX V(q1) FROM 30u TO 49u
+.meas tran fin1 FIND V(k1) AT=80u
+Bv2 v2 0 V=3.465
+Br2 u2 0 V=V(run)*V(v2)
+Rdriver2 u2 r2 35
+Rload2 r2 0 100k
+Rout2 v2 k2 9900
+Co2 k2 0 15p
+Rsw2 k2 0 R=if(V(pre)>.5,50,1G)
+Bcl2 k2 0 I=max(0,(V(k2)-V(v2)-.3)/25)
+Bret2 q2 0 V=max(0,(V(k2)-V(v2)-.3)/25)
+Rmr2 v2 arm2 70000
+Rpd2 arm2 0 4747
+Rgpio2 arm2 0 65
+.save V(k2) V(q2) V(arm2) I(Rout2) I(Rmr2)
+.meas tran veille2 FIND I(Rout2) AT=5u
+.meas tran courant2 FIND I(Rmr2) AT=5u
+.meas tran avant2 MAX V(k2) FROM 10u TO 12u
+.meas tran haut2 FIND V(k2) AT=29u
+.meas tran fuite2 MAX V(q2) FROM 30u TO 49u
+.meas tran fin2 FIND V(k2) AT=80u
+Bv3 v3 0 V=3.465*exp(-max(0,time-30u)/1.6u)
+Br3 u3 0 V=V(run)*V(v3)
+Rdriver3 u3 r3 35
+Rload3 r3 0 100k
+Rout3 v3 k3 9900
+Co3 k3 0 15p
+Rsw3 k3 0 R=if(V(act)>.5,50,1G)
+Bcl3 k3 0 I=max(0,(V(k3)-V(v3)-.3)/25)
+Bret3 q3 0 V=max(0,(V(k3)-V(v3)-.3)/25)
+Rmr3 v3 arm3 70000
+Rpd3 arm3 0 4747
+Rgpio3 arm3 0 65
+.save V(k3) V(q3) V(arm3) I(Rout3) I(Rmr3)
+.meas tran veille3 FIND I(Rout3) AT=5u
+.meas tran courant3 FIND I(Rmr3) AT=5u
+.meas tran avant3 MAX V(k3) FROM 10u TO 12u
+.meas tran haut3 FIND V(k3) AT=29u
+.meas tran fuite3 MAX V(q3) FROM 30u TO 49u
+.meas tran fin3 FIND V(k3) AT=80u
+Bv4 v4 0 V=3.465*exp(-max(0,time-30u)/1.6u)
+Br4 u4 0 V=V(run)*V(v4)
+Rdriver4 u4 r4 35
+Rload4 r4 0 100k
+Rout4 v4 k4 9900
+Co4 k4 0 15p
+Rsw4 k4 0 R=if(V(zero)>.5,50,1G)
+Bcl4 k4 0 I=max(0,(V(k4)-V(v4)-.3)/25)
+Bret4 q4 0 V=max(0,(V(k4)-V(v4)-.3)/25)
+Rmr4 v4 arm4 70000
+Rpd4 arm4 0 4747
+Rgpio4 arm4 0 65
+.save V(k4) V(q4) V(arm4) I(Rout4) I(Rmr4)
+.meas tran veille4 FIND I(Rout4) AT=5u
+.meas tran courant4 FIND I(Rmr4) AT=5u
+.meas tran avant4 MAX V(k4) FROM 10u TO 12u
+.meas tran haut4 FIND V(k4) AT=29u
+.meas tran fuite4 MAX V(q4) FROM 30u TO 49u
+.meas tran fin4 FIND V(k4) AT=80u
+Bv5 v5 0 V=3.094
+Br5 u5 0 V=V(run)*V(v5)
+Rdriver5 u5 r5 135
+Rload5 r5 0 100k
+Rout5 v5 k5 10100
+Co5 k5 0 60p
+Rsw5 k5 0 R=if(V(act)>.5,400,1G)
+Bcl5 k5 0 I=max(0,(V(k5)-V(v5)-.3)/25)
+Bret5 q5 0 V=max(0,(V(k5)-V(v5)-.3)/25)
+Rmr5 v5 arm5 90000
+Rpd5 arm5 0 4653
+Rgpio5 arm5 0 65
+.save V(k5) V(q5) V(arm5) I(Rout5) I(Rmr5)
+.meas tran veille5 FIND I(Rout5) AT=5u
+.meas tran courant5 FIND I(Rmr5) AT=5u
+.meas tran avant5 MAX V(k5) FROM 10u TO 12u
+.meas tran haut5 FIND V(k5) AT=29u
+.meas tran fuite5 MAX V(q5) FROM 30u TO 49u
+.meas tran fin5 FIND V(k5) AT=80u
+Bv6 v6 0 V=3.094
+Br6 u6 0 V=V(run)*V(v6)
+Rdriver6 u6 r6 135
+Rload6 r6 0 100k
+Rout6 v6 k6 10100
+Co6 k6 0 60p
+Rsw6 k6 0 R=if(V(act)>.5,400,1G)
+Bcl6 k6 0 I=max(0,(V(k6)-V(v6)-.3)/25)
+Bret6 q6 0 V=max(0,(V(k6)-V(v6)-.3)/25)
+Rmr6 v6 arm6 90000
+Rpd6 arm6 0 4653
+Rgpio6 arm6 0 1000000000.0
+.save V(k6) V(q6) V(arm6) I(Rout6) I(Rmr6)
+.meas tran veille6 FIND I(Rout6) AT=5u
+.meas tran courant6 FIND I(Rmr6) AT=5u
+.meas tran avant6 MAX V(k6) FROM 10u TO 12u
+.meas tran haut6 FIND V(k6) AT=29u
+.meas tran fuite6 MAX V(q6) FROM 30u TO 49u
+.meas tran fin6 FIND V(k6) AT=80u
+Bv7 v7 0 V=3.094
+Br7 u7 0 V=V(run)*V(v7)
+Rdriver7 u7 r7 135
+Rload7 r7 0 100k
+Rout7 v7 k7 10100
+Co7 k7 0 60p
+Rsw7 k7 0 R=if(V(pre)>.5,400,1G)
+Bcl7 k7 0 I=max(0,(V(k7)-V(v7)-.3)/25)
+Bret7 q7 0 V=max(0,(V(k7)-V(v7)-.3)/25)
+Rmr7 v7 arm7 90000
+Rpd7 arm7 0 4653
+Rgpio7 arm7 0 65
+.save V(k7) V(q7) V(arm7) I(Rout7) I(Rmr7)
+.meas tran veille7 FIND I(Rout7) AT=5u
+.meas tran courant7 FIND I(Rmr7) AT=5u
+.meas tran avant7 MAX V(k7) FROM 10u TO 12u
+.meas tran haut7 FIND V(k7) AT=29u
+.meas tran fuite7 MAX V(q7) FROM 30u TO 49u
+.meas tran fin7 FIND V(k7) AT=80u
+Bv8 v8 0 V=3.094*exp(-max(0,time-30u)/16u)
+Br8 u8 0 V=V(run)*V(v8)
+Rdriver8 u8 r8 135
+Rload8 r8 0 100k
+Rout8 v8 k8 10100
+Co8 k8 0 60p
+Rsw8 k8 0 R=if(V(act)>.5,400,1G)
+Bcl8 k8 0 I=max(0,(V(k8)-V(v8)-.3)/25)
+Bret8 q8 0 V=max(0,(V(k8)-V(v8)-.3)/25)
+Rmr8 v8 arm8 90000
+Rpd8 arm8 0 4653
+Rgpio8 arm8 0 65
+.save V(k8) V(q8) V(arm8) I(Rout8) I(Rmr8)
+.meas tran veille8 FIND I(Rout8) AT=5u
+.meas tran courant8 FIND I(Rmr8) AT=5u
+.meas tran avant8 MAX V(k8) FROM 10u TO 12u
+.meas tran haut8 FIND V(k8) AT=29u
+.meas tran fuite8 MAX V(q8) FROM 30u TO 49u
+.meas tran fin8 FIND V(k8) AT=80u
+Bv9 v9 0 V=3.094*exp(-max(0,time-30u)/16u)
+Br9 u9 0 V=V(run)*V(v9)
+Rdriver9 u9 r9 135
+Rload9 r9 0 100k
+Rout9 v9 k9 10100
+Co9 k9 0 60p
+Rsw9 k9 0 R=if(V(zero)>.5,400,1G)
+Bcl9 k9 0 I=max(0,(V(k9)-V(v9)-.3)/25)
+Bret9 q9 0 V=max(0,(V(k9)-V(v9)-.3)/25)
+Rmr9 v9 arm9 90000
+Rpd9 arm9 0 4653
+Rgpio9 arm9 0 65
+.save V(k9) V(q9) V(arm9) I(Rout9) I(Rmr9)
+.meas tran veille9 FIND I(Rout9) AT=5u
+.meas tran courant9 FIND I(Rmr9) AT=5u
+.meas tran avant9 MAX V(k9) FROM 10u TO 12u
+.meas tran haut9 FIND V(k9) AT=29u
+.meas tran fuite9 MAX V(q9) FROM 30u TO 49u
+.meas tran fin9 FIND V(k9) AT=80u
+Bv10 v10 0 V=3.465
+Br10 u10 0 V=V(run)*V(v10)
+Rdriver10 u10 r10 35
+Rload10 r10 0 100k
+Rout10 r10 k10 9900
+Co10 k10 0 15p
+Rsw10 k10 0 R=if(V(act)>.5,50,1G)
+Bcl10 k10 0 I=max(0,(V(k10)-V(v10)-.3)/25)
+Bret10 q10 0 V=max(0,(V(k10)-V(v10)-.3)/25)
+Rmr10 v10 arm10 70000
+Rpd10 arm10 0 4747
+Rgpio10 arm10 0 65
+.save V(k10) V(q10) V(arm10) I(Rout10) I(Rmr10)
+.meas tran veille10 FIND I(Rout10) AT=5u
+.meas tran courant10 FIND I(Rmr10) AT=5u
+.meas tran avant10 MAX V(k10) FROM 10u TO 12u
+.meas tran haut10 FIND V(k10) AT=29u
+.meas tran fuite10 MAX V(q10) FROM 30u TO 49u
+.meas tran fin10 FIND V(k10) AT=80u
+Bv11 v11 0 V=3.465
+Br11 u11 0 V=V(run)*V(v11)
+Rdriver11 u11 r11 35
+Rload11 r11 0 100k
+Rout11 r11 k11 9900
+Co11 k11 0 15p
+Rsw11 k11 0 R=if(V(act)>.5,50,1G)
+Bcl11 k11 0 I=max(0,(V(k11)-V(v11)-.3)/25)
+Bret11 q11 0 V=max(0,(V(k11)-V(v11)-.3)/25)
+Rmr11 v11 arm11 70000
+Rpd11 arm11 0 4747
+Rgpio11 arm11 0 1000000000.0
+.save V(k11) V(q11) V(arm11) I(Rout11) I(Rmr11)
+.meas tran veille11 FIND I(Rout11) AT=5u
+.meas tran courant11 FIND I(Rmr11) AT=5u
+.meas tran avant11 MAX V(k11) FROM 10u TO 12u
+.meas tran haut11 FIND V(k11) AT=29u
+.meas tran fuite11 MAX V(q11) FROM 30u TO 49u
+.meas tran fin11 FIND V(k11) AT=80u
+Bv12 v12 0 V=3.465
+Br12 u12 0 V=V(run)*V(v12)
+Rdriver12 u12 r12 35
+Rload12 r12 0 100k
+Rout12 r12 k12 9900
+Co12 k12 0 15p
+Rsw12 k12 0 R=if(V(pre)>.5,50,1G)
+Bcl12 k12 0 I=max(0,(V(k12)-V(v12)-.3)/25)
+Bret12 q12 0 V=max(0,(V(k12)-V(v12)-.3)/25)
+Rmr12 v12 arm12 70000
+Rpd12 arm12 0 4747
+Rgpio12 arm12 0 65
+.save V(k12) V(q12) V(arm12) I(Rout12) I(Rmr12)
+.meas tran veille12 FIND I(Rout12) AT=5u
+.meas tran courant12 FIND I(Rmr12) AT=5u
+.meas tran avant12 MAX V(k12) FROM 10u TO 12u
+.meas tran haut12 FIND V(k12) AT=29u
+.meas tran fuite12 MAX V(q12) FROM 30u TO 49u
+.meas tran fin12 FIND V(k12) AT=80u
+Bv13 v13 0 V=3.465*exp(-max(0,time-30u)/1.6u)
+Br13 u13 0 V=V(run)*V(v13)
+Rdriver13 u13 r13 35
+Rload13 r13 0 100k
+Rout13 r13 k13 9900
+Co13 k13 0 15p
+Rsw13 k13 0 R=if(V(act)>.5,50,1G)
+Bcl13 k13 0 I=max(0,(V(k13)-V(v13)-.3)/25)
+Bret13 q13 0 V=max(0,(V(k13)-V(v13)-.3)/25)
+Rmr13 v13 arm13 70000
+Rpd13 arm13 0 4747
+Rgpio13 arm13 0 65
+.save V(k13) V(q13) V(arm13) I(Rout13) I(Rmr13)
+.meas tran veille13 FIND I(Rout13) AT=5u
+.meas tran courant13 FIND I(Rmr13) AT=5u
+.meas tran avant13 MAX V(k13) FROM 10u TO 12u
+.meas tran haut13 FIND V(k13) AT=29u
+.meas tran fuite13 MAX V(q13) FROM 30u TO 49u
+.meas tran fin13 FIND V(k13) AT=80u
+Bv14 v14 0 V=3.465*exp(-max(0,time-30u)/1.6u)
+Br14 u14 0 V=V(run)*V(v14)
+Rdriver14 u14 r14 35
+Rload14 r14 0 100k
+Rout14 r14 k14 9900
+Co14 k14 0 15p
+Rsw14 k14 0 R=if(V(zero)>.5,50,1G)
+Bcl14 k14 0 I=max(0,(V(k14)-V(v14)-.3)/25)
+Bret14 q14 0 V=max(0,(V(k14)-V(v14)-.3)/25)
+Rmr14 v14 arm14 70000
+Rpd14 arm14 0 4747
+Rgpio14 arm14 0 65
+.save V(k14) V(q14) V(arm14) I(Rout14) I(Rmr14)
+.meas tran veille14 FIND I(Rout14) AT=5u
+.meas tran courant14 FIND I(Rmr14) AT=5u
+.meas tran avant14 MAX V(k14) FROM 10u TO 12u
+.meas tran haut14 FIND V(k14) AT=29u
+.meas tran fuite14 MAX V(q14) FROM 30u TO 49u
+.meas tran fin14 FIND V(k14) AT=80u
+Bv15 v15 0 V=3.094
+Br15 u15 0 V=V(run)*V(v15)
+Rdriver15 u15 r15 135
+Rload15 r15 0 100k
+Rout15 r15 k15 10100
+Co15 k15 0 60p
+Rsw15 k15 0 R=if(V(act)>.5,400,1G)
+Bcl15 k15 0 I=max(0,(V(k15)-V(v15)-.3)/25)
+Bret15 q15 0 V=max(0,(V(k15)-V(v15)-.3)/25)
+Rmr15 v15 arm15 90000
+Rpd15 arm15 0 4653
+Rgpio15 arm15 0 65
+.save V(k15) V(q15) V(arm15) I(Rout15) I(Rmr15)
+.meas tran veille15 FIND I(Rout15) AT=5u
+.meas tran courant15 FIND I(Rmr15) AT=5u
+.meas tran avant15 MAX V(k15) FROM 10u TO 12u
+.meas tran haut15 FIND V(k15) AT=29u
+.meas tran fuite15 MAX V(q15) FROM 30u TO 49u
+.meas tran fin15 FIND V(k15) AT=80u
+Bv16 v16 0 V=3.094
+Br16 u16 0 V=V(run)*V(v16)
+Rdriver16 u16 r16 135
+Rload16 r16 0 100k
+Rout16 r16 k16 10100
+Co16 k16 0 60p
+Rsw16 k16 0 R=if(V(act)>.5,400,1G)
+Bcl16 k16 0 I=max(0,(V(k16)-V(v16)-.3)/25)
+Bret16 q16 0 V=max(0,(V(k16)-V(v16)-.3)/25)
+Rmr16 v16 arm16 90000
+Rpd16 arm16 0 4653
+Rgpio16 arm16 0 1000000000.0
+.save V(k16) V(q16) V(arm16) I(Rout16) I(Rmr16)
+.meas tran veille16 FIND I(Rout16) AT=5u
+.meas tran courant16 FIND I(Rmr16) AT=5u
+.meas tran avant16 MAX V(k16) FROM 10u TO 12u
+.meas tran haut16 FIND V(k16) AT=29u
+.meas tran fuite16 MAX V(q16) FROM 30u TO 49u
+.meas tran fin16 FIND V(k16) AT=80u
+Bv17 v17 0 V=3.094
+Br17 u17 0 V=V(run)*V(v17)
+Rdriver17 u17 r17 135
+Rload17 r17 0 100k
+Rout17 r17 k17 10100
+Co17 k17 0 60p
+Rsw17 k17 0 R=if(V(pre)>.5,400,1G)
+Bcl17 k17 0 I=max(0,(V(k17)-V(v17)-.3)/25)
+Bret17 q17 0 V=max(0,(V(k17)-V(v17)-.3)/25)
+Rmr17 v17 arm17 90000
+Rpd17 arm17 0 4653
+Rgpio17 arm17 0 65
+.save V(k17) V(q17) V(arm17) I(Rout17) I(Rmr17)
+.meas tran veille17 FIND I(Rout17) AT=5u
+.meas tran courant17 FIND I(Rmr17) AT=5u
+.meas tran avant17 MAX V(k17) FROM 10u TO 12u
+.meas tran haut17 FIND V(k17) AT=29u
+.meas tran fuite17 MAX V(q17) FROM 30u TO 49u
+.meas tran fin17 FIND V(k17) AT=80u
+Bv18 v18 0 V=3.094*exp(-max(0,time-30u)/16u)
+Br18 u18 0 V=V(run)*V(v18)
+Rdriver18 u18 r18 135
+Rload18 r18 0 100k
+Rout18 r18 k18 10100
+Co18 k18 0 60p
+Rsw18 k18 0 R=if(V(act)>.5,400,1G)
+Bcl18 k18 0 I=max(0,(V(k18)-V(v18)-.3)/25)
+Bret18 q18 0 V=max(0,(V(k18)-V(v18)-.3)/25)
+Rmr18 v18 arm18 90000
+Rpd18 arm18 0 4653
+Rgpio18 arm18 0 65
+.save V(k18) V(q18) V(arm18) I(Rout18) I(Rmr18)
+.meas tran veille18 FIND I(Rout18) AT=5u
+.meas tran courant18 FIND I(Rmr18) AT=5u
+.meas tran avant18 MAX V(k18) FROM 10u TO 12u
+.meas tran haut18 FIND V(k18) AT=29u
+.meas tran fuite18 MAX V(q18) FROM 30u TO 49u
+.meas tran fin18 FIND V(k18) AT=80u
+Bv19 v19 0 V=3.094*exp(-max(0,time-30u)/16u)
+Br19 u19 0 V=V(run)*V(v19)
+Rdriver19 u19 r19 135
+Rload19 r19 0 100k
+Rout19 r19 k19 10100
+Co19 k19 0 60p
+Rsw19 k19 0 R=if(V(zero)>.5,400,1G)
+Bcl19 k19 0 I=max(0,(V(k19)-V(v19)-.3)/25)
+Bret19 q19 0 V=max(0,(V(k19)-V(v19)-.3)/25)
+Rmr19 v19 arm19 90000
+Rpd19 arm19 0 4653
+Rgpio19 arm19 0 65
+.save V(k19) V(q19) V(arm19) I(Rout19) I(Rmr19)
+.meas tran veille19 FIND I(Rout19) AT=5u
+.meas tran courant19 FIND I(Rmr19) AT=5u
+.meas tran avant19 MAX V(k19) FROM 10u TO 12u
+.meas tran haut19 FIND V(k19) AT=29u
+.meas tran fuite19 MAX V(q19) FROM 30u TO 49u
+.meas tran fin19 FIND V(k19) AT=80u
+.tran 0 81u 0 5n
+.end

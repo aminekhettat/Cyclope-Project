@@ -1,0 +1,1016 @@
+* H113 3808 output from scheduled MR and SENSE events, two FF and physical reset
+.options method=gear reltol=.0002
+Vun un 0 1
+Vclear clear 0 PWL(0 1 5m 1 5.000002m 0 112m 0 112.000002m 1)
+.model pin0 SW(Ron=20 Roff=1G Vt=.5)
+.model out0 SW(Ron=50 Roff=1G Vt=.5)
+.model ent0 SW(Ron=1 Roff=1G Vt=0.945 Vh=0.255)
+.model pin1 SW(Ron=65 Roff=1G Vt=.5)
+.model out1 SW(Ron=400 Roff=1G Vt=.5)
+.model ent1 SW(Ron=1 Roff=1G Vt=1.505 Vh=0.815)
+Vcmd0 a0 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq0 req0 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd0 v0 0 3.465
+Vrst0 m0 0 PWL(0 1 50.1m 1 50.100002m 0 70.10015m 0 70.100152m 1)
+Sod0 k0 0 m0 0 out0
+Ileak0 k0 0 2u
+R0 v0 k0 99000
+C0 k0 0 15p
+S0 un clk0 k0 0 ent0
+Rz0 clk0 0 100k
+Bd0 data0 0 V=if(V(req0)>.5,V(run0),1)
+Binv0 inv0 0 V=1-V(a0)
+Aone0 un 0 inv0 0 clear na0 run0 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz0 z0 0 V=1-V(req0)*V(run0)
+Atwo0 a0 0 clk0 0 z0 nb0 q0 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill0 rst0 0 nb0 0 pin0
+Rr0 io0 rst0 1485
+Vio0 io0 0 2.884
+Cr0 rst0 0 50p
+.save V(clk0) V(rst0) V(k0) V(q0) V(run0)
+.meas tran avant0 MAX V(rst0) FROM 1u TO 38m
+.meas tran pic0 MAX V(rst0) FROM 38m TO 92.99m
+.meas tran apres0 MAX V(rst0) FROM 93.01m TO 111m
+.meas tran bas0 FIND V(rst0) AT=93.01m
+.meas tran creux0 FIND V(rst0) AT=69.1m
+.meas tran haut0 WHEN V(rst0)=2.3 RISE=1
+.meas tran clk0 WHEN V(clk0)=.5 RISE=1
+Vcmd1 a1 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq1 req1 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd1 v1 0 3.094
+Vrst1 m1 0 PWL(0 1 66.1m 1 66.10000199999999m 0 70.10015m 0 70.100152m 1)
+Sod1 k1 0 m1 0 out1
+Ileak1 k1 0 2u
+R1 v1 k1 101000
+C1 k1 0 60p
+S1 un clk1 k1 0 ent1
+Rz1 clk1 0 100k
+Bd1 data1 0 V=if(V(req1)>.5,V(run1),1)
+Binv1 inv1 0 V=1-V(a1)
+Aone1 un 0 inv1 0 clear na1 run1 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz1 z1 0 V=1-V(req1)*V(run1)
+Atwo1 a1 0 clk1 0 z1 nb1 q1 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill1 rst1 0 nb1 0 pin1
+Rr1 io1 rst1 1515
+Vio1 io1 0 2.673
+Cr1 rst1 0 160p
+.save V(clk1) V(rst1) V(k1) V(q1) V(run1)
+.meas tran avant1 MAX V(rst1) FROM 1u TO 38m
+.meas tran pic1 MAX V(rst1) FROM 38m TO 92.99m
+.meas tran apres1 MAX V(rst1) FROM 93.01m TO 111m
+.meas tran bas1 FIND V(rst1) AT=93.01m
+.meas tran creux1 FIND V(rst1) AT=69.1m
+.meas tran haut1 WHEN V(rst1)=2.3 RISE=1
+.meas tran clk1 WHEN V(clk1)=.5 RISE=1
+Vcmd2 a2 0 PWL(0 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq2 req2 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd2 v2 0 3.465
+Vrst2 m2 0 PWL(0 1 50.1m 1 50.100002m 0 70.10015m 0 70.100152m 1)
+Sod2 k2 0 m2 0 out0
+Ileak2 k2 0 2u
+R2 v2 k2 99000
+C2 k2 0 15p
+S2 un clk2 k2 0 ent0
+Rz2 clk2 0 100k
+Bd2 data2 0 V=if(V(req2)>.5,V(run2),1)
+Binv2 inv2 0 V=1-V(a2)
+Aone2 un 0 inv2 0 clear na2 run2 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz2 z2 0 V=1-V(req2)*V(run2)
+Atwo2 a2 0 clk2 0 z2 nb2 q2 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill2 rst2 0 nb2 0 pin0
+Rr2 io2 rst2 1485
+Vio2 io2 0 2.884
+Cr2 rst2 0 50p
+.save V(clk2) V(rst2) V(k2) V(q2) V(run2)
+.meas tran avant2 MAX V(rst2) FROM 1u TO 38m
+.meas tran pic2 MAX V(rst2) FROM 38m TO 92.99m
+.meas tran apres2 MAX V(rst2) FROM 93.01m TO 111m
+.meas tran bas2 FIND V(rst2) AT=93.01m
+.meas tran creux2 FIND V(rst2) AT=69.1m
+Vcmd3 a3 0 PWL(0 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq3 req3 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd3 v3 0 3.094
+Vrst3 m3 0 PWL(0 1 66.1m 1 66.10000199999999m 0 70.10015m 0 70.100152m 1)
+Sod3 k3 0 m3 0 out1
+Ileak3 k3 0 2u
+R3 v3 k3 101000
+C3 k3 0 60p
+S3 un clk3 k3 0 ent1
+Rz3 clk3 0 100k
+Bd3 data3 0 V=if(V(req3)>.5,V(run3),1)
+Binv3 inv3 0 V=1-V(a3)
+Aone3 un 0 inv3 0 clear na3 run3 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz3 z3 0 V=1-V(req3)*V(run3)
+Atwo3 a3 0 clk3 0 z3 nb3 q3 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill3 rst3 0 nb3 0 pin1
+Rr3 io3 rst3 1515
+Vio3 io3 0 2.673
+Cr3 rst3 0 160p
+.save V(clk3) V(rst3) V(k3) V(q3) V(run3)
+.meas tran avant3 MAX V(rst3) FROM 1u TO 38m
+.meas tran pic3 MAX V(rst3) FROM 38m TO 92.99m
+.meas tran apres3 MAX V(rst3) FROM 93.01m TO 111m
+.meas tran bas3 FIND V(rst3) AT=93.01m
+.meas tran creux3 FIND V(rst3) AT=69.1m
+Vcmd4 a4 0 PWL(0 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq4 req4 0 PWL(0 0 38.2m 0 38.200002000000005m 1 93m 1 93.000002m 0)
+Vdd4 v4 0 3.465
+Vrst4 m4 0 PWL(0 1 50.1m 1 50.100002m 0 70.10015m 0 70.100152m 1)
+Sod4 k4 0 m4 0 out0
+Ileak4 k4 0 2u
+R4 v4 k4 99000
+C4 k4 0 15p
+S4 un clk4 k4 0 ent0
+Rz4 clk4 0 100k
+Bd4 data4 0 V=if(V(req4)>.5,V(run4),1)
+Binv4 inv4 0 V=1-V(a4)
+Aone4 un 0 inv4 0 clear na4 run4 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz4 z4 0 V=1-V(req4)*V(run4)
+Atwo4 a4 0 clk4 0 z4 nb4 q4 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill4 rst4 0 nb4 0 pin0
+Rr4 io4 rst4 1485
+Vio4 io4 0 2.884
+Cr4 rst4 0 50p
+.save V(clk4) V(rst4) V(k4) V(q4) V(run4)
+.meas tran avant4 MAX V(rst4) FROM 1u TO 38m
+.meas tran pic4 MAX V(rst4) FROM 38m TO 92.99m
+.meas tran apres4 MAX V(rst4) FROM 93.01m TO 111m
+.meas tran bas4 FIND V(rst4) AT=93.01m
+.meas tran creux4 FIND V(rst4) AT=69.1m
+Vcmd5 a5 0 PWL(0 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq5 req5 0 PWL(0 0 38.2m 0 38.200002000000005m 1 93m 1 93.000002m 0)
+Vdd5 v5 0 3.094
+Vrst5 m5 0 PWL(0 1 66.1m 1 66.10000199999999m 0 70.10015m 0 70.100152m 1)
+Sod5 k5 0 m5 0 out1
+Ileak5 k5 0 2u
+R5 v5 k5 101000
+C5 k5 0 60p
+S5 un clk5 k5 0 ent1
+Rz5 clk5 0 100k
+Bd5 data5 0 V=if(V(req5)>.5,V(run5),1)
+Binv5 inv5 0 V=1-V(a5)
+Aone5 un 0 inv5 0 clear na5 run5 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz5 z5 0 V=1-V(req5)*V(run5)
+Atwo5 a5 0 clk5 0 z5 nb5 q5 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill5 rst5 0 nb5 0 pin1
+Rr5 io5 rst5 1515
+Vio5 io5 0 2.673
+Cr5 rst5 0 160p
+.save V(clk5) V(rst5) V(k5) V(q5) V(run5)
+.meas tran avant5 MAX V(rst5) FROM 1u TO 38m
+.meas tran pic5 MAX V(rst5) FROM 38m TO 92.99m
+.meas tran apres5 MAX V(rst5) FROM 93.01m TO 111m
+.meas tran bas5 FIND V(rst5) AT=93.01m
+.meas tran creux5 FIND V(rst5) AT=69.1m
+Vcmd6 a6 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0)
+Vreq6 req6 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd6 v6 0 3.465
+Vrst6 m6 0 PWL(0 1)
+Sod6 k6 0 m6 0 out0
+Ileak6 k6 0 2u
+R6 v6 k6 99000
+C6 k6 0 15p
+S6 un clk6 k6 0 ent0
+Rz6 clk6 0 100k
+Bd6 data6 0 V=if(V(req6)>.5,V(run6),1)
+Binv6 inv6 0 V=1-V(a6)
+Aone6 un 0 inv6 0 clear na6 run6 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz6 z6 0 V=1-V(req6)*V(run6)
+Atwo6 a6 0 clk6 0 z6 nb6 q6 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill6 rst6 0 nb6 0 pin0
+Rr6 io6 rst6 1485
+Vio6 io6 0 2.884
+Cr6 rst6 0 50p
+.save V(clk6) V(rst6) V(k6) V(q6) V(run6)
+.meas tran avant6 MAX V(rst6) FROM 1u TO 38m
+.meas tran pic6 MAX V(rst6) FROM 38m TO 92.99m
+.meas tran apres6 MAX V(rst6) FROM 93.01m TO 111m
+.meas tran bas6 FIND V(rst6) AT=93.01m
+.meas tran creux6 FIND V(rst6) AT=69.1m
+Vcmd7 a7 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0)
+Vreq7 req7 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd7 v7 0 3.094
+Vrst7 m7 0 PWL(0 1)
+Sod7 k7 0 m7 0 out1
+Ileak7 k7 0 2u
+R7 v7 k7 101000
+C7 k7 0 60p
+S7 un clk7 k7 0 ent1
+Rz7 clk7 0 100k
+Bd7 data7 0 V=if(V(req7)>.5,V(run7),1)
+Binv7 inv7 0 V=1-V(a7)
+Aone7 un 0 inv7 0 clear na7 run7 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz7 z7 0 V=1-V(req7)*V(run7)
+Atwo7 a7 0 clk7 0 z7 nb7 q7 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill7 rst7 0 nb7 0 pin1
+Rr7 io7 rst7 1515
+Vio7 io7 0 2.673
+Cr7 rst7 0 160p
+.save V(clk7) V(rst7) V(k7) V(q7) V(run7)
+.meas tran avant7 MAX V(rst7) FROM 1u TO 38m
+.meas tran pic7 MAX V(rst7) FROM 38m TO 92.99m
+.meas tran apres7 MAX V(rst7) FROM 93.01m TO 111m
+.meas tran bas7 FIND V(rst7) AT=93.01m
+.meas tran creux7 FIND V(rst7) AT=69.1m
+Vcmd8 a8 0 PWL(0 0 5.05m 0 5.050002m 1 92m 1 92.000002m 0)
+Vreq8 req8 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd8 v8 0 3.465
+Vrst8 m8 0 PWL(0 1 17.05m 1 17.050002m 0 92.00015m 0 92.000152m 1)
+Sod8 k8 0 m8 0 out0
+Ileak8 k8 0 2u
+R8 v8 k8 99000
+C8 k8 0 15p
+S8 un clk8 k8 0 ent0
+Rz8 clk8 0 100k
+Bd8 data8 0 V=if(V(req8)>.5,V(run8),1)
+Binv8 inv8 0 V=1-V(a8)
+Aone8 un 0 inv8 0 clear na8 run8 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz8 z8 0 V=1-V(req8)*V(run8)
+Atwo8 a8 0 clk8 0 z8 nb8 q8 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill8 rst8 0 nb8 0 pin0
+Rr8 io8 rst8 1485
+Vio8 io8 0 2.884
+Cr8 rst8 0 50p
+.save V(clk8) V(rst8) V(k8) V(q8) V(run8)
+.meas tran avant8 MAX V(rst8) FROM 1u TO 38m
+.meas tran pic8 MAX V(rst8) FROM 38m TO 92.99m
+.meas tran apres8 MAX V(rst8) FROM 93.01m TO 111m
+.meas tran bas8 FIND V(rst8) AT=93.01m
+.meas tran creux8 FIND V(rst8) AT=69.1m
+Vcmd9 a9 0 PWL(0 0 5.05m 0 5.050002m 1 92m 1 92.000002m 0)
+Vreq9 req9 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd9 v9 0 3.094
+Vrst9 m9 0 PWL(0 1 33.05m 1 33.050002m 0 92.00015m 0 92.000152m 1)
+Sod9 k9 0 m9 0 out1
+Ileak9 k9 0 2u
+R9 v9 k9 101000
+C9 k9 0 60p
+S9 un clk9 k9 0 ent1
+Rz9 clk9 0 100k
+Bd9 data9 0 V=if(V(req9)>.5,V(run9),1)
+Binv9 inv9 0 V=1-V(a9)
+Aone9 un 0 inv9 0 clear na9 run9 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz9 z9 0 V=1-V(req9)*V(run9)
+Atwo9 a9 0 clk9 0 z9 nb9 q9 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill9 rst9 0 nb9 0 pin1
+Rr9 io9 rst9 1515
+Vio9 io9 0 2.673
+Cr9 rst9 0 160p
+.save V(clk9) V(rst9) V(k9) V(q9) V(run9)
+.meas tran avant9 MAX V(rst9) FROM 1u TO 38m
+.meas tran pic9 MAX V(rst9) FROM 38m TO 92.99m
+.meas tran apres9 MAX V(rst9) FROM 93.01m TO 111m
+.meas tran bas9 FIND V(rst9) AT=93.01m
+.meas tran creux9 FIND V(rst9) AT=69.1m
+Vcmd10 a10 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 35m 0 35.000002m 1 92m 1 92.000002m 0)
+Vreq10 req10 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd10 v10 0 3.465
+Vrst10 m10 0 PWL(0 1 47m 1 47.000002m 0 92.00015m 0 92.000152m 1)
+Sod10 k10 0 m10 0 out0
+Ileak10 k10 0 2u
+R10 v10 k10 99000
+C10 k10 0 15p
+S10 un clk10 k10 0 ent0
+Rz10 clk10 0 100k
+Bd10 data10 0 V=if(V(req10)>.5,V(run10),1)
+Binv10 inv10 0 V=1-V(a10)
+Aone10 un 0 inv10 0 clear na10 run10 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz10 z10 0 V=1-V(req10)*V(run10)
+Atwo10 a10 0 clk10 0 z10 nb10 q10 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill10 rst10 0 nb10 0 pin0
+Rr10 io10 rst10 1485
+Vio10 io10 0 2.884
+Cr10 rst10 0 50p
+.save V(clk10) V(rst10) V(k10) V(q10) V(run10)
+.meas tran avant10 MAX V(rst10) FROM 1u TO 38m
+.meas tran pic10 MAX V(rst10) FROM 38m TO 92.99m
+.meas tran apres10 MAX V(rst10) FROM 93.01m TO 111m
+.meas tran bas10 FIND V(rst10) AT=93.01m
+.meas tran creux10 FIND V(rst10) AT=69.1m
+Vcmd11 a11 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 35m 0 35.000002m 1 92m 1 92.000002m 0)
+Vreq11 req11 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd11 v11 0 3.094
+Vrst11 m11 0 PWL(0 1 63m 1 63.000002m 0 92.00015m 0 92.000152m 1)
+Sod11 k11 0 m11 0 out1
+Ileak11 k11 0 2u
+R11 v11 k11 101000
+C11 k11 0 60p
+S11 un clk11 k11 0 ent1
+Rz11 clk11 0 100k
+Bd11 data11 0 V=if(V(req11)>.5,V(run11),1)
+Binv11 inv11 0 V=1-V(a11)
+Aone11 un 0 inv11 0 clear na11 run11 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz11 z11 0 V=1-V(req11)*V(run11)
+Atwo11 a11 0 clk11 0 z11 nb11 q11 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill11 rst11 0 nb11 0 pin1
+Rr11 io11 rst11 1515
+Vio11 io11 0 2.673
+Cr11 rst11 0 160p
+.save V(clk11) V(rst11) V(k11) V(q11) V(run11)
+.meas tran avant11 MAX V(rst11) FROM 1u TO 38m
+.meas tran pic11 MAX V(rst11) FROM 38m TO 92.99m
+.meas tran apres11 MAX V(rst11) FROM 93.01m TO 111m
+.meas tran bas11 FIND V(rst11) AT=93.01m
+.meas tran creux11 FIND V(rst11) AT=69.1m
+Vcmd12 a12 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 39.1m 1 39.100002m 0)
+Vreq12 req12 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd12 v12 0 3.465
+Vrst12 m12 0 PWL(0 1)
+Sod12 k12 0 m12 0 out0
+Ileak12 k12 0 2u
+R12 v12 k12 99000
+C12 k12 0 15p
+S12 un clk12 k12 0 ent0
+Rz12 clk12 0 100k
+Bd12 data12 0 V=if(V(req12)>.5,V(run12),1)
+Binv12 inv12 0 V=1-V(a12)
+Aone12 un 0 inv12 0 clear na12 run12 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz12 z12 0 V=1-V(req12)*V(run12)
+Atwo12 a12 0 clk12 0 z12 nb12 q12 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill12 rst12 0 nb12 0 pin0
+Rr12 io12 rst12 1485
+Vio12 io12 0 2.884
+Cr12 rst12 0 50p
+.save V(clk12) V(rst12) V(k12) V(q12) V(run12)
+.meas tran avant12 MAX V(rst12) FROM 1u TO 38m
+.meas tran pic12 MAX V(rst12) FROM 38m TO 92.99m
+.meas tran apres12 MAX V(rst12) FROM 93.01m TO 111m
+.meas tran bas12 FIND V(rst12) AT=93.01m
+.meas tran creux12 FIND V(rst12) AT=69.1m
+Vcmd13 a13 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 39.1m 1 39.100002m 0)
+Vreq13 req13 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd13 v13 0 3.094
+Vrst13 m13 0 PWL(0 1)
+Sod13 k13 0 m13 0 out1
+Ileak13 k13 0 2u
+R13 v13 k13 101000
+C13 k13 0 60p
+S13 un clk13 k13 0 ent1
+Rz13 clk13 0 100k
+Bd13 data13 0 V=if(V(req13)>.5,V(run13),1)
+Binv13 inv13 0 V=1-V(a13)
+Aone13 un 0 inv13 0 clear na13 run13 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz13 z13 0 V=1-V(req13)*V(run13)
+Atwo13 a13 0 clk13 0 z13 nb13 q13 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill13 rst13 0 nb13 0 pin1
+Rr13 io13 rst13 1515
+Vio13 io13 0 2.673
+Cr13 rst13 0 160p
+.save V(clk13) V(rst13) V(k13) V(q13) V(run13)
+.meas tran avant13 MAX V(rst13) FROM 1u TO 38m
+.meas tran pic13 MAX V(rst13) FROM 38m TO 92.99m
+.meas tran apres13 MAX V(rst13) FROM 93.01m TO 111m
+.meas tran bas13 FIND V(rst13) AT=93.01m
+.meas tran creux13 FIND V(rst13) AT=69.1m
+Vcmd14 a14 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 53.1m 1 53.100002m 0)
+Vreq14 req14 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd14 v14 0 3.465
+Vrst14 m14 0 PWL(0 1 50.1m 1 50.100002m 0 53.10015m 0 53.100152m 1)
+Sod14 k14 0 m14 0 out0
+Ileak14 k14 0 2u
+R14 v14 k14 99000
+C14 k14 0 15p
+S14 un clk14 k14 0 ent0
+Rz14 clk14 0 100k
+Bd14 data14 0 V=if(V(req14)>.5,V(run14),1)
+Binv14 inv14 0 V=1-V(a14)
+Aone14 un 0 inv14 0 clear na14 run14 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz14 z14 0 V=1-V(req14)*V(run14)
+Atwo14 a14 0 clk14 0 z14 nb14 q14 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill14 rst14 0 nb14 0 pin0
+Rr14 io14 rst14 1485
+Vio14 io14 0 2.884
+Cr14 rst14 0 50p
+.save V(clk14) V(rst14) V(k14) V(q14) V(run14)
+.meas tran avant14 MAX V(rst14) FROM 1u TO 38m
+.meas tran pic14 MAX V(rst14) FROM 38m TO 92.99m
+.meas tran apres14 MAX V(rst14) FROM 93.01m TO 111m
+.meas tran bas14 FIND V(rst14) AT=93.01m
+.meas tran creux14 FIND V(rst14) AT=69.1m
+Vcmd15 a15 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 53.1m 1 53.100002m 0)
+Vreq15 req15 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd15 v15 0 3.094
+Vrst15 m15 0 PWL(0 1)
+Sod15 k15 0 m15 0 out1
+Ileak15 k15 0 2u
+R15 v15 k15 101000
+C15 k15 0 60p
+S15 un clk15 k15 0 ent1
+Rz15 clk15 0 100k
+Bd15 data15 0 V=if(V(req15)>.5,V(run15),1)
+Binv15 inv15 0 V=1-V(a15)
+Aone15 un 0 inv15 0 clear na15 run15 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz15 z15 0 V=1-V(req15)*V(run15)
+Atwo15 a15 0 clk15 0 z15 nb15 q15 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill15 rst15 0 nb15 0 pin1
+Rr15 io15 rst15 1515
+Vio15 io15 0 2.673
+Cr15 rst15 0 160p
+.save V(clk15) V(rst15) V(k15) V(q15) V(run15)
+.meas tran avant15 MAX V(rst15) FROM 1u TO 38m
+.meas tran pic15 MAX V(rst15) FROM 38m TO 92.99m
+.meas tran apres15 MAX V(rst15) FROM 93.01m TO 111m
+.meas tran bas15 FIND V(rst15) AT=93.01m
+.meas tran creux15 FIND V(rst15) AT=69.1m
+Vcmd16 a16 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 73.1m 1 73.10000199999999m 0)
+Vreq16 req16 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd16 v16 0 3.465
+Vrst16 m16 0 PWL(0 1 50.1m 1 50.100002m 0 73.10015m 0 73.100152m 1)
+Sod16 k16 0 m16 0 out0
+Ileak16 k16 0 2u
+R16 v16 k16 99000
+C16 k16 0 15p
+S16 un clk16 k16 0 ent0
+Rz16 clk16 0 100k
+Bd16 data16 0 V=if(V(req16)>.5,V(run16),1)
+Binv16 inv16 0 V=1-V(a16)
+Aone16 un 0 inv16 0 clear na16 run16 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz16 z16 0 V=1-V(req16)*V(run16)
+Atwo16 a16 0 clk16 0 z16 nb16 q16 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill16 rst16 0 nb16 0 pin0
+Rr16 io16 rst16 1485
+Vio16 io16 0 2.884
+Cr16 rst16 0 50p
+.save V(clk16) V(rst16) V(k16) V(q16) V(run16)
+.meas tran avant16 MAX V(rst16) FROM 1u TO 38m
+.meas tran pic16 MAX V(rst16) FROM 38m TO 92.99m
+.meas tran apres16 MAX V(rst16) FROM 93.01m TO 111m
+.meas tran bas16 FIND V(rst16) AT=93.01m
+.meas tran creux16 FIND V(rst16) AT=69.1m
+Vcmd17 a17 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 73.1m 1 73.10000199999999m 0)
+Vreq17 req17 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd17 v17 0 3.094
+Vrst17 m17 0 PWL(0 1 66.1m 1 66.10000199999999m 0 73.10015m 0 73.100152m 1)
+Sod17 k17 0 m17 0 out1
+Ileak17 k17 0 2u
+R17 v17 k17 101000
+C17 k17 0 60p
+S17 un clk17 k17 0 ent1
+Rz17 clk17 0 100k
+Bd17 data17 0 V=if(V(req17)>.5,V(run17),1)
+Binv17 inv17 0 V=1-V(a17)
+Aone17 un 0 inv17 0 clear na17 run17 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz17 z17 0 V=1-V(req17)*V(run17)
+Atwo17 a17 0 clk17 0 z17 nb17 q17 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill17 rst17 0 nb17 0 pin1
+Rr17 io17 rst17 1515
+Vio17 io17 0 2.673
+Cr17 rst17 0 160p
+.save V(clk17) V(rst17) V(k17) V(q17) V(run17)
+.meas tran avant17 MAX V(rst17) FROM 1u TO 38m
+.meas tran pic17 MAX V(rst17) FROM 38m TO 92.99m
+.meas tran apres17 MAX V(rst17) FROM 93.01m TO 111m
+.meas tran bas17 FIND V(rst17) AT=93.01m
+.meas tran creux17 FIND V(rst17) AT=69.1m
+Vcmd18 a18 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq18 req18 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0 93.05m 0 93.05000199999999m 1 110m 1 110.000002m 0)
+Vdd18 v18 0 3.465
+Vrst18 m18 0 PWL(0 1 50.1m 1 50.100002m 0 70.10015m 0 70.100152m 1)
+Sod18 k18 0 m18 0 out0
+Ileak18 k18 0 2u
+R18 v18 k18 99000
+C18 k18 0 15p
+S18 un clk18 k18 0 ent0
+Rz18 clk18 0 100k
+Bd18 data18 0 V=if(V(req18)>.5,V(run18),1)
+Binv18 inv18 0 V=1-V(a18)
+Aone18 un 0 inv18 0 clear na18 run18 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz18 z18 0 V=1-V(req18)*V(run18)
+Atwo18 a18 0 clk18 0 z18 nb18 q18 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill18 rst18 0 nb18 0 pin0
+Rr18 io18 rst18 1485
+Vio18 io18 0 2.884
+Cr18 rst18 0 50p
+.save V(clk18) V(rst18) V(k18) V(q18) V(run18)
+.meas tran avant18 MAX V(rst18) FROM 1u TO 38m
+.meas tran pic18 MAX V(rst18) FROM 38m TO 92.99m
+.meas tran apres18 MAX V(rst18) FROM 93.01m TO 111m
+.meas tran bas18 FIND V(rst18) AT=93.01m
+.meas tran creux18 FIND V(rst18) AT=69.1m
+Vcmd19 a19 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq19 req19 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0 93.05m 0 93.05000199999999m 1 110m 1 110.000002m 0)
+Vdd19 v19 0 3.094
+Vrst19 m19 0 PWL(0 1 66.1m 1 66.10000199999999m 0 70.10015m 0 70.100152m 1)
+Sod19 k19 0 m19 0 out1
+Ileak19 k19 0 2u
+R19 v19 k19 101000
+C19 k19 0 60p
+S19 un clk19 k19 0 ent1
+Rz19 clk19 0 100k
+Bd19 data19 0 V=if(V(req19)>.5,V(run19),1)
+Binv19 inv19 0 V=1-V(a19)
+Aone19 un 0 inv19 0 clear na19 run19 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz19 z19 0 V=1-V(req19)*V(run19)
+Atwo19 a19 0 clk19 0 z19 nb19 q19 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill19 rst19 0 nb19 0 pin1
+Rr19 io19 rst19 1515
+Vio19 io19 0 2.673
+Cr19 rst19 0 160p
+.save V(clk19) V(rst19) V(k19) V(q19) V(run19)
+.meas tran avant19 MAX V(rst19) FROM 1u TO 38m
+.meas tran pic19 MAX V(rst19) FROM 38m TO 92.99m
+.meas tran apres19 MAX V(rst19) FROM 93.01m TO 111m
+.meas tran bas19 FIND V(rst19) AT=93.01m
+.meas tran creux19 FIND V(rst19) AT=69.1m
+Vcmd20 a20 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 38.6m 1 38.600002m 0 38.7m 0 38.700002000000005m 1 39.2m 1 39.200002000000005m 0)
+Vreq20 req20 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd20 v20 0 3.465
+Vrst20 m20 0 PWL(0 1)
+Sod20 k20 0 m20 0 out0
+Ileak20 k20 0 2u
+R20 v20 k20 99000
+C20 k20 0 15p
+S20 un clk20 k20 0 ent0
+Rz20 clk20 0 100k
+Bd20 data20 0 V=if(V(req20)>.5,V(run20),1)
+Binv20 inv20 0 V=1-V(a20)
+Aone20 un 0 inv20 0 clear na20 run20 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz20 z20 0 V=1-V(req20)*V(run20)
+Atwo20 a20 0 clk20 0 z20 nb20 q20 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill20 rst20 0 nb20 0 pin0
+Rr20 io20 rst20 1485
+Vio20 io20 0 2.884
+Cr20 rst20 0 50p
+.save V(clk20) V(rst20) V(k20) V(q20) V(run20)
+.meas tran avant20 MAX V(rst20) FROM 1u TO 38m
+.meas tran pic20 MAX V(rst20) FROM 38m TO 92.99m
+.meas tran apres20 MAX V(rst20) FROM 93.01m TO 111m
+.meas tran bas20 FIND V(rst20) AT=93.01m
+.meas tran creux20 FIND V(rst20) AT=69.1m
+Vcmd21 a21 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 38.6m 1 38.600002m 0 38.7m 0 38.700002000000005m 1 39.2m 1 39.200002000000005m 0)
+Vreq21 req21 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd21 v21 0 3.094
+Vrst21 m21 0 PWL(0 1)
+Sod21 k21 0 m21 0 out1
+Ileak21 k21 0 2u
+R21 v21 k21 101000
+C21 k21 0 60p
+S21 un clk21 k21 0 ent1
+Rz21 clk21 0 100k
+Bd21 data21 0 V=if(V(req21)>.5,V(run21),1)
+Binv21 inv21 0 V=1-V(a21)
+Aone21 un 0 inv21 0 clear na21 run21 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz21 z21 0 V=1-V(req21)*V(run21)
+Atwo21 a21 0 clk21 0 z21 nb21 q21 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill21 rst21 0 nb21 0 pin1
+Rr21 io21 rst21 1515
+Vio21 io21 0 2.673
+Cr21 rst21 0 160p
+.save V(clk21) V(rst21) V(k21) V(q21) V(run21)
+.meas tran avant21 MAX V(rst21) FROM 1u TO 38m
+.meas tran pic21 MAX V(rst21) FROM 38m TO 92.99m
+.meas tran apres21 MAX V(rst21) FROM 93.01m TO 111m
+.meas tran bas21 FIND V(rst21) AT=93.01m
+.meas tran creux21 FIND V(rst21) AT=69.1m
+Vcmd22 a22 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq22 req22 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd22 v22 0 3.465
+Vrst22 m22 0 PWL(0 1 50.65m 1 50.650002m 0 70.10015m 0 70.100152m 1)
+Sod22 k22 0 m22 0 out0
+Ileak22 k22 0 2u
+R22 v22 k22 99000
+C22 k22 0 15p
+S22 un clk22 k22 0 ent0
+Rz22 clk22 0 100k
+Bd22 data22 0 V=if(V(req22)>.5,V(run22),1)
+Binv22 inv22 0 V=1-V(a22)
+Aone22 un 0 inv22 0 clear na22 run22 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz22 z22 0 V=1-V(req22)*V(run22)
+Atwo22 a22 0 clk22 0 z22 nb22 q22 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill22 rst22 0 nb22 0 pin0
+Rr22 io22 rst22 1485
+Vio22 io22 0 2.884
+Cr22 rst22 0 50p
+.save V(clk22) V(rst22) V(k22) V(q22) V(run22)
+.meas tran avant22 MAX V(rst22) FROM 1u TO 38m
+.meas tran pic22 MAX V(rst22) FROM 38m TO 92.99m
+.meas tran apres22 MAX V(rst22) FROM 93.01m TO 111m
+.meas tran bas22 FIND V(rst22) AT=93.01m
+.meas tran creux22 FIND V(rst22) AT=69.1m
+Vcmd23 a23 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq23 req23 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd23 v23 0 3.094
+Vrst23 m23 0 PWL(0 1 66.65m 1 66.650002m 0 70.10015m 0 70.100152m 1)
+Sod23 k23 0 m23 0 out1
+Ileak23 k23 0 2u
+R23 v23 k23 101000
+C23 k23 0 60p
+S23 un clk23 k23 0 ent1
+Rz23 clk23 0 100k
+Bd23 data23 0 V=if(V(req23)>.5,V(run23),1)
+Binv23 inv23 0 V=1-V(a23)
+Aone23 un 0 inv23 0 clear na23 run23 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz23 z23 0 V=1-V(req23)*V(run23)
+Atwo23 a23 0 clk23 0 z23 nb23 q23 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill23 rst23 0 nb23 0 pin1
+Rr23 io23 rst23 1515
+Vio23 io23 0 2.673
+Cr23 rst23 0 160p
+.save V(clk23) V(rst23) V(k23) V(q23) V(run23)
+.meas tran avant23 MAX V(rst23) FROM 1u TO 38m
+.meas tran pic23 MAX V(rst23) FROM 38m TO 92.99m
+.meas tran apres23 MAX V(rst23) FROM 93.01m TO 111m
+.meas tran bas23 FIND V(rst23) AT=93.01m
+.meas tran creux23 FIND V(rst23) AT=69.1m
+Vcmd24 a24 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq24 req24 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd24 v24 0 3.465
+Vrst24 m24 0 PWL(0 1 50.1m 1 50.100002m 0 69.02m 0 69.02000199999999m 1)
+Sod24 k24 0 m24 0 out0
+Ileak24 k24 0 2u
+R24 v24 k24 99000
+C24 k24 0 15p
+S24 un clk24 k24 0 ent0
+Rz24 clk24 0 100k
+Bd24 data24 0 V=if(V(req24)>.5,V(run24),1)
+Binv24 inv24 0 V=1-V(a24)
+Aone24 un 0 inv24 0 clear na24 run24 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz24 z24 0 V=1-V(req24)*V(run24)
+Atwo24 a24 0 clk24 0 z24 nb24 q24 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill24 rst24 0 nb24 0 pin0
+Rr24 io24 rst24 1485
+Vio24 io24 0 2.884
+Cr24 rst24 0 50p
+.save V(clk24) V(rst24) V(k24) V(q24) V(run24)
+.meas tran avant24 MAX V(rst24) FROM 1u TO 38m
+.meas tran pic24 MAX V(rst24) FROM 38m TO 92.99m
+.meas tran apres24 MAX V(rst24) FROM 93.01m TO 111m
+.meas tran bas24 FIND V(rst24) AT=93.01m
+.meas tran creux24 FIND V(rst24) AT=69.1m
+Vcmd25 a25 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq25 req25 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd25 v25 0 3.094
+Vrst25 m25 0 PWL(0 1 66.1m 1 66.10000199999999m 0 69.02m 0 69.02000199999999m 1)
+Sod25 k25 0 m25 0 out1
+Ileak25 k25 0 2u
+R25 v25 k25 101000
+C25 k25 0 60p
+S25 un clk25 k25 0 ent1
+Rz25 clk25 0 100k
+Bd25 data25 0 V=if(V(req25)>.5,V(run25),1)
+Binv25 inv25 0 V=1-V(a25)
+Aone25 un 0 inv25 0 clear na25 run25 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz25 z25 0 V=1-V(req25)*V(run25)
+Atwo25 a25 0 clk25 0 z25 nb25 q25 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill25 rst25 0 nb25 0 pin1
+Rr25 io25 rst25 1515
+Vio25 io25 0 2.673
+Cr25 rst25 0 160p
+.save V(clk25) V(rst25) V(k25) V(q25) V(run25)
+.meas tran avant25 MAX V(rst25) FROM 1u TO 38m
+.meas tran pic25 MAX V(rst25) FROM 38m TO 92.99m
+.meas tran apres25 MAX V(rst25) FROM 93.01m TO 111m
+.meas tran bas25 FIND V(rst25) AT=93.01m
+.meas tran creux25 FIND V(rst25) AT=69.1m
+Vcmd26 a26 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 115m 1 115.000002m 0)
+Vreq26 req26 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0 95m 0 95.000002m 1 110m 1 110.000002m 0)
+Vdd26 v26 0 3.465
+Vrst26 m26 0 PWL(0 1 50.1m 1 50.100002m 0 94.02m 0 94.02000199999999m 1 108m 1 108.000002m 0 115.00015m 0 115.000152m 1)
+Sod26 k26 0 m26 0 out0
+Ileak26 k26 0 2u
+R26 v26 k26 99000
+C26 k26 0 15p
+S26 un clk26 k26 0 ent0
+Rz26 clk26 0 100k
+Bd26 data26 0 V=if(V(req26)>.5,V(run26),1)
+Binv26 inv26 0 V=1-V(a26)
+Aone26 un 0 inv26 0 clear na26 run26 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz26 z26 0 V=1-V(req26)*V(run26)
+Atwo26 a26 0 clk26 0 z26 nb26 q26 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill26 rst26 0 nb26 0 pin0
+Rr26 io26 rst26 1485
+Vio26 io26 0 2.884
+Cr26 rst26 0 50p
+.save V(clk26) V(rst26) V(k26) V(q26) V(run26)
+.meas tran avant26 MAX V(rst26) FROM 1u TO 38m
+.meas tran pic26 MAX V(rst26) FROM 38m TO 92.99m
+.meas tran apres26 MAX V(rst26) FROM 93.01m TO 111m
+.meas tran bas26 FIND V(rst26) AT=93.01m
+.meas tran creux26 FIND V(rst26) AT=69.1m
+Vcmd27 a27 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 115m 1 115.000002m 0)
+Vreq27 req27 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0 95m 0 95.000002m 1 110m 1 110.000002m 0)
+Vdd27 v27 0 3.094
+Vrst27 m27 0 PWL(0 1 66.1m 1 66.10000199999999m 0 94.02m 0 94.02000199999999m 1)
+Sod27 k27 0 m27 0 out1
+Ileak27 k27 0 2u
+R27 v27 k27 101000
+C27 k27 0 60p
+S27 un clk27 k27 0 ent1
+Rz27 clk27 0 100k
+Bd27 data27 0 V=if(V(req27)>.5,V(run27),1)
+Binv27 inv27 0 V=1-V(a27)
+Aone27 un 0 inv27 0 clear na27 run27 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz27 z27 0 V=1-V(req27)*V(run27)
+Atwo27 a27 0 clk27 0 z27 nb27 q27 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill27 rst27 0 nb27 0 pin1
+Rr27 io27 rst27 1515
+Vio27 io27 0 2.673
+Cr27 rst27 0 160p
+.save V(clk27) V(rst27) V(k27) V(q27) V(run27)
+.meas tran avant27 MAX V(rst27) FROM 1u TO 38m
+.meas tran pic27 MAX V(rst27) FROM 38m TO 92.99m
+.meas tran apres27 MAX V(rst27) FROM 93.01m TO 111m
+.meas tran bas27 FIND V(rst27) AT=93.01m
+.meas tran creux27 FIND V(rst27) AT=69.1m
+Vcmd28 a28 0 PWL(0 0 5.05m 0 5.050002m 1 37.9m 1 37.900002m 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq28 req28 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd28 v28 0 3.465
+Vrst28 m28 0 PWL(0 1 17.05m 1 17.050002m 0 37.90015m 0 37.900152m 1 50.1m 1 50.100002m 0 70.10015m 0 70.100152m 1)
+Sod28 k28 0 m28 0 out0
+Ileak28 k28 0 2u
+R28 v28 k28 99000
+C28 k28 0 15p
+S28 un clk28 k28 0 ent0
+Rz28 clk28 0 100k
+Bd28 data28 0 V=if(V(req28)>.5,V(run28),1)
+Binv28 inv28 0 V=1-V(a28)
+Aone28 un 0 inv28 0 clear na28 run28 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz28 z28 0 V=1-V(req28)*V(run28)
+Atwo28 a28 0 clk28 0 z28 nb28 q28 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill28 rst28 0 nb28 0 pin0
+Rr28 io28 rst28 1485
+Vio28 io28 0 2.884
+Cr28 rst28 0 50p
+.save V(clk28) V(rst28) V(k28) V(q28) V(run28)
+.meas tran avant28 MAX V(rst28) FROM 1u TO 38m
+.meas tran pic28 MAX V(rst28) FROM 38m TO 92.99m
+.meas tran apres28 MAX V(rst28) FROM 93.01m TO 111m
+.meas tran bas28 FIND V(rst28) AT=93.01m
+.meas tran creux28 FIND V(rst28) AT=69.1m
+Vcmd29 a29 0 PWL(0 0 5.05m 0 5.050002m 1 37.9m 1 37.900002m 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq29 req29 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd29 v29 0 3.094
+Vrst29 m29 0 PWL(0 1 33.05m 1 33.050002m 0 37.90015m 0 37.900152m 1 66.1m 1 66.10000199999999m 0 70.10015m 0 70.100152m 1)
+Sod29 k29 0 m29 0 out1
+Ileak29 k29 0 2u
+R29 v29 k29 101000
+C29 k29 0 60p
+S29 un clk29 k29 0 ent1
+Rz29 clk29 0 100k
+Bd29 data29 0 V=if(V(req29)>.5,V(run29),1)
+Binv29 inv29 0 V=1-V(a29)
+Aone29 un 0 inv29 0 clear na29 run29 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz29 z29 0 V=1-V(req29)*V(run29)
+Atwo29 a29 0 clk29 0 z29 nb29 q29 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill29 rst29 0 nb29 0 pin1
+Rr29 io29 rst29 1515
+Vio29 io29 0 2.673
+Cr29 rst29 0 160p
+.save V(clk29) V(rst29) V(k29) V(q29) V(run29)
+.meas tran avant29 MAX V(rst29) FROM 1u TO 38m
+.meas tran pic29 MAX V(rst29) FROM 38m TO 92.99m
+.meas tran apres29 MAX V(rst29) FROM 93.01m TO 111m
+.meas tran bas29 FIND V(rst29) AT=93.01m
+.meas tran creux29 FIND V(rst29) AT=69.1m
+Vcmd30 a30 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 7m 0 7.000002m 1 105m 1 105.000002m 0)
+Vreq30 req30 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd30 v30 0 3.465
+Vrst30 m30 0 PWL(0 1 19m 1 19.000002m 0 105.00015m 0 105.000152m 1)
+Sod30 k30 0 m30 0 out0
+Ileak30 k30 0 2u
+R30 v30 k30 99000
+C30 k30 0 15p
+S30 un clk30 k30 0 ent0
+Rz30 clk30 0 100k
+Bd30 data30 0 V=if(V(req30)>.5,V(run30),1)
+Binv30 inv30 0 V=1-V(a30)
+Aone30 un 0 inv30 0 clear na30 run30 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz30 z30 0 V=1-V(req30)*V(run30)
+Atwo30 a30 0 clk30 0 z30 nb30 q30 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill30 rst30 0 nb30 0 pin0
+Rr30 io30 rst30 1485
+Vio30 io30 0 2.884
+Cr30 rst30 0 50p
+.save V(clk30) V(rst30) V(k30) V(q30) V(run30)
+.meas tran avant30 MAX V(rst30) FROM 1u TO 38m
+.meas tran pic30 MAX V(rst30) FROM 38m TO 92.99m
+.meas tran apres30 MAX V(rst30) FROM 93.01m TO 111m
+.meas tran bas30 FIND V(rst30) AT=93.01m
+.meas tran creux30 FIND V(rst30) AT=69.1m
+Vcmd31 a31 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 7m 0 7.000002m 1 105m 1 105.000002m 0)
+Vreq31 req31 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd31 v31 0 3.094
+Vrst31 m31 0 PWL(0 1 35m 1 35.000002m 0 105.00015m 0 105.000152m 1)
+Sod31 k31 0 m31 0 out1
+Ileak31 k31 0 2u
+R31 v31 k31 101000
+C31 k31 0 60p
+S31 un clk31 k31 0 ent1
+Rz31 clk31 0 100k
+Bd31 data31 0 V=if(V(req31)>.5,V(run31),1)
+Binv31 inv31 0 V=1-V(a31)
+Aone31 un 0 inv31 0 clear na31 run31 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz31 z31 0 V=1-V(req31)*V(run31)
+Atwo31 a31 0 clk31 0 z31 nb31 q31 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill31 rst31 0 nb31 0 pin1
+Rr31 io31 rst31 1515
+Vio31 io31 0 2.673
+Cr31 rst31 0 160p
+.save V(clk31) V(rst31) V(k31) V(q31) V(run31)
+.meas tran avant31 MAX V(rst31) FROM 1u TO 38m
+.meas tran pic31 MAX V(rst31) FROM 38m TO 92.99m
+.meas tran apres31 MAX V(rst31) FROM 93.01m TO 111m
+.meas tran bas31 FIND V(rst31) AT=93.01m
+.meas tran creux31 FIND V(rst31) AT=69.1m
+Vcmd32 a32 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 37m 0 37.000002m 1 105m 1 105.000002m 0)
+Vreq32 req32 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd32 v32 0 3.465
+Vrst32 m32 0 PWL(0 1 49m 1 49.000002m 0 105.00015m 0 105.000152m 1)
+Sod32 k32 0 m32 0 out0
+Ileak32 k32 0 2u
+R32 v32 k32 99000
+C32 k32 0 15p
+S32 un clk32 k32 0 ent0
+Rz32 clk32 0 100k
+Bd32 data32 0 V=if(V(req32)>.5,V(run32),1)
+Binv32 inv32 0 V=1-V(a32)
+Aone32 un 0 inv32 0 clear na32 run32 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz32 z32 0 V=1-V(req32)*V(run32)
+Atwo32 a32 0 clk32 0 z32 nb32 q32 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill32 rst32 0 nb32 0 pin0
+Rr32 io32 rst32 1485
+Vio32 io32 0 2.884
+Cr32 rst32 0 50p
+.save V(clk32) V(rst32) V(k32) V(q32) V(run32)
+.meas tran avant32 MAX V(rst32) FROM 1u TO 38m
+.meas tran pic32 MAX V(rst32) FROM 38m TO 92.99m
+.meas tran apres32 MAX V(rst32) FROM 93.01m TO 111m
+.meas tran bas32 FIND V(rst32) AT=93.01m
+.meas tran creux32 FIND V(rst32) AT=69.1m
+Vcmd33 a33 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 37m 0 37.000002m 1 105m 1 105.000002m 0)
+Vreq33 req33 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd33 v33 0 3.094
+Vrst33 m33 0 PWL(0 1 65m 1 65.000002m 0 105.00015m 0 105.000152m 1)
+Sod33 k33 0 m33 0 out1
+Ileak33 k33 0 2u
+R33 v33 k33 101000
+C33 k33 0 60p
+S33 un clk33 k33 0 ent1
+Rz33 clk33 0 100k
+Bd33 data33 0 V=if(V(req33)>.5,V(run33),1)
+Binv33 inv33 0 V=1-V(a33)
+Aone33 un 0 inv33 0 clear na33 run33 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz33 z33 0 V=1-V(req33)*V(run33)
+Atwo33 a33 0 clk33 0 z33 nb33 q33 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill33 rst33 0 nb33 0 pin1
+Rr33 io33 rst33 1515
+Vio33 io33 0 2.673
+Cr33 rst33 0 160p
+.save V(clk33) V(rst33) V(k33) V(q33) V(run33)
+.meas tran avant33 MAX V(rst33) FROM 1u TO 38m
+.meas tran pic33 MAX V(rst33) FROM 38m TO 92.99m
+.meas tran apres33 MAX V(rst33) FROM 93.01m TO 111m
+.meas tran bas33 FIND V(rst33) AT=93.01m
+.meas tran creux33 FIND V(rst33) AT=69.1m
+Vcmd34 a34 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 48.1m 1 48.100002m 0 48.2m 0 48.200002000000005m 1 58.2m 1 58.200002000000005m 0 58.3m 0 58.300002m 1 68.3m 1 68.30000199999999m 0)
+Vreq34 req34 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd34 v34 0 3.465
+Vrst34 m34 0 PWL(0 1)
+Sod34 k34 0 m34 0 out0
+Ileak34 k34 0 2u
+R34 v34 k34 99000
+C34 k34 0 15p
+S34 un clk34 k34 0 ent0
+Rz34 clk34 0 100k
+Bd34 data34 0 V=if(V(req34)>.5,V(run34),1)
+Binv34 inv34 0 V=1-V(a34)
+Aone34 un 0 inv34 0 clear na34 run34 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz34 z34 0 V=1-V(req34)*V(run34)
+Atwo34 a34 0 clk34 0 z34 nb34 q34 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill34 rst34 0 nb34 0 pin0
+Rr34 io34 rst34 1485
+Vio34 io34 0 2.884
+Cr34 rst34 0 50p
+.save V(clk34) V(rst34) V(k34) V(q34) V(run34)
+.meas tran avant34 MAX V(rst34) FROM 1u TO 38m
+.meas tran pic34 MAX V(rst34) FROM 38m TO 92.99m
+.meas tran apres34 MAX V(rst34) FROM 93.01m TO 111m
+.meas tran bas34 FIND V(rst34) AT=93.01m
+.meas tran creux34 FIND V(rst34) AT=69.1m
+Vcmd35 a35 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 48.1m 1 48.100002m 0 48.2m 0 48.200002000000005m 1 58.2m 1 58.200002000000005m 0 58.3m 0 58.300002m 1 68.3m 1 68.30000199999999m 0)
+Vreq35 req35 0 PWL(0 0 38m 0 38.000002m 1 93m 1 93.000002m 0)
+Vdd35 v35 0 3.094
+Vrst35 m35 0 PWL(0 1)
+Sod35 k35 0 m35 0 out1
+Ileak35 k35 0 2u
+R35 v35 k35 101000
+C35 k35 0 60p
+S35 un clk35 k35 0 ent1
+Rz35 clk35 0 100k
+Bd35 data35 0 V=if(V(req35)>.5,V(run35),1)
+Binv35 inv35 0 V=1-V(a35)
+Aone35 un 0 inv35 0 clear na35 run35 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz35 z35 0 V=1-V(req35)*V(run35)
+Atwo35 a35 0 clk35 0 z35 nb35 q35 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill35 rst35 0 nb35 0 pin1
+Rr35 io35 rst35 1515
+Vio35 io35 0 2.673
+Cr35 rst35 0 160p
+.save V(clk35) V(rst35) V(k35) V(q35) V(run35)
+.meas tran avant35 MAX V(rst35) FROM 1u TO 38m
+.meas tran pic35 MAX V(rst35) FROM 38m TO 92.99m
+.meas tran apres35 MAX V(rst35) FROM 93.01m TO 111m
+.meas tran bas35 FIND V(rst35) AT=93.01m
+.meas tran creux35 FIND V(rst35) AT=69.1m
+Vcmd36 a36 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq36 req36 0 PWL(0 0 38m 0 38.000002m 1 48m 1 48.000002m 0 50m 0 50.000002m 1 93m 1 93.000002m 0)
+Vdd36 v36 0 3.465
+Vrst36 m36 0 PWL(0 1 50.1m 1 50.100002m 0 70.10015m 0 70.100152m 1)
+Sod36 k36 0 m36 0 out0
+Ileak36 k36 0 2u
+R36 v36 k36 99000
+C36 k36 0 15p
+S36 un clk36 k36 0 ent0
+Rz36 clk36 0 100k
+Bd36 data36 0 V=if(V(req36)>.5,V(run36),1)
+Binv36 inv36 0 V=1-V(a36)
+Aone36 un 0 inv36 0 clear na36 run36 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz36 z36 0 V=1-V(req36)*V(run36)
+Atwo36 a36 0 clk36 0 z36 nb36 q36 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill36 rst36 0 nb36 0 pin0
+Rr36 io36 rst36 1485
+Vio36 io36 0 2.884
+Cr36 rst36 0 50p
+.save V(clk36) V(rst36) V(k36) V(q36) V(run36)
+.meas tran avant36 MAX V(rst36) FROM 1u TO 38m
+.meas tran pic36 MAX V(rst36) FROM 38m TO 92.99m
+.meas tran apres36 MAX V(rst36) FROM 93.01m TO 111m
+.meas tran bas36 FIND V(rst36) AT=93.01m
+.meas tran creux36 FIND V(rst36) AT=69.1m
+Vcmd37 a37 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq37 req37 0 PWL(0 0 38m 0 38.000002m 1 48m 1 48.000002m 0 50m 0 50.000002m 1 93m 1 93.000002m 0)
+Vdd37 v37 0 3.094
+Vrst37 m37 0 PWL(0 1 66.1m 1 66.10000199999999m 0 70.10015m 0 70.100152m 1)
+Sod37 k37 0 m37 0 out1
+Ileak37 k37 0 2u
+R37 v37 k37 101000
+C37 k37 0 60p
+S37 un clk37 k37 0 ent1
+Rz37 clk37 0 100k
+Bd37 data37 0 V=if(V(req37)>.5,V(run37),1)
+Binv37 inv37 0 V=1-V(a37)
+Aone37 un 0 inv37 0 clear na37 run37 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz37 z37 0 V=1-V(req37)*V(run37)
+Atwo37 a37 0 clk37 0 z37 nb37 q37 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill37 rst37 0 nb37 0 pin1
+Rr37 io37 rst37 1515
+Vio37 io37 0 2.673
+Cr37 rst37 0 160p
+.save V(clk37) V(rst37) V(k37) V(q37) V(run37)
+.meas tran avant37 MAX V(rst37) FROM 1u TO 38m
+.meas tran pic37 MAX V(rst37) FROM 38m TO 92.99m
+.meas tran apres37 MAX V(rst37) FROM 93.01m TO 111m
+.meas tran bas37 FIND V(rst37) AT=93.01m
+.meas tran creux37 FIND V(rst37) AT=69.1m
+Vcmd38 a38 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq38 req38 0 PWL(0 0 38m 0 38.000002m 1 67m 1 67.000002m 0 68m 0 68.000002m 1 93m 1 93.000002m 0)
+Vdd38 v38 0 3.465
+Vrst38 m38 0 PWL(0 1 50.1m 1 50.100002m 0 70.10015m 0 70.100152m 1)
+Sod38 k38 0 m38 0 out0
+Ileak38 k38 0 2u
+R38 v38 k38 99000
+C38 k38 0 15p
+S38 un clk38 k38 0 ent0
+Rz38 clk38 0 100k
+Bd38 data38 0 V=if(V(req38)>.5,V(run38),1)
+Binv38 inv38 0 V=1-V(a38)
+Aone38 un 0 inv38 0 clear na38 run38 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz38 z38 0 V=1-V(req38)*V(run38)
+Atwo38 a38 0 clk38 0 z38 nb38 q38 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill38 rst38 0 nb38 0 pin0
+Rr38 io38 rst38 1485
+Vio38 io38 0 2.884
+Cr38 rst38 0 50p
+.save V(clk38) V(rst38) V(k38) V(q38) V(run38)
+.meas tran avant38 MAX V(rst38) FROM 1u TO 38m
+.meas tran pic38 MAX V(rst38) FROM 38m TO 92.99m
+.meas tran apres38 MAX V(rst38) FROM 93.01m TO 111m
+.meas tran bas38 FIND V(rst38) AT=93.01m
+.meas tran creux38 FIND V(rst38) AT=69.1m
+Vcmd39 a39 0 PWL(0 0 5.05m 0 5.050002m 1 5.051m 1 5.051002m 0 38.1m 0 38.100002m 1 70.1m 1 70.10000199999999m 0)
+Vreq39 req39 0 PWL(0 0 38m 0 38.000002m 1 67m 1 67.000002m 0 68m 0 68.000002m 1 93m 1 93.000002m 0)
+Vdd39 v39 0 3.094
+Vrst39 m39 0 PWL(0 1 66.1m 1 66.10000199999999m 0 70.10015m 0 70.100152m 1)
+Sod39 k39 0 m39 0 out1
+Ileak39 k39 0 2u
+R39 v39 k39 101000
+C39 k39 0 60p
+S39 un clk39 k39 0 ent1
+Rz39 clk39 0 100k
+Bd39 data39 0 V=if(V(req39)>.5,V(run39),1)
+Binv39 inv39 0 V=1-V(a39)
+Aone39 un 0 inv39 0 clear na39 run39 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Bz39 z39 0 V=1-V(req39)*V(run39)
+Atwo39 a39 0 clk39 0 z39 nb39 q39 0 DFLOP Vhigh=1 Td=40n Trise=1n
+Skill39 rst39 0 nb39 0 pin1
+Rr39 io39 rst39 1515
+Vio39 io39 0 2.673
+Cr39 rst39 0 160p
+.save V(clk39) V(rst39) V(k39) V(q39) V(run39)
+.meas tran avant39 MAX V(rst39) FROM 1u TO 38m
+.meas tran pic39 MAX V(rst39) FROM 38m TO 92.99m
+.meas tran apres39 MAX V(rst39) FROM 93.01m TO 111m
+.meas tran bas39 FIND V(rst39) AT=93.01m
+.meas tran creux39 FIND V(rst39) AT=69.1m
+.tran 0 114m 0 10u
+.end

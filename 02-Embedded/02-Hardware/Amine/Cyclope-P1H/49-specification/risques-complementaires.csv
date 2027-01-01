@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H113-1;F3;113-temporisation/AMDEC.csv;V33 sous le seuil après basculement de Q2;Ouvert
+H113-2;F4;113-temporisation/AMDEC.csv;GPIO38 reste haut juste avant la confirmation;Ouvert
+H113-3;F7;113-temporisation/AMDEC.csv;Creux MR trop court pour être reconnu;Ouvert
+H113-4;F9;113-temporisation/AMDEC.csv;Retour de tension avec RUN et ARM38 hauts;Ouvert
+H113-5;F18;113-temporisation/AMDEC.csv;Mesure logicielle effectuée après une libération précoce;Ouvert
 H112-1;F3;112-duree-confirmation/AMDEC.csv;V33 disparaît avec C112 chargé;Ouvert
 H112-2;F4;112-duree-confirmation/AMDEC.csv;GPIO12 remonte après le début de confirmation sans préparation;Ouvert
 H112-3;F7;112-duree-confirmation/AMDEC.csv;Salve longue de rapport cyclique élevé;Ouvert

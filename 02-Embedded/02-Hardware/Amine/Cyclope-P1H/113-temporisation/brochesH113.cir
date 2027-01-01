@@ -1,0 +1,576 @@
+* H113 input at pin MR and output at CLK2, independently forced test vectors.
+.options method=gear reltol=.0005
+Vone un 0 1
+Vlo lo 0 PWL(0 1 1u 1 1.002u 0 30u 0 30.002u 1)
+Vdd0 v0 0 3.465
+Vdrv0 d0 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 6000n 0 6002n 3.465)
+Rdrv0 d0 a0 20
+Rpu0 v0 a0 70000
+Rpd0 a0 0 4747
+Ca0 a0 0 15p
+Bdet0 p0 0 V=if(V(a0)<1.0394999999999999,1,0)
+Rout0 v0 k0 9900.0
+Co0 k0 0 15p
+Rsw0 k0 0 R=if(V(lo)>.5,50,1G)
+Il0 k0 0 0u
+.save V(k0) V(a0) V(p0) I(Rout0) I(Rpu0)
+.meas tran bas0 FIND V(a0) AT=.9u
+.meas tran haut0 FIND V(a0) AT=4u
+.meas tran trou0 INTEG V(p0) FROM 4u TO 7u
+.meas tran veille0 FIND I(Rout0) AT=.9u
+.meas tran rappel0 FIND I(Rpu0) AT=.9u
+.meas tran clk0 WHEN V(k0)=2.32 RISE=1
+.meas tran niveau0 FIND V(k0) AT=29u
+Vdd1 v1 0 3.465
+Vdrv1 d1 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 6000n 0 6002n 3.465)
+Rdrv1 d1 a1 1000000000.0
+Rpu1 v1 a1 70000
+Rpd1 a1 0 4747
+Ca1 a1 0 15p
+Bdet1 p1 0 V=if(V(a1)<1.0394999999999999,1,0)
+Rout1 v1 k1 9900.0
+Co1 k1 0 15p
+Rsw1 k1 0 R=if(V(lo)>.5,50,1G)
+Il1 k1 0 0u
+.save V(k1) V(a1) V(p1) I(Rout1) I(Rpu1)
+.meas tran bas1 FIND V(a1) AT=.9u
+.meas tran haut1 FIND V(a1) AT=4u
+.meas tran trou1 INTEG V(p1) FROM 4u TO 7u
+.meas tran veille1 FIND I(Rout1) AT=.9u
+.meas tran rappel1 FIND I(Rpu1) AT=.9u
+.meas tran clk1 WHEN V(k1)=2.32 RISE=1
+.meas tran niveau1 FIND V(k1) AT=29u
+Vdd2 v2 0 3.465
+Vdrv2 d2 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 5010n 0 5012n 3.465)
+Rdrv2 d2 a2 20
+Rpu2 v2 a2 70000
+Rpd2 a2 0 4747
+Ca2 a2 0 15p
+Bdet2 p2 0 V=if(V(a2)<1.0394999999999999,1,0)
+Rout2 v2 k2 9900.0
+Co2 k2 0 15p
+Rsw2 k2 0 R=if(V(lo)>.5,50,1G)
+Il2 k2 0 0u
+.save V(k2) V(a2) V(p2) I(Rout2) I(Rpu2)
+.meas tran bas2 FIND V(a2) AT=.9u
+.meas tran haut2 FIND V(a2) AT=4u
+.meas tran trou2 INTEG V(p2) FROM 4u TO 7u
+.meas tran veille2 FIND I(Rout2) AT=.9u
+.meas tran rappel2 FIND I(Rpu2) AT=.9u
+.meas tran clk2 WHEN V(k2)=2.32 RISE=1
+.meas tran niveau2 FIND V(k2) AT=29u
+Vdd3 v3 0 3.465
+Vdrv3 d3 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 5100n 0 5102n 3.465)
+Rdrv3 d3 a3 20
+Rpu3 v3 a3 70000
+Rpd3 a3 0 4747
+Ca3 a3 0 15p
+Bdet3 p3 0 V=if(V(a3)<1.0394999999999999,1,0)
+Rout3 v3 k3 9900.0
+Co3 k3 0 15p
+Rsw3 k3 0 R=if(V(lo)>.5,50,1G)
+Il3 k3 0 0u
+.save V(k3) V(a3) V(p3) I(Rout3) I(Rpu3)
+.meas tran bas3 FIND V(a3) AT=.9u
+.meas tran haut3 FIND V(a3) AT=4u
+.meas tran trou3 INTEG V(p3) FROM 4u TO 7u
+.meas tran veille3 FIND I(Rout3) AT=.9u
+.meas tran rappel3 FIND I(Rpu3) AT=.9u
+.meas tran clk3 WHEN V(k3)=2.32 RISE=1
+.meas tran niveau3 FIND V(k3) AT=29u
+Vdd4 v4 0 3.465
+Vdrv4 d4 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 6000n 0 6002n 3.465)
+Rdrv4 d4 a4 20
+Rpu4 v4 a4 70000
+Rpd4 a4 0 4747
+Ca4 a4 0 15p
+Bdet4 p4 0 V=if(V(a4)<1.0394999999999999,1,0)
+Rout4 v4 k4 9900.0
+Co4 k4 0 15p
+Rsw4 k4 0 R=if(V(lo)>.5,50,1G)
+Il4 k4 0 0u
+.save V(k4) V(a4) V(p4) I(Rout4) I(Rpu4)
+.meas tran bas4 FIND V(a4) AT=.9u
+.meas tran haut4 FIND V(a4) AT=4u
+.meas tran trou4 INTEG V(p4) FROM 4u TO 7u
+.meas tran veille4 FIND I(Rout4) AT=.9u
+.meas tran rappel4 FIND I(Rpu4) AT=.9u
+.meas tran clk4 WHEN V(k4)=2.32 RISE=1
+.meas tran niveau4 FIND V(k4) AT=29u
+Vdd5 v5 0 3.094
+Vdrv5 d5 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 6000n 0 6002n 3.094)
+Rdrv5 d5 a5 135
+Rpu5 v5 a5 90000
+Rpd5 a5 0 4653
+Ca5 a5 0 60p
+Bdet5 p5 0 V=if(V(a5)<0.9281999999999999,1,0)
+Rout5 v5 k5 10100.0
+Co5 k5 0 60p
+Rsw5 k5 0 R=if(V(lo)>.5,400,1G)
+Il5 k5 0 2u
+.save V(k5) V(a5) V(p5) I(Rout5) I(Rpu5)
+.meas tran bas5 FIND V(a5) AT=.9u
+.meas tran haut5 FIND V(a5) AT=4u
+.meas tran trou5 INTEG V(p5) FROM 4u TO 7u
+.meas tran veille5 FIND I(Rout5) AT=.9u
+.meas tran rappel5 FIND I(Rpu5) AT=.9u
+.meas tran clk5 WHEN V(k5)=2.32 RISE=1
+.meas tran niveau5 FIND V(k5) AT=29u
+Vdd6 v6 0 3.094
+Vdrv6 d6 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 6000n 0 6002n 3.094)
+Rdrv6 d6 a6 1000000000.0
+Rpu6 v6 a6 90000
+Rpd6 a6 0 4653
+Ca6 a6 0 60p
+Bdet6 p6 0 V=if(V(a6)<0.9281999999999999,1,0)
+Rout6 v6 k6 10100.0
+Co6 k6 0 60p
+Rsw6 k6 0 R=if(V(lo)>.5,400,1G)
+Il6 k6 0 2u
+.save V(k6) V(a6) V(p6) I(Rout6) I(Rpu6)
+.meas tran bas6 FIND V(a6) AT=.9u
+.meas tran haut6 FIND V(a6) AT=4u
+.meas tran trou6 INTEG V(p6) FROM 4u TO 7u
+.meas tran veille6 FIND I(Rout6) AT=.9u
+.meas tran rappel6 FIND I(Rpu6) AT=.9u
+.meas tran clk6 WHEN V(k6)=2.32 RISE=1
+.meas tran niveau6 FIND V(k6) AT=29u
+Vdd7 v7 0 3.094
+Vdrv7 d7 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 5010n 0 5012n 3.094)
+Rdrv7 d7 a7 135
+Rpu7 v7 a7 90000
+Rpd7 a7 0 4653
+Ca7 a7 0 60p
+Bdet7 p7 0 V=if(V(a7)<0.9281999999999999,1,0)
+Rout7 v7 k7 10100.0
+Co7 k7 0 60p
+Rsw7 k7 0 R=if(V(lo)>.5,400,1G)
+Il7 k7 0 2u
+.save V(k7) V(a7) V(p7) I(Rout7) I(Rpu7)
+.meas tran bas7 FIND V(a7) AT=.9u
+.meas tran haut7 FIND V(a7) AT=4u
+.meas tran trou7 INTEG V(p7) FROM 4u TO 7u
+.meas tran veille7 FIND I(Rout7) AT=.9u
+.meas tran rappel7 FIND I(Rpu7) AT=.9u
+.meas tran clk7 WHEN V(k7)=2.32 RISE=1
+.meas tran niveau7 FIND V(k7) AT=29u
+Vdd8 v8 0 3.094
+Vdrv8 d8 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 5100n 0 5102n 3.094)
+Rdrv8 d8 a8 135
+Rpu8 v8 a8 90000
+Rpd8 a8 0 4653
+Ca8 a8 0 60p
+Bdet8 p8 0 V=if(V(a8)<0.9281999999999999,1,0)
+Rout8 v8 k8 10100.0
+Co8 k8 0 60p
+Rsw8 k8 0 R=if(V(lo)>.5,400,1G)
+Il8 k8 0 2u
+.save V(k8) V(a8) V(p8) I(Rout8) I(Rpu8)
+.meas tran bas8 FIND V(a8) AT=.9u
+.meas tran haut8 FIND V(a8) AT=4u
+.meas tran trou8 INTEG V(p8) FROM 4u TO 7u
+.meas tran veille8 FIND I(Rout8) AT=.9u
+.meas tran rappel8 FIND I(Rpu8) AT=.9u
+.meas tran clk8 WHEN V(k8)=2.32 RISE=1
+.meas tran niveau8 FIND V(k8) AT=29u
+Vdd9 v9 0 3.094
+Vdrv9 d9 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 6000n 0 6002n 3.094)
+Rdrv9 d9 a9 135
+Rpu9 v9 a9 90000
+Rpd9 a9 0 4653
+Ca9 a9 0 60p
+Bdet9 p9 0 V=if(V(a9)<0.9281999999999999,1,0)
+Rout9 v9 k9 10100.0
+Co9 k9 0 60p
+Rsw9 k9 0 R=if(V(lo)>.5,400,1G)
+Il9 k9 0 2u
+.save V(k9) V(a9) V(p9) I(Rout9) I(Rpu9)
+.meas tran bas9 FIND V(a9) AT=.9u
+.meas tran haut9 FIND V(a9) AT=4u
+.meas tran trou9 INTEG V(p9) FROM 4u TO 7u
+.meas tran veille9 FIND I(Rout9) AT=.9u
+.meas tran rappel9 FIND I(Rpu9) AT=.9u
+.meas tran clk9 WHEN V(k9)=2.32 RISE=1
+.meas tran niveau9 FIND V(k9) AT=29u
+Vdd10 v10 0 3.465
+Vdrv10 d10 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 6000n 0 6002n 3.465)
+Rdrv10 d10 a10 20
+Rpu10 v10 a10 70000
+Rpd10 a10 0 4747
+Ca10 a10 0 15p
+Bdet10 p10 0 V=if(V(a10)<1.0394999999999999,1,0)
+Rout10 v10 k10 46530.0
+Co10 k10 0 15p
+Rsw10 k10 0 R=if(V(lo)>.5,50,1G)
+Il10 k10 0 0u
+.save V(k10) V(a10) V(p10) I(Rout10) I(Rpu10)
+.meas tran bas10 FIND V(a10) AT=.9u
+.meas tran haut10 FIND V(a10) AT=4u
+.meas tran trou10 INTEG V(p10) FROM 4u TO 7u
+.meas tran veille10 FIND I(Rout10) AT=.9u
+.meas tran rappel10 FIND I(Rpu10) AT=.9u
+.meas tran clk10 WHEN V(k10)=2.32 RISE=1
+.meas tran niveau10 FIND V(k10) AT=29u
+Vdd11 v11 0 3.465
+Vdrv11 d11 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 6000n 0 6002n 3.465)
+Rdrv11 d11 a11 1000000000.0
+Rpu11 v11 a11 70000
+Rpd11 a11 0 4747
+Ca11 a11 0 15p
+Bdet11 p11 0 V=if(V(a11)<1.0394999999999999,1,0)
+Rout11 v11 k11 46530.0
+Co11 k11 0 15p
+Rsw11 k11 0 R=if(V(lo)>.5,50,1G)
+Il11 k11 0 0u
+.save V(k11) V(a11) V(p11) I(Rout11) I(Rpu11)
+.meas tran bas11 FIND V(a11) AT=.9u
+.meas tran haut11 FIND V(a11) AT=4u
+.meas tran trou11 INTEG V(p11) FROM 4u TO 7u
+.meas tran veille11 FIND I(Rout11) AT=.9u
+.meas tran rappel11 FIND I(Rpu11) AT=.9u
+.meas tran clk11 WHEN V(k11)=2.32 RISE=1
+.meas tran niveau11 FIND V(k11) AT=29u
+Vdd12 v12 0 3.465
+Vdrv12 d12 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 5010n 0 5012n 3.465)
+Rdrv12 d12 a12 20
+Rpu12 v12 a12 70000
+Rpd12 a12 0 4747
+Ca12 a12 0 15p
+Bdet12 p12 0 V=if(V(a12)<1.0394999999999999,1,0)
+Rout12 v12 k12 46530.0
+Co12 k12 0 15p
+Rsw12 k12 0 R=if(V(lo)>.5,50,1G)
+Il12 k12 0 0u
+.save V(k12) V(a12) V(p12) I(Rout12) I(Rpu12)
+.meas tran bas12 FIND V(a12) AT=.9u
+.meas tran haut12 FIND V(a12) AT=4u
+.meas tran trou12 INTEG V(p12) FROM 4u TO 7u
+.meas tran veille12 FIND I(Rout12) AT=.9u
+.meas tran rappel12 FIND I(Rpu12) AT=.9u
+.meas tran clk12 WHEN V(k12)=2.32 RISE=1
+.meas tran niveau12 FIND V(k12) AT=29u
+Vdd13 v13 0 3.465
+Vdrv13 d13 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 5100n 0 5102n 3.465)
+Rdrv13 d13 a13 20
+Rpu13 v13 a13 70000
+Rpd13 a13 0 4747
+Ca13 a13 0 15p
+Bdet13 p13 0 V=if(V(a13)<1.0394999999999999,1,0)
+Rout13 v13 k13 46530.0
+Co13 k13 0 15p
+Rsw13 k13 0 R=if(V(lo)>.5,50,1G)
+Il13 k13 0 0u
+.save V(k13) V(a13) V(p13) I(Rout13) I(Rpu13)
+.meas tran bas13 FIND V(a13) AT=.9u
+.meas tran haut13 FIND V(a13) AT=4u
+.meas tran trou13 INTEG V(p13) FROM 4u TO 7u
+.meas tran veille13 FIND I(Rout13) AT=.9u
+.meas tran rappel13 FIND I(Rpu13) AT=.9u
+.meas tran clk13 WHEN V(k13)=2.32 RISE=1
+.meas tran niveau13 FIND V(k13) AT=29u
+Vdd14 v14 0 3.465
+Vdrv14 d14 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 6000n 0 6002n 3.465)
+Rdrv14 d14 a14 20
+Rpu14 v14 a14 70000
+Rpd14 a14 0 4747
+Ca14 a14 0 15p
+Bdet14 p14 0 V=if(V(a14)<1.0394999999999999,1,0)
+Rout14 v14 k14 46530.0
+Co14 k14 0 15p
+Rsw14 k14 0 R=if(V(lo)>.5,50,1G)
+Il14 k14 0 0u
+.save V(k14) V(a14) V(p14) I(Rout14) I(Rpu14)
+.meas tran bas14 FIND V(a14) AT=.9u
+.meas tran haut14 FIND V(a14) AT=4u
+.meas tran trou14 INTEG V(p14) FROM 4u TO 7u
+.meas tran veille14 FIND I(Rout14) AT=.9u
+.meas tran rappel14 FIND I(Rpu14) AT=.9u
+.meas tran clk14 WHEN V(k14)=2.32 RISE=1
+.meas tran niveau14 FIND V(k14) AT=29u
+Vdd15 v15 0 3.094
+Vdrv15 d15 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 6000n 0 6002n 3.094)
+Rdrv15 d15 a15 135
+Rpu15 v15 a15 90000
+Rpd15 a15 0 4653
+Ca15 a15 0 60p
+Bdet15 p15 0 V=if(V(a15)<0.9281999999999999,1,0)
+Rout15 v15 k15 47470.0
+Co15 k15 0 60p
+Rsw15 k15 0 R=if(V(lo)>.5,400,1G)
+Il15 k15 0 2u
+.save V(k15) V(a15) V(p15) I(Rout15) I(Rpu15)
+.meas tran bas15 FIND V(a15) AT=.9u
+.meas tran haut15 FIND V(a15) AT=4u
+.meas tran trou15 INTEG V(p15) FROM 4u TO 7u
+.meas tran veille15 FIND I(Rout15) AT=.9u
+.meas tran rappel15 FIND I(Rpu15) AT=.9u
+.meas tran clk15 WHEN V(k15)=2.32 RISE=1
+.meas tran niveau15 FIND V(k15) AT=29u
+Vdd16 v16 0 3.094
+Vdrv16 d16 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 6000n 0 6002n 3.094)
+Rdrv16 d16 a16 1000000000.0
+Rpu16 v16 a16 90000
+Rpd16 a16 0 4653
+Ca16 a16 0 60p
+Bdet16 p16 0 V=if(V(a16)<0.9281999999999999,1,0)
+Rout16 v16 k16 47470.0
+Co16 k16 0 60p
+Rsw16 k16 0 R=if(V(lo)>.5,400,1G)
+Il16 k16 0 2u
+.save V(k16) V(a16) V(p16) I(Rout16) I(Rpu16)
+.meas tran bas16 FIND V(a16) AT=.9u
+.meas tran haut16 FIND V(a16) AT=4u
+.meas tran trou16 INTEG V(p16) FROM 4u TO 7u
+.meas tran veille16 FIND I(Rout16) AT=.9u
+.meas tran rappel16 FIND I(Rpu16) AT=.9u
+.meas tran clk16 WHEN V(k16)=2.32 RISE=1
+.meas tran niveau16 FIND V(k16) AT=29u
+Vdd17 v17 0 3.094
+Vdrv17 d17 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 5010n 0 5012n 3.094)
+Rdrv17 d17 a17 135
+Rpu17 v17 a17 90000
+Rpd17 a17 0 4653
+Ca17 a17 0 60p
+Bdet17 p17 0 V=if(V(a17)<0.9281999999999999,1,0)
+Rout17 v17 k17 47470.0
+Co17 k17 0 60p
+Rsw17 k17 0 R=if(V(lo)>.5,400,1G)
+Il17 k17 0 2u
+.save V(k17) V(a17) V(p17) I(Rout17) I(Rpu17)
+.meas tran bas17 FIND V(a17) AT=.9u
+.meas tran haut17 FIND V(a17) AT=4u
+.meas tran trou17 INTEG V(p17) FROM 4u TO 7u
+.meas tran veille17 FIND I(Rout17) AT=.9u
+.meas tran rappel17 FIND I(Rpu17) AT=.9u
+.meas tran clk17 WHEN V(k17)=2.32 RISE=1
+.meas tran niveau17 FIND V(k17) AT=29u
+Vdd18 v18 0 3.094
+Vdrv18 d18 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 5100n 0 5102n 3.094)
+Rdrv18 d18 a18 135
+Rpu18 v18 a18 90000
+Rpd18 a18 0 4653
+Ca18 a18 0 60p
+Bdet18 p18 0 V=if(V(a18)<0.9281999999999999,1,0)
+Rout18 v18 k18 47470.0
+Co18 k18 0 60p
+Rsw18 k18 0 R=if(V(lo)>.5,400,1G)
+Il18 k18 0 2u
+.save V(k18) V(a18) V(p18) I(Rout18) I(Rpu18)
+.meas tran bas18 FIND V(a18) AT=.9u
+.meas tran haut18 FIND V(a18) AT=4u
+.meas tran trou18 INTEG V(p18) FROM 4u TO 7u
+.meas tran veille18 FIND I(Rout18) AT=.9u
+.meas tran rappel18 FIND I(Rpu18) AT=.9u
+.meas tran clk18 WHEN V(k18)=2.32 RISE=1
+.meas tran niveau18 FIND V(k18) AT=29u
+Vdd19 v19 0 3.094
+Vdrv19 d19 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 6000n 0 6002n 3.094)
+Rdrv19 d19 a19 135
+Rpu19 v19 a19 90000
+Rpd19 a19 0 4653
+Ca19 a19 0 60p
+Bdet19 p19 0 V=if(V(a19)<0.9281999999999999,1,0)
+Rout19 v19 k19 47470.0
+Co19 k19 0 60p
+Rsw19 k19 0 R=if(V(lo)>.5,400,1G)
+Il19 k19 0 2u
+.save V(k19) V(a19) V(p19) I(Rout19) I(Rpu19)
+.meas tran bas19 FIND V(a19) AT=.9u
+.meas tran haut19 FIND V(a19) AT=4u
+.meas tran trou19 INTEG V(p19) FROM 4u TO 7u
+.meas tran veille19 FIND I(Rout19) AT=.9u
+.meas tran rappel19 FIND I(Rpu19) AT=.9u
+.meas tran clk19 WHEN V(k19)=2.32 RISE=1
+.meas tran niveau19 FIND V(k19) AT=29u
+Vdd20 v20 0 3.465
+Vdrv20 d20 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 6000n 0 6002n 3.465)
+Rdrv20 d20 a20 20
+Rpu20 v20 a20 70000
+Rpd20 a20 0 4747
+Ca20 a20 0 15p
+Bdet20 p20 0 V=if(V(a20)<1.0394999999999999,1,0)
+Rout20 v20 k20 99000.0
+Co20 k20 0 15p
+Rsw20 k20 0 R=if(V(lo)>.5,50,1G)
+Il20 k20 0 0u
+.save V(k20) V(a20) V(p20) I(Rout20) I(Rpu20)
+.meas tran bas20 FIND V(a20) AT=.9u
+.meas tran haut20 FIND V(a20) AT=4u
+.meas tran trou20 INTEG V(p20) FROM 4u TO 7u
+.meas tran veille20 FIND I(Rout20) AT=.9u
+.meas tran rappel20 FIND I(Rpu20) AT=.9u
+.meas tran clk20 WHEN V(k20)=2.32 RISE=1
+.meas tran niveau20 FIND V(k20) AT=29u
+Vdd21 v21 0 3.465
+Vdrv21 d21 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 6000n 0 6002n 3.465)
+Rdrv21 d21 a21 1000000000.0
+Rpu21 v21 a21 70000
+Rpd21 a21 0 4747
+Ca21 a21 0 15p
+Bdet21 p21 0 V=if(V(a21)<1.0394999999999999,1,0)
+Rout21 v21 k21 99000.0
+Co21 k21 0 15p
+Rsw21 k21 0 R=if(V(lo)>.5,50,1G)
+Il21 k21 0 0u
+.save V(k21) V(a21) V(p21) I(Rout21) I(Rpu21)
+.meas tran bas21 FIND V(a21) AT=.9u
+.meas tran haut21 FIND V(a21) AT=4u
+.meas tran trou21 INTEG V(p21) FROM 4u TO 7u
+.meas tran veille21 FIND I(Rout21) AT=.9u
+.meas tran rappel21 FIND I(Rpu21) AT=.9u
+.meas tran clk21 WHEN V(k21)=2.32 RISE=1
+.meas tran niveau21 FIND V(k21) AT=29u
+Vdd22 v22 0 3.465
+Vdrv22 d22 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 5010n 0 5012n 3.465)
+Rdrv22 d22 a22 20
+Rpu22 v22 a22 70000
+Rpd22 a22 0 4747
+Ca22 a22 0 15p
+Bdet22 p22 0 V=if(V(a22)<1.0394999999999999,1,0)
+Rout22 v22 k22 99000.0
+Co22 k22 0 15p
+Rsw22 k22 0 R=if(V(lo)>.5,50,1G)
+Il22 k22 0 0u
+.save V(k22) V(a22) V(p22) I(Rout22) I(Rpu22)
+.meas tran bas22 FIND V(a22) AT=.9u
+.meas tran haut22 FIND V(a22) AT=4u
+.meas tran trou22 INTEG V(p22) FROM 4u TO 7u
+.meas tran veille22 FIND I(Rout22) AT=.9u
+.meas tran rappel22 FIND I(Rpu22) AT=.9u
+.meas tran clk22 WHEN V(k22)=2.32 RISE=1
+.meas tran niveau22 FIND V(k22) AT=29u
+Vdd23 v23 0 3.465
+Vdrv23 d23 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 5100n 0 5102n 3.465)
+Rdrv23 d23 a23 20
+Rpu23 v23 a23 70000
+Rpd23 a23 0 4747
+Ca23 a23 0 15p
+Bdet23 p23 0 V=if(V(a23)<1.0394999999999999,1,0)
+Rout23 v23 k23 99000.0
+Co23 k23 0 15p
+Rsw23 k23 0 R=if(V(lo)>.5,50,1G)
+Il23 k23 0 0u
+.save V(k23) V(a23) V(p23) I(Rout23) I(Rpu23)
+.meas tran bas23 FIND V(a23) AT=.9u
+.meas tran haut23 FIND V(a23) AT=4u
+.meas tran trou23 INTEG V(p23) FROM 4u TO 7u
+.meas tran veille23 FIND I(Rout23) AT=.9u
+.meas tran rappel23 FIND I(Rpu23) AT=.9u
+.meas tran clk23 WHEN V(k23)=2.32 RISE=1
+.meas tran niveau23 FIND V(k23) AT=29u
+Vdd24 v24 0 3.465
+Vdrv24 d24 0 PWL(0 0 1u 0 1.002u 3.465 5u 3.465 5.002u 0 6000n 0 6002n 3.465)
+Rdrv24 d24 a24 20
+Rpu24 v24 a24 70000
+Rpd24 a24 0 4747
+Ca24 a24 0 15p
+Bdet24 p24 0 V=if(V(a24)<1.0394999999999999,1,0)
+Rout24 v24 k24 99000.0
+Co24 k24 0 15p
+Rsw24 k24 0 R=if(V(lo)>.5,50,1G)
+Il24 k24 0 0u
+.save V(k24) V(a24) V(p24) I(Rout24) I(Rpu24)
+.meas tran bas24 FIND V(a24) AT=.9u
+.meas tran haut24 FIND V(a24) AT=4u
+.meas tran trou24 INTEG V(p24) FROM 4u TO 7u
+.meas tran veille24 FIND I(Rout24) AT=.9u
+.meas tran rappel24 FIND I(Rpu24) AT=.9u
+.meas tran clk24 WHEN V(k24)=2.32 RISE=1
+.meas tran niveau24 FIND V(k24) AT=29u
+Vdd25 v25 0 3.094
+Vdrv25 d25 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 6000n 0 6002n 3.094)
+Rdrv25 d25 a25 135
+Rpu25 v25 a25 90000
+Rpd25 a25 0 4653
+Ca25 a25 0 60p
+Bdet25 p25 0 V=if(V(a25)<0.9281999999999999,1,0)
+Rout25 v25 k25 101000.0
+Co25 k25 0 60p
+Rsw25 k25 0 R=if(V(lo)>.5,400,1G)
+Il25 k25 0 2u
+.save V(k25) V(a25) V(p25) I(Rout25) I(Rpu25)
+.meas tran bas25 FIND V(a25) AT=.9u
+.meas tran haut25 FIND V(a25) AT=4u
+.meas tran trou25 INTEG V(p25) FROM 4u TO 7u
+.meas tran veille25 FIND I(Rout25) AT=.9u
+.meas tran rappel25 FIND I(Rpu25) AT=.9u
+.meas tran clk25 WHEN V(k25)=2.32 RISE=1
+.meas tran niveau25 FIND V(k25) AT=29u
+Vdd26 v26 0 3.094
+Vdrv26 d26 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 6000n 0 6002n 3.094)
+Rdrv26 d26 a26 1000000000.0
+Rpu26 v26 a26 90000
+Rpd26 a26 0 4653
+Ca26 a26 0 60p
+Bdet26 p26 0 V=if(V(a26)<0.9281999999999999,1,0)
+Rout26 v26 k26 101000.0
+Co26 k26 0 60p
+Rsw26 k26 0 R=if(V(lo)>.5,400,1G)
+Il26 k26 0 2u
+.save V(k26) V(a26) V(p26) I(Rout26) I(Rpu26)
+.meas tran bas26 FIND V(a26) AT=.9u
+.meas tran haut26 FIND V(a26) AT=4u
+.meas tran trou26 INTEG V(p26) FROM 4u TO 7u
+.meas tran veille26 FIND I(Rout26) AT=.9u
+.meas tran rappel26 FIND I(Rpu26) AT=.9u
+.meas tran clk26 WHEN V(k26)=2.32 RISE=1
+.meas tran niveau26 FIND V(k26) AT=29u
+Vdd27 v27 0 3.094
+Vdrv27 d27 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 5010n 0 5012n 3.094)
+Rdrv27 d27 a27 135
+Rpu27 v27 a27 90000
+Rpd27 a27 0 4653
+Ca27 a27 0 60p
+Bdet27 p27 0 V=if(V(a27)<0.9281999999999999,1,0)
+Rout27 v27 k27 101000.0
+Co27 k27 0 60p
+Rsw27 k27 0 R=if(V(lo)>.5,400,1G)
+Il27 k27 0 2u
+.save V(k27) V(a27) V(p27) I(Rout27) I(Rpu27)
+.meas tran bas27 FIND V(a27) AT=.9u
+.meas tran haut27 FIND V(a27) AT=4u
+.meas tran trou27 INTEG V(p27) FROM 4u TO 7u
+.meas tran veille27 FIND I(Rout27) AT=.9u
+.meas tran rappel27 FIND I(Rpu27) AT=.9u
+.meas tran clk27 WHEN V(k27)=2.32 RISE=1
+.meas tran niveau27 FIND V(k27) AT=29u
+Vdd28 v28 0 3.094
+Vdrv28 d28 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 5100n 0 5102n 3.094)
+Rdrv28 d28 a28 135
+Rpu28 v28 a28 90000
+Rpd28 a28 0 4653
+Ca28 a28 0 60p
+Bdet28 p28 0 V=if(V(a28)<0.9281999999999999,1,0)
+Rout28 v28 k28 101000.0
+Co28 k28 0 60p
+Rsw28 k28 0 R=if(V(lo)>.5,400,1G)
+Il28 k28 0 2u
+.save V(k28) V(a28) V(p28) I(Rout28) I(Rpu28)
+.meas tran bas28 FIND V(a28) AT=.9u
+.meas tran haut28 FIND V(a28) AT=4u
+.meas tran trou28 INTEG V(p28) FROM 4u TO 7u
+.meas tran veille28 FIND I(Rout28) AT=.9u
+.meas tran rappel28 FIND I(Rpu28) AT=.9u
+.meas tran clk28 WHEN V(k28)=2.32 RISE=1
+.meas tran niveau28 FIND V(k28) AT=29u
+Vdd29 v29 0 3.094
+Vdrv29 d29 0 PWL(0 0 1u 0 1.002u 3.094 5u 3.094 5.002u 0 6000n 0 6002n 3.094)
+Rdrv29 d29 a29 135
+Rpu29 v29 a29 90000
+Rpd29 a29 0 4653
+Ca29 a29 0 60p
+Bdet29 p29 0 V=if(V(a29)<0.9281999999999999,1,0)
+Rout29 v29 k29 101000.0
+Co29 k29 0 60p
+Rsw29 k29 0 R=if(V(lo)>.5,400,1G)
+Il29 k29 0 2u
+.save V(k29) V(a29) V(p29) I(Rout29) I(Rpu29)
+.meas tran bas29 FIND V(a29) AT=.9u
+.meas tran haut29 FIND V(a29) AT=4u
+.meas tran trou29 INTEG V(p29) FROM 4u TO 7u
+.meas tran veille29 FIND I(Rout29) AT=.9u
+.meas tran rappel29 FIND I(Rpu29) AT=.9u
+.meas tran clk29 WHEN V(k29)=2.32 RISE=1
+.meas tran niveau29 FIND V(k29) AT=29u
+.tran 0 31u 0 1n
+.end

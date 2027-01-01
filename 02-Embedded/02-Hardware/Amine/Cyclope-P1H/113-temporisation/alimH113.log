@@ -1,0 +1,137 @@
+LTspice 26.2.1 for Windows
+Circuit: alimH113.cir
+Start Time: Fri Jan  1 06:47:35 2027
+Options:method=gear reltol=.0002
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+reltol = 0.0002
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+alimH113.cir
+
+veille0: I(Rout0)=0.000348241213942 at 5e-06
+courant0: I(Rmr0)=4.94546984555e-05 at 5e-06
+avant0: MAX(V(k0))=0.0174120608717 FROM 1e-05 TO 1.2e-05
+haut0: V(k0)=3.46496558189 at 2.9e-05
+fuite0: MAX(V(q0))=0 FROM 3e-05 TO 4.9e-05
+fin0: V(k0)=0.0174120608717 at 8e-05
+veille1: I(Rout1)=0.000348241213942 at 5e-06
+courant1: I(Rmr1)=4.63563883386e-05 at 5e-06
+avant1: MAX(V(k1))=0.0174120608717 FROM 1e-05 TO 1.2e-05
+haut1: V(k1)=3.46496558189 at 2.9e-05
+fuite1: MAX(V(q1))=0 FROM 3e-05 TO 4.9e-05
+fin1: V(k1)=0.0174120608717 at 8e-05
+veille2: I(Rout2)=3.4684306538e-09 at 5e-06
+courant2: I(Rmr2)=4.94546984555e-05 at 5e-06
+avant2: MAX(V(k2))=3.46496558189 FROM 1e-05 TO 1.2e-05
+haut2: V(k2)=3.46496558189 at 2.9e-05
+fuite2: MAX(V(q2))=0 FROM 3e-05 TO 4.9e-05
+fin2: V(k2)=0.0174120608717 at 8e-05
+veille3: I(Rout3)=0.000348241213942 at 5e-06
+courant3: I(Rmr3)=4.94546984555e-05 at 5e-06
+avant3: MAX(V(k3))=0.0174120608717 FROM 1e-05 TO 1.2e-05
+haut3: V(k3)=3.46496558189 at 2.9e-05
+fuite3: MAX(V(q3))=0 FROM 3e-05 TO 4.9e-05
+fin3: V(k3)=4.67036398185e-16 at 8e-05
+veille4: I(Rout4)=3.4684306538e-09 at 5e-06
+courant4: I(Rmr4)=4.94546984555e-05 at 5e-06
+avant4: MAX(V(k4))=3.46496558189 FROM 1e-05 TO 1.2e-05
+haut4: V(k4)=3.46496558189 at 2.9e-05
+fuite4: MAX(V(q4))=0 FROM 3e-05 TO 4.9e-05
+fin4: V(k4)=1.0239983727e-13 at 8e-05
+veille5: I(Rout5)=0.00029466667911 at 5e-06
+courant5: I(Rmr5)=3.43533101841e-05 at 5e-06
+avant5: MAX(V(k5))=0.117866665125 FROM 1e-05 TO 1.2e-05
+haut5: V(k5)=3.09396767616 at 2.9e-05
+fuite5: MAX(V(q5))=0 FROM 3e-05 TO 4.9e-05
+fin5: V(k5)=0.117866665125 at 8e-05
+veille6: I(Rout6)=0.00029466667911 at 5e-06
+courant6: I(Rmr6)=3.26878252963e-05 at 5e-06
+avant6: MAX(V(k6))=0.117866665125 FROM 1e-05 TO 1.2e-05
+haut6: V(k6)=3.09396767616 at 2.9e-05
+fuite6: MAX(V(q6))=0 FROM 3e-05 TO 4.9e-05
+fin6: V(k6)=0.117866665125 at 8e-05
+veille7: I(Rout7)=3.09706260637e-09 at 5e-06
+courant7: I(Rmr7)=3.43533101841e-05 at 5e-06
+avant7: MAX(V(k7))=3.09396862984 FROM 1e-05 TO 1.2e-05
+haut7: V(k7)=3.09396767616 at 2.9e-05
+fuite7: MAX(V(q7))=0 FROM 3e-05 TO 4.9e-05
+fin7: V(k7)=0.117866665125 at 8e-05
+veille8: I(Rout8)=0.00029466667911 at 5e-06
+courant8: I(Rmr8)=3.43533101841e-05 at 5e-06
+avant8: MAX(V(k8))=0.117866665125 FROM 1e-05 TO 1.2e-05
+haut8: V(k8)=3.09396767616 at 2.9e-05
+fuite8: MAX(V(q8))=0 FROM 3e-05 TO 4.9e-05
+fin8: V(k8)=0.0051861827523 at 8e-05
+veille9: I(Rout9)=3.09706260637e-09 at 5e-06
+courant9: I(Rmr9)=3.43533101841e-05 at 5e-06
+avant9: MAX(V(k9))=3.09396862984 FROM 1e-05 TO 1.2e-05
+haut9: V(k9)=3.09396862984 at 2.9e-05
+fuite9: MAX(V(q9))=0 FROM 3e-05 TO 4.9e-05
+fin9: V(k9)=0.141290835099 at 8e-05
+veille10: I(Rout10)=0 at 5e-06
+courant10: I(Rmr10)=4.94546984555e-05 at 5e-06
+avant10: MAX(V(k10))=0.0173577815294 FROM 1e-05 TO 1.2e-05
+haut10: V(k10)=3.46375322342 at 2.9e-05
+fuite10: MAX(V(q10))=0 FROM 3e-05 TO 4.9e-05
+fin10: V(k10)=0 at 8e-05
+veille11: I(Rout11)=0 at 5e-06
+courant11: I(Rmr11)=4.63563883386e-05 at 5e-06
+avant11: MAX(V(k11))=0.0173577815294 FROM 1e-05 TO 1.2e-05
+haut11: V(k11)=3.46375322342 at 2.9e-05
+fuite11: MAX(V(q11))=0 FROM 3e-05 TO 4.9e-05
+fin11: V(k11)=0 at 8e-05
+veille12: I(Rout12)=0 at 5e-06
+courant12: I(Rmr12)=4.94546984555e-05 at 5e-06
+avant12: MAX(V(k12))=2.02140212059 FROM 1e-05 TO 1.2e-05
+haut12: V(k12)=3.46375322342 at 2.9e-05
+fuite12: MAX(V(q12))=0 FROM 3e-05 TO 4.9e-05
+fin12: V(k12)=0 at 8e-05
+veille13: I(Rout13)=0 at 5e-06
+courant13: I(Rmr13)=4.94546984555e-05 at 5e-06
+avant13: MAX(V(k13))=0.0173577815294 FROM 1e-05 TO 1.2e-05
+haut13: V(k13)=3.46375322342 at 2.9e-05
+fuite13: MAX(V(q13))=0 FROM 3e-05 TO 4.9e-05
+fin13: V(k13)=0 at 8e-05
+veille14: I(Rout14)=0 at 5e-06
+courant14: I(Rmr14)=4.94546984555e-05 at 5e-06
+avant14: MAX(V(k14))=3.46374734516 FROM 1e-05 TO 1.2e-05
+haut14: V(k14)=3.46375322342 at 2.9e-05
+fuite14: MAX(V(q14))=0 FROM 3e-05 TO 4.9e-05
+fin14: V(k14)=0 at 8e-05
+veille15: I(Rout15)=0 at 5e-06
+courant15: I(Rmr15)=3.43533101841e-05 at 5e-06
+avant15: MAX(V(k15))=0.116215571761 FROM 1e-05 TO 1.2e-05
+haut15: V(k15)=3.08979582787 at 2.9e-05
+fuite15: MAX(V(q15))=0 FROM 3e-05 TO 4.9e-05
+fin15: V(k15)=0 at 8e-05
+veille16: I(Rout16)=0 at 5e-06
+courant16: I(Rmr16)=3.26878252963e-05 at 5e-06
+avant16: MAX(V(k16))=0.116215571761 FROM 1e-05 TO 1.2e-05
+haut16: V(k16)=3.08979582787 at 2.9e-05
+fuite16: MAX(V(q16))=0 FROM 3e-05 TO 4.9e-05
+fin16: V(k16)=0 at 8e-05
+veille17: I(Rout17)=0 at 5e-06
+courant17: I(Rmr17)=3.43533101841e-05 at 5e-06
+avant17: MAX(V(k17))=0.593083024025 FROM 1e-05 TO 1.2e-05
+haut17: V(k17)=3.08979582787 at 2.9e-05
+fuite17: MAX(V(q17))=0 FROM 3e-05 TO 4.9e-05
+fin17: V(k17)=0 at 8e-05
+veille18: I(Rout18)=0 at 5e-06
+courant18: I(Rmr18)=3.43533101841e-05 at 5e-06
+avant18: MAX(V(k18))=0.116215571761 FROM 1e-05 TO 1.2e-05
+haut18: V(k18)=3.08979582787 at 2.9e-05
+fuite18: MAX(V(q18))=0 FROM 3e-05 TO 4.9e-05
+fin18: V(k18)=0 at 8e-05
+veille19: I(Rout19)=0 at 5e-06
+courant19: I(Rmr19)=3.43533101841e-05 at 5e-06
+avant19: MAX(V(k19))=2.96686093422 FROM 1e-05 TO 1.2e-05
+haut19: V(k19)=3.08979701996 at 2.9e-05
+fuite19: MAX(V(q19))=0 FROM 3e-05 TO 4.9e-05
+fin19: V(k19)=5.7614012198e-22 at 8e-05
+
+Total elapsed time: 6.295 seconds.
