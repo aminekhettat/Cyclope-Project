@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H198 · Renfort DVDD et comparaison des défauts](198-coeur/README.md)
+
 [H197 · Revue de sécurité caméra et état du mandat](197-revue/README.md)
 
 [H196 · Deux fenêtres LTspice sur H179](196-fenetres/README.md)
