@@ -27,6 +27,11 @@ int main(){
         const uint8_t h=m==Mode::D7_D0?0x73:0x7f;
         const uint8_t l=m==Mode::D9_D2?0xf0:0xfc;
         Bus src;
+        Bus pilote;pilote.r[10]=0x36;pilote.r[11]=0x60;
+        pilote.r[0x17]=pilote.r[0x18]=0xff;pilote.r[0x2c]=0xc3;
+        const Etat init=repos(pilote,a);
+        assert(init==(m==Mode::D9_D0 ? Etat::bas : Etat::direction));
+        assert(pilote.r[0x17]==0xff&&pilote.r[0x18]==0xff&&pilote.r[0x2c]==0xc3);
         src.r[10]=0x36;src.r[11]=0x60;src.r[0x17]=h;src.r[0x18]=l;
         for(int j=0;j<256;j++){
             Bus b=src;
@@ -58,5 +63,6 @@ int main(){
             assert(repos(b,q)==Etat::refuse&&b.appels==0);++bad;
         }
     }
+    std::puts("Table ESP32 vérifiée, 1 profil compatible sous condition et 2 refus de direction");
     printf("%u configurations acceptées, %u rejets attendus, 20 transactions au maximum.\n",ok,bad);
 }

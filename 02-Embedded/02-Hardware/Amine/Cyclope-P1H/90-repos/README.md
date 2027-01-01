@@ -1,5 +1,7 @@
 # H90 · Arrêt volontaire de la caméra en liaison directe
 
+[Audit du pilote lié au firmware WROOM](pilote.md) · Direction de dix sorties de données et force 4× détectées dans la table, à confirmer sur matériel.
+
 **Proposition pour le banc.** Après la dernière trame, imposer le niveau bas côté OV3660 puis activer les rappels internes du WROOM vers la masse sur les onze entrées vidéo uniquement. Conserver les quatre rappels externes de commande au DOVDD commuté. Cet essai n’ajoute aucune pose. Il concerne l’arrêt normal avec alimentation stable et logiciel disponible. La perte brutale d’un rail, la veille profonde et le démarrage sans firmware restent ouverts.
 
 [Exigences](exigences.md) · [AMDEC](AMDEC.csv) · [Code SCCB](ov3660_repos.hpp) · [Code GPIO](rappel_s3.cpp) · [Résultats](bilan.txt)
