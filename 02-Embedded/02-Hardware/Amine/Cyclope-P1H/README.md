@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H117 · Alerte sur le sens des contacts de J2](117-module/README.md)
+
 [H116 · Nappe et retour de J2](116-retour-j2/README.md)
 
 [H115 · Motifs critiques des onze voies](115-motifs/README.md)

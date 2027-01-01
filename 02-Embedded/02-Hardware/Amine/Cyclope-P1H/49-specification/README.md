@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H117 · Alerte sur le sens des contacts de J2](../117-module/README.md)** · Vérifier hors tension le croisement possible des contacts 10 et 15 avant tout essai caméra.
+
 **[H116 · Nappe et retour de J2](../116-retour-j2/README.md)** · La géométrie de J2 ne garantit pas la cible de 1 nH. Contrôler le flex avant placement.
 
 **[H115 · Motifs critiques des onze voies](../115-motifs/README.md)** · Comparer les quatre forces au retour de masse mesuré. Aucun passif ajouté.
