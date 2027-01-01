@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H142 · CLR2_N](142-clr2/README.md)
+
 [H141 · Commande RUN](141-run/README.md)
 
 [H140 · Rappel de GPIO12](140-gpio12/README.md)
