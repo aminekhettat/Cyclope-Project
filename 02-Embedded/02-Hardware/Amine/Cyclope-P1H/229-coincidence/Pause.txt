@@ -1,0 +1,32 @@
+932b5fedad950d2f7115d6de52719d35fe7ac92175f429c5793fc3ed0262d0ca
+LTspice 26.2.1 for Windows
+Circuit: Pause.cir
+Start Time: Fri Jan  1 23:34:38 2027
+Options:method=gear reltol=.00001 vntol=1n numdgt=10 plotwinsize=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+reltol = 1e-05
+volttol = 1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Pause.cir
+
+io_repos: V(ji,ret)=2.70580872657 at 4e-06
+io_bref: MIN(V(ji,ret))=2.70382806435 FROM 5e-06 TO 7e-06
+io_long: MIN(V(ji,ret))=2.70381474721 FROM 1.2e-05 TO 1.8e-05
+io_plateau: V(ji,ret)=2.70422305768 at 3.49e-05
+io_bas: MIN(V(ji,ret))=2.70381474721 FROM 0 TO 3.5e-05
+io_u95: MIN(V(oU95,gU95))=2.7076920413 FROM 0 TO 3.5e-05
+io_u96: MIN(V(oU96,gU96))=2.7067887817 FROM 0 TO 3.5e-05
+io_u97: MIN(V(oU97,gU97))=2.70723758368 FROM 0 TO 3.5e-05
+io_u109: MIN(V(oU109,gU109))=2.7078217202 FROM 0 TO 3.5e-05
+io_u161: MIN(V(oU161,gU161))=2.70661809408 FROM 0 TO 3.5e-05
+avgiau161: AVG(I(IaU161))=0.00309120000002 FROM 3e-05 TO 3.5e-05
+avgi95: AVG(I(I95))=0.00141414141415 FROM 3e-05 TO 3.5e-05
+avgmodule: AVG(V(ji,ret))=2.70418397844 FROM 3e-05 TO 3.5e-05
+
+Total elapsed time: 261.483 seconds.
