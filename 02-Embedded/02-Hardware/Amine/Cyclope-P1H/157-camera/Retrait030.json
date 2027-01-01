@@ -1,0 +1,429 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-01T19:23:37+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Piste [AL1] sur In2.Cu, long. 1.2000 mm",
+                    "pos": {
+                        "x": 93.225,
+                        "y": 63.675
+                    },
+                    "uuid": "1c67199a-618d-4a2a-8878-71388e263bf7"
+                },
+                {
+                    "description": "Piste [VRTC] sur In2.Cu, long. 6.4000 mm",
+                    "pos": {
+                        "x": 87.06,
+                        "y": 63.365
+                    },
+                    "uuid": "481e7177-2230-4f1c-84fe-8d08d74aecb7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Piste [AL1] sur In2.Cu, long. 1.0253 mm",
+                    "pos": {
+                        "x": 93.95,
+                        "y": 64.4
+                    },
+                    "uuid": "26e91940-341a-4fe3-9aa3-76740c841a9e"
+                },
+                {
+                    "description": "Piste [VRTC] sur In2.Cu, long. 6.4000 mm",
+                    "pos": {
+                        "x": 87.06,
+                        "y": 63.365
+                    },
+                    "uuid": "481e7177-2230-4f1c-84fe-8d08d74aecb7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1363 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.15,
+                        "y": 63.7825
+                    },
+                    "uuid": "cf81f92d-5262-43cc-ab28-3ab0c351a8c3"
+                },
+                {
+                    "description": "Piste [DOVDD] sur B.Cu, long. 0.5904 mm",
+                    "pos": {
+                        "x": 116.35,
+                        "y": 64.15
+                    },
+                    "uuid": "fa54936e-7ffc-4af6-9a26-14e7d8296fa9"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2363 mm)",
+            "items": [
+                {
+                    "description": "Piste [DOVDD] sur B.Cu, long. 0.5904 mm",
+                    "pos": {
+                        "x": 116.35,
+                        "y": 64.15
+                    },
+                    "uuid": "fa54936e-7ffc-4af6-9a26-14e7d8296fa9"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.15,
+                        "y": 63.7825
+                    },
+                    "uuid": "cf81f92d-5262-43cc-ab28-3ab0c351a8c3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1025 mm)",
+            "items": [
+                {
+                    "description": "Piste [DOVDD] sur In2.Cu, long. 12.0500 mm",
+                    "pos": {
+                        "x": 98.25,
+                        "y": 64.15
+                    },
+                    "uuid": "4035fe4a-2d68-47a9-95ee-45ebf4499cd6"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.7,
+                        "y": 63.7825
+                    },
+                    "uuid": "97355c6c-f1ac-4449-b5a1-e078a0b44c9e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2025 mm)",
+            "items": [
+                {
+                    "description": "Piste [DOVDD] sur In2.Cu, long. 12.0500 mm",
+                    "pos": {
+                        "x": 98.25,
+                        "y": 64.15
+                    },
+                    "uuid": "4035fe4a-2d68-47a9-95ee-45ebf4499cd6"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.7,
+                        "y": 63.7825
+                    },
+                    "uuid": "97355c6c-f1ac-4449-b5a1-e078a0b44c9e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Piste [VRTC] sur In2.Cu, long. 6.4000 mm",
+                    "pos": {
+                        "x": 87.06,
+                        "y": 63.365
+                    },
+                    "uuid": "481e7177-2230-4f1c-84fe-8d08d74aecb7"
+                },
+                {
+                    "description": "Piste [AL1] sur In2.Cu, long. 0.8839 mm",
+                    "pos": {
+                        "x": 92.025,
+                        "y": 63.675
+                    },
+                    "uuid": "f8233445-9176-4f00-8766-7b7aa26b4fc1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1025 mm)",
+            "items": [
+                {
+                    "description": "Via [DOVDD] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.1,
+                        "y": 63.7825
+                    },
+                    "uuid": "0b20e7b7-f57d-4bb3-87c2-df1ca8235947"
+                },
+                {
+                    "description": "Piste [PWRON] sur B.Cu, long. 1.5000 mm",
+                    "pos": {
+                        "x": 115.4,
+                        "y": 64.15
+                    },
+                    "uuid": "4b1f2730-899a-430a-a566-e581c55d487f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2025 mm)",
+            "items": [
+                {
+                    "description": "Piste [PWRON] sur B.Cu, long. 1.5000 mm",
+                    "pos": {
+                        "x": 115.4,
+                        "y": 64.15
+                    },
+                    "uuid": "4b1f2730-899a-430a-a566-e581c55d487f"
+                },
+                {
+                    "description": "Via [DOVDD] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.1,
+                        "y": 63.7825
+                    },
+                    "uuid": "0b20e7b7-f57d-4bb3-87c2-df1ca8235947"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1025 mm)",
+            "items": [
+                {
+                    "description": "Via [DOVDD] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.2,
+                        "y": 63.7825
+                    },
+                    "uuid": "1cc2de52-0a66-44c2-a41c-f230b0d77f65"
+                },
+                {
+                    "description": "Piste [PWRON] sur B.Cu, long. 1.1500 mm",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 64.15
+                    },
+                    "uuid": "b6d35d69-ae2e-4806-b0cf-d0d994e455d0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2025 mm)",
+            "items": [
+                {
+                    "description": "Piste [PWRON] sur B.Cu, long. 1.1500 mm",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 64.15
+                    },
+                    "uuid": "b6d35d69-ae2e-4806-b0cf-d0d994e455d0"
+                },
+                {
+                    "description": "Via [DOVDD] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.2,
+                        "y": 63.7825
+                    },
+                    "uuid": "1cc2de52-0a66-44c2-a41c-f230b0d77f65"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1025 mm)",
+            "items": [
+                {
+                    "description": "Piste [BTN2] sur B.Cu, long. 4.0000 mm",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 64.15
+                    },
+                    "uuid": "5d3ca531-aec5-4258-aaeb-a9b14771d990"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.7,
+                        "y": 63.7825
+                    },
+                    "uuid": "97355c6c-f1ac-4449-b5a1-e078a0b44c9e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2025 mm)",
+            "items": [
+                {
+                    "description": "Piste [BTN2] sur B.Cu, long. 4.0000 mm",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 64.15
+                    },
+                    "uuid": "5d3ca531-aec5-4258-aaeb-a9b14771d990"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.7,
+                        "y": 63.7825
+                    },
+                    "uuid": "97355c6c-f1ac-4449-b5a1-e078a0b44c9e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1363 mm)",
+            "items": [
+                {
+                    "description": "Piste [DOVDD] sur B.Cu, long. 0.5904 mm",
+                    "pos": {
+                        "x": 115.5325,
+                        "y": 63.7325
+                    },
+                    "uuid": "508b688f-4e91-426f-9efe-a7aad09bce5a"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.15,
+                        "y": 63.7825
+                    },
+                    "uuid": "cf81f92d-5262-43cc-ab28-3ab0c351a8c3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [BTN3] de R22 sur B.Cu",
+                    "pos": {
+                        "x": 92.145,
+                        "y": 63.845
+                    },
+                    "uuid": "6a181db0-55e3-4aef-8a4b-83b77d286aeb"
+                },
+                {
+                    "description": "Piste [CHGLED] sur B.Cu, long. 6.2900 mm",
+                    "pos": {
+                        "x": 87.16,
+                        "y": 63.365
+                    },
+                    "uuid": "d91fc667-3db1-4b19-8c4e-64b35a3e2819"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2363 mm)",
+            "items": [
+                {
+                    "description": "Piste [DOVDD] sur B.Cu, long. 0.5904 mm",
+                    "pos": {
+                        "x": 115.5325,
+                        "y": 63.7325
+                    },
+                    "uuid": "508b688f-4e91-426f-9efe-a7aad09bce5a"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.15,
+                        "y": 63.7825
+                    },
+                    "uuid": "cf81f92d-5262-43cc-ab28-3ab0c351a8c3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1025 mm)",
+            "items": [
+                {
+                    "description": "Piste [DOVDD] sur B.Cu, long. 0.4000 mm",
+                    "pos": {
+                        "x": 115.95,
+                        "y": 64.15
+                    },
+                    "uuid": "786e1f7d-084e-4552-9234-9ba5b101e4d8"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.15,
+                        "y": 63.7825
+                    },
+                    "uuid": "cf81f92d-5262-43cc-ab28-3ab0c351a8c3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2025 mm)",
+            "items": [
+                {
+                    "description": "Piste [DOVDD] sur B.Cu, long. 0.4000 mm",
+                    "pos": {
+                        "x": 115.95,
+                        "y": 64.15
+                    },
+                    "uuid": "786e1f7d-084e-4552-9234-9ba5b101e4d8"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.15,
+                        "y": 63.7825
+                    },
+                    "uuid": "cf81f92d-5262-43cc-ab28-3ab0c351a8c3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}
