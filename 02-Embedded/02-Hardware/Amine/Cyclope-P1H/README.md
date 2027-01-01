@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H210 · Vérification séparée des attentes avant vidéo](210-attentes/README.md)
+
 [H209 · Surveillance des mesures et retour de SYS](209-surveillance/README.md)
 
 [H208 · Remontée de SYS et risque de reprise cyclique](208-rebond/README.md)
