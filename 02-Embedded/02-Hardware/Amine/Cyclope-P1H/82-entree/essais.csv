@@ -1,0 +1,6 @@
+Essai;Vérification;Critère;État
+V1;Source limitée et câbles caractérisés, précharge 0 V et 5 V, rebonds et coupure sous charge;Mesurer IN UV OV OUT Ientrée et retour GND, limites fabricant et courant autorisé, charge sans démarrage;À faire sur banc protégé
+V2;Simulation du filtre avec impédance source mesurée et modèle U2 en conduction et en défaut;Respect des pentes, seuils et plages garanties y compris tolérance et température, aucune tension dangereuse sur AXP;Ouvert
+V3;Mesurer capacité effective et ESR de C36 sous polarisation, énergie répétée et température de la résistance;Tenue impulsionnelle documentée, retrait USB H80 et maintien du budget de suspension;Ouvert
+V4;Surtension maintenue et défaillance simple de chaque élément de détection sur banc dédié;Pas de perte de coupure, échauffement dangereux ou réarmement fonctionnel;Bloqué avant choix de la chaîne
+V5;Essai ESD IEC 61000-4-2 sur produit fini, deux polarités, ports accessibles et boîtier, en veille charge et marche;Niveaux du plan système, contrôle des journaux, intégrité et état sûr après chaque décharge;À réaliser en laboratoire

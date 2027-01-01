@@ -1,0 +1,34 @@
+* Cable and front end, before U2 conducts. TVS2200 indicative positive branch only.
+.step param sup list 5.5 9 20
+.step param edge list 100n 10u
+.step param lc list 100n 500n 2u
+.step param cc list 20n 100n 220n 264n
+.step param damp list 0 .47 1 2.2
+Vgen src 0 PWL(0 0 1u 0 {1u+edge} {sup} 32u {sup} {32u+edge} 5 64u 5)
+Rcab src a .12
+Lcab a vin {lc}
+Rcor vin b {.02+damp}
+Lesl b c 1n
+C36 c 0 {cc}
+Btv vin 0 I=max(0,(V(vin)-25.9)/.05)
+R4 vin uv 24.9k
+R16 uv 0 10k
+Cuv uv 0 5p
+R17 vin ov 10.2k
+R18 ov 0 2.94k
+Cov ov 0 5p
+.options plotwinsize=0 numdgt=9
+.save V(vin) V(c) V(uv) V(ov) I(Lcab) I(Lesl) I(Btv)
+.tran 0 64u 0 10n
+.meas tran peak MAX V(vin)
+.meas tran low MIN V(vin) FROM 32u TO 64u
+.meas tran cap MAX V(c)
+.meas tran en MAX V(uv)
+.meas tran over MAX V(ov)
+.meas tran up MAX ddt(V(vin))
+.meas tran down MIN ddt(V(vin))
+.meas tran amp MAX I(Lcab)
+.meas tran tvs MAX I(Btv)
+.meas tran heat INTEG I(Lesl)*I(Lesl)*{damp}
+.meas tran fin FIND V(vin) AT=31u
+.end

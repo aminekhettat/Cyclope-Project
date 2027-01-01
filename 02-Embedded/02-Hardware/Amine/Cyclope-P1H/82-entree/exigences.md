@@ -1,0 +1,3 @@
+# H82 · Réception de l’entrée de puissance
+
+F1, F2, F7, F9. Maintenir les protections existantes. Vérifier D5, C36, les entrées de U2 et le courant demandé à la source avant de modifier le témoin. Examiner 5,5 V et les défauts de 9 et 20 V de H66, y compris les pentes au branchement et au retour. Comparer à nombre de composants constant puis avec une résistance série sur C36 uniquement. La protection de la prise doit rester en amont du fusible électronique. Distinguer fonctionnement recommandé, survie, et conformité IEC du produit. Aucun scénario exploratoire ne définit à lui seul un essai normatif.

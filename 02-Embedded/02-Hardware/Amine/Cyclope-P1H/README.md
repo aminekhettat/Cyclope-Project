@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H82 · Protection de la prise, surtensions et appel de courant](82-entree/README.md)
+
 [H81 · Accès J2 et J3, prise captive et masse](81-prise/README.md)
 
 [H80 · Reprise de charge, protection D5 et défauts verrouillés](80-reprise/README.md)

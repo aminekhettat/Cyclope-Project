@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H82 · Chaîne amont USB](../82-entree/exigences.md)** · Vérifier simultanément D5, C36, les pentes sur IN et les deux entrées de commande de U2 avant validation des protections.
+
 **[A81 · Réception mécanique](../81-prise/exigences.md)** · Vérifier séparément la prise, la pression de branchement, le retrait et la fermeture sur la même face, dissipateur fixé. Inclure les accessoires captifs dans M50.
 
 **[H80 · Essais de reprise](../80-reprise/essais.csv)** · Vérifier séparément la perte de présence, la descente de EN/UVLO, la reprise de charge et le maintien en veille. Qualifier les composants avant U2 pour chaque profil de défaut retenu.

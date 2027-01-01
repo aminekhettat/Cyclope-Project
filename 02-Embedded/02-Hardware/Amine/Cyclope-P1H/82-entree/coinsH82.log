@@ -1,0 +1,154 @@
+LTspice 26.2.1 for Windows
+Circuit: coinsH82.cir
+Start Time: Fri Jan  1 02:40:16 2027
+Options:method=gear reltol=.0001
+
+.step pick=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+reltol = 0.0001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step pick=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step pick=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step pick=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step pick=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step pick=5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step pick=6
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step pick=7
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step pick=8
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step pick=9
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step pick=10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step pick=11
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+coinsH82.cir
+
+
+Measurement: peak
+  step	MAX(V(vin))	FROM	TO
+     1	5.86502122879	0	2.8e-05
+     2	8.28272342682	0	2.8e-05
+     3	5.86502122879	0	2.8e-05
+     4	8.28272342682	0	2.8e-05
+     5	5.86502122879	0	2.8e-05
+     6	8.28272342682	0	2.8e-05
+     7	22.3429393768	0	2.8e-05
+     8	24.7452907562	0	2.8e-05
+     9	22.3429393768	0	2.8e-05
+    10	26.0225372314	0	2.8e-05
+    11	22.3429393768	0	2.8e-05
+    12	27.6916561127	0	2.8e-05
+
+Measurement: low
+  step	MIN(V(vin))	FROM	TO
+     1	4.97064781189	1.4e-05	2.8e-05
+     2	4.92442798615	1.4e-05	2.8e-05
+     3	4.97064781189	1.4e-05	2.8e-05
+     4	4.92442798615	1.4e-05	2.8e-05
+     5	4.97064781189	1.4e-05	2.8e-05
+     6	4.92442798615	1.4e-05	2.8e-05
+     7	3.24260902405	1.4e-05	2.8e-05
+     8	-3.61295795441	1.4e-05	2.8e-05
+     9	3.24260902405	1.4e-05	2.8e-05
+    10	-3.52003526688	1.4e-05	2.8e-05
+    11	3.24260902405	1.4e-05	2.8e-05
+    12	-3.45331168175	1.4e-05	2.8e-05
+
+Measurement: cap
+  step	MAX(V(c))	FROM	TO
+     1	5.28775787354	0	2.8e-05
+     2	8.11051273346	0	2.8e-05
+     3	5.28775787354	0	2.8e-05
+     4	8.11051273346	0	2.8e-05
+     5	5.28775787354	0	2.8e-05
+     6	8.11051273346	0	2.8e-05
+     7	20.1438388824	0	2.8e-05
+     8	24.6828727722	0	2.8e-05
+     9	20.1438388824	0	2.8e-05
+    10	25.9451541901	0	2.8e-05
+    11	20.1438388824	0	2.8e-05
+    12	27.5943870544	0	2.8e-05
+
+Measurement: en
+  step	MAX(V(uv))	FROM	TO
+     1	1.67397260666	0	2.8e-05
+     2	2.37200188637	0	2.8e-05
+     3	1.67397260666	0	2.8e-05
+     4	2.37200188637	0	2.8e-05
+     5	1.67397260666	0	2.8e-05
+     6	2.37200188637	0	2.8e-05
+     7	6.37703895569	0	2.8e-05
+     8	7.09023046494	0	2.8e-05
+     9	6.37703895569	0	2.8e-05
+    10	7.45617675781	0	2.8e-05
+    11	6.37703895569	0	2.8e-05
+    12	7.93439817429	0	2.8e-05
+
+Measurement: over
+  step	MAX(V(ov))	FROM	TO
+     1	1.3118377924	0	2.8e-05
+     2	1.85310947895	0	2.8e-05
+     3	1.3118377924	0	2.8e-05
+     4	1.85310947895	0	2.8e-05
+     5	1.3118377924	0	2.8e-05
+     6	1.85310947895	0	2.8e-05
+     7	4.99747753143	0	2.8e-05
+     8	5.53660917282	0	2.8e-05
+     9	4.99747753143	0	2.8e-05
+    10	5.82238388062	0	2.8e-05
+    11	4.99747753143	0	2.8e-05
+    12	6.19583749771	0	2.8e-05
+
+Measurement: amp
+  step	MAX(I(Lcab))	FROM	TO
+     1	3.12484931946	0	2.8e-05
+     2	1.33294808865	0	2.8e-05
+     3	3.12484931946	0	2.8e-05
+     4	1.33294808865	0	2.8e-05
+     5	3.12484931946	0	2.8e-05
+     6	1.33294808865	0	2.8e-05
+     7	11.9041929245	0	2.8e-05
+     8	5.07789754868	0	2.8e-05
+     9	11.9041929245	0	2.8e-05
+    10	5.07789754868	0	2.8e-05
+    11	11.9041929245	0	2.8e-05
+    12	5.07789754868	0	2.8e-05
+
+Total elapsed time: 83.322 seconds.

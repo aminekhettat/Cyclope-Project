@@ -1,0 +1,28 @@
+* LTspice separate test: normal 5.25 V and fault 20 V, 3 TVS estimates, 2 cable endpoints
+.step param pick 0 11 1
+.param sup=if(pick>5,20,5.25) lc=if(mod(pick,2)>.5,2u,100n)
+.param knee=table(mod(pick,6),0,24.6,1,24.6,2,25.9,3,25.9,4,27.6,5,27.6)
+.param edge=100n cc=220n damp=1
+Vgen src 0 PWL(0 0 1u 0 {1u+edge} {sup} 14u {sup} {14u+edge} 5 28u 5)
+Rcab src a .12
+Lcab a vin {lc}
+Rcor vin b {.02+damp}
+Lesl b c 1n
+C36 c 0 {cc}
+Btv vin 0 I=max(0,(V(vin)-knee)/.05)
+R4 vin uv 24.9k
+R16 uv 0 10k
+Cuv uv 0 5p
+R17 vin ov 10.2k
+R18 ov 0 2.94k
+Cov ov 0 5p
+.options method=gear reltol=.0001
+.save V(vin) V(c) V(uv) V(ov) I(Lcab)
+.tran 0 28u 0 5n
+.meas tran peak MAX V(vin)
+.meas tran low MIN V(vin) FROM 14u TO 28u
+.meas tran cap MAX V(c)
+.meas tran en MAX V(uv)
+.meas tran over MAX V(ov)
+.meas tran amp MAX I(Lcab)
+.end

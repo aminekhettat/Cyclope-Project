@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H82-1;F1;82-entree/AMDEC.csv;TVS haute tension inactive sur oscillation de faible amplitude;Bloquant
+H82-2;F2;82-entree/AMDEC.csv;EN/UVLO au-dessus de 6,5 V avant déclenchement de la TVS;Bloquant
+H82-3;F5;82-entree/AMDEC.csv;Résistance d’amortissement hors tenue impulsionnelle;Ouvert
+H82-4;F7;82-entree/AMDEC.csv;Décharge retardée par augmentation de C36;Bloquant
+H82-5;F9;82-entree/AMDEC.csv;TVS DRV placée au centre initial de D5;Bloquant
 H81-1;F1;81-prise/AMDEC.csv;Effort décentré sur ACH;Bloquant
 H81-2;F3;81-prise/AMDEC.csv;Nappe non compatible avec le verrou FH12;Bloquant
 H81-3;F6;81-prise/AMDEC.csv;Tirette pincée ou dépassant le budget de masse;Ouvert

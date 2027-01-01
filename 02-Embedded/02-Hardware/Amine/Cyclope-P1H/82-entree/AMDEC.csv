@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F1;TVS haute tension inactive sur oscillation de faible amplitude;Coupure de charge ou surcontrainte de pente à la prise;Mesurer sur J1 et IN au branchement sous source limitée et sous rebonds;Bloquant
+F2;EN/UVLO au-dessus de 6,5 V avant déclenchement de la TVS;Dommage de U2 et perte de la protection aval;Revoir les deux ponts et qualifier la plage avec le fabricant, vérifier indépendance en panne simple;Bloquant
+F5;Résistance d’amortissement hors tenue impulsionnelle;Dérive ou perte de filtrage;Qualifier énergie répétée et température en 0402 à 1206 sur valeur effective de C36;Ouvert
+F7;Décharge retardée par augmentation de C36;Présence USB erronée ou défaut encore verrouillé;Rejouer les retraits H80, vérifier USB_PRESENT, EN et absence de démarrage fonctionnel;Bloquant
+F9;TVS DRV placée au centre initial de D5;Interférence avec D3 et boucle ESD allongée;Replacer près de J1, vérifier retour de masse et DRC sur empreinte fabricant;Bloquant
