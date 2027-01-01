@@ -14,6 +14,8 @@ class Dates {
 public:
     auto etat() const{return rails.etat;}
     auto erreur() const{return rails.erreur;}
+    template<class Banc> bool armer(Banc& b,std::uint64_t t){return rails.armer(b,t);}
+    template<class Banc> bool eteindre(Banc& b){return rails.eteindre(b);}
     template<class Banc> void observer(Banc& b,const h168::Lecture& v,bool demande=false){
         using namespace h168;
         const Etat avant=etat();

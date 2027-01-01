@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H190 · Cycle B1, armement et coupure caméra](190-cycle/README.md)
+
 [H189 · Datation des commandes et ordre des voies caméra](189-dates/README.md)
 
 [H188 · Résistance critique du retour numérique J2.10](188-contact/README.md)
