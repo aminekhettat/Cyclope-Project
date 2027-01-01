@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H97 · Marge vidéo et découplage au capteur](97-pointe/README.md)
+
 [H96 · Perte des rails et réarmement caméra](96-inhibition/README.md)
 
 [H95 · Vidéo et horloge en trois boîtiers](95-video/README.md)

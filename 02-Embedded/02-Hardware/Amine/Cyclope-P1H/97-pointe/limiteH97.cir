@@ -1,0 +1,151 @@
+* H97 test limiting resistance per conductor, weak regulated input
+.subckt rail io11 dg15 av4 ag2 dv10 params: r=.04 io=.0128 ll=5n cc=1u
+.param mode=0 a=.035 d=.08
+Vref vin 0 2.716
+Roi vin i .25
+Roa vin a0 .25
+Coi i 0 1u Rser=10m
+Coa a0 0 1u Rser=10m
+Vd d0 0 1.47276
+Ri i i1 {r+.175}
+Ra a0 a1 {r+.175}
+Rd d0 d1 {r}
+Li i1 io11 {ll} Rser=0
+La a1 av4 {ll} Rser=0
+Ld d1 dv10 {ll} Rser=0
+Rg dg1 0 {if(mode==2,1,r)}
+Rga ag1 0 {if(mode==3,1,r)}
+Lg dg15 dg1 {ll} Rser=0
+Lga ag2 ag1 {ll} Rser=0
+Rjoin ag2 dg15 {if(mode==1,.01,1Meg)}
+Ci io11 dg15 {cc} Rser=.02
+Ca av4 ag2 {cc} Rser=.02
+Cd dv10 dg15 {cc} Rser=.02
+Ii io11 dg15 PULSE(1m {io} 1u 100n 100n 6u 20u)
+Ia av4 ag2 PULSE(1m {a} 1u 100n 100n 6u 20u)
+Id dv10 dg15 PULSE(1m {d} 1u 100n 100n 6u 20u)
+
+.ends rail
+Xn000 in000 gn000 an000 bn000 dn000 rail r=0.04 io=0.0128 ll=5n cc=1u
+.save V(in000) V(gn000) V(an000) V(bn000) V(dn000)
+.meas tran in000 MIN V(in000,gn000)
+.meas tran an000 MIN V(an000,bn000)
+.meas tran dn000 MIN V(dn000,gn000)
+.meas tran sn000 FIND V(in000,gn000) AT=7u
+Xn001 in001 gn001 an001 bn001 dn001 rail r=0.05 io=0.0128 ll=5n cc=1u
+.save V(in001) V(gn001) V(an001) V(bn001) V(dn001)
+.meas tran in001 MIN V(in001,gn001)
+.meas tran an001 MIN V(an001,bn001)
+.meas tran dn001 MIN V(dn001,gn001)
+.meas tran sn001 FIND V(in001,gn001) AT=7u
+Xn002 in002 gn002 an002 bn002 dn002 rail r=0.075 io=0.0128 ll=5n cc=1u
+.save V(in002) V(gn002) V(an002) V(bn002) V(dn002)
+.meas tran in002 MIN V(in002,gn002)
+.meas tran an002 MIN V(an002,bn002)
+.meas tran dn002 MIN V(dn002,gn002)
+.meas tran sn002 FIND V(in002,gn002) AT=7u
+Xn003 in003 gn003 an003 bn003 dn003 rail r=0.1 io=0.0128 ll=5n cc=1u
+.save V(in003) V(gn003) V(an003) V(bn003) V(dn003)
+.meas tran in003 MIN V(in003,gn003)
+.meas tran an003 MIN V(an003,bn003)
+.meas tran dn003 MIN V(dn003,gn003)
+.meas tran sn003 FIND V(in003,gn003) AT=7u
+Xn004 in004 gn004 an004 bn004 dn004 rail r=0.147106 io=0.0128 ll=5n cc=1u
+.save V(in004) V(gn004) V(an004) V(bn004) V(dn004)
+.meas tran in004 MIN V(in004,gn004)
+.meas tran an004 MIN V(an004,bn004)
+.meas tran dn004 MIN V(dn004,gn004)
+.meas tran sn004 FIND V(in004,gn004) AT=7u
+Xn010 in010 gn010 an010 bn010 dn010 rail r=0.04 io=0.0128 ll=25n cc=100n
+.save V(in010) V(gn010) V(an010) V(bn010) V(dn010)
+.meas tran in010 MIN V(in010,gn010)
+.meas tran an010 MIN V(an010,bn010)
+.meas tran dn010 MIN V(dn010,gn010)
+.meas tran sn010 FIND V(in010,gn010) AT=7u
+Xn011 in011 gn011 an011 bn011 dn011 rail r=0.05 io=0.0128 ll=25n cc=100n
+.save V(in011) V(gn011) V(an011) V(bn011) V(dn011)
+.meas tran in011 MIN V(in011,gn011)
+.meas tran an011 MIN V(an011,bn011)
+.meas tran dn011 MIN V(dn011,gn011)
+.meas tran sn011 FIND V(in011,gn011) AT=7u
+Xn012 in012 gn012 an012 bn012 dn012 rail r=0.075 io=0.0128 ll=25n cc=100n
+.save V(in012) V(gn012) V(an012) V(bn012) V(dn012)
+.meas tran in012 MIN V(in012,gn012)
+.meas tran an012 MIN V(an012,bn012)
+.meas tran dn012 MIN V(dn012,gn012)
+.meas tran sn012 FIND V(in012,gn012) AT=7u
+Xn013 in013 gn013 an013 bn013 dn013 rail r=0.1 io=0.0128 ll=25n cc=100n
+.save V(in013) V(gn013) V(an013) V(bn013) V(dn013)
+.meas tran in013 MIN V(in013,gn013)
+.meas tran an013 MIN V(an013,bn013)
+.meas tran dn013 MIN V(dn013,gn013)
+.meas tran sn013 FIND V(in013,gn013) AT=7u
+Xn014 in014 gn014 an014 bn014 dn014 rail r=0.147106 io=0.0128 ll=25n cc=100n
+.save V(in014) V(gn014) V(an014) V(bn014) V(dn014)
+.meas tran in014 MIN V(in014,gn014)
+.meas tran an014 MIN V(an014,bn014)
+.meas tran dn014 MIN V(dn014,gn014)
+.meas tran sn014 FIND V(in014,gn014) AT=7u
+Xn100 in100 gn100 an100 bn100 dn100 rail r=0.04 io=0.016 ll=5n cc=1u
+.save V(in100) V(gn100) V(an100) V(bn100) V(dn100)
+.meas tran in100 MIN V(in100,gn100)
+.meas tran an100 MIN V(an100,bn100)
+.meas tran dn100 MIN V(dn100,gn100)
+.meas tran sn100 FIND V(in100,gn100) AT=7u
+Xn101 in101 gn101 an101 bn101 dn101 rail r=0.05 io=0.016 ll=5n cc=1u
+.save V(in101) V(gn101) V(an101) V(bn101) V(dn101)
+.meas tran in101 MIN V(in101,gn101)
+.meas tran an101 MIN V(an101,bn101)
+.meas tran dn101 MIN V(dn101,gn101)
+.meas tran sn101 FIND V(in101,gn101) AT=7u
+Xn102 in102 gn102 an102 bn102 dn102 rail r=0.075 io=0.016 ll=5n cc=1u
+.save V(in102) V(gn102) V(an102) V(bn102) V(dn102)
+.meas tran in102 MIN V(in102,gn102)
+.meas tran an102 MIN V(an102,bn102)
+.meas tran dn102 MIN V(dn102,gn102)
+.meas tran sn102 FIND V(in102,gn102) AT=7u
+Xn103 in103 gn103 an103 bn103 dn103 rail r=0.1 io=0.016 ll=5n cc=1u
+.save V(in103) V(gn103) V(an103) V(bn103) V(dn103)
+.meas tran in103 MIN V(in103,gn103)
+.meas tran an103 MIN V(an103,bn103)
+.meas tran dn103 MIN V(dn103,gn103)
+.meas tran sn103 FIND V(in103,gn103) AT=7u
+Xn104 in104 gn104 an104 bn104 dn104 rail r=0.147106 io=0.016 ll=5n cc=1u
+.save V(in104) V(gn104) V(an104) V(bn104) V(dn104)
+.meas tran in104 MIN V(in104,gn104)
+.meas tran an104 MIN V(an104,bn104)
+.meas tran dn104 MIN V(dn104,gn104)
+.meas tran sn104 FIND V(in104,gn104) AT=7u
+Xn110 in110 gn110 an110 bn110 dn110 rail r=0.04 io=0.016 ll=25n cc=100n
+.save V(in110) V(gn110) V(an110) V(bn110) V(dn110)
+.meas tran in110 MIN V(in110,gn110)
+.meas tran an110 MIN V(an110,bn110)
+.meas tran dn110 MIN V(dn110,gn110)
+.meas tran sn110 FIND V(in110,gn110) AT=7u
+Xn111 in111 gn111 an111 bn111 dn111 rail r=0.05 io=0.016 ll=25n cc=100n
+.save V(in111) V(gn111) V(an111) V(bn111) V(dn111)
+.meas tran in111 MIN V(in111,gn111)
+.meas tran an111 MIN V(an111,bn111)
+.meas tran dn111 MIN V(dn111,gn111)
+.meas tran sn111 FIND V(in111,gn111) AT=7u
+Xn112 in112 gn112 an112 bn112 dn112 rail r=0.075 io=0.016 ll=25n cc=100n
+.save V(in112) V(gn112) V(an112) V(bn112) V(dn112)
+.meas tran in112 MIN V(in112,gn112)
+.meas tran an112 MIN V(an112,bn112)
+.meas tran dn112 MIN V(dn112,gn112)
+.meas tran sn112 FIND V(in112,gn112) AT=7u
+Xn113 in113 gn113 an113 bn113 dn113 rail r=0.1 io=0.016 ll=25n cc=100n
+.save V(in113) V(gn113) V(an113) V(bn113) V(dn113)
+.meas tran in113 MIN V(in113,gn113)
+.meas tran an113 MIN V(an113,bn113)
+.meas tran dn113 MIN V(dn113,gn113)
+.meas tran sn113 FIND V(in113,gn113) AT=7u
+Xn114 in114 gn114 an114 bn114 dn114 rail r=0.147106 io=0.016 ll=25n cc=100n
+.save V(in114) V(gn114) V(an114) V(bn114) V(dn114)
+.meas tran in114 MIN V(in114,gn114)
+.meas tran an114 MIN V(an114,bn114)
+.meas tran dn114 MIN V(dn114,gn114)
+.meas tran sn114 FIND V(in114,gn114) AT=7u
+.options reltol=.0001
+.tran 0 12u 0 5n
+.end

@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H97 · Réception du module caméra](../97-pointe/README.md)** · Vérifier les capacités effectives près du capteur et les impédances aller et retour avec J2 verrouillé. Répéter après vibrations. Mesurer les deux extrémités de la nappe.
+
 **[H96 · Réarmement caméra](../96-inhibition/README.md)** · Vérifier la perte de chaque rail indépendamment de sa commande. Maintenir l’inhibition au retour de tension et contrôler les impulsions parasites. La lecture logique seule ne qualifie pas les rails.
 
 **[H95 · Isolation vidéo](../95-video/README.md)** · Préserver le retour actif au niveau bas de XCLK en cas de défaut. Toute substitution doit démontrer la maîtrise des impulsions et des retours hors tension.

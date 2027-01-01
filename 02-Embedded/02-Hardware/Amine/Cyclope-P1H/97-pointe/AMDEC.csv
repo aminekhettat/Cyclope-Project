@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;Capacité forte sur le PCB et insuffisante au capteur;Creux IO et cœur malgré une mesure correcte en amont;Obtenir le découplage effectif du module et mesurer aux deux bouts de la nappe;Ouvert
+F4;VOH sous charge limité à 90 % de DOVDD;Erreur de lecture malgré réduction de la pointe;Mesurer les onze lignes à la retombée du courant et caractériser le minimum par température;Ouvert
+F7;Impédance des contacts après vibrations;Franchissement intermittent du seuil de 2,7 V;Mesurer la boucle avec connecteur verrouillé avant et après sollicitation;Ouvert
+F9;Pointe de courant simultanée avec acquisition;Perte de la réserve vidéo;Enregistrer le courant total et les transitions radio sans supposer la limite de 400 mA;Ouvert
+F18;Comparaison directe de deux solveurs différents;Gain surestimé;Confronter les deux régimes sous méthode commune et corréler sur charge instrumentée;Ouvert
