@@ -76,3 +76,19 @@ BOARD=KiCad/Cyclope.kicad_pcb H='0.16 0.08 0.04 0.025' python3 cuivre4.py Bat156
 | 0,11 mm, 0,25 mm | 0,13 mm | ESP_EN et DOVDD |
 
 Une paire représente 0,63 % des 319 vias. Le détour ESP_EN exigerait un retrait inférieur à l’objectif de 0,30 mm. DOVDD exigerait un jeu inférieur à 0,15 mm dans cette recherche. Les deux options réduiraient les marges, sans preuve concernant les retours ou la séquence caméra. Conserver provisoirement les 319 vias, dont 68 de masse et 28 de V33. Gain retenu de 0 %. Ce résultat est local et ne constitue pas un minimum global. Les risques supplémentaires figurent dans l’[AMDEC](AMDEC.csv). Reproduire avec `python3 detours.py` puis `python3 passages.py`.
+
+## Résistances de distribution et retours
+
+Les [28 extractions](Convergence.csv) couvrent les [pistes et rails](Lignes.csv), les [retours](Retour.csv), le [plan V33](Plan33.csv), le [raffinement de la bobine](FinLX.csv) et les deux trajets BAT. Les réseaux autres que BAT sont communs aux deux cartes sous l’hypothèse de géométrie inchangée contrôlée par [parite.py](parite.py). Les contacts regroupés se partagent également le courant imposé. La répartition réelle entre contacts d’un connecteur devra être mesurée. Chaque ligne représente un essai isolé de 1 A. Les résistances d’un réseau partagé ne s’additionnent pas entre charges.
+
+| Boucle à 20 °C | Aller en mΩ | Retour en mΩ | Total cuivre en mΩ |
+|---|---:|---:|---:|
+| Batterie H155 | 66,872 | 12,288 | 79,160 |
+| Batterie H156 | 62,277 | 12,288 | 74,565 |
+| J1 vers U1 via U2, hors U2 | 21,844 + 32,524 | 9,806 | 64,174 |
+| U1.34 vers U3.10 | 36,901 | 17,324 | 54,225 |
+| U3.6 vers U4.2 | 51,754 | 9,462 | 61,216 |
+
+Le gain sur la boucle BAT est de 5,80 %. Au retour, le courant est injecté sur la plage exposée de U1, sans modèle interne de partage avec U1.3. Les 68 vias GND de la carte ne représentent pas 68 branches équivalentes. Le modèle trouve notamment un tronçon de tube portant le courant unitaire entier. GND a convergé sur trois maillages jusqu’à 102 501 nœuds. Pour tous les essais, le dernier écart relatif est inférieur à 0,86 %. Cette variation ne borne pas les incertitudes physiques. Les essais LX ne décrivent que la composante résistive continue.
+
+Après les deux calculs BAT, lancer `bash suite.sh` en série. Les résultats GND enregistrés ont été obtenus avec l’ordre de factorisation initial MMD_AT_PLUS_A. Le script utilise désormais COLAMD pour réduire le coût du remplissage de la matrice. La validation vérifie la conservation du courant et de la puissance indépendamment de l’ordre.

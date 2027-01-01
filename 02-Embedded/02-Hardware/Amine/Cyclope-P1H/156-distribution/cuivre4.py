@@ -118,7 +118,7 @@ def analyse(b,net,tests,h,thick=(35,18,18,35),plating=18):
  # Une référence arbitraire par îlot. Aucun courant autorisé entre îlots.
  anchors=np.unique(cc,return_index=True)[1]
  keep=np.ones(count,bool);keep[anchors]=False
- lu=splu(M[keep][:,keep],permc_spec='MMD_AT_PLUS_A')
+ lu=splu(M[keep][:,keep],permc_spec='COLAMD',diag_pivot_thresh=0,options={'SymmetricMode':True})
  for label,source,sink in tests:
   I=np.zeros(count)
   for sign,names in ((1,source.split()),(-1,sink.split())):
