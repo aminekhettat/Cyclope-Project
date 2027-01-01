@@ -14,3 +14,4 @@ python3 cpu.py comparaison python3 comparer.py
 python3 lancer.py elargi
 python3 cpu.py lecture-bis python3 lecture.py elargi
 python3 cpu.py fenetre-bis python3 fenetre.py elargi
+python3 cpu.py cadence python3 cadence.py
