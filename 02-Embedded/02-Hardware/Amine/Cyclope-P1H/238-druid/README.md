@@ -40,3 +40,9 @@ Les modules installés ont été inspectés localement. JLCPCB Tools version 202
 ### Lecture des rapports
 
 Le [tableau des huit cartes](Profils.csv) contient les empreintes exactes des PCB, les compteurs par profil et les trois contrôles de connectivité et de cohérence. Le [classement](Classement.csv) distingue avertissements et erreurs. Le [détail des isolements](Isolements.csv) donne les deux objets en cause et leurs coordonnées. Sous PCBWay, 43 écarts concernent les trous de vias face aux pistes et six les trous métallisés de pastilles face aux pistes. Le [registre des risques](AMDEC.csv) conserve les observations ouvertes. Contrôler les rapports par `python3 cpu.py synthese python3 synthese.py`.
+
+## Test de préparation de l’assemblage
+
+Le [contrôle de pose](Assemblage.csv) utilise l’export local KiCad 9.0.8 en millimètres, sur les deux faces avec exclusion DNP. Les huit cartes donnent les 135 références CMS de la nomenclature, aucune en trop, sans R33 ni les 30 points de test. [Écarts des centroïdes](Pose.csv). Les faces et les rotations de l’export ne changent pas. La coordonnée Y est signée selon la convention de l’export. Aucune validation des rotations de la machine de pose ou du stock fournisseur. Les fichiers de pose temporaires ont été supprimés par le lanceur.
+
+La [mesure du masque](Masque.csv) reproduit H230 sur les 168 textes. Le repère C19 passe de 0,150666 mm par rapport à C17.2 à 0,143661 mm par rapport à C17.1 sur H237-B et D. Ces deux copies ont 74 textes sous 0,150 mm contre 73 pour les six autres. Leur DRC initial identique ne garantit donc pas la même marge d’assemblage. Le minimum général reste 0,073232 mm. Reproduire par `python3 cpu.py assemblage python3 assemblage.py`. Aucun module fournisseur utilisé.

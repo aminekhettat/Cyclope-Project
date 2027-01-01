@@ -44,3 +44,5 @@ Les [boucles](Boucles.csv) reprennent la méthode H233. En demi-capacité sur fr
 Le [contrôle du cuivre](Cuivres.csv) compare les polygones normalisés de chaque couche et les pastilles. Les matrices identiques réutilisent H232 ou la première copie correspondante. Les différences ont déclenché 16 extractions pour les deux hypothèses de cuivre. Le [journal](ChargeCPU.csv) trace les reprises et les suspensions. Après le premier lot, le lien temporaire des dépendances a bloqué le nettoyage jetable. Le répertoire propre à ce lot a été vérifié et nettoyé. La reproduction utilise une copie des dépendances.
 
 Pour chaque lettre, utiliser `python3 cpu.py boucles-A python3 boucles.py A` en remplaçant A par la lettre voulue. Puis `bash extraction.sh` et `python3 cpu.py comparaison python3 comparer.py`. Les tests des profils Druid sont traités à part dans H238.
+
+Le [contrôle de pose H238](../238-druid/Assemblage.csv) confirme les 135 CMS. B et D font passer la distance minimale du repère C19 au vernis de 0,150666 à 0,143661 mm. Cette régression conforte le maintien de H227.
