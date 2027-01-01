@@ -5,6 +5,7 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
+ 'H147':('147-armn','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Liaisons.csv','TrajetsRUN.csv','Horloge.csv','armnH147.log','armnH147.cir','PWROK.csv','Flottant.csv','pwrokH146.log','flottantH146.log','pwrokH146.cir','flottantH146.cir','AccesTP.csv','Retours.csv','Branche.csv','armH144.log','armH144.cir','TransitoiresARM.csv','armH143.log','armH143.cir','TransitoiresMR.csv','clrH142.log','clrH142.cir','Proximite.csv','Voisinage.csv','Pont.csv','ViasV33.csv','Video.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv','Charge.csv','SCCB.csv','sccbH138.cir','sccbH138.log'),
  'H146':('146-pwrok','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Liaisons.csv','TrajetsRUN.csv','PWROK.csv','Flottant.csv','pwrokH146.log','flottantH146.log','pwrokH146.cir','flottantH146.cir','AccesTP.csv','Retours.csv','Branche.csv','armH144.log','armH144.cir','TransitoiresARM.csv','armH143.log','armH143.cir','TransitoiresMR.csv','clrH142.log','clrH142.cir','Proximite.csv','Voisinage.csv','Pont.csv','ViasV33.csv','Video.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv','Charge.csv','SCCB.csv','sccbH138.cir','sccbH138.log'),
  'H145':('145-charge','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Liaisons.csv','TrajetsRUN.csv','AccesTP.csv','Retours.csv','Branche.csv','armH144.log','armH144.cir','TransitoiresARM.csv','armH143.log','armH143.cir','TransitoiresMR.csv','clrH142.log','clrH142.cir','Proximite.csv','Voisinage.csv','Pont.csv','ViasV33.csv','Video.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv','Charge.csv','SCCB.csv','sccbH138.cir','sccbH138.log'),
  'H144':('144-r112','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Liaisons.csv','TrajetsRUN.csv','Retours.csv','Branche.csv','armH144.log','armH144.cir','TransitoiresARM.csv','armH143.log','armH143.cir','TransitoiresMR.csv','clrH142.log','clrH142.cir','Proximite.csv','Voisinage.csv','Pont.csv','ViasV33.csv','Video.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv','Charge.csv','SCCB.csv','sccbH138.cir','sccbH138.log'),
@@ -189,6 +190,7 @@ for n in range(1,19):
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H144'
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H145'
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H146'
+ if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H147'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]
 for label,(folder,*files) in mapping.items():

@@ -1,0 +1,142 @@
+LTspice 26.2.1 for Windows
+Circuit: Z:\home\akhettat\Documents\Projects\Cyclope-BG\02-Embedded\02-Hardware\Amine\Cyclope-P1H\142-clr2\clrH142.cir
+Start Time: Fri Jan  1 12:10:34 2027
+Options:plotwinsize=0 reltol=0.00001
+
+.step cm=1e-13 cl=5e-12 tf=5e-10
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 1e-05
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=5e-13 cl=5e-12 tf=5e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-12 cl=5e-12 tf=5e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-12 cl=5e-12 tf=5e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-13 cl=1e-11 tf=5e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=5e-13 cl=1e-11 tf=5e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-12 cl=1e-11 tf=5e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-12 cl=1e-11 tf=5e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-13 cl=2e-11 tf=5e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=5e-13 cl=2e-11 tf=5e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-12 cl=2e-11 tf=5e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-12 cl=2e-11 tf=5e-10
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-13 cl=5e-12 tf=5e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=5e-13 cl=5e-12 tf=5e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-12 cl=5e-12 tf=5e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-12 cl=5e-12 tf=5e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-13 cl=1e-11 tf=5e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=5e-13 cl=1e-11 tf=5e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-12 cl=1e-11 tf=5e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-12 cl=1e-11 tf=5e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-13 cl=2e-11 tf=5e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=5e-13 cl=2e-11 tf=5e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-12 cl=2e-11 tf=5e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-12 cl=2e-11 tf=5e-09
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Z:\home\akhettat\Documents\Projects\Cyclope-BG\02-Embedded\02-Hardware\Amine\Cyclope-P1H\142-clr2\clrH142.cir
+
+
+Measurement: minimum
+  step	MIN(V(mr))	FROM	TO
+     1	3.23532581329	2e-09	1e-08
+     2	3.00013637543	2e-09	1e-08
+     3	2.75022912025	2e-09	1e-08
+     4	2.3574795723	2e-09	1e-08
+     5	3.26733469963	2e-09	1e-08
+     6	3.14289450645	2e-09	1e-08
+     7	3.00006818771	2e-09	1e-08
+     8	2.75011467934	2e-09	1e-08
+     9	3.28358411789	2e-09	1e-08
+    10	3.21952199936	2e-09	1e-08
+    11	3.14287590981	2e-09	1e-08
+    12	3.00003409386	2e-09	1e-08
+    13	3.23561024666	2e-09	1e-08
+    14	3.00135946274	2e-09	1e-08
+    15	2.75228524208	2e-09	1e-08
+    16	2.36050224304	2e-09	1e-08
+    17	3.2674074173	2e-09	1e-08
+    18	3.14323067665	2e-09	1e-08
+    19	3.00068068504	2e-09	1e-08
+    20	2.75114417076	2e-09	1e-08
+    21	3.28360247612	2e-09	1e-08
+    22	3.21961021423	2e-09	1e-08
+    23	3.1430439949	2e-09	1e-08
+    24	3.00034070015	2e-09	1e-08
+
+Measurement: late
+  step	V(mr)	at
+     1	3.29085247515	1e-06
+     2	3.25110415908	1e-06
+     3	3.19572809964	1e-06
+     4	3.07331574135	1e-06
+     5	3.28783345356	1e-06
+     6	3.23924093421	1e-06
+     7	3.17888546332	1e-06
+     8	3.06052243015	1e-06
+     9	3.29000601459	1e-06
+    10	3.25052842521	1e-06
+    11	3.20228675162	1e-06
+    12	3.10938428675	1e-06
+    13	3.2908120298	1e-06
+    14	3.25090354165	1e-06
+    15	3.19533608592	1e-06
+    16	3.07258552956	1e-06
+    17	3.2878063979	1e-06
+    18	3.23911057276	1e-06
+    19	3.17863724766	1e-06
+    20	3.06007276834	1e-06
+    21	3.28999478175	1e-06
+    22	3.25047411613	1e-06
+    23	3.20218217405	1e-06
+    24	3.10918907888	1e-06
+
+Total elapsed time: 24.222 seconds.
