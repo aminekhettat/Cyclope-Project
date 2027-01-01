@@ -92,3 +92,18 @@ Les [28 extractions](Convergence.csv) couvrent les [pistes et rails](Lignes.csv)
 Le gain sur la boucle BAT est de 5,80 %. Au retour, le courant est injecté sur la plage exposée de U1, sans modèle interne de partage avec U1.3. Les 68 vias GND de la carte ne représentent pas 68 branches équivalentes. Le modèle trouve notamment un tronçon de tube portant le courant unitaire entier. GND a convergé sur trois maillages jusqu’à 102 501 nœuds. Pour tous les essais, le dernier écart relatif est inférieur à 0,86 %. Cette variation ne borne pas les incertitudes physiques. Les essais LX ne décrivent que la composante résistive continue.
 
 Après les deux calculs BAT, lancer `bash suite.sh` en série. Les résultats GND enregistrés ont été obtenus avec l’ordre de factorisation initial MMD_AT_PLUS_A. Le script utilise désormais COLAMD pour réduire le coût du remplissage de la matrice. La validation vérifie la conservation du courant et de la puissance indépendamment de l’ordre.
+
+## Transitoires du TPS63802
+
+[Journal LTspice 26.2.1](Conversion.txt) avec chemins temporaires retirés, [circuit](conversion.cir), [résultats](Conversion.csv). Le calcul antérieur à la reprise a duré 6 135 s, quatre fils maximum déclarés. Les quatre points sont complets. Pour relire, utiliser `python3 depouiller.py`. Le script vérifie le circuit et les 68 mesures. Le lanceur [conversion.sh](conversion.sh) conserve le journal local et refuse de recalculer en présence de celui-ci ou de l’archive. Sur copie vierge sans résultats, utiliser le lanceur dans jetable.py, un cœur autorisé et priorité basse. Le modèle TI TRANS adapté de P1F est contrôlé par empreinte. Les avertissements de coefficient N des diodes limitent la confiance numérique.
+
+| Cas simulé | Pic pack en A | Pic L1 en A | VIN min en V | SYS min en V | WROOM min et max en V |
+|---|---:|---:|---:|---:|---:|
+| H155 capture et TX | 0,700 | 1,269 | 2,972 | 3,016 | 3,261 à 3,349 |
+| H156 capture et TX | 0,699 | 1,273 | 2,976 | 3,020 | 3,261 à 3,347 |
+| H155 H07 | 1,124 | 2,021 | 2,749 | 2,832 | 3,149 à 3,477 |
+| H156 H07 | 1,119 | 2,015 | 2,758 | 2,840 | 3,149 à 3,476 |
+
+Une impulsion unique de 100 µs, fronts de 5 µs, suit le démarrage à vide et une précharge de 65 mA. Capture et TX imposent 355 mA au module, 120 mA supplémentaires en sortie du convertisseur et 140 mA sur SYS. H07 concentre les 858 mA agrégés au port WROOM pour éprouver ce chemin. Le pic historique de 2,18 A dans L1 appartient à un autre essai. Les moyennes et valeurs efficaces en A portent sur le plateau de 575 à 675 µs, les pics pack et SYS sur 570 à 680 µs et L1 sur tout le calcul. Le pic pack de démarrage avant 520 µs vaut 501 mA sur H156. Les minima WROOM portent sur la prise de charge et les maxima sur son retrait. À 759 µs les quatre sorties sont revenues entre 3,293 et 3,298 V. Ce retour ne prouve ni marge de phase ni absence d’oscillation à toutes charges.
+
+Source 3,32 V, cellule 140 mΩ, protection 40, fils 20, contacts 40, power path 100. Les résistances PCB incluent leur retour une seule fois à 70 °C. Le silicium reste à 27 °C. L1 vaut 376 nH et 40 mΩ, hors cuivre LX du maillage initial, supérieur de 0,108 mΩ à 20 °C au calcul affiné. Le pont est de 280 et 49,9 kΩ. Les capacités et ESR sont des hypothèses effectives. La source ne reproduit ni seuil de coupure du pack ni logique AXP. La réserve de 3,77 mV sur SYS de H156 face à 3,016 V est calculée **avant** le trajet ALDOIN. Les seuls 140 mA dans 32,313 mΩ demandent déjà 4,52 mV en régime résistif. La caméra ne peut donc pas être garantie par ce test. Le test H07 ne sollicite pas ALDO.

@@ -1,0 +1,48 @@
+Cyclope H156 - comparison H155/H156 battery supply, H07 envelope and split camera burst
+.include TPS63802_TRANS.LIB
+.step param test list 0 1 2 3
+.param old=if(mod(test,2)<.5,1,0) stress=if(test>1,1,0)
+.param k=1.1965 rb=if(old,66.871914m,62.276972m)
+.param source=3.32 cell=140m pcm=40m leads=20m contacts=40m pmic=100m
+Vbat cell 0 {source}
+Rpack cell plug {cell+pcm+leads+contacts}
+Rbat plug bat {k*(rb+12.28829m)}
+Raxp bat sys {pmic}
+Csys sys 0 18u Rser=12m
+Rsys sys vin {k*(36.900895m+17.324456m)}
+Cin vin 0 10u Rser=8m
+Ven en 0 PWL(0 0 5u 0 5.2u 2.7)
+Xreg 0 en fb 0 sw1 sw2 0 pg vin out TPS63802_TRANS
+L1 sw1 sw2 376n Rser={40m+k*(1.47527m+1.461689m)}
+Rtop out fb 280k
+Rbot fb 0 49.9k
+Rpg out pg 100k
+Cout out 0 12u Rser=15m
+Rdist out esp {k*(51.754196m+9.461839m)}
+Cmc esp 0 4u Rser=20m
+Vburst burst 0 PWL(0 0 570u 0 575u 1 675u 1 680u 0 760u 0)
+Vidle idle 0 PWL(0 0 520u 0 525u .065)
+Bcpu esp 0 I=(V(idle)+V(burst)*if(stress,.793,.290))*limit(V(esp)/2.8,0,1)
+Bcore out 0 I=V(burst)*if(stress,0,.120)
+Bldo sys 0 I=V(burst)*if(stress,0,.140)
+.options method=trap reltol=.002 trtol=7 numdgt=7
+.tran 0 760u 0 25n
+.save V(vin) V(bat) V(sys) V(out) V(esp) V(pg) I(L1) I(Vbat) I(Rsys)
+.meas tran startup MAX (-I(Vbat)) FROM 0 TO 520u
+.meas tran creux MIN V(esp) FROM 570u TO 675u
+.meas tran vinbas MIN V(vin) FROM 570u TO 675u
+.meas tran batbas MIN V(bat) FROM 570u TO 675u
+.meas tran sysbas MIN V(sys) FROM 570u TO 675u
+.meas tran bobine MAX I(L1)
+.meas tran ieffl RMS I(L1) FROM 575u TO 675u
+.meas tran imoyl AVG I(L1) FROM 575u TO 675u
+.meas tran picbat MAX (-I(Vbat)) FROM 570u TO 680u
+.meas tran moybat AVG (-I(Vbat)) FROM 575u TO 675u
+.meas tran effbat RMS I(Vbat) FROM 575u TO 675u
+.meas tran picsys MAX I(Rsys) FROM 570u TO 680u
+.meas tran effsys RMS I(Rsys) FROM 575u TO 675u
+.meas tran moysys AVG I(Rsys) FROM 575u TO 675u
+.meas tran haut MAX V(esp) FROM 675u TO 760u
+.meas tran fin FIND V(esp) AT 759u
+.meas tran pgmin MIN V(pg) FROM 570u TO 675u
+.end
