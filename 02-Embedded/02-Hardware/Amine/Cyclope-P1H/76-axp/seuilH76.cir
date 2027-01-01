@@ -1,0 +1,20 @@
+* AXP2101 REG23 REG81 conditional UVP, no startup mask model. 1 V = nominal FB.
+.step param d list 60 120 180 240
+.step param frac list .55 .95 1.05 1.5
+.step param level list .84 .86
+.step param prot list 0 1
+.param width={d*frac*1u}
+Vfb fb 0 PULSE(1 {level} 10u 10n 10n {width} {width+15u} 2)
+Bok ok 0 V=if(V(fb)>.85,1,0)
+Btimer 0 t I=if(V(ok)>.5,0,1u)
+Ct t 0 1n
+Rt t 0 1G
+Sreset t 0 ok 0 swx
+.model swx SW(Ron=1 Roff=1G Vt=.5)
+Btrip trip 0 V=if(V(t)>{d*1m},{prot},0)
+.tran 0 780u 0 200n
+.meas tran peak MAX V(t)
+.meas tran uvp MAX V(trip)
+.meas tran zero FIND V(t) AT={width+20u}
+.save V(fb) V(trip) V(t)
+.end
