@@ -1,0 +1,14 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F1;USB asymétrique et protection non validée;Déconnexion ou dommage;Revoir les branches et retours puis vérifier programmation carte vierge, ESD, transitoires, limitation et courant inverse;Ouvert
+F2;Chutes BAT et VSYS sous pointe;Redémarrage;Extraire les chemins chargés puis mesurer à batterie basse et émission radio;Ouvert
+F3;Rails caméra ou reset ouverts;Capteur inutilisable ou réalimenté par les entrées;Fermer la séquence et contrôler DOVDD, RESETB et courants hors tension;Ouvert
+F4;Retours et retards vidéo mal maîtrisés;Capture instable;Mesurer PCLK et données avec nappe et trois TXU aux extrêmes de tension et température;Ouvert
+F5;Interfaces thermiques non qualifiées;Température excessive;Mesurer cellule et peau avec aluminium et isolant en charge et en acquisition;Ouvert
+F6;Encombrement et masse aux tolérances;Désalignement ou inconfort;Vérifier J2 avec nappe réelle, retenue sous vibration, étanchéité et pesée complète;Ouvert
+F7;Commande des rails interrompue;Mauvais état au démarrage;Vérifier EN_CORE et ESP_EN puis veille, USB répété, appui coincé et défaut logiciel;Ouvert
+F8;Guide et boutons proches du capot;Accès tactile difficile;Essais sans vision de la pince réversible et des accès J2 et J3 sans retournement;Ouvert
+F9;Repères sur cuivre ou superposés;Erreur de maintenance;Vérifier lisibilité et marquage projet après routage;Ouvert
+F18;Autotest impossible sur carte ouverte;Diagnostic incomplet;Contrôler les TP et injecter les défauts après clôture électrique;Ouvert
+F7;Détours et discontinuité de commande;Reset parasite ou absence de démarrage;Raccourcir ESP_EN, refermer CLK2 CT1 et PWROK et observer les fronts avec USB et radio;Ouvert
+F3;SIO_C reste interrompu;Initialisation OV3660 impossible;Revoir les passages partagés avec GPIO44 et BTN3 puis contrôler les tirages et le niveau hors tension;Ouvert
+F9;Reprise de via au voisinage de SIO_D;Court-circuit vers V33 dans Z5;Variante écartée, répéter le DRC complet sur chaque nouvelle position;Ouvert
