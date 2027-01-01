@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H124 · Commandes et démarrage](124-commandes/README.md)
+
 [H123 · Départs PMIC et vidéo DVP](123-departs/README.md)
 
 [H122 · Plans et découplage caméra](122-couloirs/README.md)

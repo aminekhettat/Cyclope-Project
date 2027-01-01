@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H124 · Commandes et démarrage](../124-commandes/README.md)** · ESP_EN et SIO_D reliés, SIO_C incomplet.
+
 **[H123 · Départs et vidéo](../123-departs/README.md)** · Onze voies reliées, connexions ouvertes.
 
 **[H122 · Plans et découplage caméra](../122-couloirs/README.md)** · 75 connexions ouvertes, dont BAT et trois branches de VSYS.

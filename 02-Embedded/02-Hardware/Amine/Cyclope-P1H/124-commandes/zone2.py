@@ -1,0 +1,4 @@
+from pathlib import Path
+src=Path('base')
+s=src.read_text().replace('T V33 1 457 364 481 340 180','V V33 457 364').replace('T V33 2 423 347 487 347 180','T V33 2 423 347 447 347 180\nT V33 2 447 347 449 345 180\nT V33 2 449 345 485 345 180\nT V33 2 485 345 487 347 180').replace('T EN_CORE 1 477 357 476 356 130','T EN_CORE 1 477 357 475 355 130').replace('T EN_CORE 0 476 356','T EN_CORE 0 475 355').replace('T EN_CORE 2 494 374 476 356','T EN_CORE 2 494 374 475 355').replace('V EN_CORE 476 356','V EN_CORE 475 355')
+src.write_text(s)
