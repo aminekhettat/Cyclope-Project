@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H140 · Rappel de GPIO12](140-gpio12/README.md)
+
 [H139 · GPIO13](139-gpio13/README.md)
 
 [H138 · Bus caméra SCCB](138-sccb/README.md)

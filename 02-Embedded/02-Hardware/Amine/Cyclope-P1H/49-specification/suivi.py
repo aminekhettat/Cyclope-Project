@@ -5,6 +5,7 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
+ 'H140':('140-gpio12','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Liaisons.csv','Proximite.csv','Voisinage.csv','Pont.csv','ViasV33.csv','Video.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv','Charge.csv','SCCB.csv','sccbH138.cir','sccbH138.log'),
  'H139':('139-gpio13','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Voisinage.csv','Pont.csv','ViasV33.csv','Video.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv','Charge.csv','SCCB.csv','sccbH138.cir','sccbH138.log'),
  'H138':('138-sccb','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Voisinage.csv','Pont.csv','ViasV33.csv','Video.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv','Charge.csv','SCCB.csv','sccbH138.cir','sccbH138.log'),
  'H137':('137-veille','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Voisinage.csv','Pont.csv','ViasV33.csv','Video.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv','Veille.csv','pwdnH137.cir','pwdnH137.log'),
@@ -175,6 +176,7 @@ for n in range(1,19):
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H137'
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H138'
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H139'
+ if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H140'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]
 for label,(folder,*files) in mapping.items():

@@ -1,0 +1,72 @@
+import csv
+from pathlib import Path
+import pcbnew as k
+src=Path('../139-gpio13')
+file=Path('KiCad/Cyclope.kicad_pcb')
+b=k.LoadBoard(str(src/file))
+table=list(csv.reader(open(src/'Implantation.csv'),delimiter=';'))
+def shift(r,x,y):
+ f=b.FindFootprintByReference(r);p=f.GetPosition();p.x+=round(x*50000);p.y+=round(y*50000);f.SetPosition(p)
+ q=f.GetBoundingBox(False,False)
+ row=next(row for row in table if row[0]==r)
+ for j,u in enumerate([p.x/1e6-70,70-p.y/1e6,f.GetOrientationDegrees(),q.GetLeft()/1e6-70,q.GetRight()/1e6-70,70-q.GetBottom()/1e6,70-q.GetTop()/1e6],2):row[j]=round(u,5)
+s=(src/'pistes.txt').read_text().splitlines()
+def remove(*lines):
+ for l in lines:
+  assert s.count(l)==1,l
+  s.remove(l)
+def trace(n,z,points,w=130):
+ for (x,y),(u,v) in zip(points,points[1:]):
+  assert x==u or y==v or abs(x-u)==abs(y-v),(n,x,y,u,v)
+  s.append(f'T {n} {z} {x} {y} {u} {v} {w}')
+def via(n,x,y):s.append(f'V {n} {x} {y}')
+def drop(n,z,points,w=130):
+ for (x,y),(u,v) in zip(points,points[1:]):remove(f'T {n} {z} {x} {y} {u} {v} {w}')
+def move(n,x,y,u,v):
+ remove(f'V {n} {x} {y}')
+ via(n,u,v)
+def change(n,z,old,new,w=130):
+ drop(n,z,old,w)
+ trace(n,z,new,w)
+f=b.FindFootprintByReference('R151');f.SetOrientationDegrees(-90)
+f=b.FindFootprintByReference('C301');f.SetOrientationDegrees(-90)
+shift('R151',-3,-15)
+shift('C301',4,5)
+shift('R163',-2,0)
+shift('U301',0,-0.75)
+shift('R19',0,-3)
+shift('R27',0,-0.5)
+change('USB_DP',1,[(376,276),(347,276),(342,281),(330,281)],[(376,276),(345,276),(340,281),(330,281)])
+shift('TP14',0,-7)
+move('GND',198,362,195,388)
+drop('GND',1,[(172,339),(172,348),(198,374),(198,377)],180)
+drop('GND',1,[(198,374),(198,362)],180)
+trace('GND',1,[(172,339),(146,339),(145,338)],180)
+trace('GND',1,[(198,377),(198,385),(195,388)],180)
+move('ADC_A',276,393,270,388)
+change('ADC_A',1,[(317,378),(302,393),(276,393)],[(317,378),(304,391),(273,391),(270,388)])
+change('ADC_A',0,[(276,393),(284,385),(289,385)],[(270,388),(273,385),(289,385)])
+change('ADC_A',0,[(194,374),(194,389),(202,397),(272,397),(276,393)],[(194,374),(211,391),(217,397),(261,397),(270,388)])
+move('GND',418,362,379,362)
+drop('GND',1,[(405,378),(418,365),(418,362)],180)
+drop("GND",1,[(347,373),(347,381),(357,391),(393,391),(405,379),(405,378)],180)
+trace("GND",1,[(343,387),(362,387),(366,391),(392,391),(403,380)])
+trace("GND",1,[(362,387),(373,376),(373,368),(379,362)],180)
+change("V33",2,[(363,354),(412,354)],[(363,354),(364,353),(411,353),(412,354)],180)
+change("V33",1,[(367,371),(367,360),(362,355)],[(362,367),(362,355)],180)
+change("ESP_EN",2,[(321,354),(321,357)],[(321,354),(321,358)])
+change("ESP_EN",2,[(347,383),(321,357)],[(347,383),(346,383),(321,358)])
+move("REQ_IO",337,361,333,358)
+change("REQ_IO",2,[(352,346),(337,361)],[(352,346),(345,346),(333,358)])
+drop("REQ_IO",1,[(337,361),(339,363)])
+change("REQ_IO",1,[(343,349),(343,359),(337,365),(337,391)],[(343,349),(343,353),(335,361),(335,362),(340,367),(343,367)])
+trace("REQ_IO",1,[(333,358),(333,359),(335,361)])
+via('GPIO12',117,380)
+via('GPIO12',418,362)
+trace('GPIO12',0,[(93,379),(116,379),(117,380)])
+trace('GPIO12',0,[(418,362),(418,383),(417,384)])
+trace('GPIO12',1,[(117,380),(117,384),(124,391),(134,391),(141,384),(141,372),(152,361),(201,361),(210,370),(210,386),(221,397),(403,397),(414,386),(414,366),(418,362)])
+with open('Implantation.csv','w') as stream:csv.writer(stream,delimiter=';',lineterminator='\n').writerows(table)
+k.SaveBoard(str(file),b)
+s=[l for l in s if not l.startswith('#')]
+Path('pistes.txt').write_text('\n'.join(s)+'\n')
