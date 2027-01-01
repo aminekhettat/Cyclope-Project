@@ -39,3 +39,27 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 python3 temoins.py
 H='0.16 0.08 0.04 0.025' python3 cuivre4.py Bat.csv BAT
 ```
+
+## Première variante H156 sur copie
+
+Le [PCB KiCad](KiCad/Cyclope.kicad_pcb) garde les 166 implantations et les 319 vias. Le script [largeur.py](largeur.py) évalue la distance entre les axes BAT et les conducteurs voisins, y compris le cuivre V33 déjà rempli. Les élargissements conservent une distance calculée de 0,158 mm ou plus et se font par pas de 20 µm. Les tronçons de moins de 0,20 mm et la face avant sont préservés. La liste des [19 modifications](Elargissements.csv) donne les coordonnées KiCad en mm.
+
+| Test commun à 20 °C | H155 | H156 |
+|---|---:|---:|
+| [Résistance directe](Bat156.csv) à 25 µm de pas, mΩ | 66,872 | 62,277 |
+| Perte sur In2 à 1 A, mW | 47,402 | 45,831 |
+| Perte sur B.Cu à 1 A, mW | 15,702 | 12,678 |
+| Chute directe à 1 A, cuivre à 70 °C, mV | 80,01 | 74,51 |
+| Nombre de vias de BAT | 2 | 2 |
+
+La réduction de 4,595 mΩ soit 6,87 % concerne le trajet positif seul. Le gain de puissance est de 4,595 mW par ampère carré à 20 °C. Les deux pas les plus fins diffèrent de 0,0091 mΩ sur H156. Le calcul à 70 °C utilise un coefficient de 0,00393/°C pour le cuivre. Ni 1 A ni 70 °C ne sont des mesures ou des consignes produit.
+
+Le [comparatif des exports](Comparaison.csv) ne change que B.Cu et In2.Cu hors sérigraphie. Le [contrôle des polygones](Plans.csv) compare les surfaces brutes des zones remplies avant retrait des perçages. Variation nulle de GND et différence symétrique inférieure à 0,000001 mm² pour V33. Les pistes hors BAT restent identiques. La [liste des vias](Vias.csv) ne montre aucun gain à ce stade. Le marquage de révision devient H156.
+
+[ERC](H156-erc.json) sans anomalie, aucune liaison ouverte, parité exacte. Les rapports [initial](H156-reference.json), [expérimental](H156-essai.json) et [à 4 mil](H156-1016.json) conservent respectivement 108, 0 et 12 écarts. Le script vérifie les descriptions, les objets et les positions des écarts. Les marges de fabrication, les retours en régime transitoire et la masse restent ouverts.
+
+```bash
+python3 variante.py
+python3 parite.py
+BOARD=KiCad/Cyclope.kicad_pcb H='0.16 0.08 0.04 0.025' python3 cuivre4.py Bat156.csv BAT
+```
