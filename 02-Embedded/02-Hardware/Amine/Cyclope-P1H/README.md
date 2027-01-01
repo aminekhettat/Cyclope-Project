@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H232 · Marges de courant par trajet, pertes et incertitudes](232-courant/README.md)
+
 [H231 · Synthèse décisionnelle et budgets thermique et massique](231-decision/README.md)
 
 [H230 · Décision de fabricabilité JLCPCB et PCBWay](230-fabricabilite/README.md)
