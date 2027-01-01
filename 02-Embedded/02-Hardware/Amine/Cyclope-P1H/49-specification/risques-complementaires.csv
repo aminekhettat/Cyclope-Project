@@ -1,4 +1,10 @@
 Repère;Fonction;Source;Mode;État
+H94-1;F3;94-capture/AMDEC.csv;Perte de régulation de SYS lors d’une émission;Ouvert
+H94-2;F4;94-capture/AMDEC.csv;Rebond du 3,3 V à la fin de la pointe;Ouvert
+H94-3;F4;94-capture/AMDEC.csv;Retour de nappe résistif;Ouvert
+H94-4;F7;94-capture/AMDEC.csv;Suppression prématurée du contrôle des rails;Ouvert
+H94-5;F9;94-capture/AMDEC.csv;Radio active durant un créneau supposé libre;Ouvert
+H94-6;F18;94-capture/AMDEC.csv;Assimilation de la dérive de deux résistances à une dérive commune;Ouvert
 H93-1;F3;93-commandes/AMDEC.csv;DOVDD absent et rappel interne actif;Ouvert
 H93-2;F4;93-commandes/AMDEC.csv;RESETB ou PWDN en sortie haute;Ouvert
 H93-3;F7;93-commandes/AMDEC.csv;Suppression du bus sous tension;Ouvert

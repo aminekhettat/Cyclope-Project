@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;Perte de régulation de SYS lors d’une émission;Chute simultanée IO et analogique;Mesurer SYS et ALDOIN puis les broches de J2 avec pack en fin de décharge;Ouvert
+F4;Rebond du 3,3 V à la fin de la pointe;Lecture de zéro malgré un haut DVP;Comparer sortie caméra et seuil instantané jusqu’après le relâchement sur les onze voies;Ouvert
+F4;Retour de nappe résistif;Tension locale hors fenêtre de projet;Mesurer les paires 11–15 et 4–2 avec une nappe aux tolérances hautes;Ouvert
+F7;Suppression prématurée du contrôle des rails;Reprise intempestive de la capture;Rejouer les pertes H60 et les scénarios H87 après changement de pont;Ouvert
+F9;Radio active durant un créneau supposé libre;Conflit de consommation non détecté;Comparer une capture avant Wi-Fi à une session connectée avec trafic entrant et sortant;Ouvert
+F18;Assimilation de la dérive de deux résistances à une dérive commune;Réserve surestimée;Contrôler la dispersion du rapport et la capacité effective à température et tension réelles;Ouvert
