@@ -1,0 +1,8 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;VOH caméra insuffisant pour le WROOM;Pixels faux ou fronts PCLK perdus;Obtenir VOH et VOL garantis à 2,8 V et comparer aux mesures à chaque extrémité de nappe;Bloquant
+F4;PCLK dépasse 40 MHz ou phase inversée;Perte de lignes ou d’images;Mesurer au GPIO8 et vérifier le front d’échantillonnage et les motifs connus avant activation;Bloquant
+F3;Rappel interne SCCB ou entrée caméra trop chargée;NACK ou injection hors tension;Désactiver les rappels internes avant multiplexage, vérifier 10–90 % et courant bas sur vraie nappe;Ouvert
+F7;Caméra active sur perte du 3,3 V;Alimentation parasite du WROOM;Qualifier inhibition matérielle avant brown-out et contrôler courants sur les quinze lignes;Bloquant
+F3;Chute isolée DOVDD avec DVDD et AVDD présents;Inversion de séquence et courant vers source;Vérifier surveillance et réserve temporelle de coupure, empêcher reprise au retour;Bloquant
+F9;Logiciel de la DFR1154 chargé sur Cyclope;Conflits de sorties et commandes de reset absentes;Contrôler le profil des seize GPIO et l’initialisation effective du pilote;Bloquant
+F18;Initialisation avant les délais du capteur;Diagnostic erroné ou démarrage aléatoire;Horodater les rails et les transitions au module, maintenir capture interdite après anomalie;Ouvert

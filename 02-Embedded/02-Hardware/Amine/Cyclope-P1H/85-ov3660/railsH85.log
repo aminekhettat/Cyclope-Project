@@ -1,0 +1,36 @@
+LTspice 26.2.1 for Windows
+Circuit: railsH85.cir
+Start Time: Fri Jan  1 03:10:58 2027
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+railsH85.cir
+h48sw.lib
+TLV75515P_TRANS.lib
+
+risei: V(i)=2.70 AT 0.00151749523536
+risea: V(j)=2.60 AT 0.00450704644186
+rised: V(l)=1.425 AT 0.00638827591233
+residual: V(i)=0.0021623794874 at 0.0449
+unwanted: V(i)=0.164122506976 at 0.0479
+recovered: V(i)=0.00216257493948 at 0.05
+io0: V(i)=2.79999542236 at 0.0119
+a0: V(j)=2.79999542236 at 0.0119
+d0: V(l)=1.50721240044 at 0.0119
+td: V(l)=1.425 AT 0.0400074755442
+ta: V(j)=2.6 AT 0.0410192860658
+ti: V(i)=2.7 AT 0.0420137287523
+zd: V(l)=.1 AT 0.0403257149197
+za: V(j)=.1 AT 0.0414986080223
+zi: V(i)=.1 AT 0.0425017858789
+edoff: V(ed)=.3 AT 0.0400009093053
+eaoff: V(ea)=.35 AT 0.0410008941236
+eiooff: V(eio)=.35 AT 0.0420008941236
+
+Total elapsed time: 38.058 seconds.

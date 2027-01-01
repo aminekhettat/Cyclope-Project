@@ -1,0 +1,22 @@
+* Receiver off, camera initially powered. Passive diode envelope, not a silicon model.
+Vio io 0 PWL(0 2.8 1m 2.8 1.01m 0)
+* Loss of the host. Bleeder 150 ohm with 44u, or 100k in light load.
+.subckt back io esp params: n=11 pull=1500 load=150
+Bvideo io esp I=n*max(0,(V(io,esp)-.3)/100)
+Bctrl io esp I=4*max(0,(V(io,esp)-.3)/(pull+50))
+Crail esp 0 44u ic=0
+Rrail esp 0 {load}
+.ends
+Xall io allhi back n=11
+Xoff io offhi back n=0
+Xlight io light back n=0 load=100k
+Xold io old back n=0 pull=4700
+Xiso io iso back n=0 pull=1T
+.save V(allhi) V(offhi) V(light) V(old) V(iso)
+.tran 0 1.2m 0 1u uic
+.meas tran allhigh FIND V(allhi) at=999u
+.meas tran tristate FIND V(offhi) at=999u
+.meas tran weakload FIND V(light) at=999u
+.meas tran original FIND V(old) at=999u
+.meas tran isolated FIND V(iso) at=999u
+.end

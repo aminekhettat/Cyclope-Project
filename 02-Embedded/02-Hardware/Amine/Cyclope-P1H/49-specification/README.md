@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H85 · Priorité caméra](../85-ov3660/exigences.md)** · OV3660 et WROOM prioritaires. USB 5 V sans PD, seuil voisin de 6 V à valider. Aucune exigence de tenue prolongée à 9 ou 20 V. Préserver ESD et protections transitoires et inverses. Cette décision prévaut sur les explorations H82 et H83.
+
 **[H84 · Fin et reprise de charge](../84-vbus-axp/exigences.md)** · Vérifier sur la carte vierge la protection TS du profil usine. Distinguer présence USB, droit de tirage, phases de charge et limitations à la restitution utilisateur.
 
 **[H83 · Défauts successifs](../83-ovp/exigences.md)** · Distinguer une inhibition temporaire de l’acquittement du défaut de surintensité. Vérifier la combinaison des deux sur carte vierge et en veille.

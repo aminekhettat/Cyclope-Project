@@ -1,0 +1,39 @@
+LTspice 26.2.1 for Windows
+Circuit: panneH85.cir
+Start Time: Fri Jan  1 03:14:36 2027
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+panneH85.cir
+h48sw.lib
+TLV75515P_TRANS.lib
+
+risei: V(i)=2.70 AT 0.00154528170475
+risea: V(j)=2.60 AT 0.00456780630985
+rised: V(l)=1.425 AT 0.00639094058271
+residual: V(i)=0.00324405170977 at 0.0449
+unwanted: V(i)=0.00727021507919 at 0.0479
+reverse: MAX(I(V28))=0.0139792822301 FROM 0.037 TO 0.0372
+avlive: V(j)=2.79435038567 at 0.0373
+dlive: V(l)=1.49743783474 at 0.0373
+recovered: V(i)=0.00324436555969 at 0.05
+io0: V(i)=2.79794335365 at 0.0119
+a0: V(j)=2.79435038567 at 0.0119
+d0: V(l)=1.49743783474 at 0.0119
+td: V(l)=1.425 AT 0.0400015617724
+ta: V(j)=2.6 AT 0.0410121018781
+ti: V(i)=2.7 AT 0.0370070841182
+zd: V(l)=.1 AT 0.0400447299064
+za: V(j)=.1 AT 0.0411811482896
+zi: V(i)=.1 AT 0.0371934132906
+edoff: V(ed)=.3 AT 0.0400009093053
+eaoff: V(ea)=.35 AT 0.0410008941236
+eiooff: V(eio)=.35 AT 0.0420008941239
+
+Total elapsed time: 51.369 seconds.

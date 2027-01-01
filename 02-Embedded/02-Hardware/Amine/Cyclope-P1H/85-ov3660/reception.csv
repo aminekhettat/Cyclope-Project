@@ -1,0 +1,7 @@
+Essai;Responsable;Mesure;Acceptation;État
+C1;HW et fournisseur;Confirmer variante de nappe, pin 1, sens, cœur externe, valeurs garanties et impédance au niveau du capteur;Accord écrit pour DOVDD 2,8 V et niveaux de sortie sous charge, tensions et températures du produit;Ouvert
+C2;HW;Mesurer chaque donnée et synchronisation avec PCLK aux deux bouts, mire fixe et alternée, radio active et inactive;PCLK au plus 40 MHz, pas de fronts multiples, setup et hold résiduels positifs avec jitter et incertitude pris en compte;Ouvert
+C3;HW et ESP;Oscilloscope sur broche 13 J2, phase de fermeture et d’ouverture de la porte, 0 puis 22 puis 33 ohms;24 MHz, fronts cible inférieurs à 5 ns, gigue au plus 1 ns, aucune impulsion tronquée ni injection à arrêt;Ouvert
+C4;HW et ESP;SDA et SCL sur nappe avec acquittement réel, RESETB et PWDN au reset, configuration IO et contrôleur vérifiée avant tout accès;Aucun rappel 3,3 V, niveaux garantis par les deux parties, temps de front au plus 300 ns et timing SCCB complet;Ouvert
+C5;HW et ESP;Sonder les trois rails et masses sur le module, confirmer états logiques et délais, provoquer une coupure indépendante de chaque source sur maquette limitée;Aucun dépassement de courant admissible, respect figure 2-6 et aucune remise en route spontanée;Bloquant
+C6;HW et ESP;Faire varier température, tension batterie, état de veille, perte du WROOM et blocage du firmware, mesurer les retours sur tous les ports;Aucun démarrage parasite et respect des limites garanties hors alimentation y compris sur les rampes;Bloquant

@@ -1,0 +1,154 @@
+* H85 independent lines, camera 2.8 V to 3.3 V domain, 24 MHz PCLK
+Vcam src 0 PULSE(0.14 2.66 2n 1n 1n 19.833333n 41.666667n)
+Vbuf buf 0 PULSE(0.1 3.2 2n 1n 1n 19.833333n 41.666667n)
+RdVSYNC src tdVSYNC 35
+TdVSYNC tdVSYNC 0 dVSYNC 0 Z0=55 TD=251.680800p
+CdVSYNC dVSYNC 0 10p
+.save V(dVSYNC)
+RdHREF src tdHREF 35
+TdHREF tdHREF 0 dHREF 0 Z0=55 TD=220.892400p
+CdHREF dHREF 0 10p
+.save V(dHREF)
+RdD7 src tdD7 35
+TdD7 tdD7 0 dD7 0 Z0=55 TD=168.607200p
+CdD7 dD7 0 10p
+.save V(dD7)
+RdD6 src tdD6 35
+TdD6 tdD6 0 dD6 0 Z0=55 TD=165.649800p
+CdD6 dD6 0 10p
+.save V(dD6)
+RdD5 src tdD5 35
+TdD5 tdD5 0 dD5 0 Z0=55 TD=163.849800p
+CdD5 dD5 0 10p
+.save V(dD5)
+RdPCLK src tdPCLK 35
+TdPCLK tdPCLK 0 dPCLK 0 Z0=55 TD=220.875000p
+CdPCLK dPCLK 0 10p
+.save V(dPCLK)
+RdD4 src tdD4 35
+TdD4 tdD4 0 dD4 0 Z0=55 TD=163.601400p
+CdD4 dD4 0 10p
+.save V(dD4)
+RdD0 src tdD0 35
+TdD0 tdD0 0 dD0 0 Z0=55 TD=193.789800p
+CdD0 dD0 0 10p
+.save V(dD0)
+RdD3 src tdD3 35
+TdD3 tdD3 0 dD3 0 Z0=55 TD=162.958800p
+CdD3 dD3 0 10p
+.save V(dD3)
+RdD1 src tdD1 35
+TdD1 tdD1 0 dD1 0 Z0=55 TD=179.123400p
+CdD1 dD1 0 10p
+.save V(dD1)
+RdD2 src tdD2 35
+TdD2 tdD2 0 dD2 0 Z0=55 TD=166.722000p
+CdD2 dD2 0 10p
+.save V(dD2)
+RaVSYNC src taVSYNC 35
+TaVSYNC taVSYNC 0 aVSYNC 0 Z0=55 TD=251.680800p
+CaVSYNC aVSYNC 0 5.5p
+.save V(aVSYNC)
+RaHREF src taHREF 35
+TaHREF taHREF 0 aHREF 0 Z0=55 TD=220.892400p
+CaHREF aHREF 0 5.5p
+.save V(aHREF)
+RaD7 src taD7 35
+TaD7 taD7 0 aD7 0 Z0=55 TD=168.607200p
+CaD7 aD7 0 5.5p
+.save V(aD7)
+RaD6 src taD6 35
+TaD6 taD6 0 aD6 0 Z0=55 TD=165.649800p
+CaD6 aD6 0 5.5p
+.save V(aD6)
+RaD5 src taD5 35
+TaD5 taD5 0 aD5 0 Z0=55 TD=163.849800p
+CaD5 aD5 0 5.5p
+.save V(aD5)
+RaPCLK src taPCLK 35
+TaPCLK taPCLK 0 aPCLK 0 Z0=55 TD=220.875000p
+CaPCLK aPCLK 0 5.5p
+.save V(aPCLK)
+RaD4 src taD4 35
+TaD4 taD4 0 aD4 0 Z0=55 TD=163.601400p
+CaD4 aD4 0 5.5p
+.save V(aD4)
+RaD0 src taD0 35
+TaD0 taD0 0 aD0 0 Z0=55 TD=193.789800p
+CaD0 aD0 0 5.5p
+.save V(aD0)
+RaD3 src taD3 35
+TaD3 taD3 0 aD3 0 Z0=55 TD=162.958800p
+CaD3 aD3 0 5.5p
+.save V(aD3)
+RaD1 src taD1 35
+TaD1 taD1 0 aD1 0 Z0=55 TD=179.123400p
+CaD1 aD1 0 5.5p
+.save V(aD1)
+RaD2 src taD2 35
+TaD2 taD2 0 aD2 0 Z0=55 TD=166.722000p
+CaD2 aD2 0 5.5p
+.save V(aD2)
+RbVSYNC buf tbVSYNC 30
+TbVSYNC tbVSYNC 0 bVSYNC 0 Z0=55 TD=125.680800p
+CbVSYNC bVSYNC 0 10p
+.save V(bVSYNC)
+RbHREF buf tbHREF 30
+TbHREF tbHREF 0 bHREF 0 Z0=55 TD=94.892400p
+CbHREF bHREF 0 10p
+.save V(bHREF)
+RbD7 buf tbD7 30
+TbD7 tbD7 0 bD7 0 Z0=55 TD=42.607200p
+CbD7 bD7 0 10p
+.save V(bD7)
+RbD6 buf tbD6 30
+TbD6 tbD6 0 bD6 0 Z0=55 TD=39.649800p
+CbD6 bD6 0 10p
+.save V(bD6)
+RbD5 buf tbD5 30
+TbD5 tbD5 0 bD5 0 Z0=55 TD=37.849800p
+CbD5 bD5 0 10p
+.save V(bD5)
+RbPCLK buf tbPCLK 30
+TbPCLK tbPCLK 0 bPCLK 0 Z0=55 TD=94.875000p
+CbPCLK bPCLK 0 10p
+.save V(bPCLK)
+RbD4 buf tbD4 30
+TbD4 tbD4 0 bD4 0 Z0=55 TD=37.601400p
+CbD4 bD4 0 10p
+.save V(bD4)
+RbD0 buf tbD0 30
+TbD0 tbD0 0 bD0 0 Z0=55 TD=67.789800p
+CbD0 bD0 0 10p
+.save V(bD0)
+RbD3 buf tbD3 30
+TbD3 tbD3 0 bD3 0 Z0=55 TD=36.958800p
+CbD3 bD3 0 10p
+.save V(bD3)
+RbD1 buf tbD1 30
+TbD1 tbD1 0 bD1 0 Z0=55 TD=53.123400p
+CbD1 bD1 0 10p
+.save V(bD1)
+RbD2 buf tbD2 30
+TbD2 tbD2 0 bD2 0 Z0=55 TD=40.722000p
+CbD2 bD2 0 10p
+.save V(bD2)
+Rx0 src tx0 25
+Tx0 tx0 0 x0 0 Z0=55 TD=226p
+Cx0 x0 0 15p
+.save V(x0)
+Rx22 src tx22 47
+Tx22 tx22 0 x22 0 Z0=55 TD=226p
+Cx22 x22 0 15p
+.save V(x22)
+Rx33 src tx33 58
+Tx33 tx33 0 x33 0 Z0=55 TD=226p
+Cx33 x33 0 15p
+.save V(x33)
+Rx47 src tx47 72
+Tx47 tx47 0 x47 0 Z0=55 TD=226p
+Cx47 x47 0 15p
+.save V(x47)
+.options plotwinsize=0
+.tran 0 43n 0 10p
+.end

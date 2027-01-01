@@ -1,0 +1,5 @@
+# H85 · Priorité propriétaire OV3660 et ESP32-S3-WROOM-1-N16R8
+
+F3 F4 F7 F9 F18. Vérifier D0 à D7, PCLK, VSYNC et HREF avec DOVDD 2,8 V et réception à 3,3 V. Examiner le cas logique 3,3 V après adaptation. Interdire 3,3 V sur DOVDD tant que le maximum de service du capteur est 3,0 V. Contrôler XCLK sur GPIO11 à 24 MHz, SIOD GPIO14 et SIOC GPIO21 en drain ouvert, RESETB GPIO12 et PWDN GPIO13. Quatre rappels au 2,8 V commuté, aucun rappel 3,3 V. Vérifier montée, arrêt ordonné, perte de source et injection hors tension. Minimiser les composants sans retirer de sécurité. Documenter les marges avant routage.
+
+F1 F2. USB 5 V sans PD. Seuil de protection voisin de 6 V à valider avec les limites du PMIC. Aucune tenue prolongée exigée à 9 ou 20 V. Suspendre les recherches USB secondaires. Conserver ESD, contrôle des transitoires, limitation du courant autorisé, prévention des retours dangereux et charge sans démarrage fonctionnel. Les contraintes de tenue prolongée explorées en H82 et H83 ne sont plus un critère de sélection.

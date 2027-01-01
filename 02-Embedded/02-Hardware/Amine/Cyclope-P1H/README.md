@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H85 · Priorité caméra OV3660, WROOM, niveaux, horloges et retours](85-ov3660/README.md)
+
 [H84 · Charge autonome AXP2101 et diagnostic ESP32-S3](84-vbus-axp/README.md)
 
 [H83 · Fenêtre de tension et mémoire des défauts USB](83-ovp/README.md)

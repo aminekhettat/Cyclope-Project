@@ -1,0 +1,71 @@
+* Loss of IO supply alone while AVDD and core are still enabled. Loaded.
+.include h48sw.lib
+.include TLV75515P_TRANS.lib
+.param test=0
+.param topology=0
+.param light=if(test==1,1,0)
+.param rio=table(test,0,220,1,100k,2,220,3,100k)
+.param ra=table(test,0,80,1,100k,2,100k,3,80)
+.param rd=table(test,0,18.75,1,68k,2,68k,3,68k)
+V33 source 0 PWL(0 0 400u 3.3)
+Rsrc source bus .12
+D481 bus local diode
+.model diode D(Is=90n N=1 Rs=.18 Eg=.69)
+C155 local 0 1u Rser=30m
+Ileak local 0 10u
+V28 a 0 PWL(0 2.8 37m 2.8 37.2m 0)
+V28b b 0 2.8
+Vio reqi 0 PWL(0 0 1m 0 1.001m 3.3 42m 3.3 42.001m 0)
+Va reqa 0 PWL(0 0 4m 0 4.001m 3.3 41m 3.3 41.001m 0)
+Vd reqd 0 PWL(0 0 6m 0 6.001m 3.3 40m 3.3 40.001m 0)
+.param drv=if(topology,1020,20)
+Ri1 reqi eio {drv}
+Ra1 reqa ea {drv}
+Rd1 reqd ed {drv}
+Ci1 eio 0 {if(topology,1u,20p)}
+Ca1 ea 0 {if(topology,220n,20p)}
+Cd1 ed 0 {if(topology,10n,20p)}
+R151 eio 0 10k
+R152 ea 0 10k
+R153 ed 0 10k
+X1 ct1 0 eio io a io TPS22917_TRANS
+X2 ct2 0 ea ana b ana TPS22917_TRANS
+C1 ct1 a 1n
+C2 ct2 b 1n
+X4 ed 0 local ldo nc TLV75515P_TRANS
+C4 ldo 0 1u Rser=20m
+C5 io 0 1u Rser=20m
+C6 ana 0 1u Rser=20m
+R1 io i .08
+R2 ana j .08
+R4 ldo l .08
+Ri i 0 {rio}
+Ra j 0 {ra}
+Rd l 0 {rd}
+IleakIO 0 i PWL(0 0 42m 0 42.001m 15u)
+Vfault bad 0 PWL(0 0 45m 0 45.01m 3.465 48m 3.465 48.01m 0)
+Bfault 0 i I=if(V(bad)>3,(V(bad)-V(i))/3000,0)
+.meas tran risei WHEN V(i)=2.70 RISE=1
+.meas tran risea WHEN V(j)=2.60 RISE=1
+.meas tran rised WHEN V(l)=1.425 RISE=1
+.meas tran residual FIND V(i) AT=44.9m
+.meas tran unwanted FIND V(i) AT=47.9m
+.meas tran reverse MAX I(V28) FROM 37m TO 37.2m
+.meas tran avlive FIND V(j) AT=37.3m
+.meas tran dlive FIND V(l) AT=37.3m
+.meas tran recovered FIND V(i) AT=50m
+.tran 0 51m 0 5u
+.save V(i) V(j) V(l) V(eio) V(ea) V(ed) I(V28)
+.meas tran io0 FIND V(i) at=11.9m
+.meas tran a0 FIND V(j) at=11.9m
+.meas tran d0 FIND V(l) at=11.9m
+.meas tran td WHEN V(l)=1.425 FALL=1 td=11.9m
+.meas tran ta WHEN V(j)=2.6 FALL=1 td=11.9m
+.meas tran ti WHEN V(i)=2.7 FALL=1 td=11.9m
+.meas tran zd WHEN V(l)=.1 FALL=1 td=11.9m
+.meas tran za WHEN V(j)=.1 FALL=1 td=11.9m
+.meas tran zi WHEN V(i)=.1 FALL=1 td=11.9m
+.meas tran edoff WHEN V(ed)=.3 FALL=1 td=11.9m
+.meas tran eaoff WHEN V(ea)=.35 FALL=1 td=11.9m
+.meas tran eiooff WHEN V(eio)=.35 FALL=1 td=11.9m
+.end
