@@ -2,6 +2,8 @@
 
 **Module imposé le 1er janvier 2027 · ESP32-S3-WROOM-1-N16R8 (U4).** Les variantes H71 sont archivées.
 
+[H75 · Masse du PCBA, cuivre, brasure et flexion sous les boutons](75-pcba/README.md)
+
 **M50 · 50 g maximum au pire cas, produit complet avec pince.** [H74 · masse et thermique](74-masse/README.md) · [Comparatif interactif](74-masse/comparatif.html)
 
 [H73 · Séquenceur et détection au capteur](73-sequenceur/README.md)

@@ -75,3 +75,5 @@ Pour V2, V3, V4, V6, V9 et V18, [H71](../71-esp32-s3/README.md) compare le WROOM
 Pour V1, V3 à V6, V8 et V9, [H72](../72-wroom/README.md) étudie les dimensions du PCBA et les interfaces mécaniques. La base reste 100 × 29 × 16 mm hors pince tant que le propriétaire ne valide pas de nouvelles cotes. La variante 105,5 × 30 × 17 mm est un gabarit à comparer sur maquette.
 
 Pour V5, V6 et V9, [H74](../74-masse/README.md) ventile la masse, les tolérances et le compromis thermique. La configuration X5.5 du gabarit H72 reste une option. Le scénario de plafonds de masse reste à démontrer. Pour V2, V3, V7 et V9, [H73](../73-sequenceur/README.md) écarte le remplacement direct de la logique caméra par les seuils fixes intégrés.
+
+Pour V6, V8 et V9, [H75](../75-pcba/README.md) maintient 1 mm comme référence de calcul de la monocarte à quatre couches. Le budget conditionnel de 7,90 g inclut toute la brasure, les touches, les prises et le WROOM. Vérifier la déformation sous B2 et B3, la retenue et le jeu de la colonne. Toute nouvelle fixation reste comptée dans M50.
