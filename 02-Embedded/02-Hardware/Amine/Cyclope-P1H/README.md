@@ -1,6 +1,9 @@
 # Cyclope GEN3 · P1H monocarte
 
+**[H173 · Décision sur les alimentations et le séquencement caméra](173-decision/README.md)**
+
 **[H167 · Bilan de référence, comparaison H155–H164 et points bloquants](167-bilan/README.md)**
+
 [H172 · Confirmation logicielle de la décharge au banc](172-repos/README.md)
 
 [H171 · Extinction, reset et décharge des trois rails caméra](171-decharge/README.md)
