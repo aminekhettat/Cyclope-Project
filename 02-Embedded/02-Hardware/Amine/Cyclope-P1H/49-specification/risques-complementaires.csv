@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H103-1;F3;103-extremes-video/AMDEC.csv;Excursion hors rails avec commutation simultanée;Ouvert
+H103-2;F4;103-extremes-video/AMDEC.csv;VOH sous le seuil à 2,70 V;Ouvert
+H103-3;F7;103-extremes-video/AMDEC.csv;Inductance commune excessive;Ouvert
+H103-4;F9;103-extremes-video/AMDEC.csv;PCLK 24 MHz sans réserve suffisante;Ouvert
+H103-5;F18;103-extremes-video/AMDEC.csv;Dispersion traducteur extrapolée à 2,8 V;Ouvert
 H102-1;F3;102-retour-commun/AMDEC.csv;Retour commun inductif;Ouvert
 H102-2;F4;102-retour-commun/AMDEC.csv;Rebond sur PCLK;Ouvert
 H102-3;F7;102-retour-commun/AMDEC.csv;Impédance différente après flexion de la nappe;Ouvert

@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H103 · Qualification vidéo aux tensions limites](../103-extremes-video/README.md)** · Comparer la liaison directe et la réception à hystérésis sur les onze lignes avant de sélectionner la BOM. Vérifier les délais à 2,8 V et les injections.
+
 **[H102 · Commutation simultanée du bus vidéo](../102-retour-commun/README.md)** · Contrôler HREF, VSYNC et PCLK lors des transitions simultanées des huit données et qualifier la force du pilote avec la nappe verrouillée.
 
 **[H101 · Fenêtres de mesure vidéo](../101-croisement/README.md)** · Couvrir les transitions de charge avec pré-déclenchement et corrélation des fronts vidéo. Croisement en cours.

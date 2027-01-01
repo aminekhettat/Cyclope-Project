@@ -1,0 +1,614 @@
+* H103 shared residual return, FPC + reference PCB, 24 MHz pixel clock
+.options plotwinsize=0 reltol=.0001
+Rg0 gn0 0 0.04
+Rz0 g0 gn0 1u
+.save V(g0)
+Vvsyncx0 svsyncx0 g0 .27
+Rvsyncx0 svsyncx0 tvsyncx0 35
+Tvsyncx0 tvsyncx0 0 vsyncx0 0 Z0=55 TD=251.680800p
+Cvsyncx0 vsyncx0 0 5.5p
+.save V(vsyncx0)
+Vhrefx0 shrefx0 g0 2.43
+Rhrefx0 shrefx0 threfx0 35
+Threfx0 threfx0 0 hrefx0 0 Z0=55 TD=220.892400p
+Chrefx0 hrefx0 0 5.5p
+.save V(hrefx0)
+Vd7x0 sd7x0 g0 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd7x0 sd7x0 td7x0 35
+Td7x0 td7x0 0 d7x0 0 Z0=55 TD=168.607200p
+Cd7x0 d7x0 0 5.5p
+.save V(d7x0)
+Vd6x0 sd6x0 g0 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd6x0 sd6x0 td6x0 35
+Td6x0 td6x0 0 d6x0 0 Z0=55 TD=165.649800p
+Cd6x0 d6x0 0 5.5p
+.save V(d6x0)
+Vd5x0 sd5x0 g0 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd5x0 sd5x0 td5x0 35
+Td5x0 td5x0 0 d5x0 0 Z0=55 TD=163.849800p
+Cd5x0 d5x0 0 5.5p
+.save V(d5x0)
+Vpclkx0 spclkx0 g0 PULSE(2.43 .27 2n 4n 4n 16.833333n 41.666667n)
+Rpclkx0 spclkx0 tpclkx0 35
+Tpclkx0 tpclkx0 0 pclkx0 0 Z0=55 TD=220.875000p
+Cpclkx0 pclkx0 0 5.5p
+.save V(pclkx0)
+Vd4x0 sd4x0 g0 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd4x0 sd4x0 td4x0 35
+Td4x0 td4x0 0 d4x0 0 Z0=55 TD=163.601400p
+Cd4x0 d4x0 0 5.5p
+.save V(d4x0)
+Vd0x0 sd0x0 g0 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd0x0 sd0x0 td0x0 35
+Td0x0 td0x0 0 d0x0 0 Z0=55 TD=193.789800p
+Cd0x0 d0x0 0 5.5p
+.save V(d0x0)
+Vd3x0 sd3x0 g0 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd3x0 sd3x0 td3x0 35
+Td3x0 td3x0 0 d3x0 0 Z0=55 TD=162.958800p
+Cd3x0 d3x0 0 5.5p
+.save V(d3x0)
+Vd1x0 sd1x0 g0 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd1x0 sd1x0 td1x0 35
+Td1x0 td1x0 0 d1x0 0 Z0=55 TD=179.123400p
+Cd1x0 d1x0 0 5.5p
+.save V(d1x0)
+Vd2x0 sd2x0 g0 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd2x0 sd2x0 td2x0 35
+Td2x0 td2x0 0 d2x0 0 Z0=55 TD=166.722000p
+Cd2x0 d2x0 0 5.5p
+.save V(d2x0)
+.meas tran h0 MIN V(hrefx0)
+.meas tran p0 MAX V(pclkx0)
+.meas tran gd0 MIN V(g0)
+Rg1 gn1 0 0.04
+Lg1 g1 gn1 0.2n
+.save V(g1)
+Vvsyncx1 svsyncx1 g1 .27
+Rvsyncx1 svsyncx1 tvsyncx1 35
+Tvsyncx1 tvsyncx1 0 vsyncx1 0 Z0=55 TD=251.680800p
+Cvsyncx1 vsyncx1 0 5.5p
+.save V(vsyncx1)
+Vhrefx1 shrefx1 g1 2.43
+Rhrefx1 shrefx1 threfx1 35
+Threfx1 threfx1 0 hrefx1 0 Z0=55 TD=220.892400p
+Chrefx1 hrefx1 0 5.5p
+.save V(hrefx1)
+Vd7x1 sd7x1 g1 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd7x1 sd7x1 td7x1 35
+Td7x1 td7x1 0 d7x1 0 Z0=55 TD=168.607200p
+Cd7x1 d7x1 0 5.5p
+.save V(d7x1)
+Vd6x1 sd6x1 g1 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd6x1 sd6x1 td6x1 35
+Td6x1 td6x1 0 d6x1 0 Z0=55 TD=165.649800p
+Cd6x1 d6x1 0 5.5p
+.save V(d6x1)
+Vd5x1 sd5x1 g1 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd5x1 sd5x1 td5x1 35
+Td5x1 td5x1 0 d5x1 0 Z0=55 TD=163.849800p
+Cd5x1 d5x1 0 5.5p
+.save V(d5x1)
+Vpclkx1 spclkx1 g1 PULSE(2.43 .27 2n 4n 4n 16.833333n 41.666667n)
+Rpclkx1 spclkx1 tpclkx1 35
+Tpclkx1 tpclkx1 0 pclkx1 0 Z0=55 TD=220.875000p
+Cpclkx1 pclkx1 0 5.5p
+.save V(pclkx1)
+Vd4x1 sd4x1 g1 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd4x1 sd4x1 td4x1 35
+Td4x1 td4x1 0 d4x1 0 Z0=55 TD=163.601400p
+Cd4x1 d4x1 0 5.5p
+.save V(d4x1)
+Vd0x1 sd0x1 g1 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd0x1 sd0x1 td0x1 35
+Td0x1 td0x1 0 d0x1 0 Z0=55 TD=193.789800p
+Cd0x1 d0x1 0 5.5p
+.save V(d0x1)
+Vd3x1 sd3x1 g1 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd3x1 sd3x1 td3x1 35
+Td3x1 td3x1 0 d3x1 0 Z0=55 TD=162.958800p
+Cd3x1 d3x1 0 5.5p
+.save V(d3x1)
+Vd1x1 sd1x1 g1 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd1x1 sd1x1 td1x1 35
+Td1x1 td1x1 0 d1x1 0 Z0=55 TD=179.123400p
+Cd1x1 d1x1 0 5.5p
+.save V(d1x1)
+Vd2x1 sd2x1 g1 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd2x1 sd2x1 td2x1 35
+Td2x1 td2x1 0 d2x1 0 Z0=55 TD=166.722000p
+Cd2x1 d2x1 0 5.5p
+.save V(d2x1)
+.meas tran h1 MIN V(hrefx1)
+.meas tran p1 MAX V(pclkx1)
+.meas tran gd1 MIN V(g1)
+Rg2 gn2 0 0.04
+Lg2 g2 gn2 1n
+.save V(g2)
+Vvsyncx2 svsyncx2 g2 .27
+Rvsyncx2 svsyncx2 tvsyncx2 35
+Tvsyncx2 tvsyncx2 0 vsyncx2 0 Z0=55 TD=251.680800p
+Cvsyncx2 vsyncx2 0 5.5p
+.save V(vsyncx2)
+Vhrefx2 shrefx2 g2 2.43
+Rhrefx2 shrefx2 threfx2 35
+Threfx2 threfx2 0 hrefx2 0 Z0=55 TD=220.892400p
+Chrefx2 hrefx2 0 5.5p
+.save V(hrefx2)
+Vd7x2 sd7x2 g2 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd7x2 sd7x2 td7x2 35
+Td7x2 td7x2 0 d7x2 0 Z0=55 TD=168.607200p
+Cd7x2 d7x2 0 5.5p
+.save V(d7x2)
+Vd6x2 sd6x2 g2 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd6x2 sd6x2 td6x2 35
+Td6x2 td6x2 0 d6x2 0 Z0=55 TD=165.649800p
+Cd6x2 d6x2 0 5.5p
+.save V(d6x2)
+Vd5x2 sd5x2 g2 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd5x2 sd5x2 td5x2 35
+Td5x2 td5x2 0 d5x2 0 Z0=55 TD=163.849800p
+Cd5x2 d5x2 0 5.5p
+.save V(d5x2)
+Vpclkx2 spclkx2 g2 PULSE(2.43 .27 2n 4n 4n 16.833333n 41.666667n)
+Rpclkx2 spclkx2 tpclkx2 35
+Tpclkx2 tpclkx2 0 pclkx2 0 Z0=55 TD=220.875000p
+Cpclkx2 pclkx2 0 5.5p
+.save V(pclkx2)
+Vd4x2 sd4x2 g2 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd4x2 sd4x2 td4x2 35
+Td4x2 td4x2 0 d4x2 0 Z0=55 TD=163.601400p
+Cd4x2 d4x2 0 5.5p
+.save V(d4x2)
+Vd0x2 sd0x2 g2 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd0x2 sd0x2 td0x2 35
+Td0x2 td0x2 0 d0x2 0 Z0=55 TD=193.789800p
+Cd0x2 d0x2 0 5.5p
+.save V(d0x2)
+Vd3x2 sd3x2 g2 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd3x2 sd3x2 td3x2 35
+Td3x2 td3x2 0 d3x2 0 Z0=55 TD=162.958800p
+Cd3x2 d3x2 0 5.5p
+.save V(d3x2)
+Vd1x2 sd1x2 g2 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd1x2 sd1x2 td1x2 35
+Td1x2 td1x2 0 d1x2 0 Z0=55 TD=179.123400p
+Cd1x2 d1x2 0 5.5p
+.save V(d1x2)
+Vd2x2 sd2x2 g2 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd2x2 sd2x2 td2x2 35
+Td2x2 td2x2 0 d2x2 0 Z0=55 TD=166.722000p
+Cd2x2 d2x2 0 5.5p
+.save V(d2x2)
+.meas tran h2 MIN V(hrefx2)
+.meas tran p2 MAX V(pclkx2)
+.meas tran gd2 MIN V(g2)
+Rg3 gn3 0 0.04
+Lg3 g3 gn3 2n
+.save V(g3)
+Vvsyncx3 svsyncx3 g3 .27
+Rvsyncx3 svsyncx3 tvsyncx3 35
+Tvsyncx3 tvsyncx3 0 vsyncx3 0 Z0=55 TD=251.680800p
+Cvsyncx3 vsyncx3 0 5.5p
+.save V(vsyncx3)
+Vhrefx3 shrefx3 g3 2.43
+Rhrefx3 shrefx3 threfx3 35
+Threfx3 threfx3 0 hrefx3 0 Z0=55 TD=220.892400p
+Chrefx3 hrefx3 0 5.5p
+.save V(hrefx3)
+Vd7x3 sd7x3 g3 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd7x3 sd7x3 td7x3 35
+Td7x3 td7x3 0 d7x3 0 Z0=55 TD=168.607200p
+Cd7x3 d7x3 0 5.5p
+.save V(d7x3)
+Vd6x3 sd6x3 g3 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd6x3 sd6x3 td6x3 35
+Td6x3 td6x3 0 d6x3 0 Z0=55 TD=165.649800p
+Cd6x3 d6x3 0 5.5p
+.save V(d6x3)
+Vd5x3 sd5x3 g3 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd5x3 sd5x3 td5x3 35
+Td5x3 td5x3 0 d5x3 0 Z0=55 TD=163.849800p
+Cd5x3 d5x3 0 5.5p
+.save V(d5x3)
+Vpclkx3 spclkx3 g3 PULSE(2.43 .27 2n 4n 4n 16.833333n 41.666667n)
+Rpclkx3 spclkx3 tpclkx3 35
+Tpclkx3 tpclkx3 0 pclkx3 0 Z0=55 TD=220.875000p
+Cpclkx3 pclkx3 0 5.5p
+.save V(pclkx3)
+Vd4x3 sd4x3 g3 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd4x3 sd4x3 td4x3 35
+Td4x3 td4x3 0 d4x3 0 Z0=55 TD=163.601400p
+Cd4x3 d4x3 0 5.5p
+.save V(d4x3)
+Vd0x3 sd0x3 g3 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd0x3 sd0x3 td0x3 35
+Td0x3 td0x3 0 d0x3 0 Z0=55 TD=193.789800p
+Cd0x3 d0x3 0 5.5p
+.save V(d0x3)
+Vd3x3 sd3x3 g3 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd3x3 sd3x3 td3x3 35
+Td3x3 td3x3 0 d3x3 0 Z0=55 TD=162.958800p
+Cd3x3 d3x3 0 5.5p
+.save V(d3x3)
+Vd1x3 sd1x3 g3 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd1x3 sd1x3 td1x3 35
+Td1x3 td1x3 0 d1x3 0 Z0=55 TD=179.123400p
+Cd1x3 d1x3 0 5.5p
+.save V(d1x3)
+Vd2x3 sd2x3 g3 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd2x3 sd2x3 td2x3 35
+Td2x3 td2x3 0 d2x3 0 Z0=55 TD=166.722000p
+Cd2x3 d2x3 0 5.5p
+.save V(d2x3)
+.meas tran h3 MIN V(hrefx3)
+.meas tran p3 MAX V(pclkx3)
+.meas tran gd3 MIN V(g3)
+Rg4 gn4 0 0.04
+Lg4 g4 gn4 5n
+.save V(g4)
+Vvsyncx4 svsyncx4 g4 .27
+Rvsyncx4 svsyncx4 tvsyncx4 35
+Tvsyncx4 tvsyncx4 0 vsyncx4 0 Z0=55 TD=251.680800p
+Cvsyncx4 vsyncx4 0 5.5p
+.save V(vsyncx4)
+Vhrefx4 shrefx4 g4 2.43
+Rhrefx4 shrefx4 threfx4 35
+Threfx4 threfx4 0 hrefx4 0 Z0=55 TD=220.892400p
+Chrefx4 hrefx4 0 5.5p
+.save V(hrefx4)
+Vd7x4 sd7x4 g4 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd7x4 sd7x4 td7x4 35
+Td7x4 td7x4 0 d7x4 0 Z0=55 TD=168.607200p
+Cd7x4 d7x4 0 5.5p
+.save V(d7x4)
+Vd6x4 sd6x4 g4 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd6x4 sd6x4 td6x4 35
+Td6x4 td6x4 0 d6x4 0 Z0=55 TD=165.649800p
+Cd6x4 d6x4 0 5.5p
+.save V(d6x4)
+Vd5x4 sd5x4 g4 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd5x4 sd5x4 td5x4 35
+Td5x4 td5x4 0 d5x4 0 Z0=55 TD=163.849800p
+Cd5x4 d5x4 0 5.5p
+.save V(d5x4)
+Vpclkx4 spclkx4 g4 PULSE(2.43 .27 2n 4n 4n 16.833333n 41.666667n)
+Rpclkx4 spclkx4 tpclkx4 35
+Tpclkx4 tpclkx4 0 pclkx4 0 Z0=55 TD=220.875000p
+Cpclkx4 pclkx4 0 5.5p
+.save V(pclkx4)
+Vd4x4 sd4x4 g4 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd4x4 sd4x4 td4x4 35
+Td4x4 td4x4 0 d4x4 0 Z0=55 TD=163.601400p
+Cd4x4 d4x4 0 5.5p
+.save V(d4x4)
+Vd0x4 sd0x4 g4 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd0x4 sd0x4 td0x4 35
+Td0x4 td0x4 0 d0x4 0 Z0=55 TD=193.789800p
+Cd0x4 d0x4 0 5.5p
+.save V(d0x4)
+Vd3x4 sd3x4 g4 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd3x4 sd3x4 td3x4 35
+Td3x4 td3x4 0 d3x4 0 Z0=55 TD=162.958800p
+Cd3x4 d3x4 0 5.5p
+.save V(d3x4)
+Vd1x4 sd1x4 g4 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd1x4 sd1x4 td1x4 35
+Td1x4 td1x4 0 d1x4 0 Z0=55 TD=179.123400p
+Cd1x4 d1x4 0 5.5p
+.save V(d1x4)
+Vd2x4 sd2x4 g4 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd2x4 sd2x4 td2x4 35
+Td2x4 td2x4 0 d2x4 0 Z0=55 TD=166.722000p
+Cd2x4 d2x4 0 5.5p
+.save V(d2x4)
+.meas tran h4 MIN V(hrefx4)
+.meas tran p4 MAX V(pclkx4)
+.meas tran gd4 MIN V(g4)
+Rg5 gn5 0 0.04
+Rz5 g5 gn5 1u
+.save V(g5)
+Vvsyncx5 svsyncx5 g5 .27
+Rvsyncx5 svsyncx5 tvsyncx5 65
+Tvsyncx5 tvsyncx5 0 vsyncx5 0 Z0=55 TD=251.680800p
+Cvsyncx5 vsyncx5 0 5.5p
+.save V(vsyncx5)
+Vhrefx5 shrefx5 g5 2.43
+Rhrefx5 shrefx5 threfx5 65
+Threfx5 threfx5 0 hrefx5 0 Z0=55 TD=220.892400p
+Chrefx5 hrefx5 0 5.5p
+.save V(hrefx5)
+Vd7x5 sd7x5 g5 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd7x5 sd7x5 td7x5 65
+Td7x5 td7x5 0 d7x5 0 Z0=55 TD=168.607200p
+Cd7x5 d7x5 0 5.5p
+.save V(d7x5)
+Vd6x5 sd6x5 g5 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd6x5 sd6x5 td6x5 65
+Td6x5 td6x5 0 d6x5 0 Z0=55 TD=165.649800p
+Cd6x5 d6x5 0 5.5p
+.save V(d6x5)
+Vd5x5 sd5x5 g5 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd5x5 sd5x5 td5x5 65
+Td5x5 td5x5 0 d5x5 0 Z0=55 TD=163.849800p
+Cd5x5 d5x5 0 5.5p
+.save V(d5x5)
+Vpclkx5 spclkx5 g5 PULSE(2.43 .27 2n 4n 4n 16.833333n 41.666667n)
+Rpclkx5 spclkx5 tpclkx5 65
+Tpclkx5 tpclkx5 0 pclkx5 0 Z0=55 TD=220.875000p
+Cpclkx5 pclkx5 0 5.5p
+.save V(pclkx5)
+Vd4x5 sd4x5 g5 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd4x5 sd4x5 td4x5 65
+Td4x5 td4x5 0 d4x5 0 Z0=55 TD=163.601400p
+Cd4x5 d4x5 0 5.5p
+.save V(d4x5)
+Vd0x5 sd0x5 g5 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd0x5 sd0x5 td0x5 65
+Td0x5 td0x5 0 d0x5 0 Z0=55 TD=193.789800p
+Cd0x5 d0x5 0 5.5p
+.save V(d0x5)
+Vd3x5 sd3x5 g5 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd3x5 sd3x5 td3x5 65
+Td3x5 td3x5 0 d3x5 0 Z0=55 TD=162.958800p
+Cd3x5 d3x5 0 5.5p
+.save V(d3x5)
+Vd1x5 sd1x5 g5 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd1x5 sd1x5 td1x5 65
+Td1x5 td1x5 0 d1x5 0 Z0=55 TD=179.123400p
+Cd1x5 d1x5 0 5.5p
+.save V(d1x5)
+Vd2x5 sd2x5 g5 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd2x5 sd2x5 td2x5 65
+Td2x5 td2x5 0 d2x5 0 Z0=55 TD=166.722000p
+Cd2x5 d2x5 0 5.5p
+.save V(d2x5)
+.meas tran h5 MIN V(hrefx5)
+.meas tran p5 MAX V(pclkx5)
+.meas tran gd5 MIN V(g5)
+Rg6 gn6 0 0.04
+Lg6 g6 gn6 0.2n
+.save V(g6)
+Vvsyncx6 svsyncx6 g6 .27
+Rvsyncx6 svsyncx6 tvsyncx6 65
+Tvsyncx6 tvsyncx6 0 vsyncx6 0 Z0=55 TD=251.680800p
+Cvsyncx6 vsyncx6 0 5.5p
+.save V(vsyncx6)
+Vhrefx6 shrefx6 g6 2.43
+Rhrefx6 shrefx6 threfx6 65
+Threfx6 threfx6 0 hrefx6 0 Z0=55 TD=220.892400p
+Chrefx6 hrefx6 0 5.5p
+.save V(hrefx6)
+Vd7x6 sd7x6 g6 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd7x6 sd7x6 td7x6 65
+Td7x6 td7x6 0 d7x6 0 Z0=55 TD=168.607200p
+Cd7x6 d7x6 0 5.5p
+.save V(d7x6)
+Vd6x6 sd6x6 g6 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd6x6 sd6x6 td6x6 65
+Td6x6 td6x6 0 d6x6 0 Z0=55 TD=165.649800p
+Cd6x6 d6x6 0 5.5p
+.save V(d6x6)
+Vd5x6 sd5x6 g6 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd5x6 sd5x6 td5x6 65
+Td5x6 td5x6 0 d5x6 0 Z0=55 TD=163.849800p
+Cd5x6 d5x6 0 5.5p
+.save V(d5x6)
+Vpclkx6 spclkx6 g6 PULSE(2.43 .27 2n 4n 4n 16.833333n 41.666667n)
+Rpclkx6 spclkx6 tpclkx6 65
+Tpclkx6 tpclkx6 0 pclkx6 0 Z0=55 TD=220.875000p
+Cpclkx6 pclkx6 0 5.5p
+.save V(pclkx6)
+Vd4x6 sd4x6 g6 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd4x6 sd4x6 td4x6 65
+Td4x6 td4x6 0 d4x6 0 Z0=55 TD=163.601400p
+Cd4x6 d4x6 0 5.5p
+.save V(d4x6)
+Vd0x6 sd0x6 g6 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd0x6 sd0x6 td0x6 65
+Td0x6 td0x6 0 d0x6 0 Z0=55 TD=193.789800p
+Cd0x6 d0x6 0 5.5p
+.save V(d0x6)
+Vd3x6 sd3x6 g6 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd3x6 sd3x6 td3x6 65
+Td3x6 td3x6 0 d3x6 0 Z0=55 TD=162.958800p
+Cd3x6 d3x6 0 5.5p
+.save V(d3x6)
+Vd1x6 sd1x6 g6 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd1x6 sd1x6 td1x6 65
+Td1x6 td1x6 0 d1x6 0 Z0=55 TD=179.123400p
+Cd1x6 d1x6 0 5.5p
+.save V(d1x6)
+Vd2x6 sd2x6 g6 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd2x6 sd2x6 td2x6 65
+Td2x6 td2x6 0 d2x6 0 Z0=55 TD=166.722000p
+Cd2x6 d2x6 0 5.5p
+.save V(d2x6)
+.meas tran h6 MIN V(hrefx6)
+.meas tran p6 MAX V(pclkx6)
+.meas tran gd6 MIN V(g6)
+Rg7 gn7 0 0.04
+Lg7 g7 gn7 1n
+.save V(g7)
+Vvsyncx7 svsyncx7 g7 .27
+Rvsyncx7 svsyncx7 tvsyncx7 65
+Tvsyncx7 tvsyncx7 0 vsyncx7 0 Z0=55 TD=251.680800p
+Cvsyncx7 vsyncx7 0 5.5p
+.save V(vsyncx7)
+Vhrefx7 shrefx7 g7 2.43
+Rhrefx7 shrefx7 threfx7 65
+Threfx7 threfx7 0 hrefx7 0 Z0=55 TD=220.892400p
+Chrefx7 hrefx7 0 5.5p
+.save V(hrefx7)
+Vd7x7 sd7x7 g7 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd7x7 sd7x7 td7x7 65
+Td7x7 td7x7 0 d7x7 0 Z0=55 TD=168.607200p
+Cd7x7 d7x7 0 5.5p
+.save V(d7x7)
+Vd6x7 sd6x7 g7 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd6x7 sd6x7 td6x7 65
+Td6x7 td6x7 0 d6x7 0 Z0=55 TD=165.649800p
+Cd6x7 d6x7 0 5.5p
+.save V(d6x7)
+Vd5x7 sd5x7 g7 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd5x7 sd5x7 td5x7 65
+Td5x7 td5x7 0 d5x7 0 Z0=55 TD=163.849800p
+Cd5x7 d5x7 0 5.5p
+.save V(d5x7)
+Vpclkx7 spclkx7 g7 PULSE(2.43 .27 2n 4n 4n 16.833333n 41.666667n)
+Rpclkx7 spclkx7 tpclkx7 65
+Tpclkx7 tpclkx7 0 pclkx7 0 Z0=55 TD=220.875000p
+Cpclkx7 pclkx7 0 5.5p
+.save V(pclkx7)
+Vd4x7 sd4x7 g7 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd4x7 sd4x7 td4x7 65
+Td4x7 td4x7 0 d4x7 0 Z0=55 TD=163.601400p
+Cd4x7 d4x7 0 5.5p
+.save V(d4x7)
+Vd0x7 sd0x7 g7 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd0x7 sd0x7 td0x7 65
+Td0x7 td0x7 0 d0x7 0 Z0=55 TD=193.789800p
+Cd0x7 d0x7 0 5.5p
+.save V(d0x7)
+Vd3x7 sd3x7 g7 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd3x7 sd3x7 td3x7 65
+Td3x7 td3x7 0 d3x7 0 Z0=55 TD=162.958800p
+Cd3x7 d3x7 0 5.5p
+.save V(d3x7)
+Vd1x7 sd1x7 g7 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd1x7 sd1x7 td1x7 65
+Td1x7 td1x7 0 d1x7 0 Z0=55 TD=179.123400p
+Cd1x7 d1x7 0 5.5p
+.save V(d1x7)
+Vd2x7 sd2x7 g7 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd2x7 sd2x7 td2x7 65
+Td2x7 td2x7 0 d2x7 0 Z0=55 TD=166.722000p
+Cd2x7 d2x7 0 5.5p
+.save V(d2x7)
+.meas tran h7 MIN V(hrefx7)
+.meas tran p7 MAX V(pclkx7)
+.meas tran gd7 MIN V(g7)
+Rg8 gn8 0 0.04
+Lg8 g8 gn8 2n
+.save V(g8)
+Vvsyncx8 svsyncx8 g8 .27
+Rvsyncx8 svsyncx8 tvsyncx8 65
+Tvsyncx8 tvsyncx8 0 vsyncx8 0 Z0=55 TD=251.680800p
+Cvsyncx8 vsyncx8 0 5.5p
+.save V(vsyncx8)
+Vhrefx8 shrefx8 g8 2.43
+Rhrefx8 shrefx8 threfx8 65
+Threfx8 threfx8 0 hrefx8 0 Z0=55 TD=220.892400p
+Chrefx8 hrefx8 0 5.5p
+.save V(hrefx8)
+Vd7x8 sd7x8 g8 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd7x8 sd7x8 td7x8 65
+Td7x8 td7x8 0 d7x8 0 Z0=55 TD=168.607200p
+Cd7x8 d7x8 0 5.5p
+.save V(d7x8)
+Vd6x8 sd6x8 g8 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd6x8 sd6x8 td6x8 65
+Td6x8 td6x8 0 d6x8 0 Z0=55 TD=165.649800p
+Cd6x8 d6x8 0 5.5p
+.save V(d6x8)
+Vd5x8 sd5x8 g8 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd5x8 sd5x8 td5x8 65
+Td5x8 td5x8 0 d5x8 0 Z0=55 TD=163.849800p
+Cd5x8 d5x8 0 5.5p
+.save V(d5x8)
+Vpclkx8 spclkx8 g8 PULSE(2.43 .27 2n 4n 4n 16.833333n 41.666667n)
+Rpclkx8 spclkx8 tpclkx8 65
+Tpclkx8 tpclkx8 0 pclkx8 0 Z0=55 TD=220.875000p
+Cpclkx8 pclkx8 0 5.5p
+.save V(pclkx8)
+Vd4x8 sd4x8 g8 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd4x8 sd4x8 td4x8 65
+Td4x8 td4x8 0 d4x8 0 Z0=55 TD=163.601400p
+Cd4x8 d4x8 0 5.5p
+.save V(d4x8)
+Vd0x8 sd0x8 g8 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd0x8 sd0x8 td0x8 65
+Td0x8 td0x8 0 d0x8 0 Z0=55 TD=193.789800p
+Cd0x8 d0x8 0 5.5p
+.save V(d0x8)
+Vd3x8 sd3x8 g8 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd3x8 sd3x8 td3x8 65
+Td3x8 td3x8 0 d3x8 0 Z0=55 TD=162.958800p
+Cd3x8 d3x8 0 5.5p
+.save V(d3x8)
+Vd1x8 sd1x8 g8 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd1x8 sd1x8 td1x8 65
+Td1x8 td1x8 0 d1x8 0 Z0=55 TD=179.123400p
+Cd1x8 d1x8 0 5.5p
+.save V(d1x8)
+Vd2x8 sd2x8 g8 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd2x8 sd2x8 td2x8 65
+Td2x8 td2x8 0 d2x8 0 Z0=55 TD=166.722000p
+Cd2x8 d2x8 0 5.5p
+.save V(d2x8)
+.meas tran h8 MIN V(hrefx8)
+.meas tran p8 MAX V(pclkx8)
+.meas tran gd8 MIN V(g8)
+Rg9 gn9 0 0.04
+Lg9 g9 gn9 5n
+.save V(g9)
+Vvsyncx9 svsyncx9 g9 .27
+Rvsyncx9 svsyncx9 tvsyncx9 65
+Tvsyncx9 tvsyncx9 0 vsyncx9 0 Z0=55 TD=251.680800p
+Cvsyncx9 vsyncx9 0 5.5p
+.save V(vsyncx9)
+Vhrefx9 shrefx9 g9 2.43
+Rhrefx9 shrefx9 threfx9 65
+Threfx9 threfx9 0 hrefx9 0 Z0=55 TD=220.892400p
+Chrefx9 hrefx9 0 5.5p
+.save V(hrefx9)
+Vd7x9 sd7x9 g9 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd7x9 sd7x9 td7x9 65
+Td7x9 td7x9 0 d7x9 0 Z0=55 TD=168.607200p
+Cd7x9 d7x9 0 5.5p
+.save V(d7x9)
+Vd6x9 sd6x9 g9 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd6x9 sd6x9 td6x9 65
+Td6x9 td6x9 0 d6x9 0 Z0=55 TD=165.649800p
+Cd6x9 d6x9 0 5.5p
+.save V(d6x9)
+Vd5x9 sd5x9 g9 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd5x9 sd5x9 td5x9 65
+Td5x9 td5x9 0 d5x9 0 Z0=55 TD=163.849800p
+Cd5x9 d5x9 0 5.5p
+.save V(d5x9)
+Vpclkx9 spclkx9 g9 PULSE(2.43 .27 2n 4n 4n 16.833333n 41.666667n)
+Rpclkx9 spclkx9 tpclkx9 65
+Tpclkx9 tpclkx9 0 pclkx9 0 Z0=55 TD=220.875000p
+Cpclkx9 pclkx9 0 5.5p
+.save V(pclkx9)
+Vd4x9 sd4x9 g9 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd4x9 sd4x9 td4x9 65
+Td4x9 td4x9 0 d4x9 0 Z0=55 TD=163.601400p
+Cd4x9 d4x9 0 5.5p
+.save V(d4x9)
+Vd0x9 sd0x9 g9 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd0x9 sd0x9 td0x9 65
+Td0x9 td0x9 0 d0x9 0 Z0=55 TD=193.789800p
+Cd0x9 d0x9 0 5.5p
+.save V(d0x9)
+Vd3x9 sd3x9 g9 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd3x9 sd3x9 td3x9 65
+Td3x9 td3x9 0 d3x9 0 Z0=55 TD=162.958800p
+Cd3x9 d3x9 0 5.5p
+.save V(d3x9)
+Vd1x9 sd1x9 g9 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd1x9 sd1x9 td1x9 65
+Td1x9 td1x9 0 d1x9 0 Z0=55 TD=179.123400p
+Cd1x9 d1x9 0 5.5p
+.save V(d1x9)
+Vd2x9 sd2x9 g9 PULSE(.27 2.43 2n 4n 4n 37.666667n 83.333333n)
+Rd2x9 sd2x9 td2x9 65
+Td2x9 td2x9 0 d2x9 0 Z0=55 TD=166.722000p
+Cd2x9 d2x9 0 5.5p
+.save V(d2x9)
+.meas tran h9 MIN V(hrefx9)
+.meas tran p9 MAX V(pclkx9)
+.meas tran gd9 MIN V(g9)
+.tran 0 82n 0 5.5p
+.end
