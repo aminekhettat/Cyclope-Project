@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H133 · Commande analogique EN_A](../133-ena/README.md)** · 18 ouvertures, EN_A raccordée et couplage étudié. EN_IO reste interrompue.
+
 **[H132 · Requête analogique de la caméra](../132-reqa/README.md)** · 19 ouvertures, les trois requêtes rejoignent U301. EN_A et EN_IO restent interrompues.
 
 **[H131 · Commande du cœur caméra](../131-core/README.md)** · 21 ouvertures, EN_CORE raccordé, EN_IO et EN_A à reprendre.

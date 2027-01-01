@@ -1,0 +1,43 @@
+# H133 · Critères de la copie de convergence
+
+Conserver le schéma H132, les positions des 166 empreintes, les protections et le contour H72. Relier U301.6 à U152.3 sans nouvelle ouverture. Comparer les onze voies vidéo et les plans, contrôler les perçages et examiner le couplage des commandes.
+
+| Allocation | Preuve requise avant validation du produit | État H133 |
+|---|---|---|
+| HW F1–F2 | USB 5 V sans PD, démarrage sur carte vierge, ESD, appel de courant, protection, recharge seule et reprise | Continuité partielle du système, essais électriques requis |
+| HW F3–F4 | AXP2101, commutation des rails, absence de retour, séquence et temps de capture de l’OV3660 | DVP continu, commande et alimentation incomplètes |
+| HW et firmware F5–F7 | Veille profonde, appui long, bouton coincé, reprise après défaut, trois boutons et remontée des erreurs | Interdit de conclure sur un réseau ouvert |
+| CAO F8 | Accès J2 et J3 sans retourner la carte, antenne, étanchéité, pince, vibrations, chaleur et 50 g au pire cas | Jeux nominaux seulement, masse hors cible |
+| Intégration F9 | Tous les repères lisibles et points de test accessibles | Repères présents, accès physique à qualifier |
+
+Un DRC géométrique propre ne suffit pas. Exiger zéro connexion ouverte, les essais fonctionnels, la qualification mécanique et la revue des risques avant fabrication. Toute dérogation reste soumise au propriétaire.
+
+## Interface AXP2101
+
+HW doit confirmer que le lot tolère les rappels de 2,2 kΩ vers V33 en fonctionnement, au reset et lorsque les alimentations sont déséquilibrées. Mesurer les fronts aux deux extrémités, avec le gabarit puis sans celui-ci. Firmware doit démarrer les essais à 100 kHz après validation électrique et traiter les absences d’acquittement sans activer la caméra. Le passage à 400 kHz reste conditionné aux mesures et à la spécification du lot. CAO doit vérifier le dégagement de la pointe au nouveau TP17 et au TP1 sur produit assemblé.
+
+## AL1 · Contrôle avant activation
+
+Le firmware contrôle ADC_IO avant de valider EN_IO. Si la tension sort de sa plage ou si le délai expire, garder la caméra isolée et journaliser le défaut. HW doit établir ces seuils avec les tolérances du pont, de la référence et de la conversion, les transitoires, le retour de masse et la chute dans U151. Comparer à l’oscilloscope U1.18, R35.1, TP22, U151.1 et DOVDD à J2 en démarrage, charge maximale, arrêt et défaut. La mesure amont ne prouve ni la stabilité aval ni l’absence de retour hors tension.
+
+## AL2 et alimentation du cœur
+
+HW contrôle U1.19, R36.1, TP23, U152.1 et J2.21 pendant la montée puis sous charge. Le firmware doit inhiber EN_A si ADC_A est hors plage et maintenir le capteur en reset en cas de défaut. Vérifier l’état de GPIO3 pendant le démarrage avant de s’appuyer sur ADC_A. Mesurer DVDD sur J2.15 avec l’entrée d’U153 au minimum. Déterminer le courant simultané de la caméra et des traducteurs puis vérifier tous les cas de coupure de rail. La CAO doit garantir un accès à TP22, TP23 et aux points aval sans solliciter la nappe. Le logiciel mobile doit pouvoir récupérer le diagnostic de défaut conservé localement.
+
+## Autorisation du cœur DVDD
+
+HW vérifie la commande d’U153, la remise à zéro d’U601 et la logique de coupure U109 sur le même réseau EN_CORE. Contrôler le cas V33 présent et DOVDD absent, le démarrage sans firmware, le reset, la perte d’alimentation et le débranchement de la nappe. Mesurer simultanément TP29, TP16 et RESETB. Vérifier les niveaux garantis et les fronts à chaque récepteur. Interdire toute validation de la séquence si une commande ou une entrée reste flottante.
+
+Le firmware assure un état inactif de GPIO39, GPIO40 et GPIO41 avant de demander les rails. Il doit retirer les demandes lors d’un défaut et conserver le diagnostic. Tester la transition depuis un débogueur, la veille profonde et le redémarrage après défaut. L’équipe d’intégration actualise le gabarit pour TP1 et confirme le contact sur TP4 et TP29. R33 reste non montée par défaut.
+
+## Requête analogique de la caméra
+
+HW doit vérifier REQ_A sur U301.4 pendant les transitions de REQ_D, REQ_IO et du bus USB. Rechercher une impulsion non commandée sur EN_A, en particulier lorsque GPIO40 est en haute impédance. Valider les seuils et délais avec le lot prévu. Le firmware maintient les trois requêtes inactives durant la configuration et vérifie ADC_A avant toute autorisation analogique. Tester une coupure pendant le démarrage et journaliser le défaut.
+
+Le gabarit d’intégration doit viser TP4 au nouveau centre KiCad X = 78,65 mm, Y = 76,40 mm au dos. Vérifier la pointe avec le verrou et la nappe montés. Contrôler le masque sous R152 et les deux vias voisins. Reprendre le routage différentiel USB avant qualification.
+
+## Commutation analogique et cœur
+
+Mesurer EN_A à U152.3 et EN_CORE à U153.3 avec des sondes à faible capacité. Tester les deux sens de couplage, fronts montants et descendants, mise sous tension, reset, veille et alimentation partielle. Relever les pics, leur durée, les tensions AVDD et DVDD et tout démarrage parasite. Exiger les marges aux seuils garantis des lots retenus et l’absence de commutation sans commande. Vérifier la réaction du firmware et la journalisation. Reprendre le placement si les marges restent insuffisantes.
+
+Relever PCLK, HREF, VSYNC et les huit données au récepteur avec la nappe de série. Vérifier les temps d’établissement et de maintien au débit cible. Les seules longueurs du PCB ne peuvent valider la capture.
