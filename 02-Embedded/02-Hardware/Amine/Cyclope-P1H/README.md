@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H235 · Sections finies à garantir sur BAT, USB5 et VBUS](235-coupes/README.md)
+
 [H234 · Partage du courant de charge USB](234-partage/README.md)
 
 [H233 · Inductance de boucle et partage du découplage](233-boucles/README.md)
