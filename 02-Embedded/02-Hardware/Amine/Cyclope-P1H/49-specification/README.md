@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H151 · Essai GPIO12](../151-passage/README.md)** · 3 ouvertures. Référence maintenue en H150.
+
 **[H150 · Distribution 3,3 V](../150-v33/README.md)** · 3 ouvertures, comparaison des 28 vias et calcul local de résistance.
 
 **[H149 · CLK2](../149-rc/README.md)** · 3 ouvertures, essai de largeur V33 en échec.

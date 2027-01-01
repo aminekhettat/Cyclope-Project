@@ -1,0 +1,238 @@
+LTspice 26.2.1 for Windows
+Circuit: Z:\home\akhettat\Documents\Projects\Cyclope-BG\02-Embedded\02-Hardware\Amine\Cyclope-P1H\147-armn\armnH147.cir
+Start Time: Fri Jan  1 12:56:46 2027
+Options:plotwinsize=0 reltol=0.00001
+
+.step test=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 1e-05
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=3
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=4
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=6
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=7
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=8
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=9
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=11
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=12
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=13
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=14
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=15
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=16
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=17
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=18
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=19
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=20
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=21
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=22
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=23
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=24
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=25
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=26
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=27
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=28
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=29
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=30
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=31
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=32
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=33
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=34
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step test=35
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+Z:\home\akhettat\Documents\Projects\Cyclope-BG\02-Embedded\02-Hardware\Amine\Cyclope-P1H\147-armn\armnH147.cir
+
+
+Measurement: peak
+  step	MAX(V(armn))	FROM	TO
+     1	0.0161732975394	2e-09	1e-08
+     2	0.0803271532059	2e-09	1e-08
+     3	0.311050891876	2e-09	1e-08
+     4	0.012112156488	2e-09	1e-08
+     5	0.059797886759	2e-09	1e-08
+     6	0.228240862489	2e-09	1e-08
+     7	0.0027499999851	2e-09	1e-08
+     8	0.0137499999255	2e-09	1e-08
+     9	0.054999999702	2e-09	1e-08
+    10	0.0027490274515	2e-09	1e-08
+    11	0.0137440301478	2e-09	1e-08
+    12	0.0549527145922	2e-09	1e-08
+    13	0.0412393733859	2e-09	1e-08
+    14	0.197047010064	2e-09	1e-08
+    15	0.673806965351	2e-09	1e-08
+    16	0.0186044368893	2e-09	1e-08
+    17	0.0909884870052	2e-09	1e-08
+    18	0.336350977421	2e-09	1e-08
+    19	0.010969331488	2e-09	1e-08
+    20	0.0547647848725	2e-09	1e-08
+    21	0.216972023249	2e-09	1e-08
+    22	0.00949146598577	2e-09	1e-08
+    23	0.0470605194569	2e-09	1e-08
+    24	0.182327881455	2e-09	1e-08
+    25	0.0647027119994	2e-09	1e-08
+    26	0.299986362457	2e-09	1e-08
+    27	0.942823469639	2e-09	1e-08
+    28	0.0218539424241	2e-09	1e-08
+    29	0.106449894607	2e-09	1e-08
+    30	0.388229578733	2e-09	1e-08
+    31	0.0646868571639	2e-09	1e-08
+    32	0.299918204546	2e-09	1e-08
+    33	0.942655146122	2e-09	1e-08
+    34	0.0218521337956	2e-09	1e-08
+    35	0.106441311538	2e-09	1e-08
+    36	0.388201028109	2e-09	1e-08
+
+Measurement: late
+  step	V(armn)	at
+     1	8.32667268469e-16	2e-08
+     2	2.22044604925e-15	2e-08
+     3	1.31006316906e-14	2e-08
+     4	7.49400541622e-16	2e-08
+     5	2.16493489802e-15	2e-08
+     6	9.15933995316e-15	2e-08
+     7	8.18789480661e-16	2e-08
+     8	2.27595720048e-15	2e-08
+     9	1.31006316906e-14	2e-08
+    10	7.49400541622e-16	2e-08
+    11	2.16493489802e-15	2e-08
+    12	4.88498130835e-15	2e-08
+    13	2.20656826144e-15	2e-08
+    14	1.37667655054e-14	2e-08
+    15	9.34257515221e-12	2e-08
+    16	1.72344824402e-07	2e-08
+    17	1.13673036837e-06	2e-08
+    18	1.13791923247e-05	2e-08
+    19	2.20656826144e-15	2e-08
+    20	8.16170939007e-14	2e-08
+    21	1.0715455265e-10	2e-08
+    22	4.60411110264e-07	2e-08
+    23	2.94987660254e-06	2e-08
+    24	2.6843588829e-05	2e-08
+    25	0.0644810720829	2e-08
+    26	0.299033379258	2e-08
+    27	0.940469365018	2e-08
+    28	0.0218286292998	2e-08
+    29	0.106329776749	2e-08
+    30	0.387830155355	2e-08
+    31	0.0644968785346	2e-08
+    32	0.299101352692	2e-08
+    33	0.94063732028	2e-08
+    34	0.0218304377049	2e-08
+    35	0.10633835569	2e-08
+    36	0.387858659029	2e-08
+
+Total elapsed time: 1.560 seconds.

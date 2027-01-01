@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H151 · Essai GPIO12 sur copie, H150 reste la référence](151-passage/README.md)
+
 [H150 · Distribution 3,3 V rétablie au test de largeur](150-v33/README.md)
 
 [H149 · CLK2 reliée, distribution V33 à reprendre](149-rc/README.md)

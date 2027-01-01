@@ -1,0 +1,58 @@
+** Drc report for Cyclope.kicad_pcb **
+** Created on 2027-01-01T13:33:44+0100 **
+** Report includes: Errors, Warnings **
+
+** Found 8 DRC violations **
+[shorting_items]: Items shorting two nets (nets IO45_PD and GPIO12)
+    Local override; error
+    @(104.3700 mm, 81.0745 mm): Via [IO45_PD] on F.Cu - B.Cu
+    @(104.6000 mm, 81.0500 mm): Track [GPIO12] on In2.Cu, length 2.4500 mm
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0663 mm)
+    Rule: board setup constraints hole; error
+    @(104.6000 mm, 81.0500 mm): Track [GPIO12] on In2.Cu, length 2.4500 mm
+    @(104.3700 mm, 81.0745 mm): Via [IO45_PD] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets GPIO12 and BOOT)
+    Local override; error
+    @(104.6000 mm, 81.0500 mm): Track [GPIO12] on In2.Cu, length 2.4500 mm
+    @(105.6500 mm, 80.7950 mm): Via [BOOT] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0900 mm)
+    Rule: board setup constraints hole; error
+    @(104.6000 mm, 81.0500 mm): Track [GPIO12] on In2.Cu, length 2.4500 mm
+    @(105.6500 mm, 80.7950 mm): Via [BOOT] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(104.3850 mm, 80.5000 mm): Track [CLR2_N] on In2.Cu, length 1.0041 mm
+    @(104.6000 mm, 81.0500 mm): Track [GPIO12] on In2.Cu, length 2.4500 mm
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.0300 mm)
+    Local override; error
+    @(104.6000 mm, 81.0500 mm): Track [GPIO12] on In2.Cu, length 2.4500 mm
+    @(105.0950 mm, 81.2100 mm): Track [CLR2_N] on In2.Cu, length 0.7550 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(104.6000 mm, 81.0500 mm): Track [GPIO12] on In2.Cu, length 2.4500 mm
+    @(105.8500 mm, 81.2100 mm): Track [CLR2_N] on In2.Cu, length 1.1455 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(104.6000 mm, 81.0500 mm): Track [GPIO12] on In2.Cu, length 2.4500 mm
+
+** Found 4 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.5000 mm, 70.7875 mm): Pad 1 [CHGLED] of D9 on F.Cu
+    @(114.2950 mm, 66.7750 mm): Pad 1 [CHGLED] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.6000 mm, 81.0500 mm): Track [GPIO12] on In2.Cu, length 2.4500 mm
+    @(97.2000 mm, 81.3000 mm): Track [GPIO12] on B.Cu, length 0.2828 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.6000 mm, 81.0500 mm): Track [GPIO12] on In2.Cu, length 2.4500 mm
+    @(123.8375 mm, 70.9500 mm): Pad 3 [GPIO12] of U110 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(79.2000 mm, 66.8900 mm): Pad 1 [VRTC] of R23 on B.Cu
+    @(119.1550 mm, 67.5750 mm): Pad 28 [VRTC] of U1 on F.Cu
+
+** Found 0 Footprint errors **
+
+** End of Report **

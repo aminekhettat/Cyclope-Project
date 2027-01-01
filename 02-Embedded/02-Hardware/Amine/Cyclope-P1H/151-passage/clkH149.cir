@@ -1,0 +1,17 @@
+Cyclope H149 CLK2 passif, deux coins R et C, charge 5 a 20 pF
+.step param k list -1 0 1
+.step param cl list 5p 20p
+.step param inj list -1u 0 1u
+Varm arm 0 PWL(0 0 5u 0 5.005u 3.3 2m 3.3 2.000005m 0)
+R112 arm rc {47000*(1+0.01*k)}
+C112 rc 0 {4.7n*(1+0.05*k)}
+R113 rc clk {4700*(1+0.01*k)}
+Cpin clk 0 {cl}
+Ileak 0 clk {inj}
+.tran 0 4m 0 1u
+.options plotwinsize=0
+.meas tran up TRIG V(arm) VAL=1.65 RISE=1 TARG V(clk) VAL=2.31 RISE=1
+.meas tran dn TRIG V(arm) VAL=1.65 FALL=1 TARG V(clk) VAL=0.99 FALL=1
+.meas tran hi FIND V(clk) AT=1.99m
+.meas tran lo FIND V(clk) AT=3.99m
+.end
