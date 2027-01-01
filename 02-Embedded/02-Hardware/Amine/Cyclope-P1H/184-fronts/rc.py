@@ -42,12 +42,12 @@ def stamp(on,rs,scale):
  assert min(tau)>0
  T=Q.T*s;U=Q/s[:,None]
  return T,U,tau,D@A,out@A,out@B@np.linalg.inv(H)
-def sim(rs,step,scale):
+def sim(rs,step,scale,period=50):
  # Temps en ns. Chaque commutation est une frontière exacte de deux intervalles.
  time=np.arange(round(35000/step)+1)*step
  ctl=np.interp(time,[0,5000,5005,6250,6255,12000,12005,17000,17005,23000,23005],[0,0,1,1,0,0,1,1,0,0,1])
- phase=(time-1)%50
- inputs=np.array([np.ones_like(time),ctl,np.interp(phase,[0,.5,3,3.5],[0,1,1,0]),np.interp(phase,[0,1,25,26],[0,1,1,0])])
+ phase=(time-1)%period
+ inputs=np.array([np.ones_like(time),ctl,np.interp(phase,[0,.5,3,3.5],[0,1,1,0]),np.interp(phase,[0,1,period/2,period/2+1],[0,1,1,0])])
  state=None;tr=np.empty((6,len(time)))
  marks=[0,5002.5,6252.5,12002.5,17002.5,23002.5,35000]
  models=[stamp(on,rs,scale) for on in (False,True)]

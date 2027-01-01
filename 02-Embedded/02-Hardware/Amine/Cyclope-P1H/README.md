@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H186 · Compromis de courant et de décharge de R95](186-r95/README.md)
+
 [H185 · Fronts XCLK pendant le silence vidéo](185-silence/README.md)
 
 [H184 · Contrôle indépendant des fronts IO](184-fronts/README.md)
