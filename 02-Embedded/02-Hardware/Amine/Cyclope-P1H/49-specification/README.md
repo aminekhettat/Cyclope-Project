@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H141 · Commande RUN](../141-run/README.md)** · 10 ouvertures, cinq pastilles RUN reliées.
+
 **[H140 · Rappel de GPIO12](../140-gpio12/README.md)** · 11 ouvertures, U110.3 isolée.
 
 **[H139 · GPIO13](../139-gpio13/README.md)** · 12 ouvertures, GPIO13 raccordé.

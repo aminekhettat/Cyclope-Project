@@ -1,0 +1,219 @@
+LTspice 26.2.1 for Windows
+Circuit: Z:\home\akhettat\.cache\cyclope-validation\h133\couplageH133.cir
+Start Time: Fri Jan  1 11:01:38 2027
+Options:plotwinsize=0
+
+.step cm=2e-13 cl=5e-12 rd=25
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=5e-13 cl=5e-12 rd=25
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-12 cl=5e-12 rd=25
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-12 cl=5e-12 rd=25
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-13 cl=2e-11 rd=25
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=5e-13 cl=2e-11 rd=25
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-12 cl=2e-11 rd=25
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-12 cl=2e-11 rd=25
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-13 cl=5e-12 rd=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=5e-13 cl=5e-12 rd=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-12 cl=5e-12 rd=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-12 cl=5e-12 rd=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-13 cl=2e-11 rd=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=5e-13 cl=2e-11 rd=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-12 cl=2e-11 rd=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-12 cl=2e-11 rd=100
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-13 cl=5e-12 rd=10000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=5e-13 cl=5e-12 rd=10000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-12 cl=5e-12 rd=10000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-12 cl=5e-12 rd=10000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-13 cl=2e-11 rd=10000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=5e-13 cl=2e-11 rd=10000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-12 cl=2e-11 rd=10000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-12 cl=2e-11 rd=10000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+Z:\home\akhettat\.cache\cyclope-validation\h133\couplageH133.cir
+
+
+Measurement: fastpeak
+  step	MAX(V(vf))	FROM	TO
+     1	0.0322951152921	0	1.5e-08
+     2	0.0803264304996	0	1.5e-08
+     3	0.159114077687	0	1.5e-08
+     4	0.311047822237	0	1.5e-08
+     5	0.020739197731	0	1.5e-08
+     6	0.0514006391168	0	1.5e-08
+     7	0.101339556277	0	1.5e-08
+     8	0.197046324611	0	1.5e-08
+     9	0.0815358906984	0	1.5e-08
+    10	0.197046324611	0	1.5e-08
+    11	0.373165398836	0	1.5e-08
+    12	0.673805296421	0	1.5e-08
+    13	0.0289435237646	0	1.5e-08
+    14	0.0714238584042	0	1.5e-08
+    15	0.139835774899	0	1.5e-08
+    16	0.268351435661	0	1.5e-08
+    17	0.126922473311	0	1.5e-08
+    18	0.299998641014	0	1.5e-08
+    19	0.54999768734	0	1.5e-08
+    20	0.942853748798	0	1.5e-08
+    21	0.0326732285321	0	1.5e-08
+    22	0.0804877057672	0	1.5e-08
+    23	0.157142668962	0	1.5e-08
+    24	0.299999654293	0	1.5e-08
+
+Measurement: slowpeak
+  step	MAX(V(vs))	FROM	TO
+     1	0.00824999809265	0	1.5e-08
+     2	0.0206249896437	0	1.5e-08
+     3	0.0412499345839	0	1.5e-08
+     4	0.082499101758	0	1.5e-08
+     5	0.0080927927047	0	1.5e-08
+     6	0.020208530128	0	1.5e-08
+     7	0.0403359569609	0	1.5e-08
+     8	0.0803263038397	0	1.5e-08
+     9	0.0322950668633	0	1.5e-08
+    10	0.0803262963891	0	1.5e-08
+    11	0.159113809466	0	1.5e-08
+    12	0.311047285795	0	1.5e-08
+    13	0.0207391846925	0	1.5e-08
+    14	0.0514006018639	0	1.5e-08
+    15	0.101339489222	0	1.5e-08
+    16	0.197046205401	0	1.5e-08
+    17	0.126920640469	0	1.5e-08
+    18	0.299994558096	0	1.5e-08
+    19	0.549990832806	0	1.5e-08
+    20	0.942843675613	0	1.5e-08
+    21	0.0326731055975	0	1.5e-08
+    22	0.0804874151945	0	1.5e-08
+    23	0.157142102718	0	1.5e-08
+    24	0.299998641014	0	1.5e-08
+
+Measurement: fasttail
+  step	V(vf)	at
+     1	3.33066907388e-15	1.25e-08
+     2	8.04911692853e-15	1.25e-08
+     3	1.67643676718e-14	1.25e-08
+     4	2.55351295664e-14	1.25e-08
+     5	5.21076758132e-11	1.25e-08
+     6	1.72555476852e-10	1.25e-08
+     7	5.4137327954e-10	1.25e-08
+     8	2.50207043973e-09	1.25e-08
+     9	3.62691376933e-10	1.25e-08
+    10	2.50207043973e-09	1.25e-08
+    11	2.15602842247e-08	1.25e-08
+    12	4.2104048248e-07	1.25e-08
+    13	0.00020491729083	1.25e-08
+    14	0.000543667702005	1.25e-08
+    15	0.0011954990332	1.25e-08
+    16	0.00284864287824	1.25e-08
+    17	0.126898065209	1.25e-08
+    18	0.299944102764	1.25e-08
+    19	0.549906045198	1.25e-08
+    20	0.942719101906	1.25e-08
+    21	0.0326716080308	1.25e-08
+    22	0.0804837793112	1.25e-08
+    23	0.15713518858	1.25e-08
+    24	0.299986034632	1.25e-08
+
+Measurement: slowtail
+  step	V(vs)	at
+     1	3.33066907388e-15	1.4e-08
+     2	8.04911692853e-15	1.4e-08
+     3	1.68753899743e-14	1.4e-08
+     4	2.12052597703e-14	1.4e-08
+     5	2.03342655215e-11	1.4e-08
+     6	6.78433836889e-11	1.4e-08
+     7	2.15483131339e-10	1.4e-08
+     8	1.01998076652e-09	1.4e-08
+     9	1.43663220209e-10	1.4e-08
+    10	1.01998098856e-09	1.4e-08
+    11	9.19309472993e-09	1.4e-08
+    12	1.94364005779e-07	1.4e-08
+    13	0.00014683137124	1.4e-08
+    14	0.000391253663111	1.4e-08
+    15	0.000866382441018	1.4e-08
+    16	0.0020917133661	1.4e-08
+    17	0.126896232367	1.4e-08
+    18	0.299940004945	1.4e-08
+    19	0.549899160862	1.4e-08
+    20	0.942708998919	1.4e-08
+    21	0.0326714888215	1.4e-08
+    22	0.0804834887385	1.4e-08
+    23	0.157134622335	1.4e-08
+    24	0.29998499155	1.4e-08
+
+Total elapsed time: 9.962 seconds.
