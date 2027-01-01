@@ -63,3 +63,16 @@ python3 variante.py
 python3 parite.py
 BOARD=KiCad/Cyclope.kicad_pcb H='0.16 0.08 0.04 0.025' python3 cuivre4.py Bat156.csv BAT
 ```
+
+## Recherche de vias évitables
+
+[detours.py](detours.py) identifie les paires par les extrémités de segments, avec une seule branche de transit entre deux vias ramenant le signal sur la couche initiale. GND et V33 sont exclus pour protéger les plans. Les [52 candidats](Detours.csv) ont tous au moins un obstacle en ligne droite. [passages.py](passages.py) cherche alors une région libre continue entre les centres des anciens vias dans un rectangle étendu de 3 mm. Ce filtre optimiste accepte tout angle et ignore les zones remplissables. Il ne prouve ni la routabilité à 45° ni l’absence d’autres solutions après déplacement.
+
+| Jeu, retrait du bord | Piste d’essai | [Paires avec passage géométrique](Passages.csv) |
+|---|---|---|
+| 0,15 mm, 0,50 mm | 0,13 mm | Aucune |
+| 0,15 mm, 0,30 mm | 0,13 mm | Aucune |
+| 0,15 mm, 0,25 mm | 0,13 mm | ESP_EN |
+| 0,11 mm, 0,25 mm | 0,13 mm | ESP_EN et DOVDD |
+
+Une paire représente 0,63 % des 319 vias. Le détour ESP_EN exigerait un retrait inférieur à l’objectif de 0,30 mm. DOVDD exigerait un jeu inférieur à 0,15 mm dans cette recherche. Les deux options réduiraient les marges, sans preuve concernant les retours ou la séquence caméra. Conserver provisoirement les 319 vias, dont 68 de masse et 28 de V33. Gain retenu de 0 %. Ce résultat est local et ne constitue pas un minimum global. Les risques supplémentaires figurent dans l’[AMDEC](AMDEC.csv). Reproduire avec `python3 detours.py` puis `python3 passages.py`.
