@@ -2,6 +2,8 @@
 
 **Module imposé le 1er janvier 2027 · ESP32-S3-WROOM-1-N16R8 (U4).** Les variantes H71 sont archivées.
 
+[H72 · Choix des dimensions avec le WROOM imposé](72-wroom/README.md)
+
 [Spécification H49](49-specification/README.md) · [Avancement des essais](49-specification/suivi.csv) · [Comparatif des pièces](51-interruption/budget.csv)
 [H71 · ESP32-S3, comparaison des boîtiers et essais hors carte](71-esp32-s3/README.md)
 [H70 · Boutons, nappe, accès et placement des repères](70-acces-marquage/README.md)
