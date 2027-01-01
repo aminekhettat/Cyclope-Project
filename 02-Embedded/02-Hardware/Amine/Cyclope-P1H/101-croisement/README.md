@@ -1,6 +1,6 @@
 # H101 · Quand observer les onze voies vidéo ?
 
-**Essai en cours.** H100 donne une approximation par décalage. Les deux bancs joints inversent le pont de H07 tout en conservant le modèle TI, la charge de 858 mA, la référence interne et le solveur à trapèzes. Le cas 0 associe désormais la source basse au pont haut et le cas 2 la source haute au pont bas. Les calculs sont séquentiels.
+**Deux traces complètes contrôlées.** H100 donne une approximation par décalage. Les deux bancs joints inversent le pont de H07 tout en conservant le modèle TI, la charge de 858 mA, la référence interne et le solveur à trapèzes. Le cas 0 associe désormais la source basse au pont haut et le cas 2 la source haute au pont bas. Les calculs sont séquentiels.
 
 ## Référence avant croisement
 
@@ -26,4 +26,10 @@ Exécuter controle.py sans argument pour la référence. Après les deux simulat
 
 À 3,32 V de source avec 520 mΩ et 12 µF, le pont 56,56 kΩ / 9,99 kΩ donne 3,14695 V au creux de la pointe et 3,51971 V à la retombée au WROOM. À VOH supposé de 95 %, la pire marge H99 est de −64,82 mV. Dans les 85 tranches après la pointe, 28 présentent au moins un instant de marge négative, contre sept au pont bas. Le maximum dépasse le plafond de calcul H85 de 3,465 V de 54,71 mV, sans franchir la borne de fonctionnement de 3,6 V du module.
 
-Le simple décalage de consigne surestime le minimum en charge de 9,01 mV et sous-estime le maximum après décharge de 8,63 mV. H100 est donc utile pour trier les variantes, avec une erreur dynamique à prendre en compte. Le modèle conserve les avertissements numériques sur les diodes et ne couvre pas les limites de référence et de température. Le deuxième croisement reste à contrôler. Pour reproduire cette étape seule, passer uniquement 0 en dernier argument de controle.py.
+Le simple décalage de consigne surestime le minimum en charge de 9,01 mV et sous-estime le maximum après décharge de 8,63 mV. H100 est donc utile pour trier les variantes, avec une erreur dynamique à prendre en compte. Le modèle conserve les avertissements numériques sur les diodes et ne couvre pas les limites de référence et de température. Pour reproduire les deux étapes, passer 0 et 2 en arguments de controle.py après le chemin des traces.
+
+## Second croisement terminé · Source haute, pont bas
+
+[Journal LTspice](coin2H101.log) · [Enveloppes](coin2H101.csv). La source de 4,4 V, 120 mΩ et 24 µF avec pont 55,44 kΩ / 10,01 kΩ donne 3,04318 V au creux de la pointe. Il reste 43,18 mV avant 3,00 V, sans dispersion supplémentaire de la référence. La pointe de tension au WROOM avant sollicitation atteint 3,37922 V. La marge au niveau haut à 95 % descend à 40,54 mV sur cette fenêtre d’après le journal. Le découpage par µs donne 40,56 mV.
+
+Les deux traces atteignent 760 µs. Les quatre extrema par trace sont recoupés à moins de 1 mV avec les huit mesures LTspice. Les journaux complets, temps de calcul compris, concordent avec les fichiers source après retrait des chemins de machine. Le processus d’enveloppe a néanmoins renvoyé le code 143, cause indéterminée. Aucun redémarrage du calcul. Les résultats restent des simulations de sensibilité, avec les avertissements numériques H07. Ils renforcent le choix de tester l’adaptation H103 et le maintien de la consigne nominale de 3,3 V.

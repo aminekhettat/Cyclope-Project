@@ -8,7 +8,7 @@ mapping={
  'H104':('104-octet','exigences.md','octetH104.log','cas.csv','ecarts.csv','bilan.csv','budget.csv','catalogue.csv','nomenclature.csv','erc.rpt','drc.rpt','drc-020.rpt','AMDEC.csv'),
  'H103':('103-extremes-video','exigences.md','chargeH103.log','cas.csv','ecarts.csv','bilan.csv','tensions.csv','AMDEC.csv'),
  'H102':('102-retour-commun','exigences.md','communH102.log','finH102.log','bilan.csv','fronts.csv','fin.csv','ecarts.csv','sensibilite.csv','cadence.csv','reception.csv','AMDEC.csv'),
- 'H101':('101-croisement','exigences.md','coin0H101.cir','coin2H101.cir','controle.py','reference.csv','coin0H101.log','coin0H101.csv','comparaison.csv','AMDEC.csv'),
+ 'H101':('101-croisement','exigences.md','coin0H101.cir','coin2H101.cir','controle.py','reference.csv','coin0H101.log','coin0H101.csv','coin2H101.log','coin2H101.csv','comparaison.csv','AMDEC.csv'),
  'H100':('100-pont','exigences.md','pontH100.cir','pontH100.log','rejeu.csv','bilan.csv','catalogue.csv','AMDEC.csv'),
  'H99':('99-pointe-haute','exigences.md','trace.txt','formes.csv','ng.csv','nappe.csv','marges.csv','limites.csv','comparaison.csv','../94-capture/gearH94.log','AMDEC.csv'),
  'H98':('98-commutateurs','exigences.md','inverseH98.log','departH98.log','sequenceH98.log','ctseqH98.log','ctdepH98.log','inverse.csv','depart.csv','sequence.csv','ct.csv','budget.csv','catalogue.csv','drc.rpt','drc-020.rpt','erc.rpt','AMDEC.csv'),
