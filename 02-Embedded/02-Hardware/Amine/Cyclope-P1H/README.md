@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H231 · Synthèse décisionnelle et budgets thermique et massique](231-decision/README.md)
+
 [H230 · Décision de fabricabilité JLCPCB et PCBWay](230-fabricabilite/README.md)
 
 [H229 · Effet de la pause radio sur DOVDD](229-coincidence/README.md)
