@@ -1,5 +1,7 @@
 # Cyclope GEN3 · H156 · Distribution électrique
 
+[Synthèse et point de reprise](Synthese.md) · [Copie retenue dans KiCad](Angle/Cyclope.kicad_pro) · [Comparatif par réseau](Bilan.csv)
+
 Étude sur copies à partir de BG_WORK d7e5d50, dépôt initial propre. Fabrication et mise sous tension bloquées.
 
 ## Identité des références
