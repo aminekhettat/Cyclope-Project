@@ -1,0 +1,267 @@
+* H106 simulated downstream loss. PG represented by control PWL, nominal emitter off by default
+.subckt unit run clk rst clr pg params: test=0 rp106=10k
+.param corner=if(mod(test,2),7,0) modified=0
+.param event=floor(mod(test,6)/2) partial=if(test>=12,1,0)
+.param rp=1515 rg=1000
+* D-type Schmitt and dual logic-level NMOS. HCS74 on V33, clock on DOVDD.
+.param vv=if(mod(corner,2),2.884,2.716)
+.param ri=if(mod(floor(corner/2),2),10k,100k)
+.param slow=if(corner>=4,1,0)
+.param rout=if(slow,180,60)
+.param gpio=if(slow,65,20)
+.param hi=if(slow,2.32,1.37)
+.param lo=if(slow,.69,1.24)
+.param cp=if(slow,150p,40p)
+.param cg=if(slow,60p,15p)
+.model input SW(Ron=1 Roff=1T Vt={(hi+lo)/2} Vh={(hi-lo)/2})
+.model pin SW(Ron={gpio} Roff=1T Vt=.5)
+Vone one 0 1
+S1 one ena clr 0 input
+S2 one arm go 0 input
+R1 ena 0 100k
+R2 arm 0 100k
+* A = IO AND AV, B = A AND EN, active-low asynchronous clear.
+Sio one okio v 0 input
+Sav one okav av 0 input
+Rio okio 0 100k
+Rav okav 0 100k
+Bboth both 0 V=V(okio)*V(okav)
+Bclear clear 0 V=1-if(modified,delay(V(both),72n)*delay(V(ena),36n),V(ena))
+Afirst one 0 arm 0 clear inv aq 0 DFLOP Vhigh=1 Td=40n
+Asecond aq 0 arm 0 clear nq bq 0 DFLOP Vhigh=1 Td=40n
+Bkill q 0 V=V(nq)*3.3
+Rk q kill {if(slow,135,35)}
+Ck kill 0 10p
+Brun r 0 V=V(aq)*3.3
+Rr r run {if(slow,135,35)}
+Crun run 0 10p
+* GPIO11 held high as challenge, 1G08
+Bclock cl 0 V=if(V(run)>if(slow,.8,2),V(v),0)
+Rclk cl clk {gpio}
+Cclk clk 0 {cp}
+* RESETB pull-down and PWDN isolation, body tied to source
+.model mini NMOS(Level=1 Vto={if(slow,.95,.45)} Kp={if(slow,.65,1.2)} Rs=.25 Rd=.25 Is=1p)
+M1 rst kill 0 0 mini W=1u L=1u
+Rg run gate {rg}
+M2 pwd gate p p mini W=1u L=1u
+Cgs1 kill 0 19p
+Cgd1 kill rst 2.3p
+Cds1 rst 0 3.1p
+Cgs2 gate p 19p
+Cgd2 gate pwd 2.3p
+Cds2 pwd p 3.1p
+R153 en 0 4747
+R163 go 0 4747
+Cen en 0 {cg}
+Cgo go 0 {cg}
+Rrst v rst 1515
+Rri v rst {ri}
+Cr rst 0 {cp+10.5p}
+Roe rst 0 1.666667Meg
+Rpwd v pwd {rp}
+Rpi pwd 0 {ri}
+Cp pwd 0 {cp}
+Cpin p 0 15p
+Rpin p 0 100Meg
+S12 rst 0 g12 0 pin
+S13 p 0 g13 0 pin
+
+
+Vdd v 0 {vv}
+Van av 0 {vv}
+Ven en 0 PWL(0 0 .1u 0 .11u 3.3)
+R106 en clr {rp106}
+C106 clr 0 {cg}
+S106 clr 0 pg 0 od
+.model od SW(Ron=300 Roff=1T Vt=0.5)
+Vgo go 0 PWL(0 0 1.5u 0 1.505u 3.3 2u 3.3 2.005u 0 2.7u 0 2.705u 3.3 214u 3.3 214.005u 0 215u 0 215.005u 3.3 216u 3.3 216.005u 0 217u 0 217.005u 3.3)
+V12 g12 0 0
+V13 g13 0 1
+.ends unit
+Vpg0 pg0 0 0
+Vdv0 dv0 0 PWL(0 1.5 5u 1.5 15u 0 22u 0 32u 1.5)
+X0 r0 c0 z0 clr0 pg0 unit test=1 rp106=1
+.save V(r0) V(c0) V(z0) V(clr0) V(dv0)
+.meas tran init0 FIND V(r0) AT=4u
+.meas tran creux0 FIND V(c0) AT=21u
+.meas tran bas0 FIND V(clr0) AT=25u
+.meas tran retour0 FIND V(c0) AT=213u
+.meas tran arm0 FIND V(r0) AT=213u
+.meas tran reset0 FIND V(z0) AT=213u
+.meas tran un0 FIND V(z0) AT=216u
+.meas tran deux0 FIND V(z0) AT=218u
+Vpg1 pg1 0 PWL(0 0 16.4u 0 16.401u 1 209.6u 1 209.601u 0)
+Vdv1 dv1 0 PWL(0 1.5 5u 1.5 15u 0 22u 0 32u 1.5)
+X1 r1 c1 z1 clr1 pg1 unit test=1 rp106=10000
+.save V(r1) V(c1) V(z1) V(clr1) V(dv1)
+.meas tran init1 FIND V(r1) AT=4u
+.meas tran creux1 FIND V(c1) AT=21u
+.meas tran bas1 FIND V(clr1) AT=25u
+.meas tran retour1 FIND V(c1) AT=213u
+.meas tran arm1 FIND V(r1) AT=213u
+.meas tran reset1 FIND V(z1) AT=213u
+.meas tran un1 FIND V(z1) AT=216u
+.meas tran deux1 FIND V(z1) AT=218u
+.meas tran fin1 WHEN V(c1)=.54 FALL=1
+Vpg2 pg2 0 PWL(0 0 7.2u 0 7.2010000000000005u 1 166.6u 1 166.601u 0)
+Vdv2 dv2 0 PWL(0 1.5 5u 1.5 15u 0 22u 0 32u 1.5)
+X2 r2 c2 z2 clr2 pg2 unit test=0 rp106=10000
+.save V(r2) V(c2) V(z2) V(clr2) V(dv2)
+.meas tran init2 FIND V(r2) AT=4u
+.meas tran creux2 FIND V(c2) AT=21u
+.meas tran bas2 FIND V(clr2) AT=25u
+.meas tran retour2 FIND V(c2) AT=213u
+.meas tran arm2 FIND V(r2) AT=213u
+.meas tran reset2 FIND V(z2) AT=213u
+.meas tran un2 FIND V(z2) AT=216u
+.meas tran deux2 FIND V(z2) AT=218u
+.meas tran fin2 WHEN V(c2)=.54 FALL=1
+Vpg3 pg3 0 0
+Vdv3 dv3 0 PWL(0 1.5 5u 1.5 15u 1.33 22u 1.33 32u 1.5)
+X3 r3 c3 z3 clr3 pg3 unit test=1 rp106=1
+.save V(r3) V(c3) V(z3) V(clr3) V(dv3)
+.meas tran init3 FIND V(r3) AT=4u
+.meas tran creux3 FIND V(c3) AT=21u
+.meas tran bas3 FIND V(clr3) AT=25u
+.meas tran retour3 FIND V(c3) AT=213u
+.meas tran arm3 FIND V(r3) AT=213u
+.meas tran reset3 FIND V(z3) AT=213u
+.meas tran un3 FIND V(z3) AT=216u
+.meas tran deux3 FIND V(z3) AT=218u
+Vpg4 pg4 0 0
+Vdv4 dv4 0 PWL(0 1.5 5u 1.5 15u 1.33 22u 1.33 32u 1.5)
+X4 r4 c4 z4 clr4 pg4 unit test=1 rp106=10000
+.save V(r4) V(c4) V(z4) V(clr4) V(dv4)
+.meas tran init4 FIND V(r4) AT=4u
+.meas tran creux4 FIND V(c4) AT=21u
+.meas tran bas4 FIND V(clr4) AT=25u
+.meas tran retour4 FIND V(c4) AT=213u
+.meas tran arm4 FIND V(r4) AT=213u
+.meas tran reset4 FIND V(z4) AT=213u
+.meas tran un4 FIND V(z4) AT=216u
+.meas tran deux4 FIND V(z4) AT=218u
+Vpg5 pg5 0 PWL(0 0 12.676470588235295u 0 12.677470588235295u 1 163.47058823529412u 1 163.47158823529412u 0)
+Vdv5 dv5 0 PWL(0 1.5 5u 1.5 15u 1.33 22u 1.33 32u 1.5)
+X5 r5 c5 z5 clr5 pg5 unit test=0 rp106=10000
+.save V(r5) V(c5) V(z5) V(clr5) V(dv5)
+.meas tran init5 FIND V(r5) AT=4u
+.meas tran creux5 FIND V(c5) AT=21u
+.meas tran bas5 FIND V(clr5) AT=25u
+.meas tran retour5 FIND V(c5) AT=213u
+.meas tran arm5 FIND V(r5) AT=213u
+.meas tran reset5 FIND V(z5) AT=213u
+.meas tran un5 FIND V(z5) AT=216u
+.meas tran deux5 FIND V(z5) AT=218u
+.meas tran fin5 WHEN V(c5)=.54 FALL=1
+Vpg6 pg6 0 0
+Vdv6 dv6 0 PWL(0 1.5 5u 1.5 15u 1.41 22u 1.41 32u 1.5)
+X6 r6 c6 z6 clr6 pg6 unit test=1 rp106=1
+.save V(r6) V(c6) V(z6) V(clr6) V(dv6)
+.meas tran init6 FIND V(r6) AT=4u
+.meas tran creux6 FIND V(c6) AT=21u
+.meas tran bas6 FIND V(clr6) AT=25u
+.meas tran retour6 FIND V(c6) AT=213u
+.meas tran arm6 FIND V(r6) AT=213u
+.meas tran reset6 FIND V(z6) AT=213u
+.meas tran un6 FIND V(z6) AT=216u
+.meas tran deux6 FIND V(z6) AT=218u
+Vpg7 pg7 0 0
+Vdv7 dv7 0 PWL(0 1.5 5u 1.5 15u 1.41 22u 1.41 32u 1.5)
+X7 r7 c7 z7 clr7 pg7 unit test=1 rp106=10000
+.save V(r7) V(c7) V(z7) V(clr7) V(dv7)
+.meas tran init7 FIND V(r7) AT=4u
+.meas tran creux7 FIND V(c7) AT=21u
+.meas tran bas7 FIND V(clr7) AT=25u
+.meas tran retour7 FIND V(c7) AT=213u
+.meas tran arm7 FIND V(r7) AT=213u
+.meas tran reset7 FIND V(z7) AT=213u
+.meas tran un7 FIND V(z7) AT=216u
+.meas tran deux7 FIND V(z7) AT=218u
+Vpg8 pg8 0 0
+Vdv8 dv8 0 PWL(0 1.5 5u 1.5 15u 1.41 22u 1.41 32u 1.5)
+X8 r8 c8 z8 clr8 pg8 unit test=0 rp106=10000
+.save V(r8) V(c8) V(z8) V(clr8) V(dv8)
+.meas tran init8 FIND V(r8) AT=4u
+.meas tran creux8 FIND V(c8) AT=21u
+.meas tran bas8 FIND V(clr8) AT=25u
+.meas tran retour8 FIND V(c8) AT=213u
+.meas tran arm8 FIND V(r8) AT=213u
+.meas tran reset8 FIND V(z8) AT=213u
+.meas tran un8 FIND V(z8) AT=216u
+.meas tran deux8 FIND V(z8) AT=218u
+Vpg9 pg9 0 0
+Vdv9 dv9 0 PWL(0 1.5 5u 1.5 15u 0 22u 0 32u 1.5)
+X9 r9 c9 z9 clr9 pg9 unit test=1 rp106=1
+.save V(r9) V(c9) V(z9) V(clr9) V(dv9)
+.meas tran init9 FIND V(r9) AT=4u
+.meas tran creux9 FIND V(c9) AT=21u
+.meas tran bas9 FIND V(clr9) AT=25u
+.meas tran retour9 FIND V(c9) AT=213u
+.meas tran arm9 FIND V(r9) AT=213u
+.meas tran reset9 FIND V(z9) AT=213u
+.meas tran un9 FIND V(z9) AT=216u
+.meas tran deux9 FIND V(z9) AT=218u
+Vpg10 pg10 0 0
+Vdv10 dv10 0 PWL(0 1.5 5u 1.5 15u 0 22u 0 32u 1.5)
+X10 r10 c10 z10 clr10 pg10 unit test=1 rp106=10000
+.save V(r10) V(c10) V(z10) V(clr10) V(dv10)
+.meas tran init10 FIND V(r10) AT=4u
+.meas tran creux10 FIND V(c10) AT=21u
+.meas tran bas10 FIND V(clr10) AT=25u
+.meas tran retour10 FIND V(c10) AT=213u
+.meas tran arm10 FIND V(r10) AT=213u
+.meas tran reset10 FIND V(z10) AT=213u
+.meas tran un10 FIND V(z10) AT=216u
+.meas tran deux10 FIND V(z10) AT=218u
+Vpg11 pg11 0 0
+Vdv11 dv11 0 PWL(0 1.5 5u 1.5 15u 0 22u 0 32u 1.5)
+X11 r11 c11 z11 clr11 pg11 unit test=0 rp106=10000
+.save V(r11) V(c11) V(z11) V(clr11) V(dv11)
+.meas tran init11 FIND V(r11) AT=4u
+.meas tran creux11 FIND V(c11) AT=21u
+.meas tran bas11 FIND V(clr11) AT=25u
+.meas tran retour11 FIND V(c11) AT=213u
+.meas tran arm11 FIND V(r11) AT=213u
+.meas tran reset11 FIND V(z11) AT=213u
+.meas tran un11 FIND V(z11) AT=216u
+.meas tran deux11 FIND V(z11) AT=218u
+Vpg12 pg12 0 0
+Vdv12 dv12 0 PWL(0 1.5 5u 1.5 15u 1.27 22u 1.27 32u 1.5)
+X12 r12 c12 z12 clr12 pg12 unit test=1 rp106=1
+.save V(r12) V(c12) V(z12) V(clr12) V(dv12)
+.meas tran init12 FIND V(r12) AT=4u
+.meas tran creux12 FIND V(c12) AT=21u
+.meas tran bas12 FIND V(clr12) AT=25u
+.meas tran retour12 FIND V(c12) AT=213u
+.meas tran arm12 FIND V(r12) AT=213u
+.meas tran reset12 FIND V(z12) AT=213u
+.meas tran un12 FIND V(z12) AT=216u
+.meas tran deux12 FIND V(z12) AT=218u
+Vpg13 pg13 0 PWL(0 0 24.130434782608695u 0 24.131434782608697u 1 207.3913043478261u 1 207.3923043478261u 0)
+Vdv13 dv13 0 PWL(0 1.5 5u 1.5 15u 1.27 22u 1.27 32u 1.5)
+X13 r13 c13 z13 clr13 pg13 unit test=1 rp106=10000
+.save V(r13) V(c13) V(z13) V(clr13) V(dv13)
+.meas tran init13 FIND V(r13) AT=4u
+.meas tran creux13 FIND V(c13) AT=21u
+.meas tran bas13 FIND V(clr13) AT=25u
+.meas tran retour13 FIND V(c13) AT=213u
+.meas tran arm13 FIND V(r13) AT=213u
+.meas tran reset13 FIND V(z13) AT=213u
+.meas tran un13 FIND V(z13) AT=216u
+.meas tran deux13 FIND V(z13) AT=218u
+.meas tran fin13 WHEN V(c13)=.54 FALL=1
+Vpg14 pg14 0 PWL(0 0 11.065217391304348u 0 11.066217391304347u 1 164.3913043478261u 1 164.3923043478261u 0)
+Vdv14 dv14 0 PWL(0 1.5 5u 1.5 15u 1.27 22u 1.27 32u 1.5)
+X14 r14 c14 z14 clr14 pg14 unit test=0 rp106=10000
+.save V(r14) V(c14) V(z14) V(clr14) V(dv14)
+.meas tran init14 FIND V(r14) AT=4u
+.meas tran creux14 FIND V(c14) AT=21u
+.meas tran bas14 FIND V(clr14) AT=25u
+.meas tran retour14 FIND V(c14) AT=213u
+.meas tran arm14 FIND V(r14) AT=213u
+.meas tran reset14 FIND V(z14) AT=213u
+.meas tran un14 FIND V(z14) AT=216u
+.meas tran deux14 FIND V(z14) AT=218u
+.meas tran fin14 WHEN V(c14)=.54 FALL=1
+.tran 0 219u 0 40n
+.end

@@ -1,0 +1,200 @@
+LTspice 26.2.1 for Windows
+Circuit: coeurH106.cir
+Start Time: Fri Jan  1 05:53:34 2027
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Instance "x0:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x0:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x0:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x0:M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "x1:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x1:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x1:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x1:M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "x2:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x2:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x2:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x2:M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "x3:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x3:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x3:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x3:M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "x4:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x4:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x4:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x4:M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "x5:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x5:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x5:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x5:M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "x6:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x6:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x6:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x6:M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "x7:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x7:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x7:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x7:M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "x8:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x8:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x8:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x8:M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "x9:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x9:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x9:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x9:M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "x10:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x10:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x10:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x10:M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "x11:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x11:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x11:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x11:M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "x12:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x12:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x12:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x12:M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "x13:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x13:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x13:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x13:M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "x14:M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "x14:M1": Width narrower than recommended for a level 1 MOSFET.
+Instance "x14:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "x14:M2": Width narrower than recommended for a level 1 MOSFET.
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+coeurH106.cir
+
+init0: V(r0)=3.29999995232 at 4e-06
+creux0: V(c0)=2.88400006294 at 2.1e-05
+bas0: V(clr0)=3.29999995232 at 2.5e-05
+retour0: V(c0)=2.88400006294 at 0.000213
+arm0: V(r0)=3.29999995232 at 0.000213
+reset0: V(z0)=2.88172507286 at 0.000213
+un0: V(z0)=2.88172507286 at 0.000216
+deux0: V(z0)=2.88172507286 at 0.000218
+init1: V(r1)=3.29999995232 at 4e-06
+creux1: V(c1)=0 at 2.1e-05
+bas1: V(clr1)=0.0961165055633 at 2.5e-05
+retour1: V(c1)=0 at 0.000213
+arm1: V(r1)=6.62275577158e-18 at 0.000213
+reset1: V(z1)=0.0025296099484 at 0.000213
+un1: V(z1)=0.0025296099484 at 0.000216
+deux1: V(z1)=2.84503251225 at 0.000218
+fin1: V(c1)=.54 AT 1.64795759312e-05
+init2: V(r2)=3.29999995232 at 4e-06
+creux2: V(c2)=0 at 2.1e-05
+bas2: V(clr2)=0.0961165055633 at 2.5e-05
+retour2: V(c2)=0 at 0.000213
+arm2: V(r2)=-4.33093419352e-19 at 0.000213
+reset2: V(z2)=0.00144145241939 at 0.000213
+un2: V(z2)=0.00144145241939 at 0.000216
+deux2: V(z2)=2.71354641454 at 0.000218
+fin2: V(c2)=.54 AT 7.24652586066e-06
+init3: V(r3)=3.29999995232 at 4e-06
+creux3: V(c3)=2.88400006294 at 2.1e-05
+bas3: V(clr3)=3.29999995232 at 2.5e-05
+retour3: V(c3)=2.88400006294 at 0.000213
+arm3: V(r3)=3.29999995232 at 0.000213
+reset3: V(z3)=2.88172507286 at 0.000213
+un3: V(z3)=2.88172507286 at 0.000216
+deux3: V(z3)=2.88172507286 at 0.000218
+init4: V(r4)=3.29999995232 at 4e-06
+creux4: V(c4)=2.88400006294 at 2.1e-05
+bas4: V(clr4)=3.29999995232 at 2.5e-05
+retour4: V(c4)=2.88400006294 at 0.000213
+arm4: V(r4)=3.29999995232 at 0.000213
+reset4: V(z4)=2.88172507286 at 0.000213
+un4: V(z4)=2.88172507286 at 0.000216
+deux4: V(z4)=2.88172507286 at 0.000218
+init5: V(r5)=3.29999995232 at 4e-06
+creux5: V(c5)=0 at 2.1e-05
+bas5: V(clr5)=0.0961165055633 at 2.5e-05
+retour5: V(c5)=0 at 0.000213
+arm5: V(r5)=-1.75509288819e-18 at 0.000213
+reset5: V(z5)=0.00144145241939 at 0.000213
+un5: V(z5)=0.00144145241939 at 0.000216
+deux5: V(z5)=2.71354641454 at 0.000218
+fin5: V(c5)=.54 AT 1.27229964489e-05
+init6: V(r6)=3.29999995232 at 4e-06
+creux6: V(c6)=2.88400006294 at 2.1e-05
+bas6: V(clr6)=3.29999995232 at 2.5e-05
+retour6: V(c6)=2.88400006294 at 0.000213
+arm6: V(r6)=3.29999995232 at 0.000213
+reset6: V(z6)=2.88172507286 at 0.000213
+un6: V(z6)=2.88172507286 at 0.000216
+deux6: V(z6)=2.88172507286 at 0.000218
+init7: V(r7)=3.29999995232 at 4e-06
+creux7: V(c7)=2.88400006294 at 2.1e-05
+bas7: V(clr7)=3.29999995232 at 2.5e-05
+retour7: V(c7)=2.88400006294 at 0.000213
+arm7: V(r7)=3.29999995232 at 0.000213
+reset7: V(z7)=2.88172507286 at 0.000213
+un7: V(z7)=2.88172507286 at 0.000216
+deux7: V(z7)=2.88172507286 at 0.000218
+init8: V(r8)=3.29999995232 at 4e-06
+creux8: V(c8)=2.71600008011 at 2.1e-05
+bas8: V(clr8)=3.29999995232 at 2.5e-05
+retour8: V(c8)=2.71600008011 at 0.000213
+arm8: V(r8)=3.29999995232 at 0.000213
+reset8: V(z8)=2.71357011795 at 0.000213
+un8: V(z8)=2.71357011795 at 0.000216
+deux8: V(z8)=2.71357011795 at 0.000218
+init9: V(r9)=3.29999995232 at 4e-06
+creux9: V(c9)=2.88400006294 at 2.1e-05
+bas9: V(clr9)=3.29999995232 at 2.5e-05
+retour9: V(c9)=2.88400006294 at 0.000213
+arm9: V(r9)=3.29999995232 at 0.000213
+reset9: V(z9)=2.88172507286 at 0.000213
+un9: V(z9)=2.88172507286 at 0.000216
+deux9: V(z9)=2.88172507286 at 0.000218
+init10: V(r10)=3.29999995232 at 4e-06
+creux10: V(c10)=2.88400006294 at 2.1e-05
+bas10: V(clr10)=3.29999995232 at 2.5e-05
+retour10: V(c10)=2.88400006294 at 0.000213
+arm10: V(r10)=3.29999995232 at 0.000213
+reset10: V(z10)=2.88172507286 at 0.000213
+un10: V(z10)=2.88172507286 at 0.000216
+deux10: V(z10)=2.88172507286 at 0.000218
+init11: V(r11)=3.29999995232 at 4e-06
+creux11: V(c11)=2.71600008011 at 2.1e-05
+bas11: V(clr11)=3.29999995232 at 2.5e-05
+retour11: V(c11)=2.71600008011 at 0.000213
+arm11: V(r11)=3.29999995232 at 0.000213
+reset11: V(z11)=2.71357011795 at 0.000213
+un11: V(z11)=2.71357011795 at 0.000216
+deux11: V(z11)=2.71357011795 at 0.000218
+init12: V(r12)=3.29999995232 at 4e-06
+creux12: V(c12)=2.88400006294 at 2.1e-05
+bas12: V(clr12)=3.29999995232 at 2.5e-05
+retour12: V(c12)=2.88400006294 at 0.000213
+arm12: V(r12)=3.29999995232 at 0.000213
+reset12: V(z12)=2.88172507286 at 0.000213
+un12: V(z12)=2.88172507286 at 0.000216
+deux12: V(z12)=2.88172507286 at 0.000218
+init13: V(r13)=3.29999995232 at 4e-06
+creux13: V(c13)=2.88400006294 at 2.1e-05
+bas13: V(clr13)=0.0961165055633 at 2.5e-05
+retour13: V(c13)=0 at 0.000213
+arm13: V(r13)=-5.43175977902e-18 at 0.000213
+reset13: V(z13)=0.0025296099484 at 0.000213
+un13: V(z13)=0.0025296099484 at 0.000216
+deux13: V(z13)=2.84503251225 at 0.000218
+fin13: V(c13)=.54 AT 2.42100107139e-05
+init14: V(r14)=3.29999995232 at 4e-06
+creux14: V(c14)=0 at 2.1e-05
+bas14: V(clr14)=0.0961165055633 at 2.5e-05
+retour14: V(c14)=0 at 0.000213
+arm14: V(r14)=-1.75509288819e-18 at 0.000213
+reset14: V(z14)=0.00144145241939 at 0.000213
+un14: V(z14)=0.00144145241939 at 0.000216
+deux14: V(z14)=2.71354641454 at 0.000218
+fin14: V(c14)=.54 AT 1.1111743252e-05
+
+Total elapsed time: 8.367 seconds.

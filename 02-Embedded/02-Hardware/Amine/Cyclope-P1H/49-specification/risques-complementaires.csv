@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H106-1;F3;106-effacement/AMDEC.csv;PG reste haut pendant un creux de DVDD;Ouvert
+H106-2;F4;106-effacement/AMDEC.csv;Reprise de XCLK avec EN maintenu;Ouvert
+H106-3;F7;106-effacement/AMDEC.csv;Coupure de nappe invisible depuis la sortie LDO;Ouvert
+H106-4;F9;106-effacement/AMDEC.csv;V33 maintenu par les rappels de commande;Ouvert
+H106-5;F18;106-effacement/AMDEC.csv;Seuil de U81 franchi à la pointe radio;Ouvert
 H105-1;F3;105-autorisation-video/AMDEC.csv;Perte de DVDD avec EN maintenu ou perte de V33;Ouvert
 H105-2;F4;105-autorisation-video/AMDEC.csv;GPIO12 ouvert ou bloqué;Ouvert
 H105-3;F7;105-autorisation-video/AMDEC.csv;Charge supplémentaire sur RESETB;Ouvert

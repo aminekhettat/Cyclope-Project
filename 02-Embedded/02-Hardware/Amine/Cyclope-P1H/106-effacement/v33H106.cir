@@ -1,0 +1,490 @@
+* H106 V33 collapse with clamped SCCB and RESETB, PWDN possible fourth path
+.options reltol=.0001
+C0 v0 0 16u IC=3.3
+R0 v0 0 1
+B0 q0 0 V=2*max(0,(2.884-V(v0)-.3)/1550)
+G0 0 v0 q0 0 1
+.meas tran pic0 MAX V(q0)
+.meas tran charge0 INTEG V(q0)
+.meas tran fin0 FIND V(v0) AT=10m
+.meas tran seuil0 WHEN V(v0)=3 FALL=1
+.save V(v0) V(q0)
+C1 v1 0 16u IC=3.3
+R1 v1 0 1
+B1 q1 0 V=3*max(0,(2.884-V(v1)-.3)/1550)
+G1 0 v1 q1 0 1
+.meas tran pic1 MAX V(q1)
+.meas tran charge1 INTEG V(q1)
+.meas tran fin1 FIND V(v1) AT=10m
+.meas tran seuil1 WHEN V(v1)=3 FALL=1
+.save V(v1) V(q1)
+C2 v2 0 16u IC=3.3
+R2 v2 0 1
+B2 q2 0 V=4*max(0,(2.884-V(v2)-.3)/1550)
+G2 0 v2 q2 0 1
+.meas tran pic2 MAX V(q2)
+.meas tran charge2 INTEG V(q2)
+.meas tran fin2 FIND V(v2) AT=10m
+.meas tran seuil2 WHEN V(v2)=3 FALL=1
+.save V(v2) V(q2)
+C3 v3 0 16u IC=3.3
+R3 v3 0 1
+B3 q3 0 V=2*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v3)-.3)/1550)
+G3 0 v3 q3 0 1
+.meas tran pic3 MAX V(q3)
+.meas tran charge3 INTEG V(q3)
+.meas tran fin3 FIND V(v3) AT=10m
+.meas tran seuil3 WHEN V(v3)=3 FALL=1
+.save V(v3) V(q3)
+C4 v4 0 16u IC=3.3
+R4 v4 0 1
+B4 q4 0 V=3*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v4)-.3)/1550)
+G4 0 v4 q4 0 1
+.meas tran pic4 MAX V(q4)
+.meas tran charge4 INTEG V(q4)
+.meas tran fin4 FIND V(v4) AT=10m
+.meas tran seuil4 WHEN V(v4)=3 FALL=1
+.save V(v4) V(q4)
+C5 v5 0 16u IC=3.3
+R5 v5 0 1
+B5 q5 0 V=4*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v5)-.3)/1550)
+G5 0 v5 q5 0 1
+.meas tran pic5 MAX V(q5)
+.meas tran charge5 INTEG V(q5)
+.meas tran fin5 FIND V(v5) AT=10m
+.meas tran seuil5 WHEN V(v5)=3 FALL=1
+.save V(v5) V(q5)
+C6 v6 0 16u IC=3.3
+R6 v6 0 1
+B6 q6 0 V=2*max(0,(2.884*exp(-time/150u)-V(v6)-.3)/1550)
+G6 0 v6 q6 0 1
+.meas tran pic6 MAX V(q6)
+.meas tran charge6 INTEG V(q6)
+.meas tran fin6 FIND V(v6) AT=10m
+.meas tran seuil6 WHEN V(v6)=3 FALL=1
+.save V(v6) V(q6)
+C7 v7 0 16u IC=3.3
+R7 v7 0 1
+B7 q7 0 V=3*max(0,(2.884*exp(-time/150u)-V(v7)-.3)/1550)
+G7 0 v7 q7 0 1
+.meas tran pic7 MAX V(q7)
+.meas tran charge7 INTEG V(q7)
+.meas tran fin7 FIND V(v7) AT=10m
+.meas tran seuil7 WHEN V(v7)=3 FALL=1
+.save V(v7) V(q7)
+C8 v8 0 16u IC=3.3
+R8 v8 0 1
+B8 q8 0 V=4*max(0,(2.884*exp(-time/150u)-V(v8)-.3)/1550)
+G8 0 v8 q8 0 1
+.meas tran pic8 MAX V(q8)
+.meas tran charge8 INTEG V(q8)
+.meas tran fin8 FIND V(v8) AT=10m
+.meas tran seuil8 WHEN V(v8)=3 FALL=1
+.save V(v8) V(q8)
+C9 v9 0 44u IC=3.3
+R9 v9 0 1
+B9 q9 0 V=2*max(0,(2.884-V(v9)-.3)/1550)
+G9 0 v9 q9 0 1
+.meas tran pic9 MAX V(q9)
+.meas tran charge9 INTEG V(q9)
+.meas tran fin9 FIND V(v9) AT=10m
+.meas tran seuil9 WHEN V(v9)=3 FALL=1
+.save V(v9) V(q9)
+C10 v10 0 44u IC=3.3
+R10 v10 0 1
+B10 q10 0 V=3*max(0,(2.884-V(v10)-.3)/1550)
+G10 0 v10 q10 0 1
+.meas tran pic10 MAX V(q10)
+.meas tran charge10 INTEG V(q10)
+.meas tran fin10 FIND V(v10) AT=10m
+.meas tran seuil10 WHEN V(v10)=3 FALL=1
+.save V(v10) V(q10)
+C11 v11 0 44u IC=3.3
+R11 v11 0 1
+B11 q11 0 V=4*max(0,(2.884-V(v11)-.3)/1550)
+G11 0 v11 q11 0 1
+.meas tran pic11 MAX V(q11)
+.meas tran charge11 INTEG V(q11)
+.meas tran fin11 FIND V(v11) AT=10m
+.meas tran seuil11 WHEN V(v11)=3 FALL=1
+.save V(v11) V(q11)
+C12 v12 0 44u IC=3.3
+R12 v12 0 1
+B12 q12 0 V=2*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v12)-.3)/1550)
+G12 0 v12 q12 0 1
+.meas tran pic12 MAX V(q12)
+.meas tran charge12 INTEG V(q12)
+.meas tran fin12 FIND V(v12) AT=10m
+.meas tran seuil12 WHEN V(v12)=3 FALL=1
+.save V(v12) V(q12)
+C13 v13 0 44u IC=3.3
+R13 v13 0 1
+B13 q13 0 V=3*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v13)-.3)/1550)
+G13 0 v13 q13 0 1
+.meas tran pic13 MAX V(q13)
+.meas tran charge13 INTEG V(q13)
+.meas tran fin13 FIND V(v13) AT=10m
+.meas tran seuil13 WHEN V(v13)=3 FALL=1
+.save V(v13) V(q13)
+C14 v14 0 44u IC=3.3
+R14 v14 0 1
+B14 q14 0 V=4*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v14)-.3)/1550)
+G14 0 v14 q14 0 1
+.meas tran pic14 MAX V(q14)
+.meas tran charge14 INTEG V(q14)
+.meas tran fin14 FIND V(v14) AT=10m
+.meas tran seuil14 WHEN V(v14)=3 FALL=1
+.save V(v14) V(q14)
+C15 v15 0 44u IC=3.3
+R15 v15 0 1
+B15 q15 0 V=2*max(0,(2.884*exp(-time/150u)-V(v15)-.3)/1550)
+G15 0 v15 q15 0 1
+.meas tran pic15 MAX V(q15)
+.meas tran charge15 INTEG V(q15)
+.meas tran fin15 FIND V(v15) AT=10m
+.meas tran seuil15 WHEN V(v15)=3 FALL=1
+.save V(v15) V(q15)
+C16 v16 0 44u IC=3.3
+R16 v16 0 1
+B16 q16 0 V=3*max(0,(2.884*exp(-time/150u)-V(v16)-.3)/1550)
+G16 0 v16 q16 0 1
+.meas tran pic16 MAX V(q16)
+.meas tran charge16 INTEG V(q16)
+.meas tran fin16 FIND V(v16) AT=10m
+.meas tran seuil16 WHEN V(v16)=3 FALL=1
+.save V(v16) V(q16)
+C17 v17 0 44u IC=3.3
+R17 v17 0 1
+B17 q17 0 V=4*max(0,(2.884*exp(-time/150u)-V(v17)-.3)/1550)
+G17 0 v17 q17 0 1
+.meas tran pic17 MAX V(q17)
+.meas tran charge17 INTEG V(q17)
+.meas tran fin17 FIND V(v17) AT=10m
+.meas tran seuil17 WHEN V(v17)=3 FALL=1
+.save V(v17) V(q17)
+C18 v18 0 16u IC=3.3
+R18 v18 0 6
+B18 q18 0 V=2*max(0,(2.884-V(v18)-.3)/1550)
+G18 0 v18 q18 0 1
+.meas tran pic18 MAX V(q18)
+.meas tran charge18 INTEG V(q18)
+.meas tran fin18 FIND V(v18) AT=10m
+.meas tran seuil18 WHEN V(v18)=3 FALL=1
+.save V(v18) V(q18)
+C19 v19 0 16u IC=3.3
+R19 v19 0 6
+B19 q19 0 V=3*max(0,(2.884-V(v19)-.3)/1550)
+G19 0 v19 q19 0 1
+.meas tran pic19 MAX V(q19)
+.meas tran charge19 INTEG V(q19)
+.meas tran fin19 FIND V(v19) AT=10m
+.meas tran seuil19 WHEN V(v19)=3 FALL=1
+.save V(v19) V(q19)
+C20 v20 0 16u IC=3.3
+R20 v20 0 6
+B20 q20 0 V=4*max(0,(2.884-V(v20)-.3)/1550)
+G20 0 v20 q20 0 1
+.meas tran pic20 MAX V(q20)
+.meas tran charge20 INTEG V(q20)
+.meas tran fin20 FIND V(v20) AT=10m
+.meas tran seuil20 WHEN V(v20)=3 FALL=1
+.save V(v20) V(q20)
+C21 v21 0 16u IC=3.3
+R21 v21 0 6
+B21 q21 0 V=2*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v21)-.3)/1550)
+G21 0 v21 q21 0 1
+.meas tran pic21 MAX V(q21)
+.meas tran charge21 INTEG V(q21)
+.meas tran fin21 FIND V(v21) AT=10m
+.meas tran seuil21 WHEN V(v21)=3 FALL=1
+.save V(v21) V(q21)
+C22 v22 0 16u IC=3.3
+R22 v22 0 6
+B22 q22 0 V=3*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v22)-.3)/1550)
+G22 0 v22 q22 0 1
+.meas tran pic22 MAX V(q22)
+.meas tran charge22 INTEG V(q22)
+.meas tran fin22 FIND V(v22) AT=10m
+.meas tran seuil22 WHEN V(v22)=3 FALL=1
+.save V(v22) V(q22)
+C23 v23 0 16u IC=3.3
+R23 v23 0 6
+B23 q23 0 V=4*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v23)-.3)/1550)
+G23 0 v23 q23 0 1
+.meas tran pic23 MAX V(q23)
+.meas tran charge23 INTEG V(q23)
+.meas tran fin23 FIND V(v23) AT=10m
+.meas tran seuil23 WHEN V(v23)=3 FALL=1
+.save V(v23) V(q23)
+C24 v24 0 16u IC=3.3
+R24 v24 0 6
+B24 q24 0 V=2*max(0,(2.884*exp(-time/150u)-V(v24)-.3)/1550)
+G24 0 v24 q24 0 1
+.meas tran pic24 MAX V(q24)
+.meas tran charge24 INTEG V(q24)
+.meas tran fin24 FIND V(v24) AT=10m
+.meas tran seuil24 WHEN V(v24)=3 FALL=1
+.save V(v24) V(q24)
+C25 v25 0 16u IC=3.3
+R25 v25 0 6
+B25 q25 0 V=3*max(0,(2.884*exp(-time/150u)-V(v25)-.3)/1550)
+G25 0 v25 q25 0 1
+.meas tran pic25 MAX V(q25)
+.meas tran charge25 INTEG V(q25)
+.meas tran fin25 FIND V(v25) AT=10m
+.meas tran seuil25 WHEN V(v25)=3 FALL=1
+.save V(v25) V(q25)
+C26 v26 0 16u IC=3.3
+R26 v26 0 6
+B26 q26 0 V=4*max(0,(2.884*exp(-time/150u)-V(v26)-.3)/1550)
+G26 0 v26 q26 0 1
+.meas tran pic26 MAX V(q26)
+.meas tran charge26 INTEG V(q26)
+.meas tran fin26 FIND V(v26) AT=10m
+.meas tran seuil26 WHEN V(v26)=3 FALL=1
+.save V(v26) V(q26)
+C27 v27 0 44u IC=3.3
+R27 v27 0 6
+B27 q27 0 V=2*max(0,(2.884-V(v27)-.3)/1550)
+G27 0 v27 q27 0 1
+.meas tran pic27 MAX V(q27)
+.meas tran charge27 INTEG V(q27)
+.meas tran fin27 FIND V(v27) AT=10m
+.meas tran seuil27 WHEN V(v27)=3 FALL=1
+.save V(v27) V(q27)
+C28 v28 0 44u IC=3.3
+R28 v28 0 6
+B28 q28 0 V=3*max(0,(2.884-V(v28)-.3)/1550)
+G28 0 v28 q28 0 1
+.meas tran pic28 MAX V(q28)
+.meas tran charge28 INTEG V(q28)
+.meas tran fin28 FIND V(v28) AT=10m
+.meas tran seuil28 WHEN V(v28)=3 FALL=1
+.save V(v28) V(q28)
+C29 v29 0 44u IC=3.3
+R29 v29 0 6
+B29 q29 0 V=4*max(0,(2.884-V(v29)-.3)/1550)
+G29 0 v29 q29 0 1
+.meas tran pic29 MAX V(q29)
+.meas tran charge29 INTEG V(q29)
+.meas tran fin29 FIND V(v29) AT=10m
+.meas tran seuil29 WHEN V(v29)=3 FALL=1
+.save V(v29) V(q29)
+C30 v30 0 44u IC=3.3
+R30 v30 0 6
+B30 q30 0 V=2*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v30)-.3)/1550)
+G30 0 v30 q30 0 1
+.meas tran pic30 MAX V(q30)
+.meas tran charge30 INTEG V(q30)
+.meas tran fin30 FIND V(v30) AT=10m
+.meas tran seuil30 WHEN V(v30)=3 FALL=1
+.save V(v30) V(q30)
+C31 v31 0 44u IC=3.3
+R31 v31 0 6
+B31 q31 0 V=3*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v31)-.3)/1550)
+G31 0 v31 q31 0 1
+.meas tran pic31 MAX V(q31)
+.meas tran charge31 INTEG V(q31)
+.meas tran fin31 FIND V(v31) AT=10m
+.meas tran seuil31 WHEN V(v31)=3 FALL=1
+.save V(v31) V(q31)
+C32 v32 0 44u IC=3.3
+R32 v32 0 6
+B32 q32 0 V=4*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v32)-.3)/1550)
+G32 0 v32 q32 0 1
+.meas tran pic32 MAX V(q32)
+.meas tran charge32 INTEG V(q32)
+.meas tran fin32 FIND V(v32) AT=10m
+.meas tran seuil32 WHEN V(v32)=3 FALL=1
+.save V(v32) V(q32)
+C33 v33 0 44u IC=3.3
+R33 v33 0 6
+B33 q33 0 V=2*max(0,(2.884*exp(-time/150u)-V(v33)-.3)/1550)
+G33 0 v33 q33 0 1
+.meas tran pic33 MAX V(q33)
+.meas tran charge33 INTEG V(q33)
+.meas tran fin33 FIND V(v33) AT=10m
+.meas tran seuil33 WHEN V(v33)=3 FALL=1
+.save V(v33) V(q33)
+C34 v34 0 44u IC=3.3
+R34 v34 0 6
+B34 q34 0 V=3*max(0,(2.884*exp(-time/150u)-V(v34)-.3)/1550)
+G34 0 v34 q34 0 1
+.meas tran pic34 MAX V(q34)
+.meas tran charge34 INTEG V(q34)
+.meas tran fin34 FIND V(v34) AT=10m
+.meas tran seuil34 WHEN V(v34)=3 FALL=1
+.save V(v34) V(q34)
+C35 v35 0 44u IC=3.3
+R35 v35 0 6
+B35 q35 0 V=4*max(0,(2.884*exp(-time/150u)-V(v35)-.3)/1550)
+G35 0 v35 q35 0 1
+.meas tran pic35 MAX V(q35)
+.meas tran charge35 INTEG V(q35)
+.meas tran fin35 FIND V(v35) AT=10m
+.meas tran seuil35 WHEN V(v35)=3 FALL=1
+.save V(v35) V(q35)
+C36 v36 0 16u IC=3.3
+R36 v36 0 33
+B36 q36 0 V=2*max(0,(2.884-V(v36)-.3)/1550)
+G36 0 v36 q36 0 1
+.meas tran pic36 MAX V(q36)
+.meas tran charge36 INTEG V(q36)
+.meas tran fin36 FIND V(v36) AT=10m
+.meas tran seuil36 WHEN V(v36)=3 FALL=1
+.save V(v36) V(q36)
+C37 v37 0 16u IC=3.3
+R37 v37 0 33
+B37 q37 0 V=3*max(0,(2.884-V(v37)-.3)/1550)
+G37 0 v37 q37 0 1
+.meas tran pic37 MAX V(q37)
+.meas tran charge37 INTEG V(q37)
+.meas tran fin37 FIND V(v37) AT=10m
+.meas tran seuil37 WHEN V(v37)=3 FALL=1
+.save V(v37) V(q37)
+C38 v38 0 16u IC=3.3
+R38 v38 0 33
+B38 q38 0 V=4*max(0,(2.884-V(v38)-.3)/1550)
+G38 0 v38 q38 0 1
+.meas tran pic38 MAX V(q38)
+.meas tran charge38 INTEG V(q38)
+.meas tran fin38 FIND V(v38) AT=10m
+.meas tran seuil38 WHEN V(v38)=3 FALL=1
+.save V(v38) V(q38)
+C39 v39 0 16u IC=3.3
+R39 v39 0 33
+B39 q39 0 V=2*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v39)-.3)/1550)
+G39 0 v39 q39 0 1
+.meas tran pic39 MAX V(q39)
+.meas tran charge39 INTEG V(q39)
+.meas tran fin39 FIND V(v39) AT=10m
+.meas tran seuil39 WHEN V(v39)=3 FALL=1
+.save V(v39) V(q39)
+C40 v40 0 16u IC=3.3
+R40 v40 0 33
+B40 q40 0 V=3*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v40)-.3)/1550)
+G40 0 v40 q40 0 1
+.meas tran pic40 MAX V(q40)
+.meas tran charge40 INTEG V(q40)
+.meas tran fin40 FIND V(v40) AT=10m
+.meas tran seuil40 WHEN V(v40)=3 FALL=1
+.save V(v40) V(q40)
+C41 v41 0 16u IC=3.3
+R41 v41 0 33
+B41 q41 0 V=4*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v41)-.3)/1550)
+G41 0 v41 q41 0 1
+.meas tran pic41 MAX V(q41)
+.meas tran charge41 INTEG V(q41)
+.meas tran fin41 FIND V(v41) AT=10m
+.meas tran seuil41 WHEN V(v41)=3 FALL=1
+.save V(v41) V(q41)
+C42 v42 0 16u IC=3.3
+R42 v42 0 33
+B42 q42 0 V=2*max(0,(2.884*exp(-time/150u)-V(v42)-.3)/1550)
+G42 0 v42 q42 0 1
+.meas tran pic42 MAX V(q42)
+.meas tran charge42 INTEG V(q42)
+.meas tran fin42 FIND V(v42) AT=10m
+.meas tran seuil42 WHEN V(v42)=3 FALL=1
+.save V(v42) V(q42)
+C43 v43 0 16u IC=3.3
+R43 v43 0 33
+B43 q43 0 V=3*max(0,(2.884*exp(-time/150u)-V(v43)-.3)/1550)
+G43 0 v43 q43 0 1
+.meas tran pic43 MAX V(q43)
+.meas tran charge43 INTEG V(q43)
+.meas tran fin43 FIND V(v43) AT=10m
+.meas tran seuil43 WHEN V(v43)=3 FALL=1
+.save V(v43) V(q43)
+C44 v44 0 16u IC=3.3
+R44 v44 0 33
+B44 q44 0 V=4*max(0,(2.884*exp(-time/150u)-V(v44)-.3)/1550)
+G44 0 v44 q44 0 1
+.meas tran pic44 MAX V(q44)
+.meas tran charge44 INTEG V(q44)
+.meas tran fin44 FIND V(v44) AT=10m
+.meas tran seuil44 WHEN V(v44)=3 FALL=1
+.save V(v44) V(q44)
+C45 v45 0 44u IC=3.3
+R45 v45 0 33
+B45 q45 0 V=2*max(0,(2.884-V(v45)-.3)/1550)
+G45 0 v45 q45 0 1
+.meas tran pic45 MAX V(q45)
+.meas tran charge45 INTEG V(q45)
+.meas tran fin45 FIND V(v45) AT=10m
+.meas tran seuil45 WHEN V(v45)=3 FALL=1
+.save V(v45) V(q45)
+C46 v46 0 44u IC=3.3
+R46 v46 0 33
+B46 q46 0 V=3*max(0,(2.884-V(v46)-.3)/1550)
+G46 0 v46 q46 0 1
+.meas tran pic46 MAX V(q46)
+.meas tran charge46 INTEG V(q46)
+.meas tran fin46 FIND V(v46) AT=10m
+.meas tran seuil46 WHEN V(v46)=3 FALL=1
+.save V(v46) V(q46)
+C47 v47 0 44u IC=3.3
+R47 v47 0 33
+B47 q47 0 V=4*max(0,(2.884-V(v47)-.3)/1550)
+G47 0 v47 q47 0 1
+.meas tran pic47 MAX V(q47)
+.meas tran charge47 INTEG V(q47)
+.meas tran fin47 FIND V(v47) AT=10m
+.meas tran seuil47 WHEN V(v47)=3 FALL=1
+.save V(v47) V(q47)
+C48 v48 0 44u IC=3.3
+R48 v48 0 33
+B48 q48 0 V=2*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v48)-.3)/1550)
+G48 0 v48 q48 0 1
+.meas tran pic48 MAX V(q48)
+.meas tran charge48 INTEG V(q48)
+.meas tran fin48 FIND V(v48) AT=10m
+.meas tran seuil48 WHEN V(v48)=3 FALL=1
+.save V(v48) V(q48)
+C49 v49 0 44u IC=3.3
+R49 v49 0 33
+B49 q49 0 V=3*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v49)-.3)/1550)
+G49 0 v49 q49 0 1
+.meas tran pic49 MAX V(q49)
+.meas tran charge49 INTEG V(q49)
+.meas tran fin49 FIND V(v49) AT=10m
+.meas tran seuil49 WHEN V(v49)=3 FALL=1
+.save V(v49) V(q49)
+C50 v50 0 44u IC=3.3
+R50 v50 0 33
+B50 q50 0 V=4*max(0,(2.884*exp(-max(0,time-10u)/150u)-V(v50)-.3)/1550)
+G50 0 v50 q50 0 1
+.meas tran pic50 MAX V(q50)
+.meas tran charge50 INTEG V(q50)
+.meas tran fin50 FIND V(v50) AT=10m
+.meas tran seuil50 WHEN V(v50)=3 FALL=1
+.save V(v50) V(q50)
+C51 v51 0 44u IC=3.3
+R51 v51 0 33
+B51 q51 0 V=2*max(0,(2.884*exp(-time/150u)-V(v51)-.3)/1550)
+G51 0 v51 q51 0 1
+.meas tran pic51 MAX V(q51)
+.meas tran charge51 INTEG V(q51)
+.meas tran fin51 FIND V(v51) AT=10m
+.meas tran seuil51 WHEN V(v51)=3 FALL=1
+.save V(v51) V(q51)
+C52 v52 0 44u IC=3.3
+R52 v52 0 33
+B52 q52 0 V=3*max(0,(2.884*exp(-time/150u)-V(v52)-.3)/1550)
+G52 0 v52 q52 0 1
+.meas tran pic52 MAX V(q52)
+.meas tran charge52 INTEG V(q52)
+.meas tran fin52 FIND V(v52) AT=10m
+.meas tran seuil52 WHEN V(v52)=3 FALL=1
+.save V(v52) V(q52)
+C53 v53 0 44u IC=3.3
+R53 v53 0 33
+B53 q53 0 V=4*max(0,(2.884*exp(-time/150u)-V(v53)-.3)/1550)
+G53 0 v53 q53 0 1
+.meas tran pic53 MAX V(q53)
+.meas tran charge53 INTEG V(q53)
+.meas tran fin53 FIND V(v53) AT=10m
+.meas tran seuil53 WHEN V(v53)=3 FALL=1
+.save V(v53) V(q53)
+.tran 0 10m 0 .5u uic
+.end

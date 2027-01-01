@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H106 · Perte du cœur et retour vers V33](106-effacement/README.md)
+
 [H105 · Autorisation des onze sorties](105-autorisation-video/README.md)
 
 [H104 · Adaptation octuple du bus vidéo](104-octet/README.md)

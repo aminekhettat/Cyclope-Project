@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/DVP.kicad_sch</source>
+    <date>2027-01-01T05:55:18+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope H106 • étude monocarte</title>
+        <company>Blind Systems</company>
+        <rev>P1H-106</rev>
+        <date/>
+        <source>DVP.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C155">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H106" part="C155_H106" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>45ef57e0-dfee-5750-89f5-0058d4298489</tstamps>
+    </comp>
+    <comp ref="C156">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H106" part="C156_H106" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5f2263b1-5430-5d24-9994-463b19f4058a</tstamps>
+    </comp>
+    <comp ref="J0">
+      <value>INTERFACES</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H106" part="J0_H106" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3965a110-cbf3-577e-881a-9cc3753ab110</tstamps>
+    </comp>
+    <comp ref="R106">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="MPN">0402WGF1002TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H106" part="R106_H106" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="MPN" value="0402WGF1002TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe0a19e1-dbb3-52fb-ae97-99931b9996ac</tstamps>
+    </comp>
+    <comp ref="R153">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25900</field>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H106" part="R153_H106" description=""/>
+      <property name="LCSC" value="C25900"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68790948-95b3-52e1-832b-9dcca576b4da</tstamps>
+    </comp>
+    <comp ref="U153">
+      <value>TPS74515PQWDRVRQ1</value>
+      <footprint>Cyclope:DRV0006</footprint>
+      <fields>
+        <field name="LCSC">C2876242</field>
+        <field name="MPN">TPS74515PQWDRVRQ1</field>
+        <field name="Footprint">Cyclope:DRV0006</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H106" part="U153_H106" description=""/>
+      <property name="LCSC" value="C2876242"/>
+      <property name="MPN" value="TPS74515PQWDRVRQ1"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>959f9fe8-c194-5e19-872a-77129dfddd73</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="H106" part="C155_H106">
+      <fields>
+        <field name="Reference">C155</field>
+        <field name="Value">1u</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H106" part="C156_H106">
+      <fields>
+        <field name="Reference">C156</field>
+        <field name="Value">1u</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H106" part="J0_H106">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">INTERFACES</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN_LDO" type="power_out"/>
+        <pin num="2" name="GND" type="power_out"/>
+        <pin num="3" name="EN_CORE" type="output"/>
+        <pin num="4" name="DVDD" type="input"/>
+        <pin num="5" name="CLR_CAM" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="H106" part="R106_H106">
+      <fields>
+        <field name="Reference">R106</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H106" part="R153_H106">
+      <fields>
+        <field name="Reference">R153</field>
+        <field name="Value">4k7</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H106" part="U153_H106">
+      <fields>
+        <field name="Reference">U153</field>
+        <field name="Value">TPS74515PQWDRVRQ1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT" type="output"/>
+        <pin num="2" name="NC" type="passive"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="EN" type="input"/>
+        <pin num="5" name="PG" type="open_collector"/>
+        <pin num="6" name="IN" type="power_in"/>
+        <pin num="7" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="H106">
+      <uri>KiCad/H106.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/CLR_CAM" class="Default">
+      <node ref="J0" pin="5" pinfunction="CLR_CAM" pintype="input"/>
+      <node ref="R106" pin="2" pintype="passive"/>
+      <node ref="U153" pin="5" pinfunction="PG" pintype="open_collector"/>
+    </net>
+    <net code="2" name="/DVDD" class="Default">
+      <node ref="C156" pin="1" pintype="passive"/>
+      <node ref="J0" pin="4" pinfunction="DVDD" pintype="input"/>
+      <node ref="U153" pin="1" pinfunction="OUT" pintype="output"/>
+    </net>
+    <net code="3" name="/EN_CORE" class="Default">
+      <node ref="J0" pin="3" pinfunction="EN_CORE" pintype="output"/>
+      <node ref="R106" pin="1" pintype="passive"/>
+      <node ref="R153" pin="1" pintype="passive"/>
+      <node ref="U153" pin="4" pinfunction="EN" pintype="input"/>
+    </net>
+    <net code="4" name="/GND" class="Default">
+      <node ref="C155" pin="2" pintype="passive"/>
+      <node ref="C156" pin="2" pintype="passive"/>
+      <node ref="J0" pin="2" pinfunction="GND" pintype="power_out"/>
+      <node ref="R153" pin="2" pintype="passive"/>
+      <node ref="U153" pin="2" pinfunction="NC" pintype="passive"/>
+      <node ref="U153" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U153" pin="7" pinfunction="EP" pintype="power_in"/>
+    </net>
+    <net code="5" name="/VIN_LDO" class="Default">
+      <node ref="C155" pin="1" pintype="passive"/>
+      <node ref="J0" pin="1" pinfunction="VIN_LDO" pintype="power_out"/>
+      <node ref="U153" pin="6" pinfunction="IN" pintype="power_in"/>
+    </net>
+  </nets>
+</export>

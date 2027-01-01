@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;PG reste haut pendant un creux de DVDD;Cœur hors plage sans effacement;Qualifier la mesure différentielle au capteur et les délais de coupure;Ouvert
+F4;Reprise de XCLK avec EN maintenu;Acquisition sans initialisation;Observer CLR RUN RESETB et XCLK au retour de chaque rail;Ouvert
+F7;Coupure de nappe invisible depuis la sortie LDO;Alimentation locale absente;Tester la continuité avec verrouillage et après vibrations;Ouvert
+F9;V33 maintenu par les rappels de commande;Retour de courant et état logique indéterminé;Mesurer le courant sur les quatre lignes et isoler les chemins dangereux;Ouvert
+F18;Seuil de U81 franchi à la pointe radio;Reset intempestif;Mesurer aux broches du superviseur et du WROOM sur les profils H101;Ouvert
