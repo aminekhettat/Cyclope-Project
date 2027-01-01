@@ -1,0 +1,38 @@
+from pathlib import Path
+import csv,re,subprocess
+def lire(p):
+ with open(p) as f:return list(csv.DictReader(f,delimiter=';'))
+for rev in range(188,197):
+ doc,=Path('..').glob(f'{rev}-*/README.md')
+ for link in re.findall(r'\]\(([^)]+)\)',doc.read_text()):
+  if not link.startswith('http'):assert (doc.parent/link.split('#')[0]).exists(),(rev,link)
+assert not subprocess.check_output(['git','diff','--name-only','b6ee286','--','../154-chgled','../155-serigraphie','../156-distribution/Angle'])
+assert len(lire('../187-bilan/Comparaison.csv'))==27
+assert all(r['Identique']=='1' for r in lire('../156-distribution/Identite.csv') if 'Cu.' in r['Fichier'])
+v=lire('../187-bilan/Vias.csv')
+assert [sum(int(r[k]) for r in v) for k in ('H155','H182')]==[319,318]
+t=lire('../189-dates/Temps.csv')
+for rev,n in [('168',780),('189',0)]:
+ assert len(t)==1000 and sum(min(int(r['H'+rev+'_'+s]) for s in ('IO_AV','AV_DV'))<6000 for r in t)==n
+t=lire('../190-cycle/Cycles.csv')
+assert len(t)==35 and sum(int(r['Confirme']) for r in t)==1
+assert sorted(int(r['Masque_final']) for r in t if int(r['Masque_final']))==[1,2,4]
+assert len(lire('../191-secours/Cas.csv'))==192
+t=lire('../192-repli/Repli.csv')
+assert len(t)==48
+for r in t:
+ if int(r['Pannes']):
+  assert int(r['Erreurs'])>0
+  assert int(r['Actif_avec'])==(int(r['Pannes']) if r['Mode'] in ('2','3') else 0)
+t=lire('../193-transfert/Maintien.csv')
+assert len(t)==36 and sum(float(r['DV_VFmax_V'])>3 for r in t)==14
+t=lire('../194-reservoir/Module.csv')
+assert len(t)==324
+s=[r for r in t if float(r['Pic_V'])>1.575 and int(r['Charge_nom_mA'])==80]
+assert len(s)==18 and max(float(r['V250us']) for r in s)<1.575
+t=lire('../195-delai/Delais.csv')
+s=[r for r in t if r['Mesure']=='C156' and r['Seuil_V']=='1.55']
+assert len(t)==972 and len(s)==108 and sum(int(r['D50']) for r in s)==102
+t=lire('../196-fenetres/Minima.csv')
+assert len(t)==2 and max(abs(float(r['Delta_uV'])) for r in t)<1 and float(t[1]['Garde_uV'])<0
+print('Contrôles des résultats H188 à H196 et témoins terminés')
