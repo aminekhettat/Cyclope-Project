@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H99 · Réception vidéo à source haute](../99-pointe-haute/README.md)** · Vérifier les onze entrées avant, pendant et après la pointe, avec les tensions locales et les écarts de masse.
+
 **[H98 · Séquence IO et AV](../98-commutateurs/README.md)** · Exiger la qualification aval avant chaque rail suivant et la coupure des voies avant les ALDO.
 
 **[H97 · Réception du module caméra](../97-pointe/README.md)** · Vérifier les capacités effectives près du capteur et les impédances aller et retour avec J2 verrouillé. Répéter après vibrations. Mesurer les deux extrémités de la nappe.

@@ -5,6 +5,7 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
+ 'H99':('99-pointe-haute','exigences.md','trace.txt','formes.csv','ng.csv','nappe.csv','marges.csv','limites.csv','comparaison.csv','../94-capture/gearH94.log','AMDEC.csv'),
  'H98':('98-commutateurs','exigences.md','inverseH98.log','departH98.log','sequenceH98.log','ctseqH98.log','ctdepH98.log','inverse.csv','depart.csv','sequence.csv','ct.csv','budget.csv','catalogue.csv','drc.rpt','drc-020.rpt','erc.rpt','AMDEC.csv'),
  'H97':('97-pointe','exigences.md','trace.txt','formes.csv','ng.csv','nappe.csv','marges.csv','comparaison.csv','limiteH97.log','localH97.log','resistance.csv','local.csv','AMDEC.csv'),
  'H96':('96-inhibition','exigences.md','ensembleH96.log','injectionH96.log','reprise.csv','temps.csv','injection.csv','catalogue.csv','budget.csv','AMDEC.csv'),
@@ -95,6 +96,7 @@ for n in range(1,19):
  if n in (3,4,7,9,18):labels[n]+=' H96'
  if n in (3,4,7,9,18):labels[n]+=' H97'
  if n in (3,4,7,9,18):labels[n]+=' H98'
+ if n in (3,4,7,9,18):labels[n]+=' H99'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]
 for label,(folder,*files) in mapping.items():
