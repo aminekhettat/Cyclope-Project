@@ -1,0 +1,58 @@
+H157 alimentation externe du coeur, qualification avant toute autorisation video
+.include TLV75515P_TRANS.lib
+.param k=if(nominal,1,1.1965) reg=if(nominal,2.8,2.716) flex=if(nominal,.08,if(court,.094144,.2942))
+Vsys supply 0 {reg}
+Ral1 supply al1 {k*.160907096}
+Ral2 supply al2 {k*.270457745}
+C151 al1 0 1u
+C153 al2 0 1u
+R35 al1 adc_io 10k
+R37 adc_io 0 10k
+R36 al2 adc_a 10k
+R26 adc_a 0 10k
+* H98 1n. Commandes 1 ms et 7 ms. Pentes de 2 ms. Decharge supposee.
+Vi gatei 0 PWL(0 0 3m 0 5m 1 20m 1 20.001m 0)
+Va gatea 0 PWL(0 0 9m 0 11m 1 18m 1 18.001m 0)
+Bio al1 io I=(1-panne)*limit((V(al1)*V(gatei)-V(io))/.175,0,1)
+Bav al2 av I=limit((V(al2)*V(gatea)-V(av))/.175,0,1)
+Bqi io 0 I=if(V(gatei)<.001,V(io)/150,0)
+Bqa av 0 I=if(V(gatea)<.001,V(av)/150,0)
+Cio io 0 2u Rser=20m
+Cav av 0 2u Rser=20m
+Raux io 0 1Meg
+Rsonde ja 0 10Meg
+Rio io ji {k*(.073245104+.013722623)+flex/2}
+Rav av ja {k*(.021164143+.017506564)+flex}
+Rret ret 0 {flex/2}
+V33 src 0 PWL(0 0 .4m 3.094)
+R33 src an {k*.104583118}
+D481 an ca diode
+.model diode D(Is=90n N=1 Rs=.18 Eg=.69)
+Rvin ca local {k*.014802033}
+C155 local 0 1u Rser=30m
+Ven en 0 PWL(0 0 13m 0 13.001m 3.094 16m 3.094 16.001m 0)
+X4 en 0 local ldo nc TLV75515P_TRANS
+C156 ldo 0 1u Rser=20m
+Rd ldo jd {k*(.162245176+.013286347)+flex/2}
+* Charge de banc imposee, sans horloge ni reset du module
+Vtest test 0 PWL(0 0 14m 0 14.005m 1 15m 1 15.005m 0)
+Baux io 0 I=(.0025+.0155*V(test))*limit(V(io)/2.5,0,1)
+Bji ji ret I=(20u+.00598*V(test))*limit(V(ji,ret)/2.5,0,1)
+Bja ja 0 I=(20u+.02798*V(test))*limit(V(ja)/2.5,0,1)
+Bjd jd ret I=(40u+.06396*V(test))*limit(V(jd,ret)/1.4,0,1)
+.tran 0 22m 0 2u
+.options method=gear reltol=.001 numdgt=8
+.save V(ji) V(ja) V(jd) V(ret) V(local) V(ldo) V(adc_io) V(adc_a) V(io)
+.meas tran upio WHEN V(ji,ret)=2.7 RISE=1
+.meas tran upa WHEN V(ja)=2.6 RISE=1
+.meas tran upd WHEN V(jd,ret)=1.425 RISE=1
+.meas tran mini MIN V(ji,ret) FROM 14m TO 15.02m
+.meas tran mina MIN V(ja) FROM 14m TO 15.02m
+.meas tran mind MIN V(jd,ret) FROM 14m TO 15.02m
+.meas tran maxd MAX V(jd,ret) FROM 13m TO 16m
+.meas tran sensei FIND V(adc_io) AT=14.5m
+.meas tran sensea FIND V(adc_a) AT=14.5m
+.meas tran outd FIND V(jd,ret) AT=17.99m
+.meas tran outa FIND V(ja) AT=19.99m
+.meas tran outi FIND V(ji,ret) AT=21.99m
+.end

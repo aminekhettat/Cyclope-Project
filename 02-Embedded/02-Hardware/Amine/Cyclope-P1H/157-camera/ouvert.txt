@@ -1,0 +1,30 @@
+551935f0f3ca3d0f79efb78ceafb9c73839f34ca22401c86e21cd7b4cb634e0c
+LTspice 26.2.1 for Windows
+Circuit: ouvert.cir
+Start Time: Fri Jan  1 19:12:32 2027
+Options:method=gear reltol=.001 numdgt=8
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+ouvert.cir
+TLV75515P_TRANS.lib
+
+absence: MAX(V(ji,ret))=0 FROM 0 TO 0.022
+upa: V(ja)=2.6 AT 0.0108580281361
+upd: V(jd,ret)=1.425 AT 0.0133883236854
+mini: MIN(V(ji,ret))=-0.00256 FROM 0.014 TO 0.01502
+mina: MIN(V(ja))=2.78412588544 FROM 0.014 TO 0.01502
+mind: MIN(V(jd,ret))=1.4808618152 FROM 0.014 TO 0.01502
+maxd: MAX(V(jd,ret))=1.51296259233 FROM 0.013 TO 0.016
+sensei: V(adc_io)=1.39998873659 at 0.0145
+sensea: V(adc_a)=1.39619467334 at 0.0145
+outd: V(jd,ret)=1.75304115132e-07 at 0.01799
+outa: V(ja)=0.00366659579777 at 0.01999
+outi: V(ji,ret)=-8.26480567694e-14 at 0.02199
+
+Total elapsed time: 1.460 seconds.

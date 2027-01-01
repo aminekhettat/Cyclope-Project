@@ -1,0 +1,30 @@
+3ba05df628b639a924a9e392c3555a0fc466ad65e33a0b52ef824ce566af1f54
+LTspice 26.2.1 for Windows
+Circuit: nominal.cir
+Start Time: Fri Jan  1 19:11:52 2027
+Options:method=gear reltol=.001 numdgt=8
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+nominal.cir
+TLV75515P_TRANS.lib
+
+upio: V(ji,ret)=2.7 AT 0.00492984476347
+upa: V(ja)=2.6 AT 0.0108580281361
+upd: V(jd,ret)=1.425 AT 0.0133883239064
+mini: MIN(V(ji,ret))=2.78831974007 FROM 0.014 TO 0.01502
+mina: MIN(V(ja))=2.78412448352 FROM 0.014 TO 0.01502
+mind: MIN(V(jd,ret))=1.48062060346 FROM 0.014 TO 0.01502
+maxd: MAX(V(jd,ret))=1.51296774802 FROM 0.013 TO 0.016
+sensei: V(adc_io)=1.39805764236 at 0.0145
+sensea: V(adc_a)=1.39619467334 at 0.0145
+outd: V(jd,ret)=-6.23370131488e-07 at 0.01799
+outa: V(ja)=0.00366659579777 at 0.01999
+outi: V(ji,ret)=0.00135544699268 at 0.02199
+
+Total elapsed time: 0.858 seconds.
