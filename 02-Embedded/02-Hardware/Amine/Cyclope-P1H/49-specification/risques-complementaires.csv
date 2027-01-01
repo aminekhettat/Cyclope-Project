@@ -1,4 +1,10 @@
 Repère;Fonction;Source;Mode;État
+H90-1;F4;90-repos/AMDEC.csv;Numérotation D0 ambiguë;Ouvert
+H90-2;F4;90-repos/AMDEC.csv;Ligne haute à la disparition de DOVDD;Ouvert
+H90-3;F7;90-repos/AMDEC.csv;Rappel interne absent ou perdu en veille;Ouvert
+H90-4;F7;90-repos/AMDEC.csv;Défaut d’alimentation avant fin du dialogue;Ouvert
+H90-5;F9;90-repos/AMDEC.csv;Erreur de lecture ou écriture SCCB;Ouvert
+H90-6;F18;90-repos/AMDEC.csv;Réactivation du pilote avec rappel à la masse;Ouvert
 H89-1;F3;89-maintien/AMDEC.csv;Perte de DOVDD avec cœur alimenté;Ouvert
 H89-2;F4;89-maintien/AMDEC.csv;Mémoire du niveau haut sur une sortie devenue flottante;Ouvert
 H89-3;F4;89-maintien/AMDEC.csv;Sortie trop forte ou nappe défavorable;Ouvert

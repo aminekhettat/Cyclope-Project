@@ -1,0 +1,24 @@
+* H90 release after active pull-down. One pad per case, no rail clamp.
+* Capacitive initial state at the 2.8 V high. Begin discharge at 0.
+.subckt test rail p params: cap=30p rout=85 quiet=20n tau=1u leak=0
+Brail rail 0 V=2.8*exp(-max(0,time-quiet)/tau)
+Cpad p 0 {cap} ic=2.8
+Rline p 0 10Meg
+Vctl ctrl 0 PWL(0 1 {quiet+1p} 1 {quiet+2p} 0)
+Bdrive p 0 I=V(ctrl)*V(p)/rout
+Bup 0 p I=if(time<quiet,0,leak*limit((3.3-V(p))/.3,0,1))
+.ends
+Xa a pa test quiet=0
+Xb b pb test quiet=5n
+Xc c pc test
+Xd d pd test cap=60p
+Xe e pe test cap=60p quiet=100n
+Xf f pf test leak=1u
+Xg g pg test leak=5u
+Xh h ph test leak=1u tau=150u
+Xj j pj test cap=8p leak=1u
+Xk k pk test cap=8p leak=5u
+.save V(a) V(b) V(c) V(d) V(e) V(f) V(g) V(h) V(j) V(k) V(pa) V(pb) V(pc) V(pd) V(pe) V(pf) V(pg) V(ph) V(pj) V(pk)
+.options plotwinsize=0
+.tran 0 500u 0 50n uic
+.end

@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H90 · Repos actif des onze sorties avant arrêt volontaire](90-repos/README.md)
+
 [H89 · Maintien des entrées vidéo et trois réseaux de résistances](89-maintien/README.md)
 
 [H88 · Commutation collective des liaisons caméra](88-commutation/README.md)

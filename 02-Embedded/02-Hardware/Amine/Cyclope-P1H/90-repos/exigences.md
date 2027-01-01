@@ -1,0 +1,3 @@
+# H90 · Repos actif des onze sorties avant arrêt volontaire
+
+F4, F7, F9. Étudier une mise au niveau bas sans composant supplémentaire après fin de capture et avant RESETB. Refuser toute écriture si identité, mode de sortie ou correspondance avec la nappe ne sont pas établis. Préserver les bits hors masque. Éviter les attentes infinies et vérifier les erreurs de lecture et d’écriture. L’arrêt local et la protection matérielle restent indépendants du succès SCCB. F18. Distinguer vérifications logicielles, calculs et mesures physiques nécessaires. Aucun changement de carte, de pilote en service ou de séquence obligatoire.

@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H90 · Repos volontaire](../90-repos/README.md)** · Vérifier le niveau des onze entrées vidéo avant et après libération, la suppression des rappels avant reprise et le recours immédiat à la protection matérielle si le logiciel échoue.
+
 **[H89 · Perte de DOVDD](../89-maintien/README.md)** · Vérifier la différence de tension entre chaque broche et DOVDD lors de la coupure, y compris si la broche est en haute impédance. Mesurer les retours et la diaphonie des réseaux éventuels.
 
 **[H88 · Commande de coupure](../88-commutation/README.md)** · Vérifier simultanément le délai complet du détecteur à l’ouverture, les niveaux vidéo et la capacité ajoutée sur les commandes. Solution SN74CB3Q16244 écartée.

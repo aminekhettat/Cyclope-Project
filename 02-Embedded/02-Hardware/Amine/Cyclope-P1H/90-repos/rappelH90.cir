@@ -1,0 +1,24 @@
+* Direct DVP only. GPIO pulldown at handover. Pad released at t=0.
+.step param k 0 23 1
+.param idx=k-3*floor(k/3) sel=floor(k/3)-4*floor(k/12)
+.param cap=table(idx,0,8p,1,30p,2,60p) rd=table(sel,0,45k,1,100k,2,220k,3,10Meg)
+.param leak=if(k<12,1u,5u)
+.subckt pad p params: vi=2.8
+Cpad p 0 {cap} ic={vi}
+Rpd p 0 {rd}
+Bup 0 p I=leak*limit((3.3-V(p))/.3,0,1)
+.ends
+Xpark p pad vi=.1
+Xlost h pad vi=2.8
+Bfast a 0 V=2.8*exp(-time/1u)
+Blate b 0 V=2.8*exp(-max(0,time-10u)/1u)
+Bslow c 0 V=2.8*exp(-time/150u)
+.options plotwinsize=0
+.save V(p) V(h) V(a) V(b) V(c)
+.tran 0 1m 0 .25u uic
+.meas tran park MAX V(p,a)
+.meas tran lost MAX V(h,a)
+.meas tran late MAX V(h,b)
+.meas tran normal MAX V(h,c)
+.meas tran final FIND V(p) AT=999u
+.end

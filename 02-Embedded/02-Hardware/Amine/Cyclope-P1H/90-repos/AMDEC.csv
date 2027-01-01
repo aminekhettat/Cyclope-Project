@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F4;Numérotation D0 ambiguë;Conduite du mauvais groupe de sorties;Exiger une correspondance écrite J2 vers les pads puis tester une mire bit par bit;Ouvert
+F4;Ligne haute à la disparition de DOVDD;Dépassement du maximum absolu;Précharger le niveau bas et contrôler les onze signaux aux broches;Ouvert
+F7;Rappel interne absent ou perdu en veille;Remontée après libération des sorties;Mesurer courant de fuite et tension différentielle pendant reset et veille profonde;Ouvert
+F7;Défaut d’alimentation avant fin du dialogue;Coupure non maîtrisée;Maintenir la protection matérielle et injecter une perte de source à chaque étape;Ouvert
+F9;Erreur de lecture ou écriture SCCB;Masque partiellement appliqué;Stopper la transaction, consigner le motif et rejoindre le chemin matériel sans attendre le téléphone;Ouvert
+F18;Réactivation du pilote avec rappel à la masse;Marge vidéo dégradée;Confirmer la suppression des onze rappels avant initialisation et recontrôler les affectations;Ouvert
