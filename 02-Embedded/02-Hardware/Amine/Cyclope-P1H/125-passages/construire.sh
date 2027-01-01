@@ -13,3 +13,5 @@ python3 -B controle.py >verification.txt
 python3 -B dimension.py
 python3 -B plans.py
 python3 -B vue.py
+python3 -B plan.py
+python3 -B valider.py

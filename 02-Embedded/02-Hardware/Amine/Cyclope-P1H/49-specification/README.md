@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H125 · VLOGIC et sérigraphie](../125-passages/README.md)** · 43 connexions ouvertes, lisibilité après montage à vérifier.
+
 **[H124 · Commandes et démarrage](../124-commandes/README.md)** · ESP_EN et SIO_D reliés, SIO_C incomplet.
 
 **[H123 · Départs et vidéo](../123-departs/README.md)** · Onze voies reliées, connexions ouvertes.

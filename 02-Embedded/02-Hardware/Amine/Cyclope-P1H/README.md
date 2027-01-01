@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H125 · VLOGIC et repérage des 166 empreintes](125-passages/README.md)
+
 [H124 · Commandes et démarrage](124-commandes/README.md)
 
 [H123 · Départs PMIC et vidéo DVP](123-departs/README.md)
