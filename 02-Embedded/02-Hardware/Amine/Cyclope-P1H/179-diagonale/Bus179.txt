@@ -1,0 +1,29 @@
+874cbd6acb7df5b4c5d9087e1895ab8dedb2d9fa8c97e8c271811f9bf014ecaa
+LTspice 26.2.1 for Windows
+Circuit: Bus179.cir
+Start Time: Fri Jan  1 21:51:14 2027
+Options:method=gear reltol=.00001 vntol=1n numdgt=10 plotwinsize=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+reltol = 1e-05
+volttol = 1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Bus179.cir
+
+io_repos: V(ji,ret)=2.70634327853 at 4e-06
+io_bref: MIN(V(ji,ret))=2.70519564366 FROM 5e-06 TO 7e-06
+io_long: MIN(V(ji,ret))=2.70507569453 FROM 1.2e-05 TO 1.8e-05
+io_plateau: V(ji,ret)=2.70507752369 at 3.49e-05
+io_bas: MIN(V(ji,ret))=2.70507569453 FROM 0 TO 3.5e-05
+io_u95: MIN(V(oU95,gU95))=2.70871892262 FROM 0 TO 3.5e-05
+io_u96: MIN(V(oU96,gU96))=2.70811815427 FROM 0 TO 3.5e-05
+io_u97: MIN(V(oU97,gU97))=2.70827068932 FROM 0 TO 3.5e-05
+io_u109: MIN(V(oU109,gU109))=2.70856616441 FROM 0 TO 3.5e-05
+io_u161: MIN(V(oU161,gU161))=2.70822013589 FROM 0 TO 3.5e-05
+
+Total elapsed time: 36.285 seconds.
