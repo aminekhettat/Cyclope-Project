@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F1;Dérive du pont OVLO au-delà des tolérances initiales;Seuil de coupure supérieur à 5,50 V;Garantir rapport en fin de vie et capturer les surtensions sur charge réelle;Bloquant
+F2;Retombée UVLO trop basse;Entrée AXP hors domaine établi;Mesurer TP11 et la perte en ligne lors des descentes, qualifier VINDPM et déconnexion;Bloquant
+F7;Retour à 5 V sans réarmement ou réveil applicatif;Recharge absente ou caméra active;Essai de reprise sans bouton, maintenir application inhibée après tout défaut;Bloquant
+F9;Fuite du circuit imprimé sur SENSE;Décalage de détection et fausse présence;Mesure sur assemblage nettoyé après humidité et vieillissement;Ouvert
+F18;Présence confondue avec permission USB;Dépassement du budget de suspension;Mesurer consommation complète avant firmware et après perte de configuration;Bloquant

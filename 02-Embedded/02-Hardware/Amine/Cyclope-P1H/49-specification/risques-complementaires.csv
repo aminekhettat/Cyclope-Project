@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H79-1;F1;79-vbus/AMDEC.csv;Dérive du pont OVLO au-delà des tolérances initiales;Bloquant
+H79-2;F2;79-vbus/AMDEC.csv;Retombée UVLO trop basse;Bloquant
+H79-3;F7;79-vbus/AMDEC.csv;Retour à 5 V sans réarmement ou réveil applicatif;Bloquant
+H79-4;F9;79-vbus/AMDEC.csv;Fuite du circuit imprimé sur SENSE;Ouvert
+H79-5;F18;79-vbus/AMDEC.csv;Présence confondue avec permission USB;Bloquant
 H78-1;F1;78-autonomie/AMDEC.csv;Capacité typique assimilée au minimum ou résistance du pack négligée;Bloquant
 H78-2;F4;78-autonomie/AMDEC.csv;Durée radio sous-estimée par octets JPEG ou délai systématique de 200 ms;Bloquant
 H78-3;F5;78-autonomie/AMDEC.csv;Surconsommation du traitement JPEG et des retransmissions;Bloquant

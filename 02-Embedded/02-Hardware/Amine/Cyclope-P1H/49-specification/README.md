@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H79 · Réception USB](../79-vbus/README.md)** · Vérifier les seuils avec la dérive thermique et les fuites en fin de vie, le délai de retrait et le réarmement après défaut. Distinguer détection VBUS, autorisation de courant et démarrage utilisateur.
+
 **[H78 · Réception F1, F4, F5, F6 et F9](../78-autonomie/README.md)** · Vérifier simultanément la masse maximale, la tension de pointe, les températures et 36 000 images distinctes reçues sur deux heures. Documenter les tailles JPEG et les durées réelles de traitement et de transfert.
 
 **[A77 · Assemblage et port sans vision](../77-acces/exigences.md)** · Pince PA11 réversible, sans outil ni pièce libre. Capot facile, J2 et J3 sur la même face, dissipateur et carte en place. Préassemblage JLCPCB à confirmer, raccordement local limité à la caméra et au pack. Essais utilisateurs et M50 obligatoires.

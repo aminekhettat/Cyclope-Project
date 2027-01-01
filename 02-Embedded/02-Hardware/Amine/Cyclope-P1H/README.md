@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H79 · Détection VBUS, coupure en surtension et réarmement](79-vbus/README.md)
+
 [H78 · Pack 102540, bilan de masse et débit JPEG pendant deux heures](78-autonomie/README.md)
 
 **[A77 · Assemblage et port sans vision](77-acces/exigences.md)** · Pince PA11 réversible, sans outil ni pièce libre. Capot facile, J2 et J3 sur la même face, dissipateur et carte en place. Préassemblage JLCPCB à confirmer, raccordement local limité à la caméra et au pack. Essais utilisateurs et M50 obligatoires.
