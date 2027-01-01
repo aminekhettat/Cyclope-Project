@@ -1,0 +1,17 @@
+Cyclope H144 ARM38 with R112 and C112, R113 open at CLK2
+.step param cm list 0.1p 0.5p 1p 2p
+.step param cl list 5p 10p 20p
+.step param tf list 0.5n 5n
+R163 arm 0 4.7k
+R112 arm rc 47k
+C112 rc 0 4.7n
+R113 rc clk 4.7k
+.meas tran rcmax MAX V(rc) FROM=2n TO=200n
+Cload arm 0 {cl}
+Cmut dm arm {cm}
+Vedge dm 0 PWL(0 0 2n 0 {2n+tf} 3.3)
+.options plotwinsize=0 reltol=0.00001
+.tran 0 200n 0 0.05n
+.meas tran peak MAX V(arm) FROM=2n TO=10n
+.meas tran late FIND V(arm) AT=85n
+.end

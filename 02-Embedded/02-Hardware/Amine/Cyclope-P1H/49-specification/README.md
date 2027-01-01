@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H146 · PWROK](../146-pwrok/README.md)** · 5 ouvertures, séquence de reset à qualifier.
+
 **[H145 · TP21 et charge](../145-charge/README.md)** · 6 ouvertures, U1.1 isolée.
 
 **[H144 · R112](../144-r112/README.md)** · 7 ouvertures, passage de bord expérimental sur In1.

@@ -1,0 +1,25 @@
+Cyclope H146 conditional PWROK goes high impedance after 51us
+.step param test 0 15 1
+.param src=if(mod(test,2)<1,1.8,3.3) rs=if(mod(test,4)<2,100,100k)
+.param c=if(mod(test,8)<4,5p,25p) p=if(test<8,-1,1)
+Vsrc src 0 PWL(0 0 1u 0 1.1u {src} 51u {src} 51.1u {src})
+Rsrc src out {rs}
+Sdis out ok ctrl 0 SW1
+Vctrl ctrl 0 PWL(0 1 50.99u 1 51.01u 0)
+.model SW1 SW(Ron=0.01 Roff=1e12 Vt=0.5 Vh=0)
+Cp ok 0 {c}
+R89 ok en {10000*(1+.01*p)}
+R85 en sense {280000*(1+.01*p)}
+R56 sense 0 {150000*(1-.01*p)}
+Iin sense 0 {25n*p}
+Cen en 0 15p
+Cs sense 0 5p
+.tran 0 300u 0 10n
+.options plotwinsize=0
+.meas tran enhi FIND V(en) AT=50u
+.meas tran sensehi FIND V(sense) AT=50u
+.meas tran enlo FIND V(en) AT=299u
+.meas tran senselo FIND V(sense) AT=299u
+.meas tran tfall WHEN V(en)=1.03 FALL=1
+.meas tran treset WHEN V(sense)=0.3969 FALL=1
+.end

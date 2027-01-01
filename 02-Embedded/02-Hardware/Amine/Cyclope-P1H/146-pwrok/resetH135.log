@@ -1,0 +1,195 @@
+LTspice 26.2.1 for Windows
+Circuit: Z:\home\akhettat\.cache\cyclope-validation\h135\resetH135.cir
+Start Time: Fri Jan  1 11:16:47 2027
+Options:plotwinsize=0
+
+.step cm=2e-13 cl=5e-12 tf=1e-09
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=5e-13 cl=5e-12 tf=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-12 cl=5e-12 tf=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-12 cl=5e-12 tf=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-13 cl=2e-11 tf=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=5e-13 cl=2e-11 tf=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-12 cl=2e-11 tf=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-12 cl=2e-11 tf=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-13 cl=5e-11 tf=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=5e-13 cl=5e-11 tf=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-12 cl=5e-11 tf=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-12 cl=5e-11 tf=1e-09
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-13 cl=5e-12 tf=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=5e-13 cl=5e-12 tf=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-12 cl=5e-12 tf=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-12 cl=5e-12 tf=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-13 cl=2e-11 tf=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=5e-13 cl=2e-11 tf=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-12 cl=2e-11 tf=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-12 cl=2e-11 tf=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-13 cl=5e-11 tf=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=5e-13 cl=5e-11 tf=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=1e-12 cl=5e-11 tf=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+.step cm=2e-12 cl=5e-11 tf=1e-08
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Z:\home\akhettat\.cache\cyclope-validation\h135\resetH135.cir
+
+
+Measurement: t30
+  step	V(r)=0.84
+     1	2.78209061123e-09
+     2	2.94259700564e-09
+     3	3.21007985193e-09
+     4	3.74510876842e-09
+     5	1.08072543381e-08
+     6	1.09677542671e-08
+     7	1.12352679693e-08
+     8	1.17702740558e-08
+     9	2.68576249197e-08
+    10	2.70181269952e-08
+    11	2.72856361352e-08
+    12	2.78206454768e-08
+    13	2.78209061123e-09
+    14	2.94259700564e-09
+    15	3.21007985193e-09
+    16	3.74510876842e-09
+    17	1.08072543381e-08
+    18	1.09677542671e-08
+    19	1.12352679693e-08
+    20	1.17702740558e-08
+    21	2.68576249197e-08
+    22	2.70181269952e-08
+    23	2.72856361352e-08
+    24	2.78206454768e-08
+
+Measurement: t70
+  step	V(r)=1.96
+     1	9.39099610827e-09
+     2	9.93277926755e-09
+     3	1.08357612724e-08
+     4	1.26417200398e-08
+     5	3.648037461e-08
+     6	3.7022159057e-08
+     7	3.79251418684e-08
+     8	3.97311018205e-08
+     9	9.06591543763e-08
+    10	9.12009366881e-08
+    11	9.21039172421e-08
+    12	9.39098773017e-08
+    13	9.39099610827e-09
+    14	9.93277926755e-09
+    15	1.08357612724e-08
+    16	1.26417200398e-08
+    17	3.648037461e-08
+    18	3.7022159057e-08
+    19	3.79251418684e-08
+    20	3.97311018205e-08
+    21	9.06591543763e-08
+    22	9.12009366881e-08
+    23	9.21039172421e-08
+    24	9.39098773017e-08
+
+Measurement: t90
+  step	V(r)=2.52
+     1	1.79601171583e-08
+     2	1.89963030928e-08
+     3	2.07232301034e-08
+     4	2.41771213181e-08
+     5	6.97683258815e-08
+     6	7.08044909741e-08
+     7	7.25314179745e-08
+     8	7.59852965399e-08
+     9	1.73384643693e-07
+    10	1.74420831484e-07
+    11	1.76147767771e-07
+    12	1.7960166349e-07
+    13	1.79601171583e-08
+    14	1.89963030928e-08
+    15	2.07232301034e-08
+    16	2.41771213181e-08
+    17	6.97683258815e-08
+    18	7.08044909741e-08
+    19	7.25314179745e-08
+    20	7.59852965399e-08
+    21	1.73384643693e-07
+    22	1.74420831484e-07
+    23	1.76147767771e-07
+    24	1.7960166349e-07
+
+Measurement: vmin
+  step	MIN(V(r))	FROM	TO
+     1	2.68087601662	5e-07	6.5e-07
+     2	2.51746869087	5e-07	6.5e-07
+     3	2.27945423126	5e-07	6.5e-07
+     4	1.90064823627	5e-07	6.5e-07
+     5	2.76785993576	5e-07	6.5e-07
+     6	2.72080659866	5e-07	6.5e-07
+     7	2.64532494545	5e-07	6.5e-07
+     8	2.50449919701	5e-07	6.5e-07
+     9	2.78332853317	5e-07	6.5e-07
+    10	2.76378488541	5e-07	6.5e-07
+    11	2.73170685768	5e-07	6.5e-07
+    12	2.66934084892	5e-07	6.5e-07
+    13	2.72846913338	5e-07	6.5e-07
+    14	2.6261472702	5e-07	6.5e-07
+    15	2.46795010567	5e-07	6.5e-07
+    16	2.19196248055	5e-07	6.5e-07
+    17	2.77217102051	5e-07	6.5e-07
+    18	2.73128890991	5e-07	6.5e-07
+    19	2.66535758972	5e-07	6.5e-07
+    20	2.54119038582	5e-07	6.5e-07
+    21	2.78448390961	5e-07	6.5e-07
+    22	2.76605582237	5e-07	6.5e-07
+    23	2.7357814312	5e-07	6.5e-07
+    24	2.67682528496	5e-07	6.5e-07
+
+Total elapsed time: 12.566 seconds.
