@@ -1,0 +1,27 @@
+Cyclope H138 SCCB - current sink and leakage scenario, no device model
+.step param cap list 35p 75p 120p
+.step param leak list 1u 20u
+.step param bias list 1e12 45000
+Vgate en 0 PWL(0 1 1u 1 1.002u 0)
+.model sw1 SW(Ron=80 Roff=1T Vt=.5)
+V24 v24 0 2.715398528
+Rp24 v24 b24 1515
+C24 b24 0 {cap}
+I24 b24 0 {leak}
+Rb24 b24 0 {bias}
+S24 b24 0 en 0 sw1
+V25 v25 0 2.715442600
+Rp25 v25 b25 1515
+C25 b25 0 {cap}
+I25 b25 0 {leak}
+Rb25 b25 0 {bias}
+S25 b25 0 en 0 sw1
+.options plotwinsize=0
+.tran 0 3u 0 1n
+.meas TRAN low24 FIND V(b24) AT=0.9u
+.meas TRAN sample24 FIND V(b24) AT=1.401u
+.meas TRAN high24 FIND V(b24) AT=2.99u
+.meas TRAN low25 FIND V(b25) AT=0.9u
+.meas TRAN sample25 FIND V(b25) AT=1.401u
+.meas TRAN high25 FIND V(b25) AT=2.99u
+.end
