@@ -22,3 +22,17 @@ assert seen==set(itertools.product(range(3),(264e-9,470e-9),(0,10e-6,100e-6,200e
 save('retrait',runs)
 for x in runs:
  if float(x['cap'])==470e-9:print(x['pick'],x['rev'],x['SD_ms'],x['max_uA'],x['presence_basse'],x['SD_10ms'])
+# Borne complémentaire sur la décharge, toutes résistances au maximum
+# pour Req, seuil traité séparément au minimum. Charge inverse permanente.
+limits=[]
+for p in range(3):
+ r=1/(1/(34900*1.0035)+1/((13140 if p else 44800)*1.0035)+1/((13300 if p==2 else 54890)*1.0035+(0 if p==2 else 336.6)))
+ for rev in (0,10,50,100,150,200):
+  eq=r*(rev+.125)*1e-6
+  val=470e-9*r*math.log((5.5-eq)/(lim-eq)) if eq<lim else math.inf
+  limits.append(dict(pont=p,injection_uA=rev,limite_V=round(lim,6),asymptote_V=round(eq,6),
+                     decharge_max_ms=round(val*1e3,4) if math.isfinite(val) else 'non bornée',
+                     retour_max_10ms_uA=round((lim-5.5*math.exp(-.01/(470e-9*r)))/(1-math.exp(-.01/(470e-9*r)))/r*1e6-.125,2)))
+save('limites',limits)
+assert all(x['SD_10ms'] for x in runs if x['pick']=='2')
+assert any(x['presence_basse'] and not x['SD_10ms'] for x in runs)

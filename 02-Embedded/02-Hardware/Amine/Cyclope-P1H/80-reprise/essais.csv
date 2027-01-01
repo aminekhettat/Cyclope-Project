@@ -1,0 +1,7 @@
+Cas;Condition;Mesures synchronisées;Critère;État
+1;Insertion 5 V en veille et carte vierge;Contact TP10 TP11 TP31 UV OV V33 EN rails caméra courant cellule;Aucune reprise fonctionnelle non demandée, charge seulement si permise et cycle conforme;Banc requis
+2;Retour à 5 V sans retrait après OVLO seul;Maintien physique du câble et franchissement descendant OV avec TP11;Démontrer la reprise de charge selon la source sans reset logiciel ni démarrage utilisateur;Non garanti
+3;Défaut verrouillé supprimé, retrait puis réinsertion;Temps de séparation U2 puis minimum UV et durée sous le seuil, TP10 TP11 TP31 et température;Mesurer le minimum de temps hors prise permettant une reprise sans défaut ni commande applicative;Banc requis
+4;Court-circuit maintenu ou défaut thermique;Courant source, tension protégée, température et répétitions;Aucune tentative imposée par firmware, caméra inactive, qualification de la limitation réelle;Banc requis
+5;ESD contact air et indirecte sur produit fini;Polarités et points selon plan IEC avec surveillance continue du courant et des sorties;Pas de perte de protection ni remise en marche, contrôle fonctionnel avant et après;Banc requis
+6;Défaut de tension durable en entrée;Qualification préalable de la chaîne amont et des limites énergétiques;Aucun essai physique hors plage avant validation de la protection amont;Bloqué

@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F1;Surtension maintenue sur D5 avant U2;Échauffement ou perte de protection malgré ouverture de U2;Qualifier D5 et C36 avec le profil de source retenu, distinguer ESD et régime permanent;Bloquant
+F2;Référence série ouverte dans la variante;OVLO inopérant;Variante écartée, interdire sa reprise sans protection indépendante;Écartée
+F2;Référence série trop lente au branchement;Dépassement absolu de la broche OVLO;Variante écartée sur analyse dynamique;Écartée
+F7;Retrait détecté sans remise à zéro de U2;La recharge reste inhibée après rebranchement;Observer UV et OV avec le contact et VBUS, y compris défaut verrouillé puis retiré;Bloquant
+F9;Essai ESD confondu avec la tenue continue du port;Dégradation de D5 ou contrainte de broche masquée;Séparer essais IEC et défauts électriques, confirmer les contraintes de tous les éléments en amont;Ouvert
+F18;Présence du câble interprétée comme charge;Indication fausse ou réactivation fonctionnelle;Décoder l’état chargeur et les défauts, aucune activation utilisateur sans geste valide;Ouvert

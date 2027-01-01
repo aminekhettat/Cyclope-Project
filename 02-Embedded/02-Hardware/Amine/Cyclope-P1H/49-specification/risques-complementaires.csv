@@ -1,4 +1,10 @@
 Repère;Fonction;Source;Mode;État
+H80-1;F1;80-reprise/AMDEC.csv;Surtension maintenue sur D5 avant U2;Bloquant
+H80-2;F2;80-reprise/AMDEC.csv;Référence série ouverte dans la variante;Écartée
+H80-3;F2;80-reprise/AMDEC.csv;Référence série trop lente au branchement;Écartée
+H80-4;F7;80-reprise/AMDEC.csv;Retrait détecté sans remise à zéro de U2;Bloquant
+H80-5;F9;80-reprise/AMDEC.csv;Essai ESD confondu avec la tenue continue du port;Ouvert
+H80-6;F18;80-reprise/AMDEC.csv;Présence du câble interprétée comme charge;Ouvert
 H79-1;F1;79-vbus/AMDEC.csv;Dérive du pont OVLO au-delà des tolérances initiales;Bloquant
 H79-2;F2;79-vbus/AMDEC.csv;Retombée UVLO trop basse;Bloquant
 H79-3;F7;79-vbus/AMDEC.csv;Retour à 5 V sans réarmement ou réveil applicatif;Bloquant
