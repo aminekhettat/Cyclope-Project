@@ -5,6 +5,7 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
+ 'H89':('89-maintien','exigences.md','avchH89.log','driveH89.log','defautH89.log','reseauxH89.log','defaut.csv','bilan.csv','synthese.csv','budget.csv','drc-reseau.csv','AMDEC.csv'),
  'H88':('88-commutation','exigences.md','busH88.log','isoH88.log','odH88.log','commandes.csv','bilan.csv','retours.csv','drc.csv','kicad.csv','AMDEC.csv'),
  'H87':('87-retours','exigences.md','perteH87.log','frontH87.log','fenetre.csv','dynamique.csv','verification.csv','front.csv','decharge.csv','AMDEC.csv'),
  'H86':('86-adaptation','exigences.md','broches.csv','avcH86.log','driveH86.log','courbes.csv','source.csv','timing.csv','puissance.csv','drc.csv','AMDEC.csv'),
@@ -75,6 +76,7 @@ for n in range(1,19):
  if n in (3,4,7,9,18):labels[n]+=' H86'
  if n in (3,4,7,9,18):labels[n]+=' H87'
  if n in (3,4,7,9,18):labels[n]+=' H88'
+ if n in (3,4,7,9,18):labels[n]+=' H89'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]
 for label,(folder,*files) in mapping.items():

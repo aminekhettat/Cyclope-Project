@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;Perte de DOVDD avec cœur alimenté;Retour sur le rail éteint;Mesurer le courant réel des broches et la décharge différentielle avant sélection;Ouvert
+F4;Mémoire du niveau haut sur une sortie devenue flottante;Dépassement de la limite DOVDD + 1 V;Vérifier le dernier état haut et bas avec et sans inhibition OE;Ouvert
+F4;Sortie trop forte ou nappe défavorable;Franchissement parasite de PCLK;Balayer 302C et mesurer les deux extrémités sous charge;Ouvert
+F7;Disparition de V33 en cours de capture;Rétroalimentation par commandes;Tester les quatre commandes séparément et la zone intermédiaire des deux rails du traducteur;Ouvert
+F9;Acquisition avant données stables;Ancienne valeur transmise par maintien;Inhiber jusqu’à initialisation et synchronisation puis rejeter les trames incomplètes;Ouvert
+F18;Réseau résistif trop serré ou couplage réel élevé;Pont ou trame corrompue;Confirmer empreinte et montage JLCPCB puis mesurer la diaphonie dans les deux sens;Ouvert

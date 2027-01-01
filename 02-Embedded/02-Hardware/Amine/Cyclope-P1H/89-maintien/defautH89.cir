@@ -1,0 +1,25 @@
+* Collapse of the sensor IO domain, transceiver A held by the 1.5 V core.
+* One equivalent pad for 11 identical lines. Rhold sources up to 125 or 15 uA at 0 V.
+.subckt loss rail pad params: r=12k clamp=1 n=11 off=2m load=150
+Cio rail 0 1u ic=2.8
+Rload rail 0 {load}
+Cp pad 0 20p ic=1.5
+Rleak pad 0 10Meg
+Bhold 0 pad I=if(time<off,max(0,(1.5-V(pad))/r),0)
+Bpin pad 0 I=clamp*max(0,(V(pad,rail)-.3)/50)
+Bret 0 rail I=n*clamp*max(0,(V(pad,rail)-.3)/50)
+.ends
+Xopen a pa loss clamp=0
+Xmax b pb loss
+Xmin c pc loss r=100k
+Xone d pd loss n=1
+Xearly e pe loss off=50u
+Xshort f pf loss load=1
+Xweak g pg loss load=1k
+Xfloat h ph loss off=50u clamp=0
+Xzero j pj loss off=0 clamp=0
+Xfast k pk loss off=0 clamp=0 load=1
+.save V(a) V(b) V(c) V(d) V(e) V(f) V(g) V(pa) V(pb) V(pc) V(pd) V(pe) V(pf) V(pg) V(h) V(ph) V(j) V(pj) V(k) V(pk)
+.options plotwinsize=0
+.tran 0 1m 0 .1u uic
+.end

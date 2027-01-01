@@ -1,0 +1,26 @@
+LTspice 26.2.1 for Windows
+Circuit: reseauxH89.cir
+Start Time: Fri Jan  1 03:57:46 2027
+Options:plotwinsize=0
+
+.step test=0
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+reseauxH89.cir
+
+Total elapsed time: 49.487 seconds.
