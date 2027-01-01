@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H211 · Bilan alimentation et autorisation vidéo](211-bilan/README.md)
+
 [H210 · Vérification séparée des attentes avant vidéo](210-attentes/README.md)
 
 [H209 · Surveillance des mesures et retour de SYS](209-surveillance/README.md)
