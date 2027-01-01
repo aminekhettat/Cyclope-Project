@@ -1,4 +1,72 @@
 Repère;Fonction;Source;Mode;État
+H149-1;F1;149-rc/AMDEC.csv;USB asymétrique et protection non validée;Ouvert
+H149-2;F2;149-rc/AMDEC.csv;Chutes BAT et VSYS sous pointe;Ouvert
+H149-3;F3;149-rc/AMDEC.csv;Reset et séquence EN_IO à qualifier;Ouvert
+H149-4;F4;149-rc/AMDEC.csv;Retours et retards vidéo mal maîtrisés;Ouvert
+H149-5;F5;149-rc/AMDEC.csv;Interfaces thermiques non qualifiées;Ouvert
+H149-6;F6;149-rc/AMDEC.csv;Encombrement et masse aux tolérances;Ouvert
+H149-7;F7;149-rc/AMDEC.csv;Activation parasite de EN_IO;Ouvert
+H149-8;F8;149-rc/AMDEC.csv;Guide et boutons proches du capot;Ouvert
+H149-9;F9;149-rc/AMDEC.csv;Retour de conflits de sérigraphie après déplacement;Ouvert
+H149-10;F18;149-rc/AMDEC.csv;Autotest impossible sur carte ouverte;Ouvert
+H149-11;F7;149-rc/AMDEC.csv;Détours et discontinuité de commande;Ouvert
+H149-12;F3;149-rc/AMDEC.csv;Niveau ou temporisation SCCB hors marge;Ouvert
+H149-13;F9;149-rc/AMDEC.csv;Reprise de via au voisinage de SIO_D;Ouvert
+H149-14;F1;149-rc/AMDEC.csv;Déplacement des protections D3 et D5 et du retour de masse;Ouvert
+H149-15;F2;149-rc/AMDEC.csv;Réduction de la surface du plan V33 et détour VSYS;Ouvert
+H149-16;F7;149-rc/AMDEC.csv;VLOGIC continu avec deux vias et C28 au dos;Ouvert
+H149-17;F9;149-rc/AMDEC.csv;Repères éloignés ou masqués par le montage;Ouvert
+H149-18;F3;149-rc/AMDEC.csv;Chutes AVDD et DOVDD incertaines;Ouvert
+H149-19;F4;149-rc/AMDEC.csv;Horloge voisine de DOVDD et de D7;Ouvert
+H149-20;F7;149-rc/AMDEC.csv;REQ_D voisin de BTN3 ou ADC_A perturbé;Ouvert
+H149-21;F8;149-rc/AMDEC.csv;R23 au dos sous le trajet de la nappe;Ouvert
+H149-22;F2;149-rc/AMDEC.csv;Réduction du plan 3,3 V sous les commandes;Ouvert
+H149-23;F7;149-rc/AMDEC.csv;Bus direct à 3,3 V sans garantie des entrées AXP;Ouvert
+H149-24;F9;149-rc/AMDEC.csv;TP19 déplacé vers la face de U1;Ouvert
+H149-25;F4;149-rc/AMDEC.csv;RESETB partagé à forte capacité;Ouvert
+H149-26;F7;149-rc/AMDEC.csv;Ordre incertain entre arrêt du convertisseur et reset surveillé;Ouvert
+H149-27;F9;149-rc/AMDEC.csv;TP1 et TP17 déplacés et R33 non montée;Ouvert
+H149-28;F5;149-rc/AMDEC.csv;Rappel IO46 insuffisant face aux fuites;Ouvert
+H149-29;F3;149-rc/AMDEC.csv;Tension à U151 surestimée par R35;Ouvert
+H149-30;F2;149-rc/AMDEC.csv;Réduction de la section utile de V33 et modification de VBUS;Ouvert
+H149-31;F4;149-rc/AMDEC.csv;Couplage vers ADC_IO ou SCK après déplacement des pistes;Ouvert
+H149-32;F3;149-rc/AMDEC.csv;Perte de tension entre le pont R36 et la caméra;Ouvert
+H149-33;F1;149-rc/AMDEC.csv;Rétrécissement de VBUS près du via AL2;Ouvert
+H149-34;F2;149-rc/AMDEC.csv;Réduction de la largeur VSYS sur deux passages;Ouvert
+H149-35;F3;149-rc/AMDEC.csv;EN_CORE haut avec DOVDD absent;Ouvert
+H149-36;F7;149-rc/AMDEC.csv;Impulsion sur EN_CORE au reset;Ouvert
+H149-37;F2;149-rc/AMDEC.csv;Répartition du courant V33 modifiée près de J2;Ouvert
+H149-38;F9;149-rc/AMDEC.csv;Via ESP_EN recouvrant TP4 sur essai intermédiaire;Ouvert
+H149-39;F3;149-rc/AMDEC.csv;Couplage vers REQ_A en haute impédance;Ouvert
+H149-40;F1;149-rc/AMDEC.csv;USB_DP et USB_DM éloignés sur une partie du trajet;Ouvert
+H149-41;F9;149-rc/AMDEC.csv;Pointe TP4 proche de la nappe;Ouvert
+H149-42;F9;149-rc/AMDEC.csv;Deux anneaux à 0,055 mm des enveloppes de R152;Ouvert
+H149-43;F3;149-rc/AMDEC.csv;Couplage entre EN_A et EN_CORE;Ouvert
+H149-44;F4;149-rc/AMDEC.csv;Reprise du cuivre PCLK, VSYNC et HREF;Ouvert
+H149-45;F2;149-rc/AMDEC.csv;Rupture du pont arrière V33 ou forte impédance;Ouvert
+H149-46;F4;149-rc/AMDEC.csv;Perturbation de RESETB par SCK;Ouvert
+H149-47;F2;149-rc/AMDEC.csv;Déviation de TS près du via RESETB;Ouvert
+H149-48;F3;149-rc/AMDEC.csv;PWDN perturbé par SDA et MCLK_ESP ou transition de GPIO13;Ouvert
+H149-49;F2;149-rc/AMDEC.csv;Réduction de la surface V33 autour du bus AXP;Ouvert
+H149-50;F2;149-rc/AMDEC.csv;Couplage entre TS et RESETB après reprise SCCB;Ouvert
+H149-51;F3;149-rc/AMDEC.csv;Couplage GPIO13 vers EN_CORE ou ESP_EN;Ouvert
+H149-52;F3;149-rc/AMDEC.csv;GPIO12 relié au rappel mais entrée U110.3 isolée;Ouvert
+H149-53;F3;149-rc/AMDEC.csv;Perturbation de ADC_A par GPIO12;Ouvert
+H149-54;F9;149-rc/AMDEC.csv;Décalage de TP14;Ouvert
+H149-55;F3;149-rc/AMDEC.csv;Front de RUN pendant MCLK_ESP;Ouvert
+H149-56;F3;149-rc/AMDEC.csv;Injection sur U161 lorsque DOVDD manque;Ouvert
+H149-57;F2;149-rc/AMDEC.csv;Couplage de CLR2_N vers PG_MR ou ESP_EN;Ouvert
+H149-58;F3;149-rc/AMDEC.csv;Relâchement de CLR2_N proche du front CLK2;Ouvert
+H149-59;F3;149-rc/AMDEC.csv;Pic sur ARM38 dû à USB_DM quand GPIO38 est flottant;Ouvert
+H149-60;F3;149-rc/AMDEC.csv;Front lent ou parasite de ARM_RC vers CLK2;Ouvert
+H149-61;F9;149-rc/AMDEC.csv;Anneau de via proche de R151;Ouvert
+H149-62;F3;149-rc/AMDEC.csv;Retour local allongé sous ADC_A et AL2 au droit de ARM38;Ouvert
+H149-63;F2;149-rc/AMDEC.csv;TP21 accessible mais commande U1.1 ou alimentation VRTC coupée;Ouvert
+H149-64;F8;149-rc/AMDEC.csv;Conflit de la pointe avec la nappe ou un corps voisin;Ouvert
+H149-65;F3;149-rc/AMDEC.csv;Front parasite sur CLK1 par couplage depuis CLR2_N;Ouvert
+H149-66;F1;149-rc/AMDEC.csv;Dégagement de masque faible entre le via de masse et C8.2;Ouvert
+H149-67;F3;149-rc/AMDEC.csv;Rétrécissement de V33 sous la sortie SCK;Ouvert
+H149-68;F3;149-rc/AMDEC.csv;Anneau du via SCK proche de R13 et repères déportés;Ouvert
 H148-1;F1;148-clk2/AMDEC.csv;USB asymétrique et protection non validée;Ouvert
 H148-2;F2;148-clk2/AMDEC.csv;Chutes BAT et VSYS sous pointe;Ouvert
 H148-3;F3;148-clk2/AMDEC.csv;Reset et séquence EN_IO à qualifier;Ouvert

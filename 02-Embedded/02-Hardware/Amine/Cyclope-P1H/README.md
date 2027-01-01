@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H149 · CLK2 reliée, distribution V33 à reprendre](149-rc/README.md)
+
 [H148 · Déplacement de TP3 pour préparer CLK2](148-clk2/README.md)
 
 [H147 · ARM_N](147-armn/README.md)
