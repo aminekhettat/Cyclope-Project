@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H107 · Isolation des commandes caméra](../107-isolation-commandes/README.md)** · Le délai de détection laisse passer un courant en panne rapide. RESETB reste à sécuriser. Aucun ajout produit.
+
 **[H106 · Perte du cœur et retour vers V33](../106-effacement/README.md)** · Qualifier les défauts de DVDD en aval de J2 et les injections via les commandes. Vérifier U81 pendant la pointe de capture, y compris aux limites de seuil.
 
 **[H105 · Autorisation des onze sorties](../105-autorisation-video/README.md)** · Qualifier la haute impédance avant coupure. Tout défaut impose de bloquer la capture, arrêter XCLK et remettre les deux bascules à zéro avant réarmement explicite.

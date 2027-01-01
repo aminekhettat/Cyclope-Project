@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/DVP.kicad_sch</source>
+    <date>2027-01-01T06:03:47+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope H107 • étude monocarte</title>
+        <company>Blind Systems</company>
+        <rev>P1H-107</rev>
+        <date/>
+        <source>DVP.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C107">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H107" part="C107_H107" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c45959e8-88e2-5583-842b-914725790de6</tstamps>
+    </comp>
+    <comp ref="J0">
+      <value>INTERFACES</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H107" part="J0_H107" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0ab4fe01-19ed-5f33-9b8b-5503f7fecf57</tstamps>
+    </comp>
+    <comp ref="U107">
+      <value>TMUX1511RSVR</value>
+      <footprint>Cyclope:RSV0016A</footprint>
+      <fields>
+        <field name="LCSC">C2673275</field>
+        <field name="MPN">TMUX1511RSVR</field>
+        <field name="Footprint">Cyclope:RSV0016A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H107" part="U107_H107" description=""/>
+      <property name="LCSC" value="C2673275"/>
+      <property name="MPN" value="TMUX1511RSVR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5421a8b5-bca3-58c1-af97-bc0fb5ca125b</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="H107" part="C107_H107">
+      <fields>
+        <field name="Reference">C107</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H107" part="J0_H107">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">INTERFACES</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SYS" type="power_out"/>
+        <pin num="2" name="GND" type="power_out"/>
+        <pin num="3" name="CHIP_PU" type="output"/>
+        <pin num="4" name="GPIO14" type="passive"/>
+        <pin num="5" name="GPIO21" type="passive"/>
+        <pin num="6" name="GPIO12" type="passive"/>
+        <pin num="7" name="GPIO13" type="passive"/>
+        <pin num="8" name="SIOD" type="passive"/>
+        <pin num="9" name="SIOC" type="passive"/>
+        <pin num="10" name="RESETB" type="passive"/>
+        <pin num="11" name="PWDN_Q" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H107" part="U107_H107">
+      <fields>
+        <field name="Reference">U107</field>
+        <field name="Value">TMUX1511RSVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SEL1" type="input"/>
+        <pin num="2" name="S1" type="passive"/>
+        <pin num="3" name="D1" type="passive"/>
+        <pin num="4" name="SEL2" type="input"/>
+        <pin num="5" name="S2" type="passive"/>
+        <pin num="6" name="D2" type="passive"/>
+        <pin num="7" name="NC" type="passive"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="D3" type="passive"/>
+        <pin num="10" name="S3" type="passive"/>
+        <pin num="11" name="SEL3" type="input"/>
+        <pin num="12" name="NC" type="passive"/>
+        <pin num="13" name="D4" type="passive"/>
+        <pin num="14" name="S4" type="passive"/>
+        <pin num="15" name="SEL4" type="input"/>
+        <pin num="16" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="H107">
+      <uri>KiCad/H107.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/CHIP_PU" class="Default">
+      <node ref="J0" pin="3" pinfunction="CHIP_PU" pintype="output"/>
+      <node ref="U107" pin="1" pinfunction="SEL1" pintype="input"/>
+      <node ref="U107" pin="11" pinfunction="SEL3" pintype="input"/>
+      <node ref="U107" pin="15" pinfunction="SEL4" pintype="input"/>
+      <node ref="U107" pin="4" pinfunction="SEL2" pintype="input"/>
+    </net>
+    <net code="2" name="/GND" class="Default">
+      <node ref="C107" pin="2" pintype="passive"/>
+      <node ref="J0" pin="2" pinfunction="GND" pintype="power_out"/>
+      <node ref="U107" pin="12" pinfunction="NC" pintype="passive"/>
+      <node ref="U107" pin="7" pinfunction="NC" pintype="passive"/>
+      <node ref="U107" pin="8" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="3" name="/GPIO12" class="Default">
+      <node ref="J0" pin="6" pinfunction="GPIO12" pintype="passive"/>
+      <node ref="U107" pin="10" pinfunction="S3" pintype="passive"/>
+    </net>
+    <net code="4" name="/GPIO13" class="Default">
+      <node ref="J0" pin="7" pinfunction="GPIO13" pintype="passive"/>
+      <node ref="U107" pin="14" pinfunction="S4" pintype="passive"/>
+    </net>
+    <net code="5" name="/GPIO14" class="Default">
+      <node ref="J0" pin="4" pinfunction="GPIO14" pintype="passive"/>
+      <node ref="U107" pin="2" pinfunction="S1" pintype="passive"/>
+    </net>
+    <net code="6" name="/GPIO21" class="Default">
+      <node ref="J0" pin="5" pinfunction="GPIO21" pintype="passive"/>
+      <node ref="U107" pin="5" pinfunction="S2" pintype="passive"/>
+    </net>
+    <net code="7" name="/PWDN_Q" class="Default">
+      <node ref="J0" pin="11" pinfunction="PWDN_Q" pintype="passive"/>
+      <node ref="U107" pin="13" pinfunction="D4" pintype="passive"/>
+    </net>
+    <net code="8" name="/RESETB" class="Default">
+      <node ref="J0" pin="10" pinfunction="RESETB" pintype="passive"/>
+      <node ref="U107" pin="9" pinfunction="D3" pintype="passive"/>
+    </net>
+    <net code="9" name="/SIOC" class="Default">
+      <node ref="J0" pin="9" pinfunction="SIOC" pintype="passive"/>
+      <node ref="U107" pin="6" pinfunction="D2" pintype="passive"/>
+    </net>
+    <net code="10" name="/SIOD" class="Default">
+      <node ref="J0" pin="8" pinfunction="SIOD" pintype="passive"/>
+      <node ref="U107" pin="3" pinfunction="D1" pintype="passive"/>
+    </net>
+    <net code="11" name="/SYS" class="Default">
+      <node ref="C107" pin="1" pintype="passive"/>
+      <node ref="J0" pin="1" pinfunction="SYS" pintype="power_out"/>
+      <node ref="U107" pin="16" pinfunction="VDD" pintype="power_in"/>
+    </net>
+  </nets>
+</export>

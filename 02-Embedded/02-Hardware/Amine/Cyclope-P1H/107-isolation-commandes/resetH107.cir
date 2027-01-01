@@ -1,0 +1,222 @@
+* H107 passive hold, reset released by loss of KILL after disconnection
+Vio u 0 2.884
+Vesp h 0 3.465
+.options reltol=.0001
+R0 u a0 1485
+C0 a0 0 35p IC=0
+Rg0 a0 0 1000000000.0
+Rh0 h b0 30
+Rz0 b0 0 1000000000.0
+.save V(a0) V(b0)
+.meas tran rst0 FIND V(a0) AT=2u
+.meas tran pin0 FIND V(b0) AT=2u
+R1 u a1 1485
+C1 a1 0 35p IC=0
+Rg1 a1 0 1000000000.0
+Rh1 h b1 65
+Rz1 b1 0 1000000000.0
+.save V(a1) V(b1)
+.meas tran rst1 FIND V(a1) AT=2u
+.meas tran pin1 FIND V(b1) AT=2u
+R2 u a2 1485
+C2 a2 0 35p IC=0
+Rg2 a2 0 1000000000.0
+Rh2 h b2 150
+Rz2 b2 0 1000000000.0
+.save V(a2) V(b2)
+.meas tran rst2 FIND V(a2) AT=2u
+.meas tran pin2 FIND V(b2) AT=2u
+R3 u a3 1485
+C3 a3 0 75p IC=0
+Rg3 a3 0 1000000000.0
+Rh3 h b3 30
+Rz3 b3 0 1000000000.0
+.save V(a3) V(b3)
+.meas tran rst3 FIND V(a3) AT=2u
+.meas tran pin3 FIND V(b3) AT=2u
+R4 u a4 1485
+C4 a4 0 75p IC=0
+Rg4 a4 0 1000000000.0
+Rh4 h b4 65
+Rz4 b4 0 1000000000.0
+.save V(a4) V(b4)
+.meas tran rst4 FIND V(a4) AT=2u
+.meas tran pin4 FIND V(b4) AT=2u
+R5 u a5 1485
+C5 a5 0 75p IC=0
+Rg5 a5 0 1000000000.0
+Rh5 h b5 150
+Rz5 b5 0 1000000000.0
+.save V(a5) V(b5)
+.meas tran rst5 FIND V(a5) AT=2u
+.meas tran pin5 FIND V(b5) AT=2u
+R6 u a6 1485
+C6 a6 0 120p IC=0
+Rg6 a6 0 1000000000.0
+Rh6 h b6 30
+Rz6 b6 0 1000000000.0
+.save V(a6) V(b6)
+.meas tran rst6 FIND V(a6) AT=2u
+.meas tran pin6 FIND V(b6) AT=2u
+R7 u a7 1485
+C7 a7 0 120p IC=0
+Rg7 a7 0 1000000000.0
+Rh7 h b7 65
+Rz7 b7 0 1000000000.0
+.save V(a7) V(b7)
+.meas tran rst7 FIND V(a7) AT=2u
+.meas tran pin7 FIND V(b7) AT=2u
+R8 u a8 1485
+C8 a8 0 120p IC=0
+Rg8 a8 0 1000000000.0
+Rh8 h b8 150
+Rz8 b8 0 1000000000.0
+.save V(a8) V(b8)
+.meas tran rst8 FIND V(a8) AT=2u
+.meas tran pin8 FIND V(b8) AT=2u
+R9 u a9 1485
+C9 a9 0 35p IC=0
+Rg9 a9 0 4.5
+Rh9 h b9 30
+Rz9 b9 0 4.5
+.save V(a9) V(b9)
+.meas tran rst9 FIND V(a9) AT=2u
+.meas tran pin9 FIND V(b9) AT=2u
+R10 u a10 1485
+C10 a10 0 35p IC=0
+Rg10 a10 0 4.5
+Rh10 h b10 65
+Rz10 b10 0 4.5
+.save V(a10) V(b10)
+.meas tran rst10 FIND V(a10) AT=2u
+.meas tran pin10 FIND V(b10) AT=2u
+R11 u a11 1485
+C11 a11 0 35p IC=0
+Rg11 a11 0 4.5
+Rh11 h b11 150
+Rz11 b11 0 4.5
+.save V(a11) V(b11)
+.meas tran rst11 FIND V(a11) AT=2u
+.meas tran pin11 FIND V(b11) AT=2u
+R12 u a12 1485
+C12 a12 0 75p IC=0
+Rg12 a12 0 4.5
+Rh12 h b12 30
+Rz12 b12 0 4.5
+.save V(a12) V(b12)
+.meas tran rst12 FIND V(a12) AT=2u
+.meas tran pin12 FIND V(b12) AT=2u
+R13 u a13 1485
+C13 a13 0 75p IC=0
+Rg13 a13 0 4.5
+Rh13 h b13 65
+Rz13 b13 0 4.5
+.save V(a13) V(b13)
+.meas tran rst13 FIND V(a13) AT=2u
+.meas tran pin13 FIND V(b13) AT=2u
+R14 u a14 1485
+C14 a14 0 75p IC=0
+Rg14 a14 0 4.5
+Rh14 h b14 150
+Rz14 b14 0 4.5
+.save V(a14) V(b14)
+.meas tran rst14 FIND V(a14) AT=2u
+.meas tran pin14 FIND V(b14) AT=2u
+R15 u a15 1485
+C15 a15 0 120p IC=0
+Rg15 a15 0 4.5
+Rh15 h b15 30
+Rz15 b15 0 4.5
+.save V(a15) V(b15)
+.meas tran rst15 FIND V(a15) AT=2u
+.meas tran pin15 FIND V(b15) AT=2u
+R16 u a16 1485
+C16 a16 0 120p IC=0
+Rg16 a16 0 4.5
+Rh16 h b16 65
+Rz16 b16 0 4.5
+.save V(a16) V(b16)
+.meas tran rst16 FIND V(a16) AT=2u
+.meas tran pin16 FIND V(b16) AT=2u
+R17 u a17 1485
+C17 a17 0 120p IC=0
+Rg17 a17 0 4.5
+Rh17 h b17 150
+Rz17 b17 0 4.5
+.save V(a17) V(b17)
+.meas tran rst17 FIND V(a17) AT=2u
+.meas tran pin17 FIND V(b17) AT=2u
+R18 u a18 1485
+C18 a18 0 35p IC=0
+Rg18 a18 0 1004.5
+Rh18 h b18 30
+Rz18 b18 0 1004.5
+.save V(a18) V(b18)
+.meas tran rst18 FIND V(a18) AT=2u
+.meas tran pin18 FIND V(b18) AT=2u
+R19 u a19 1485
+C19 a19 0 35p IC=0
+Rg19 a19 0 1004.5
+Rh19 h b19 65
+Rz19 b19 0 1004.5
+.save V(a19) V(b19)
+.meas tran rst19 FIND V(a19) AT=2u
+.meas tran pin19 FIND V(b19) AT=2u
+R20 u a20 1485
+C20 a20 0 35p IC=0
+Rg20 a20 0 1004.5
+Rh20 h b20 150
+Rz20 b20 0 1004.5
+.save V(a20) V(b20)
+.meas tran rst20 FIND V(a20) AT=2u
+.meas tran pin20 FIND V(b20) AT=2u
+R21 u a21 1485
+C21 a21 0 75p IC=0
+Rg21 a21 0 1004.5
+Rh21 h b21 30
+Rz21 b21 0 1004.5
+.save V(a21) V(b21)
+.meas tran rst21 FIND V(a21) AT=2u
+.meas tran pin21 FIND V(b21) AT=2u
+R22 u a22 1485
+C22 a22 0 75p IC=0
+Rg22 a22 0 1004.5
+Rh22 h b22 65
+Rz22 b22 0 1004.5
+.save V(a22) V(b22)
+.meas tran rst22 FIND V(a22) AT=2u
+.meas tran pin22 FIND V(b22) AT=2u
+R23 u a23 1485
+C23 a23 0 75p IC=0
+Rg23 a23 0 1004.5
+Rh23 h b23 150
+Rz23 b23 0 1004.5
+.save V(a23) V(b23)
+.meas tran rst23 FIND V(a23) AT=2u
+.meas tran pin23 FIND V(b23) AT=2u
+R24 u a24 1485
+C24 a24 0 120p IC=0
+Rg24 a24 0 1004.5
+Rh24 h b24 30
+Rz24 b24 0 1004.5
+.save V(a24) V(b24)
+.meas tran rst24 FIND V(a24) AT=2u
+.meas tran pin24 FIND V(b24) AT=2u
+R25 u a25 1485
+C25 a25 0 120p IC=0
+Rg25 a25 0 1004.5
+Rh25 h b25 65
+Rz25 b25 0 1004.5
+.save V(a25) V(b25)
+.meas tran rst25 FIND V(a25) AT=2u
+.meas tran pin25 FIND V(b25) AT=2u
+R26 u a26 1485
+C26 a26 0 120p IC=0
+Rg26 a26 0 1004.5
+Rh26 h b26 150
+Rz26 b26 0 1004.5
+.save V(a26) V(b26)
+.meas tran rst26 FIND V(a26) AT=2u
+.meas tran pin26 FIND V(b26) AT=2u
+.tran 0 2u 0 1n uic
+.end

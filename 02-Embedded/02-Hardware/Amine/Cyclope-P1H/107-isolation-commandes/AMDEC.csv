@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;V33 chute avant CHIP_PU;Injection dans le WROOM;Mesurer le délai limite sur décharge rapide et obtenir le courant admissible;Ouvert
+F4;Perte de KILL avec DOVDD présent;Libération intempestive de RESETB;Observer RESETB PWDN et XCLK au capteur pendant défaut et reprise;Ouvert
+F7;Acquittement faible ou haut retardé;Erreur de configuration;Mesurer VOL et délai VIH aux deux extrémités sur nappe maximale;Ouvert
+F9;GPIO haut pendant sélection du repos;Conflit de sorties;Écarter le court-circuit direct sur les GPIO et qualifier les résistances;Ouvert
+F18;CHIP_PU remonte après défaut;Reconnexion sans autorisation;Exiger une nouvelle séquence complète avec contrôle du verrouillage H60;Ouvert
