@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H234 · Partage du courant de charge USB](234-partage/README.md)
+
 [H233 · Inductance de boucle et partage du découplage](233-boucles/README.md)
 
 [H232 · Marges de courant par trajet, pertes et incertitudes](232-courant/README.md)
