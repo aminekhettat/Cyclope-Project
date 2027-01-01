@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H204 · Effet du retour analogique J2.23 sur IO](204-masses/README.md)
+
 [H203 · Choix du cuivre DVDD et registre AMDEC](203-revue/README.md)
 
 [H202 · Précharge du cœur avant défaut](202-precharge/README.md)
