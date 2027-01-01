@@ -1,0 +1,27 @@
+715e62f68aa65ab93a80ed613cd3982377335da1995b65c375a0a1edc49c30e2
+LTspice 26.2.1 for Windows
+Circuit: camera10.cir
+Start Time: Fri Jan  1 18:41:59 2027
+Options:numdgt=8
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+camera10.cir
+
+io4: V(o,ret)=2.79361543779 at 0.004
+av6: V(a)=2.78039375966 at 0.006
+io9: MIN(V(o,ret))=2.78449611535 FROM 0.009 TO 0.01
+av9: MIN(V(a))=2.78039375966 FROM 0.009 TO 0.01
+dv9: MIN(V(d,ret))=1.44973611858 FROM 0.009 TO 0.01
+imax: MAX(I(Rio))=0.0306568005243 FROM 0 TO 0.01
+amax: MAX(I(Ria))=0.0427229589558 FROM 0 TO 0.01
+dmax: MAX(I(Rd))=0.0916265892041 FROM 0 TO 0.01
+resio: V(o,ret)=-1.33665682866e-259 at 0.0135
+
+Total elapsed time: 3.943 seconds.

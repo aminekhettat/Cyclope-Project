@@ -1,0 +1,28 @@
+Retrait et retour USB pendant emission. Delai hypothétique avant reprise par la batterie
+.param delay=if(pire,50u,5u) rb=if(option,62.276972m,66.871914m)
+Vcell pack 0 3.32
+Rpack pack bat {240m+1.1965*(rb+12.28829m)}
+C1 bat 0 1u
+Vallow gate 0 PWL(0 0 {100u+delay} 0 {100.1u+delay} 1 400u 1 400.1u 0)
+Vusb usb 0 PWL(0 1 100u 1 100.1u 0 400u 0 400.1u 1)
+Bpmic bat sys I=V(gate)*max(0,(V(bat)-V(sys))/.1)
+Bcharge sys bat I=V(usb)*.32*limit((V(sys)-3.8)/.4,0,1)
+Bport 0 sys I=V(usb)*limit((4.4-V(sys))/.1,0,1)
+Csys sys 0 18u Rser=12m
+Rsys sys vin {1.1965*(36.900895m+17.324456m)}
+Cin vin 0 10u Rser=8m
+Breg vin 0 I=limit(V(vin)/1.8,0,1)*1.866/max(1.8,V(vin))
+Bcam sys 0 I=.14*limit(V(sys)/2.6,0,1)
+.nodeset V(sys)=4.31 V(vin)=4.28 V(bat)=3.42
+.tran 0 700u 0 10n
+.options numdgt=8
+.meas tran init FIND V(sys) AT=95u
+.meas tran trough MIN V(sys) FROM 100u TO 399u
+.meas tran lowvin MIN V(vin) FROM 100u TO 399u
+.meas tran lowbat MIN V(bat) FROM 100u TO 399u
+.meas tran batpeak MAX I(Rpack) FROM 100u TO 399u
+.meas tran batavg AVG I(Rpack) FROM 100u TO 399u
+.meas tran bateff RMS I(Rpack) FROM 100u TO 399u
+.meas tran usbmax MAX I(Bport) FROM 400u TO 700u
+.meas tran recovery FIND V(sys) AT=699u
+.end

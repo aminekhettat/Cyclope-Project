@@ -1,0 +1,28 @@
+c87bff252a903282b9fe685b709a9b3cae480167ef8695d8eae187041c9e8b6e
+LTspice 26.2.1 for Windows
+Circuit: transfert11.cir
+Start Time: Fri Jan  1 18:43:31 2027
+Options:numdgt=8
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+ERROR: Node vin is floating and connected to current source Breg
+
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+transfert11.cir
+
+init: V(sys)=4.3104237717 at 9.5e-05
+trough: MIN(V(sys))=2.9881405645 FROM 0.0001 TO 0.000399
+lowvin: MIN(V(vin))=2.94705987225 FROM 0.0001 TO 0.000399
+lowbat: MIN(V(bat))=3.0654579065 FROM 0.0001 TO 0.000399
+batpeak: MAX(I(Rpack))=0.773173419756 FROM 0.0001 TO 0.000399
+batavg: AVG(I(Rpack))=0.624086257709 FROM 0.0001 TO 0.000399
+bateff: RMS(I(Rpack))=0.687038632498 FROM 0.0001 TO 0.000399
+usbmax: MAX(I(Bport))=1 FROM 0.0004 TO 0.0007
+recovery: V(sys)=4.3104237717 at 0.000699
+
+Total elapsed time: 3.508 seconds.

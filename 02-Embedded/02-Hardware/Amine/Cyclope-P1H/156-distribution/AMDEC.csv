@@ -76,3 +76,5 @@ F3;Retour numérique partagé avec le cœur;Marge insuffisante malgré ADC amont
 F2;Charge active dépassant le budget du port;Déconnexion et retour brutal au pack;Lire le profil avant firmware sur support adapté et mesurer la somme des courants au connecteur;Ouvert
 F9;Plan adjacent interrompu au dos sur USB et DVP;Intégrité de signal insuffisante;Contrôler les segments Axes.csv puis mesurer œil USB et marges aux deux extrémités de la nappe;Ouvert
 F9;Charge simultanée et port en ambiance chaude;Point local et cellule trop chauds;Limiter sur mannequin et vérifier la coupure indépendante avant essai porté;Ouvert
+F3;Commande AV puis cœur avant stabilisation avec CT 1 nF;Séquence caméra incorrecte;Confirmer les rails en aval avec délai et arrêt ordonné en cas de défaut;Ouvert
+F2;Retrait USB pendant capture sous batterie basse;SYS sous le budget ALDO;Contrôler la reprise du pack et interdire la capture tant que la réserve ne suffit pas;Ouvert

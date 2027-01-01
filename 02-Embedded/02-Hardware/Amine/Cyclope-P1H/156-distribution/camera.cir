@@ -1,0 +1,31 @@
+H156 CT 1n versus option 330p. Test conditionnel avec consignes ALDO stables
+.param fast={option} low={pire}
+.param v=if(low,2.716,2.8) f=if(low,.2942,.080) k=if(low,1.1965,1)
+.param begin=if(fast,1.693m,3m) finish=if(fast,2.386m,5m)
+Vio io 0 PWL(0 0 {begin} 0 {finish} {v} 13m {v} 13.01m 0)
+Via ia 0 PWL(0 0 {begin+3m} 0 {finish+3m} {v} 12m {v} 12.01m 0)
+Vdd dd 0 PWL(0 0 6m 0 6.1m 1.47 11m 1.47 11.01m 0)
+Rio io x {k*160.907096m+175m}
+Ria ia a {k*(270.457745m+21.164143m+17.506564m)+175m+f}
+Rd dd d {k*(162.245176m+13.286347m)+f/2}
+Rout x o {k*(73.245104m+13.722623m)+f/2}
+Rret ret 0 {f/2}
+Cio x 0 2u
+Ca a 0 2u
+Cd d ret 1u
+Rlo o ret 220
+Rla a 0 80
+Rld d ret 18.75
+Iaux x 0 PWL(0 0 8.99m 0 9m 18m 10m 18m 10.01m 0)
+.tran 0 14m 0 1u
+.options numdgt=8
+.meas tran io4 FIND V(o,ret) AT=4m
+.meas tran av6 FIND V(a) AT=6m
+.meas tran io9 MIN V(o,ret) FROM 9m TO 10m
+.meas tran av9 MIN V(a) FROM 9m TO 10m
+.meas tran dv9 MIN V(d,ret) FROM 9m TO 10m
+.meas tran imax MAX I(Rio) FROM 0 TO 10m
+.meas tran amax MAX I(Ria) FROM 0 TO 10m
+.meas tran dmax MAX I(Rd) FROM 0 TO 10m
+.meas tran resio FIND V(o,ret) AT=13.5m
+.end

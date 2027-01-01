@@ -1,0 +1,24 @@
+69638cbdf8188e3fd0e958948ac1c5772c07fbdd6be24a162c873230993f306a
+LTspice 26.2.1 for Windows
+Circuit: transition11.cir
+Start Time: Fri Jan  1 18:42:24 2027
+Options:numdgt=8
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+transition11.cir
+
+front: MAX(V(u))=9.36374973469 FROM 0 TO 9.9e-05
+iprise: MAX(I(Lc))=1.55143973084 FROM 0 TO 9.9e-05
+rampe: MAX(I(Rbus))=0.0250499037352 FROM 0.0001 TO 0.0022
+vcharge: V(b)=4.89823352361 at 0.004
+ibus: MAX(I(Rbus))=10.4850639295 FROM 0.00498 TO 0.00502
+residual: V(b)=2.53749336056e-38 at 0.0051
+
+Total elapsed time: 4.454 seconds.

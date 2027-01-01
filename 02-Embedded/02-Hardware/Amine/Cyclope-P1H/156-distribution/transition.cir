@@ -1,0 +1,29 @@
+H156 USB front 5 V, rampe de sortie imposee, retrait ou defaut avec coupure imposee
+.param edge=if(pire,100n,10u) cab=if(pire,2u,500n) k=if(pire,1.1965,1)
+Vsrc s 0 PWL(0 0 1u 0 {1u+edge} 5 7m 5)
+Rcab s c .2
+Lc c j {cab}
+Rin j u {k*(21.843645m+9.806495m)}
+C36 u 0 220n Rser=.02
+Ruv u 0 34.9k
+Rov u 0 44.8k
+* Limitation de la pente comportementale, conduction inverse bloquee idealement
+Ven en 0 PWL(0 0 .1m 0 2.1m 5 5m 5 5.001m 0)
+Bpath u out I=max(0,min(V(u)-V(out),V(en)-V(out))/.04)
+Rbus out b {k*32.523907m}
+C4 b 0 10u Rser=.015
+Vload load 0 PWL(0 0 2.3m 0 2.31m .32 5m .32 5.02m 0)
+Bload b 0 I=V(load)*limit(V(b)/3.9,0,1)
+Vfault fault 0 PWL(0 0 4.99m 0 4.9901m {option})
+Sfault b 0 fault 0 short
+.model short SW(Ron=.1 Roff=1G Vt=.5)
+Rbleed b 0 100k
+.tran 0 5.2m 0 100n
+.options numdgt=8
+.meas tran front MAX V(u) FROM 0 TO 99u
+.meas tran iprise MAX I(Lc) FROM 0 TO 99u
+.meas tran rampe MAX I(Rbus) FROM .1m TO 2.2m
+.meas tran vcharge FIND V(b) AT=4m
+.meas tran ibus MAX I(Rbus) FROM 4.98m TO 5.02m
+.meas tran residual FIND V(b) AT=5.1m
+.end
