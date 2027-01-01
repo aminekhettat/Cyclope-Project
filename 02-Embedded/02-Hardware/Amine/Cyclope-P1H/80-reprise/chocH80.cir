@@ -1,0 +1,22 @@
+* Independent sensitivity of OVLO pin. No prediction of reference startup time.
+.step param start list 0 5
+.step param slew list 100n 10u
+.step param tau list 1n 100n 1u 10u
+.step param cs list 2p 20p
+.step param pick list 1 2
+.param a=if(pick>1,13700,17800)*.9965 b=if(pick>1,7680,10000)*1.0035
+Vsrc src 0 PWL(0 {start} 2u {start} {2u+slew} 20)
+Bideal target 0 V=limit(V(src),0,2.032)
+Rlag target z 1k
+Clag z 0 {tau/1k}
+Bdiff src x V=V(z)
+Rh x ov {a}
+Rl ov 0 {b}
+Ileak 0 ov 100n
+Cpin ov 0 {cs}
+.tran 0 32u 0 10n
+.meas tran vmax MAX V(ov)
+.meas tran vend FIND V(ov) AT=32u
+.meas tran trigger FIND V(src) WHEN V(ov)=1.223 RISE=1
+.save V(ov) V(src) V(z)
+.end

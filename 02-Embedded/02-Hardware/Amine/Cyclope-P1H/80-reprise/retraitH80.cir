@@ -1,0 +1,29 @@
+* After isolation of U2. Leakage injected upstream. No bias current credited.
+.step param pick list 0 1 2
+.step param rev list 0 10u 100u 200u
+.step param cap list 264n 470n
+.param d=.0035
+.param a=if(pick>1,12100,49900)*.9965+if(pick>1,0,323.4)
+.param b=if(pick>1,1200,4990)*1.0035
+Vsrc src 0 5.5
+Vc c 0 PWL(0 1 1m 1 1.00001m 0)
+Sc src port c 0 cab
+.model cab SW(Ron=.01 Roff=1G Vt=.5)
+Ileak 0 port {rev}
+Cport port 0 {cap}
+R4 port uv {24900*(1-d)}
+R16 uv 0 {10000*(1+d)}
+Iuv 0 uv 100n
+Ro port 0 {if(pick,13140,44800)*(1+d)}
+Rh port sense {a}
+Rl sense 0 {b}
+Is 0 sense 25n
+.tran 0 51m 0 40u
+.meas tran v0 FIND V(port) AT=.99m
+.meas tran u3 FIND V(uv) AT=4m
+.meas tran u10 FIND V(uv) AT=11m
+.meas tran u20 FIND V(uv) AT=21m
+.meas tran u50 FIND V(uv) AT=51m
+.meas tran s3 FIND V(sense) AT=4m
+.save V(uv) V(port) V(sense)
+.end

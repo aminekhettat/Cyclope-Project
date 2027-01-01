@@ -1,0 +1,20 @@
+* Threshold envelope only. Series shunt is an imposed voltage within its specified bias range.
+.step param pick list 0 1 2
+.step param d list .001 .0035 .004 .005
+.step param corner list -1 1
+.step param pol list -1 1
+.param a=table(pick,0,10200,1,17800,2,13700)
+.param b=table(pick,0,2940,1,10000,2,7680)
+.param z=if(pick,2.048+.016*pol,0)
+.param high=if(corner>0,1.223,1.183) low=if(corner>0,1.116,1.076)
+Vusb src 0 PWL(0 4.5 1m 6 2m 4.5)
+Vz src x {z}
+Rh x ov {a*(1+d*corner)}
+Rl ov 0 {b*(1-d*corner)}
+Iov ov 0 {corner*100n}
+.tran 0 2m 0 5u
+.meas tran stopv FIND V(src) WHEN V(ov)={high} RISE=1
+.meas tran backv FIND V(src) WHEN V(ov)={low} FALL=1
+.meas tran istop FIND I(Vz) WHEN V(ov)={high} RISE=1
+.meas tran iback FIND I(Vz) WHEN V(ov)={low} FALL=1
+.end
