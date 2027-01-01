@@ -1,0 +1,24 @@
+* Differential sensitivity of local VSYS decoupling. Synthetic path parasitics.
+.step param l2n list 1 4 8
+.step param l3n list 1 4 8
+.step param ceff list 8 15 22
+.step param trns list 20 100 500
+Vsys s 0 3.5
+Rs s p .08
+Ls p out 30n Rser=0
+L2 out n2 {l2n*1n} Rser=0
+L3 out n3 {l3n*1n} Rser=0
+C2 n2 0 {ceff*1u} Rser=12m
+C3 n3 0 {ceff*1u} Rser=12m
+Lfast out fast .5n Rser=0
+Cfast fast 0 100n Rser=20m
+.options method=gear reltol=.0001
+Istep out 0 PULSE(0 .858 1u {trns*1n} {trns*1n} 3u 15u)
+.tran 0 9u 0 1n
+.meas tran vmin MIN V(out)
+.meas tran vmax MAX V(out)
+.meas tran front MIN V(out) FROM 1u TO 1.65u
+.meas tran i2 MAX I(L2)
+.meas tran i3 MAX I(L3)
+.save V(out) I(L2) I(L3)
+.end

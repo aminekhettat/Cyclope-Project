@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F2;Sortie DCDC active sans étage externe;Commutation incontrôlée ou arrêt de U1;Qualifier profil usine et montage des cinq paires FB LX avec X-Powers;Bloquant
+F2;DLDO1 DLDO2 ou CPUSLDO commandé sans source;Tension indéfinie en sortie;Vérifier ensemble REG80 90 91 et les codes rapides à chaque transition;Bloquant
+F7;Séquence rapide armée avec codes nuls;Démarrage de rails non équipés au réveil;Interdire les modes rapides en exploitation avant qualification et injecter retour USB sur support instrumenté;Bloquant
+F1;Reprise USB masquée par une lecture tardive;Redémarrage incontrôlé invisible au diagnostic;Capturer VBUS VSYS EN et sorties avant toute écriture et corréler REG20 et REG21;Ouvert
+F9;Retour de courant VSYS trop inductif;Creux ou oscillation à la commutation;Prioriser les deux 22 µF près de la broche 34 et comparer les boucles extraites au banc;Ouvert
+F18;Diagnostic limité aux bits des DCDC après démarrage;Faux accord de montage;Conserver lot et captures et exiger les vérifications indépendantes des entrées en sommeil et réveil;Ouvert

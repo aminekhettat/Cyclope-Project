@@ -6,6 +6,7 @@ def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
  'H77':('77-acces','faces.csv','rotation.csv','passages.csv','masses.csv','Acces.blend','essais.csv'),
+ 'H76':('76-axp','profil.md','pins.csv','kicad.csv','diagnostics.csv','seuils.csv','placement.csv','sensibilite.csv','procheH76.csv'),
  'H75':('75-pcba','budget.csv','catalogue.csv','pochoir.csv','flexion.csv','couplage.csv','jeu.csv','kicad.csv','X55-appui.blend'),
  'H74':('74-masse','postes.csv','bilan.csv','allocations.csv','jeux.csv','X55-M50.blend','temperatures.csv','comparatif.html'),
  'H73':('73-sequenceur','mesures.csv','bilan.csv','seuils.csv','catalogue.csv'),
@@ -50,6 +51,7 @@ for n in range(1,19):
  if n in (2,3,7,9):labels[n]+=' H73'
  if n in (5,6,9):labels[n]+=' H74'
  if n in (6,8,9):labels[n]+=' H75'
+ if n in (1,2,7,9,18):labels[n]+=' H76'
  if n in (1,3,6,8,9):labels[n]+=' H77'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]

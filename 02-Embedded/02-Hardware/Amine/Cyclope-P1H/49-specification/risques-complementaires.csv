@@ -6,6 +6,12 @@ H77-4;F6;77-acces/AMDEC.csv;Dépassement M50 avec accessoires;Bloquant
 H77-5;F8;77-acces/AMDEC.csv;Pince ou vêtement devant B1;Bloquant
 H77-6;F8;77-acces/AMDEC.csv;Faux clic ou pièce perdue sans vision;Ouvert
 H77-7;F9;77-acces/AMDEC.csv;Connecteur non monté chez le prestataire;Ouvert
+H76-1;F2;76-axp/AMDEC.csv;Sortie DCDC active sans étage externe;Bloquant
+H76-2;F2;76-axp/AMDEC.csv;DLDO1 DLDO2 ou CPUSLDO commandé sans source;Bloquant
+H76-3;F7;76-axp/AMDEC.csv;Séquence rapide armée avec codes nuls;Bloquant
+H76-4;F1;76-axp/AMDEC.csv;Reprise USB masquée par une lecture tardive;Ouvert
+H76-5;F9;76-axp/AMDEC.csv;Retour de courant VSYS trop inductif;Ouvert
+H76-6;F18;76-axp/AMDEC.csv;Diagnostic limité aux bits des DCDC après démarrage;Ouvert
 H75-1;F6;75-pcba/AMDEC.csv;Masse web confondue avec la masse montée;Bloquant
 H75-2;F6;75-pcba/AMDEC.csv;Flambement de l’appui mince;Ouvert
 H75-3;F6;75-pcba/AMDEC.csv;Prise de jeu ou précharge sur appui central;Ouvert
