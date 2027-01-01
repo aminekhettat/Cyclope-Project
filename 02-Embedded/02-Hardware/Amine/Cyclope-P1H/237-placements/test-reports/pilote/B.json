@@ -1,0 +1,153 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T00:19:49+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Zones d'occupation d'empreintes chevauchantes",
+            "items": [
+                {
+                    "description": "Empreinte C17",
+                    "pos": {
+                        "x": 90.43,
+                        "y": 66.45
+                    },
+                    "uuid": "1c9a91e1-7a7e-4680-992e-04af4dad5245"
+                },
+                {
+                    "description": "Empreinte J2",
+                    "pos": {
+                        "x": 86.55,
+                        "y": 72.25
+                    },
+                    "uuid": "a534639b-60b7-4570-9584-dc30b6493683"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1300 mm)",
+            "items": [
+                {
+                    "description": "Piste [GND] sur B.Cu, long. 1.3000 mm",
+                    "pos": {
+                        "x": 89.85,
+                        "y": 67.05
+                    },
+                    "uuid": "31916968-02b7-4ca3-bf1c-790da3b4a2b1"
+                },
+                {
+                    "description": "Via [SIO_D] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.35,
+                        "y": 67.5
+                    },
+                    "uuid": "3256f28f-14b8-4502-a04a-cf9f4262b8d4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2300 mm)",
+            "items": [
+                {
+                    "description": "Piste [GND] sur B.Cu, long. 1.3000 mm",
+                    "pos": {
+                        "x": 89.85,
+                        "y": 67.05
+                    },
+                    "uuid": "31916968-02b7-4ca3-bf1c-790da3b4a2b1"
+                },
+                {
+                    "description": "Via [SIO_D] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.35,
+                        "y": 67.5
+                    },
+                    "uuid": "3256f28f-14b8-4502-a04a-cf9f4262b8d4"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1054 mm)",
+            "items": [
+                {
+                    "description": "Piste [GND] sur B.Cu, long. 1.3000 mm",
+                    "pos": {
+                        "x": 88.45,
+                        "y": 66.95
+                    },
+                    "uuid": "04e3099f-58ef-4f82-88eb-50b4edd8dcb5"
+                },
+                {
+                    "description": "Pad 1 [AVDD] de C17 sur B.Cu",
+                    "pos": {
+                        "x": 89.95,
+                        "y": 66.45
+                    },
+                    "uuid": "96dede9b-0db7-44fb-ad5f-be5af0706df8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1054 mm)",
+            "items": [
+                {
+                    "description": "Piste [GND] sur B.Cu, long. 0.1414 mm",
+                    "pos": {
+                        "x": 89.75,
+                        "y": 66.95
+                    },
+                    "uuid": "893b4c9e-2e0b-4151-9e9e-3a7374d8005a"
+                },
+                {
+                    "description": "Pad 1 [AVDD] de C17 sur B.Cu",
+                    "pos": {
+                        "x": 89.95,
+                        "y": 66.45
+                    },
+                    "uuid": "96dede9b-0db7-44fb-ad5f-be5af0706df8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Recouvrement de sérigraphie",
+            "items": [
+                {
+                    "description": "Champ référence de R23",
+                    "pos": {
+                        "x": 80.2,
+                        "y": 67.7
+                    },
+                    "uuid": "c576c196-0adf-465c-8c46-706a3700ec98"
+                },
+                {
+                    "description": "Champ référence de C17",
+                    "pos": {
+                        "x": 81.08,
+                        "y": 67.6
+                    },
+                    "uuid": "c88136b9-8a64-4faf-9650-990a3a338467"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

@@ -1,0 +1,53 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T00:21:01+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Recouvrement de sérigraphie",
+            "items": [
+                {
+                    "description": "Segment de C7 sur F.Silkscreen",
+                    "pos": {
+                        "x": 113.737836,
+                        "y": 75.515
+                    },
+                    "uuid": "61379900-35fa-4faa-80e1-8ae6a141be81"
+                },
+                {
+                    "description": "Champ référence de C7",
+                    "pos": {
+                        "x": 113.6,
+                        "y": 75.8
+                    },
+                    "uuid": "ddeb1eae-399c-4fee-aff5-59a9ff4a4873"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Sérigraphie tronquée par masque de soudure",
+            "items": [
+                {
+                    "description": "Champ référence de C7",
+                    "pos": {
+                        "x": 113.6,
+                        "y": 75.8
+                    },
+                    "uuid": "ddeb1eae-399c-4fee-aff5-59a9ff4a4873"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

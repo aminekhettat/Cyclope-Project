@@ -1,0 +1,68 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T00:17:10+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/88dd1ceb-b2db-58d1-a572-a6c860ac8983",
+            "violations": []
+        },
+        {
+            "path": "/01   /   USB-C et protection/",
+            "uuid_path": "/88dd1ceb-b2db-58d1-a572-a6c860ac8983/2258a352-4ac4-529e-976f-0bed7232991a",
+            "violations": []
+        },
+        {
+            "path": "/02   /   Charge et jauge AXP2101/",
+            "uuid_path": "/88dd1ceb-b2db-58d1-a572-a6c860ac8983/f16d3fac-a946-5bd9-9693-e14ad902e80e",
+            "violations": []
+        },
+        {
+            "path": "/03   /   Buck-boost 3,3 V/",
+            "uuid_path": "/88dd1ceb-b2db-58d1-a572-a6c860ac8983/68942957-f27c-5724-858b-3e66ff3717da",
+            "violations": []
+        },
+        {
+            "path": "/04   /   Surveillance et reset/",
+            "uuid_path": "/88dd1ceb-b2db-58d1-a572-a6c860ac8983/8b2e2930-5336-5fa5-82f3-35853a0fbb49",
+            "violations": []
+        },
+        {
+            "path": "/05   /   ESP32-S3 WROOM/",
+            "uuid_path": "/88dd1ceb-b2db-58d1-a572-a6c860ac8983/90b79c93-cb43-5e39-91a0-e809a00bc50e",
+            "violations": []
+        },
+        {
+            "path": "/06   /   Touches et retour de charge/",
+            "uuid_path": "/88dd1ceb-b2db-58d1-a572-a6c860ac8983/10eb4483-c6b6-506d-a715-b1a0d02ee128",
+            "violations": []
+        },
+        {
+            "path": "/07   /   Rails caméra/",
+            "uuid_path": "/88dd1ceb-b2db-58d1-a572-a6c860ac8983/9a6f0fde-0d55-5bc5-bd72-1c4ddb005833",
+            "violations": []
+        },
+        {
+            "path": "/08   /   Séquence et autorisation/",
+            "uuid_path": "/88dd1ceb-b2db-58d1-a572-a6c860ac8983/2cfbe290-3d52-5ac6-886f-5f0e1b4f581d",
+            "violations": []
+        },
+        {
+            "path": "/09   /   Horloge et commandes/",
+            "uuid_path": "/88dd1ceb-b2db-58d1-a572-a6c860ac8983/51246701-5cfa-5301-b618-9a98c6b925b3",
+            "violations": []
+        },
+        {
+            "path": "/10   /   Vidéo DVP et nappe/",
+            "uuid_path": "/88dd1ceb-b2db-58d1-a572-a6c860ac8983/f83526b6-52ad-5086-b371-ea722a5104b3",
+            "violations": []
+        }
+    ],
+    "source": "Cyclope.kicad_sch"
+}
