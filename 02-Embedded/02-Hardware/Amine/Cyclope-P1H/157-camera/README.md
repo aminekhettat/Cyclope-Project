@@ -35,3 +35,20 @@ Reproduction depuis ce dossier dans jetable.py avec `python3 lancer.py`, puis `p
 4. Appeler la surveillance même si les lectures s’arrêtent. Un trou supérieur à 250 µs ou une mesure invalide force l’arrêt. Cette cadence ne protège pas de surtensions brèves. En arrêt normal, interdire la capture, terminer la trame et libérer le bus. Couper ensuite selon H105, avec inhibition physique, arrêt XCLK et décharge contrôlée cœur, AV puis IO. En défaut, sauter l’attente de trame et poursuivre la coupure même en cas d’erreur. Le défaut reste mémorisé dans l’instance sans réarmement automatique.
 
 [Tests](tests.cpp) sur hôte, mesures synthétiques toutes les 100 µs avec erreur supposée de 5 mV. Cas 0 en vidéo puis chute du cœur, 1 à 3 rail manquant, 4 chute IO, 5 SYS bas, 6 à 8 sonde ou temps invalide, 9 démarrage prématuré, 10 surtension avec incertitude, 11 marge IO insuffisante, 12 autorisation périmée, 13 perte de flux, 14 arrêt normal, 15 décharge non confirmée, 16 seuil atteint trop tard. Les seize dernières lignes injectent un échec à chaque étape H113. Codes de défaut selon l’énumération Erreur de rails.hpp. Un blocage du processeur, la conservation en mémoire non volatile et les délais physiques ne sont pas couverts par ces tests.
+
+## Arbitrage électrique à schéma constant
+
+[144 cas](Fenetre.csv) calculés par [fenetre.py](fenetre.py) sur H155 et H156 Angle. Reproduction par `python3 cpu.py fenetre python3 fenetre.py`. Le profil Fiche reprend les charges du capteur décrites plus haut. Acquisition et pointe reprennent les hypothèses H156. Le calcul à 70 °C cuivre superpose 95 ou 355 mA au WROOM pour isoler l’effet radio à charge caméra inchangée. Les valeurs sont des régimes forcés. La colonne VOC_min_source_V est le minimum de tension à vide issu de la recherche dichotomique pour SYS ≥ 3,20 V et ALDOIN ≥ besoin aval + 300 mV. Elle n’est pas une consigne de coupure de la cellule. Possible_statique vérifie qu’il existe une tension source suffisante jusqu’à 4,2 V pour les hypothèses indiquées, même si les colonnes de tension calculées à 3,32 V échouent.
+
+| Hypothèse Fiche, H156, 3,32 V à vide | SYS sans TX | SYS avec TX | Tension à vide minimale sans / avec TX |
+|---|---:|---:|---:|
+| Cellule 140 mΩ | 3,203 V | 3,052 V | 3,317 / 3,456 V |
+| Cellule 400 mΩ | 3,128 V | 2,863 V | 3,388 / 3,612 V |
+
+Priorité à une capture en mémoire puis une émission différée sous réserve de mesurer le recouvrement réel des courants, y compris les échanges radio autonomes. Il reste seulement 3 mV sur SYS dans le premier cas. Le courant de maintien de la caméra durant TX doit aussi être vérifié. Le modèle statique ne garantit ni la cadence ni l’autonomie.
+
+La boucle 294,2 mΩ donne une marge IO de −4,62 mV à la consigne 2,8 V avec dispersion de 3 %. Passer à 94,1 mΩ laisse +2,98 mV seulement. Le calcul reproduit le modèle LTspice au dixième de mV pour IO. Les interactions de masse non mesurées, la chute dans le réseau des auxiliaires, les transitoires et les tolérances supplémentaires peuvent annuler ce bénéfice. Le cœur est calculé séparément à 1,47 V de départ. Sur le scénario de pointe H156 et la boucle longue il manque 14,25 mV au cœur même si les ALDO sont parfaits.
+
+L’hypothèse 2,8 V à 1 % sert à chiffrer le besoin de précision, sans preuve qu’un tri initial reste valable en température. L’hypothèse 2,9 V à 3 % monte à 2,987 V à vide et laisse seulement 13 mV sous 3 V. Aucun de ces réglages n’est retenu. Aucun seuil n’a été assoupli. Le [TXU0104](https://www.ti.com/lit/ds/symlink/txu0104.pdf) admet une plage d’alimentation plus large que la cible IO. La conformité des seuils, du [portillon XCLK](https://assets.nexperia.com/documents/data-sheet/74LVC1G08.pdf) et des autres circuits reste à établir au point de charge.
+
+Le choix entre surveillance aval matérielle et multiplexage analogique est soumis à arbitrage. Une confirmation par les seuls points de test resterait une fonction du banc. Le circuit actuel ne peut pas exécuter le contrôle aval indépendant en usage autonome.
