@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[A81 · Réception mécanique](../81-prise/exigences.md)** · Vérifier séparément la prise, la pression de branchement, le retrait et la fermeture sur la même face, dissipateur fixé. Inclure les accessoires captifs dans M50.
+
 **[H80 · Essais de reprise](../80-reprise/essais.csv)** · Vérifier séparément la perte de présence, la descente de EN/UVLO, la reprise de charge et le maintien en veille. Qualifier les composants avant U2 pour chaque profil de défaut retenu.
 
 **[H79 · Réception USB](../79-vbus/README.md)** · Vérifier les seuils avec la dérive thermique et les fuites en fin de vie, le délai de retrait et le réarmement après défaut. Distinguer détection VBUS, autorisation de courant et démarrage utilisateur.

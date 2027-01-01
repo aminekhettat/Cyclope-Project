@@ -1,4 +1,8 @@
 Repère;Fonction;Source;Mode;État
+H81-1;F1;81-prise/AMDEC.csv;Effort décentré sur ACH;Bloquant
+H81-2;F3;81-prise/AMDEC.csv;Nappe non compatible avec le verrou FH12;Bloquant
+H81-3;F6;81-prise/AMDEC.csv;Tirette pincée ou dépassant le budget de masse;Ouvert
+H81-4;F8;81-prise/AMDEC.csv;Doigt appuyant sur B3 pendant le montage;Bloquant
 H80-1;F1;80-reprise/AMDEC.csv;Surtension maintenue sur D5 avant U2;Bloquant
 H80-2;F2;80-reprise/AMDEC.csv;Référence série ouverte dans la variante;Écartée
 H80-3;F2;80-reprise/AMDEC.csv;Référence série trop lente au branchement;Écartée
