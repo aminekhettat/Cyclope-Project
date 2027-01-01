@@ -5,6 +5,7 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
+ 'H127':('127-axp','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','DOVDD.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv'),
  'H126':('126-camera','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Evolution.csv','Reperes.csv','Plan.html','AMDEC.csv'),
  'H125':('125-passages','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Evolution.csv','Reperes.csv','Plan.html','AMDEC.csv'),
  'H124':('124-commandes','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Evolution.csv','Obstacles.csv','AMDEC.csv'),
@@ -149,6 +150,7 @@ for n in range(1,19):
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H124'
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H125'
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H126'
+ if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H127'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]
 for label,(folder,*files) in mapping.items():

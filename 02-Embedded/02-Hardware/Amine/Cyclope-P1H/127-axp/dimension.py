@@ -14,7 +14,7 @@ for line in open('pistes.txt'):
 for n,(_,l,_) in nets.items():
  assert abs(l-sum(d for (r,_,_),d in lengths.items() if r==n))<.001,n
 sizes=[['Réseau','Largeurs_mm','Longueur_externe_mm','Longueur_interne_mm','Vias','T_C','Somme_R_mOhm','Chute_mV_0.5A','Chute_mV_1A','P_mW_1A']]
-for n in ('BAT','VSYS','VBUS','USB5','LX1','LX2'):
+for n in ('BAT','VSYS','VBUS','USB5','LX1','LX2','DOVDD'):
  assert nets[n][0]==0
  w=sorted({w for r,h,w in lengths if r==n})
  a=sum(lengths[n,0,z]+lengths[n,1,z] for z in w);b=sum(lengths[n,2,z] for z in w);v=nets[n][2]

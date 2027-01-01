@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H127 · Horloge AXP et rail caméra](../127-axp/README.md)** · 31 ouvertures, SDA et commandes incomplètes.
+
 **[H126 · Commandes et caméra](../126-camera/README.md)** · CT1, LED_A et ADC_A raccordés.
 
 **[H125 · VLOGIC et sérigraphie](../125-passages/README.md)** · 43 connexions ouvertes, lisibilité après montage à vérifier.

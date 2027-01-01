@@ -3,7 +3,8 @@ import re
 from pathlib import Path
 src=Path('precis.py').read_text()
 exec(src[:src.index('options=[]')])
-exclusions={'R13','TP19','C25','C26'}
+exclusions={'R13','TP19','C25','C26','C27'}
+fps.sort(key=lambda f:f.GetReference()!='TP19')
 for idx,f in enumerate(fps):
  r=f.GetReference()
  if r not in exclusions:continue

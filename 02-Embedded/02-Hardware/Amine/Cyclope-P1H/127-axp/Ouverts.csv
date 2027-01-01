@@ -9,7 +9,6 @@ CHGLED;@(114.2950 mm, 66.7750 mm): Pad 1 [CHGLED] of U1 on F.Cu;@(78.5000 mm, 70
 CHGLED;@(116.7250 mm, 68.5750 mm): Pad 1 [CHGLED] of TP21 on B.Cu;@(114.2950 mm, 66.7750 mm): Pad 1 [CHGLED] of U1 on F.Cu
 CLK2;@(79.0450 mm, 79.0450 mm): Pad 2 [CLK2] of R113 on B.Cu;@(103.1250 mm, 78.9750 mm): Pad 11 [CLK2] of U601 on B.Cu
 CLR2_N;@(103.1250 mm, 79.9750 mm): Pad 13 [CLR2_N] of U601 on B.Cu;@(126.1125 mm, 70.9500 mm): Pad 4 [CLR2_N] of U110 on F.Cu
-DOVDD;@(92.7500 mm, 66.1000 mm): Track [DOVDD] on F.Cu, length 3.2527 mm;@(123.5050 mm, 64.0350 mm): Pad 1 [DOVDD] of C109 on F.Cu
 EN_A;@(80.4875 mm, 71.0000 mm): Pad 3 [EN_A] of U152 on F.Cu;@(92.8250 mm, 77.9750 mm): Pad 6 [EN_A] of U301 on B.Cu
 EN_CORE;@(94.2250 mm, 77.5750 mm): Pad 8 [EN_CORE] of U301 on B.Cu;@(79.2875 mm, 79.2000 mm): Pad 3 [EN_CORE] of U153 on F.Cu
 EN_CORE;@(96.7250 mm, 78.3750 mm): Pad 1 [EN_CORE] of TP29 on B.Cu;@(94.2250 mm, 77.5750 mm): Pad 8 [EN_CORE] of U301 on B.Cu
@@ -25,7 +24,7 @@ PWROK;@(121.1250 mm, 64.5750 mm): Pad 1 [PWROK] of TP28 on F.Cu;@(119.1550 mm, 6
 REQ_A;@(80.0450 mm, 81.1450 mm): Pad 1 [REQ_A] of R152 on B.Cu;@(92.8250 mm, 78.9750 mm): Pad 4 [REQ_A] of U301 on B.Cu
 REQ_A;@(92.8250 mm, 78.9750 mm): Pad 4 [REQ_A] of U301 on B.Cu;@(106.7500 mm, 73.3300 mm): Pad 33 [REQ_A] of U4 on F.Cu
 RESETB;@(85.7500 mm, 71.1500 mm): Track [RESETB] on F.Cu, length 1.8500 mm;@(85.7500 mm, 77.8500 mm): Pad 12 [RESETB] of U97 on F.Cu
-RESETB;@(90.5000 mm, 69.6000 mm): Track [RESETB] on In2.Cu, length 2.9698 mm;@(122.9000 mm, 78.4500 mm): Track [RESETB] on F.Cu, length 1.1314 mm
+RESETB;@(90.5000 mm, 69.6000 mm): Via [RESETB] on F.Cu - B.Cu;@(122.1000 mm, 79.2500 mm): Track [RESETB] on F.Cu, length 1.8500 mm
 RUN;@(87.8500 mm, 80.2000 mm): Track [RUN] on B.Cu, length 0.3500 mm;@(79.6875 mm, 74.2700 mm): Pad 2 [RUN] of U161 on F.Cu
 SDA;@(121.0400 mm, 74.6500 mm): Pad 1 [SDA] of R12 on F.Cu;@(115.3250 mm, 66.1450 mm): Pad 39 [SDA] of U1 on F.Cu
 SIO_C;@(101.1750 mm, 82.2000 mm): Pad 23 [SIO_C] of U4 on F.Cu;@(90.6500 mm, 68.1500 mm): Track [SIO_C] on B.Cu, length 1.2500 mm
