@@ -71,3 +71,6 @@ F2;Retrait de VRTC ou CHGLED insuffisant après détourage;Cuivre exposé ou lia
 F2;Chute excessive du pack à la broche U1.33;Coupure en capture radio à batterie basse;Comparer H155 et H156 à courant identique par mesure Kelvin J3.1 vers U1.33 et U1.41 vers J3.3 puis inclure le faisceau et la protection une seule fois;Ouvert
 F2;Élargissement BAT sur In2 et au dos;Réduction du passage V33 ou perturbation TS;Comparer les polygones après remplissage puis mesurer V33 et TS pendant les fronts de courant et la charge;Ouvert
 F9;Suppression de deux vias en contournant la zone de commutation;Cuivre trop proche du bord ou couplage sur ESP_EN;Conserver les transitions tant que les jeux et le comportement de la commande ne sont pas prouvés;Ouvert
+F3;Réserve ALDOIN épuisée sous TX;Image invalide ou blocage du bus;Mesurer SYS et U1.17 simultanément avec J2.14 et inhiber la capture hors plage;Ouvert
+F3;Retour numérique partagé avec le cœur;Marge insuffisante malgré ADC amont valide;Mesurer la tension différentielle au capteur et aux traducteurs avec les deux nappes et DVP actif;Ouvert
+F2;Charge active dépassant le budget du port;Déconnexion et retour brutal au pack;Lire le profil avant firmware sur support adapté et mesurer la somme des courants au connecteur;Ouvert
