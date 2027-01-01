@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H226 · Perte de jeu entre EN_CORE et GPIO13](226-sda/README.md)
+
 [H225 · Témoin écarté pour isolement GPIO12 et GPIO13](225-commandes/README.md)
 
 [H224 · Obstacles aux élargissements et au retrait](224-retrait/README.md)
