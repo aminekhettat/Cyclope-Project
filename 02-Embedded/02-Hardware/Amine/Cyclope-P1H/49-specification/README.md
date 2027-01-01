@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H130 · Rail AL2 et tensions à J2](../130-al2/README.md)** · 23 ouvertures, commandes caméra à raccorder.
+
 **[H129 · Rail AL1 et mesure amont](../129-rails/README.md)** · 24 ouvertures, AL2 reste à raccorder.
 
 **[H128 · Bus AXP et démarrage](../128-sda/README.md)** · 26 ouvertures, bus continu et niveaux à qualifier.

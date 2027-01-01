@@ -1,0 +1,35 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F1;USB asymétrique et protection non validée;Déconnexion ou dommage;Revoir les branches et retours puis vérifier programmation carte vierge, ESD, transitoires, limitation et courant inverse;Ouvert
+F2;Chutes BAT et VSYS sous pointe;Redémarrage;Extraire les chemins chargés puis mesurer à batterie basse et émission radio;Ouvert
+F3;Commandes caméra et reset ouverts;Capteur inutilisable ou réalimenté par les entrées;Fermer la séquence et contrôler DOVDD, RESETB et courants hors tension;Ouvert
+F4;Retours et retards vidéo mal maîtrisés;Capture instable;Mesurer PCLK et données avec nappe et trois TXU aux extrêmes de tension et température;Ouvert
+F5;Interfaces thermiques non qualifiées;Température excessive;Mesurer cellule et peau avec aluminium et isolant en charge et en acquisition;Ouvert
+F6;Encombrement et masse aux tolérances;Désalignement ou inconfort;Vérifier J2 avec nappe réelle, retenue sous vibration, étanchéité et pesée complète;Ouvert
+F7;Commande des rails interrompue;Mauvais état au démarrage;Vérifier EN_CORE et ESP_EN puis veille, USB répété, appui coincé et défaut logiciel;Ouvert
+F8;Guide et boutons proches du capot;Accès tactile difficile;Essais sans vision de la pince réversible et des accès J2 et J3 sans retournement;Ouvert
+F9;Retour de conflits de sérigraphie après déplacement;Erreur de maintenance;Vérifier lisibilité et marquage projet après routage;Ouvert
+F18;Autotest impossible sur carte ouverte;Diagnostic incomplet;Contrôler les TP et injecter les défauts après clôture électrique;Ouvert
+F7;Détours et discontinuité de commande;Reset parasite ou absence de démarrage;Raccourcir ESP_EN, refermer CLK2 CT1 et PWROK et observer les fronts avec USB et radio;Ouvert
+F3;SIO_C reste interrompu;Initialisation OV3660 impossible;Revoir les passages partagés avec GPIO44 et BTN3 puis contrôler les tirages et le niveau hors tension;Ouvert
+F9;Reprise de via au voisinage de SIO_D;Court-circuit vers V33 dans Z5;Variante écartée, répéter le DRC complet sur chaque nouvelle position;Ouvert
+F1;Déplacement des protections D3 et D5 et du retour de masse;Excursion de tension au branchement ou sous décharge;Mesurer le résiduel aux broches et tester les deux orientations du connecteur avec le protocole ESD retenu;Ouvert
+F2;Réduction de la surface du plan V33 et détour VSYS;Sous-tension pendant émission;Revoir les passages près de U1 et vérifier sous pointe à batterie basse;Ouvert
+F7;VLOGIC continu avec deux vias et C28 au dos;Perturbation en transition;Mesurer les rails au démarrage et à la coupure, batterie et USB;Ouvert
+F9;Repères éloignés ou masqués par le montage;Erreur de mesure ou d’assemblage;Reprendre les 35 cas du contrôle Fab, vérifier les 30 TP avec la carte assemblée et utiliser Plan.html;Ouvert
+F3;Chutes AVDD et DOVDD incertaines;Sous-alimentation ou injection par une entrée;Mesurer AVDD à J2 et DOVDD à J2 et U109 puis vérifier charges et courants inverses dans les deux sens;Ouvert
+F4;Horloge voisine de DOVDD et de D7;Erreur de capture;Mesurer le front à J2 et le décalage à la réception avec les trois traducteurs et la nappe réelle;Ouvert
+F7;REQ_D voisin de BTN3 ou ADC_A perturbé;Autorisation indue du rail;Maintenir les sorties inhibées puis vérifier les défauts de mesure et les seuils en dynamique;Ouvert
+F8;R23 au dos sous le trajet de la nappe;Frottement ou dommage lors du montage;Vérifier le jeu nominal de 0,900 mm aux extrêmes de montage et en vibration;Ouvert
+F2;Réduction du plan 3,3 V sous les commandes;Redémarrage sur pointe radio;Mesurer le minimum aux bornes du WROOM à tension batterie basse et vérifier le retour de masse;Ouvert
+F7;Bus direct à 3,3 V sans garantie des entrées AXP;Configuration impossible du gestionnaire;Confirmer le lot et vérifier rappels et niveaux sans firmware puis fronts sur le bus complet;Ouvert
+F9;TP19 déplacé vers la face de U1;Accès au bus impossible avec la pince de test;Vérifier le dégagement de la pointe et les appuis du gabarit sur la carte assemblée;Ouvert
+F4;RESETB commun aux traducteurs mais incomplet;Captures erronées au réveil;Fermer la liaison restante puis mesurer OE et absence de retour hors tension;Ouvert
+F7;Commande PWROK absente de R89;Séquence de marche indéterminée;Relier R89 et vérifier les niveaux avant firmware en batterie et au branchement USB;Ouvert
+F9;TP1 et TP17 déplacés et R33 non montée;Confusion au contrôle UART;Mettre à jour le gabarit et distinguer essai avec pont de la configuration de série;Ouvert
+F5;Rappel IO46 insuffisant face aux fuites;Mauvais mode de démarrage;Vérifier la tension au reset et la programmation USB carte vierge;Ouvert
+F3;Tension à U151 surestimée par R35;Démarrage caméra en sous-tension;À 100 mA et 70 °C le biais calculé atteint 14,16 mV sur le rail. Mesurer simultanément AL1 et DOVDD en charge avant de fixer les seuils;Ouvert
+F2;Réduction de la section utile de V33 et modification de VBUS;Chute lors des appels de courant;Mesurer au WROOM et sur U1 sous rafales radio et caméra avec le pack au minimum;Ouvert
+F4;Couplage vers ADC_IO ou SCK après déplacement des pistes;Lecture erronée ou défaut bus;Comparer les acquisitions au repos puis en activité vidéo et radio maximale;Ouvert
+F3;Perte de tension entre le pont R36 et la caméra;Sous-tension invisible sur ADC_A;À 100 mA et 70 °C le biais amont vaut 1,42 mV. Ajouter U152, la piste aval, la masse, les contacts et la nappe. Mesurer J2.21;Ouvert
+F1;Rétrécissement de VBUS près du via AL2;Échauffement ou chute pendant la charge;Vérifier au courant autorisé et aux limites de température avec mesure locale sur le col de 0,18 mm;Ouvert
+F2;Réduction de la largeur VSYS sur deux passages;Perte de marge pendant émission radio;Mesurer VSYS, V33 et le retour de masse au pire appel de courant;Ouvert
