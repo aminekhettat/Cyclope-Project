@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H206 · Batterie basse et émission pendant la capture](206-batterie/README.md)
+
 [H205 · Bilan caméra et décisions ouvertes](205-decision/README.md)
 
 [H204 · Effet du retour analogique J2.23 sur IO](204-masses/README.md)
