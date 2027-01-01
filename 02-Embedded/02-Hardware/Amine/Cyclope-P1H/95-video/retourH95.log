@@ -1,0 +1,33 @@
+LTspice 26.2.1 for Windows
+Circuit: retourH95.cir
+Start Time: Fri Jan  1 04:51:09 2027
+Options:reltol=.0001
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.0001
+Per .tran options, skipping operating point for transient analysis.
+
+Files loaded:
+retourH95.cir
+
+pa150: V(a150)=0.00449428447205 at 0.001
+qa150: V(a150)=0.00449999980628 at 0.01
+pa1000: V(a1000)=0.0189635891882 at 0.001
+qa1000: V(a1000)=0.0299986374098 at 0.01
+pa4700: V(a4700)=0.0270232656657 at 0.001
+qa4700: V(a4700)=0.124204681559 at 0.01
+pa100000: V(a100000)=0.0298504959402 at 0.001
+qa100000: V(a100000)=0.285487740127 at 0.01
+pb150: V(b150)=0.00153341345479 at 0.001
+qb150: V(b150)=0.00443023294213 at 0.01
+pb1000: V(b1000)=0.00181760703563 at 0.001
+qb1000: V(b1000)=0.0139421569748 at 0.01
+pb4700: V(b4700)=0.00186258808201 at 0.001
+qb4700: V(b4700)=0.0175567951524 at 0.01
+pb100000: V(b100000)=0.00187441418063 at 0.001
+qb100000: V(b100000)=0.018691527765 at 0.01
+
+Total elapsed time: 0.508 seconds.

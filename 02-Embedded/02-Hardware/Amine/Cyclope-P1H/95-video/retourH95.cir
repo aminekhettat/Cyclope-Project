@@ -1,0 +1,52 @@
+* H95 off rail, 12 pins at maximum current, adverse direction. Reduced model valid only near zero.
+.options reltol=.0001
+Ia150 0 a150 30u
+Ra150 a150 0 150
+Ca150 a150 0 1u ic=0
+.save V(a150)
+.meas tran pa150 FIND V(a150) AT=1m
+.meas tran qa150 FIND V(a150) AT=10m
+Ia1000 0 a1000 30u
+Ra1000 a1000 0 1000
+Ca1000 a1000 0 1u ic=0
+.save V(a1000)
+.meas tran pa1000 FIND V(a1000) AT=1m
+.meas tran qa1000 FIND V(a1000) AT=10m
+Ia4700 0 a4700 30u
+Ra4700 a4700 0 4700
+Ca4700 a4700 0 1u ic=0
+.save V(a4700)
+.meas tran pa4700 FIND V(a4700) AT=1m
+.meas tran qa4700 FIND V(a4700) AT=10m
+Ia100000 0 a100000 30u
+Ra100000 a100000 0 100000
+Ca100000 a100000 0 1u ic=0
+.save V(a100000)
+.meas tran pa100000 FIND V(a100000) AT=1m
+.meas tran qa100000 FIND V(a100000) AT=10m
+Ib150 0 b150 30u
+Rb150 b150 0 150
+Cb150 b150 0 16u ic=0
+.save V(b150)
+.meas tran pb150 FIND V(b150) AT=1m
+.meas tran qb150 FIND V(b150) AT=10m
+Ib1000 0 b1000 30u
+Rb1000 b1000 0 1000
+Cb1000 b1000 0 16u ic=0
+.save V(b1000)
+.meas tran pb1000 FIND V(b1000) AT=1m
+.meas tran qb1000 FIND V(b1000) AT=10m
+Ib4700 0 b4700 30u
+Rb4700 b4700 0 4700
+Cb4700 b4700 0 16u ic=0
+.save V(b4700)
+.meas tran pb4700 FIND V(b4700) AT=1m
+.meas tran qb4700 FIND V(b4700) AT=10m
+Ib100000 0 b100000 30u
+Rb100000 b100000 0 100000
+Cb100000 b100000 0 16u ic=0
+.save V(b100000)
+.meas tran pb100000 FIND V(b100000) AT=1m
+.meas tran qb100000 FIND V(b100000) AT=10m
+.tran 0 10.1m 0 10u uic
+.end

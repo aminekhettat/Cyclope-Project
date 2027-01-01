@@ -1,0 +1,8 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;Charge dynamique de XCLK et des trois traducteurs;Perte de régulation caméra;Rejouer les profils dynamiques au connecteur et mesurer le courant des deux domaines;Ouvert
+F4;Inversion des broches 7 à 12 du RUT;Mauvaise alimentation ou conflit de sorties;Contrôler le tableau TI et le repère du boîtier avant montage. Parité électrique du banc contrôlée;Ouvert
+F4;Propagation différente entre données et PCLK;Capture instable;Mesurer les onze voies dans le mode initial et après chaque changement de taille;Ouvert
+F7;Perte de RUN à XCLK haut;Impulsion prolongée ou front lent;Tester toutes les phases avec RESETB et PWDN et comparer la porte active;Ouvert
+F7;Remontée d’une alimentation absente;Réactivation partielle;Mesurer fuites courants de commande et temps passé entre 100 mV et la plage de marche;Ouvert
+F9;Retour de DOVDD sous RUN maintenu haut;Reprise intempestive;Conserver la surveillance H60 et vérifier le réarmement explicite;Ouvert
+F18;Réemploi du modèle IBIS avec mauvais brochage;Conclusion erronée sur la production;Comparer les tables TI au modèle corrigé et au composant reçu;Ouvert

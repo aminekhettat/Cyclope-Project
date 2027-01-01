@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H95 · Isolation vidéo](../95-video/README.md)** · Préserver le retour actif au niveau bas de XCLK en cas de défaut. Toute substitution doit démontrer la maîtrise des impulsions et des retours hors tension.
+
 **[H94 · Capture et radio](../94-capture/README.md)** · Vérifier simultanément le niveau vidéo et le seuil du WROOM à la montée et à la retombée du courant. Conserver les contrôles de rails même avec envoi différé des images.
 
 **[H93 · Commandes caméra](../93-commandes/README.md)** · Réserver I²C1 au capteur. Garder GPIO12, 13, 14 et 21 en drain ouvert sans rappel interne. Contrôler les transitions depuis le reset et la veille avant libération du routage.

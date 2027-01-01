@@ -1,4 +1,11 @@
 Repère;Fonction;Source;Mode;État
+H95-1;F3;95-video/AMDEC.csv;Charge dynamique de XCLK et des trois traducteurs;Ouvert
+H95-2;F4;95-video/AMDEC.csv;Inversion des broches 7 à 12 du RUT;Ouvert
+H95-3;F4;95-video/AMDEC.csv;Propagation différente entre données et PCLK;Ouvert
+H95-4;F7;95-video/AMDEC.csv;Perte de RUN à XCLK haut;Ouvert
+H95-5;F7;95-video/AMDEC.csv;Remontée d’une alimentation absente;Ouvert
+H95-6;F9;95-video/AMDEC.csv;Retour de DOVDD sous RUN maintenu haut;Ouvert
+H95-7;F18;95-video/AMDEC.csv;Réemploi du modèle IBIS avec mauvais brochage;Ouvert
 H94-1;F3;94-capture/AMDEC.csv;Perte de régulation de SYS lors d’une émission;Ouvert
 H94-2;F4;94-capture/AMDEC.csv;Rebond du 3,3 V à la fin de la pointe;Ouvert
 H94-3;F4;94-capture/AMDEC.csv;Retour de nappe résistif;Ouvert
