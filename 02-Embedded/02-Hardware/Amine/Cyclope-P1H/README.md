@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H114 · Commutation de HREF et VSYNC](114-synchro/README.md)
+
 [H113 · Préparation au front descendant](113-temporisation/README.md)
 
 [H112 · Durée de confirmation caméra](112-duree-confirmation/README.md)

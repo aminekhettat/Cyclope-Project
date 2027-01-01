@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H114 · Commutation de HREF et VSYNC](../114-synchro/README.md)** · PCLK 10 MHz à vérifier sur mire. Contrôler les fronts parasites et les excursions avant routage.
+
 **[H113 · Préparation au front descendant](../113-temporisation/README.md)** · Le front descendant corrige le cas tardif sans ajout. La temporisation rejette la salve de 1 ms mais ne garantit pas la coupure sur perte de V33.
 
 **[H112 · Durée de confirmation caméra](../112-duree-confirmation/README.md)** · Le RC déplacé rejette le parasite isolé mais accepte une salve longue. Un relâchement tardif de GPIO12 reste dangereux.

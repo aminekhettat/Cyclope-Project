@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H114-1;F3;114-synchro/AMDEC.csv;Retour de masse inductif;Ouvert
+H114-2;F4;114-synchro/AMDEC.csv;Rebond sur GPIO8;Ouvert
+H114-3;F7;114-synchro/AMDEC.csv;Transition de synchronisation proche du front actif;Ouvert
+H114-4;F9;114-synchro/AMDEC.csv;Excursion hors rails;Ouvert
+H114-5;F18;114-synchro/AMDEC.csv;Profil de fréquence écrasé;Ouvert
 H113-1;F3;113-temporisation/AMDEC.csv;V33 sous le seuil après basculement de Q2;Ouvert
 H113-2;F4;113-temporisation/AMDEC.csv;GPIO38 reste haut juste avant la confirmation;Ouvert
 H113-3;F7;113-temporisation/AMDEC.csv;Creux MR trop court pour être reconnu;Ouvert
