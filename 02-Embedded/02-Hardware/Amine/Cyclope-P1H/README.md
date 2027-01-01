@@ -4,6 +4,8 @@
 
 [H237 · Quatre placements reroutés et contrôles KiCad](237-placements/README.md)
 
+[H236 · Budget IO caméra en cuivre réduit](236-marge-io/README.md)
+
 [H235 · Sections finies à garantir sur BAT, USB5 et VBUS](235-coupes/README.md)
 
 [H234 · Partage du courant de charge USB](234-partage/README.md)
