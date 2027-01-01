@@ -1,0 +1,57 @@
+* H78 thermal continuous worn, X5.5 compact, 400m + 70m + 40m + 50m
+.step param octets list 59696 79130
+.step param mbps list 20 40 60 80
+.step param gap list 0 1
+.param ta=35 worn=1 acq=15 idle=.0185 tx=octets*.008/mbps
+.param peak=3.3*.858/.84
+.param rest=200-acq-tx
+.param load=(acq*.74+(tx-.1)*1.184+.1*peak+rest*idle)/200
+.param sq=(acq*.74**2+(tx-.1)*1.184**2+.1*peak**2+rest*idle**2)/200/3.2**2
+.param pmasse=0.330642
+.param psurface=0.010936999999999999
+.param pr71=3.9555555555555557
+.param pair=71.7948717948718
+.param pr74=64.75783475783476
+.param pr76=260
+Va amb 0 {ta}
+Vb corps 0 34
+C0 n0 0 {5} ic={ta}
+C1 n1 0 {1.4} ic={ta}
+R10 n1 n0 {14}
+C2 n2 0 {0.15} ic={ta}
+R20 n2 n0 {10.8}
+C3 n3 0 {6} ic={ta}
+R30 n3 n0 {55}
+R3amb n3 amb {1/((psurface/2-320u)*8)}
+C4 n4 0 {0.6} ic={ta}
+R41 n4 n1 {650}
+R43 n4 n3 {40}
+R4amb n4 amb {390.625}
+C5 n5 0 {7} ic={ta}
+R50 n5 n0 {48}
+R53 n5 n3 {55}
+R5amb n5 amb {2/(psurface*8*if(worn,.55,1))}
+R5corps n5 corps {if(worn,65,1e+12)}
+C6 n6 0 {21} ic={ta}
+R60 n6 n0 {55}
+R65 n6 n5 {9}
+C7 n7 0 {max(.01,.9*pmasse)} ic={ta}
+R71 n7 n1 {pr71+gap*pair}
+R73 n7 n3 {if(pmasse>0,150,1T)}
+R74 n7 n4 {pr74}
+R76 n7 n6 {pr76}
+R7amb n7 amb {if(pmasse>0,1T,100)}
+I0 0 n0 {.35*load+.11*sq}
+I1 0 n1 {.65*load}
+I2 0 n2 {.05*sq}
+I6 0 n6 {.4*sq}
+.meas tran t0 find V(n0) at=7200
+.meas tran t1 find V(n1) at=7200
+.meas tran t2 find V(n2) at=7200
+.meas tran t3 find V(n3) at=7200
+.meas tran t4 find V(n4) at=7200
+.meas tran t5 find V(n5) at=7200
+.meas tran t6 find V(n6) at=7200
+.meas tran t7 find V(n7) at=7200
+.tran 0 7200 0 10 uic
+.end
