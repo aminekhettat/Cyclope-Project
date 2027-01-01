@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+**[H167 · Bilan de référence, comparaison H155–H164 et points bloquants](167-bilan/README.md)**
+
 [H166 · Injection possible vers V33 hors alimentation](166-retour-adc/README.md)
 
 [H165 · Diagnostic ADC et proposition de ponts sur copie](165-adc/README.md)
