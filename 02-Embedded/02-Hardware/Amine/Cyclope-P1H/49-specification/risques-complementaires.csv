@@ -1,4 +1,53 @@
 Repère;Fonction;Source;Mode;État
+H137-1;F1;137-veille/AMDEC.csv;USB asymétrique et protection non validée;Ouvert
+H137-2;F2;137-veille/AMDEC.csv;Chutes BAT et VSYS sous pointe;Ouvert
+H137-3;F3;137-veille/AMDEC.csv;Reset et séquence EN_IO à qualifier;Ouvert
+H137-4;F4;137-veille/AMDEC.csv;Retours et retards vidéo mal maîtrisés;Ouvert
+H137-5;F5;137-veille/AMDEC.csv;Interfaces thermiques non qualifiées;Ouvert
+H137-6;F6;137-veille/AMDEC.csv;Encombrement et masse aux tolérances;Ouvert
+H137-7;F7;137-veille/AMDEC.csv;Activation parasite de EN_IO;Ouvert
+H137-8;F8;137-veille/AMDEC.csv;Guide et boutons proches du capot;Ouvert
+H137-9;F9;137-veille/AMDEC.csv;Retour de conflits de sérigraphie après déplacement;Ouvert
+H137-10;F18;137-veille/AMDEC.csv;Autotest impossible sur carte ouverte;Ouvert
+H137-11;F7;137-veille/AMDEC.csv;Détours et discontinuité de commande;Ouvert
+H137-12;F3;137-veille/AMDEC.csv;SIO_C reste interrompu;Ouvert
+H137-13;F9;137-veille/AMDEC.csv;Reprise de via au voisinage de SIO_D;Ouvert
+H137-14;F1;137-veille/AMDEC.csv;Déplacement des protections D3 et D5 et du retour de masse;Ouvert
+H137-15;F2;137-veille/AMDEC.csv;Réduction de la surface du plan V33 et détour VSYS;Ouvert
+H137-16;F7;137-veille/AMDEC.csv;VLOGIC continu avec deux vias et C28 au dos;Ouvert
+H137-17;F9;137-veille/AMDEC.csv;Repères éloignés ou masqués par le montage;Ouvert
+H137-18;F3;137-veille/AMDEC.csv;Chutes AVDD et DOVDD incertaines;Ouvert
+H137-19;F4;137-veille/AMDEC.csv;Horloge voisine de DOVDD et de D7;Ouvert
+H137-20;F7;137-veille/AMDEC.csv;REQ_D voisin de BTN3 ou ADC_A perturbé;Ouvert
+H137-21;F8;137-veille/AMDEC.csv;R23 au dos sous le trajet de la nappe;Ouvert
+H137-22;F2;137-veille/AMDEC.csv;Réduction du plan 3,3 V sous les commandes;Ouvert
+H137-23;F7;137-veille/AMDEC.csv;Bus direct à 3,3 V sans garantie des entrées AXP;Ouvert
+H137-24;F9;137-veille/AMDEC.csv;TP19 déplacé vers la face de U1;Ouvert
+H137-25;F4;137-veille/AMDEC.csv;RESETB partagé à forte capacité;Ouvert
+H137-26;F7;137-veille/AMDEC.csv;Commande PWROK absente de R89;Ouvert
+H137-27;F9;137-veille/AMDEC.csv;TP1 et TP17 déplacés et R33 non montée;Ouvert
+H137-28;F5;137-veille/AMDEC.csv;Rappel IO46 insuffisant face aux fuites;Ouvert
+H137-29;F3;137-veille/AMDEC.csv;Tension à U151 surestimée par R35;Ouvert
+H137-30;F2;137-veille/AMDEC.csv;Réduction de la section utile de V33 et modification de VBUS;Ouvert
+H137-31;F4;137-veille/AMDEC.csv;Couplage vers ADC_IO ou SCK après déplacement des pistes;Ouvert
+H137-32;F3;137-veille/AMDEC.csv;Perte de tension entre le pont R36 et la caméra;Ouvert
+H137-33;F1;137-veille/AMDEC.csv;Rétrécissement de VBUS près du via AL2;Ouvert
+H137-34;F2;137-veille/AMDEC.csv;Réduction de la largeur VSYS sur deux passages;Ouvert
+H137-35;F3;137-veille/AMDEC.csv;EN_CORE haut avec DOVDD absent;Ouvert
+H137-36;F7;137-veille/AMDEC.csv;Impulsion sur EN_CORE au reset;Ouvert
+H137-37;F2;137-veille/AMDEC.csv;Répartition du courant V33 modifiée près de J2;Ouvert
+H137-38;F9;137-veille/AMDEC.csv;Via ESP_EN recouvrant TP4 sur essai intermédiaire;Ouvert
+H137-39;F3;137-veille/AMDEC.csv;Couplage vers REQ_A en haute impédance;Ouvert
+H137-40;F1;137-veille/AMDEC.csv;USB_DP et USB_DM éloignés sur une partie du trajet;Ouvert
+H137-41;F9;137-veille/AMDEC.csv;Pointe TP4 proche de la nappe;Ouvert
+H137-42;F9;137-veille/AMDEC.csv;Deux anneaux à 0,055 mm des enveloppes de R152;Ouvert
+H137-43;F3;137-veille/AMDEC.csv;Couplage entre EN_A et EN_CORE;Ouvert
+H137-44;F4;137-veille/AMDEC.csv;Reprise du cuivre PCLK, VSYNC et HREF;Ouvert
+H137-45;F2;137-veille/AMDEC.csv;Rupture du pont arrière V33 ou forte impédance;Ouvert
+H137-46;F4;137-veille/AMDEC.csv;Perturbation de RESETB par SCK;Ouvert
+H137-47;F2;137-veille/AMDEC.csv;Déviation de TS près du via RESETB;Ouvert
+H137-48;F3;137-veille/AMDEC.csv;PWDN perturbé par SDA et MCLK_ESP ou GPIO13 ouvert;Ouvert
+H137-49;F2;137-veille/AMDEC.csv;Réduction de la surface V33 autour du bus AXP;Ouvert
 H136-1;F1;136-pwdn/AMDEC.csv;USB asymétrique et protection non validée;Ouvert
 H136-2;F2;136-pwdn/AMDEC.csv;Chutes BAT et VSYS sous pointe;Ouvert
 H136-3;F3;136-pwdn/AMDEC.csv;Reset et séquence EN_IO à qualifier;Ouvert
