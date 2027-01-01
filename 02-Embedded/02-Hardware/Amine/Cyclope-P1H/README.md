@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H98 · Séquence IO et AV](98-commutateurs/README.md)
+
 [H97 · Marge vidéo et découplage au capteur](97-pointe/README.md)
 
 [H96 · Perte des rails et réarmement caméra](96-inhibition/README.md)

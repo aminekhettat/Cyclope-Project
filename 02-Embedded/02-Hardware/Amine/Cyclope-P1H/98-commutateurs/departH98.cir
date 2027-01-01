@@ -1,0 +1,403 @@
+* H98 effective ramps, RC discharge and resistive camera load
+.model gate SW(Ron=1m Roff=1T Vt=.5 Vh=0)
+.model qod SW(Ron=1m Roff=1T Vt=-.5 Vh=0)
+Ven en 0 PWL(0 1 4m 1 4.0001m 0)
+V0 v0 0 PWL(0 0 10u 0 243.33333333333334u 2.8)
+R0 v0 i0 0.149000
+S0 i0 o0 en 0 gate
+C0 o0 0 1.1u
+Rl0 o0 0 218.750000000
+Sq0 o0 q0 0 en qod
+Rq0 q0 0 149.999
+.save V(o0) I(R0)
+.meas tran pic0 MAX I(R0) FROM=0 TO=3.9m
+.meas tran haut0 WHEN V(o0)=2.7 RISE=1
+.meas tran bas0 WHEN V(o0)=.3 FALL=1
+V1 v1 0 PWL(0 0 10u 0 243.33333333333334u 2.8)
+R1 v1 i1 0.149000
+S1 i1 o1 en 0 gate
+C1 o1 0 1.1u
+Rl1 o1 0 80.000000000
+Sq1 o1 q1 0 en qod
+Rq1 q1 0 149.999
+.save V(o1) I(R1)
+.meas tran pic1 MAX I(R1) FROM=0 TO=3.9m
+.meas tran haut1 WHEN V(o1)=2.7 RISE=1
+.meas tran bas1 WHEN V(o1)=.3 FALL=1
+V2 v2 0 PWL(0 0 10u 0 243.33333333333334u 2.8)
+R2 v2 i2 0.149000
+S2 i2 o2 en 0 gate
+C2 o2 0 2u
+Rl2 o2 0 218.750000000
+Sq2 o2 q2 0 en qod
+Rq2 q2 0 149.999
+.save V(o2) I(R2)
+.meas tran pic2 MAX I(R2) FROM=0 TO=3.9m
+.meas tran haut2 WHEN V(o2)=2.7 RISE=1
+.meas tran bas2 WHEN V(o2)=.3 FALL=1
+V3 v3 0 PWL(0 0 10u 0 243.33333333333334u 2.8)
+R3 v3 i3 0.149000
+S3 i3 o3 en 0 gate
+C3 o3 0 2u
+Rl3 o3 0 80.000000000
+Sq3 o3 q3 0 en qod
+Rq3 q3 0 149.999
+.save V(o3) I(R3)
+.meas tran pic3 MAX I(R3) FROM=0 TO=3.9m
+.meas tran haut3 WHEN V(o3)=2.7 RISE=1
+.meas tran bas3 WHEN V(o3)=.3 FALL=1
+V4 v4 0 PWL(0 0 10u 0 243.33333333333334u 2.8)
+R4 v4 i4 0.149000
+S4 i4 o4 en 0 gate
+C4 o4 0 3.2u
+Rl4 o4 0 218.750000000
+Sq4 o4 q4 0 en qod
+Rq4 q4 0 149.999
+.save V(o4) I(R4)
+.meas tran pic4 MAX I(R4) FROM=0 TO=3.9m
+.meas tran haut4 WHEN V(o4)=2.7 RISE=1
+.meas tran bas4 WHEN V(o4)=.3 FALL=1
+V5 v5 0 PWL(0 0 10u 0 243.33333333333334u 2.8)
+R5 v5 i5 0.149000
+S5 i5 o5 en 0 gate
+C5 o5 0 3.2u
+Rl5 o5 0 80.000000000
+Sq5 o5 q5 0 en qod
+Rq5 q5 0 149.999
+.save V(o5) I(R5)
+.meas tran pic5 MAX I(R5) FROM=0 TO=3.9m
+.meas tran haut5 WHEN V(o5)=2.7 RISE=1
+.meas tran bas5 WHEN V(o5)=.3 FALL=1
+V6 v6 0 PWL(0 0 10u 0 87.77777777777777u 2.8)
+R6 v6 i6 0.149000
+S6 i6 o6 en 0 gate
+C6 o6 0 1.1u
+Rl6 o6 0 218.750000000
+Sq6 o6 q6 0 en qod
+Rq6 q6 0 149.999
+.save V(o6) I(R6)
+.meas tran pic6 MAX I(R6) FROM=0 TO=3.9m
+.meas tran haut6 WHEN V(o6)=2.7 RISE=1
+.meas tran bas6 WHEN V(o6)=.3 FALL=1
+V7 v7 0 PWL(0 0 10u 0 87.77777777777777u 2.8)
+R7 v7 i7 0.149000
+S7 i7 o7 en 0 gate
+C7 o7 0 1.1u
+Rl7 o7 0 80.000000000
+Sq7 o7 q7 0 en qod
+Rq7 q7 0 149.999
+.save V(o7) I(R7)
+.meas tran pic7 MAX I(R7) FROM=0 TO=3.9m
+.meas tran haut7 WHEN V(o7)=2.7 RISE=1
+.meas tran bas7 WHEN V(o7)=.3 FALL=1
+V8 v8 0 PWL(0 0 10u 0 87.77777777777777u 2.8)
+R8 v8 i8 0.149000
+S8 i8 o8 en 0 gate
+C8 o8 0 2u
+Rl8 o8 0 218.750000000
+Sq8 o8 q8 0 en qod
+Rq8 q8 0 149.999
+.save V(o8) I(R8)
+.meas tran pic8 MAX I(R8) FROM=0 TO=3.9m
+.meas tran haut8 WHEN V(o8)=2.7 RISE=1
+.meas tran bas8 WHEN V(o8)=.3 FALL=1
+V9 v9 0 PWL(0 0 10u 0 87.77777777777777u 2.8)
+R9 v9 i9 0.149000
+S9 i9 o9 en 0 gate
+C9 o9 0 2u
+Rl9 o9 0 80.000000000
+Sq9 o9 q9 0 en qod
+Rq9 q9 0 149.999
+.save V(o9) I(R9)
+.meas tran pic9 MAX I(R9) FROM=0 TO=3.9m
+.meas tran haut9 WHEN V(o9)=2.7 RISE=1
+.meas tran bas9 WHEN V(o9)=.3 FALL=1
+V10 v10 0 PWL(0 0 10u 0 87.77777777777777u 2.8)
+R10 v10 i10 0.149000
+S10 i10 o10 en 0 gate
+C10 o10 0 3.2u
+Rl10 o10 0 218.750000000
+Sq10 o10 q10 0 en qod
+Rq10 q10 0 149.999
+.save V(o10) I(R10)
+.meas tran pic10 MAX I(R10) FROM=0 TO=3.9m
+.meas tran haut10 WHEN V(o10)=2.7 RISE=1
+.meas tran bas10 WHEN V(o10)=.3 FALL=1
+V11 v11 0 PWL(0 0 10u 0 87.77777777777777u 2.8)
+R11 v11 i11 0.149000
+S11 i11 o11 en 0 gate
+C11 o11 0 3.2u
+Rl11 o11 0 80.000000000
+Sq11 o11 q11 0 en qod
+Rq11 q11 0 149.999
+.save V(o11) I(R11)
+.meas tran pic11 MAX I(R11) FROM=0 TO=3.9m
+.meas tran haut11 WHEN V(o11)=2.7 RISE=1
+.meas tran bas11 WHEN V(o11)=.3 FALL=1
+V12 v12 0 PWL(0 0 10u 0 2810.0u 2.8)
+R12 v12 i12 0.149000
+S12 i12 o12 en 0 gate
+C12 o12 0 1.1u
+Rl12 o12 0 218.750000000
+Sq12 o12 q12 0 en qod
+Rq12 q12 0 149.999
+.save V(o12) I(R12)
+.meas tran pic12 MAX I(R12) FROM=0 TO=3.9m
+.meas tran haut12 WHEN V(o12)=2.7 RISE=1
+.meas tran bas12 WHEN V(o12)=.3 FALL=1
+V13 v13 0 PWL(0 0 10u 0 2810.0u 2.8)
+R13 v13 i13 0.149000
+S13 i13 o13 en 0 gate
+C13 o13 0 1.1u
+Rl13 o13 0 80.000000000
+Sq13 o13 q13 0 en qod
+Rq13 q13 0 149.999
+.save V(o13) I(R13)
+.meas tran pic13 MAX I(R13) FROM=0 TO=3.9m
+.meas tran haut13 WHEN V(o13)=2.7 RISE=1
+.meas tran bas13 WHEN V(o13)=.3 FALL=1
+V14 v14 0 PWL(0 0 10u 0 2810.0u 2.8)
+R14 v14 i14 0.149000
+S14 i14 o14 en 0 gate
+C14 o14 0 2u
+Rl14 o14 0 218.750000000
+Sq14 o14 q14 0 en qod
+Rq14 q14 0 149.999
+.save V(o14) I(R14)
+.meas tran pic14 MAX I(R14) FROM=0 TO=3.9m
+.meas tran haut14 WHEN V(o14)=2.7 RISE=1
+.meas tran bas14 WHEN V(o14)=.3 FALL=1
+V15 v15 0 PWL(0 0 10u 0 2810.0u 2.8)
+R15 v15 i15 0.149000
+S15 i15 o15 en 0 gate
+C15 o15 0 2u
+Rl15 o15 0 80.000000000
+Sq15 o15 q15 0 en qod
+Rq15 q15 0 149.999
+.save V(o15) I(R15)
+.meas tran pic15 MAX I(R15) FROM=0 TO=3.9m
+.meas tran haut15 WHEN V(o15)=2.7 RISE=1
+.meas tran bas15 WHEN V(o15)=.3 FALL=1
+V16 v16 0 PWL(0 0 10u 0 2810.0u 2.8)
+R16 v16 i16 0.149000
+S16 i16 o16 en 0 gate
+C16 o16 0 3.2u
+Rl16 o16 0 218.750000000
+Sq16 o16 q16 0 en qod
+Rq16 q16 0 149.999
+.save V(o16) I(R16)
+.meas tran pic16 MAX I(R16) FROM=0 TO=3.9m
+.meas tran haut16 WHEN V(o16)=2.7 RISE=1
+.meas tran bas16 WHEN V(o16)=.3 FALL=1
+V17 v17 0 PWL(0 0 10u 0 2810.0u 2.8)
+R17 v17 i17 0.149000
+S17 i17 o17 en 0 gate
+C17 o17 0 3.2u
+Rl17 o17 0 80.000000000
+Sq17 o17 q17 0 en qod
+Rq17 q17 0 149.999
+.save V(o17) I(R17)
+.meas tran pic17 MAX I(R17) FROM=0 TO=3.9m
+.meas tran haut17 WHEN V(o17)=2.7 RISE=1
+.meas tran bas17 WHEN V(o17)=.3 FALL=1
+V18 v18 0 PWL(0 0 10u 0 885.0u 2.8)
+R18 v18 i18 0.149000
+S18 i18 o18 en 0 gate
+C18 o18 0 1.1u
+Rl18 o18 0 218.750000000
+Sq18 o18 q18 0 en qod
+Rq18 q18 0 149.999
+.save V(o18) I(R18)
+.meas tran pic18 MAX I(R18) FROM=0 TO=3.9m
+.meas tran haut18 WHEN V(o18)=2.7 RISE=1
+.meas tran bas18 WHEN V(o18)=.3 FALL=1
+V19 v19 0 PWL(0 0 10u 0 885.0u 2.8)
+R19 v19 i19 0.149000
+S19 i19 o19 en 0 gate
+C19 o19 0 1.1u
+Rl19 o19 0 80.000000000
+Sq19 o19 q19 0 en qod
+Rq19 q19 0 149.999
+.save V(o19) I(R19)
+.meas tran pic19 MAX I(R19) FROM=0 TO=3.9m
+.meas tran haut19 WHEN V(o19)=2.7 RISE=1
+.meas tran bas19 WHEN V(o19)=.3 FALL=1
+V20 v20 0 PWL(0 0 10u 0 885.0u 2.8)
+R20 v20 i20 0.149000
+S20 i20 o20 en 0 gate
+C20 o20 0 2u
+Rl20 o20 0 218.750000000
+Sq20 o20 q20 0 en qod
+Rq20 q20 0 149.999
+.save V(o20) I(R20)
+.meas tran pic20 MAX I(R20) FROM=0 TO=3.9m
+.meas tran haut20 WHEN V(o20)=2.7 RISE=1
+.meas tran bas20 WHEN V(o20)=.3 FALL=1
+V21 v21 0 PWL(0 0 10u 0 885.0u 2.8)
+R21 v21 i21 0.149000
+S21 i21 o21 en 0 gate
+C21 o21 0 2u
+Rl21 o21 0 80.000000000
+Sq21 o21 q21 0 en qod
+Rq21 q21 0 149.999
+.save V(o21) I(R21)
+.meas tran pic21 MAX I(R21) FROM=0 TO=3.9m
+.meas tran haut21 WHEN V(o21)=2.7 RISE=1
+.meas tran bas21 WHEN V(o21)=.3 FALL=1
+V22 v22 0 PWL(0 0 10u 0 885.0u 2.8)
+R22 v22 i22 0.149000
+S22 i22 o22 en 0 gate
+C22 o22 0 3.2u
+Rl22 o22 0 218.750000000
+Sq22 o22 q22 0 en qod
+Rq22 q22 0 149.999
+.save V(o22) I(R22)
+.meas tran pic22 MAX I(R22) FROM=0 TO=3.9m
+.meas tran haut22 WHEN V(o22)=2.7 RISE=1
+.meas tran bas22 WHEN V(o22)=.3 FALL=1
+V23 v23 0 PWL(0 0 10u 0 885.0u 2.8)
+R23 v23 i23 0.149000
+S23 i23 o23 en 0 gate
+C23 o23 0 3.2u
+Rl23 o23 0 80.000000000
+Sq23 o23 q23 0 en qod
+Rq23 q23 0 149.999
+.save V(o23) I(R23)
+.meas tran pic23 MAX I(R23) FROM=0 TO=3.9m
+.meas tran haut23 WHEN V(o23)=2.7 RISE=1
+.meas tran bas23 WHEN V(o23)=.3 FALL=1
+V24 v24 0 PWL(0 0 10u 0 2555.454545454545u 2.8)
+R24 v24 i24 0.174000
+S24 i24 o24 en 0 gate
+C24 o24 0 1.1u
+Rl24 o24 0 218.750000000
+Sq24 o24 q24 0 en qod
+Rq24 q24 0 149.999
+.save V(o24) I(R24)
+.meas tran pic24 MAX I(R24) FROM=0 TO=3.9m
+.meas tran haut24 WHEN V(o24)=2.7 RISE=1
+.meas tran bas24 WHEN V(o24)=.3 FALL=1
+V25 v25 0 PWL(0 0 10u 0 2555.454545454545u 2.8)
+R25 v25 i25 0.174000
+S25 i25 o25 en 0 gate
+C25 o25 0 1.1u
+Rl25 o25 0 80.000000000
+Sq25 o25 q25 0 en qod
+Rq25 q25 0 149.999
+.save V(o25) I(R25)
+.meas tran pic25 MAX I(R25) FROM=0 TO=3.9m
+.meas tran haut25 WHEN V(o25)=2.7 RISE=1
+.meas tran bas25 WHEN V(o25)=.3 FALL=1
+V26 v26 0 PWL(0 0 10u 0 2555.454545454545u 2.8)
+R26 v26 i26 0.174000
+S26 i26 o26 en 0 gate
+C26 o26 0 2u
+Rl26 o26 0 218.750000000
+Sq26 o26 q26 0 en qod
+Rq26 q26 0 149.999
+.save V(o26) I(R26)
+.meas tran pic26 MAX I(R26) FROM=0 TO=3.9m
+.meas tran haut26 WHEN V(o26)=2.7 RISE=1
+.meas tran bas26 WHEN V(o26)=.3 FALL=1
+V27 v27 0 PWL(0 0 10u 0 2555.454545454545u 2.8)
+R27 v27 i27 0.174000
+S27 i27 o27 en 0 gate
+C27 o27 0 2u
+Rl27 o27 0 80.000000000
+Sq27 o27 q27 0 en qod
+Rq27 q27 0 149.999
+.save V(o27) I(R27)
+.meas tran pic27 MAX I(R27) FROM=0 TO=3.9m
+.meas tran haut27 WHEN V(o27)=2.7 RISE=1
+.meas tran bas27 WHEN V(o27)=.3 FALL=1
+V28 v28 0 PWL(0 0 10u 0 2555.454545454545u 2.8)
+R28 v28 i28 0.174000
+S28 i28 o28 en 0 gate
+C28 o28 0 3.2u
+Rl28 o28 0 218.750000000
+Sq28 o28 q28 0 en qod
+Rq28 q28 0 149.999
+.save V(o28) I(R28)
+.meas tran pic28 MAX I(R28) FROM=0 TO=3.9m
+.meas tran haut28 WHEN V(o28)=2.7 RISE=1
+.meas tran bas28 WHEN V(o28)=.3 FALL=1
+V29 v29 0 PWL(0 0 10u 0 2555.454545454545u 2.8)
+R29 v29 i29 0.174000
+S29 i29 o29 en 0 gate
+C29 o29 0 3.2u
+Rl29 o29 0 80.000000000
+Sq29 o29 q29 0 en qod
+Rq29 q29 0 149.999
+.save V(o29) I(R29)
+.meas tran pic29 MAX I(R29) FROM=0 TO=3.9m
+.meas tran haut29 WHEN V(o29)=2.7 RISE=1
+.meas tran bas29 WHEN V(o29)=.3 FALL=1
+V30 v30 0 PWL(0 0 10u 0 1483.6842105263158u 2.8)
+R30 v30 i30 0.174000
+S30 i30 o30 en 0 gate
+C30 o30 0 1.1u
+Rl30 o30 0 218.750000000
+Sq30 o30 q30 0 en qod
+Rq30 q30 0 149.999
+.save V(o30) I(R30)
+.meas tran pic30 MAX I(R30) FROM=0 TO=3.9m
+.meas tran haut30 WHEN V(o30)=2.7 RISE=1
+.meas tran bas30 WHEN V(o30)=.3 FALL=1
+V31 v31 0 PWL(0 0 10u 0 1483.6842105263158u 2.8)
+R31 v31 i31 0.174000
+S31 i31 o31 en 0 gate
+C31 o31 0 1.1u
+Rl31 o31 0 80.000000000
+Sq31 o31 q31 0 en qod
+Rq31 q31 0 149.999
+.save V(o31) I(R31)
+.meas tran pic31 MAX I(R31) FROM=0 TO=3.9m
+.meas tran haut31 WHEN V(o31)=2.7 RISE=1
+.meas tran bas31 WHEN V(o31)=.3 FALL=1
+V32 v32 0 PWL(0 0 10u 0 1483.6842105263158u 2.8)
+R32 v32 i32 0.174000
+S32 i32 o32 en 0 gate
+C32 o32 0 2u
+Rl32 o32 0 218.750000000
+Sq32 o32 q32 0 en qod
+Rq32 q32 0 149.999
+.save V(o32) I(R32)
+.meas tran pic32 MAX I(R32) FROM=0 TO=3.9m
+.meas tran haut32 WHEN V(o32)=2.7 RISE=1
+.meas tran bas32 WHEN V(o32)=.3 FALL=1
+V33 v33 0 PWL(0 0 10u 0 1483.6842105263158u 2.8)
+R33 v33 i33 0.174000
+S33 i33 o33 en 0 gate
+C33 o33 0 2u
+Rl33 o33 0 80.000000000
+Sq33 o33 q33 0 en qod
+Rq33 q33 0 149.999
+.save V(o33) I(R33)
+.meas tran pic33 MAX I(R33) FROM=0 TO=3.9m
+.meas tran haut33 WHEN V(o33)=2.7 RISE=1
+.meas tran bas33 WHEN V(o33)=.3 FALL=1
+V34 v34 0 PWL(0 0 10u 0 1483.6842105263158u 2.8)
+R34 v34 i34 0.174000
+S34 i34 o34 en 0 gate
+C34 o34 0 3.2u
+Rl34 o34 0 218.750000000
+Sq34 o34 q34 0 en qod
+Rq34 q34 0 149.999
+.save V(o34) I(R34)
+.meas tran pic34 MAX I(R34) FROM=0 TO=3.9m
+.meas tran haut34 WHEN V(o34)=2.7 RISE=1
+.meas tran bas34 WHEN V(o34)=.3 FALL=1
+V35 v35 0 PWL(0 0 10u 0 1483.6842105263158u 2.8)
+R35 v35 i35 0.174000
+S35 i35 o35 en 0 gate
+C35 o35 0 3.2u
+Rl35 o35 0 80.000000000
+Sq35 o35 q35 0 en qod
+Rq35 q35 0 149.999
+.save V(o35) I(R35)
+.meas tran pic35 MAX I(R35) FROM=0 TO=3.9m
+.meas tran haut35 WHEN V(o35)=2.7 RISE=1
+.meas tran bas35 WHEN V(o35)=.3 FALL=1
+.options reltol=.0001
+.tran 0 5m 0 1u
+.end

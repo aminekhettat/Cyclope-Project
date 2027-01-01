@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H98 · Séquence IO et AV](../98-commutateurs/README.md)** · Exiger la qualification aval avant chaque rail suivant et la coupure des voies avant les ALDO.
+
 **[H97 · Réception du module caméra](../97-pointe/README.md)** · Vérifier les capacités effectives près du capteur et les impédances aller et retour avec J2 verrouillé. Répéter après vibrations. Mesurer les deux extrémités de la nappe.
 
 **[H96 · Réarmement caméra](../96-inhibition/README.md)** · Vérifier la perte de chaque rail indépendamment de sa commande. Maintenir l’inhibition au retour de tension et contrôler les impulsions parasites. La lecture logique seule ne qualifie pas les rails.

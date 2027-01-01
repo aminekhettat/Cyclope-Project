@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/Rails.kicad_sch</source>
+    <date>2027-01-01T05:10:54+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope H98 • étude monocarte</title>
+        <company>Blind Systems</company>
+        <rev>P1H-98</rev>
+        <date/>
+        <source>Rails.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C151">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H98" part="C151_H98" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Rails.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62b8972f-0798-5d73-9abd-7a56a7b98966</tstamps>
+    </comp>
+    <comp ref="C152">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H98" part="C152_H98" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Rails.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ae868a2f-9d8b-5753-8277-68974fae5d28</tstamps>
+    </comp>
+    <comp ref="C153">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H98" part="C153_H98" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Rails.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ade039ad-8466-5e49-b039-0bbd1af3802a</tstamps>
+    </comp>
+    <comp ref="C154">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H98" part="C154_H98" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Rails.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>382d509f-8a52-51b6-878f-766e6ce8e336</tstamps>
+    </comp>
+    <comp ref="J0">
+      <value>INTERFACES</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H98" part="J0_H98" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Rails.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a7260f79-4827-519a-b639-b359a5b1a131</tstamps>
+    </comp>
+    <comp ref="R151">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="MPN">0402WGF1002TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H98" part="R151_H98" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="MPN" value="0402WGF1002TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Rails.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af958cec-c089-53c8-b1c3-37c975355d2e</tstamps>
+    </comp>
+    <comp ref="R152">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="MPN">0402WGF1002TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H98" part="R152_H98" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="MPN" value="0402WGF1002TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Rails.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>090be3f6-f534-57af-af83-88406d49c29f</tstamps>
+    </comp>
+    <comp ref="U151">
+      <value>TPS22916CYFPR</value>
+      <footprint>Cyclope:YFP0004</footprint>
+      <fields>
+        <field name="LCSC">C2680319</field>
+        <field name="MPN">TPS22916CYFPR</field>
+        <field name="Footprint">Cyclope:YFP0004</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H98" part="U151_H98" description=""/>
+      <property name="LCSC" value="C2680319"/>
+      <property name="MPN" value="TPS22916CYFPR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Rails.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>99660e45-fca1-5233-b052-ffd52d49b1c1</tstamps>
+    </comp>
+    <comp ref="U152">
+      <value>TPS22916CYFPR</value>
+      <footprint>Cyclope:YFP0004</footprint>
+      <fields>
+        <field name="LCSC">C2680319</field>
+        <field name="MPN">TPS22916CYFPR</field>
+        <field name="Footprint">Cyclope:YFP0004</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H98" part="U152_H98" description=""/>
+      <property name="LCSC" value="C2680319"/>
+      <property name="MPN" value="TPS22916CYFPR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Rails.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e32360c2-86a7-5fc7-b540-7b5e4d6640de</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="H98" part="C151_H98">
+      <fields>
+        <field name="Reference">C151</field>
+        <field name="Value">1u</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H98" part="C152_H98">
+      <fields>
+        <field name="Reference">C152</field>
+        <field name="Value">1u</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H98" part="C153_H98">
+      <fields>
+        <field name="Reference">C153</field>
+        <field name="Value">1u</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H98" part="C154_H98">
+      <fields>
+        <field name="Reference">C154</field>
+        <field name="Value">1u</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H98" part="J0_H98">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">INTERFACES</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="AL1" type="power_out"/>
+        <pin num="2" name="AL2" type="power_out"/>
+        <pin num="3" name="GND" type="power_out"/>
+        <pin num="4" name="EN_IO" type="output"/>
+        <pin num="5" name="EN_A" type="output"/>
+        <pin num="6" name="DOVDD" type="input"/>
+        <pin num="7" name="AVDD" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="H98" part="R151_H98">
+      <fields>
+        <field name="Reference">R151</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H98" part="R152_H98">
+      <fields>
+        <field name="Reference">R152</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H98" part="U151_H98">
+      <fields>
+        <field name="Reference">U151</field>
+        <field name="Value">TPS22916CYFPR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="VOUT" type="power_out"/>
+        <pin num="A2" name="VIN" type="power_in"/>
+        <pin num="B1" name="GND" type="power_in"/>
+        <pin num="B2" name="ON" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="H98" part="U152_H98">
+      <fields>
+        <field name="Reference">U152</field>
+        <field name="Value">TPS22916CYFPR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="VOUT" type="power_out"/>
+        <pin num="A2" name="VIN" type="power_in"/>
+        <pin num="B1" name="GND" type="power_in"/>
+        <pin num="B2" name="ON" type="input"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="H98">
+      <uri>KiCad/H98.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/AL1" class="Default">
+      <node ref="C151" pin="1" pintype="passive"/>
+      <node ref="J0" pin="1" pinfunction="AL1" pintype="power_out"/>
+      <node ref="U151" pin="A2" pinfunction="VIN" pintype="power_in"/>
+    </net>
+    <net code="2" name="/AL2" class="Default">
+      <node ref="C153" pin="1" pintype="passive"/>
+      <node ref="J0" pin="2" pinfunction="AL2" pintype="power_out"/>
+      <node ref="U152" pin="A2" pinfunction="VIN" pintype="power_in"/>
+    </net>
+    <net code="3" name="/AVDD" class="Default">
+      <node ref="C154" pin="1" pintype="passive"/>
+      <node ref="J0" pin="7" pinfunction="AVDD" pintype="input"/>
+      <node ref="U152" pin="A1" pinfunction="VOUT" pintype="power_out"/>
+    </net>
+    <net code="4" name="/DOVDD" class="Default">
+      <node ref="C152" pin="1" pintype="passive"/>
+      <node ref="J0" pin="6" pinfunction="DOVDD" pintype="input"/>
+      <node ref="U151" pin="A1" pinfunction="VOUT" pintype="power_out"/>
+    </net>
+    <net code="5" name="/EN_A" class="Default">
+      <node ref="J0" pin="5" pinfunction="EN_A" pintype="output"/>
+      <node ref="R152" pin="1" pintype="passive"/>
+      <node ref="U152" pin="B2" pinfunction="ON" pintype="input"/>
+    </net>
+    <net code="6" name="/EN_IO" class="Default">
+      <node ref="J0" pin="4" pinfunction="EN_IO" pintype="output"/>
+      <node ref="R151" pin="1" pintype="passive"/>
+      <node ref="U151" pin="B2" pinfunction="ON" pintype="input"/>
+    </net>
+    <net code="7" name="/GND" class="Default">
+      <node ref="C151" pin="2" pintype="passive"/>
+      <node ref="C152" pin="2" pintype="passive"/>
+      <node ref="C153" pin="2" pintype="passive"/>
+      <node ref="C154" pin="2" pintype="passive"/>
+      <node ref="J0" pin="3" pinfunction="GND" pintype="power_out"/>
+      <node ref="R151" pin="2" pintype="passive"/>
+      <node ref="R152" pin="2" pintype="passive"/>
+      <node ref="U151" pin="B1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U152" pin="B1" pinfunction="GND" pintype="power_in"/>
+    </net>
+  </nets>
+</export>

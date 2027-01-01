@@ -1,0 +1,732 @@
+* H98 Reverse conduction with active switches vs effective channel opening
+.model gate SW(Ron=1m Roff=1T Vt=0.5 Vh=0)
+.options reltol=.0001
+Vsrc5 src5 0 PWL(0 2.8 10u 2.8 15u 1.2)
+Vsrc50 src50 0 PWL(0 2.8 10u 2.8 60u 1.2)
+Vsrc500 src500 0 PWL(0 2.8 10u 2.8 510u 1.2)
+Vactif actif 0 1
+Vavant avant 0 PWL(0 1 8.999u 1 9u 0)
+Vapres apres 0 PWL(0 1 10.999u 1 11u 0)
+R0 src5 i0 0.149000
+S0 i0 o0 actif 0 gate
+Rload0 o0 0 218.750000000
+C0 o0 0 1u
+Sq0 o0 q0 0 actif qod
+Rq0 q0 0 149.999
+.save I(R0) V(o0)
+.meas tran pic0 MAX (-I(R0)) FROM=10u TO=515u
+.meas tran charge0 INTEG max(-I(R0),0) FROM=10u TO=515u
+.meas tran fin0 FIND V(o0) AT=515u
+R1 src5 i1 0.149000
+S1 i1 o1 avant 0 gate
+Rload1 o1 0 218.750000000
+C1 o1 0 1u
+Sq1 o1 q1 0 avant qod
+Rq1 q1 0 149.999
+.save I(R1) V(o1)
+.meas tran pic1 MAX (-I(R1)) FROM=10u TO=515u
+.meas tran charge1 INTEG max(-I(R1),0) FROM=10u TO=515u
+.meas tran fin1 FIND V(o1) AT=515u
+R2 src5 i2 0.149000
+S2 i2 o2 apres 0 gate
+Rload2 o2 0 218.750000000
+C2 o2 0 1u
+Sq2 o2 q2 0 apres qod
+Rq2 q2 0 149.999
+.save I(R2) V(o2)
+.meas tran pic2 MAX (-I(R2)) FROM=10u TO=515u
+.meas tran charge2 INTEG max(-I(R2),0) FROM=10u TO=515u
+.meas tran fin2 FIND V(o2) AT=515u
+R3 src50 i3 0.149000
+S3 i3 o3 actif 0 gate
+Rload3 o3 0 218.750000000
+C3 o3 0 1u
+Sq3 o3 q3 0 actif qod
+Rq3 q3 0 149.999
+.save I(R3) V(o3)
+.meas tran pic3 MAX (-I(R3)) FROM=10u TO=515u
+.meas tran charge3 INTEG max(-I(R3),0) FROM=10u TO=515u
+.meas tran fin3 FIND V(o3) AT=515u
+R4 src50 i4 0.149000
+S4 i4 o4 avant 0 gate
+Rload4 o4 0 218.750000000
+C4 o4 0 1u
+Sq4 o4 q4 0 avant qod
+Rq4 q4 0 149.999
+.save I(R4) V(o4)
+.meas tran pic4 MAX (-I(R4)) FROM=10u TO=515u
+.meas tran charge4 INTEG max(-I(R4),0) FROM=10u TO=515u
+.meas tran fin4 FIND V(o4) AT=515u
+R5 src50 i5 0.149000
+S5 i5 o5 apres 0 gate
+Rload5 o5 0 218.750000000
+C5 o5 0 1u
+Sq5 o5 q5 0 apres qod
+Rq5 q5 0 149.999
+.save I(R5) V(o5)
+.meas tran pic5 MAX (-I(R5)) FROM=10u TO=515u
+.meas tran charge5 INTEG max(-I(R5),0) FROM=10u TO=515u
+.meas tran fin5 FIND V(o5) AT=515u
+R6 src500 i6 0.149000
+S6 i6 o6 actif 0 gate
+Rload6 o6 0 218.750000000
+C6 o6 0 1u
+Sq6 o6 q6 0 actif qod
+Rq6 q6 0 149.999
+.save I(R6) V(o6)
+.meas tran pic6 MAX (-I(R6)) FROM=10u TO=515u
+.meas tran charge6 INTEG max(-I(R6),0) FROM=10u TO=515u
+.meas tran fin6 FIND V(o6) AT=515u
+R7 src500 i7 0.149000
+S7 i7 o7 avant 0 gate
+Rload7 o7 0 218.750000000
+C7 o7 0 1u
+Sq7 o7 q7 0 avant qod
+Rq7 q7 0 149.999
+.save I(R7) V(o7)
+.meas tran pic7 MAX (-I(R7)) FROM=10u TO=515u
+.meas tran charge7 INTEG max(-I(R7),0) FROM=10u TO=515u
+.meas tran fin7 FIND V(o7) AT=515u
+R8 src500 i8 0.149000
+S8 i8 o8 apres 0 gate
+Rload8 o8 0 218.750000000
+C8 o8 0 1u
+Sq8 o8 q8 0 apres qod
+Rq8 q8 0 149.999
+.save I(R8) V(o8)
+.meas tran pic8 MAX (-I(R8)) FROM=10u TO=515u
+.meas tran charge8 INTEG max(-I(R8),0) FROM=10u TO=515u
+.meas tran fin8 FIND V(o8) AT=515u
+R9 src5 i9 0.149000
+S9 i9 o9 actif 0 gate
+Rload9 o9 0 80.000000000
+C9 o9 0 1u
+Sq9 o9 q9 0 actif qod
+Rq9 q9 0 149.999
+.save I(R9) V(o9)
+.meas tran pic9 MAX (-I(R9)) FROM=10u TO=515u
+.meas tran charge9 INTEG max(-I(R9),0) FROM=10u TO=515u
+.meas tran fin9 FIND V(o9) AT=515u
+R10 src5 i10 0.149000
+S10 i10 o10 avant 0 gate
+Rload10 o10 0 80.000000000
+C10 o10 0 1u
+Sq10 o10 q10 0 avant qod
+Rq10 q10 0 149.999
+.save I(R10) V(o10)
+.meas tran pic10 MAX (-I(R10)) FROM=10u TO=515u
+.meas tran charge10 INTEG max(-I(R10),0) FROM=10u TO=515u
+.meas tran fin10 FIND V(o10) AT=515u
+R11 src5 i11 0.149000
+S11 i11 o11 apres 0 gate
+Rload11 o11 0 80.000000000
+C11 o11 0 1u
+Sq11 o11 q11 0 apres qod
+Rq11 q11 0 149.999
+.save I(R11) V(o11)
+.meas tran pic11 MAX (-I(R11)) FROM=10u TO=515u
+.meas tran charge11 INTEG max(-I(R11),0) FROM=10u TO=515u
+.meas tran fin11 FIND V(o11) AT=515u
+R12 src50 i12 0.149000
+S12 i12 o12 actif 0 gate
+Rload12 o12 0 80.000000000
+C12 o12 0 1u
+Sq12 o12 q12 0 actif qod
+Rq12 q12 0 149.999
+.save I(R12) V(o12)
+.meas tran pic12 MAX (-I(R12)) FROM=10u TO=515u
+.meas tran charge12 INTEG max(-I(R12),0) FROM=10u TO=515u
+.meas tran fin12 FIND V(o12) AT=515u
+R13 src50 i13 0.149000
+S13 i13 o13 avant 0 gate
+Rload13 o13 0 80.000000000
+C13 o13 0 1u
+Sq13 o13 q13 0 avant qod
+Rq13 q13 0 149.999
+.save I(R13) V(o13)
+.meas tran pic13 MAX (-I(R13)) FROM=10u TO=515u
+.meas tran charge13 INTEG max(-I(R13),0) FROM=10u TO=515u
+.meas tran fin13 FIND V(o13) AT=515u
+R14 src50 i14 0.149000
+S14 i14 o14 apres 0 gate
+Rload14 o14 0 80.000000000
+C14 o14 0 1u
+Sq14 o14 q14 0 apres qod
+Rq14 q14 0 149.999
+.save I(R14) V(o14)
+.meas tran pic14 MAX (-I(R14)) FROM=10u TO=515u
+.meas tran charge14 INTEG max(-I(R14),0) FROM=10u TO=515u
+.meas tran fin14 FIND V(o14) AT=515u
+R15 src500 i15 0.149000
+S15 i15 o15 actif 0 gate
+Rload15 o15 0 80.000000000
+C15 o15 0 1u
+Sq15 o15 q15 0 actif qod
+Rq15 q15 0 149.999
+.save I(R15) V(o15)
+.meas tran pic15 MAX (-I(R15)) FROM=10u TO=515u
+.meas tran charge15 INTEG max(-I(R15),0) FROM=10u TO=515u
+.meas tran fin15 FIND V(o15) AT=515u
+R16 src500 i16 0.149000
+S16 i16 o16 avant 0 gate
+Rload16 o16 0 80.000000000
+C16 o16 0 1u
+Sq16 o16 q16 0 avant qod
+Rq16 q16 0 149.999
+.save I(R16) V(o16)
+.meas tran pic16 MAX (-I(R16)) FROM=10u TO=515u
+.meas tran charge16 INTEG max(-I(R16),0) FROM=10u TO=515u
+.meas tran fin16 FIND V(o16) AT=515u
+R17 src500 i17 0.149000
+S17 i17 o17 apres 0 gate
+Rload17 o17 0 80.000000000
+C17 o17 0 1u
+Sq17 o17 q17 0 apres qod
+Rq17 q17 0 149.999
+.save I(R17) V(o17)
+.meas tran pic17 MAX (-I(R17)) FROM=10u TO=515u
+.meas tran charge17 INTEG max(-I(R17),0) FROM=10u TO=515u
+.meas tran fin17 FIND V(o17) AT=515u
+R18 src5 i18 0.149000
+S18 i18 o18 actif 0 gate
+Rload18 o18 0 218.750000000
+C18 o18 0 2.2u
+Sq18 o18 q18 0 actif qod
+Rq18 q18 0 149.999
+.save I(R18) V(o18)
+.meas tran pic18 MAX (-I(R18)) FROM=10u TO=515u
+.meas tran charge18 INTEG max(-I(R18),0) FROM=10u TO=515u
+.meas tran fin18 FIND V(o18) AT=515u
+R19 src5 i19 0.149000
+S19 i19 o19 avant 0 gate
+Rload19 o19 0 218.750000000
+C19 o19 0 2.2u
+Sq19 o19 q19 0 avant qod
+Rq19 q19 0 149.999
+.save I(R19) V(o19)
+.meas tran pic19 MAX (-I(R19)) FROM=10u TO=515u
+.meas tran charge19 INTEG max(-I(R19),0) FROM=10u TO=515u
+.meas tran fin19 FIND V(o19) AT=515u
+R20 src5 i20 0.149000
+S20 i20 o20 apres 0 gate
+Rload20 o20 0 218.750000000
+C20 o20 0 2.2u
+Sq20 o20 q20 0 apres qod
+Rq20 q20 0 149.999
+.save I(R20) V(o20)
+.meas tran pic20 MAX (-I(R20)) FROM=10u TO=515u
+.meas tran charge20 INTEG max(-I(R20),0) FROM=10u TO=515u
+.meas tran fin20 FIND V(o20) AT=515u
+R21 src50 i21 0.149000
+S21 i21 o21 actif 0 gate
+Rload21 o21 0 218.750000000
+C21 o21 0 2.2u
+Sq21 o21 q21 0 actif qod
+Rq21 q21 0 149.999
+.save I(R21) V(o21)
+.meas tran pic21 MAX (-I(R21)) FROM=10u TO=515u
+.meas tran charge21 INTEG max(-I(R21),0) FROM=10u TO=515u
+.meas tran fin21 FIND V(o21) AT=515u
+R22 src50 i22 0.149000
+S22 i22 o22 avant 0 gate
+Rload22 o22 0 218.750000000
+C22 o22 0 2.2u
+Sq22 o22 q22 0 avant qod
+Rq22 q22 0 149.999
+.save I(R22) V(o22)
+.meas tran pic22 MAX (-I(R22)) FROM=10u TO=515u
+.meas tran charge22 INTEG max(-I(R22),0) FROM=10u TO=515u
+.meas tran fin22 FIND V(o22) AT=515u
+R23 src50 i23 0.149000
+S23 i23 o23 apres 0 gate
+Rload23 o23 0 218.750000000
+C23 o23 0 2.2u
+Sq23 o23 q23 0 apres qod
+Rq23 q23 0 149.999
+.save I(R23) V(o23)
+.meas tran pic23 MAX (-I(R23)) FROM=10u TO=515u
+.meas tran charge23 INTEG max(-I(R23),0) FROM=10u TO=515u
+.meas tran fin23 FIND V(o23) AT=515u
+R24 src500 i24 0.149000
+S24 i24 o24 actif 0 gate
+Rload24 o24 0 218.750000000
+C24 o24 0 2.2u
+Sq24 o24 q24 0 actif qod
+Rq24 q24 0 149.999
+.save I(R24) V(o24)
+.meas tran pic24 MAX (-I(R24)) FROM=10u TO=515u
+.meas tran charge24 INTEG max(-I(R24),0) FROM=10u TO=515u
+.meas tran fin24 FIND V(o24) AT=515u
+R25 src500 i25 0.149000
+S25 i25 o25 avant 0 gate
+Rload25 o25 0 218.750000000
+C25 o25 0 2.2u
+Sq25 o25 q25 0 avant qod
+Rq25 q25 0 149.999
+.save I(R25) V(o25)
+.meas tran pic25 MAX (-I(R25)) FROM=10u TO=515u
+.meas tran charge25 INTEG max(-I(R25),0) FROM=10u TO=515u
+.meas tran fin25 FIND V(o25) AT=515u
+R26 src500 i26 0.149000
+S26 i26 o26 apres 0 gate
+Rload26 o26 0 218.750000000
+C26 o26 0 2.2u
+Sq26 o26 q26 0 apres qod
+Rq26 q26 0 149.999
+.save I(R26) V(o26)
+.meas tran pic26 MAX (-I(R26)) FROM=10u TO=515u
+.meas tran charge26 INTEG max(-I(R26),0) FROM=10u TO=515u
+.meas tran fin26 FIND V(o26) AT=515u
+R27 src5 i27 0.149000
+S27 i27 o27 actif 0 gate
+Rload27 o27 0 80.000000000
+C27 o27 0 2.2u
+Sq27 o27 q27 0 actif qod
+Rq27 q27 0 149.999
+.save I(R27) V(o27)
+.meas tran pic27 MAX (-I(R27)) FROM=10u TO=515u
+.meas tran charge27 INTEG max(-I(R27),0) FROM=10u TO=515u
+.meas tran fin27 FIND V(o27) AT=515u
+R28 src5 i28 0.149000
+S28 i28 o28 avant 0 gate
+Rload28 o28 0 80.000000000
+C28 o28 0 2.2u
+Sq28 o28 q28 0 avant qod
+Rq28 q28 0 149.999
+.save I(R28) V(o28)
+.meas tran pic28 MAX (-I(R28)) FROM=10u TO=515u
+.meas tran charge28 INTEG max(-I(R28),0) FROM=10u TO=515u
+.meas tran fin28 FIND V(o28) AT=515u
+R29 src5 i29 0.149000
+S29 i29 o29 apres 0 gate
+Rload29 o29 0 80.000000000
+C29 o29 0 2.2u
+Sq29 o29 q29 0 apres qod
+Rq29 q29 0 149.999
+.save I(R29) V(o29)
+.meas tran pic29 MAX (-I(R29)) FROM=10u TO=515u
+.meas tran charge29 INTEG max(-I(R29),0) FROM=10u TO=515u
+.meas tran fin29 FIND V(o29) AT=515u
+R30 src50 i30 0.149000
+S30 i30 o30 actif 0 gate
+Rload30 o30 0 80.000000000
+C30 o30 0 2.2u
+Sq30 o30 q30 0 actif qod
+Rq30 q30 0 149.999
+.save I(R30) V(o30)
+.meas tran pic30 MAX (-I(R30)) FROM=10u TO=515u
+.meas tran charge30 INTEG max(-I(R30),0) FROM=10u TO=515u
+.meas tran fin30 FIND V(o30) AT=515u
+R31 src50 i31 0.149000
+S31 i31 o31 avant 0 gate
+Rload31 o31 0 80.000000000
+C31 o31 0 2.2u
+Sq31 o31 q31 0 avant qod
+Rq31 q31 0 149.999
+.save I(R31) V(o31)
+.meas tran pic31 MAX (-I(R31)) FROM=10u TO=515u
+.meas tran charge31 INTEG max(-I(R31),0) FROM=10u TO=515u
+.meas tran fin31 FIND V(o31) AT=515u
+R32 src50 i32 0.149000
+S32 i32 o32 apres 0 gate
+Rload32 o32 0 80.000000000
+C32 o32 0 2.2u
+Sq32 o32 q32 0 apres qod
+Rq32 q32 0 149.999
+.save I(R32) V(o32)
+.meas tran pic32 MAX (-I(R32)) FROM=10u TO=515u
+.meas tran charge32 INTEG max(-I(R32),0) FROM=10u TO=515u
+.meas tran fin32 FIND V(o32) AT=515u
+R33 src500 i33 0.149000
+S33 i33 o33 actif 0 gate
+Rload33 o33 0 80.000000000
+C33 o33 0 2.2u
+Sq33 o33 q33 0 actif qod
+Rq33 q33 0 149.999
+.save I(R33) V(o33)
+.meas tran pic33 MAX (-I(R33)) FROM=10u TO=515u
+.meas tran charge33 INTEG max(-I(R33),0) FROM=10u TO=515u
+.meas tran fin33 FIND V(o33) AT=515u
+R34 src500 i34 0.149000
+S34 i34 o34 avant 0 gate
+Rload34 o34 0 80.000000000
+C34 o34 0 2.2u
+Sq34 o34 q34 0 avant qod
+Rq34 q34 0 149.999
+.save I(R34) V(o34)
+.meas tran pic34 MAX (-I(R34)) FROM=10u TO=515u
+.meas tran charge34 INTEG max(-I(R34),0) FROM=10u TO=515u
+.meas tran fin34 FIND V(o34) AT=515u
+R35 src500 i35 0.149000
+S35 i35 o35 apres 0 gate
+Rload35 o35 0 80.000000000
+C35 o35 0 2.2u
+Sq35 o35 q35 0 apres qod
+Rq35 q35 0 149.999
+.save I(R35) V(o35)
+.meas tran pic35 MAX (-I(R35)) FROM=10u TO=515u
+.meas tran charge35 INTEG max(-I(R35),0) FROM=10u TO=515u
+.meas tran fin35 FIND V(o35) AT=515u
+R36 src5 i36 0.174000
+S36 i36 o36 actif 0 gate
+Rload36 o36 0 218.750000000
+C36 o36 0 1u
+Sq36 o36 q36 0 actif qod
+Rq36 q36 0 149.999
+.save I(R36) V(o36)
+.meas tran pic36 MAX (-I(R36)) FROM=10u TO=515u
+.meas tran charge36 INTEG max(-I(R36),0) FROM=10u TO=515u
+.meas tran fin36 FIND V(o36) AT=515u
+R37 src5 i37 0.174000
+S37 i37 o37 avant 0 gate
+Rload37 o37 0 218.750000000
+C37 o37 0 1u
+Sq37 o37 q37 0 avant qod
+Rq37 q37 0 149.999
+.save I(R37) V(o37)
+.meas tran pic37 MAX (-I(R37)) FROM=10u TO=515u
+.meas tran charge37 INTEG max(-I(R37),0) FROM=10u TO=515u
+.meas tran fin37 FIND V(o37) AT=515u
+R38 src5 i38 0.174000
+S38 i38 o38 apres 0 gate
+Rload38 o38 0 218.750000000
+C38 o38 0 1u
+Sq38 o38 q38 0 apres qod
+Rq38 q38 0 149.999
+.save I(R38) V(o38)
+.meas tran pic38 MAX (-I(R38)) FROM=10u TO=515u
+.meas tran charge38 INTEG max(-I(R38),0) FROM=10u TO=515u
+.meas tran fin38 FIND V(o38) AT=515u
+R39 src50 i39 0.174000
+S39 i39 o39 actif 0 gate
+Rload39 o39 0 218.750000000
+C39 o39 0 1u
+Sq39 o39 q39 0 actif qod
+Rq39 q39 0 149.999
+.save I(R39) V(o39)
+.meas tran pic39 MAX (-I(R39)) FROM=10u TO=515u
+.meas tran charge39 INTEG max(-I(R39),0) FROM=10u TO=515u
+.meas tran fin39 FIND V(o39) AT=515u
+R40 src50 i40 0.174000
+S40 i40 o40 avant 0 gate
+Rload40 o40 0 218.750000000
+C40 o40 0 1u
+Sq40 o40 q40 0 avant qod
+Rq40 q40 0 149.999
+.save I(R40) V(o40)
+.meas tran pic40 MAX (-I(R40)) FROM=10u TO=515u
+.meas tran charge40 INTEG max(-I(R40),0) FROM=10u TO=515u
+.meas tran fin40 FIND V(o40) AT=515u
+R41 src50 i41 0.174000
+S41 i41 o41 apres 0 gate
+Rload41 o41 0 218.750000000
+C41 o41 0 1u
+Sq41 o41 q41 0 apres qod
+Rq41 q41 0 149.999
+.save I(R41) V(o41)
+.meas tran pic41 MAX (-I(R41)) FROM=10u TO=515u
+.meas tran charge41 INTEG max(-I(R41),0) FROM=10u TO=515u
+.meas tran fin41 FIND V(o41) AT=515u
+R42 src500 i42 0.174000
+S42 i42 o42 actif 0 gate
+Rload42 o42 0 218.750000000
+C42 o42 0 1u
+Sq42 o42 q42 0 actif qod
+Rq42 q42 0 149.999
+.save I(R42) V(o42)
+.meas tran pic42 MAX (-I(R42)) FROM=10u TO=515u
+.meas tran charge42 INTEG max(-I(R42),0) FROM=10u TO=515u
+.meas tran fin42 FIND V(o42) AT=515u
+R43 src500 i43 0.174000
+S43 i43 o43 avant 0 gate
+Rload43 o43 0 218.750000000
+C43 o43 0 1u
+Sq43 o43 q43 0 avant qod
+Rq43 q43 0 149.999
+.save I(R43) V(o43)
+.meas tran pic43 MAX (-I(R43)) FROM=10u TO=515u
+.meas tran charge43 INTEG max(-I(R43),0) FROM=10u TO=515u
+.meas tran fin43 FIND V(o43) AT=515u
+R44 src500 i44 0.174000
+S44 i44 o44 apres 0 gate
+Rload44 o44 0 218.750000000
+C44 o44 0 1u
+Sq44 o44 q44 0 apres qod
+Rq44 q44 0 149.999
+.save I(R44) V(o44)
+.meas tran pic44 MAX (-I(R44)) FROM=10u TO=515u
+.meas tran charge44 INTEG max(-I(R44),0) FROM=10u TO=515u
+.meas tran fin44 FIND V(o44) AT=515u
+R45 src5 i45 0.174000
+S45 i45 o45 actif 0 gate
+Rload45 o45 0 80.000000000
+C45 o45 0 1u
+Sq45 o45 q45 0 actif qod
+Rq45 q45 0 149.999
+.save I(R45) V(o45)
+.meas tran pic45 MAX (-I(R45)) FROM=10u TO=515u
+.meas tran charge45 INTEG max(-I(R45),0) FROM=10u TO=515u
+.meas tran fin45 FIND V(o45) AT=515u
+R46 src5 i46 0.174000
+S46 i46 o46 avant 0 gate
+Rload46 o46 0 80.000000000
+C46 o46 0 1u
+Sq46 o46 q46 0 avant qod
+Rq46 q46 0 149.999
+.save I(R46) V(o46)
+.meas tran pic46 MAX (-I(R46)) FROM=10u TO=515u
+.meas tran charge46 INTEG max(-I(R46),0) FROM=10u TO=515u
+.meas tran fin46 FIND V(o46) AT=515u
+R47 src5 i47 0.174000
+S47 i47 o47 apres 0 gate
+Rload47 o47 0 80.000000000
+C47 o47 0 1u
+Sq47 o47 q47 0 apres qod
+Rq47 q47 0 149.999
+.save I(R47) V(o47)
+.meas tran pic47 MAX (-I(R47)) FROM=10u TO=515u
+.meas tran charge47 INTEG max(-I(R47),0) FROM=10u TO=515u
+.meas tran fin47 FIND V(o47) AT=515u
+R48 src50 i48 0.174000
+S48 i48 o48 actif 0 gate
+Rload48 o48 0 80.000000000
+C48 o48 0 1u
+Sq48 o48 q48 0 actif qod
+Rq48 q48 0 149.999
+.save I(R48) V(o48)
+.meas tran pic48 MAX (-I(R48)) FROM=10u TO=515u
+.meas tran charge48 INTEG max(-I(R48),0) FROM=10u TO=515u
+.meas tran fin48 FIND V(o48) AT=515u
+R49 src50 i49 0.174000
+S49 i49 o49 avant 0 gate
+Rload49 o49 0 80.000000000
+C49 o49 0 1u
+Sq49 o49 q49 0 avant qod
+Rq49 q49 0 149.999
+.save I(R49) V(o49)
+.meas tran pic49 MAX (-I(R49)) FROM=10u TO=515u
+.meas tran charge49 INTEG max(-I(R49),0) FROM=10u TO=515u
+.meas tran fin49 FIND V(o49) AT=515u
+R50 src50 i50 0.174000
+S50 i50 o50 apres 0 gate
+Rload50 o50 0 80.000000000
+C50 o50 0 1u
+Sq50 o50 q50 0 apres qod
+Rq50 q50 0 149.999
+.save I(R50) V(o50)
+.meas tran pic50 MAX (-I(R50)) FROM=10u TO=515u
+.meas tran charge50 INTEG max(-I(R50),0) FROM=10u TO=515u
+.meas tran fin50 FIND V(o50) AT=515u
+R51 src500 i51 0.174000
+S51 i51 o51 actif 0 gate
+Rload51 o51 0 80.000000000
+C51 o51 0 1u
+Sq51 o51 q51 0 actif qod
+Rq51 q51 0 149.999
+.save I(R51) V(o51)
+.meas tran pic51 MAX (-I(R51)) FROM=10u TO=515u
+.meas tran charge51 INTEG max(-I(R51),0) FROM=10u TO=515u
+.meas tran fin51 FIND V(o51) AT=515u
+R52 src500 i52 0.174000
+S52 i52 o52 avant 0 gate
+Rload52 o52 0 80.000000000
+C52 o52 0 1u
+Sq52 o52 q52 0 avant qod
+Rq52 q52 0 149.999
+.save I(R52) V(o52)
+.meas tran pic52 MAX (-I(R52)) FROM=10u TO=515u
+.meas tran charge52 INTEG max(-I(R52),0) FROM=10u TO=515u
+.meas tran fin52 FIND V(o52) AT=515u
+R53 src500 i53 0.174000
+S53 i53 o53 apres 0 gate
+Rload53 o53 0 80.000000000
+C53 o53 0 1u
+Sq53 o53 q53 0 apres qod
+Rq53 q53 0 149.999
+.save I(R53) V(o53)
+.meas tran pic53 MAX (-I(R53)) FROM=10u TO=515u
+.meas tran charge53 INTEG max(-I(R53),0) FROM=10u TO=515u
+.meas tran fin53 FIND V(o53) AT=515u
+R54 src5 i54 0.174000
+S54 i54 o54 actif 0 gate
+Rload54 o54 0 218.750000000
+C54 o54 0 2.2u
+Sq54 o54 q54 0 actif qod
+Rq54 q54 0 149.999
+.save I(R54) V(o54)
+.meas tran pic54 MAX (-I(R54)) FROM=10u TO=515u
+.meas tran charge54 INTEG max(-I(R54),0) FROM=10u TO=515u
+.meas tran fin54 FIND V(o54) AT=515u
+R55 src5 i55 0.174000
+S55 i55 o55 avant 0 gate
+Rload55 o55 0 218.750000000
+C55 o55 0 2.2u
+Sq55 o55 q55 0 avant qod
+Rq55 q55 0 149.999
+.save I(R55) V(o55)
+.meas tran pic55 MAX (-I(R55)) FROM=10u TO=515u
+.meas tran charge55 INTEG max(-I(R55),0) FROM=10u TO=515u
+.meas tran fin55 FIND V(o55) AT=515u
+R56 src5 i56 0.174000
+S56 i56 o56 apres 0 gate
+Rload56 o56 0 218.750000000
+C56 o56 0 2.2u
+Sq56 o56 q56 0 apres qod
+Rq56 q56 0 149.999
+.save I(R56) V(o56)
+.meas tran pic56 MAX (-I(R56)) FROM=10u TO=515u
+.meas tran charge56 INTEG max(-I(R56),0) FROM=10u TO=515u
+.meas tran fin56 FIND V(o56) AT=515u
+R57 src50 i57 0.174000
+S57 i57 o57 actif 0 gate
+Rload57 o57 0 218.750000000
+C57 o57 0 2.2u
+Sq57 o57 q57 0 actif qod
+Rq57 q57 0 149.999
+.save I(R57) V(o57)
+.meas tran pic57 MAX (-I(R57)) FROM=10u TO=515u
+.meas tran charge57 INTEG max(-I(R57),0) FROM=10u TO=515u
+.meas tran fin57 FIND V(o57) AT=515u
+R58 src50 i58 0.174000
+S58 i58 o58 avant 0 gate
+Rload58 o58 0 218.750000000
+C58 o58 0 2.2u
+Sq58 o58 q58 0 avant qod
+Rq58 q58 0 149.999
+.save I(R58) V(o58)
+.meas tran pic58 MAX (-I(R58)) FROM=10u TO=515u
+.meas tran charge58 INTEG max(-I(R58),0) FROM=10u TO=515u
+.meas tran fin58 FIND V(o58) AT=515u
+R59 src50 i59 0.174000
+S59 i59 o59 apres 0 gate
+Rload59 o59 0 218.750000000
+C59 o59 0 2.2u
+Sq59 o59 q59 0 apres qod
+Rq59 q59 0 149.999
+.save I(R59) V(o59)
+.meas tran pic59 MAX (-I(R59)) FROM=10u TO=515u
+.meas tran charge59 INTEG max(-I(R59),0) FROM=10u TO=515u
+.meas tran fin59 FIND V(o59) AT=515u
+R60 src500 i60 0.174000
+S60 i60 o60 actif 0 gate
+Rload60 o60 0 218.750000000
+C60 o60 0 2.2u
+Sq60 o60 q60 0 actif qod
+Rq60 q60 0 149.999
+.save I(R60) V(o60)
+.meas tran pic60 MAX (-I(R60)) FROM=10u TO=515u
+.meas tran charge60 INTEG max(-I(R60),0) FROM=10u TO=515u
+.meas tran fin60 FIND V(o60) AT=515u
+R61 src500 i61 0.174000
+S61 i61 o61 avant 0 gate
+Rload61 o61 0 218.750000000
+C61 o61 0 2.2u
+Sq61 o61 q61 0 avant qod
+Rq61 q61 0 149.999
+.save I(R61) V(o61)
+.meas tran pic61 MAX (-I(R61)) FROM=10u TO=515u
+.meas tran charge61 INTEG max(-I(R61),0) FROM=10u TO=515u
+.meas tran fin61 FIND V(o61) AT=515u
+R62 src500 i62 0.174000
+S62 i62 o62 apres 0 gate
+Rload62 o62 0 218.750000000
+C62 o62 0 2.2u
+Sq62 o62 q62 0 apres qod
+Rq62 q62 0 149.999
+.save I(R62) V(o62)
+.meas tran pic62 MAX (-I(R62)) FROM=10u TO=515u
+.meas tran charge62 INTEG max(-I(R62),0) FROM=10u TO=515u
+.meas tran fin62 FIND V(o62) AT=515u
+R63 src5 i63 0.174000
+S63 i63 o63 actif 0 gate
+Rload63 o63 0 80.000000000
+C63 o63 0 2.2u
+Sq63 o63 q63 0 actif qod
+Rq63 q63 0 149.999
+.save I(R63) V(o63)
+.meas tran pic63 MAX (-I(R63)) FROM=10u TO=515u
+.meas tran charge63 INTEG max(-I(R63),0) FROM=10u TO=515u
+.meas tran fin63 FIND V(o63) AT=515u
+R64 src5 i64 0.174000
+S64 i64 o64 avant 0 gate
+Rload64 o64 0 80.000000000
+C64 o64 0 2.2u
+Sq64 o64 q64 0 avant qod
+Rq64 q64 0 149.999
+.save I(R64) V(o64)
+.meas tran pic64 MAX (-I(R64)) FROM=10u TO=515u
+.meas tran charge64 INTEG max(-I(R64),0) FROM=10u TO=515u
+.meas tran fin64 FIND V(o64) AT=515u
+R65 src5 i65 0.174000
+S65 i65 o65 apres 0 gate
+Rload65 o65 0 80.000000000
+C65 o65 0 2.2u
+Sq65 o65 q65 0 apres qod
+Rq65 q65 0 149.999
+.save I(R65) V(o65)
+.meas tran pic65 MAX (-I(R65)) FROM=10u TO=515u
+.meas tran charge65 INTEG max(-I(R65),0) FROM=10u TO=515u
+.meas tran fin65 FIND V(o65) AT=515u
+R66 src50 i66 0.174000
+S66 i66 o66 actif 0 gate
+Rload66 o66 0 80.000000000
+C66 o66 0 2.2u
+Sq66 o66 q66 0 actif qod
+Rq66 q66 0 149.999
+.save I(R66) V(o66)
+.meas tran pic66 MAX (-I(R66)) FROM=10u TO=515u
+.meas tran charge66 INTEG max(-I(R66),0) FROM=10u TO=515u
+.meas tran fin66 FIND V(o66) AT=515u
+R67 src50 i67 0.174000
+S67 i67 o67 avant 0 gate
+Rload67 o67 0 80.000000000
+C67 o67 0 2.2u
+Sq67 o67 q67 0 avant qod
+Rq67 q67 0 149.999
+.save I(R67) V(o67)
+.meas tran pic67 MAX (-I(R67)) FROM=10u TO=515u
+.meas tran charge67 INTEG max(-I(R67),0) FROM=10u TO=515u
+.meas tran fin67 FIND V(o67) AT=515u
+R68 src50 i68 0.174000
+S68 i68 o68 apres 0 gate
+Rload68 o68 0 80.000000000
+C68 o68 0 2.2u
+Sq68 o68 q68 0 apres qod
+Rq68 q68 0 149.999
+.save I(R68) V(o68)
+.meas tran pic68 MAX (-I(R68)) FROM=10u TO=515u
+.meas tran charge68 INTEG max(-I(R68),0) FROM=10u TO=515u
+.meas tran fin68 FIND V(o68) AT=515u
+R69 src500 i69 0.174000
+S69 i69 o69 actif 0 gate
+Rload69 o69 0 80.000000000
+C69 o69 0 2.2u
+Sq69 o69 q69 0 actif qod
+Rq69 q69 0 149.999
+.save I(R69) V(o69)
+.meas tran pic69 MAX (-I(R69)) FROM=10u TO=515u
+.meas tran charge69 INTEG max(-I(R69),0) FROM=10u TO=515u
+.meas tran fin69 FIND V(o69) AT=515u
+R70 src500 i70 0.174000
+S70 i70 o70 avant 0 gate
+Rload70 o70 0 80.000000000
+C70 o70 0 2.2u
+Sq70 o70 q70 0 avant qod
+Rq70 q70 0 149.999
+.save I(R70) V(o70)
+.meas tran pic70 MAX (-I(R70)) FROM=10u TO=515u
+.meas tran charge70 INTEG max(-I(R70),0) FROM=10u TO=515u
+.meas tran fin70 FIND V(o70) AT=515u
+R71 src500 i71 0.174000
+S71 i71 o71 apres 0 gate
+Rload71 o71 0 80.000000000
+C71 o71 0 2.2u
+Sq71 o71 q71 0 apres qod
+Rq71 q71 0 149.999
+.save I(R71) V(o71)
+.meas tran pic71 MAX (-I(R71)) FROM=10u TO=515u
+.meas tran charge71 INTEG max(-I(R71),0) FROM=10u TO=515u
+.meas tran fin71 FIND V(o71) AT=515u
+.model qod SW(Ron=1m Roff=1T Vt=-0.5 Vh=0)
+.tran 0 516u 0 100n
+.end

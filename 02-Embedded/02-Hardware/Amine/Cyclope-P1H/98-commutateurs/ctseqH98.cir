@@ -1,0 +1,116 @@
+* H98 H85 request times, external ramp model based on adjacent TI table points
+Vi0 vi0 0 PWL(0 0 1705.3750000000005u 0 2175.6250000000005u 2.716)
+Ri0 vi0 oi0 0.255
+Ci0 oi0 0 2u
+Rli0 oi0 0 220
+.save V(oi0)
+.meas tran ti0 WHEN V(oi0)=2.7 RISE=1
+.meas tran vali0 FIND V(oi0) AT=4000u
+Va0 va0 0 PWL(0 0 4705.375u 0 5175.625u 2.716)
+Ra0 va0 oa0 0.255
+Ca0 oa0 0 2u
+Rla0 oa0 0 80
+.save V(oa0)
+.meas tran ta0 WHEN V(oa0)=2.6 RISE=1
+.meas tran vala0 FIND V(oa0) AT=6000u
+Vi1 vi1 0 PWL(0 0 1627.0u 0 2254.0u 2.716)
+Ri1 vi1 oi1 0.255
+Ci1 oi1 0 2u
+Rli1 oi1 0 220
+.save V(oi1)
+.meas tran ti1 WHEN V(oi1)=2.7 RISE=1
+.meas tran vali1 FIND V(oi1) AT=4000u
+Va1 va1 0 PWL(0 0 4627.0u 0 5254.0u 2.716)
+Ra1 va1 oa1 0.255
+Ca1 oa1 0 2u
+Rla1 oa1 0 80
+.save V(oa1)
+.meas tran ta1 WHEN V(oa1)=2.6 RISE=1
+.meas tran vala1 FIND V(oa1) AT=6000u
+Vi2 vi2 0 PWL(0 0 1779.625u 0 2299.375u 2.716)
+Ri2 vi2 oi2 0.255
+Ci2 oi2 0 2u
+Rli2 oi2 0 220
+.save V(oi2)
+.meas tran ti2 WHEN V(oi2)=2.7 RISE=1
+.meas tran vali2 FIND V(oi2) AT=4000u
+Va2 va2 0 PWL(0 0 4779.625u 0 5299.375u 2.716)
+Ra2 va2 oa2 0.255
+Ca2 oa2 0 2u
+Rla2 oa2 0 80
+.save V(oa2)
+.meas tran ta2 WHEN V(oa2)=2.6 RISE=1
+.meas tran vala2 FIND V(oa2) AT=6000u
+Vi3 vi3 0 PWL(0 0 1693.0u 0 2386.0u 2.716)
+Ri3 vi3 oi3 0.255
+Ci3 oi3 0 2u
+Rli3 oi3 0 220
+.save V(oi3)
+.meas tran ti3 WHEN V(oi3)=2.7 RISE=1
+.meas tran vali3 FIND V(oi3) AT=4000u
+Va3 va3 0 PWL(0 0 4693.0u 0 5386.0u 2.716)
+Ra3 va3 oa3 0.255
+Ca3 oa3 0 2u
+Rla3 oa3 0 80
+.save V(oa3)
+.meas tran ta3 WHEN V(oa3)=2.6 RISE=1
+.meas tran vala3 FIND V(oa3) AT=6000u
+Vi4 vi4 0 PWL(0 0 2004.625u 0 2674.375u 2.716)
+Ri4 vi4 oi4 0.255
+Ci4 oi4 0 2u
+Rli4 oi4 0 220
+.save V(oi4)
+.meas tran ti4 WHEN V(oi4)=2.7 RISE=1
+.meas tran vali4 FIND V(oi4) AT=4000u
+Va4 va4 0 PWL(0 0 5004.625u 0 5674.375u 2.716)
+Ra4 va4 oa4 0.255
+Ca4 oa4 0 2u
+Rla4 oa4 0 80
+.save V(oa4)
+.meas tran ta4 WHEN V(oa4)=2.6 RISE=1
+.meas tran vala4 FIND V(oa4) AT=6000u
+Vi5 vi5 0 PWL(0 0 1892.9999999999998u 0 2786.0u 2.716)
+Ri5 vi5 oi5 0.255
+Ci5 oi5 0 2u
+Rli5 oi5 0 220
+.save V(oi5)
+.meas tran ti5 WHEN V(oi5)=2.7 RISE=1
+.meas tran vali5 FIND V(oi5) AT=4000u
+Va5 va5 0 PWL(0 0 4893.0u 0 5786.0u 2.716)
+Ra5 va5 oa5 0.255
+Ca5 oa5 0 2u
+Rla5 oa5 0 80
+.save V(oa5)
+.meas tran ta5 WHEN V(oa5)=2.6 RISE=1
+.meas tran vala5 FIND V(oa5) AT=6000u
+Vi6 vi6 0 PWL(0 0 2110.3750000000005u 0 2850.6250000000005u 2.716)
+Ri6 vi6 oi6 0.255
+Ci6 oi6 0 2u
+Rli6 oi6 0 220
+.save V(oi6)
+.meas tran ti6 WHEN V(oi6)=2.7 RISE=1
+.meas tran vali6 FIND V(oi6) AT=4000u
+Va6 va6 0 PWL(0 0 5110.375u 0 5850.625u 2.716)
+Ra6 va6 oa6 0.255
+Ca6 oa6 0 2u
+Rla6 oa6 0 80
+.save V(oa6)
+.meas tran ta6 WHEN V(oa6)=2.6 RISE=1
+.meas tran vala6 FIND V(oa6) AT=6000u
+Vi7 vi7 0 PWL(0 0 1987.0u 0 2974.0u 2.716)
+Ri7 vi7 oi7 0.255
+Ci7 oi7 0 2u
+Rli7 oi7 0 220
+.save V(oi7)
+.meas tran ti7 WHEN V(oi7)=2.7 RISE=1
+.meas tran vali7 FIND V(oi7) AT=4000u
+Va7 va7 0 PWL(0 0 4987.0u 0 5974.0u 2.716)
+Ra7 va7 oa7 0.255
+Ca7 oa7 0 2u
+Rla7 oa7 0 80
+.save V(oa7)
+.meas tran ta7 WHEN V(oa7)=2.6 RISE=1
+.meas tran vala7 FIND V(oa7) AT=6000u
+.options reltol=.0001
+.tran 0 9m 0 1u
+.end

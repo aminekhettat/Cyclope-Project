@@ -1,0 +1,41 @@
+LTspice 26.2.1 for Windows
+Circuit: ctdepH98.cir
+Start Time: Fri Jan  1 05:13:15 2027
+Options:reltol=.0001
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.0001
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+ctdepH98.cir
+
+pic0: MAX(I(R0))=0.0461027137935 FROM 0 TO 0.0039
+haut0: V(o0)=2.7 AT 0.000781742034299
+bas0: V(o0)=.3 AT 0.00437259810785
+pic1: MAX(I(R1))=0.0542329736054 FROM 0 TO 0.0039
+haut1: V(o1)=2.7 AT 0.00045703331195
+bas1: V(o1)=.3 AT 0.00437259810785
+pic2: MAX(I(R2))=0.0450380370021 FROM 0 TO 0.0039
+haut2: V(o2)=2.7 AT 0.000862919223243
+bas2: V(o2)=.3 AT 0.00437259810785
+pic3: MAX(I(R3))=0.0523939840496 FROM 0 TO 0.0039
+haut3: V(o3)=2.7 AT 0.000504030646216
+bas3: V(o3)=.3 AT 0.00437259810785
+pic4: MAX(I(R4))=0.0427727662027 FROM 0 TO 0.0039
+haut4: V(o4)=2.7 AT 0.00110891070701
+bas4: V(o4)=.3 AT 0.00437259810785
+pic5: MAX(I(R5))=0.0484812445939 FROM 0 TO 0.0039
+haut5: V(o5)=2.7 AT 0.000646446745436
+bas5: V(o5)=.3 AT 0.00437259810785
+pic6: MAX(I(R6))=0.0420252270997 FROM 0 TO 0.0039
+haut6: V(o6)=2.7 AT 0.00122452671338
+bas6: V(o6)=.3 AT 0.00437259810785
+pic7: MAX(I(R7))=0.0471900440753 FROM 0 TO 0.0039
+haut7: V(o7)=2.7 AT 0.000713382318625
+bas7: V(o7)=.3 AT 0.00437259810785
+
+Total elapsed time: 6.057 seconds.

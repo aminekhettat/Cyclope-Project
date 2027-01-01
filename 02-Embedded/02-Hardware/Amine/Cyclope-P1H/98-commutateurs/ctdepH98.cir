@@ -1,0 +1,95 @@
+* H98 effective ramps, RC discharge and resistive camera load
+.model gate SW(Ron=1m Roff=1T Vt=.5 Vh=0)
+.model qod SW(Ron=1m Roff=1T Vt=-.5 Vh=0)
+Ven en 0 PWL(0 1 4m 1 4.0001m 0)
+V0 v0 0 PWL(0 0 10u 0 808.0u 2.8)
+R0 v0 i0 0.174000
+S0 i0 o0 en 0 gate
+C0 o0 0 3.2u
+Rl0 o0 0 80.000000000
+Sq0 o0 q0 0 en qod
+Rq0 q0 0 149.999
+.save V(o0) I(R0)
+.meas tran pic0 MAX I(R0) FROM=0 TO=3.9m
+.meas tran haut0 WHEN V(o0)=2.7 RISE=1
+.meas tran bas0 WHEN V(o0)=.3 FALL=1
+V1 v1 0 PWL(0 0 10u 0 472.0u 2.8)
+R1 v1 i1 0.174000
+S1 i1 o1 en 0 gate
+C1 o1 0 3.2u
+Rl1 o1 0 80.000000000
+Sq1 o1 q1 0 en qod
+Rq1 q1 0 149.999
+.save V(o1) I(R1)
+.meas tran pic1 MAX I(R1) FROM=0 TO=3.9m
+.meas tran haut1 WHEN V(o1)=2.7 RISE=1
+.meas tran bas1 WHEN V(o1)=.3 FALL=1
+V2 v2 0 PWL(0 0 10u 0 892.0u 2.8)
+R2 v2 i2 0.174000
+S2 i2 o2 en 0 gate
+C2 o2 0 3.2u
+Rl2 o2 0 80.000000000
+Sq2 o2 q2 0 en qod
+Rq2 q2 0 149.999
+.save V(o2) I(R2)
+.meas tran pic2 MAX I(R2) FROM=0 TO=3.9m
+.meas tran haut2 WHEN V(o2)=2.7 RISE=1
+.meas tran bas2 WHEN V(o2)=.3 FALL=1
+V3 v3 0 PWL(0 0 10u 0 520.6315789473684u 2.8)
+R3 v3 i3 0.174000
+S3 i3 o3 en 0 gate
+C3 o3 0 3.2u
+Rl3 o3 0 80.000000000
+Sq3 o3 q3 0 en qod
+Rq3 q3 0 149.999
+.save V(o3) I(R3)
+.meas tran pic3 MAX I(R3) FROM=0 TO=3.9m
+.meas tran haut3 WHEN V(o3)=2.7 RISE=1
+.meas tran bas3 WHEN V(o3)=.3 FALL=1
+V4 v4 0 PWL(0 0 10u 0 1146.5454545454547u 2.8)
+R4 v4 i4 0.174000
+S4 i4 o4 en 0 gate
+C4 o4 0 3.2u
+Rl4 o4 0 80.000000000
+Sq4 o4 q4 0 en qod
+Rq4 q4 0 149.999
+.save V(o4) I(R4)
+.meas tran pic4 MAX I(R4) FROM=0 TO=3.9m
+.meas tran haut4 WHEN V(o4)=2.7 RISE=1
+.meas tran bas4 WHEN V(o4)=.3 FALL=1
+V5 v5 0 PWL(0 0 10u 0 668.0u 2.8)
+R5 v5 i5 0.174000
+S5 i5 o5 en 0 gate
+C5 o5 0 3.2u
+Rl5 o5 0 80.000000000
+Sq5 o5 q5 0 en qod
+Rq5 q5 0 149.999
+.save V(o5) I(R5)
+.meas tran pic5 MAX I(R5) FROM=0 TO=3.9m
+.meas tran haut5 WHEN V(o5)=2.7 RISE=1
+.meas tran bas5 WHEN V(o5)=.3 FALL=1
+V6 v6 0 PWL(0 0 10u 0 1266.1818181818182u 2.8)
+R6 v6 i6 0.174000
+S6 i6 o6 en 0 gate
+C6 o6 0 3.2u
+Rl6 o6 0 80.000000000
+Sq6 o6 q6 0 en qod
+Rq6 q6 0 149.999
+.save V(o6) I(R6)
+.meas tran pic6 MAX I(R6) FROM=0 TO=3.9m
+.meas tran haut6 WHEN V(o6)=2.7 RISE=1
+.meas tran bas6 WHEN V(o6)=.3 FALL=1
+V7 v7 0 PWL(0 0 10u 0 737.2631578947368u 2.8)
+R7 v7 i7 0.174000
+S7 i7 o7 en 0 gate
+C7 o7 0 3.2u
+Rl7 o7 0 80.000000000
+Sq7 o7 q7 0 en qod
+Rq7 q7 0 149.999
+.save V(o7) I(R7)
+.meas tran pic7 MAX I(R7) FROM=0 TO=3.9m
+.meas tran haut7 WHEN V(o7)=2.7 RISE=1
+.meas tran bas7 WHEN V(o7)=.3 FALL=1
+.options reltol=.0001
+.tran 0 5m 0 1u
+.end
