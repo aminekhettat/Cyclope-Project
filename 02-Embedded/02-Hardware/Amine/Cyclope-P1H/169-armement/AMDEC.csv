@@ -1,0 +1,5 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;Perte de rail puis retour entre deux lectures;Démarrage vidéo malgré une séquence rompue;Mesurer au module la durée minimale de défaut critique et la réponse de toute la chaîne de détection;Ouvert
+F3;Dernière bonne lecture conservée pendant une attente;Autorisation sur information absente ou ancienne;Surveiller indépendamment le flux et inhiber dès le premier dépassement de délai;Ouvert
+F3;Mesure ADC amont perturbée lors du rétablissement;Détection tardive ou absence de diagnostic;Distinguer l’effondrement aval et le transitoire de recharge amont sur les trois rails;Ouvert
+F7;Défaut fugace effacé avant la vérification finale;Armement après une panne transitoire;Conserver la première cause jusqu’à une reprise explicitement qualifiée;Ouvert

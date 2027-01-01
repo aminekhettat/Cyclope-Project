@@ -1,0 +1,37 @@
+5a15fb00f9e237e28701f7627552afc0a17678f6b1cdce91988f61ff97367228
+LTspice 26.2.1 for Windows
+Circuit: Armement.cir
+Start Time: Fri Jan  1 21:08:06 2027
+Options:method=gear reltol=.001 numdgt=8
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Armement.cir
+TLV75515P_TRANS.lib
+
+io_avant: V(ji,ret)=2.78728651769 at 0.021
+io_bas: MIN(V(ji,ret))=2.37512821156 FROM 0.021 TO 0.022
+io_chute: V(ji,ret)=2.705 AT 0.0211251893518
+io_retour: V(ji,ret)=2.705 AT 0.0211429594194
+io_apres: V(ji,ret)=2.78728651769 at 0.022
+av_avant: V(ja,ga)=2.78284105617 at 0.022
+av_bas: MIN(V(ja,ga))=1.6341062701 FROM 0.022 TO 0.023
+av_chute: V(ja,ga)=2.605 AT 0.0221290115497
+av_retour: V(ja,ga)=2.605 AT 0.0221842934918
+av_apres: V(ja,ga)=2.78284105617 at 0.023
+dv_avant: V(jd,ret)=1.48577491472 at 0.023
+dv_bas: MIN(V(jd,ret))=0.00245983125021 FROM 0.023 TO 0.026
+dv_chute: V(jd,ret)=1.43 AT 0.0231224176818
+dv_retour: V(jd,ret)=1.43 AT 0.0232442766616
+dv_apres: V(jd,ret)=1.48577491472 at 0.026
+adc_io_min: MIN(V(adc_io,gr))=0.77086731365 FROM 0.021 TO 0.026
+adc_io_max: MAX(V(adc_io,gr))=0.802352988282 FROM 0.021 TO 0.026
+adc_a_min: MIN(V(adc_a,gr))=0.713347300867 FROM 0.021 TO 0.026
+adc_a_max: MAX(V(adc_a,gr))=0.802317356466 FROM 0.021 TO 0.026
+
+Total elapsed time: 43.220 seconds.
