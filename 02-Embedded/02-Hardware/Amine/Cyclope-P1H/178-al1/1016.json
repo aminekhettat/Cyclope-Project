@@ -1,0 +1,84 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-01T21:48:14+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation du contour du CI (règle 'Bord standard' isolation 0.5000 mm; réel 0.3100 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [AL1] sur F.Cu, long. 2.3400 mm",
+                    "pos": {
+                        "x": 80.26,
+                        "y": 63.39
+                    },
+                    "uuid": "97df97fc-2181-5bae-82b9-7346e9762a06"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (règle 'Bord standard' isolation 0.5000 mm; réel 0.3100 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [AL1] sur F.Cu, long. 0.6505 mm",
+                    "pos": {
+                        "x": 82.6,
+                        "y": 63.39
+                    },
+                    "uuid": "bd3a43cb-1caa-5226-bea0-4e8ccedfd494"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Violation d'isolation du contour du CI (règle 'Bord standard' isolation 0.5000 mm; réel 0.3100 mm)",
+            "items": [
+                {
+                    "description": "Segment sur Edge.Cuts",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 63.0
+                    },
+                    "uuid": "aa2b7f51-3d4b-4bef-8552-f80a3d81e5b6"
+                },
+                {
+                    "description": "Piste [AL1] sur F.Cu, long. 0.8627 mm",
+                    "pos": {
+                        "x": 79.65,
+                        "y": 64.0
+                    },
+                    "uuid": "ccd14812-7f81-5467-835d-658289af41ba"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}
