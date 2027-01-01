@@ -1,0 +1,20 @@
+Cyclope H133 - capacitive sensitivity only. No package or clamp model.
+.step param cm list 0.2p 0.5p 1p 2p
+.step param cl list 5p 20p
+.step param rd list 25 100 10meg
+.param vH=3.3
+Vfast af 0 PWL(0 0 2n 0 2.5n {vH})
+Vslow as 0 PWL(0 0 2n 0 4n {vH})
+Cfast af vf {cm}
+Cslow as vs {cm}
+Cloadf vf 0 {cl}
+Cloads vs 0 {cl}
+Rf vf 0 {rd}
+Rs vs 0 {rd}
+.options plotwinsize=0
+.tran 0 15n 0 2p
+.meas TRAN fastpeak MAX V(vf)
+.meas TRAN slowpeak MAX V(vs)
+.meas TRAN fasttail FIND V(vf) AT=12.5n
+.meas TRAN slowtail FIND V(vs) AT=14n
+.end

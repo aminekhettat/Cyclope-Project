@@ -1,0 +1,14 @@
+Cyclope H142 - CLR2_N falling edge into released PG_MR. No IC models.
+.step param cm list 0.1p 0.5p 1p 2p
+.step param cl list 5p 10p 20p
+.step param tf list 0.5n 5n
+Vrail v33 0 3.3
+R11 v33 mr 100k
+Cload mr 0 {cl}
+Cmut clr mr {cm}
+Vedge clr 0 PWL(0 3.3 2n 3.3 {2n+tf} 0)
+.options plotwinsize=0 reltol=0.00001
+.tran 0 5u 0 0.5n
+.meas tran minimum MIN V(mr) FROM=2n TO=10n
+.meas tran late FIND V(mr) AT=1u
+.end

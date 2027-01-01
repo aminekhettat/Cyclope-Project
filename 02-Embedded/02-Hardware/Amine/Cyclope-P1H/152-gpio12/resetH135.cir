@@ -1,0 +1,17 @@
+Cyclope H135 RESETB - lumped sensitivity only, no vendor device model
+.step param cm list 0.2p 0.5p 1p 2p
+.step param cl list 5p 20p 50p
+.step param tf list 1n 10n
+Vio d 0 2.8
+Vclk s 0 PWL(0 3.3 500n 3.3 {500n+tf} 0)
+R38 d r 1.5k
+Clumped r 0 {cl}
+Cmut r s {cm}
+.ic V(r)=0
+.options plotwinsize=0
+.tran 0 650n 0 50p
+.meas TRAN t30 WHEN V(r)=0.84 RISE=1
+.meas TRAN t70 WHEN V(r)=1.96 RISE=1
+.meas TRAN t90 WHEN V(r)=2.52 RISE=1
+.meas TRAN vmin MIN V(r) FROM 500n TO 650n
+.end

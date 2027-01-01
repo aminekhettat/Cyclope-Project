@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyclope GEN3 · H154 · Recherche sur la carte</title>
+<style>
+*{box-sizing:border-box}body{max-width:1240px;margin:auto;padding:2vw;background:#f4f6f7;color:#162f42;font:16px/1.5 system-ui,sans-serif}
+header,section,nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between}
+h1{font-size:clamp(21px,3vw,34px);margin:.3em 0}strong{color:#8e3100}input,select,button{font:inherit;padding:.45em;border-radius:6px;border:1px solid #668293;background:white;color:inherit}button{cursor:pointer}select{max-width:92vw}
+:focus-visible{outline:3px solid #ce5300}svg{display:block;width:100%;margin:12px auto;background:#102839;border-radius:10px}p{margin:.5em 0}article{padding:1em;background:white;border-radius:10px}h2{font-size:1.16em;margin:0}small{font-weight:650;letter-spacing:.08em}nav{margin:12px 0}
+</style>
+<header><div><small>BLIND SYSTEMS · CYCLOPE GEN3 · H154</small><h1>Repérage des composants</h1></div><strong>0 connexion ouverte · Ne pas alimenter</strong></header>
+<nav aria-label="Recherche"><label>Filtre <input id="q" type="search" placeholder="C28, VLOGIC, AXP2101…"></label>
+<label>Repère <select id="ref"></select></label><button id="tp">Points de test</button><button id="all">Tous</button><span id="nb"></span></nav>
+<section><b id="face"></b><span>● Orange pour le composant, cercle bleu pour son repère imprimé</span></section>
+<svg viewBox="75.8 62.3 52.9 21.85" role="img" aria-label="Carte vue depuis la face sélectionnée">
+<g id="f0">@@FRONT@@</g><g id="f1" transform="translate(204.5 0) scale(-1 1)">@@BACK@@</g>
+<g id="mark" stroke-width=".13"><line id="liaison" stroke="#ffb03d" stroke-dasharray=".35 .12"/><circle id="part" r=".49" fill="#ffb03d" stroke="#431d00"/><circle id="print" r=".79" stroke="#4feaff" fill="none"/></g></svg>
+<article aria-live="polite"><h2 id="name"></h2><p id="place"></p><p id="nets"></p><strong id="warn"></strong></article>
+<p>Coordonnées en millimètres dans le repère KiCad. La vue arrière est retournée horizontalement. Les couleurs de la sérigraphie et des ouvertures du masque proviennent de KiCad. Un réseau ouvert peut être interrompu ailleurs que sur la pièce sélectionnée.</p>
+<script>
+const data=@@DATA@@, el=s=>document.getElementById(s), menu=el('ref'), query=el('q')
+function show(){
+ const r=menu.value,t=data[r]
+ for(let i=0;i<2;i++)el('f'+i).style.display=t&&t.side===i?'':'none'
+ el('mark').style.display=t?'':'none'
+ if(!t){for(const id of ['face','name','place','nets','warn'])el(id).textContent='';el('name').textContent='Aucun résultat';return}
+ el('face').textContent=t.side?'Dos · B.Cu':'Face WROOM · F.Cu'
+ el('name').textContent=[r,t.val,t.code,t.pose==='DNP'?'Non monté':t.pose==='PCB'?'Point de test':'CMS'].filter(Boolean).join(' · ')
+ el('place').textContent='Position X '+t.x+' et Y '+t.y+' mm. Repère à '+t.dist+' mm de l’origine de l’empreinte.'
+ el('nets').textContent='Réseaux associés · '+t.nets.join(', ')
+ el('warn').textContent=[t.risk?'Masquage possible par '+t.risk+'.':'',t.opened.length?'Réseaux incomplets · '+t.opened.join(', '):''].join(' ')
+ for(const [id,x,y,j] of [['part',t.x,t.y,1],['print',t.sx,t.sy,2]]){
+  const a=t.side?204.5-x:x
+  el(id).setAttribute('cx',a);el(id).setAttribute('cy',y);el('liaison').setAttribute('x'+j,a);el('liaison').setAttribute('y'+j,y)
+ }
+}
+function filter(){
+ const q=query.value.toUpperCase().trim()
+ const list=Object.keys(data).filter(r=>q==='TP'?r.startsWith('TP'):[r,data[r].val,data[r].code,...data[r].nets].some(v=>v.toUpperCase().includes(q))).sort((a,b)=>a.localeCompare(b,'fr',{numeric:true}))
+ menu.replaceChildren(...list.map(r=>new Option(r,r)))
+ if(list.includes(q))menu.value=q
+ el('nb').textContent=list.length+' / 166';show()
+}
+query.oninput=filter;menu.onchange=show;el('all').onclick=()=>{query.value='';filter()};el('tp').onclick=()=>{query.value='TP';filter()}
+filter();menu.value=Object.hasOwn(data,location.hash.slice(1))?location.hash.slice(1):'C28';show()
+</script></html>

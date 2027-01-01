@@ -1,0 +1,15 @@
+Cyclope H147 CLR2_N rising edge coupling onto ARM_N at U601.3
+.step param test 0 35 1
+.param cm=table(mod(test,3),0,0.1p,1,0.5p,2,2p)
+.param cl=if(mod(test,6)<3,5p,15p)
+.param tf=if(mod(test,12)<6,0.5n,3n)
+.param rd=if(test<12,25,if(test<24,100,1Meg))
+Rout armn 0 {rd}
+Ceq armn 0 {cl}
+Cx clr armn {cm}
+Vedge clr 0 PWL(0 0 2n 0 {2n+tf} 3.3)
+.options plotwinsize=0 reltol=0.00001
+.tran 0 25n 0 5p
+.meas tran peak MAX V(armn) FROM=2n TO=10n
+.meas tran late FIND V(armn) AT=20n
+.end
