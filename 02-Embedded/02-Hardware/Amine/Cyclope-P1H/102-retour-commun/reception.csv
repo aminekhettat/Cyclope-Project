@@ -1,0 +1,7 @@
+Lot;Action;Preuve attendue;État
+J2;Identifier le module et les retours disponibles sans affecter de NC;Brochage signé et géométrie des retours avec rayons de pliage;À obtenir
+Banc;Vérifier sur signaux réels le front de capture PCLK et le format;Chronogramme avec sortie du pilote et polarité effective;À obtenir
+Motif;Observer les octets 00 vers FF et FF vers 00 avec HREF haut et VSYNC bas puis une transition isolée;Trace décodée et nombre de bits simultanés mesuré sans présumer du contenu JPEG;À obtenir
+Sondes;Sonder les deux extrémités de J2.15 et mesurer DOVDD local PCLK HREF VSYNC et les huit données au WROOM;Impédance et capacité de sonde documentées avec captures synchrones sur plusieurs trames;À obtenir
+Commande;Croiser 1× à 4× et 10 MHz puis 24 MHz si horloges vérifiées;Temps de front et excursion au récepteur sans extrapoler une résistance depuis le code logiciel;À obtenir
+Décision;Contrôler les fenêtres de seuil à chaque température et tension et après vibration;Aucun échantillon hors marge et aucune horloge en trop avec respect des niveaux absolus et du timing constructeur;Ouvert

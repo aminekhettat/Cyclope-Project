@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H102 · Commutation simultanée du bus vidéo](../102-retour-commun/README.md)** · Contrôler HREF, VSYNC et PCLK lors des transitions simultanées des huit données et qualifier la force du pilote avec la nappe verrouillée.
+
 **[H101 · Fenêtres de mesure vidéo](../101-croisement/README.md)** · Couvrir les transitions de charge avec pré-déclenchement et corrélation des fronts vidéo. Croisement en cours.
 
 **[H100 · Tolérances du pont de retour](../100-pont/README.md)** · Croiser les extrêmes du pont avec les deux conditions de source et la pointe de courant agrégée.

@@ -1,0 +1,47 @@
+LTspice 26.2.1 for Windows
+Circuit: finH102.cir
+Start Time: Fri Jan  1 05:27:32 2027
+Options:plotwinsize=0 reltol=.0001
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.0001
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+finH102.cir
+
+h0: MIN(V(hrefx0))=2.65191531181 FROM 0 TO 8.2e-08
+p0: MAX(V(pclkx0))=2.79130768776 FROM 0 TO 8.2e-08
+gd0: MIN(V(g0))=-0.00892658904195 FROM 0 TO 8.2e-08
+h1: MIN(V(hrefx1))=2.59972715378 FROM 0 TO 8.2e-08
+p1: MAX(V(pclkx1))=2.79777979851 FROM 0 TO 8.2e-08
+gd1: MIN(V(g1))=-0.0813319683075 FROM 0 TO 8.2e-08
+h2: MIN(V(hrefx2))=2.35400676727 FROM 0 TO 8.2e-08
+p2: MAX(V(pclkx2))=2.81304168701 FROM 0 TO 8.2e-08
+gd2: MIN(V(g2))=-0.309898018837 FROM 0 TO 8.2e-08
+h3: MIN(V(hrefx3))=2.13224482536 FROM 0 TO 8.2e-08
+p3: MAX(V(pclkx3))=2.80932855606 FROM 0 TO 8.2e-08
+gd3: MIN(V(g3))=-0.515760183334 FROM 0 TO 8.2e-08
+h4: MIN(V(hrefx4))=1.79691421986 FROM 0 TO 8.2e-08
+p4: MAX(V(pclkx4))=2.75838279724 FROM 0 TO 8.2e-08
+gd4: MIN(V(g4))=-0.85419678688 FROM 0 TO 8.2e-08
+h5: MIN(V(hrefx5))=2.6556828022 FROM 0 TO 8.2e-08
+p5: MAX(V(pclkx5))=2.66000008583 FROM 0 TO 8.2e-08
+gd5: MIN(V(g5))=-0.00638905260712 FROM 0 TO 8.2e-08
+h6: MIN(V(hrefx6))=2.63381886482 FROM 0 TO 8.2e-08
+p6: MAX(V(pclkx6))=2.66000008583 FROM 0 TO 8.2e-08
+gd6: MIN(V(g6))=-0.0547010749578 FROM 0 TO 8.2e-08
+h7: MIN(V(hrefx7))=2.53981900215 FROM 0 TO 8.2e-08
+p7: MAX(V(pclkx7))=2.66000008583 FROM 0 TO 8.2e-08
+gd7: MIN(V(g7))=-0.201850354671 FROM 0 TO 8.2e-08
+h8: MIN(V(hrefx8))=2.43287801743 FROM 0 TO 8.2e-08
+p8: MAX(V(pclkx8))=2.66000437737 FROM 0 TO 8.2e-08
+gd8: MIN(V(g8))=-0.351321935654 FROM 0 TO 8.2e-08
+h9: MIN(V(hrefx9))=2.20943617821 FROM 0 TO 8.2e-08
+p9: MAX(V(pclkx9))=2.67994499207 FROM 0 TO 8.2e-08
+gd9: MIN(V(g9))=-0.698193252087 FROM 0 TO 8.2e-08
+
+Total elapsed time: 64.509 seconds.
