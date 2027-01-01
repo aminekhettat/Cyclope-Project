@@ -1,10 +1,10 @@
 ** Drc report for Cyclope.kicad_pcb **
-** Created on 2027-01-01T09:49:45+0100 **
+** Created on 2027-01-01T09:55:54+0100 **
 ** Report includes: Errors, Warnings **
 
 ** Found 0 DRC violations **
 
-** Found 40 unconnected pads **
+** Found 36 unconnected pads **
 [unconnected_items]: Missing connection between items
     Local override; error
     @(108.1950 mm, 68.2950 mm): Pad 1 [AL1] of R35 on B.Cu
@@ -15,16 +15,8 @@
     @(108.1950 mm, 68.2950 mm): Pad 1 [AL1] of R35 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(80.4875 mm, 69.1000 mm): Pad 1 [AL2] of U152 on F.Cu
-    @(81.9650 mm, 72.2850 mm): Pad 2 [AL2] of C482 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(81.4000 mm, 80.3500 mm): Track [AL2] on B.Cu, length 1.0607 mm
-    @(81.9650 mm, 72.2850 mm): Pad 2 [AL2] of C482 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(118.1250 mm, 71.0050 mm): Pad 19 [AL2] of U1 on F.Cu
     @(85.5950 mm, 82.1150 mm): Pad 1 [AL2] of R36 on F.Cu
+    @(118.1250 mm, 71.0050 mm): Pad 19 [AL2] of U1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(77.3450 mm, 81.2450 mm): Pad 1 [ARM38] of R112 on B.Cu
@@ -55,12 +47,8 @@
     @(126.1125 mm, 70.9500 mm): Pad 4 [CLR2_N] of U110 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(92.1950 mm, 74.4450 mm): Pad 2 [DOVDD] of R39 on B.Cu
-    @(88.4000 mm, 71.5000 mm): Pad 14 [DOVDD] of J2 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(123.5050 mm, 64.0350 mm): Pad 1 [DOVDD] of C109 on F.Cu
     @(92.7500 mm, 66.1000 mm): Track [DOVDD] on F.Cu, length 3.2527 mm
+    @(123.5050 mm, 64.0350 mm): Pad 1 [DOVDD] of C109 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(80.4875 mm, 71.0000 mm): Pad 3 [EN_A] of U152 on F.Cu
@@ -119,10 +107,6 @@
     @(106.7500 mm, 73.3300 mm): Pad 33 [REQ_A] of U4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(91.1650 mm, 76.3950 mm): Pad 1 [REQ_D] of R153 on B.Cu
-    @(95.1250 mm, 77.9750 mm): Pad 9 [REQ_D] of U301 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
     @(95.1250 mm, 77.9750 mm): Pad 9 [REQ_D] of U301 on B.Cu
     @(106.7500 mm, 72.0600 mm): Pad 34 [REQ_D] of U4 on F.Cu
 [unconnected_items]: Missing connection between items
@@ -136,10 +120,10 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(122.9000 mm, 78.4500 mm): Track [RESETB] on F.Cu, length 1.1314 mm
-    @(90.5000 mm, 69.6000 mm): Track [RESETB] on In2.Cu, length 2.9698 mm
+    @(90.5000 mm, 69.6000 mm): Via [RESETB] on F.Cu - B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(88.4500 mm, 80.2000 mm): Track [RUN] on In2.Cu, length 0.6000 mm
+    @(87.8500 mm, 80.2000 mm): Track [RUN] on B.Cu, length 0.3500 mm
     @(79.6875 mm, 74.2700 mm): Pad 2 [RUN] of U161 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error

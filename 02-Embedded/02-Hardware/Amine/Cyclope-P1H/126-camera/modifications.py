@@ -60,6 +60,44 @@ label('R23',78.05,67.5,90)
 label('C481',83.55,63.95,0)
 label('C152',87.30,63.8,0)
 # suite
+# Passage entre les deux changements de couche de l'horloge caméra.
+remove('T MCLK 1 304 211 282 189 130','T MCLK 1 304 240 304 211 130')
+trace('MCLK',1,[(304,240),(304,221),(290,207),(290,197),(282,189)])
+remove('V MCLK 278 166','V MCLK_ESP 278 154',
+ 'T MCLK 1 288 176 278 166 130','T MCLK 2 278 166 229 166 130',
+ 'T MCLK_ESP 0 288 164 278 154 130','T MCLK_ESP 2 278 154 226 154 130',
+ 'T A_D7 2 174 174 273 174 130','T A_D7 2 273 174 279 180 130',
+ 'T DVDD 2 236 100 311 175 130','T DVDD 1 239 159 261 159 130',
+ 'T DVDD 1 261 159 275 145 130','T DVDD 1 275 145 281 145 130','T DVDD 1 281 145 311 175 130')
+via('MCLK',277,169)
+via('MCLK_ESP',277,151)
+trace('MCLK',1,[(288,176),(281,169),(277,169)])
+trace('MCLK',2,[(277,169),(271,169),(268,166),(229,166)])
+trace('MCLK_ESP',0,[(288,164),(288,162),(277,151)])
+trace('MCLK_ESP',2,[(277,151),(274,154),(226,154)])
+trace('A_D7',2,[(174,174),(266,174),(272,180),(279,180)])
+trace('DVDD',2,[(236,100),(278,142),(283,142),(311,170),(311,175)])
+trace('DVDD',1,[(239,159),(256,159),(273,142),(283,142),(311,170),(311,175)])
+trace('DOVDD',1,[(313,228),(310,225),(310,209),(306,205),(299,205),(296,202),(296,172),(284,160),(268,160),(259,169),(239,169)])
+remove('T USB_DP 1 459 288 366 288 130','T USB_DP 1 366 288 359 281 130','T USB_DP 1 359 281 330 281 130')
+trace('USB_DP',1,[(459,288),(386,288),(379,281),(330,281)])
+trace('REQ_D',1,[(371,298),(365,292)])
+trace('REQ_D',0,[(365,292),(329,256),(300,256)])
+trace('REQ_D',1,[(300,256),(294,262),(294,267)])
+via('REQ_D',365,292)
+via('REQ_D',300,256)
+# Réorienter C482 côté CT2, avec son autre électrode côté alimentation.
+b.FindFootprintByReference('C482').SetOrientationDegrees(180)
+shift('C482',0,0)
+label('C482',90.6,73.6,90)
+s=[l for l in s if not l.startswith(('T CT2 ','# AL2 '))]
+trace('CT2',0,[(124,159),(109,174),(109,186)])
+trace('AL2',0,[(79,121),(90,121),(101,132),(101,175),(90,186),(66,186)],180)
+via('AL2',66,186)
+trace('AL2',1,[(66,186),(66,280),(82,296),(82,332)],180)
+remove('T ESP_EN 1 40 313 72 281 130','T ESP_EN 1 72 281 72 152 130','T ESP_EN 1 72 152 117 107 130')
+trace('ESP_EN',1,[(40,313),(55,298),(55,169),(117,107)])
 with open('Implantation.csv','w') as stream:csv.writer(stream,delimiter=';',lineterminator='\n').writerows(table)
 k.SaveBoard(str(file),b)
+s=[l for l in s if not l.startswith('#')]
 Path('pistes.txt').write_text('\n'.join(s)+'\n')

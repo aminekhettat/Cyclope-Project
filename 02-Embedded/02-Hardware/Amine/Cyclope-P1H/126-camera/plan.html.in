@@ -6,7 +6,7 @@ header,section,nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}heade
 h1{font-size:clamp(21px,3vw,34px);margin:.3em 0}strong{color:#8e3100}input,select,button{font:inherit;padding:.45em;border-radius:6px;border:1px solid #668293;background:white;color:inherit}button{cursor:pointer}select{max-width:92vw}
 :focus-visible{outline:3px solid #ce5300}svg{display:block;width:100%;margin:12px auto;background:#102839;border-radius:10px}p{margin:.5em 0}article{padding:1em;background:white;border-radius:10px}h2{font-size:1.16em;margin:0}small{font-weight:650;letter-spacing:.08em}nav{margin:12px 0}
 </style>
-<header><div><small>BLIND SYSTEMS · CYCLOPE GEN3 · H126</small><h1>Repérage des composants</h1></div><strong>40 connexions ouvertes · Ne pas alimenter</strong></header>
+<header><div><small>BLIND SYSTEMS · CYCLOPE GEN3 · H126</small><h1>Repérage des composants</h1></div><strong>36 connexions ouvertes · Ne pas alimenter</strong></header>
 <nav aria-label="Recherche"><label>Filtre <input id="q" type="search" placeholder="C28, VLOGIC, AXP2101…"></label>
 <label>Repère <select id="ref"></select></label><button id="tp">Points de test</button><button id="all">Tous</button><span id="nb"></span></nav>
 <section><b id="face"></b><span>● Orange pour le composant, cercle bleu pour son repère imprimé</span></section>
