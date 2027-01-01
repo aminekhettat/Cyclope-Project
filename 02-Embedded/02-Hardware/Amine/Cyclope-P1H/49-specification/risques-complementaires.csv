@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H78-1;F1;78-autonomie/AMDEC.csv;Capacité typique assimilée au minimum ou résistance du pack négligée;Bloquant
+H78-2;F4;78-autonomie/AMDEC.csv;Durée radio sous-estimée par octets JPEG ou délai systématique de 200 ms;Bloquant
+H78-3;F5;78-autonomie/AMDEC.csv;Surconsommation du traitement JPEG et des retransmissions;Bloquant
+H78-4;F6;78-autonomie/AMDEC.csv;Dimensions cellule assimilées au pack terminé;Bloquant
+H78-5;F9;78-autonomie/AMDEC.csv;Addition de garanties de fabricants différents;Bloquant
 H77-1;F3;77-acces/AMDEC.csv;Verrou J2 partiellement fermé ou nappe de biais;Bloquant
 H77-2;F1;77-acces/AMDEC.csv;Traction sur fils ou inversion de J3;Bloquant
 H77-3;F6;77-acces/AMDEC.csv;Ouverture du capot sous traction de la pince;Bloquant
