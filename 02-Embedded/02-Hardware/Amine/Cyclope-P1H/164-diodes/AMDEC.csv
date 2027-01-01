@@ -1,0 +1,8 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F1;Dérivation de D1 ou retour de D2 trop inductif;Surtension aux broches USB du WROOM;Mesurer le résiduel aux deux entrées et le courant de retour puis qualifier selon IEC 61000-4-2 dans les deux orientations du câble;Ouvert
+F1;Plans discontinus et conversion en mode commun;Échec de programmation ou perte de liaison;Contrôler les deux orientations de J1 sur carte vierge et les formes d’onde pendant charge et capture;Ouvert
+F9;Coordonnées de D2 reprises de H161;Défaut de pose ou contact avec la coque;Contrôler les coordonnées de révision et la garde locale en CAO;Ouvert
+F3;Variation des plans près du convertisseur;Marge insuffisante aux bornes caméra;Recalculer les matrices et confirmer les tensions aval à chaud sur les trois rails;Ouvert
+F3;Courant auxiliaire concentrée sur un traducteur;Sous-tension locale malgré tension acceptable sur le module;Mesurer séparément U95 à U97 pendant ACK et vidéo puis borner le courant auxiliaire de chaque boîtier;Ouvert
+F3;Interrupteur ouvert malgré ADC amont conforme;Rail absent et injection par une entrée vidéo;Autorisation maintenue inactive tant que les trois rails aval ne sont pas vérifiés;Ouvert
+F9;Masse en pire cas supérieure à 50 g;Inconfort ou décrochement de la pince;Peser chaque sous-ensemble avec pack complet et confirmer le budget avant gel;Ouvert
