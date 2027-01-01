@@ -5,7 +5,7 @@ def lire(name):
 for link in re.findall(r'\]\(([^)]+)\)',Path('README.md').read_text()):
  if not link.startswith('https://'):assert Path(link).exists(),link
 assert len(lire('Thermique'))==128 and len(lire('Masse'))==9
-assert len(lire('Registre'))==231 and sum(r['Fonction']=='F3' for r in lire('Registre'))==121
+assert len(lire('Registre'))==232 and sum(r['Fonction']=='F3' for r in lire('Registre'))==121
 assert len(lire('../175-nappe/Correspondance'))==24
 assert len(lire('../230-fabricabilite/Ecarts'))==96
 assert '2.70381474721' in Path('../229-coincidence/Pause.txt').read_text()
@@ -25,4 +25,7 @@ c=lire('../234-partage/Commun')
 assert len(c)==500 and len(lire('../234-partage/Repartition'))==200
 assert all(abs(float(r['I_USB_A'])-float(r['I_S1_droite_A'])-float(r['I_S1_gauche_A']))<1e-7 for r in c)
 assert len(lire('../234-partage/Seuils'))==24
-print('Contrôles H230 à H234 terminés')
+q=lire('../235-coupes/Coupes')
+assert len(q)==16 and sum(r['Mode']=='Active' and float(r['Marge_A'])<0 for r in q)==6
+assert all(float(r['Marge_A'])<0 for r in q if r['Net']=='VBUS')
+print('Contrôles H230 à H235 terminés')
