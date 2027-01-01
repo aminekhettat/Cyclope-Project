@@ -3,3 +3,5 @@ F3;Chute cumulée AL1 U151 nappe et retour commun;IO sous la cible malgré amél
 F3;Interrupteur bloqué ouvert;ADC amont favorable avec sortie absente;Maintenir le verrouillage de la séquence tant que les tensions aval ne sont pas prouvées;Ouvert
 F9;Tolérance de section et raccords de largeur;Chute ou défaut de gravure;Faire confirmer gravure par couche et mesurer U1.18 à U151.1 en quatre fils sur coupon de qualification;Ouvert
 F9;Masse hors plafond;Port inconfortable;Peser les sous-ensembles et réconcilier le pack avec le plafond avant validation;Ouvert
+F3;Perte de commande IO AV ou cœur avec ALDO valides;Sorties hors plage alors que les ADC amont restent valides;Mesurer le délai entre défaut et isolement ainsi que les retours sur broches comparés aux limites constructeur;Ouvert
+F3;Source au minimum de tolérance et incertitude de mesure;Démarrage refusé avant activation;Établir la distribution réelle de tension et le budget de mesure sans réduire les seuils de sécurité;Ouvert

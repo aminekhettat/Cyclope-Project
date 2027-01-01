@@ -1,0 +1,82 @@
+dedfd404521006a771dfb12f7b51df88b85a6ec92d12529e06e660ccf60b3d83
+LTspice 26.2.1 for Windows
+Circuit: pertecore.cir
+Start Time: Fri Jan  1 20:05:28 2027
+Options:method=gear reltol=.001 numdgt=8
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+pertecore.cir
+TLV75515P_TRANS.lib
+
+io_avant: V(ji,ret)=-8.45296112316e-05 at 0.0029
+io_io: V(ji,ret)=2.71494788243 at 0.0089
+io_av: V(ji,ret)=2.71494764259 at 0.0149
+io_pret: V(ji,ret)=2.7149455233 at 0.0209
+io_debut: V(ji,ret)=2.70327400973 at 0.08515
+io_court: V(ji,ret)=2.70641928265 at 0.08525
+io_tard: V(ji,ret)=2.7066572495 at 0.08545
+io_fin: V(ji,ret)=2.70665736313 at 0.08595
+io_dvoff: V(ji,ret)=2.71494763329 at 0.0889
+io_avoff: V(ji,ret)=2.71494787952 at 0.0909
+io_repos: V(ji,ret)=-3.53477700886e-05 at 0.0939
+io_bas: MIN(V(ji,ret))=2.71493943698 FROM 0.0055 TO 0.085
+io_haut: MAX(V(ji,ret))=2.71501018929 FROM 0 TO 0.094
+io_charge: MIN(V(ji,ret))=2.7032490783 FROM 0.085 TO 0.08519
+av_avant: V(ja,ga)=-9.43838863639e-05 at 0.0029
+av_io: V(ja,ga)=-0.00012423072798 at 0.0089
+av_av: V(ja,ga)=2.71582051292 at 0.0149
+av_pret: V(ja,ga)=2.71582045589 at 0.0209
+av_debut: V(ja,ga)=2.69882235638 at 0.08515
+av_court: V(ja,ga)=2.69891753561 at 0.08525
+av_tard: V(ja,ga)=2.69890756539 at 0.08545
+av_fin: V(ja,ga)=2.69890765347 at 0.08595
+av_dvoff: V(ja,ga)=2.71582050554 at 0.0889
+av_avoff: V(ja,ga)=0.00467837055918 at 0.0909
+av_repos: V(ja,ga)=-9.41544064079e-05 at 0.0939
+av_bas: MIN(V(ja,ga))=2.71581562508 FROM 0.0115 TO 0.085
+av_haut: MAX(V(ja,ga))=2.71625903731 FROM 0 TO 0.094
+av_charge: MIN(V(ja,ga))=2.69877572449 FROM 0.085 TO 0.08519
+dv_avant: V(jd,ret)=-8.45209523633e-05 at 0.0029
+dv_io: V(jd,ret)=-0.000116243942133 at 0.0089
+dv_av: V(jd,ret)=-0.000116483616963 at 0.0149
+dv_pret: V(jd,ret)=1.50709219031 at 0.0209
+dv_debut: V(jd,ret)=1.48568322854 at 0.08515
+dv_court: V(jd,ret)=0.106010851449 at 0.08525
+dv_tard: V(jd,ret)=-5.95177605965e-05 at 0.08545
+dv_fin: V(jd,ret)=-0.000182443572959 at 0.08595
+dv_dvoff: V(jd,ret)=-0.000116322102 at 0.0889
+dv_avoff: V(jd,ret)=-0.000116075924305 at 0.0909
+dv_repos: V(jd,ret)=-8.43330543418e-05 at 0.0939
+dv_bas: MIN(V(jd,ret))=1.50709218955 FROM 0.0159 TO 0.085
+dv_haut: MAX(V(jd,ret))=1.50716250736 FROM 0 TO 0.094
+dv_charge: MIN(V(jd,ret))=1.47847553684 FROM 0.085 TO 0.08519
+adci_avant: V(adc_io,gr)=1.35793307156 at 0.0029
+adci_io: V(adc_io,gr)=1.35772443997 at 0.0089
+adci_av: V(adc_io,gr)=1.3577243233 at 0.0149
+adci_pret: V(adc_io,gr)=1.35772430363 at 0.0209
+adci_debut: V(adc_io,gr)=1.35613904244 at 0.08515
+adci_court: V(adc_io,gr)=1.35617332678 at 0.08525
+adci_tard: V(adc_io,gr)=1.35616841282 at 0.08545
+adci_fin: V(adc_io,gr)=1.35616844186 at 0.08595
+adci_dvoff: V(adc_io,gr)=1.35772432074 at 0.0889
+adci_avoff: V(adc_io,gr)=1.35772443908 at 0.0909
+adci_repos: V(adc_io,gr)=1.35793307579 at 0.0939
+adca_avant: V(adc_a,gr)=1.35792223571 at 0.0029
+adca_io: V(adc_a,gr)=1.35790784781 at 0.0089
+adca_av: V(adc_a,gr)=1.35790455267 at 0.0149
+adca_pret: V(adc_a,gr)=1.357904533 at 0.0209
+adca_debut: V(adc_a,gr)=1.35358607938 at 0.08515
+adca_court: V(adc_a,gr)=1.35362036345 at 0.08525
+adca_tard: V(adc_a,gr)=1.35361544953 at 0.08545
+adca_fin: V(adc_a,gr)=1.35361547857 at 0.08595
+adca_dvoff: V(adc_a,gr)=1.35790455011 at 0.0889
+adca_avoff: V(adc_a,gr)=1.35790784692 at 0.0909
+adca_repos: V(adc_a,gr)=1.35792223988 at 0.0939
+
+Total elapsed time: 69.250 seconds.

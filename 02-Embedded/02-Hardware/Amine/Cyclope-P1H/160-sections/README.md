@@ -1,5 +1,7 @@
 # H160 · Réduction de la chute du rail caméra AL1
 
+[Séquence et défauts · 12 transitoires et 96 contrôles ponctuels H157](Chronologie.md)
+
 **Retenir la [copie Renfort](Renfort/Cyclope.kicad_pro) pour les études électriques.** La baisse de résistance est reproductible sans substitution ni déplacement d’empreinte. La marge de capture reste insuffisante pour généraliser le choix de nappe. L’architecture et le marquage H156 sont inchangés. Identifier la copie par son dossier. Fabrication et mise sous tension restent bloquées.
 
 ## Ce qui a changé
