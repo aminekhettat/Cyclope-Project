@@ -1,5 +1,9 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H153 · VRTC relié, CHGLED encore ouvert](153-vrtc/README.md)
+
+[H152 · GPIO12 sur copie](152-gpio12/README.md)
+
 [H151 · Essai GPIO12 sur copie, H150 reste la référence](151-passage/README.md)
 
 [H150 · Distribution 3,3 V rétablie au test de largeur](150-v33/README.md)
