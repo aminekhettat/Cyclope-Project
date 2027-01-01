@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+**[H175 · Résistances de J2 et retours de masse caméra](175-nappe/README.md)**
+
 [H174 · Horloge, traducteurs et charge du bus caméra](174-horloge/README.md)
 
 **[H173 · Décision sur les alimentations et le séquencement caméra](173-decision/README.md)**
