@@ -1,0 +1,291 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-01T15:11:12+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation (règle 'Jeu GPIO13 GPIO12' isolation 0.1016 mm; réel 0.1005 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 0.1591 mm",
+                    "pos": {
+                        "x": 102.8,
+                        "y": 82.225
+                    },
+                    "uuid": "ccad134f-a574-49fc-acdc-9ac0726bdd5a"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 3.6120 mm",
+                    "pos": {
+                        "x": 102.548,
+                        "y": 81.902
+                    },
+                    "uuid": "f4160c93-3ec5-494c-a951-6d9504b83be4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (règle 'Jeu GPIO13 GPIO12' isolation 0.1016 mm; réel 0.1005 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 3.3425 mm",
+                    "pos": {
+                        "x": 102.9125,
+                        "y": 82.1125
+                    },
+                    "uuid": "3cbfecc9-7148-459f-b3af-15daa0233d3a"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 0.2249 mm",
+                    "pos": {
+                        "x": 106.16,
+                        "y": 81.902
+                    },
+                    "uuid": "df6f0581-e178-4ca6-bbcc-60f2bc61068a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (règle 'Jeu EN_CORE GPIO13' isolation 0.1016 mm; réel 0.1005 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 2.9235 mm",
+                    "pos": {
+                        "x": 103.1415,
+                        "y": 81.6915
+                    },
+                    "uuid": "929b8ce4-82b2-4db9-86de-e6d1c842113b"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 3.6120 mm",
+                    "pos": {
+                        "x": 102.548,
+                        "y": 81.902
+                    },
+                    "uuid": "f4160c93-3ec5-494c-a951-6d9504b83be4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (règle 'Jeu EN_CORE GPIO13' isolation 0.1016 mm; réel 0.1005 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 0.2326 mm",
+                    "pos": {
+                        "x": 106.065,
+                        "y": 81.6915
+                    },
+                    "uuid": "a0e666dc-d59f-43a9-90ce-8138a19d276a"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 3.6120 mm",
+                    "pos": {
+                        "x": 102.548,
+                        "y": 81.902
+                    },
+                    "uuid": "f4160c93-3ec5-494c-a951-6d9504b83be4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (règle 'Jeu EN_CORE GPIO13' isolation 0.1016 mm; réel 0.1005 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 0.0587 mm",
+                    "pos": {
+                        "x": 103.1,
+                        "y": 81.65
+                    },
+                    "uuid": "7498e0ab-e27d-43fe-a7a0-40af1997227c"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 3.6120 mm",
+                    "pos": {
+                        "x": 102.548,
+                        "y": 81.902
+                    },
+                    "uuid": "f4160c93-3ec5-494c-a951-6d9504b83be4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (règle 'Jeu GPIO13 GPIO12' isolation 0.1016 mm; réel 0.1005 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 3.3425 mm",
+                    "pos": {
+                        "x": 102.9125,
+                        "y": 82.1125
+                    },
+                    "uuid": "3cbfecc9-7148-459f-b3af-15daa0233d3a"
+                },
+                {
+                    "description": "Piste [GPIO13] sur In2.Cu, long. 3.6120 mm",
+                    "pos": {
+                        "x": 102.548,
+                        "y": 81.902
+                    },
+                    "uuid": "f4160c93-3ec5-494c-a951-6d9504b83be4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (règle 'Jeu SDA EN_CORE' isolation 0.1016 mm; réel 0.1005 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 0.2404 mm",
+                    "pos": {
+                        "x": 105.97,
+                        "y": 81.481
+                    },
+                    "uuid": "18ce031a-152b-498a-8441-16f8fd8ec4bb"
+                },
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 2.9235 mm",
+                    "pos": {
+                        "x": 103.1415,
+                        "y": 81.6915
+                    },
+                    "uuid": "929b8ce4-82b2-4db9-86de-e6d1c842113b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (règle 'Jeu SDA EN_CORE' isolation 0.1016 mm; réel 0.1005 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 2.0200 mm",
+                    "pos": {
+                        "x": 103.95,
+                        "y": 81.481
+                    },
+                    "uuid": "531de612-dc41-4000-8bfc-f10e5fdd264c"
+                },
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 2.9235 mm",
+                    "pos": {
+                        "x": 103.1415,
+                        "y": 81.6915
+                    },
+                    "uuid": "929b8ce4-82b2-4db9-86de-e6d1c842113b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (règle 'Jeu SDA EN_CORE' isolation 0.1016 mm; réel 0.1005 mm)",
+            "items": [
+                {
+                    "description": "Piste [SDA] sur In2.Cu, long. 0.2560 mm",
+                    "pos": {
+                        "x": 103.769,
+                        "y": 81.3
+                    },
+                    "uuid": "51d368b0-e728-454a-893a-323048240b2a"
+                },
+                {
+                    "description": "Piste [EN_CORE] sur In2.Cu, long. 2.9235 mm",
+                    "pos": {
+                        "x": 103.1415,
+                        "y": 81.6915
+                    },
+                    "uuid": "929b8ce4-82b2-4db9-86de-e6d1c842113b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (règle 'Jeu GPIO12 ESP_EN' isolation 0.1016 mm; réel 0.1005 mm)",
+            "items": [
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 0.1937 mm",
+                    "pos": {
+                        "x": 103.35,
+                        "y": 82.46
+                    },
+                    "uuid": "331937b1-9356-4768-8942-18928312085c"
+                },
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 3.3425 mm",
+                    "pos": {
+                        "x": 102.9125,
+                        "y": 82.1125
+                    },
+                    "uuid": "3cbfecc9-7148-459f-b3af-15daa0233d3a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (règle 'Jeu GPIO12 ESP_EN' isolation 0.1016 mm; réel 0.1005 mm)",
+            "items": [
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 2.6160 mm",
+                    "pos": {
+                        "x": 103.487,
+                        "y": 82.323
+                    },
+                    "uuid": "3bcbc7b5-830b-4849-8deb-a76a9852a85a"
+                },
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 3.3425 mm",
+                    "pos": {
+                        "x": 102.9125,
+                        "y": 82.1125
+                    },
+                    "uuid": "3cbfecc9-7148-459f-b3af-15daa0233d3a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (règle 'Jeu GPIO12 ESP_EN' isolation 0.1016 mm; réel 0.1005 mm)",
+            "items": [
+                {
+                    "description": "Piste [GPIO12] sur In2.Cu, long. 3.3425 mm",
+                    "pos": {
+                        "x": 102.9125,
+                        "y": 82.1125
+                    },
+                    "uuid": "3cbfecc9-7148-459f-b3af-15daa0233d3a"
+                },
+                {
+                    "description": "Piste [ESP_EN] sur In2.Cu, long. 0.2786 mm",
+                    "pos": {
+                        "x": 106.103,
+                        "y": 82.323
+                    },
+                    "uuid": "d404b7e0-299c-4dd0-89af-5cb8404ca161"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}
