@@ -1,0 +1,4 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;Retour local U153 différent de J2.10;Erreur sur la tension réellement délivrée au cœur;Mesurer U153.5 contre U153.2 et broche cœur contre masse au module simultanément;Ouvert
+F3;Concentration de charge sur une branche DOVDD;Alimentation logique insuffisante malgré lecture amont correcte;Sonder VCCA contre GND local sur U95 à U97 puis VCC de U109 et U161 pendant commutations;Ouvert
+F3;Résistance de retour commune dans J2 et nappe;Chute IO induite par courant du cœur;Établir la matrice de résistances par injection séparée et simultanée sur coupon hors module;Ouvert
