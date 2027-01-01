@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H166 · Injection possible vers V33 hors alimentation](166-retour-adc/README.md)
+
 [H165 · Diagnostic ADC et proposition de ponts sur copie](165-adc/README.md)
 
 [H164 · Renfort des protections et budget caméra](164-diodes/README.md)

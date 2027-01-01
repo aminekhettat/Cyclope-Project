@@ -1,0 +1,4 @@
+Fonction;Mode;Effet;Prévention;Vérification;État
+F3;V33 absent avec AL1 ou AL2 présent;Entrée ADC polarisée hors alimentation;Garantir l’ordre matériel des rails avant firmware et au redémarrage;Obtenir les limites d’injection écrites et vérifier GPIO2 et GPIO3 relativement à U4.2;Ouvert
+F3;Sortie caméra non alimentée malgré tension amont présente;Commande vidéo intempestive;Interdire l’armement en absence de confirmation indépendante des trois sorties;Injecter sur charge fictive les ouvertures et les courts-circuits de chaque sortie;Ouvert
+F7;Décharge incomplète du domaine WROOM;Reset ou sortie de veille incertains;Démontrer que le PMIC ne maintient pas les sources de retour après chute de V33;Observer simultanément CHIP_PU V33 AL1 AL2 et le bouton lors des réinitialisations et retraits de câble;Ouvert
