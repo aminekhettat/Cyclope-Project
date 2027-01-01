@@ -46,3 +46,20 @@ Le [tableau des huit cartes](Profils.csv) contient les empreintes exactes des PC
 Le [contrôle de pose](Assemblage.csv) utilise l’export local KiCad 9.0.8 en millimètres, sur les deux faces avec exclusion DNP. Les huit cartes donnent les 135 références CMS de la nomenclature, aucune en trop, sans R33 ni les 30 points de test. [Écarts des centroïdes](Pose.csv). Les faces et les rotations de l’export ne changent pas. La coordonnée Y est signée selon la convention de l’export. Aucune validation des rotations de la machine de pose ou du stock fournisseur. Les fichiers de pose temporaires ont été supprimés par le lanceur.
 
 La [mesure du masque](Masque.csv) reproduit H230 sur les 168 textes. Le repère C19 passe de 0,150666 mm par rapport à C17.2 à 0,143661 mm par rapport à C17.1 sur H237-B et D. Ces deux copies ont 74 textes sous 0,150 mm contre 73 pour les six autres. Leur DRC initial identique ne garantit donc pas la même marge d’assemblage. Le minimum général reste 0,073232 mm. Reproduire par `python3 cpu.py assemblage python3 assemblage.py`. Aucun module fournisseur utilisé.
+
+## Comparaison électrique à excitation identique
+
+Les [68 empreintes de cuivre](Cuivres.csv) identifient les réseaux réutilisables de H232 après remplissage. Pour les géométries modifiées, 16 matrices ont été recalculées sur A et 8 sur B pour les deux hypothèses de fabrication. Les [160 résultats](Phases.csv) couvrent quatre phases de Capture_TX sur **200 ms**, cinq tensions par phase, quatre cartes et deux hypothèses. Le premier contrôle confondait le nombre de résultats et la durée. Il vérifie désormais les deux séparément. Température du cuivre imposée à 70 °C. Les maxima incluent le retour de masse commun et peuvent survenir à des phases différentes.
+
+| Copie | Pertes cuivre J / P (mW) | Chute VSYS J / P (mV) | Chute WROOM J / P (mV) | Chute DOVDD J / P (mV) |
+|---|---:|---:|---:|---:|
+| H227 | 8,998 / 5,862 | 46,502 / 39,649 | 44,485 / 24,161 | 8,585 / 8,575 |
+| A | 9,005 / 5,865 | 46,471 / 39,618 | 44,652 / 24,239 | 8,581 / 8,571 |
+| B | 9,000 / 5,863 | 46,502 / 39,649 | 44,485 / 24,161 | 8,583 / 8,572 |
+| C | 8,998 / 5,862 | 46,502 / 39,649 | 44,485 / 24,161 | 8,585 / 8,575 |
+
+La [synthèse](Comparaison.csv) chiffre séparément la paire LX à 4,937 mΩ et 8,230 mW au courant efficace de calcul. Les [boucles](Boucles.csv) reprennent les hypothèses H233 avec mutuelles. A réduit la boucle de sortie de 3,722 à 3,709 nH au prix de 0,166 mV de chute supplémentaire au WROOM sur J. B gagne moins de 0,001 nH sur la radio. C reproduit exactement les valeurs électriques retenues de H227. Les écarts de pertes restent sous 7 µW. Ils ne démontrent aucun gain de température peau ou cellule. La boucle IO reste à 20,071 nH dans le modèle. Aucun changement ne justifie de réviser la marge caméra H236, calculée avec une excitation différente.
+
+**Décision** — conserver les trois copies pour traçabilité et H227 comme référence. Les deux diagnostics Druid évités sur A et B ne compensent pas la perte de surface de masse et ne résolvent aucun des 96 écarts initiaux.
+
+Sous jetable.py à priorité basse, exécuter `bash extraction.sh`, puis `python3 cpu.py boucles-A python3 boucles.py A` et les équivalents B et C. Terminer par `python3 cpu.py comparaison python3 comparer.py`. [Surveillance CPU](ChargeCPU.csv).

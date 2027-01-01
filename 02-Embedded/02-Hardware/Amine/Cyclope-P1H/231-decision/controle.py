@@ -39,4 +39,17 @@ assert len(p)==8 and all(int(t['Projet'])==96 and t['ERC']==t['Ouverts']==t['Par
 assert all((int(t['JLCPCB']),int(t['PCBWay']))==((964,730) if t['Copie'] in ['A','B'] else (966,732)) for t in p)
 assert len(lire('../238-druid/Anneaux'))==69
 assert all(t['Parties_In1']=='1' for t in lire('../238-druid/Audit'))
+a=lire('../238-druid/Assemblage')
+assert len(a)==8 and {t['Carte'] for t in a}=={t['Copie'] for t in p}
+assert all(t['CMS']==t['Positions']=='135' and not (t['Absents'] or t['En_trop']) for t in a)
+assert all(int(t['Sous150um'])==(74 if t['Carte'] in ('H237-B','H237-D') else 73) for t in a)
+assert len(lire('../238-druid/Boucles'))==4 and len(lire('../238-druid/Comparaison'))==8
+f=lire('../238-druid/Phases')
+assert len(f)==160
+for carte in ('H227','A','B','C'):
+ for fab in ('J','P'):
+  for net in ('VSYS','AVDD','DVDD','DOVDD','V33'):
+   lot=[v for v in f if (v['Carte'],v['Fab'],v['Net'])==(carte,fab,net)]
+   assert len({v['Phase'] for v in lot})==4 and sum(float(v['Duree_ms']) for v in lot)==200
+   assert all(abs(float(v['Aller_mV'])+float(v['Retour_mV'])-float(v['Somme_mV']))<2e-8 for v in lot)
 print('Contrôles H230 à H238 terminés')
