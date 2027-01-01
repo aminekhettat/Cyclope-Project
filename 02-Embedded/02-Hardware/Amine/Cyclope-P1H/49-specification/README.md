@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H144 · R112](../144-r112/README.md)** · 7 ouvertures, passage de bord expérimental sur In1.
+
 **[H143 · ARM38](../143-arm/README.md)** · 8 ouvertures, R112.1 isolée.
 
 **[H142 · CLR2_N](../142-clr2/README.md)** · 9 ouvertures, U601.13 reliée à U110.4.

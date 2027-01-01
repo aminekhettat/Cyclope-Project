@@ -1,0 +1,166 @@
+LTspice 26.2.1 for Windows
+Circuit: Z:\home\akhettat\Documents\Projects\Cyclope-BG\02-Embedded\02-Hardware\Amine\Cyclope-P1H\143-arm\armH143.cir
+Start Time: Fri Jan  1 12:24:12 2027
+Options:plotwinsize=0 reltol=0.00001
+
+.step cm=1e-13 cl=5e-12 tf=5e-10
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 1e-05
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=5e-13 cl=5e-12 tf=5e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-12 cl=5e-12 tf=5e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-12 cl=5e-12 tf=5e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-13 cl=1e-11 tf=5e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=5e-13 cl=1e-11 tf=5e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-12 cl=1e-11 tf=5e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-12 cl=1e-11 tf=5e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-13 cl=2e-11 tf=5e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=5e-13 cl=2e-11 tf=5e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-12 cl=2e-11 tf=5e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-12 cl=2e-11 tf=5e-10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-13 cl=5e-12 tf=5e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=5e-13 cl=5e-12 tf=5e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-12 cl=5e-12 tf=5e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-12 cl=5e-12 tf=5e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-13 cl=1e-11 tf=5e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=5e-13 cl=1e-11 tf=5e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-12 cl=1e-11 tf=5e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-12 cl=1e-11 tf=5e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-13 cl=2e-11 tf=5e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=5e-13 cl=2e-11 tf=5e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=1e-12 cl=2e-11 tf=5e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step cm=2e-12 cl=2e-11 tf=5e-09
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+Z:\home\akhettat\Documents\Projects\Cyclope-BG\02-Embedded\02-Hardware\Amine\Cyclope-P1H\143-arm\armH143.cir
+
+
+Measurement: peak
+  step	MAX(V(arm))	FROM	TO
+     1	0.0640357062221	2e-09	1e-08
+     2	0.297117352486	2e-09	1e-08
+     3	0.545152902603	2e-09	1e-08
+     4	0.935728907585	2e-09	1e-08
+     5	0.0325017981231	2e-09	1e-08
+     6	0.156349495053	2e-09	1e-08
+     7	0.298554003239	2e-09	1e-08
+     8	0.547569274902	2e-09	1e-08
+     9	0.0163745395839	2e-09	1e-08
+    10	0.080279327929	2e-09	1e-08
+    11	0.156745493412	2e-09	1e-08
+    12	0.299275845289	2e-09	1e-08
+    13	0.0584030263126	2e-09	1e-08
+    14	0.272770106792	2e-09	1e-08
+    15	0.503999650478	2e-09	1e-08
+    16	0.87470728159	2e-09	1e-08
+    17	0.0310113951564	2e-09	1e-08
+    18	0.149444416165	2e-09	1e-08
+    19	0.285949826241	2e-09	1e-08
+    20	0.526325345039	2e-09	1e-08
+    21	0.0159910004586	2e-09	1e-08
+    22	0.078435048461	2e-09	1e-08
+    23	0.153228908777	2e-09	1e-08
+    24	0.292862147093	2e-09	1e-08
+
+Measurement: late
+  step	V(arm)	at
+     1	0.0020495851814	8.5e-08
+     2	0.0122146608657	8.5e-08
+     3	0.0292398870269	8.5e-08
+     4	0.0762278264504	8.5e-08
+     5	0.00571649353862	8.5e-08
+     6	0.0293813804012	8.5e-08
+     7	0.0605340542299	8.5e-08
+     8	0.126814192919	8.5e-08
+     9	0.00683758458931	8.5e-08
+    10	0.034098687224	8.5e-08
+    11	0.0679489835009	8.5e-08
+    12	0.134759711057	8.5e-08
+    13	0.00225533640717	8.5e-08
+    14	0.0133460518881	8.5e-08
+    15	0.0317095337589	8.5e-08
+    16	0.0817011684536	8.5e-08
+    17	0.00599671399308	8.5e-08
+    18	0.0307649877743	8.5e-08
+    19	0.0632510823074	8.5e-08
+    20	0.132018323728	8.5e-08
+    21	0.00700320026131	8.5e-08
+    22	0.0349082191629	8.5e-08
+    23	0.0695231271903	8.5e-08
+    24	0.137737531492	8.5e-08
+
+Total elapsed time: 7.287 seconds.

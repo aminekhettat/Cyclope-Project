@@ -5,6 +5,7 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
+ 'H144':('144-r112','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Liaisons.csv','TrajetsRUN.csv','Retours.csv','Branche.csv','armH144.log','armH144.cir','TransitoiresARM.csv','armH143.log','armH143.cir','TransitoiresMR.csv','clrH142.log','clrH142.cir','Proximite.csv','Voisinage.csv','Pont.csv','ViasV33.csv','Video.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv','Charge.csv','SCCB.csv','sccbH138.cir','sccbH138.log'),
  'H143':('143-arm','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Liaisons.csv','TrajetsRUN.csv','TransitoiresARM.csv','armH143.log','armH143.cir','TransitoiresMR.csv','clrH142.log','clrH142.cir','Proximite.csv','Voisinage.csv','Pont.csv','ViasV33.csv','Video.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv','Charge.csv','SCCB.csv','sccbH138.cir','sccbH138.log'),
  'H142':('142-clr2','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Liaisons.csv','TrajetsRUN.csv','TransitoiresMR.csv','clrH142.log','clrH142.cir','Proximite.csv','Voisinage.csv','Pont.csv','ViasV33.csv','Video.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv','Charge.csv','SCCB.csv','sccbH138.cir','sccbH138.log'),
  'H141':('141-run','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Liaisons.csv','TrajetsRUN.csv','Proximite.csv','Voisinage.csv','Pont.csv','ViasV33.csv','Video.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv','Charge.csv','SCCB.csv','sccbH138.cir','sccbH138.log'),
@@ -183,6 +184,7 @@ for n in range(1,19):
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H141'
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H142'
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H143'
+ if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H144'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]
 for label,(folder,*files) in mapping.items():
