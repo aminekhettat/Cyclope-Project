@@ -1,0 +1,3 @@
+# H73 · F2 F3 F5 F6 F7 F9 F18
+
+Avant toute modification, vérifier si U301, U321 et U601 et leurs trois découplages peuvent être regroupés pour occuper moins de place sur les contours H72 avec U4 WROOM imposé. Préserver les voies indépendantes de coupure, les commandes actives à zéro, les trois ADC amont, les sécurités aval, les repères et les points de test. Vérifier la détection au capteur et à J2 en intégrant les pertes H64, y compris à vide et sur transitoire. Refuser toute perte de service non détectée ou reprise automatique. Comparer à périmètre commun. L’hypothèse de programmation en usine reste à arbitrer.
