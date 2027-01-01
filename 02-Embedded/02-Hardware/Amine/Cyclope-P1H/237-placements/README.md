@@ -24,3 +24,23 @@ Les [longueurs](Reseaux.csv) somment les axes des segments, y compris les portio
 - La [classification H230](../230-fabricabilite/README.md) des mêmes 96 écarts reste applicable. Les 34 jeux internes sous le seuil normal PCBWay en 35 µm imposent confirmation ou correction. Les jeux de sérigraphie au vernis, la découpe et les tolérances finies s’évaluent séparément. Les exports ne constituent pas un profil DRC fournisseur.
 
 Sous jetable.py à priorité basse et avec les dépendances H232, lancer `python3 cpu.py inventaire python3 inventaire.py`, `bash suite.sh H227 A B C D` puis `python3 cpu.py controles python3 verifier.py`. Les copies ne changent aucune règle de H227.
+
+## Verdict électrique
+
+**Conserver H227.** La copie D diminue l’inductance estimée de la boucle d’entrée de 8,2 %, avec une hausse de résistance des deux branches LX de 1,0 %. Le changement de placement de la caméra n’apporte pas la marge de tension manquante. Aucun gain de perçage. La copie C raccourcit seulement une dérivation de commande.
+
+| Carte | Entrée U3, nH | Boucle L1, nH | AV / cœur, nH | VSYS au buck, chute max. mV | Perte cuivre des réseaux, mW | LX sur plateau, mW |
+|---|---:|---:|---:|---:|---:|---:|
+| H227 | 5,326 | 2,938 | 4,996 / 12,829 | 46,502 | 8,998 | 8,230 |
+| A | 4,889 | 2,891 | 4,996 / 12,829 | 46,146 | 8,982 | 8,313 |
+| B | 5,326 | 2,938 | 4,934 / 12,789 | 46,502 | 8,998 | 8,230 |
+| C | 5,326 | 2,938 | 4,996 / 12,829 | 46,502 | 8,998 | 8,230 |
+| D | 4,889 | 2,891 | 4,934 / 12,789 | 46,146 | 8,982 | 8,313 |
+
+Les [phases](Phases.csv) rejouent les courants simultanés du cycle Capture_TX sur 200 ms à 3,70 V et 70 °C cuivre pour comparer la géométrie seule. Les pertes somment les puissances signées de tous les ports de chaque réseau. L’essai LX à 1,291 A efficaces sur 100 µs provient d’un autre régime et reste séparé. Le tableau montre J. [Résultats J et P](Comparaison.csv). Pour P, le gain de D sur VSYS vaut 0,352 mV. Une variation de moins de 0,1 mW ne permet pas de déduire une amélioration de température peau ou batterie. Les [alertes thermiques H231](../231-decision/README.md) et les [coupes H235](../235-coupes/README.md) restent applicables.
+
+Les [boucles](Boucles.csv) reprennent la méthode H233. En demi-capacité sur front de 5 ns, le pic estimé à l’entrée U3 passe de 718 à 663 mV pour un budget de 50 mV. À 50 ns il passe de 134 à 138 mV. Le gain dépend donc du front et des mutuelles. Les trajets radio et XCLK ne changent pas. Les pistes DVP, SCCB et USB restent en place, avec les mêmes transitions. Cela ne démontre ni les marges temporelles ni les niveaux à la caméra. Le déplacement des retours de C17 et C18 influe sur le plan commun. Mesurer la tension et le rebond de masse au connecteur et au capteur. Vérifier aussi les cotes, la programmation de pose et les jeux de marquage avant toute reprise. Le nombre de composants et les faces restent inchangés.
+
+Le [contrôle du cuivre](Cuivres.csv) compare les polygones normalisés de chaque couche et les pastilles. Les matrices identiques réutilisent H232 ou la première copie correspondante. Les différences ont déclenché 16 extractions pour les deux hypothèses de cuivre. Le [journal](ChargeCPU.csv) trace les reprises et les suspensions. Après le premier lot, le lien temporaire des dépendances a bloqué le nettoyage jetable. Le répertoire propre à ce lot a été vérifié et nettoyé. La reproduction utilise une copie des dépendances.
+
+Pour chaque lettre, utiliser `python3 cpu.py boucles-A python3 boucles.py A` en remplaçant A par la lettre voulue. Puis `bash extraction.sh` et `python3 cpu.py comparaison python3 comparer.py`. Les tests des profils Druid sont traités à part dans H238.
