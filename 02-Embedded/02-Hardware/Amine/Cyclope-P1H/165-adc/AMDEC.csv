@@ -1,0 +1,7 @@
+Fonction;Mode de défaillance;Effet;Détection et réduction;État
+F3;ADC à un niveau intermédiaire pendant CHIP_PU;Démarrage perturbé;Vérifier GPIO2 et GPIO3 au démarrage à froid et à chaud y compris si AL1 ou AL2 reste active;Ouvert
+F3;Tolérances de pont et d’ADC dépassant la garde;Tension invalide acceptée;Utiliser le rapport de nomenclature réel et une mesure par intervalle qualifiée par carte et en température;Ouvert
+F3;Autorisation sur la seule tension amont;Injection par les entrées de la caméra en absence d’un rail;Maintenir les trois contrôles indépendants en aval et l’inhibition en cas de perte;Ouvert
+F3;Filtrage masquant une coupure;Réaction tardive ou tension initiale erronée;Mesurer le temps d’établissement et la décharge puis qualifier séparément une voie rapide;Ouvert
+F1;JTAG externe activé sur GPIO39 à GPIO42;Conflit avec trois commandes caméra et BTN3;Vérifier le profil de production et le débogage USB sur carte vierge sans changer les eFuses;Ouvert
+F9;Confusion de rapport H164 et H165;Conversion erronée et diagnostic incohérent;Lier la configuration de banc à la révision physique et interdire le fonctionnement si elle est inconnue;Ouvert

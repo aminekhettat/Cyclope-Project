@@ -1,0 +1,382 @@
+H165 ponts ADC - front et reset a rail deja etabli
+.options numdgt=10 plotwinsize=0 method=gear reltol=1e-6
+.tran 0 12m 0 1u
+Vactif000 uactif000 0 2.716
+Rhactif000 uactif000 aactif000 10100.0
+Rbactif000 aactif000 0 9900.0
+Cactif000 aactif000 0 10p
+.meas tran wactif000 MAX V(aactif000) FROM 0 TO 5m
+.meas tran factif000 FIND V(aactif000) AT 12m
+.meas tran sactif000 FIND V(aactif000) AT 0.7m
+Vactif001 uactif001 0 2.716
+Rhactif001 uactif001 aactif001 10100.0
+Rbactif001 aactif001 0 9900.0
+Cactif001 aactif001 0 100n
+.meas tran wactif001 MAX V(aactif001) FROM 0 TO 5m
+.meas tran factif001 FIND V(aactif001) AT 12m
+.meas tran sactif001 FIND V(aactif001) AT 0.7m
+Vactif010 uactif010 0 2.716
+Rhactif010 uactif010 aactif010 10000
+Rbactif010 aactif010 0 10000
+Cactif010 aactif010 0 10p
+.meas tran wactif010 MAX V(aactif010) FROM 0 TO 5m
+.meas tran factif010 FIND V(aactif010) AT 12m
+.meas tran sactif010 FIND V(aactif010) AT 0.7m
+Vactif011 uactif011 0 2.716
+Rhactif011 uactif011 aactif011 10000
+Rbactif011 aactif011 0 10000
+Cactif011 aactif011 0 100n
+.meas tran wactif011 MAX V(aactif011) FROM 0 TO 5m
+.meas tran factif011 FIND V(aactif011) AT 12m
+.meas tran sactif011 FIND V(aactif011) AT 0.7m
+Vactif020 uactif020 0 2.716
+Rhactif020 uactif020 aactif020 9900.0
+Rbactif020 aactif020 0 10100.0
+Cactif020 aactif020 0 10p
+.meas tran wactif020 MAX V(aactif020) FROM 0 TO 5m
+.meas tran factif020 FIND V(aactif020) AT 12m
+.meas tran sactif020 FIND V(aactif020) AT 0.7m
+Vactif021 uactif021 0 2.716
+Rhactif021 uactif021 aactif021 9900.0
+Rbactif021 aactif021 0 10100.0
+Cactif021 aactif021 0 100n
+.meas tran wactif021 MAX V(aactif021) FROM 0 TO 5m
+.meas tran factif021 FIND V(aactif021) AT 12m
+.meas tran sactif021 FIND V(aactif021) AT 0.7m
+Vactif100 uactif100 0 2.8
+Rhactif100 uactif100 aactif100 10100.0
+Rbactif100 aactif100 0 9900.0
+Cactif100 aactif100 0 10p
+.meas tran wactif100 MAX V(aactif100) FROM 0 TO 5m
+.meas tran factif100 FIND V(aactif100) AT 12m
+.meas tran sactif100 FIND V(aactif100) AT 0.7m
+Vactif101 uactif101 0 2.8
+Rhactif101 uactif101 aactif101 10100.0
+Rbactif101 aactif101 0 9900.0
+Cactif101 aactif101 0 100n
+.meas tran wactif101 MAX V(aactif101) FROM 0 TO 5m
+.meas tran factif101 FIND V(aactif101) AT 12m
+.meas tran sactif101 FIND V(aactif101) AT 0.7m
+Vactif110 uactif110 0 2.8
+Rhactif110 uactif110 aactif110 10000
+Rbactif110 aactif110 0 10000
+Cactif110 aactif110 0 10p
+.meas tran wactif110 MAX V(aactif110) FROM 0 TO 5m
+.meas tran factif110 FIND V(aactif110) AT 12m
+.meas tran sactif110 FIND V(aactif110) AT 0.7m
+Vactif111 uactif111 0 2.8
+Rhactif111 uactif111 aactif111 10000
+Rbactif111 aactif111 0 10000
+Cactif111 aactif111 0 100n
+.meas tran wactif111 MAX V(aactif111) FROM 0 TO 5m
+.meas tran factif111 FIND V(aactif111) AT 12m
+.meas tran sactif111 FIND V(aactif111) AT 0.7m
+Vactif120 uactif120 0 2.8
+Rhactif120 uactif120 aactif120 9900.0
+Rbactif120 aactif120 0 10100.0
+Cactif120 aactif120 0 10p
+.meas tran wactif120 MAX V(aactif120) FROM 0 TO 5m
+.meas tran factif120 FIND V(aactif120) AT 12m
+.meas tran sactif120 FIND V(aactif120) AT 0.7m
+Vactif121 uactif121 0 2.8
+Rhactif121 uactif121 aactif121 9900.0
+Rbactif121 aactif121 0 10100.0
+Cactif121 aactif121 0 100n
+.meas tran wactif121 MAX V(aactif121) FROM 0 TO 5m
+.meas tran factif121 FIND V(aactif121) AT 12m
+.meas tran sactif121 FIND V(aactif121) AT 0.7m
+Vactif200 uactif200 0 2.884
+Rhactif200 uactif200 aactif200 10100.0
+Rbactif200 aactif200 0 9900.0
+Cactif200 aactif200 0 10p
+.meas tran wactif200 MAX V(aactif200) FROM 0 TO 5m
+.meas tran factif200 FIND V(aactif200) AT 12m
+.meas tran sactif200 FIND V(aactif200) AT 0.7m
+Vactif201 uactif201 0 2.884
+Rhactif201 uactif201 aactif201 10100.0
+Rbactif201 aactif201 0 9900.0
+Cactif201 aactif201 0 100n
+.meas tran wactif201 MAX V(aactif201) FROM 0 TO 5m
+.meas tran factif201 FIND V(aactif201) AT 12m
+.meas tran sactif201 FIND V(aactif201) AT 0.7m
+Vactif210 uactif210 0 2.884
+Rhactif210 uactif210 aactif210 10000
+Rbactif210 aactif210 0 10000
+Cactif210 aactif210 0 10p
+.meas tran wactif210 MAX V(aactif210) FROM 0 TO 5m
+.meas tran factif210 FIND V(aactif210) AT 12m
+.meas tran sactif210 FIND V(aactif210) AT 0.7m
+Vactif211 uactif211 0 2.884
+Rhactif211 uactif211 aactif211 10000
+Rbactif211 aactif211 0 10000
+Cactif211 aactif211 0 100n
+.meas tran wactif211 MAX V(aactif211) FROM 0 TO 5m
+.meas tran factif211 FIND V(aactif211) AT 12m
+.meas tran sactif211 FIND V(aactif211) AT 0.7m
+Vactif220 uactif220 0 2.884
+Rhactif220 uactif220 aactif220 9900.0
+Rbactif220 aactif220 0 10100.0
+Cactif220 aactif220 0 10p
+.meas tran wactif220 MAX V(aactif220) FROM 0 TO 5m
+.meas tran factif220 FIND V(aactif220) AT 12m
+.meas tran sactif220 FIND V(aactif220) AT 0.7m
+Vactif221 uactif221 0 2.884
+Rhactif221 uactif221 aactif221 9900.0
+Rbactif221 aactif221 0 10100.0
+Cactif221 aactif221 0 100n
+.meas tran wactif221 MAX V(aactif221) FROM 0 TO 5m
+.meas tran factif221 FIND V(aactif221) AT 12m
+.meas tran sactif221 FIND V(aactif221) AT 0.7m
+Vtot000 utot000 0 PWL(0 0 1m 0 1.2m 2.716)
+Rhtot000 utot000 atot000 10100.0
+Rbtot000 atot000 0 9900.0
+Ctot000 atot000 0 10p
+.meas tran wtot000 MAX V(atot000) FROM 0 TO 5m
+.meas tran ftot000 FIND V(atot000) AT 12m
+.meas tran stot000 FIND V(atot000) AT 1.7m
+Vtot001 utot001 0 PWL(0 0 1m 0 1.2m 2.716)
+Rhtot001 utot001 atot001 10100.0
+Rbtot001 atot001 0 9900.0
+Ctot001 atot001 0 100n
+.meas tran wtot001 MAX V(atot001) FROM 0 TO 5m
+.meas tran ftot001 FIND V(atot001) AT 12m
+.meas tran stot001 FIND V(atot001) AT 1.7m
+Vtot010 utot010 0 PWL(0 0 1m 0 1.2m 2.716)
+Rhtot010 utot010 atot010 10000
+Rbtot010 atot010 0 10000
+Ctot010 atot010 0 10p
+.meas tran wtot010 MAX V(atot010) FROM 0 TO 5m
+.meas tran ftot010 FIND V(atot010) AT 12m
+.meas tran stot010 FIND V(atot010) AT 1.7m
+Vtot011 utot011 0 PWL(0 0 1m 0 1.2m 2.716)
+Rhtot011 utot011 atot011 10000
+Rbtot011 atot011 0 10000
+Ctot011 atot011 0 100n
+.meas tran wtot011 MAX V(atot011) FROM 0 TO 5m
+.meas tran ftot011 FIND V(atot011) AT 12m
+.meas tran stot011 FIND V(atot011) AT 1.7m
+Vtot020 utot020 0 PWL(0 0 1m 0 1.2m 2.716)
+Rhtot020 utot020 atot020 9900.0
+Rbtot020 atot020 0 10100.0
+Ctot020 atot020 0 10p
+.meas tran wtot020 MAX V(atot020) FROM 0 TO 5m
+.meas tran ftot020 FIND V(atot020) AT 12m
+.meas tran stot020 FIND V(atot020) AT 1.7m
+Vtot021 utot021 0 PWL(0 0 1m 0 1.2m 2.716)
+Rhtot021 utot021 atot021 9900.0
+Rbtot021 atot021 0 10100.0
+Ctot021 atot021 0 100n
+.meas tran wtot021 MAX V(atot021) FROM 0 TO 5m
+.meas tran ftot021 FIND V(atot021) AT 12m
+.meas tran stot021 FIND V(atot021) AT 1.7m
+Vtot100 utot100 0 PWL(0 0 1m 0 1.2m 2.8)
+Rhtot100 utot100 atot100 10100.0
+Rbtot100 atot100 0 9900.0
+Ctot100 atot100 0 10p
+.meas tran wtot100 MAX V(atot100) FROM 0 TO 5m
+.meas tran ftot100 FIND V(atot100) AT 12m
+.meas tran stot100 FIND V(atot100) AT 1.7m
+Vtot101 utot101 0 PWL(0 0 1m 0 1.2m 2.8)
+Rhtot101 utot101 atot101 10100.0
+Rbtot101 atot101 0 9900.0
+Ctot101 atot101 0 100n
+.meas tran wtot101 MAX V(atot101) FROM 0 TO 5m
+.meas tran ftot101 FIND V(atot101) AT 12m
+.meas tran stot101 FIND V(atot101) AT 1.7m
+Vtot110 utot110 0 PWL(0 0 1m 0 1.2m 2.8)
+Rhtot110 utot110 atot110 10000
+Rbtot110 atot110 0 10000
+Ctot110 atot110 0 10p
+.meas tran wtot110 MAX V(atot110) FROM 0 TO 5m
+.meas tran ftot110 FIND V(atot110) AT 12m
+.meas tran stot110 FIND V(atot110) AT 1.7m
+Vtot111 utot111 0 PWL(0 0 1m 0 1.2m 2.8)
+Rhtot111 utot111 atot111 10000
+Rbtot111 atot111 0 10000
+Ctot111 atot111 0 100n
+.meas tran wtot111 MAX V(atot111) FROM 0 TO 5m
+.meas tran ftot111 FIND V(atot111) AT 12m
+.meas tran stot111 FIND V(atot111) AT 1.7m
+Vtot120 utot120 0 PWL(0 0 1m 0 1.2m 2.8)
+Rhtot120 utot120 atot120 9900.0
+Rbtot120 atot120 0 10100.0
+Ctot120 atot120 0 10p
+.meas tran wtot120 MAX V(atot120) FROM 0 TO 5m
+.meas tran ftot120 FIND V(atot120) AT 12m
+.meas tran stot120 FIND V(atot120) AT 1.7m
+Vtot121 utot121 0 PWL(0 0 1m 0 1.2m 2.8)
+Rhtot121 utot121 atot121 9900.0
+Rbtot121 atot121 0 10100.0
+Ctot121 atot121 0 100n
+.meas tran wtot121 MAX V(atot121) FROM 0 TO 5m
+.meas tran ftot121 FIND V(atot121) AT 12m
+.meas tran stot121 FIND V(atot121) AT 1.7m
+Vtot200 utot200 0 PWL(0 0 1m 0 1.2m 2.884)
+Rhtot200 utot200 atot200 10100.0
+Rbtot200 atot200 0 9900.0
+Ctot200 atot200 0 10p
+.meas tran wtot200 MAX V(atot200) FROM 0 TO 5m
+.meas tran ftot200 FIND V(atot200) AT 12m
+.meas tran stot200 FIND V(atot200) AT 1.7m
+Vtot201 utot201 0 PWL(0 0 1m 0 1.2m 2.884)
+Rhtot201 utot201 atot201 10100.0
+Rbtot201 atot201 0 9900.0
+Ctot201 atot201 0 100n
+.meas tran wtot201 MAX V(atot201) FROM 0 TO 5m
+.meas tran ftot201 FIND V(atot201) AT 12m
+.meas tran stot201 FIND V(atot201) AT 1.7m
+Vtot210 utot210 0 PWL(0 0 1m 0 1.2m 2.884)
+Rhtot210 utot210 atot210 10000
+Rbtot210 atot210 0 10000
+Ctot210 atot210 0 10p
+.meas tran wtot210 MAX V(atot210) FROM 0 TO 5m
+.meas tran ftot210 FIND V(atot210) AT 12m
+.meas tran stot210 FIND V(atot210) AT 1.7m
+Vtot211 utot211 0 PWL(0 0 1m 0 1.2m 2.884)
+Rhtot211 utot211 atot211 10000
+Rbtot211 atot211 0 10000
+Ctot211 atot211 0 100n
+.meas tran wtot211 MAX V(atot211) FROM 0 TO 5m
+.meas tran ftot211 FIND V(atot211) AT 12m
+.meas tran stot211 FIND V(atot211) AT 1.7m
+Vtot220 utot220 0 PWL(0 0 1m 0 1.2m 2.884)
+Rhtot220 utot220 atot220 9900.0
+Rbtot220 atot220 0 10100.0
+Ctot220 atot220 0 10p
+.meas tran wtot220 MAX V(atot220) FROM 0 TO 5m
+.meas tran ftot220 FIND V(atot220) AT 12m
+.meas tran stot220 FIND V(atot220) AT 1.7m
+Vtot221 utot221 0 PWL(0 0 1m 0 1.2m 2.884)
+Rhtot221 utot221 atot221 9900.0
+Rbtot221 atot221 0 10100.0
+Ctot221 atot221 0 100n
+.meas tran wtot221 MAX V(atot221) FROM 0 TO 5m
+.meas tran ftot221 FIND V(atot221) AT 12m
+.meas tran stot221 FIND V(atot221) AT 1.7m
+Vdiffere000 udiffere000 0 PWL(0 0 7m 0 7.2m 2.716)
+Rhdiffere000 udiffere000 adiffere000 10100.0
+Rbdiffere000 adiffere000 0 9900.0
+Cdiffere000 adiffere000 0 10p
+.meas tran wdiffere000 MAX V(adiffere000) FROM 0 TO 5m
+.meas tran fdiffere000 FIND V(adiffere000) AT 12m
+.meas tran sdiffere000 FIND V(adiffere000) AT 7.7m
+Vdiffere001 udiffere001 0 PWL(0 0 7m 0 7.2m 2.716)
+Rhdiffere001 udiffere001 adiffere001 10100.0
+Rbdiffere001 adiffere001 0 9900.0
+Cdiffere001 adiffere001 0 100n
+.meas tran wdiffere001 MAX V(adiffere001) FROM 0 TO 5m
+.meas tran fdiffere001 FIND V(adiffere001) AT 12m
+.meas tran sdiffere001 FIND V(adiffere001) AT 7.7m
+Vdiffere010 udiffere010 0 PWL(0 0 7m 0 7.2m 2.716)
+Rhdiffere010 udiffere010 adiffere010 10000
+Rbdiffere010 adiffere010 0 10000
+Cdiffere010 adiffere010 0 10p
+.meas tran wdiffere010 MAX V(adiffere010) FROM 0 TO 5m
+.meas tran fdiffere010 FIND V(adiffere010) AT 12m
+.meas tran sdiffere010 FIND V(adiffere010) AT 7.7m
+Vdiffere011 udiffere011 0 PWL(0 0 7m 0 7.2m 2.716)
+Rhdiffere011 udiffere011 adiffere011 10000
+Rbdiffere011 adiffere011 0 10000
+Cdiffere011 adiffere011 0 100n
+.meas tran wdiffere011 MAX V(adiffere011) FROM 0 TO 5m
+.meas tran fdiffere011 FIND V(adiffere011) AT 12m
+.meas tran sdiffere011 FIND V(adiffere011) AT 7.7m
+Vdiffere020 udiffere020 0 PWL(0 0 7m 0 7.2m 2.716)
+Rhdiffere020 udiffere020 adiffere020 9900.0
+Rbdiffere020 adiffere020 0 10100.0
+Cdiffere020 adiffere020 0 10p
+.meas tran wdiffere020 MAX V(adiffere020) FROM 0 TO 5m
+.meas tran fdiffere020 FIND V(adiffere020) AT 12m
+.meas tran sdiffere020 FIND V(adiffere020) AT 7.7m
+Vdiffere021 udiffere021 0 PWL(0 0 7m 0 7.2m 2.716)
+Rhdiffere021 udiffere021 adiffere021 9900.0
+Rbdiffere021 adiffere021 0 10100.0
+Cdiffere021 adiffere021 0 100n
+.meas tran wdiffere021 MAX V(adiffere021) FROM 0 TO 5m
+.meas tran fdiffere021 FIND V(adiffere021) AT 12m
+.meas tran sdiffere021 FIND V(adiffere021) AT 7.7m
+Vdiffere100 udiffere100 0 PWL(0 0 7m 0 7.2m 2.8)
+Rhdiffere100 udiffere100 adiffere100 10100.0
+Rbdiffere100 adiffere100 0 9900.0
+Cdiffere100 adiffere100 0 10p
+.meas tran wdiffere100 MAX V(adiffere100) FROM 0 TO 5m
+.meas tran fdiffere100 FIND V(adiffere100) AT 12m
+.meas tran sdiffere100 FIND V(adiffere100) AT 7.7m
+Vdiffere101 udiffere101 0 PWL(0 0 7m 0 7.2m 2.8)
+Rhdiffere101 udiffere101 adiffere101 10100.0
+Rbdiffere101 adiffere101 0 9900.0
+Cdiffere101 adiffere101 0 100n
+.meas tran wdiffere101 MAX V(adiffere101) FROM 0 TO 5m
+.meas tran fdiffere101 FIND V(adiffere101) AT 12m
+.meas tran sdiffere101 FIND V(adiffere101) AT 7.7m
+Vdiffere110 udiffere110 0 PWL(0 0 7m 0 7.2m 2.8)
+Rhdiffere110 udiffere110 adiffere110 10000
+Rbdiffere110 adiffere110 0 10000
+Cdiffere110 adiffere110 0 10p
+.meas tran wdiffere110 MAX V(adiffere110) FROM 0 TO 5m
+.meas tran fdiffere110 FIND V(adiffere110) AT 12m
+.meas tran sdiffere110 FIND V(adiffere110) AT 7.7m
+Vdiffere111 udiffere111 0 PWL(0 0 7m 0 7.2m 2.8)
+Rhdiffere111 udiffere111 adiffere111 10000
+Rbdiffere111 adiffere111 0 10000
+Cdiffere111 adiffere111 0 100n
+.meas tran wdiffere111 MAX V(adiffere111) FROM 0 TO 5m
+.meas tran fdiffere111 FIND V(adiffere111) AT 12m
+.meas tran sdiffere111 FIND V(adiffere111) AT 7.7m
+Vdiffere120 udiffere120 0 PWL(0 0 7m 0 7.2m 2.8)
+Rhdiffere120 udiffere120 adiffere120 9900.0
+Rbdiffere120 adiffere120 0 10100.0
+Cdiffere120 adiffere120 0 10p
+.meas tran wdiffere120 MAX V(adiffere120) FROM 0 TO 5m
+.meas tran fdiffere120 FIND V(adiffere120) AT 12m
+.meas tran sdiffere120 FIND V(adiffere120) AT 7.7m
+Vdiffere121 udiffere121 0 PWL(0 0 7m 0 7.2m 2.8)
+Rhdiffere121 udiffere121 adiffere121 9900.0
+Rbdiffere121 adiffere121 0 10100.0
+Cdiffere121 adiffere121 0 100n
+.meas tran wdiffere121 MAX V(adiffere121) FROM 0 TO 5m
+.meas tran fdiffere121 FIND V(adiffere121) AT 12m
+.meas tran sdiffere121 FIND V(adiffere121) AT 7.7m
+Vdiffere200 udiffere200 0 PWL(0 0 7m 0 7.2m 2.884)
+Rhdiffere200 udiffere200 adiffere200 10100.0
+Rbdiffere200 adiffere200 0 9900.0
+Cdiffere200 adiffere200 0 10p
+.meas tran wdiffere200 MAX V(adiffere200) FROM 0 TO 5m
+.meas tran fdiffere200 FIND V(adiffere200) AT 12m
+.meas tran sdiffere200 FIND V(adiffere200) AT 7.7m
+Vdiffere201 udiffere201 0 PWL(0 0 7m 0 7.2m 2.884)
+Rhdiffere201 udiffere201 adiffere201 10100.0
+Rbdiffere201 adiffere201 0 9900.0
+Cdiffere201 adiffere201 0 100n
+.meas tran wdiffere201 MAX V(adiffere201) FROM 0 TO 5m
+.meas tran fdiffere201 FIND V(adiffere201) AT 12m
+.meas tran sdiffere201 FIND V(adiffere201) AT 7.7m
+Vdiffere210 udiffere210 0 PWL(0 0 7m 0 7.2m 2.884)
+Rhdiffere210 udiffere210 adiffere210 10000
+Rbdiffere210 adiffere210 0 10000
+Cdiffere210 adiffere210 0 10p
+.meas tran wdiffere210 MAX V(adiffere210) FROM 0 TO 5m
+.meas tran fdiffere210 FIND V(adiffere210) AT 12m
+.meas tran sdiffere210 FIND V(adiffere210) AT 7.7m
+Vdiffere211 udiffere211 0 PWL(0 0 7m 0 7.2m 2.884)
+Rhdiffere211 udiffere211 adiffere211 10000
+Rbdiffere211 adiffere211 0 10000
+Cdiffere211 adiffere211 0 100n
+.meas tran wdiffere211 MAX V(adiffere211) FROM 0 TO 5m
+.meas tran fdiffere211 FIND V(adiffere211) AT 12m
+.meas tran sdiffere211 FIND V(adiffere211) AT 7.7m
+Vdiffere220 udiffere220 0 PWL(0 0 7m 0 7.2m 2.884)
+Rhdiffere220 udiffere220 adiffere220 9900.0
+Rbdiffere220 adiffere220 0 10100.0
+Cdiffere220 adiffere220 0 10p
+.meas tran wdiffere220 MAX V(adiffere220) FROM 0 TO 5m
+.meas tran fdiffere220 FIND V(adiffere220) AT 12m
+.meas tran sdiffere220 FIND V(adiffere220) AT 7.7m
+Vdiffere221 udiffere221 0 PWL(0 0 7m 0 7.2m 2.884)
+Rhdiffere221 udiffere221 adiffere221 9900.0
+Rbdiffere221 adiffere221 0 10100.0
+Cdiffere221 adiffere221 0 100n
+.meas tran wdiffere221 MAX V(adiffere221) FROM 0 TO 5m
+.meas tran fdiffere221 FIND V(adiffere221) AT 12m
+.meas tran sdiffere221 FIND V(adiffere221) AT 7.7m
+.end
