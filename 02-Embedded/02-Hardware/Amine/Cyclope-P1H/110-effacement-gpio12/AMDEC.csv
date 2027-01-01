@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;V33 absent et R110 actif;Injection vers GPIO12;Mesurer le courant et vérifier les limites WROOM ainsi que la décharge de C111;Ouvert
+F4;Parasite entre les deux fronts ARM;RESETB libéré avant autorisation;Exiger une seconde condition indépendante et vérifier les états réels;Ouvert
+F7;Permission coupée pendant XCLK haut;Impulsion tronquée;Terminer à zéro et qualifier la coupure de secours sur oscilloscope;Ouvert
+F9;PWDN remonte avant extinction XCLK;Arrêt non conforme;Écarter 10 kΩ et vérifier la prise 4,7 kΩ avec nappe et températures;Ouvert
+F18;Contrôle logiciel suivi immédiatement par un front parasite;Fausse validation de démarrage;Conserver le contre-exemple 12 et interdire la capture faute de preuve matérielle;Ouvert

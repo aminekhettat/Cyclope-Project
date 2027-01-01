@@ -1,0 +1,382 @@
+* H110 last pulse at 24MHz, 25 ohm source and 22 ohm series
+.options reltol=.0001
+V0 a0 0 PULSE(0 0 10n .2n .2n 0.001n 100n)
+R0 a0 b0 47
+T0 b0 0 x0 0 Z0=50 Td=226p
+C0 x0 0 15p
+B0 h0 0 V=if(V(x0)>1.96,1,0)
+.save V(x0) V(h0)
+.meas tran pic0 MAX V(x0)
+.meas tran bas0 MIN V(x0)
+.meas tran haut0 INTEG V(h0)
+V1 a1 0 PULSE(0 2.8 10n .2n .2n 0.8n 100n)
+R1 a1 b1 47
+T1 b1 0 x1 0 Z0=50 Td=226p
+C1 x1 0 15p
+B1 h1 0 V=if(V(x1)>1.96,1,0)
+.save V(x1) V(h1)
+.meas tran pic1 MAX V(x1)
+.meas tran bas1 MIN V(x1)
+.meas tran haut1 INTEG V(h1)
+V2 a2 0 PULSE(0 2.8 10n .2n .2n 7.1n 100n)
+R2 a2 b2 47
+T2 b2 0 x2 0 Z0=50 Td=226p
+C2 x2 0 15p
+B2 h2 0 V=if(V(x2)>1.96,1,0)
+.save V(x2) V(h2)
+.meas tran pic2 MAX V(x2)
+.meas tran bas2 MIN V(x2)
+.meas tran haut2 INTEG V(h2)
+V3 a3 0 PULSE(0 0 10n .2n .2n 0.001n 100n)
+R3 a3 b3 47
+T3 b3 0 x3 0 Z0=50 Td=226p
+C3 x3 0 30p
+B3 h3 0 V=if(V(x3)>1.96,1,0)
+.save V(x3) V(h3)
+.meas tran pic3 MAX V(x3)
+.meas tran bas3 MIN V(x3)
+.meas tran haut3 INTEG V(h3)
+V4 a4 0 PULSE(0 2.8 10n .2n .2n 0.8n 100n)
+R4 a4 b4 47
+T4 b4 0 x4 0 Z0=50 Td=226p
+C4 x4 0 30p
+B4 h4 0 V=if(V(x4)>1.96,1,0)
+.save V(x4) V(h4)
+.meas tran pic4 MAX V(x4)
+.meas tran bas4 MIN V(x4)
+.meas tran haut4 INTEG V(h4)
+V5 a5 0 PULSE(0 2.8 10n .2n .2n 7.1n 100n)
+R5 a5 b5 47
+T5 b5 0 x5 0 Z0=50 Td=226p
+C5 x5 0 30p
+B5 h5 0 V=if(V(x5)>1.96,1,0)
+.save V(x5) V(h5)
+.meas tran pic5 MAX V(x5)
+.meas tran bas5 MIN V(x5)
+.meas tran haut5 INTEG V(h5)
+V6 a6 0 PULSE(0 0 10n .2n .2n 0.001n 100n)
+R6 a6 b6 47
+T6 b6 0 x6 0 Z0=50 Td=226p
+C6 x6 0 15p
+B6 h6 0 V=if(V(x6)>1.96,1,0)
+.save V(x6) V(h6)
+.meas tran pic6 MAX V(x6)
+.meas tran bas6 MIN V(x6)
+.meas tran haut6 INTEG V(h6)
+V7 a7 0 PULSE(0 2.8 10n .2n .2n 2.8n 100n)
+R7 a7 b7 47
+T7 b7 0 x7 0 Z0=50 Td=226p
+C7 x7 0 15p
+B7 h7 0 V=if(V(x7)>1.96,1,0)
+.save V(x7) V(h7)
+.meas tran pic7 MAX V(x7)
+.meas tran bas7 MIN V(x7)
+.meas tran haut7 INTEG V(h7)
+V8 a8 0 PULSE(0 2.8 10n .2n .2n 9.100000000000001n 100n)
+R8 a8 b8 47
+T8 b8 0 x8 0 Z0=50 Td=226p
+C8 x8 0 15p
+B8 h8 0 V=if(V(x8)>1.96,1,0)
+.save V(x8) V(h8)
+.meas tran pic8 MAX V(x8)
+.meas tran bas8 MIN V(x8)
+.meas tran haut8 INTEG V(h8)
+V9 a9 0 PULSE(0 0 10n .2n .2n 0.001n 100n)
+R9 a9 b9 47
+T9 b9 0 x9 0 Z0=50 Td=226p
+C9 x9 0 30p
+B9 h9 0 V=if(V(x9)>1.96,1,0)
+.save V(x9) V(h9)
+.meas tran pic9 MAX V(x9)
+.meas tran bas9 MIN V(x9)
+.meas tran haut9 INTEG V(h9)
+V10 a10 0 PULSE(0 2.8 10n .2n .2n 2.8n 100n)
+R10 a10 b10 47
+T10 b10 0 x10 0 Z0=50 Td=226p
+C10 x10 0 30p
+B10 h10 0 V=if(V(x10)>1.96,1,0)
+.save V(x10) V(h10)
+.meas tran pic10 MAX V(x10)
+.meas tran bas10 MIN V(x10)
+.meas tran haut10 INTEG V(h10)
+V11 a11 0 PULSE(0 2.8 10n .2n .2n 9.100000000000001n 100n)
+R11 a11 b11 47
+T11 b11 0 x11 0 Z0=50 Td=226p
+C11 x11 0 30p
+B11 h11 0 V=if(V(x11)>1.96,1,0)
+.save V(x11) V(h11)
+.meas tran pic11 MAX V(x11)
+.meas tran bas11 MIN V(x11)
+.meas tran haut11 INTEG V(h11)
+V12 a12 0 PULSE(0 2.8 10n .2n .2n 0.5000000000000002n 100n)
+R12 a12 b12 47
+T12 b12 0 x12 0 Z0=50 Td=226p
+C12 x12 0 15p
+B12 h12 0 V=if(V(x12)>1.96,1,0)
+.save V(x12) V(h12)
+.meas tran pic12 MAX V(x12)
+.meas tran bas12 MIN V(x12)
+.meas tran haut12 INTEG V(h12)
+V13 a13 0 PULSE(0 2.8 10n .2n .2n 6.8n 100n)
+R13 a13 b13 47
+T13 b13 0 x13 0 Z0=50 Td=226p
+C13 x13 0 15p
+B13 h13 0 V=if(V(x13)>1.96,1,0)
+.save V(x13) V(h13)
+.meas tran pic13 MAX V(x13)
+.meas tran bas13 MIN V(x13)
+.meas tran haut13 INTEG V(h13)
+V14 a14 0 PULSE(0 2.8 10n .2n .2n 13.100000000000001n 100n)
+R14 a14 b14 47
+T14 b14 0 x14 0 Z0=50 Td=226p
+C14 x14 0 15p
+B14 h14 0 V=if(V(x14)>1.96,1,0)
+.save V(x14) V(h14)
+.meas tran pic14 MAX V(x14)
+.meas tran bas14 MIN V(x14)
+.meas tran haut14 INTEG V(h14)
+V15 a15 0 PULSE(0 2.8 10n .2n .2n 0.5000000000000002n 100n)
+R15 a15 b15 47
+T15 b15 0 x15 0 Z0=50 Td=226p
+C15 x15 0 30p
+B15 h15 0 V=if(V(x15)>1.96,1,0)
+.save V(x15) V(h15)
+.meas tran pic15 MAX V(x15)
+.meas tran bas15 MIN V(x15)
+.meas tran haut15 INTEG V(h15)
+V16 a16 0 PULSE(0 2.8 10n .2n .2n 6.8n 100n)
+R16 a16 b16 47
+T16 b16 0 x16 0 Z0=50 Td=226p
+C16 x16 0 30p
+B16 h16 0 V=if(V(x16)>1.96,1,0)
+.save V(x16) V(h16)
+.meas tran pic16 MAX V(x16)
+.meas tran bas16 MIN V(x16)
+.meas tran haut16 INTEG V(h16)
+V17 a17 0 PULSE(0 2.8 10n .2n .2n 13.100000000000001n 100n)
+R17 a17 b17 47
+T17 b17 0 x17 0 Z0=50 Td=226p
+C17 x17 0 30p
+B17 h17 0 V=if(V(x17)>1.96,1,0)
+.save V(x17) V(h17)
+.meas tran pic17 MAX V(x17)
+.meas tran bas17 MIN V(x17)
+.meas tran haut17 INTEG V(h17)
+V18 a18 0 PULSE(0 2.8 10n .2n .2n 3.5n 100n)
+R18 a18 b18 47
+T18 b18 0 x18 0 Z0=50 Td=226p
+C18 x18 0 15p
+B18 h18 0 V=if(V(x18)>1.96,1,0)
+.save V(x18) V(h18)
+.meas tran pic18 MAX V(x18)
+.meas tran bas18 MIN V(x18)
+.meas tran haut18 INTEG V(h18)
+V19 a19 0 PULSE(0 2.8 10n .2n .2n 9.8n 100n)
+R19 a19 b19 47
+T19 b19 0 x19 0 Z0=50 Td=226p
+C19 x19 0 15p
+B19 h19 0 V=if(V(x19)>1.96,1,0)
+.save V(x19) V(h19)
+.meas tran pic19 MAX V(x19)
+.meas tran bas19 MIN V(x19)
+.meas tran haut19 INTEG V(h19)
+V20 a20 0 PULSE(0 2.8 10n .2n .2n 16.1n 100n)
+R20 a20 b20 47
+T20 b20 0 x20 0 Z0=50 Td=226p
+C20 x20 0 15p
+B20 h20 0 V=if(V(x20)>1.96,1,0)
+.save V(x20) V(h20)
+.meas tran pic20 MAX V(x20)
+.meas tran bas20 MIN V(x20)
+.meas tran haut20 INTEG V(h20)
+V21 a21 0 PULSE(0 2.8 10n .2n .2n 3.5n 100n)
+R21 a21 b21 47
+T21 b21 0 x21 0 Z0=50 Td=226p
+C21 x21 0 30p
+B21 h21 0 V=if(V(x21)>1.96,1,0)
+.save V(x21) V(h21)
+.meas tran pic21 MAX V(x21)
+.meas tran bas21 MIN V(x21)
+.meas tran haut21 INTEG V(h21)
+V22 a22 0 PULSE(0 2.8 10n .2n .2n 9.8n 100n)
+R22 a22 b22 47
+T22 b22 0 x22 0 Z0=50 Td=226p
+C22 x22 0 30p
+B22 h22 0 V=if(V(x22)>1.96,1,0)
+.save V(x22) V(h22)
+.meas tran pic22 MAX V(x22)
+.meas tran bas22 MIN V(x22)
+.meas tran haut22 INTEG V(h22)
+V23 a23 0 PULSE(0 2.8 10n .2n .2n 16.1n 100n)
+R23 a23 b23 47
+T23 b23 0 x23 0 Z0=50 Td=226p
+C23 x23 0 30p
+B23 h23 0 V=if(V(x23)>1.96,1,0)
+.save V(x23) V(h23)
+.meas tran pic23 MAX V(x23)
+.meas tran bas23 MIN V(x23)
+.meas tran haut23 INTEG V(h23)
+V24 a24 0 PULSE(0 2.8 10n .2n .2n 8.5n 100n)
+R24 a24 b24 47
+T24 b24 0 x24 0 Z0=50 Td=226p
+C24 x24 0 15p
+B24 h24 0 V=if(V(x24)>1.96,1,0)
+.save V(x24) V(h24)
+.meas tran pic24 MAX V(x24)
+.meas tran bas24 MIN V(x24)
+.meas tran haut24 INTEG V(h24)
+V25 a25 0 PULSE(0 2.8 10n .2n .2n 14.8n 100n)
+R25 a25 b25 47
+T25 b25 0 x25 0 Z0=50 Td=226p
+C25 x25 0 15p
+B25 h25 0 V=if(V(x25)>1.96,1,0)
+.save V(x25) V(h25)
+.meas tran pic25 MAX V(x25)
+.meas tran bas25 MIN V(x25)
+.meas tran haut25 INTEG V(h25)
+V26 a26 0 PULSE(0 2.8 10n .2n .2n 21.1n 100n)
+R26 a26 b26 47
+T26 b26 0 x26 0 Z0=50 Td=226p
+C26 x26 0 15p
+B26 h26 0 V=if(V(x26)>1.96,1,0)
+.save V(x26) V(h26)
+.meas tran pic26 MAX V(x26)
+.meas tran bas26 MIN V(x26)
+.meas tran haut26 INTEG V(h26)
+V27 a27 0 PULSE(0 2.8 10n .2n .2n 8.5n 100n)
+R27 a27 b27 47
+T27 b27 0 x27 0 Z0=50 Td=226p
+C27 x27 0 30p
+B27 h27 0 V=if(V(x27)>1.96,1,0)
+.save V(x27) V(h27)
+.meas tran pic27 MAX V(x27)
+.meas tran bas27 MIN V(x27)
+.meas tran haut27 INTEG V(h27)
+V28 a28 0 PULSE(0 2.8 10n .2n .2n 14.8n 100n)
+R28 a28 b28 47
+T28 b28 0 x28 0 Z0=50 Td=226p
+C28 x28 0 30p
+B28 h28 0 V=if(V(x28)>1.96,1,0)
+.save V(x28) V(h28)
+.meas tran pic28 MAX V(x28)
+.meas tran bas28 MIN V(x28)
+.meas tran haut28 INTEG V(h28)
+V29 a29 0 PULSE(0 2.8 10n .2n .2n 21.1n 100n)
+R29 a29 b29 47
+T29 b29 0 x29 0 Z0=50 Td=226p
+C29 x29 0 30p
+B29 h29 0 V=if(V(x29)>1.96,1,0)
+.save V(x29) V(h29)
+.meas tran pic29 MAX V(x29)
+.meas tran bas29 MIN V(x29)
+.meas tran haut29 INTEG V(h29)
+V30 a30 0 PULSE(0 2.8 10n .2n .2n 13.5n 100n)
+R30 a30 b30 47
+T30 b30 0 x30 0 Z0=50 Td=226p
+C30 x30 0 15p
+B30 h30 0 V=if(V(x30)>1.96,1,0)
+.save V(x30) V(h30)
+.meas tran pic30 MAX V(x30)
+.meas tran bas30 MIN V(x30)
+.meas tran haut30 INTEG V(h30)
+V31 a31 0 PULSE(0 2.8 10n .2n .2n 19.8n 100n)
+R31 a31 b31 47
+T31 b31 0 x31 0 Z0=50 Td=226p
+C31 x31 0 15p
+B31 h31 0 V=if(V(x31)>1.96,1,0)
+.save V(x31) V(h31)
+.meas tran pic31 MAX V(x31)
+.meas tran bas31 MIN V(x31)
+.meas tran haut31 INTEG V(h31)
+V32 a32 0 PULSE(0 2.8 10n .2n .2n 26.1n 100n)
+R32 a32 b32 47
+T32 b32 0 x32 0 Z0=50 Td=226p
+C32 x32 0 15p
+B32 h32 0 V=if(V(x32)>1.96,1,0)
+.save V(x32) V(h32)
+.meas tran pic32 MAX V(x32)
+.meas tran bas32 MIN V(x32)
+.meas tran haut32 INTEG V(h32)
+V33 a33 0 PULSE(0 2.8 10n .2n .2n 13.5n 100n)
+R33 a33 b33 47
+T33 b33 0 x33 0 Z0=50 Td=226p
+C33 x33 0 30p
+B33 h33 0 V=if(V(x33)>1.96,1,0)
+.save V(x33) V(h33)
+.meas tran pic33 MAX V(x33)
+.meas tran bas33 MIN V(x33)
+.meas tran haut33 INTEG V(h33)
+V34 a34 0 PULSE(0 2.8 10n .2n .2n 19.8n 100n)
+R34 a34 b34 47
+T34 b34 0 x34 0 Z0=50 Td=226p
+C34 x34 0 30p
+B34 h34 0 V=if(V(x34)>1.96,1,0)
+.save V(x34) V(h34)
+.meas tran pic34 MAX V(x34)
+.meas tran bas34 MIN V(x34)
+.meas tran haut34 INTEG V(h34)
+V35 a35 0 PULSE(0 2.8 10n .2n .2n 26.1n 100n)
+R35 a35 b35 47
+T35 b35 0 x35 0 Z0=50 Td=226p
+C35 x35 0 30p
+B35 h35 0 V=if(V(x35)>1.96,1,0)
+.save V(x35) V(h35)
+.meas tran pic35 MAX V(x35)
+.meas tran bas35 MIN V(x35)
+.meas tran haut35 INTEG V(h35)
+V36 a36 0 PULSE(0 2.8 10n .2n .2n 14.333333333333332n 100n)
+R36 a36 b36 47
+T36 b36 0 x36 0 Z0=50 Td=226p
+C36 x36 0 15p
+B36 h36 0 V=if(V(x36)>1.96,1,0)
+.save V(x36) V(h36)
+.meas tran pic36 MAX V(x36)
+.meas tran bas36 MIN V(x36)
+.meas tran haut36 INTEG V(h36)
+V37 a37 0 PULSE(0 2.8 10n .2n .2n 20.633333333333333n 100n)
+R37 a37 b37 47
+T37 b37 0 x37 0 Z0=50 Td=226p
+C37 x37 0 15p
+B37 h37 0 V=if(V(x37)>1.96,1,0)
+.save V(x37) V(h37)
+.meas tran pic37 MAX V(x37)
+.meas tran bas37 MIN V(x37)
+.meas tran haut37 INTEG V(h37)
+V38 a38 0 PULSE(0 2.8 10n .2n .2n 26.933333333333334n 100n)
+R38 a38 b38 47
+T38 b38 0 x38 0 Z0=50 Td=226p
+C38 x38 0 15p
+B38 h38 0 V=if(V(x38)>1.96,1,0)
+.save V(x38) V(h38)
+.meas tran pic38 MAX V(x38)
+.meas tran bas38 MIN V(x38)
+.meas tran haut38 INTEG V(h38)
+V39 a39 0 PULSE(0 2.8 10n .2n .2n 14.333333333333332n 100n)
+R39 a39 b39 47
+T39 b39 0 x39 0 Z0=50 Td=226p
+C39 x39 0 30p
+B39 h39 0 V=if(V(x39)>1.96,1,0)
+.save V(x39) V(h39)
+.meas tran pic39 MAX V(x39)
+.meas tran bas39 MIN V(x39)
+.meas tran haut39 INTEG V(h39)
+V40 a40 0 PULSE(0 2.8 10n .2n .2n 20.633333333333333n 100n)
+R40 a40 b40 47
+T40 b40 0 x40 0 Z0=50 Td=226p
+C40 x40 0 30p
+B40 h40 0 V=if(V(x40)>1.96,1,0)
+.save V(x40) V(h40)
+.meas tran pic40 MAX V(x40)
+.meas tran bas40 MIN V(x40)
+.meas tran haut40 INTEG V(h40)
+V41 a41 0 PULSE(0 2.8 10n .2n .2n 26.933333333333334n 100n)
+R41 a41 b41 47
+T41 b41 0 x41 0 Z0=50 Td=226p
+C41 x41 0 30p
+B41 h41 0 V=if(V(x41)>1.96,1,0)
+.save V(x41) V(h41)
+.meas tran pic41 MAX V(x41)
+.meas tran bas41 MIN V(x41)
+.meas tran haut41 INTEG V(h41)
+.tran 0 60n 0 10p
+.end

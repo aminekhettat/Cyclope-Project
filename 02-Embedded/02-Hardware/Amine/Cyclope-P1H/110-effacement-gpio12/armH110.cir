@@ -1,0 +1,877 @@
+* H110 GPIO12 to CLR. All times in us except where specified.
+.options method=gear reltol=.0005
+Vun un 0 1
+Ven en 0 PWL(0 0 1u 0 1.01u 1)
+Varm arm 0 PWL(0 0 100u 0 100.005u 1 101u 1 101.005u 0 110u 0 110.005u 1 111u 1 111.005u 0 235u 0 235.005u 1 236u 1 236.005u 0 330u 0 330.005u 1 331u 1 331.005u 0 340u 0 340.005u 1 341u 1 341.005u 0)
+.model pin0 SW(Ron=20 Roff=1G Vt=.5)
+.model seuil0 SW(Ron=1 Roff=1G Vt=1.345 Vh=0.155)
+.model ent0 SW(Ron=1 Roff=1G Vt=1.4 Vh=0.2)
+.model pin1 SW(Ron=65 Roff=1G Vt=.5)
+.model seuil1 SW(Ron=1 Roff=1G Vt=1.52 Vh=0.68)
+.model ent1 SW(Ron=1 Roff=1G Vt=1.505 Vh=0.815)
+Vio0 v0 0 2.884
+Vcmd0 cmd0 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 120.1u 1 120.10199999999999u 0)
+Sod0 req0 0 cmd0 0 pin0
+Rpu0 v0 req0 4653
+Cin0 req0 0 15p
+Sin0 un in0 req0 0 seuil0
+Ri0 in0 0 100k
+Bclr0 y0 0 V=V(in0)*V(en)*3.094
+Rdel0 y0 rc0 9900
+Cdel0 rc0 0 4465p
+Sen0 un ena0 rc0 0 ent0
+Re0 ena0 0 100k
+Bz0 z0 0 V=1-V(in0)*V(en)
+Ba0 a0 0 V=1-V(en)
+Aone0 un 0 arm 0 a0 na0 run0 0 DFLOP Vhigh=1 Td=40n
+Atwo0 run0 0 arm 0 z0 nb0 q0 0 DFLOP Vhigh=1 Td=40n
+Skill0 rst0 0 nb0 0 pin0
+Rr0 v0 rst0 1485
+Cr0 rst0 0 50p
+.save V(rst0) V(q0) V(run0) V(req0) V(a0) V(z0)
+.meas tran run0 FIND V(rst0) AT=105u
+.meas tran aun0 FIND V(run0) AT=105u
+.meas tran rdeux0 FIND V(rst0) AT=115u
+.meas tran adeux0 FIND V(run0) AT=115u
+.meas tran rarret0 FIND V(rst0) AT=121u
+.meas tran aarret0 FIND V(run0) AT=121u
+.meas tran ravant0 FIND V(rst0) AT=234u
+.meas tran aavant0 FIND V(run0) AT=234u
+.meas tran rbruit0 FIND V(rst0) AT=239u
+.meas tran abruit0 FIND V(run0) AT=239u
+.meas tran rsuiv0 FIND V(rst0) AT=335u
+.meas tran asuiv0 FIND V(run0) AT=335u
+.meas tran rfin0 FIND V(rst0) AT=345u
+.meas tran afin0 FIND V(run0) AT=345u
+.meas tran low0 WHEN V(rst0)=.4 FALL=1 TD=119u
+.meas tran clr0 WHEN V(z0)=.5 RISE=1 TD=119u
+Vio1 v1 0 2.884
+Vcmd1 cmd1 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 121u 1 121.002u 0)
+Sod1 req1 0 cmd1 0 pin0
+Rpu1 v1 req1 4653
+Cin1 req1 0 15p
+Sin1 un in1 req1 0 seuil0
+Ri1 in1 0 100k
+Bclr1 y1 0 V=V(in1)*V(en)*3.094
+Rdel1 y1 rc1 9900
+Cdel1 rc1 0 4465p
+Sen1 un ena1 rc1 0 ent0
+Re1 ena1 0 100k
+Bz1 z1 0 V=1-V(in1)*V(en)
+Ba1 a1 0 V=1-V(en)
+Aone1 un 0 arm 0 a1 na1 run1 0 DFLOP Vhigh=1 Td=40n
+Atwo1 run1 0 arm 0 z1 nb1 q1 0 DFLOP Vhigh=1 Td=40n
+Skill1 rst1 0 nb1 0 pin0
+Rr1 v1 rst1 1485
+Cr1 rst1 0 50p
+.save V(rst1) V(q1) V(run1) V(req1) V(a1) V(z1)
+.meas tran run1 FIND V(rst1) AT=105u
+.meas tran aun1 FIND V(run1) AT=105u
+.meas tran rdeux1 FIND V(rst1) AT=115u
+.meas tran adeux1 FIND V(run1) AT=115u
+.meas tran rarret1 FIND V(rst1) AT=121u
+.meas tran aarret1 FIND V(run1) AT=121u
+.meas tran ravant1 FIND V(rst1) AT=234u
+.meas tran aavant1 FIND V(run1) AT=234u
+.meas tran rbruit1 FIND V(rst1) AT=239u
+.meas tran abruit1 FIND V(run1) AT=239u
+.meas tran rsuiv1 FIND V(rst1) AT=335u
+.meas tran asuiv1 FIND V(run1) AT=335u
+.meas tran rfin1 FIND V(rst1) AT=345u
+.meas tran afin1 FIND V(run1) AT=345u
+.meas tran low1 WHEN V(rst1)=.4 FALL=1 TD=119u
+.meas tran clr1 WHEN V(z1)=.5 RISE=1 TD=119u
+Vio2 v2 0 2.884
+Vcmd2 cmd2 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 145u 1 145.002u 0)
+Sod2 req2 0 cmd2 0 pin0
+Rpu2 v2 req2 4653
+Cin2 req2 0 15p
+Sin2 un in2 req2 0 seuil0
+Ri2 in2 0 100k
+Bclr2 y2 0 V=V(in2)*V(en)*3.094
+Rdel2 y2 rc2 9900
+Cdel2 rc2 0 4465p
+Sen2 un ena2 rc2 0 ent0
+Re2 ena2 0 100k
+Bz2 z2 0 V=1-V(in2)*V(en)
+Ba2 a2 0 V=1-V(en)
+Aone2 un 0 arm 0 a2 na2 run2 0 DFLOP Vhigh=1 Td=40n
+Atwo2 run2 0 arm 0 z2 nb2 q2 0 DFLOP Vhigh=1 Td=40n
+Skill2 rst2 0 nb2 0 pin0
+Rr2 v2 rst2 1485
+Cr2 rst2 0 50p
+.save V(rst2) V(q2) V(run2) V(req2) V(a2) V(z2)
+.meas tran run2 FIND V(rst2) AT=105u
+.meas tran aun2 FIND V(run2) AT=105u
+.meas tran rdeux2 FIND V(rst2) AT=115u
+.meas tran adeux2 FIND V(run2) AT=115u
+.meas tran rarret2 FIND V(rst2) AT=121u
+.meas tran aarret2 FIND V(run2) AT=121u
+.meas tran ravant2 FIND V(rst2) AT=234u
+.meas tran aavant2 FIND V(run2) AT=234u
+.meas tran rbruit2 FIND V(rst2) AT=239u
+.meas tran abruit2 FIND V(run2) AT=239u
+.meas tran rsuiv2 FIND V(rst2) AT=335u
+.meas tran asuiv2 FIND V(run2) AT=335u
+.meas tran rfin2 FIND V(rst2) AT=345u
+.meas tran afin2 FIND V(run2) AT=345u
+.meas tran low2 WHEN V(rst2)=.4 FALL=1 TD=119u
+.meas tran clr2 WHEN V(z2)=.5 RISE=1 TD=119u
+Vio3 v3 0 2.884
+Vcmd3 cmd3 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 220u 1 220.002u 0)
+Sod3 req3 0 cmd3 0 pin0
+Rpu3 v3 req3 4653
+Cin3 req3 0 15p
+Sin3 un in3 req3 0 seuil0
+Ri3 in3 0 100k
+Bclr3 y3 0 V=V(in3)*V(en)*3.094
+Rdel3 y3 rc3 9900
+Cdel3 rc3 0 4465p
+Sen3 un ena3 rc3 0 ent0
+Re3 ena3 0 100k
+Bz3 z3 0 V=1-V(in3)*V(en)
+Ba3 a3 0 V=1-V(en)
+Aone3 un 0 arm 0 a3 na3 run3 0 DFLOP Vhigh=1 Td=40n
+Atwo3 run3 0 arm 0 z3 nb3 q3 0 DFLOP Vhigh=1 Td=40n
+Skill3 rst3 0 nb3 0 pin0
+Rr3 v3 rst3 1485
+Cr3 rst3 0 50p
+.save V(rst3) V(q3) V(run3) V(req3) V(a3) V(z3)
+.meas tran run3 FIND V(rst3) AT=105u
+.meas tran aun3 FIND V(run3) AT=105u
+.meas tran rdeux3 FIND V(rst3) AT=115u
+.meas tran adeux3 FIND V(run3) AT=115u
+.meas tran rarret3 FIND V(rst3) AT=121u
+.meas tran aarret3 FIND V(run3) AT=121u
+.meas tran ravant3 FIND V(rst3) AT=234u
+.meas tran aavant3 FIND V(run3) AT=234u
+.meas tran rbruit3 FIND V(rst3) AT=239u
+.meas tran abruit3 FIND V(run3) AT=239u
+.meas tran rsuiv3 FIND V(rst3) AT=335u
+.meas tran asuiv3 FIND V(run3) AT=335u
+.meas tran rfin3 FIND V(rst3) AT=345u
+.meas tran afin3 FIND V(run3) AT=345u
+.meas tran low3 WHEN V(rst3)=.4 FALL=1 TD=119u
+.meas tran clr3 WHEN V(z3)=.5 RISE=1 TD=119u
+Vio4 v4 0 2.673
+Vcmd4 cmd4 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 120.1u 1 120.10199999999999u 0)
+Sod4 req4 0 cmd4 0 pin1
+Rpu4 v4 req4 4747
+Cin4 req4 0 60p
+Sin4 un in4 req4 0 seuil1
+Ri4 in4 0 100k
+Bclr4 y4 0 V=V(in4)*V(en)*3.465
+Rdel4 y4 rc4 10100
+Cdel4 rc4 0 4935p
+Sen4 un ena4 rc4 0 ent1
+Re4 ena4 0 100k
+Bz4 z4 0 V=1-V(in4)*V(en)
+Ba4 a4 0 V=1-V(en)
+Aone4 un 0 arm 0 a4 na4 run4 0 DFLOP Vhigh=1 Td=40n
+Atwo4 run4 0 arm 0 z4 nb4 q4 0 DFLOP Vhigh=1 Td=40n
+Skill4 rst4 0 nb4 0 pin1
+Rr4 v4 rst4 1515
+Cr4 rst4 0 160p
+.save V(rst4) V(q4) V(run4) V(req4) V(a4) V(z4)
+.meas tran run4 FIND V(rst4) AT=105u
+.meas tran aun4 FIND V(run4) AT=105u
+.meas tran rdeux4 FIND V(rst4) AT=115u
+.meas tran adeux4 FIND V(run4) AT=115u
+.meas tran rarret4 FIND V(rst4) AT=121u
+.meas tran aarret4 FIND V(run4) AT=121u
+.meas tran ravant4 FIND V(rst4) AT=234u
+.meas tran aavant4 FIND V(run4) AT=234u
+.meas tran rbruit4 FIND V(rst4) AT=239u
+.meas tran abruit4 FIND V(run4) AT=239u
+.meas tran rsuiv4 FIND V(rst4) AT=335u
+.meas tran asuiv4 FIND V(run4) AT=335u
+.meas tran rfin4 FIND V(rst4) AT=345u
+.meas tran afin4 FIND V(run4) AT=345u
+.meas tran low4 WHEN V(rst4)=.4 FALL=1 TD=119u
+.meas tran clr4 WHEN V(z4)=.5 RISE=1 TD=119u
+Vio5 v5 0 2.673
+Vcmd5 cmd5 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 121u 1 121.002u 0)
+Sod5 req5 0 cmd5 0 pin1
+Rpu5 v5 req5 4747
+Cin5 req5 0 60p
+Sin5 un in5 req5 0 seuil1
+Ri5 in5 0 100k
+Bclr5 y5 0 V=V(in5)*V(en)*3.465
+Rdel5 y5 rc5 10100
+Cdel5 rc5 0 4935p
+Sen5 un ena5 rc5 0 ent1
+Re5 ena5 0 100k
+Bz5 z5 0 V=1-V(in5)*V(en)
+Ba5 a5 0 V=1-V(en)
+Aone5 un 0 arm 0 a5 na5 run5 0 DFLOP Vhigh=1 Td=40n
+Atwo5 run5 0 arm 0 z5 nb5 q5 0 DFLOP Vhigh=1 Td=40n
+Skill5 rst5 0 nb5 0 pin1
+Rr5 v5 rst5 1515
+Cr5 rst5 0 160p
+.save V(rst5) V(q5) V(run5) V(req5) V(a5) V(z5)
+.meas tran run5 FIND V(rst5) AT=105u
+.meas tran aun5 FIND V(run5) AT=105u
+.meas tran rdeux5 FIND V(rst5) AT=115u
+.meas tran adeux5 FIND V(run5) AT=115u
+.meas tran rarret5 FIND V(rst5) AT=121u
+.meas tran aarret5 FIND V(run5) AT=121u
+.meas tran ravant5 FIND V(rst5) AT=234u
+.meas tran aavant5 FIND V(run5) AT=234u
+.meas tran rbruit5 FIND V(rst5) AT=239u
+.meas tran abruit5 FIND V(run5) AT=239u
+.meas tran rsuiv5 FIND V(rst5) AT=335u
+.meas tran asuiv5 FIND V(run5) AT=335u
+.meas tran rfin5 FIND V(rst5) AT=345u
+.meas tran afin5 FIND V(run5) AT=345u
+.meas tran low5 WHEN V(rst5)=.4 FALL=1 TD=119u
+.meas tran clr5 WHEN V(z5)=.5 RISE=1 TD=119u
+Vio6 v6 0 2.673
+Vcmd6 cmd6 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 145u 1 145.002u 0)
+Sod6 req6 0 cmd6 0 pin1
+Rpu6 v6 req6 4747
+Cin6 req6 0 60p
+Sin6 un in6 req6 0 seuil1
+Ri6 in6 0 100k
+Bclr6 y6 0 V=V(in6)*V(en)*3.465
+Rdel6 y6 rc6 10100
+Cdel6 rc6 0 4935p
+Sen6 un ena6 rc6 0 ent1
+Re6 ena6 0 100k
+Bz6 z6 0 V=1-V(in6)*V(en)
+Ba6 a6 0 V=1-V(en)
+Aone6 un 0 arm 0 a6 na6 run6 0 DFLOP Vhigh=1 Td=40n
+Atwo6 run6 0 arm 0 z6 nb6 q6 0 DFLOP Vhigh=1 Td=40n
+Skill6 rst6 0 nb6 0 pin1
+Rr6 v6 rst6 1515
+Cr6 rst6 0 160p
+.save V(rst6) V(q6) V(run6) V(req6) V(a6) V(z6)
+.meas tran run6 FIND V(rst6) AT=105u
+.meas tran aun6 FIND V(run6) AT=105u
+.meas tran rdeux6 FIND V(rst6) AT=115u
+.meas tran adeux6 FIND V(run6) AT=115u
+.meas tran rarret6 FIND V(rst6) AT=121u
+.meas tran aarret6 FIND V(run6) AT=121u
+.meas tran ravant6 FIND V(rst6) AT=234u
+.meas tran aavant6 FIND V(run6) AT=234u
+.meas tran rbruit6 FIND V(rst6) AT=239u
+.meas tran abruit6 FIND V(run6) AT=239u
+.meas tran rsuiv6 FIND V(rst6) AT=335u
+.meas tran asuiv6 FIND V(run6) AT=335u
+.meas tran rfin6 FIND V(rst6) AT=345u
+.meas tran afin6 FIND V(run6) AT=345u
+.meas tran low6 WHEN V(rst6)=.4 FALL=1 TD=119u
+.meas tran clr6 WHEN V(z6)=.5 RISE=1 TD=119u
+Vio7 v7 0 2.673
+Vcmd7 cmd7 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 220u 1 220.002u 0)
+Sod7 req7 0 cmd7 0 pin1
+Rpu7 v7 req7 4747
+Cin7 req7 0 60p
+Sin7 un in7 req7 0 seuil1
+Ri7 in7 0 100k
+Bclr7 y7 0 V=V(in7)*V(en)*3.465
+Rdel7 y7 rc7 10100
+Cdel7 rc7 0 4935p
+Sen7 un ena7 rc7 0 ent1
+Re7 ena7 0 100k
+Bz7 z7 0 V=1-V(in7)*V(en)
+Ba7 a7 0 V=1-V(en)
+Aone7 un 0 arm 0 a7 na7 run7 0 DFLOP Vhigh=1 Td=40n
+Atwo7 run7 0 arm 0 z7 nb7 q7 0 DFLOP Vhigh=1 Td=40n
+Skill7 rst7 0 nb7 0 pin1
+Rr7 v7 rst7 1515
+Cr7 rst7 0 160p
+.save V(rst7) V(q7) V(run7) V(req7) V(a7) V(z7)
+.meas tran run7 FIND V(rst7) AT=105u
+.meas tran aun7 FIND V(run7) AT=105u
+.meas tran rdeux7 FIND V(rst7) AT=115u
+.meas tran adeux7 FIND V(run7) AT=115u
+.meas tran rarret7 FIND V(rst7) AT=121u
+.meas tran aarret7 FIND V(run7) AT=121u
+.meas tran ravant7 FIND V(rst7) AT=234u
+.meas tran aavant7 FIND V(run7) AT=234u
+.meas tran rbruit7 FIND V(rst7) AT=239u
+.meas tran abruit7 FIND V(run7) AT=239u
+.meas tran rsuiv7 FIND V(rst7) AT=335u
+.meas tran asuiv7 FIND V(run7) AT=335u
+.meas tran rfin7 FIND V(rst7) AT=345u
+.meas tran afin7 FIND V(run7) AT=345u
+.meas tran low7 WHEN V(rst7)=.4 FALL=1 TD=119u
+.meas tran clr7 WHEN V(z7)=.5 RISE=1 TD=119u
+Vio8 v8 0 2.884
+Vcmd8 cmd8 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 120.1u 1 120.10199999999999u 0)
+Sod8 req8 0 cmd8 0 pin0
+Rpu8 v8 req8 4653
+Cin8 req8 0 15p
+Sin8 un in8 req8 0 seuil0
+Ri8 in8 0 100k
+Bclr8 y8 0 V=V(in8)*V(en)*3.094
+Rdel8 y8 rc8 9900
+Cdel8 rc8 0 4465p
+Sen8 un ena8 rc8 0 ent0
+Re8 ena8 0 100k
+Bz8 z8 0 V=1-V(in8)*V(en)
+Ba8 a8 0 V=V(z8)
+Aone8 un 0 arm 0 a8 na8 run8 0 DFLOP Vhigh=1 Td=40n
+Atwo8 run8 0 arm 0 z8 nb8 q8 0 DFLOP Vhigh=1 Td=40n
+Skill8 rst8 0 nb8 0 pin0
+Rr8 v8 rst8 1485
+Cr8 rst8 0 50p
+.save V(rst8) V(q8) V(run8) V(req8) V(a8) V(z8)
+.meas tran run8 FIND V(rst8) AT=105u
+.meas tran aun8 FIND V(run8) AT=105u
+.meas tran rdeux8 FIND V(rst8) AT=115u
+.meas tran adeux8 FIND V(run8) AT=115u
+.meas tran rarret8 FIND V(rst8) AT=121u
+.meas tran aarret8 FIND V(run8) AT=121u
+.meas tran ravant8 FIND V(rst8) AT=234u
+.meas tran aavant8 FIND V(run8) AT=234u
+.meas tran rbruit8 FIND V(rst8) AT=239u
+.meas tran abruit8 FIND V(run8) AT=239u
+.meas tran rsuiv8 FIND V(rst8) AT=335u
+.meas tran asuiv8 FIND V(run8) AT=335u
+.meas tran rfin8 FIND V(rst8) AT=345u
+.meas tran afin8 FIND V(run8) AT=345u
+.meas tran low8 WHEN V(rst8)=.4 FALL=1 TD=119u
+.meas tran clr8 WHEN V(z8)=.5 RISE=1 TD=119u
+Vio9 v9 0 2.884
+Vcmd9 cmd9 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 121u 1 121.002u 0)
+Sod9 req9 0 cmd9 0 pin0
+Rpu9 v9 req9 4653
+Cin9 req9 0 15p
+Sin9 un in9 req9 0 seuil0
+Ri9 in9 0 100k
+Bclr9 y9 0 V=V(in9)*V(en)*3.094
+Rdel9 y9 rc9 9900
+Cdel9 rc9 0 4465p
+Sen9 un ena9 rc9 0 ent0
+Re9 ena9 0 100k
+Bz9 z9 0 V=1-V(in9)*V(en)
+Ba9 a9 0 V=V(z9)
+Aone9 un 0 arm 0 a9 na9 run9 0 DFLOP Vhigh=1 Td=40n
+Atwo9 run9 0 arm 0 z9 nb9 q9 0 DFLOP Vhigh=1 Td=40n
+Skill9 rst9 0 nb9 0 pin0
+Rr9 v9 rst9 1485
+Cr9 rst9 0 50p
+.save V(rst9) V(q9) V(run9) V(req9) V(a9) V(z9)
+.meas tran run9 FIND V(rst9) AT=105u
+.meas tran aun9 FIND V(run9) AT=105u
+.meas tran rdeux9 FIND V(rst9) AT=115u
+.meas tran adeux9 FIND V(run9) AT=115u
+.meas tran rarret9 FIND V(rst9) AT=121u
+.meas tran aarret9 FIND V(run9) AT=121u
+.meas tran ravant9 FIND V(rst9) AT=234u
+.meas tran aavant9 FIND V(run9) AT=234u
+.meas tran rbruit9 FIND V(rst9) AT=239u
+.meas tran abruit9 FIND V(run9) AT=239u
+.meas tran rsuiv9 FIND V(rst9) AT=335u
+.meas tran asuiv9 FIND V(run9) AT=335u
+.meas tran rfin9 FIND V(rst9) AT=345u
+.meas tran afin9 FIND V(run9) AT=345u
+.meas tran low9 WHEN V(rst9)=.4 FALL=1 TD=119u
+.meas tran clr9 WHEN V(z9)=.5 RISE=1 TD=119u
+Vio10 v10 0 2.884
+Vcmd10 cmd10 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 145u 1 145.002u 0)
+Sod10 req10 0 cmd10 0 pin0
+Rpu10 v10 req10 4653
+Cin10 req10 0 15p
+Sin10 un in10 req10 0 seuil0
+Ri10 in10 0 100k
+Bclr10 y10 0 V=V(in10)*V(en)*3.094
+Rdel10 y10 rc10 9900
+Cdel10 rc10 0 4465p
+Sen10 un ena10 rc10 0 ent0
+Re10 ena10 0 100k
+Bz10 z10 0 V=1-V(in10)*V(en)
+Ba10 a10 0 V=V(z10)
+Aone10 un 0 arm 0 a10 na10 run10 0 DFLOP Vhigh=1 Td=40n
+Atwo10 run10 0 arm 0 z10 nb10 q10 0 DFLOP Vhigh=1 Td=40n
+Skill10 rst10 0 nb10 0 pin0
+Rr10 v10 rst10 1485
+Cr10 rst10 0 50p
+.save V(rst10) V(q10) V(run10) V(req10) V(a10) V(z10)
+.meas tran run10 FIND V(rst10) AT=105u
+.meas tran aun10 FIND V(run10) AT=105u
+.meas tran rdeux10 FIND V(rst10) AT=115u
+.meas tran adeux10 FIND V(run10) AT=115u
+.meas tran rarret10 FIND V(rst10) AT=121u
+.meas tran aarret10 FIND V(run10) AT=121u
+.meas tran ravant10 FIND V(rst10) AT=234u
+.meas tran aavant10 FIND V(run10) AT=234u
+.meas tran rbruit10 FIND V(rst10) AT=239u
+.meas tran abruit10 FIND V(run10) AT=239u
+.meas tran rsuiv10 FIND V(rst10) AT=335u
+.meas tran asuiv10 FIND V(run10) AT=335u
+.meas tran rfin10 FIND V(rst10) AT=345u
+.meas tran afin10 FIND V(run10) AT=345u
+.meas tran low10 WHEN V(rst10)=.4 FALL=1 TD=119u
+.meas tran clr10 WHEN V(z10)=.5 RISE=1 TD=119u
+Vio11 v11 0 2.884
+Vcmd11 cmd11 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 220u 1 220.002u 0)
+Sod11 req11 0 cmd11 0 pin0
+Rpu11 v11 req11 4653
+Cin11 req11 0 15p
+Sin11 un in11 req11 0 seuil0
+Ri11 in11 0 100k
+Bclr11 y11 0 V=V(in11)*V(en)*3.094
+Rdel11 y11 rc11 9900
+Cdel11 rc11 0 4465p
+Sen11 un ena11 rc11 0 ent0
+Re11 ena11 0 100k
+Bz11 z11 0 V=1-V(in11)*V(en)
+Ba11 a11 0 V=V(z11)
+Aone11 un 0 arm 0 a11 na11 run11 0 DFLOP Vhigh=1 Td=40n
+Atwo11 run11 0 arm 0 z11 nb11 q11 0 DFLOP Vhigh=1 Td=40n
+Skill11 rst11 0 nb11 0 pin0
+Rr11 v11 rst11 1485
+Cr11 rst11 0 50p
+.save V(rst11) V(q11) V(run11) V(req11) V(a11) V(z11)
+.meas tran run11 FIND V(rst11) AT=105u
+.meas tran aun11 FIND V(run11) AT=105u
+.meas tran rdeux11 FIND V(rst11) AT=115u
+.meas tran adeux11 FIND V(run11) AT=115u
+.meas tran rarret11 FIND V(rst11) AT=121u
+.meas tran aarret11 FIND V(run11) AT=121u
+.meas tran ravant11 FIND V(rst11) AT=234u
+.meas tran aavant11 FIND V(run11) AT=234u
+.meas tran rbruit11 FIND V(rst11) AT=239u
+.meas tran abruit11 FIND V(run11) AT=239u
+.meas tran rsuiv11 FIND V(rst11) AT=335u
+.meas tran asuiv11 FIND V(run11) AT=335u
+.meas tran rfin11 FIND V(rst11) AT=345u
+.meas tran afin11 FIND V(run11) AT=345u
+.meas tran low11 WHEN V(rst11)=.4 FALL=1 TD=119u
+.meas tran clr11 WHEN V(z11)=.5 RISE=1 TD=119u
+Vio12 v12 0 2.673
+Vcmd12 cmd12 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 120.1u 1 120.10199999999999u 0)
+Sod12 req12 0 cmd12 0 pin1
+Rpu12 v12 req12 4747
+Cin12 req12 0 60p
+Sin12 un in12 req12 0 seuil1
+Ri12 in12 0 100k
+Bclr12 y12 0 V=V(in12)*V(en)*3.465
+Rdel12 y12 rc12 10100
+Cdel12 rc12 0 4935p
+Sen12 un ena12 rc12 0 ent1
+Re12 ena12 0 100k
+Bz12 z12 0 V=1-V(in12)*V(en)
+Ba12 a12 0 V=V(z12)
+Aone12 un 0 arm 0 a12 na12 run12 0 DFLOP Vhigh=1 Td=40n
+Atwo12 run12 0 arm 0 z12 nb12 q12 0 DFLOP Vhigh=1 Td=40n
+Skill12 rst12 0 nb12 0 pin1
+Rr12 v12 rst12 1515
+Cr12 rst12 0 160p
+.save V(rst12) V(q12) V(run12) V(req12) V(a12) V(z12)
+.meas tran run12 FIND V(rst12) AT=105u
+.meas tran aun12 FIND V(run12) AT=105u
+.meas tran rdeux12 FIND V(rst12) AT=115u
+.meas tran adeux12 FIND V(run12) AT=115u
+.meas tran rarret12 FIND V(rst12) AT=121u
+.meas tran aarret12 FIND V(run12) AT=121u
+.meas tran ravant12 FIND V(rst12) AT=234u
+.meas tran aavant12 FIND V(run12) AT=234u
+.meas tran rbruit12 FIND V(rst12) AT=239u
+.meas tran abruit12 FIND V(run12) AT=239u
+.meas tran rsuiv12 FIND V(rst12) AT=335u
+.meas tran asuiv12 FIND V(run12) AT=335u
+.meas tran rfin12 FIND V(rst12) AT=345u
+.meas tran afin12 FIND V(run12) AT=345u
+.meas tran low12 WHEN V(rst12)=.4 FALL=1 TD=119u
+.meas tran clr12 WHEN V(z12)=.5 RISE=1 TD=119u
+Vio13 v13 0 2.673
+Vcmd13 cmd13 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 121u 1 121.002u 0)
+Sod13 req13 0 cmd13 0 pin1
+Rpu13 v13 req13 4747
+Cin13 req13 0 60p
+Sin13 un in13 req13 0 seuil1
+Ri13 in13 0 100k
+Bclr13 y13 0 V=V(in13)*V(en)*3.465
+Rdel13 y13 rc13 10100
+Cdel13 rc13 0 4935p
+Sen13 un ena13 rc13 0 ent1
+Re13 ena13 0 100k
+Bz13 z13 0 V=1-V(in13)*V(en)
+Ba13 a13 0 V=V(z13)
+Aone13 un 0 arm 0 a13 na13 run13 0 DFLOP Vhigh=1 Td=40n
+Atwo13 run13 0 arm 0 z13 nb13 q13 0 DFLOP Vhigh=1 Td=40n
+Skill13 rst13 0 nb13 0 pin1
+Rr13 v13 rst13 1515
+Cr13 rst13 0 160p
+.save V(rst13) V(q13) V(run13) V(req13) V(a13) V(z13)
+.meas tran run13 FIND V(rst13) AT=105u
+.meas tran aun13 FIND V(run13) AT=105u
+.meas tran rdeux13 FIND V(rst13) AT=115u
+.meas tran adeux13 FIND V(run13) AT=115u
+.meas tran rarret13 FIND V(rst13) AT=121u
+.meas tran aarret13 FIND V(run13) AT=121u
+.meas tran ravant13 FIND V(rst13) AT=234u
+.meas tran aavant13 FIND V(run13) AT=234u
+.meas tran rbruit13 FIND V(rst13) AT=239u
+.meas tran abruit13 FIND V(run13) AT=239u
+.meas tran rsuiv13 FIND V(rst13) AT=335u
+.meas tran asuiv13 FIND V(run13) AT=335u
+.meas tran rfin13 FIND V(rst13) AT=345u
+.meas tran afin13 FIND V(run13) AT=345u
+.meas tran low13 WHEN V(rst13)=.4 FALL=1 TD=119u
+.meas tran clr13 WHEN V(z13)=.5 RISE=1 TD=119u
+Vio14 v14 0 2.673
+Vcmd14 cmd14 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 145u 1 145.002u 0)
+Sod14 req14 0 cmd14 0 pin1
+Rpu14 v14 req14 4747
+Cin14 req14 0 60p
+Sin14 un in14 req14 0 seuil1
+Ri14 in14 0 100k
+Bclr14 y14 0 V=V(in14)*V(en)*3.465
+Rdel14 y14 rc14 10100
+Cdel14 rc14 0 4935p
+Sen14 un ena14 rc14 0 ent1
+Re14 ena14 0 100k
+Bz14 z14 0 V=1-V(in14)*V(en)
+Ba14 a14 0 V=V(z14)
+Aone14 un 0 arm 0 a14 na14 run14 0 DFLOP Vhigh=1 Td=40n
+Atwo14 run14 0 arm 0 z14 nb14 q14 0 DFLOP Vhigh=1 Td=40n
+Skill14 rst14 0 nb14 0 pin1
+Rr14 v14 rst14 1515
+Cr14 rst14 0 160p
+.save V(rst14) V(q14) V(run14) V(req14) V(a14) V(z14)
+.meas tran run14 FIND V(rst14) AT=105u
+.meas tran aun14 FIND V(run14) AT=105u
+.meas tran rdeux14 FIND V(rst14) AT=115u
+.meas tran adeux14 FIND V(run14) AT=115u
+.meas tran rarret14 FIND V(rst14) AT=121u
+.meas tran aarret14 FIND V(run14) AT=121u
+.meas tran ravant14 FIND V(rst14) AT=234u
+.meas tran aavant14 FIND V(run14) AT=234u
+.meas tran rbruit14 FIND V(rst14) AT=239u
+.meas tran abruit14 FIND V(run14) AT=239u
+.meas tran rsuiv14 FIND V(rst14) AT=335u
+.meas tran asuiv14 FIND V(run14) AT=335u
+.meas tran rfin14 FIND V(rst14) AT=345u
+.meas tran afin14 FIND V(run14) AT=345u
+.meas tran low14 WHEN V(rst14)=.4 FALL=1 TD=119u
+.meas tran clr14 WHEN V(z14)=.5 RISE=1 TD=119u
+Vio15 v15 0 2.673
+Vcmd15 cmd15 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 220u 1 220.002u 0)
+Sod15 req15 0 cmd15 0 pin1
+Rpu15 v15 req15 4747
+Cin15 req15 0 60p
+Sin15 un in15 req15 0 seuil1
+Ri15 in15 0 100k
+Bclr15 y15 0 V=V(in15)*V(en)*3.465
+Rdel15 y15 rc15 10100
+Cdel15 rc15 0 4935p
+Sen15 un ena15 rc15 0 ent1
+Re15 ena15 0 100k
+Bz15 z15 0 V=1-V(in15)*V(en)
+Ba15 a15 0 V=V(z15)
+Aone15 un 0 arm 0 a15 na15 run15 0 DFLOP Vhigh=1 Td=40n
+Atwo15 run15 0 arm 0 z15 nb15 q15 0 DFLOP Vhigh=1 Td=40n
+Skill15 rst15 0 nb15 0 pin1
+Rr15 v15 rst15 1515
+Cr15 rst15 0 160p
+.save V(rst15) V(q15) V(run15) V(req15) V(a15) V(z15)
+.meas tran run15 FIND V(rst15) AT=105u
+.meas tran aun15 FIND V(run15) AT=105u
+.meas tran rdeux15 FIND V(rst15) AT=115u
+.meas tran adeux15 FIND V(run15) AT=115u
+.meas tran rarret15 FIND V(rst15) AT=121u
+.meas tran aarret15 FIND V(run15) AT=121u
+.meas tran ravant15 FIND V(rst15) AT=234u
+.meas tran aavant15 FIND V(run15) AT=234u
+.meas tran rbruit15 FIND V(rst15) AT=239u
+.meas tran abruit15 FIND V(run15) AT=239u
+.meas tran rsuiv15 FIND V(rst15) AT=335u
+.meas tran asuiv15 FIND V(run15) AT=335u
+.meas tran rfin15 FIND V(rst15) AT=345u
+.meas tran afin15 FIND V(run15) AT=345u
+.meas tran low15 WHEN V(rst15)=.4 FALL=1 TD=119u
+.meas tran clr15 WHEN V(z15)=.5 RISE=1 TD=119u
+Vio16 v16 0 2.884
+Vcmd16 cmd16 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 120.1u 1 120.10199999999999u 0)
+Sod16 req16 0 cmd16 0 pin0
+Rpu16 v16 req16 4653
+Cin16 req16 0 15p
+Sin16 un in16 req16 0 seuil0
+Ri16 in16 0 100k
+Bclr16 y16 0 V=V(in16)*V(en)*3.094
+Rdel16 y16 rc16 9900
+Cdel16 rc16 0 4465p
+Sen16 un ena16 rc16 0 ent0
+Re16 ena16 0 100k
+Bz16 z16 0 V=1-V(in16)*V(en)
+Ba16 a16 0 V=1-V(ena16)
+Aone16 un 0 arm 0 a16 na16 run16 0 DFLOP Vhigh=1 Td=40n
+Atwo16 run16 0 arm 0 z16 nb16 q16 0 DFLOP Vhigh=1 Td=40n
+Skill16 rst16 0 nb16 0 pin0
+Rr16 v16 rst16 1485
+Cr16 rst16 0 50p
+.save V(rst16) V(q16) V(run16) V(req16) V(a16) V(z16)
+.meas tran run16 FIND V(rst16) AT=105u
+.meas tran aun16 FIND V(run16) AT=105u
+.meas tran rdeux16 FIND V(rst16) AT=115u
+.meas tran adeux16 FIND V(run16) AT=115u
+.meas tran rarret16 FIND V(rst16) AT=121u
+.meas tran aarret16 FIND V(run16) AT=121u
+.meas tran ravant16 FIND V(rst16) AT=234u
+.meas tran aavant16 FIND V(run16) AT=234u
+.meas tran rbruit16 FIND V(rst16) AT=239u
+.meas tran abruit16 FIND V(run16) AT=239u
+.meas tran rsuiv16 FIND V(rst16) AT=335u
+.meas tran asuiv16 FIND V(run16) AT=335u
+.meas tran rfin16 FIND V(rst16) AT=345u
+.meas tran afin16 FIND V(run16) AT=345u
+.meas tran low16 WHEN V(rst16)=.4 FALL=1 TD=119u
+.meas tran clr16 WHEN V(z16)=.5 RISE=1 TD=119u
+Vio17 v17 0 2.884
+Vcmd17 cmd17 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 121u 1 121.002u 0)
+Sod17 req17 0 cmd17 0 pin0
+Rpu17 v17 req17 4653
+Cin17 req17 0 15p
+Sin17 un in17 req17 0 seuil0
+Ri17 in17 0 100k
+Bclr17 y17 0 V=V(in17)*V(en)*3.094
+Rdel17 y17 rc17 9900
+Cdel17 rc17 0 4465p
+Sen17 un ena17 rc17 0 ent0
+Re17 ena17 0 100k
+Bz17 z17 0 V=1-V(in17)*V(en)
+Ba17 a17 0 V=1-V(ena17)
+Aone17 un 0 arm 0 a17 na17 run17 0 DFLOP Vhigh=1 Td=40n
+Atwo17 run17 0 arm 0 z17 nb17 q17 0 DFLOP Vhigh=1 Td=40n
+Skill17 rst17 0 nb17 0 pin0
+Rr17 v17 rst17 1485
+Cr17 rst17 0 50p
+.save V(rst17) V(q17) V(run17) V(req17) V(a17) V(z17)
+.meas tran run17 FIND V(rst17) AT=105u
+.meas tran aun17 FIND V(run17) AT=105u
+.meas tran rdeux17 FIND V(rst17) AT=115u
+.meas tran adeux17 FIND V(run17) AT=115u
+.meas tran rarret17 FIND V(rst17) AT=121u
+.meas tran aarret17 FIND V(run17) AT=121u
+.meas tran ravant17 FIND V(rst17) AT=234u
+.meas tran aavant17 FIND V(run17) AT=234u
+.meas tran rbruit17 FIND V(rst17) AT=239u
+.meas tran abruit17 FIND V(run17) AT=239u
+.meas tran rsuiv17 FIND V(rst17) AT=335u
+.meas tran asuiv17 FIND V(run17) AT=335u
+.meas tran rfin17 FIND V(rst17) AT=345u
+.meas tran afin17 FIND V(run17) AT=345u
+.meas tran low17 WHEN V(rst17)=.4 FALL=1 TD=119u
+.meas tran clr17 WHEN V(z17)=.5 RISE=1 TD=119u
+Vio18 v18 0 2.884
+Vcmd18 cmd18 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 145u 1 145.002u 0)
+Sod18 req18 0 cmd18 0 pin0
+Rpu18 v18 req18 4653
+Cin18 req18 0 15p
+Sin18 un in18 req18 0 seuil0
+Ri18 in18 0 100k
+Bclr18 y18 0 V=V(in18)*V(en)*3.094
+Rdel18 y18 rc18 9900
+Cdel18 rc18 0 4465p
+Sen18 un ena18 rc18 0 ent0
+Re18 ena18 0 100k
+Bz18 z18 0 V=1-V(in18)*V(en)
+Ba18 a18 0 V=1-V(ena18)
+Aone18 un 0 arm 0 a18 na18 run18 0 DFLOP Vhigh=1 Td=40n
+Atwo18 run18 0 arm 0 z18 nb18 q18 0 DFLOP Vhigh=1 Td=40n
+Skill18 rst18 0 nb18 0 pin0
+Rr18 v18 rst18 1485
+Cr18 rst18 0 50p
+.save V(rst18) V(q18) V(run18) V(req18) V(a18) V(z18)
+.meas tran run18 FIND V(rst18) AT=105u
+.meas tran aun18 FIND V(run18) AT=105u
+.meas tran rdeux18 FIND V(rst18) AT=115u
+.meas tran adeux18 FIND V(run18) AT=115u
+.meas tran rarret18 FIND V(rst18) AT=121u
+.meas tran aarret18 FIND V(run18) AT=121u
+.meas tran ravant18 FIND V(rst18) AT=234u
+.meas tran aavant18 FIND V(run18) AT=234u
+.meas tran rbruit18 FIND V(rst18) AT=239u
+.meas tran abruit18 FIND V(run18) AT=239u
+.meas tran rsuiv18 FIND V(rst18) AT=335u
+.meas tran asuiv18 FIND V(run18) AT=335u
+.meas tran rfin18 FIND V(rst18) AT=345u
+.meas tran afin18 FIND V(run18) AT=345u
+.meas tran low18 WHEN V(rst18)=.4 FALL=1 TD=119u
+.meas tran clr18 WHEN V(z18)=.5 RISE=1 TD=119u
+Vio19 v19 0 2.884
+Vcmd19 cmd19 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 220u 1 220.002u 0)
+Sod19 req19 0 cmd19 0 pin0
+Rpu19 v19 req19 4653
+Cin19 req19 0 15p
+Sin19 un in19 req19 0 seuil0
+Ri19 in19 0 100k
+Bclr19 y19 0 V=V(in19)*V(en)*3.094
+Rdel19 y19 rc19 9900
+Cdel19 rc19 0 4465p
+Sen19 un ena19 rc19 0 ent0
+Re19 ena19 0 100k
+Bz19 z19 0 V=1-V(in19)*V(en)
+Ba19 a19 0 V=1-V(ena19)
+Aone19 un 0 arm 0 a19 na19 run19 0 DFLOP Vhigh=1 Td=40n
+Atwo19 run19 0 arm 0 z19 nb19 q19 0 DFLOP Vhigh=1 Td=40n
+Skill19 rst19 0 nb19 0 pin0
+Rr19 v19 rst19 1485
+Cr19 rst19 0 50p
+.save V(rst19) V(q19) V(run19) V(req19) V(a19) V(z19)
+.meas tran run19 FIND V(rst19) AT=105u
+.meas tran aun19 FIND V(run19) AT=105u
+.meas tran rdeux19 FIND V(rst19) AT=115u
+.meas tran adeux19 FIND V(run19) AT=115u
+.meas tran rarret19 FIND V(rst19) AT=121u
+.meas tran aarret19 FIND V(run19) AT=121u
+.meas tran ravant19 FIND V(rst19) AT=234u
+.meas tran aavant19 FIND V(run19) AT=234u
+.meas tran rbruit19 FIND V(rst19) AT=239u
+.meas tran abruit19 FIND V(run19) AT=239u
+.meas tran rsuiv19 FIND V(rst19) AT=335u
+.meas tran asuiv19 FIND V(run19) AT=335u
+.meas tran rfin19 FIND V(rst19) AT=345u
+.meas tran afin19 FIND V(run19) AT=345u
+.meas tran low19 WHEN V(rst19)=.4 FALL=1 TD=119u
+.meas tran clr19 WHEN V(z19)=.5 RISE=1 TD=119u
+Vio20 v20 0 2.673
+Vcmd20 cmd20 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 120.1u 1 120.10199999999999u 0)
+Sod20 req20 0 cmd20 0 pin1
+Rpu20 v20 req20 4747
+Cin20 req20 0 60p
+Sin20 un in20 req20 0 seuil1
+Ri20 in20 0 100k
+Bclr20 y20 0 V=V(in20)*V(en)*3.465
+Rdel20 y20 rc20 10100
+Cdel20 rc20 0 4935p
+Sen20 un ena20 rc20 0 ent1
+Re20 ena20 0 100k
+Bz20 z20 0 V=1-V(in20)*V(en)
+Ba20 a20 0 V=1-V(ena20)
+Aone20 un 0 arm 0 a20 na20 run20 0 DFLOP Vhigh=1 Td=40n
+Atwo20 run20 0 arm 0 z20 nb20 q20 0 DFLOP Vhigh=1 Td=40n
+Skill20 rst20 0 nb20 0 pin1
+Rr20 v20 rst20 1515
+Cr20 rst20 0 160p
+.save V(rst20) V(q20) V(run20) V(req20) V(a20) V(z20)
+.meas tran run20 FIND V(rst20) AT=105u
+.meas tran aun20 FIND V(run20) AT=105u
+.meas tran rdeux20 FIND V(rst20) AT=115u
+.meas tran adeux20 FIND V(run20) AT=115u
+.meas tran rarret20 FIND V(rst20) AT=121u
+.meas tran aarret20 FIND V(run20) AT=121u
+.meas tran ravant20 FIND V(rst20) AT=234u
+.meas tran aavant20 FIND V(run20) AT=234u
+.meas tran rbruit20 FIND V(rst20) AT=239u
+.meas tran abruit20 FIND V(run20) AT=239u
+.meas tran rsuiv20 FIND V(rst20) AT=335u
+.meas tran asuiv20 FIND V(run20) AT=335u
+.meas tran rfin20 FIND V(rst20) AT=345u
+.meas tran afin20 FIND V(run20) AT=345u
+.meas tran low20 WHEN V(rst20)=.4 FALL=1 TD=119u
+.meas tran clr20 WHEN V(z20)=.5 RISE=1 TD=119u
+Vio21 v21 0 2.673
+Vcmd21 cmd21 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 121u 1 121.002u 0)
+Sod21 req21 0 cmd21 0 pin1
+Rpu21 v21 req21 4747
+Cin21 req21 0 60p
+Sin21 un in21 req21 0 seuil1
+Ri21 in21 0 100k
+Bclr21 y21 0 V=V(in21)*V(en)*3.465
+Rdel21 y21 rc21 10100
+Cdel21 rc21 0 4935p
+Sen21 un ena21 rc21 0 ent1
+Re21 ena21 0 100k
+Bz21 z21 0 V=1-V(in21)*V(en)
+Ba21 a21 0 V=1-V(ena21)
+Aone21 un 0 arm 0 a21 na21 run21 0 DFLOP Vhigh=1 Td=40n
+Atwo21 run21 0 arm 0 z21 nb21 q21 0 DFLOP Vhigh=1 Td=40n
+Skill21 rst21 0 nb21 0 pin1
+Rr21 v21 rst21 1515
+Cr21 rst21 0 160p
+.save V(rst21) V(q21) V(run21) V(req21) V(a21) V(z21)
+.meas tran run21 FIND V(rst21) AT=105u
+.meas tran aun21 FIND V(run21) AT=105u
+.meas tran rdeux21 FIND V(rst21) AT=115u
+.meas tran adeux21 FIND V(run21) AT=115u
+.meas tran rarret21 FIND V(rst21) AT=121u
+.meas tran aarret21 FIND V(run21) AT=121u
+.meas tran ravant21 FIND V(rst21) AT=234u
+.meas tran aavant21 FIND V(run21) AT=234u
+.meas tran rbruit21 FIND V(rst21) AT=239u
+.meas tran abruit21 FIND V(run21) AT=239u
+.meas tran rsuiv21 FIND V(rst21) AT=335u
+.meas tran asuiv21 FIND V(run21) AT=335u
+.meas tran rfin21 FIND V(rst21) AT=345u
+.meas tran afin21 FIND V(run21) AT=345u
+.meas tran low21 WHEN V(rst21)=.4 FALL=1 TD=119u
+.meas tran clr21 WHEN V(z21)=.5 RISE=1 TD=119u
+Vio22 v22 0 2.673
+Vcmd22 cmd22 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 145u 1 145.002u 0)
+Sod22 req22 0 cmd22 0 pin1
+Rpu22 v22 req22 4747
+Cin22 req22 0 60p
+Sin22 un in22 req22 0 seuil1
+Ri22 in22 0 100k
+Bclr22 y22 0 V=V(in22)*V(en)*3.465
+Rdel22 y22 rc22 10100
+Cdel22 rc22 0 4935p
+Sen22 un ena22 rc22 0 ent1
+Re22 ena22 0 100k
+Bz22 z22 0 V=1-V(in22)*V(en)
+Ba22 a22 0 V=1-V(ena22)
+Aone22 un 0 arm 0 a22 na22 run22 0 DFLOP Vhigh=1 Td=40n
+Atwo22 run22 0 arm 0 z22 nb22 q22 0 DFLOP Vhigh=1 Td=40n
+Skill22 rst22 0 nb22 0 pin1
+Rr22 v22 rst22 1515
+Cr22 rst22 0 160p
+.save V(rst22) V(q22) V(run22) V(req22) V(a22) V(z22)
+.meas tran run22 FIND V(rst22) AT=105u
+.meas tran aun22 FIND V(run22) AT=105u
+.meas tran rdeux22 FIND V(rst22) AT=115u
+.meas tran adeux22 FIND V(run22) AT=115u
+.meas tran rarret22 FIND V(rst22) AT=121u
+.meas tran aarret22 FIND V(run22) AT=121u
+.meas tran ravant22 FIND V(rst22) AT=234u
+.meas tran aavant22 FIND V(run22) AT=234u
+.meas tran rbruit22 FIND V(rst22) AT=239u
+.meas tran abruit22 FIND V(run22) AT=239u
+.meas tran rsuiv22 FIND V(rst22) AT=335u
+.meas tran asuiv22 FIND V(run22) AT=335u
+.meas tran rfin22 FIND V(rst22) AT=345u
+.meas tran afin22 FIND V(run22) AT=345u
+.meas tran low22 WHEN V(rst22)=.4 FALL=1 TD=119u
+.meas tran clr22 WHEN V(z22)=.5 RISE=1 TD=119u
+Vio23 v23 0 2.673
+Vcmd23 cmd23 0 PWL(0 1 2u 1 2.002u 0 120u 0 120.002u 1 220u 1 220.002u 0)
+Sod23 req23 0 cmd23 0 pin1
+Rpu23 v23 req23 4747
+Cin23 req23 0 60p
+Sin23 un in23 req23 0 seuil1
+Ri23 in23 0 100k
+Bclr23 y23 0 V=V(in23)*V(en)*3.465
+Rdel23 y23 rc23 10100
+Cdel23 rc23 0 4935p
+Sen23 un ena23 rc23 0 ent1
+Re23 ena23 0 100k
+Bz23 z23 0 V=1-V(in23)*V(en)
+Ba23 a23 0 V=1-V(ena23)
+Aone23 un 0 arm 0 a23 na23 run23 0 DFLOP Vhigh=1 Td=40n
+Atwo23 run23 0 arm 0 z23 nb23 q23 0 DFLOP Vhigh=1 Td=40n
+Skill23 rst23 0 nb23 0 pin1
+Rr23 v23 rst23 1515
+Cr23 rst23 0 160p
+.save V(rst23) V(q23) V(run23) V(req23) V(a23) V(z23)
+.meas tran run23 FIND V(rst23) AT=105u
+.meas tran aun23 FIND V(run23) AT=105u
+.meas tran rdeux23 FIND V(rst23) AT=115u
+.meas tran adeux23 FIND V(run23) AT=115u
+.meas tran rarret23 FIND V(rst23) AT=121u
+.meas tran aarret23 FIND V(run23) AT=121u
+.meas tran ravant23 FIND V(rst23) AT=234u
+.meas tran aavant23 FIND V(run23) AT=234u
+.meas tran rbruit23 FIND V(rst23) AT=239u
+.meas tran abruit23 FIND V(run23) AT=239u
+.meas tran rsuiv23 FIND V(rst23) AT=335u
+.meas tran asuiv23 FIND V(run23) AT=335u
+.meas tran rfin23 FIND V(rst23) AT=345u
+.meas tran afin23 FIND V(run23) AT=345u
+.meas tran low23 WHEN V(rst23)=.4 FALL=1 TD=119u
+.meas tran clr23 WHEN V(z23)=.5 RISE=1 TD=119u
+.tran 0 346u 0 10n
+.end

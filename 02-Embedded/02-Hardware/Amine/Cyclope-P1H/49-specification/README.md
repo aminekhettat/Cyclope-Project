@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H110 · Effacement commun de la caméra](../110-effacement-gpio12/README.md)** · Le premier parasite après arrêt ne libère plus RESETB. Un parasite entre les ordres reste dangereux, y compris avec un contrôle logiciel juste avant le second front.
+
 **[H109 · Maintien local du reset caméra](../109-reset-local/README.md)** · La porte tient le reset déjà inhibé. Le relais après libération de GPIO12 et la reprise de Q2 restent ouverts. Filtre RC écarté.
 
 **[H108 · Comparaison V33 et DOVDD](../108-comparaison-rails/README.md)** · Le comparateur réduit le courant de retour, mais la coupure reste tardive et RESETB peut remonter. Variante écartée.

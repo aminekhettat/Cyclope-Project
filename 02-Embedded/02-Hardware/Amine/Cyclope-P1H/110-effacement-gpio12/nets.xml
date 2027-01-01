@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/DVP.kicad_sch</source>
+    <date>2027-01-01T06:22:33+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope H110 • étude monocarte</title>
+        <company>Blind Systems</company>
+        <rev>P1H-110</rev>
+        <date/>
+        <source>DVP.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C110">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H110" part="C110_H110" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>79536080-2894-51d2-933b-66cd4f571195</tstamps>
+    </comp>
+    <comp ref="C111">
+      <value>4n7</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C85980</field>
+        <field name="MPN">GRM1885C1H472JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H110" part="C111_H110" description=""/>
+      <property name="LCSC" value="C85980"/>
+      <property name="MPN" value="GRM1885C1H472JA01D"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>47732e1d-97b1-5fc8-82f4-5e5654e093f5</tstamps>
+    </comp>
+    <comp ref="C161">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H110" part="C161_H110" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>467f7a90-2f00-5deb-9674-29d004d0c8d0</tstamps>
+    </comp>
+    <comp ref="J0">
+      <value>INTERFACES</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H110" part="J0_H110" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a6127c24-9aec-5a81-900d-2b71915f864e</tstamps>
+    </comp>
+    <comp ref="R110">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25900</field>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H110" part="R110_H110" description=""/>
+      <property name="LCSC" value="C25900"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>48faa067-d879-5cc4-be26-e87758e5b7cb</tstamps>
+    </comp>
+    <comp ref="R111">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25900</field>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H110" part="R111_H110" description=""/>
+      <property name="LCSC" value="C25900"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e9d768a-4721-559e-bcc5-7346cc3df12d</tstamps>
+    </comp>
+    <comp ref="R602">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25900</field>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H110" part="R602_H110" description=""/>
+      <property name="LCSC" value="C25900"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f8ba43c5-4916-54ba-b4ee-aca7b768962d</tstamps>
+    </comp>
+    <comp ref="U110">
+      <value>SN74LVC1G97DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="LCSC">C128411</field>
+        <field name="MPN">SN74LVC1G97DBVR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H110" part="U110_H110" description=""/>
+      <property name="LCSC" value="C128411"/>
+      <property name="MPN" value="SN74LVC1G97DBVR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55a0b5c9-6033-530c-bf1e-729892e474fb</tstamps>
+    </comp>
+    <comp ref="U161">
+      <value>SN74LVC1G97DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="LCSC">C128411</field>
+        <field name="MPN">SN74LVC1G97DBVR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="H110" part="U161_H110" description=""/>
+      <property name="LCSC" value="C128411"/>
+      <property name="MPN" value="SN74LVC1G97DBVR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DVP.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>73e5c9ec-b2d4-54fe-883d-9334f76e9199</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="H110" part="C110_H110">
+      <fields>
+        <field name="Reference">C110</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H110" part="C111_H110">
+      <fields>
+        <field name="Reference">C111</field>
+        <field name="Value">4n7</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H110" part="C161_H110">
+      <fields>
+        <field name="Reference">C161</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H110" part="J0_H110">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">INTERFACES</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="DOVDD" type="power_out"/>
+        <pin num="2" name="V33" type="power_out"/>
+        <pin num="3" name="GND" type="power_out"/>
+        <pin num="4" name="EN_CORE" type="output"/>
+        <pin num="5" name="GPIO12" type="passive"/>
+        <pin num="6" name="CLR_CAM" type="input"/>
+        <pin num="7" name="RUN" type="output"/>
+        <pin num="8" name="GPIO11" type="output"/>
+        <pin num="9" name="XCLK_SRC" type="input"/>
+        <pin num="10" name="GATE_PWDN" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="H110" part="R110_H110">
+      <fields>
+        <field name="Reference">R110</field>
+        <field name="Value">4k7</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H110" part="R111_H110">
+      <fields>
+        <field name="Reference">R111</field>
+        <field name="Value">4k7</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H110" part="R602_H110">
+      <fields>
+        <field name="Reference">R602</field>
+        <field name="Value">4k7</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="H110" part="U110_H110">
+      <fields>
+        <field name="Reference">U110</field>
+        <field name="Value">SN74LVC1G97DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="A" type="input"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+        <pin num="6" name="C" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="H110" part="U161_H110">
+      <fields>
+        <field name="Reference">U161</field>
+        <field name="Value">SN74LVC1G97DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="A" type="input"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+        <pin num="6" name="C" type="input"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="H110">
+      <uri>KiCad/H110.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/CLK_OK" class="Default">
+      <node ref="R111" pin="1" pintype="passive"/>
+      <node ref="R602" pin="2" pintype="passive"/>
+      <node ref="U161" pin="6" pinfunction="C" pintype="input"/>
+    </net>
+    <net code="2" name="/CLR_CAM" class="Default">
+      <node ref="J0" pin="6" pinfunction="CLR_CAM" pintype="input"/>
+      <node ref="U110" pin="4" pinfunction="Y" pintype="output"/>
+    </net>
+    <net code="3" name="/DOVDD" class="Default">
+      <node ref="C161" pin="1" pintype="passive"/>
+      <node ref="J0" pin="1" pinfunction="DOVDD" pintype="power_out"/>
+      <node ref="R110" pin="1" pintype="passive"/>
+      <node ref="U161" pin="5" pinfunction="VCC" pintype="power_in"/>
+    </net>
+    <net code="4" name="/EN_CORE" class="Default">
+      <node ref="J0" pin="4" pinfunction="EN_CORE" pintype="output"/>
+      <node ref="U110" pin="6" pinfunction="C" pintype="input"/>
+    </net>
+    <net code="5" name="/GATE_PWDN" class="Default">
+      <node ref="C111" pin="1" pintype="passive"/>
+      <node ref="J0" pin="10" pinfunction="GATE_PWDN" pintype="input"/>
+      <node ref="R111" pin="2" pintype="passive"/>
+    </net>
+    <net code="6" name="/GND" class="Default">
+      <node ref="C110" pin="2" pintype="passive"/>
+      <node ref="C111" pin="2" pintype="passive"/>
+      <node ref="C161" pin="2" pintype="passive"/>
+      <node ref="J0" pin="3" pinfunction="GND" pintype="power_out"/>
+      <node ref="U110" pin="1" pinfunction="B" pintype="input"/>
+      <node ref="U110" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U161" pin="1" pinfunction="B" pintype="input"/>
+      <node ref="U161" pin="2" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="7" name="/GPIO11" class="Default">
+      <node ref="J0" pin="8" pinfunction="GPIO11" pintype="output"/>
+      <node ref="U161" pin="3" pinfunction="A" pintype="input"/>
+    </net>
+    <net code="8" name="/GPIO12" class="Default">
+      <node ref="J0" pin="5" pinfunction="GPIO12" pintype="passive"/>
+      <node ref="R110" pin="2" pintype="passive"/>
+      <node ref="U110" pin="3" pinfunction="A" pintype="input"/>
+    </net>
+    <net code="9" name="/RUN" class="Default">
+      <node ref="J0" pin="7" pinfunction="RUN" pintype="output"/>
+      <node ref="R602" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="/V33" class="Default">
+      <node ref="C110" pin="1" pintype="passive"/>
+      <node ref="J0" pin="2" pinfunction="V33" pintype="power_out"/>
+      <node ref="U110" pin="5" pinfunction="VCC" pintype="power_in"/>
+    </net>
+    <net code="11" name="/XCLK_SRC" class="Default">
+      <node ref="J0" pin="9" pinfunction="XCLK_SRC" pintype="input"/>
+      <node ref="U161" pin="4" pinfunction="Y" pintype="output"/>
+    </net>
+  </nets>
+</export>

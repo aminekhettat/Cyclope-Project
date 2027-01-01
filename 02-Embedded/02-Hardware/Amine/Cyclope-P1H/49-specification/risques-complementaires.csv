@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H110-1;F3;110-effacement-gpio12/AMDEC.csv;V33 absent et R110 actif;Ouvert
+H110-2;F4;110-effacement-gpio12/AMDEC.csv;Parasite entre les deux fronts ARM;Ouvert
+H110-3;F7;110-effacement-gpio12/AMDEC.csv;Permission coupée pendant XCLK haut;Ouvert
+H110-4;F9;110-effacement-gpio12/AMDEC.csv;PWDN remonte avant extinction XCLK;Ouvert
+H110-5;F18;110-effacement-gpio12/AMDEC.csv;Contrôle logiciel suivi immédiatement par un front parasite;Ouvert
 H109-1;F3;109-reset-local/AMDEC.csv;V33 absent et DOVDD présent;Ouvert
 H109-2;F4;109-reset-local/AMDEC.csv;GPIO12 se relâche avant KILL_LOCAL;Ouvert
 H109-3;F7;109-reset-local/AMDEC.csv;Filtre chargé lors de la perte de GPIO12;Ouvert

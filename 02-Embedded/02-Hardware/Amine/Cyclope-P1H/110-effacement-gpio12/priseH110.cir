@@ -1,0 +1,817 @@
+* H110 delayed RUN with 4.7nF and Schmitt AND, GPIO11 high as clock permission probe
+.options method=gear reltol=.0005
+Vun un 0 1
+Vfw fw 0 PWL(0 1 6u 1 6.002u 0)
+Vpend pend 0 PWL(0 1 8u 1 8.002u 0)
+.model pin0 SW(Ron=20 Roff=1G Vt=.5)
+.model seuil0 SW(Ron=1 Roff=1G Vt=1.345 Vh=0.155)
+.model fet0 NMOS(Level=1 Vto=0.45 Kp=1.2 Rs=.25 Rd=.25 Is=1p)
+.model pin1 SW(Ron=65 Roff=1G Vt=.5)
+.model seuil1 SW(Ron=1 Roff=1G Vt=1.52 Vh=0.68)
+.model fet1 NMOS(Level=1 Vto=0.95 Kp=0.65 Rs=.25 Rd=.25 Is=1p)
+Vio0 v0 0 2.884
+Vrun0 a0 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 0)
+Rtap0 t0 g0 4747.0
+Ct0 t0 0 5p
+Rout0 a0 t0 4688.0
+Cg0 g0 0 4489p
+Cm0 g0 pwd0 2.3p
+M0 pwd0 g0 p0 p0 fet0 W=100u L=100u
+Rpu0 v0 pwd0 1485
+Ri0 pwd0 0 100000
+Cpwd0 pwd0 0 40p
+Cp0 p0 0 15p
+Rp0 p0 0 100Meg
+Sod0 p0 0 pend 0 pin0
+.model tap0 SW(Ron=1 Roff=1G Vt=1.225 Vh=0.645)
+Sgate0 fw clk0 t0 0 tap0
+Rgate0 clk0 0 100k
+.save V(g0) V(pwd0) V(clk0)
+.meas tran avant0 FIND V(pwd0) AT=.9u
+.meas tran fin0 FIND V(pwd0) AT=200u
+.meas tran horloge0 FIND V(clk0) AT=200u
+.meas tran stop0 WHEN V(clk0)=.5 FALL=1
+.meas tran haut0 WHEN V(pwd0)=2.3072 RISE=1
+Vio1 v1 0 2.884
+Vrun1 a1 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 0)
+Rtap1 t1 g1 4747.0
+Ct1 t1 0 5p
+Rout1 a1 t1 4688.0
+Cg1 g1 0 4489p
+Cm1 g1 pwd1 2.3p
+M1 pwd1 g1 p1 p1 fet0 W=100u L=100u
+Rpu1 v1 pwd1 1485
+Ri1 pwd1 0 100000
+Cpwd1 pwd1 0 40p
+Cp1 p1 0 15p
+Rp1 p1 0 100Meg
+Sod1 p1 0 pend 0 pin0
+.model tap1 SW(Ron=1 Roff=1G Vt=1.355 Vh=0.5150000000000001)
+Sgate1 fw clk1 t1 0 tap1
+Rgate1 clk1 0 100k
+.save V(g1) V(pwd1) V(clk1)
+.meas tran avant1 FIND V(pwd1) AT=.9u
+.meas tran fin1 FIND V(pwd1) AT=200u
+.meas tran horloge1 FIND V(clk1) AT=200u
+.meas tran stop1 WHEN V(clk1)=.5 FALL=1
+.meas tran haut1 WHEN V(pwd1)=2.3072 RISE=1
+Vio2 v2 0 2.884
+Vrun2 a2 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 0)
+Rtap2 t2 g2 4747.0
+Ct2 t2 0 5p
+Rout2 a2 t2 4688.0
+Cg2 g2 0 4489p
+Cm2 g2 pwd2 2.3p
+M2 pwd2 g2 p2 p2 fet0 W=100u L=100u
+Rpu2 v2 pwd2 1485
+Ri2 pwd2 0 100000
+Cpwd2 pwd2 0 40p
+Cp2 p2 0 15p
+Rp2 p2 0 100Meg
+Sod2 p2 0 pend 0 pin0
+.model tap2 SW(Ron=1 Roff=1G Vt=1.53 Vh=0.3400000000000001)
+Sgate2 fw clk2 t2 0 tap2
+Rgate2 clk2 0 100k
+.save V(g2) V(pwd2) V(clk2)
+.meas tran avant2 FIND V(pwd2) AT=.9u
+.meas tran fin2 FIND V(pwd2) AT=200u
+.meas tran horloge2 FIND V(clk2) AT=200u
+.meas tran stop2 WHEN V(clk2)=.5 FALL=1
+.meas tran haut2 WHEN V(pwd2)=2.3072 RISE=1
+Vio3 v3 0 2.884
+Vrun3 a3 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 0)
+Rtap3 t3 g3 4747.0
+Ct3 t3 0 5p
+Rout3 a3 t3 4688.0
+Cg3 g3 0 4489p
+Cm3 g3 pwd3 2.3p
+M3 pwd3 g3 p3 p3 fet0 W=100u L=100u
+Rpu3 v3 pwd3 1485
+Ri3 pwd3 0 100000
+Cpwd3 pwd3 0 40p
+Cp3 p3 0 15p
+Rp3 p3 0 100Meg
+Sod3 p3 0 un 0 pin0
+.model tap3 SW(Ron=1 Roff=1G Vt=1.225 Vh=0.645)
+Sgate3 un clk3 t3 0 tap3
+Rgate3 clk3 0 100k
+.save V(g3) V(pwd3) V(clk3)
+.meas tran avant3 FIND V(pwd3) AT=.9u
+.meas tran fin3 FIND V(pwd3) AT=200u
+.meas tran horloge3 FIND V(clk3) AT=200u
+.meas tran stop3 WHEN V(clk3)=.5 FALL=1
+.meas tran haut3 WHEN V(pwd3)=2.3072 RISE=1
+Vio4 v4 0 2.884
+Vrun4 a4 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 0)
+Rtap4 t4 g4 4747.0
+Ct4 t4 0 5p
+Rout4 a4 t4 4688.0
+Cg4 g4 0 4489p
+Cm4 g4 pwd4 2.3p
+M4 pwd4 g4 p4 p4 fet0 W=100u L=100u
+Rpu4 v4 pwd4 1485
+Ri4 pwd4 0 100000
+Cpwd4 pwd4 0 40p
+Cp4 p4 0 15p
+Rp4 p4 0 100Meg
+Sod4 p4 0 un 0 pin0
+.model tap4 SW(Ron=1 Roff=1G Vt=1.355 Vh=0.5150000000000001)
+Sgate4 un clk4 t4 0 tap4
+Rgate4 clk4 0 100k
+.save V(g4) V(pwd4) V(clk4)
+.meas tran avant4 FIND V(pwd4) AT=.9u
+.meas tran fin4 FIND V(pwd4) AT=200u
+.meas tran horloge4 FIND V(clk4) AT=200u
+.meas tran stop4 WHEN V(clk4)=.5 FALL=1
+.meas tran haut4 WHEN V(pwd4)=2.3072 RISE=1
+Vio5 v5 0 2.884
+Vrun5 a5 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 0)
+Rtap5 t5 g5 4747.0
+Ct5 t5 0 5p
+Rout5 a5 t5 4688.0
+Cg5 g5 0 4489p
+Cm5 g5 pwd5 2.3p
+M5 pwd5 g5 p5 p5 fet0 W=100u L=100u
+Rpu5 v5 pwd5 1485
+Ri5 pwd5 0 100000
+Cpwd5 pwd5 0 40p
+Cp5 p5 0 15p
+Rp5 p5 0 100Meg
+Sod5 p5 0 un 0 pin0
+.model tap5 SW(Ron=1 Roff=1G Vt=1.53 Vh=0.3400000000000001)
+Sgate5 un clk5 t5 0 tap5
+Rgate5 clk5 0 100k
+.save V(g5) V(pwd5) V(clk5)
+.meas tran avant5 FIND V(pwd5) AT=.9u
+.meas tran fin5 FIND V(pwd5) AT=200u
+.meas tran horloge5 FIND V(clk5) AT=200u
+.meas tran stop5 WHEN V(clk5)=.5 FALL=1
+.meas tran haut5 WHEN V(pwd5)=2.3072 RISE=1
+Vio6 v6 0 2.884
+Vrun6 a6 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 3.094)
+Rtap6 t6 g6 4747.0
+Ct6 t6 0 5p
+Rout6 a6 t6 4688.0
+Cg6 g6 0 4489p
+Cm6 g6 pwd6 2.3p
+M6 pwd6 g6 p6 p6 fet0 W=100u L=100u
+Rpu6 v6 pwd6 1485
+Ri6 pwd6 0 100000
+Cpwd6 pwd6 0 40p
+Cp6 p6 0 15p
+Rp6 p6 0 100Meg
+Sod6 p6 0 un 0 pin0
+.model tap6 SW(Ron=1 Roff=1G Vt=1.225 Vh=0.645)
+Sgate6 un clk6 t6 0 tap6
+Rgate6 clk6 0 100k
+.save V(g6) V(pwd6) V(clk6)
+.meas tran avant6 FIND V(pwd6) AT=.9u
+.meas tran fin6 FIND V(pwd6) AT=200u
+.meas tran horloge6 FIND V(clk6) AT=200u
+Vio7 v7 0 2.884
+Vrun7 a7 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 3.094)
+Rtap7 t7 g7 4747.0
+Ct7 t7 0 5p
+Rout7 a7 t7 4688.0
+Cg7 g7 0 4489p
+Cm7 g7 pwd7 2.3p
+M7 pwd7 g7 p7 p7 fet0 W=100u L=100u
+Rpu7 v7 pwd7 1485
+Ri7 pwd7 0 100000
+Cpwd7 pwd7 0 40p
+Cp7 p7 0 15p
+Rp7 p7 0 100Meg
+Sod7 p7 0 un 0 pin0
+.model tap7 SW(Ron=1 Roff=1G Vt=1.355 Vh=0.5150000000000001)
+Sgate7 un clk7 t7 0 tap7
+Rgate7 clk7 0 100k
+.save V(g7) V(pwd7) V(clk7)
+.meas tran avant7 FIND V(pwd7) AT=.9u
+.meas tran fin7 FIND V(pwd7) AT=200u
+.meas tran horloge7 FIND V(clk7) AT=200u
+Vio8 v8 0 2.884
+Vrun8 a8 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 3.094)
+Rtap8 t8 g8 4747.0
+Ct8 t8 0 5p
+Rout8 a8 t8 4688.0
+Cg8 g8 0 4489p
+Cm8 g8 pwd8 2.3p
+M8 pwd8 g8 p8 p8 fet0 W=100u L=100u
+Rpu8 v8 pwd8 1485
+Ri8 pwd8 0 100000
+Cpwd8 pwd8 0 40p
+Cp8 p8 0 15p
+Rp8 p8 0 100Meg
+Sod8 p8 0 un 0 pin0
+.model tap8 SW(Ron=1 Roff=1G Vt=1.53 Vh=0.3400000000000001)
+Sgate8 un clk8 t8 0 tap8
+Rgate8 clk8 0 100k
+.save V(g8) V(pwd8) V(clk8)
+.meas tran avant8 FIND V(pwd8) AT=.9u
+.meas tran fin8 FIND V(pwd8) AT=200u
+.meas tran horloge8 FIND V(clk8) AT=200u
+Vio9 v9 0 2.673
+Vrun9 a9 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 0)
+Rtap9 t9 g9 4653.0
+Ct9 t9 0 5p
+Rout9 a9 t9 4882.0
+Cg9 g9 0 4959p
+Cm9 g9 pwd9 2.3p
+M9 pwd9 g9 p9 p9 fet1 W=100u L=100u
+Rpu9 v9 pwd9 1515
+Ri9 pwd9 0 10000
+Cpwd9 pwd9 0 150p
+Cp9 p9 0 15p
+Rp9 p9 0 100Meg
+Sod9 p9 0 pend 0 pin1
+.model tap9 SW(Ron=1 Roff=1G Vt=1.225 Vh=0.645)
+Sgate9 fw clk9 t9 0 tap9
+Rgate9 clk9 0 100k
+.save V(g9) V(pwd9) V(clk9)
+.meas tran avant9 FIND V(pwd9) AT=.9u
+.meas tran fin9 FIND V(pwd9) AT=200u
+.meas tran horloge9 FIND V(clk9) AT=200u
+.meas tran stop9 WHEN V(clk9)=.5 FALL=1
+.meas tran haut9 WHEN V(pwd9)=2.1384000000000003 RISE=1
+Vio10 v10 0 2.673
+Vrun10 a10 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 0)
+Rtap10 t10 g10 4653.0
+Ct10 t10 0 5p
+Rout10 a10 t10 4882.0
+Cg10 g10 0 4959p
+Cm10 g10 pwd10 2.3p
+M10 pwd10 g10 p10 p10 fet1 W=100u L=100u
+Rpu10 v10 pwd10 1515
+Ri10 pwd10 0 10000
+Cpwd10 pwd10 0 150p
+Cp10 p10 0 15p
+Rp10 p10 0 100Meg
+Sod10 p10 0 pend 0 pin1
+.model tap10 SW(Ron=1 Roff=1G Vt=1.355 Vh=0.5150000000000001)
+Sgate10 fw clk10 t10 0 tap10
+Rgate10 clk10 0 100k
+.save V(g10) V(pwd10) V(clk10)
+.meas tran avant10 FIND V(pwd10) AT=.9u
+.meas tran fin10 FIND V(pwd10) AT=200u
+.meas tran horloge10 FIND V(clk10) AT=200u
+.meas tran stop10 WHEN V(clk10)=.5 FALL=1
+.meas tran haut10 WHEN V(pwd10)=2.1384000000000003 RISE=1
+Vio11 v11 0 2.673
+Vrun11 a11 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 0)
+Rtap11 t11 g11 4653.0
+Ct11 t11 0 5p
+Rout11 a11 t11 4882.0
+Cg11 g11 0 4959p
+Cm11 g11 pwd11 2.3p
+M11 pwd11 g11 p11 p11 fet1 W=100u L=100u
+Rpu11 v11 pwd11 1515
+Ri11 pwd11 0 10000
+Cpwd11 pwd11 0 150p
+Cp11 p11 0 15p
+Rp11 p11 0 100Meg
+Sod11 p11 0 pend 0 pin1
+.model tap11 SW(Ron=1 Roff=1G Vt=1.53 Vh=0.3400000000000001)
+Sgate11 fw clk11 t11 0 tap11
+Rgate11 clk11 0 100k
+.save V(g11) V(pwd11) V(clk11)
+.meas tran avant11 FIND V(pwd11) AT=.9u
+.meas tran fin11 FIND V(pwd11) AT=200u
+.meas tran horloge11 FIND V(clk11) AT=200u
+.meas tran stop11 WHEN V(clk11)=.5 FALL=1
+.meas tran haut11 WHEN V(pwd11)=2.1384000000000003 RISE=1
+Vio12 v12 0 2.673
+Vrun12 a12 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 0)
+Rtap12 t12 g12 4653.0
+Ct12 t12 0 5p
+Rout12 a12 t12 4882.0
+Cg12 g12 0 4959p
+Cm12 g12 pwd12 2.3p
+M12 pwd12 g12 p12 p12 fet1 W=100u L=100u
+Rpu12 v12 pwd12 1515
+Ri12 pwd12 0 10000
+Cpwd12 pwd12 0 150p
+Cp12 p12 0 15p
+Rp12 p12 0 100Meg
+Sod12 p12 0 un 0 pin1
+.model tap12 SW(Ron=1 Roff=1G Vt=1.225 Vh=0.645)
+Sgate12 un clk12 t12 0 tap12
+Rgate12 clk12 0 100k
+.save V(g12) V(pwd12) V(clk12)
+.meas tran avant12 FIND V(pwd12) AT=.9u
+.meas tran fin12 FIND V(pwd12) AT=200u
+.meas tran horloge12 FIND V(clk12) AT=200u
+.meas tran stop12 WHEN V(clk12)=.5 FALL=1
+.meas tran haut12 WHEN V(pwd12)=2.1384000000000003 RISE=1
+Vio13 v13 0 2.673
+Vrun13 a13 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 0)
+Rtap13 t13 g13 4653.0
+Ct13 t13 0 5p
+Rout13 a13 t13 4882.0
+Cg13 g13 0 4959p
+Cm13 g13 pwd13 2.3p
+M13 pwd13 g13 p13 p13 fet1 W=100u L=100u
+Rpu13 v13 pwd13 1515
+Ri13 pwd13 0 10000
+Cpwd13 pwd13 0 150p
+Cp13 p13 0 15p
+Rp13 p13 0 100Meg
+Sod13 p13 0 un 0 pin1
+.model tap13 SW(Ron=1 Roff=1G Vt=1.355 Vh=0.5150000000000001)
+Sgate13 un clk13 t13 0 tap13
+Rgate13 clk13 0 100k
+.save V(g13) V(pwd13) V(clk13)
+.meas tran avant13 FIND V(pwd13) AT=.9u
+.meas tran fin13 FIND V(pwd13) AT=200u
+.meas tran horloge13 FIND V(clk13) AT=200u
+.meas tran stop13 WHEN V(clk13)=.5 FALL=1
+.meas tran haut13 WHEN V(pwd13)=2.1384000000000003 RISE=1
+Vio14 v14 0 2.673
+Vrun14 a14 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 0)
+Rtap14 t14 g14 4653.0
+Ct14 t14 0 5p
+Rout14 a14 t14 4882.0
+Cg14 g14 0 4959p
+Cm14 g14 pwd14 2.3p
+M14 pwd14 g14 p14 p14 fet1 W=100u L=100u
+Rpu14 v14 pwd14 1515
+Ri14 pwd14 0 10000
+Cpwd14 pwd14 0 150p
+Cp14 p14 0 15p
+Rp14 p14 0 100Meg
+Sod14 p14 0 un 0 pin1
+.model tap14 SW(Ron=1 Roff=1G Vt=1.53 Vh=0.3400000000000001)
+Sgate14 un clk14 t14 0 tap14
+Rgate14 clk14 0 100k
+.save V(g14) V(pwd14) V(clk14)
+.meas tran avant14 FIND V(pwd14) AT=.9u
+.meas tran fin14 FIND V(pwd14) AT=200u
+.meas tran horloge14 FIND V(clk14) AT=200u
+.meas tran stop14 WHEN V(clk14)=.5 FALL=1
+.meas tran haut14 WHEN V(pwd14)=2.1384000000000003 RISE=1
+Vio15 v15 0 2.673
+Vrun15 a15 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 3.465)
+Rtap15 t15 g15 4653.0
+Ct15 t15 0 5p
+Rout15 a15 t15 4882.0
+Cg15 g15 0 4959p
+Cm15 g15 pwd15 2.3p
+M15 pwd15 g15 p15 p15 fet1 W=100u L=100u
+Rpu15 v15 pwd15 1515
+Ri15 pwd15 0 10000
+Cpwd15 pwd15 0 150p
+Cp15 p15 0 15p
+Rp15 p15 0 100Meg
+Sod15 p15 0 un 0 pin1
+.model tap15 SW(Ron=1 Roff=1G Vt=1.225 Vh=0.645)
+Sgate15 un clk15 t15 0 tap15
+Rgate15 clk15 0 100k
+.save V(g15) V(pwd15) V(clk15)
+.meas tran avant15 FIND V(pwd15) AT=.9u
+.meas tran fin15 FIND V(pwd15) AT=200u
+.meas tran horloge15 FIND V(clk15) AT=200u
+Vio16 v16 0 2.673
+Vrun16 a16 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 3.465)
+Rtap16 t16 g16 4653.0
+Ct16 t16 0 5p
+Rout16 a16 t16 4882.0
+Cg16 g16 0 4959p
+Cm16 g16 pwd16 2.3p
+M16 pwd16 g16 p16 p16 fet1 W=100u L=100u
+Rpu16 v16 pwd16 1515
+Ri16 pwd16 0 10000
+Cpwd16 pwd16 0 150p
+Cp16 p16 0 15p
+Rp16 p16 0 100Meg
+Sod16 p16 0 un 0 pin1
+.model tap16 SW(Ron=1 Roff=1G Vt=1.355 Vh=0.5150000000000001)
+Sgate16 un clk16 t16 0 tap16
+Rgate16 clk16 0 100k
+.save V(g16) V(pwd16) V(clk16)
+.meas tran avant16 FIND V(pwd16) AT=.9u
+.meas tran fin16 FIND V(pwd16) AT=200u
+.meas tran horloge16 FIND V(clk16) AT=200u
+Vio17 v17 0 2.673
+Vrun17 a17 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 3.465)
+Rtap17 t17 g17 4653.0
+Ct17 t17 0 5p
+Rout17 a17 t17 4882.0
+Cg17 g17 0 4959p
+Cm17 g17 pwd17 2.3p
+M17 pwd17 g17 p17 p17 fet1 W=100u L=100u
+Rpu17 v17 pwd17 1515
+Ri17 pwd17 0 10000
+Cpwd17 pwd17 0 150p
+Cp17 p17 0 15p
+Rp17 p17 0 100Meg
+Sod17 p17 0 un 0 pin1
+.model tap17 SW(Ron=1 Roff=1G Vt=1.53 Vh=0.3400000000000001)
+Sgate17 un clk17 t17 0 tap17
+Rgate17 clk17 0 100k
+.save V(g17) V(pwd17) V(clk17)
+.meas tran avant17 FIND V(pwd17) AT=.9u
+.meas tran fin17 FIND V(pwd17) AT=200u
+.meas tran horloge17 FIND V(clk17) AT=200u
+Vio18 v18 0 2.884
+Vrun18 a18 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 0)
+Rtap18 t18 g18 4747.0
+Ct18 t18 0 5p
+Rout18 a18 t18 9935.0
+Cg18 g18 0 4489p
+Cm18 g18 pwd18 2.3p
+M18 pwd18 g18 p18 p18 fet0 W=100u L=100u
+Rpu18 v18 pwd18 1485
+Ri18 pwd18 0 100000
+Cpwd18 pwd18 0 40p
+Cp18 p18 0 15p
+Rp18 p18 0 100Meg
+Sod18 p18 0 pend 0 pin0
+.model tap18 SW(Ron=1 Roff=1G Vt=1.225 Vh=0.645)
+Sgate18 fw clk18 t18 0 tap18
+Rgate18 clk18 0 100k
+.save V(g18) V(pwd18) V(clk18)
+.meas tran avant18 FIND V(pwd18) AT=.9u
+.meas tran fin18 FIND V(pwd18) AT=200u
+.meas tran horloge18 FIND V(clk18) AT=200u
+.meas tran stop18 WHEN V(clk18)=.5 FALL=1
+.meas tran haut18 WHEN V(pwd18)=2.3072 RISE=1
+Vio19 v19 0 2.884
+Vrun19 a19 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 0)
+Rtap19 t19 g19 4747.0
+Ct19 t19 0 5p
+Rout19 a19 t19 9935.0
+Cg19 g19 0 4489p
+Cm19 g19 pwd19 2.3p
+M19 pwd19 g19 p19 p19 fet0 W=100u L=100u
+Rpu19 v19 pwd19 1485
+Ri19 pwd19 0 100000
+Cpwd19 pwd19 0 40p
+Cp19 p19 0 15p
+Rp19 p19 0 100Meg
+Sod19 p19 0 pend 0 pin0
+.model tap19 SW(Ron=1 Roff=1G Vt=1.355 Vh=0.5150000000000001)
+Sgate19 fw clk19 t19 0 tap19
+Rgate19 clk19 0 100k
+.save V(g19) V(pwd19) V(clk19)
+.meas tran avant19 FIND V(pwd19) AT=.9u
+.meas tran fin19 FIND V(pwd19) AT=200u
+.meas tran horloge19 FIND V(clk19) AT=200u
+.meas tran stop19 WHEN V(clk19)=.5 FALL=1
+.meas tran haut19 WHEN V(pwd19)=2.3072 RISE=1
+Vio20 v20 0 2.884
+Vrun20 a20 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 0)
+Rtap20 t20 g20 4747.0
+Ct20 t20 0 5p
+Rout20 a20 t20 9935.0
+Cg20 g20 0 4489p
+Cm20 g20 pwd20 2.3p
+M20 pwd20 g20 p20 p20 fet0 W=100u L=100u
+Rpu20 v20 pwd20 1485
+Ri20 pwd20 0 100000
+Cpwd20 pwd20 0 40p
+Cp20 p20 0 15p
+Rp20 p20 0 100Meg
+Sod20 p20 0 pend 0 pin0
+.model tap20 SW(Ron=1 Roff=1G Vt=1.53 Vh=0.3400000000000001)
+Sgate20 fw clk20 t20 0 tap20
+Rgate20 clk20 0 100k
+.save V(g20) V(pwd20) V(clk20)
+.meas tran avant20 FIND V(pwd20) AT=.9u
+.meas tran fin20 FIND V(pwd20) AT=200u
+.meas tran horloge20 FIND V(clk20) AT=200u
+.meas tran stop20 WHEN V(clk20)=.5 FALL=1
+.meas tran haut20 WHEN V(pwd20)=2.3072 RISE=1
+Vio21 v21 0 2.884
+Vrun21 a21 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 0)
+Rtap21 t21 g21 4747.0
+Ct21 t21 0 5p
+Rout21 a21 t21 9935.0
+Cg21 g21 0 4489p
+Cm21 g21 pwd21 2.3p
+M21 pwd21 g21 p21 p21 fet0 W=100u L=100u
+Rpu21 v21 pwd21 1485
+Ri21 pwd21 0 100000
+Cpwd21 pwd21 0 40p
+Cp21 p21 0 15p
+Rp21 p21 0 100Meg
+Sod21 p21 0 un 0 pin0
+.model tap21 SW(Ron=1 Roff=1G Vt=1.225 Vh=0.645)
+Sgate21 un clk21 t21 0 tap21
+Rgate21 clk21 0 100k
+.save V(g21) V(pwd21) V(clk21)
+.meas tran avant21 FIND V(pwd21) AT=.9u
+.meas tran fin21 FIND V(pwd21) AT=200u
+.meas tran horloge21 FIND V(clk21) AT=200u
+.meas tran stop21 WHEN V(clk21)=.5 FALL=1
+.meas tran haut21 WHEN V(pwd21)=2.3072 RISE=1
+Vio22 v22 0 2.884
+Vrun22 a22 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 0)
+Rtap22 t22 g22 4747.0
+Ct22 t22 0 5p
+Rout22 a22 t22 9935.0
+Cg22 g22 0 4489p
+Cm22 g22 pwd22 2.3p
+M22 pwd22 g22 p22 p22 fet0 W=100u L=100u
+Rpu22 v22 pwd22 1485
+Ri22 pwd22 0 100000
+Cpwd22 pwd22 0 40p
+Cp22 p22 0 15p
+Rp22 p22 0 100Meg
+Sod22 p22 0 un 0 pin0
+.model tap22 SW(Ron=1 Roff=1G Vt=1.355 Vh=0.5150000000000001)
+Sgate22 un clk22 t22 0 tap22
+Rgate22 clk22 0 100k
+.save V(g22) V(pwd22) V(clk22)
+.meas tran avant22 FIND V(pwd22) AT=.9u
+.meas tran fin22 FIND V(pwd22) AT=200u
+.meas tran horloge22 FIND V(clk22) AT=200u
+.meas tran stop22 WHEN V(clk22)=.5 FALL=1
+.meas tran haut22 WHEN V(pwd22)=2.3072 RISE=1
+Vio23 v23 0 2.884
+Vrun23 a23 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 0)
+Rtap23 t23 g23 4747.0
+Ct23 t23 0 5p
+Rout23 a23 t23 9935.0
+Cg23 g23 0 4489p
+Cm23 g23 pwd23 2.3p
+M23 pwd23 g23 p23 p23 fet0 W=100u L=100u
+Rpu23 v23 pwd23 1485
+Ri23 pwd23 0 100000
+Cpwd23 pwd23 0 40p
+Cp23 p23 0 15p
+Rp23 p23 0 100Meg
+Sod23 p23 0 un 0 pin0
+.model tap23 SW(Ron=1 Roff=1G Vt=1.53 Vh=0.3400000000000001)
+Sgate23 un clk23 t23 0 tap23
+Rgate23 clk23 0 100k
+.save V(g23) V(pwd23) V(clk23)
+.meas tran avant23 FIND V(pwd23) AT=.9u
+.meas tran fin23 FIND V(pwd23) AT=200u
+.meas tran horloge23 FIND V(clk23) AT=200u
+.meas tran stop23 WHEN V(clk23)=.5 FALL=1
+.meas tran haut23 WHEN V(pwd23)=2.3072 RISE=1
+Vio24 v24 0 2.884
+Vrun24 a24 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 3.094)
+Rtap24 t24 g24 4747.0
+Ct24 t24 0 5p
+Rout24 a24 t24 9935.0
+Cg24 g24 0 4489p
+Cm24 g24 pwd24 2.3p
+M24 pwd24 g24 p24 p24 fet0 W=100u L=100u
+Rpu24 v24 pwd24 1485
+Ri24 pwd24 0 100000
+Cpwd24 pwd24 0 40p
+Cp24 p24 0 15p
+Rp24 p24 0 100Meg
+Sod24 p24 0 un 0 pin0
+.model tap24 SW(Ron=1 Roff=1G Vt=1.225 Vh=0.645)
+Sgate24 un clk24 t24 0 tap24
+Rgate24 clk24 0 100k
+.save V(g24) V(pwd24) V(clk24)
+.meas tran avant24 FIND V(pwd24) AT=.9u
+.meas tran fin24 FIND V(pwd24) AT=200u
+.meas tran horloge24 FIND V(clk24) AT=200u
+Vio25 v25 0 2.884
+Vrun25 a25 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 3.094)
+Rtap25 t25 g25 4747.0
+Ct25 t25 0 5p
+Rout25 a25 t25 9935.0
+Cg25 g25 0 4489p
+Cm25 g25 pwd25 2.3p
+M25 pwd25 g25 p25 p25 fet0 W=100u L=100u
+Rpu25 v25 pwd25 1485
+Ri25 pwd25 0 100000
+Cpwd25 pwd25 0 40p
+Cp25 p25 0 15p
+Rp25 p25 0 100Meg
+Sod25 p25 0 un 0 pin0
+.model tap25 SW(Ron=1 Roff=1G Vt=1.355 Vh=0.5150000000000001)
+Sgate25 un clk25 t25 0 tap25
+Rgate25 clk25 0 100k
+.save V(g25) V(pwd25) V(clk25)
+.meas tran avant25 FIND V(pwd25) AT=.9u
+.meas tran fin25 FIND V(pwd25) AT=200u
+.meas tran horloge25 FIND V(clk25) AT=200u
+Vio26 v26 0 2.884
+Vrun26 a26 0 PWL(0 3.094 1u 3.094 1.002u 0 2u 0 2.002u 3.094)
+Rtap26 t26 g26 4747.0
+Ct26 t26 0 5p
+Rout26 a26 t26 9935.0
+Cg26 g26 0 4489p
+Cm26 g26 pwd26 2.3p
+M26 pwd26 g26 p26 p26 fet0 W=100u L=100u
+Rpu26 v26 pwd26 1485
+Ri26 pwd26 0 100000
+Cpwd26 pwd26 0 40p
+Cp26 p26 0 15p
+Rp26 p26 0 100Meg
+Sod26 p26 0 un 0 pin0
+.model tap26 SW(Ron=1 Roff=1G Vt=1.53 Vh=0.3400000000000001)
+Sgate26 un clk26 t26 0 tap26
+Rgate26 clk26 0 100k
+.save V(g26) V(pwd26) V(clk26)
+.meas tran avant26 FIND V(pwd26) AT=.9u
+.meas tran fin26 FIND V(pwd26) AT=200u
+.meas tran horloge26 FIND V(clk26) AT=200u
+Vio27 v27 0 2.673
+Vrun27 a27 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 0)
+Rtap27 t27 g27 4653.0
+Ct27 t27 0 5p
+Rout27 a27 t27 10235.0
+Cg27 g27 0 4959p
+Cm27 g27 pwd27 2.3p
+M27 pwd27 g27 p27 p27 fet1 W=100u L=100u
+Rpu27 v27 pwd27 1515
+Ri27 pwd27 0 10000
+Cpwd27 pwd27 0 150p
+Cp27 p27 0 15p
+Rp27 p27 0 100Meg
+Sod27 p27 0 pend 0 pin1
+.model tap27 SW(Ron=1 Roff=1G Vt=1.225 Vh=0.645)
+Sgate27 fw clk27 t27 0 tap27
+Rgate27 clk27 0 100k
+.save V(g27) V(pwd27) V(clk27)
+.meas tran avant27 FIND V(pwd27) AT=.9u
+.meas tran fin27 FIND V(pwd27) AT=200u
+.meas tran horloge27 FIND V(clk27) AT=200u
+.meas tran stop27 WHEN V(clk27)=.5 FALL=1
+.meas tran haut27 WHEN V(pwd27)=2.1384000000000003 RISE=1
+Vio28 v28 0 2.673
+Vrun28 a28 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 0)
+Rtap28 t28 g28 4653.0
+Ct28 t28 0 5p
+Rout28 a28 t28 10235.0
+Cg28 g28 0 4959p
+Cm28 g28 pwd28 2.3p
+M28 pwd28 g28 p28 p28 fet1 W=100u L=100u
+Rpu28 v28 pwd28 1515
+Ri28 pwd28 0 10000
+Cpwd28 pwd28 0 150p
+Cp28 p28 0 15p
+Rp28 p28 0 100Meg
+Sod28 p28 0 pend 0 pin1
+.model tap28 SW(Ron=1 Roff=1G Vt=1.355 Vh=0.5150000000000001)
+Sgate28 fw clk28 t28 0 tap28
+Rgate28 clk28 0 100k
+.save V(g28) V(pwd28) V(clk28)
+.meas tran avant28 FIND V(pwd28) AT=.9u
+.meas tran fin28 FIND V(pwd28) AT=200u
+.meas tran horloge28 FIND V(clk28) AT=200u
+.meas tran stop28 WHEN V(clk28)=.5 FALL=1
+.meas tran haut28 WHEN V(pwd28)=2.1384000000000003 RISE=1
+Vio29 v29 0 2.673
+Vrun29 a29 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 0)
+Rtap29 t29 g29 4653.0
+Ct29 t29 0 5p
+Rout29 a29 t29 10235.0
+Cg29 g29 0 4959p
+Cm29 g29 pwd29 2.3p
+M29 pwd29 g29 p29 p29 fet1 W=100u L=100u
+Rpu29 v29 pwd29 1515
+Ri29 pwd29 0 10000
+Cpwd29 pwd29 0 150p
+Cp29 p29 0 15p
+Rp29 p29 0 100Meg
+Sod29 p29 0 pend 0 pin1
+.model tap29 SW(Ron=1 Roff=1G Vt=1.53 Vh=0.3400000000000001)
+Sgate29 fw clk29 t29 0 tap29
+Rgate29 clk29 0 100k
+.save V(g29) V(pwd29) V(clk29)
+.meas tran avant29 FIND V(pwd29) AT=.9u
+.meas tran fin29 FIND V(pwd29) AT=200u
+.meas tran horloge29 FIND V(clk29) AT=200u
+.meas tran stop29 WHEN V(clk29)=.5 FALL=1
+.meas tran haut29 WHEN V(pwd29)=2.1384000000000003 RISE=1
+Vio30 v30 0 2.673
+Vrun30 a30 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 0)
+Rtap30 t30 g30 4653.0
+Ct30 t30 0 5p
+Rout30 a30 t30 10235.0
+Cg30 g30 0 4959p
+Cm30 g30 pwd30 2.3p
+M30 pwd30 g30 p30 p30 fet1 W=100u L=100u
+Rpu30 v30 pwd30 1515
+Ri30 pwd30 0 10000
+Cpwd30 pwd30 0 150p
+Cp30 p30 0 15p
+Rp30 p30 0 100Meg
+Sod30 p30 0 un 0 pin1
+.model tap30 SW(Ron=1 Roff=1G Vt=1.225 Vh=0.645)
+Sgate30 un clk30 t30 0 tap30
+Rgate30 clk30 0 100k
+.save V(g30) V(pwd30) V(clk30)
+.meas tran avant30 FIND V(pwd30) AT=.9u
+.meas tran fin30 FIND V(pwd30) AT=200u
+.meas tran horloge30 FIND V(clk30) AT=200u
+.meas tran stop30 WHEN V(clk30)=.5 FALL=1
+.meas tran haut30 WHEN V(pwd30)=2.1384000000000003 RISE=1
+Vio31 v31 0 2.673
+Vrun31 a31 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 0)
+Rtap31 t31 g31 4653.0
+Ct31 t31 0 5p
+Rout31 a31 t31 10235.0
+Cg31 g31 0 4959p
+Cm31 g31 pwd31 2.3p
+M31 pwd31 g31 p31 p31 fet1 W=100u L=100u
+Rpu31 v31 pwd31 1515
+Ri31 pwd31 0 10000
+Cpwd31 pwd31 0 150p
+Cp31 p31 0 15p
+Rp31 p31 0 100Meg
+Sod31 p31 0 un 0 pin1
+.model tap31 SW(Ron=1 Roff=1G Vt=1.355 Vh=0.5150000000000001)
+Sgate31 un clk31 t31 0 tap31
+Rgate31 clk31 0 100k
+.save V(g31) V(pwd31) V(clk31)
+.meas tran avant31 FIND V(pwd31) AT=.9u
+.meas tran fin31 FIND V(pwd31) AT=200u
+.meas tran horloge31 FIND V(clk31) AT=200u
+.meas tran stop31 WHEN V(clk31)=.5 FALL=1
+.meas tran haut31 WHEN V(pwd31)=2.1384000000000003 RISE=1
+Vio32 v32 0 2.673
+Vrun32 a32 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 0)
+Rtap32 t32 g32 4653.0
+Ct32 t32 0 5p
+Rout32 a32 t32 10235.0
+Cg32 g32 0 4959p
+Cm32 g32 pwd32 2.3p
+M32 pwd32 g32 p32 p32 fet1 W=100u L=100u
+Rpu32 v32 pwd32 1515
+Ri32 pwd32 0 10000
+Cpwd32 pwd32 0 150p
+Cp32 p32 0 15p
+Rp32 p32 0 100Meg
+Sod32 p32 0 un 0 pin1
+.model tap32 SW(Ron=1 Roff=1G Vt=1.53 Vh=0.3400000000000001)
+Sgate32 un clk32 t32 0 tap32
+Rgate32 clk32 0 100k
+.save V(g32) V(pwd32) V(clk32)
+.meas tran avant32 FIND V(pwd32) AT=.9u
+.meas tran fin32 FIND V(pwd32) AT=200u
+.meas tran horloge32 FIND V(clk32) AT=200u
+.meas tran stop32 WHEN V(clk32)=.5 FALL=1
+.meas tran haut32 WHEN V(pwd32)=2.1384000000000003 RISE=1
+Vio33 v33 0 2.673
+Vrun33 a33 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 3.465)
+Rtap33 t33 g33 4653.0
+Ct33 t33 0 5p
+Rout33 a33 t33 10235.0
+Cg33 g33 0 4959p
+Cm33 g33 pwd33 2.3p
+M33 pwd33 g33 p33 p33 fet1 W=100u L=100u
+Rpu33 v33 pwd33 1515
+Ri33 pwd33 0 10000
+Cpwd33 pwd33 0 150p
+Cp33 p33 0 15p
+Rp33 p33 0 100Meg
+Sod33 p33 0 un 0 pin1
+.model tap33 SW(Ron=1 Roff=1G Vt=1.225 Vh=0.645)
+Sgate33 un clk33 t33 0 tap33
+Rgate33 clk33 0 100k
+.save V(g33) V(pwd33) V(clk33)
+.meas tran avant33 FIND V(pwd33) AT=.9u
+.meas tran fin33 FIND V(pwd33) AT=200u
+.meas tran horloge33 FIND V(clk33) AT=200u
+Vio34 v34 0 2.673
+Vrun34 a34 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 3.465)
+Rtap34 t34 g34 4653.0
+Ct34 t34 0 5p
+Rout34 a34 t34 10235.0
+Cg34 g34 0 4959p
+Cm34 g34 pwd34 2.3p
+M34 pwd34 g34 p34 p34 fet1 W=100u L=100u
+Rpu34 v34 pwd34 1515
+Ri34 pwd34 0 10000
+Cpwd34 pwd34 0 150p
+Cp34 p34 0 15p
+Rp34 p34 0 100Meg
+Sod34 p34 0 un 0 pin1
+.model tap34 SW(Ron=1 Roff=1G Vt=1.355 Vh=0.5150000000000001)
+Sgate34 un clk34 t34 0 tap34
+Rgate34 clk34 0 100k
+.save V(g34) V(pwd34) V(clk34)
+.meas tran avant34 FIND V(pwd34) AT=.9u
+.meas tran fin34 FIND V(pwd34) AT=200u
+.meas tran horloge34 FIND V(clk34) AT=200u
+Vio35 v35 0 2.673
+Vrun35 a35 0 PWL(0 3.465 1u 3.465 1.002u 0 2u 0 2.002u 3.465)
+Rtap35 t35 g35 4653.0
+Ct35 t35 0 5p
+Rout35 a35 t35 10235.0
+Cg35 g35 0 4959p
+Cm35 g35 pwd35 2.3p
+M35 pwd35 g35 p35 p35 fet1 W=100u L=100u
+Rpu35 v35 pwd35 1515
+Ri35 pwd35 0 10000
+Cpwd35 pwd35 0 150p
+Cp35 p35 0 15p
+Rp35 p35 0 100Meg
+Sod35 p35 0 un 0 pin1
+.model tap35 SW(Ron=1 Roff=1G Vt=1.53 Vh=0.3400000000000001)
+Sgate35 un clk35 t35 0 tap35
+Rgate35 clk35 0 100k
+.save V(g35) V(pwd35) V(clk35)
+.meas tran avant35 FIND V(pwd35) AT=.9u
+.meas tran fin35 FIND V(pwd35) AT=200u
+.meas tran horloge35 FIND V(clk35) AT=200u
+.tran 0 205u 0 10n
+.end
