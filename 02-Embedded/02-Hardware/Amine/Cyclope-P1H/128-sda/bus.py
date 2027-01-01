@@ -27,3 +27,7 @@ with open('Bus.csv','w') as stream:
   theory=r*c*math.log((end-.3*v)/(end-.7*v))
   assert abs(tr/theory-1)<.002 and abs(m-(hi-.75*v))<1e-5
   w.writerow([v,r,round(c*1e12),*(round(z,5) for z in [tr*1e9,tf*1e9,lo,hi,ma,m,300-tr*1e9,1000-tr*1e9])])
+results=rows('Bus.csv')
+assert sum(float(a[-2])>=0 for a in results)==20
+assert sum(float(a[-1])>=0 for a in results)==30
+assert sum(a[2]=='160' and float(a[-2])>=0 for a in results)==2
