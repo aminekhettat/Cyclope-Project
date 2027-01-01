@@ -1,0 +1,22 @@
+* H88 simultaneous disable after crossing 3.05 V. Assumes independent detection.
+Vio io 0 2.884
+.subckt loss rail oe io params: delay=1u load=1 cap=16u
+.param crossing=load*cap*ln(3.3/3.05)
+C33 rail 0 {cap} ic=3.3
+Rl rail 0 {load}
+Rup io oe 10k
+Coe oe 0 30p ic=0
+Vrelease rel 0 PWL(0 1 {crossing+delay} 1 {crossing+delay+1n} 0)
+Ssink oe 0 rel 0 ds
+Bret 0 rail I=if(delay(V(oe),8n)<2,(11/105+4/1555)*max(0,2.884-V(rail)-.3),15u)
+.ends
+.model ds SW(Ron=30 Roff=1T Vt=.5)
+Xfast a ea io loss delay=.5u
+Xslow b eb io loss delay=2u
+Xlate c ec io loss delay=5u
+Xhard d ed io loss delay=.5u load=.1
+Xload e ee io loss delay=5u load=6
+.save V(a) V(b) V(c) V(d) V(e) V(ea) V(eb) V(ec) V(ed) V(ee)
+.options plotwinsize=0
+.tran 0 16u 0 2n uic
+.end

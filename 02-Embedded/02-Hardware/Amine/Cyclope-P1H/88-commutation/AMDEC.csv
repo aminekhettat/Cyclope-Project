@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;Disparition DOVDD sous 2,3 V;Commutation non garantie;Contrôler les deux sens de perte de rail et les fuites aux états intermédiaires;Ouvert
+F4;Capacité des quinze canaux;Capture dégradée ou ACK tardif;Mesurer au WROOM sur nappe avec excursion et force garanties;Ouvert
+F7;V33 s’écroule avant ouverture;Injection simultanée;Tester le défaut à faible impédance sur émulateur limité en énergie;Ouvert
+F7;Commande OE flottante ou forcée basse;Maintien du chemin de retour;Tester détection et sortie indépendantes du microcontrôleur;Ouvert
+F9;Ouverture pendant la configuration SCCB;Registres partiellement écrits;Abandonner la trame puis réinitialiser après nouvelle autorisation;Ouvert
+F18;Référence compacte indisponible;Surface et approvisionnement incompatibles;Relever la disponibilité par boîtier et contrôler la cour de placement;Ouvert

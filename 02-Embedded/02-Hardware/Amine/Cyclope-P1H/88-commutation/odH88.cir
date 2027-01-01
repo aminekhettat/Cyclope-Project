@@ -1,0 +1,22 @@
+* OD worst rise and low, DOVDD at 2.716 V
+Vio io 0 2.716
+Vcmd en 0 PWL(0 1 1u 1 1.002u 0)
+.model od SW(Ron=50 Roff=1T Vt=.5)
+.subckt ctrl io en ca esp params: cap=75p bias=1T
+Rp io ca 1515
+Rs ca esp 10
+Cc ca 0 {cap*.5+6.5p}
+Ce esp 0 {cap*.5+6.5p}
+Rb esp 0 {bias}
+Ileak esp 0 1u
+S esp 0 en 0 od
+.ends
+X1 io en a u ctrl cap=35p
+X2 io en b v ctrl
+X3 io en c w ctrl cap=120p
+X4 io en d x ctrl bias=45k
+X5 io en e y ctrl bias=10k
+.save V(a) V(b) V(c) V(d) V(e) V(u) V(v) V(w) V(x) V(y)
+.options plotwinsize=0
+.tran 0 4u 0 1n
+.end

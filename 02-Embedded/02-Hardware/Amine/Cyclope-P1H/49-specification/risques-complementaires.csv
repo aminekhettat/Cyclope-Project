@@ -1,4 +1,10 @@
 Repère;Fonction;Source;Mode;État
+H88-1;F3;88-commutation/AMDEC.csv;Disparition DOVDD sous 2,3 V;Ouvert
+H88-2;F4;88-commutation/AMDEC.csv;Capacité des quinze canaux;Ouvert
+H88-3;F7;88-commutation/AMDEC.csv;V33 s’écroule avant ouverture;Ouvert
+H88-4;F7;88-commutation/AMDEC.csv;Commande OE flottante ou forcée basse;Ouvert
+H88-5;F9;88-commutation/AMDEC.csv;Ouverture pendant la configuration SCCB;Ouvert
+H88-6;F18;88-commutation/AMDEC.csv;Référence compacte indisponible;Ouvert
 H87-1;F3;87-retours/AMDEC.csv;V33 haut et DOVDD local bas;Ouvert
 H87-2;F4;87-retours/AMDEC.csv;VOH sans garantie à 2,8 V;Ouvert
 H87-3;F7;87-retours/AMDEC.csv;Défaut V33 avant inhibition;Ouvert

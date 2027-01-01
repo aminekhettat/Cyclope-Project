@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H88 · Commande de coupure](../88-commutation/README.md)** · Vérifier simultanément le délai complet du détecteur à l’ouverture, les niveaux vidéo et la capacité ajoutée sur les commandes. Solution SN74CB3Q16244 écartée.
+
 **[H87 · Perte du rail récepteur](../87-retours/README.md)** · Vérifier simultanément les courants de retour vidéo et commandes, la libération des sorties et l’ordre des rails pendant une capture interrompue.
 
 **[H86 · Variante DVP](../86-adaptation/README.md)** · Vérifier la force des sorties, les seuils, les entrées flottantes et la coupure avant toute sélection du traducteur.

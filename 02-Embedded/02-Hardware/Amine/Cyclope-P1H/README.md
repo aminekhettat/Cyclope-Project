@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H88 · Commutation collective des liaisons caméra](88-commutation/README.md)
+
 [H87 · Liaison directe et perte du 3,3 V pendant une capture](87-retours/README.md)
 
 [H86 · Adaptation des onze voies vidéo et réglage du capteur](86-adaptation/README.md)
