@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H213 · Persistance du défaut en cas de reset](213-session/README.md)
+
 [H212 · Perte de mesures en cours d’armement](212-continuite/README.md)
 
 [H211 · Bilan alimentation et autorisation vidéo](211-bilan/README.md)
