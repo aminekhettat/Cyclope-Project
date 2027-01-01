@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H100 · Tolérances du pont de retour](../100-pont/README.md)** · Croiser les extrêmes du pont avec les deux conditions de source et la pointe de courant agrégée.
+
 **[H99 · Réception vidéo à source haute](../99-pointe-haute/README.md)** · Vérifier les onze entrées avant, pendant et après la pointe, avec les tensions locales et les écarts de masse.
 
 **[H98 · Séquence IO et AV](../98-commutateurs/README.md)** · Exiger la qualification aval avant chaque rail suivant et la coupure des voies avant les ALDO.
