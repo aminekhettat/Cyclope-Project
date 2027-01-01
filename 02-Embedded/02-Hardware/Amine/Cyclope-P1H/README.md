@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+**[A77 · Assemblage et port sans vision](77-acces/exigences.md)** · Pince PA11 réversible, sans outil ni pièce libre. Capot facile, J2 et J3 sur la même face, dissipateur et carte en place. Préassemblage JLCPCB à confirmer, raccordement local limité à la caméra et au pack. Essais utilisateurs et M50 obligatoires.
+
 **Module imposé le 1er janvier 2027 · ESP32-S3-WROOM-1-N16R8 (U4).** Les variantes H71 sont archivées.
 
 [H75 · Masse du PCBA, cuivre, brasure et flexion sous les boutons](75-pcba/README.md)

@@ -1,4 +1,11 @@
 Repère;Fonction;Source;Mode;État
+H77-1;F3;77-acces/AMDEC.csv;Verrou J2 partiellement fermé ou nappe de biais;Bloquant
+H77-2;F1;77-acces/AMDEC.csv;Traction sur fils ou inversion de J3;Bloquant
+H77-3;F6;77-acces/AMDEC.csv;Ouverture du capot sous traction de la pince;Bloquant
+H77-4;F6;77-acces/AMDEC.csv;Dépassement M50 avec accessoires;Bloquant
+H77-5;F8;77-acces/AMDEC.csv;Pince ou vêtement devant B1;Bloquant
+H77-6;F8;77-acces/AMDEC.csv;Faux clic ou pièce perdue sans vision;Ouvert
+H77-7;F9;77-acces/AMDEC.csv;Connecteur non monté chez le prestataire;Ouvert
 H75-1;F6;75-pcba/AMDEC.csv;Masse web confondue avec la masse montée;Bloquant
 H75-2;F6;75-pcba/AMDEC.csv;Flambement de l’appui mince;Ouvert
 H75-3;F6;75-pcba/AMDEC.csv;Prise de jeu ou précharge sur appui central;Ouvert

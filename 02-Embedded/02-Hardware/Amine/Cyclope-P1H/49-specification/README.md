@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[A77 · Assemblage et port sans vision](../77-acces/exigences.md)** · Pince PA11 réversible, sans outil ni pièce libre. Capot facile, J2 et J3 sur la même face, dissipateur et carte en place. Préassemblage JLCPCB à confirmer, raccordement local limité à la caméra et au pack. Essais utilisateurs et M50 obligatoires.
+
 
 **M50 · exigence impérative du propriétaire au 1er janvier 2027.** La masse maximale du produit complet prêt à porter est de 50,00 g au pire cas, pince comprise, pour chaque variante et configuration. Inclure pack protégé et sonde, câblage et connecteurs, PCBA complet, caméra et nappe, boîtier, boutons, joints, fixations, plaque aluminium, pâte thermique, isolant et tous les consommables restant assemblés. Cumuler les maxima garantis et les tolérances sans compensation statistique. Réserver la marge de mesure et vérifier au banc sur balance étalonnée. Toute limite manquante maintient V6 ouvert.
 
