@@ -1,4 +1,14 @@
 Repère;Fonction;Source;Mode;État
+H121-1;F1;121-monocarte/AMDEC.csv;VBUS ouvert et courant initial non validé;Ouvert
+H121-2;F2;121-monocarte/AMDEC.csv;VSYS et retours de masse coupés;Ouvert
+H121-3;F3;121-monocarte/AMDEC.csv;Inversion de rang J2 ou horloge absente;Ouvert
+H121-4;F4;121-monocarte/AMDEC.csv;Délai DVP et découplage inconnus;Ouvert
+H121-5;F5;121-monocarte/AMDEC.csv;Plaque et isolation non qualifiées;Ouvert
+H121-6;F6;121-monocarte/AMDEC.csv;Masse hors cible ou décalage objectif;Ouvert
+H121-7;F7;121-monocarte/AMDEC.csv;ESP_EN et PWRON incomplets;Ouvert
+H121-8;F8;121-monocarte/AMDEC.csv;Accès avec pince ou bouton mal identifié;Ouvert
+H121-9;F9;121-monocarte/AMDEC.csv;Repères sur cuivre ou mauvais verrouillage;Ouvert
+H121-10;F18;121-monocarte/AMDEC.csv;Autotest avec rail absent;Ouvert
 H119-1;F3;119-butee/AMDEC.csv;Mauvais rang de DVDD;Ouvert
 H119-2;F4;119-butee/AMDEC.csv;Condensateurs éloignés de la nappe;Ouvert
 H119-3;F7;119-butee/AMDEC.csv;Languette trop large ou renfort trop court;Ouvert

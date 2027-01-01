@@ -1,0 +1,11 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F1;VBUS ouvert et courant initial non validé;Charge ou programmation impossible;Fermer VBUS et vérifier CC limitation retours et ESD sur 5 V;Ouvert
+F2;VSYS et retours de masse coupés;Chute ou redémarrage;Raccourcir les boucles et mesurer sous charge radio;Ouvert
+F3;Inversion de rang J2 ou horloge absente;Destruction ou image nulle;Contrôle hors tension H117 puis séquence et polarités sur mannequin de test;Ouvert
+F4;Délai DVP et découplage inconnus;Images corrompues;Rapprocher C91 à C96 et relever les onze voies avec PCLK sur nappe;Ouvert
+F5;Plaque et isolation non qualifiées;Échauffement peau et cellule;Mesurer au pire cas en charge et en acquisition;Ouvert
+F6;Masse hors cible ou décalage objectif;Glissement et perte de visée;Pesée complète puis vibration étanchéité et calibration;Ouvert
+F7;ESP_EN et PWRON incomplets;Réveil fonctionnel intempestif;Tester charge seule et bouton coincé après câblage et validation OTP;Ouvert
+F8;Accès avec pince ou bouton mal identifié;Erreur sans vision;Essai tactile droite et gauche sans outil;Ouvert
+F9;Repères sur cuivre ou mauvais verrouillage;Défaut montage;Contrôle sérigraphie puis insertion J2 et J3 capot retiré;Ouvert
+F18;Autotest avec rail absent;Fausse validation;Injecter coupure des rails et vérifier journal puis retour en sécurité;Ouvert
