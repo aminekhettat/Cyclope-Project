@@ -74,3 +74,5 @@ F9;Suppression de deux vias en contournant la zone de commutation;Cuivre trop pr
 F3;Réserve ALDOIN épuisée sous TX;Image invalide ou blocage du bus;Mesurer SYS et U1.17 simultanément avec J2.14 et inhiber la capture hors plage;Ouvert
 F3;Retour numérique partagé avec le cœur;Marge insuffisante malgré ADC amont valide;Mesurer la tension différentielle au capteur et aux traducteurs avec les deux nappes et DVP actif;Ouvert
 F2;Charge active dépassant le budget du port;Déconnexion et retour brutal au pack;Lire le profil avant firmware sur support adapté et mesurer la somme des courants au connecteur;Ouvert
+F9;Plan adjacent interrompu au dos sur USB et DVP;Intégrité de signal insuffisante;Contrôler les segments Axes.csv puis mesurer œil USB et marges aux deux extrémités de la nappe;Ouvert
+F9;Charge simultanée et port en ambiance chaude;Point local et cellule trop chauds;Limiter sur mannequin et vérifier la coupure indépendante avant essai porté;Ouvert
