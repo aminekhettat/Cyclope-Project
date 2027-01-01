@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H111-1;F3;111-double-condition/AMDEC.csv;Disparition de V33 avec DOVDD présent;Ouvert
+H111-2;F4;111-double-condition/AMDEC.csv;GPIO12 relâché après le début du second ordre;Ouvert
+H111-3;F7;111-double-condition/AMDEC.csv;CLK2 résiduel ou front proche de ARM38;Ouvert
+H111-4;F9;111-double-condition/AMDEC.csv;Perte de GPIO12 pendant une impulsion ARM38;Ouvert
+H111-5;F18;111-double-condition/AMDEC.csv;RUN persiste après arrêt tant que EN_CORE reste haut;Ouvert
 H110-1;F3;110-effacement-gpio12/AMDEC.csv;V33 absent et R110 actif;Ouvert
 H110-2;F4;110-effacement-gpio12/AMDEC.csv;Parasite entre les deux fronts ARM;Ouvert
 H110-3;F7;110-effacement-gpio12/AMDEC.csv;Permission coupée pendant XCLK haut;Ouvert

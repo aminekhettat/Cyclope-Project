@@ -1,0 +1,55 @@
+normal 0.10997 2.673 0.10997
+cas12 0.10997 2.673 0.10997
+38_seul 0.10997 0.10997 0.10997
+12_seul 0.10997 0.10997 0.10997
+12_coince_haut 0.10997 0.10997 0.10997
+38_coince_haut 0.10997 2.673 0.10997
+12_coince_bas 0.10997 0.10997 0.10997
+38_coince_bas 0.10997 0.10997 0.10997
+perte_avant 0.10997 0.10997 0.10997
+perte_apres 0.10997 2.673 0.10997
+parasite_arret 0.10997 2.673 0.10997
+sans_premier 0.10997 2.673 0.10997
+double_defaut 2.673 2.673 2.673
+bref_12 0.10997 0.10997 0.10997
+ordre_court 0.10997 0.10997 0.10997
+retour_vite 0.10997 2.673 0.10997
+condition normal 0.10997 2.673 0.10997
+condition cas12 0.10997 2.673 0.10997
+condition 38_seul 0.10997 0.10997 0.10997
+condition 12_seul 0.10997 0.10997 0.10997
+condition 12_coince_haut 0.10997 0.10997 0.10997
+condition 38_coince_haut 0.10997 2.673 0.10997
+condition 12_coince_bas 0.10997 0.10997 0.10997
+condition 38_coince_bas 0.10997 0.10997 0.10997
+condition perte_avant 0.10997 0.10997 0.10997
+condition perte_apres 0.10997 2.673 0.10997
+condition parasite_arret 0.10997 2.673 0.10997
+condition sans_premier 0.10997 0.10997 0.10997
+condition double_defaut 0.10997 0.10997 0.10997
+condition bref_12 0.10997 0.10997 0.10997
+condition ordre_court 0.10997 0.10997 0.10997
+condition retour_vite 0.10997 2.673 0.10997
+condition 38_apres_reset 0.10997 2.673 0.10997
+condition perte_12_puis_38 0.10997 2.673 0.10997
+condition retour_12_38_bas 0.10997 2.673 0.10997
+condition 38_et_12_au_repos 0.10997 0.10997 0.10997
+condition sans_premier_tardif 0.10997 2.673 0.10997
+condition parasite_avant 0.10997 0.10997 0.10997
+condition 38_long_sans_12 0.10997 0.10997 0.10997
+condition 38_indu 0.10997 2.673 0.10997
+condition 12_coupe_actif 0.10997 2.673 0.10997
+5 [('normal', 0, 2.70207, 0), ('retard', 0, 2.70207, 0), ('normal', 1, 2.46399, 0), ('retard', 1, 2.46399, 0)]
+20 [('normal', 0, 1.31261, 0), ('retard', 0, 1.31261, 0), ('normal', 1, 1.29885, 0), ('retard', 1, 1.29885, 0)]
+40 [('normal', 0, 0.50125, 1), ('retard', 0, 0.50125, 0), ('normal', 1, 0.55308, 1), ('retard', 1, 0.55308, 1)]
+80 [('normal', 0, 0.0731, 1), ('retard', 0, 0.0731, 1), ('normal', 1, 0.10029, 1), ('retard', 1, 0.10029, 1)]
+150 [('normal', 0, 0.00252, 1), ('retard', 0, 0.00252, 1), ('normal', 1, 0.00505, 1), ('retard', 1, 0.00505, 1)]
+1536 coins analytiques
+{'R_vers_GND': 1000000000000.0, 'n': 512, 'seuil_inaccessible': 0, 'Vmin': 2.663505987356337, 'temps_req_max': 0.4980303457886105, 'charge_min': 8.064197169690948, 'charge_max': 36.731636114397816, 'init_max': 0.13146869842625292}
+{'R_vers_GND': 45000, 'n': 512, 'seuil_inaccessible': 0, 'Vmin': 2.4093466942730215, 'temps_req_max': 0.6294493046663079, 'charge_min': 8.064197169690948, 'charge_max': 36.731636114397816, 'init_max': 0.13146869842625292}
+{'R_vers_GND': 10000, 'n': 512, 'seuil_inaccessible': 384, 'Vmin': 1.806134128975385, 'temps_req_max': 0.6186250043191251, 'charge_min': 8.064197169690948, 'charge_max': 36.731636114397816, 'init_max': 0.13146869842625292}
+attente {'inhibe': 9420, 'autorise': 0, 'front_proche': 0, 'indu': 0}
+perte12 {'inhibe': 8152, 'autorise': 0, 'front_proche': 18, 'indu': 1250}
+normal {'inhibe': 0, 'autorise': 9420, 'front_proche': 0, 'indu': 0}
+arret {'inhibe': 8152, 'autorise': 0, 'front_proche': 18, 'indu': 1250}
+exemple perte12 et parasite 500 ns 18

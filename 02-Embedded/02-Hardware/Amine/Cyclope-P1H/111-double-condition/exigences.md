@@ -1,0 +1,3 @@
+# H111 · Distinguer préparation et libération de RESETB
+
+F3 F4 F7 F9 F18. Éliminer la libération prématurée du cas 12 de H110 sans GPIO supplémentaire. Tester deux conditions sur la seconde bascule, GPIO12 en drain ouvert sous DOVDD et GPIO38 stable pendant une fenêtre explicite. Exiger une première impulsion sans libération, une seconde après les délais caméra et un arrêt conservant RESETB bas après relâchement. Examiner les parasites sur chaque ligne, la perte de commande, le retour avant décharge, les ordres trop courts et les défauts combinés. Ne créditer ni protection électrique des GPIO ni mesure d’état physique sans preuve. La cible reste le WROOM sur une seule carte.

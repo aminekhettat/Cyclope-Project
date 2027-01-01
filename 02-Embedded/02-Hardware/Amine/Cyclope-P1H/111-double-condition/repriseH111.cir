@@ -1,0 +1,567 @@
+* H111 recovery: output of U110 low at 100us. Second request arrives after t.
+.options method=gear reltol=.0005
+Vun un 0 1
+.model ent0 SW(Ron=1 Roff=1G Vt=1.4 Vh=0.2)
+.model ent1 SW(Ron=1 Roff=1G Vt=1.505 Vh=0.815)
+Vy0 y0 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 105u 0 105.002u 1 330u 1 330.002u 0)
+Vd0 d0 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 107u 0 107.002u 1 165u 1 165.002u 0)
+Brc0 src0 0 V=V(y0)*3.465
+Rdel0 src0 rc0 4653
+Cdel0 rc0 0 4465p
+Sen0 un clk0 rc0 0 ent0
+Re0 clk0 0 100k
+Bz0 z0 0 V=1-V(y0)
+Atwo0 d0 0 clk0 0 z0 nb0 q0 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc0) V(q0) V(clk0)
+.meas tran avant0 FIND V(q0) AT=95u
+.meas tran bas0 FIND V(q0) AT=101u
+.meas tran rc0 FIND V(rc0) AT=104.99u
+.meas tran fin0 FIND V(q0) AT=170u
+Vy1 y1 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 105u 0 105.002u 1 330u 1 330.002u 0)
+Vd1 d1 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0)
+Brc1 src1 0 V=V(y1)*3.465
+Rdel1 src1 rc1 4653
+Cdel1 rc1 0 4465p
+Sen1 un clk1 rc1 0 ent0
+Re1 clk1 0 100k
+Bz1 z1 0 V=1-V(y1)
+Atwo1 d1 0 clk1 0 z1 nb1 q1 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc1) V(q1) V(clk1)
+.meas tran avant1 FIND V(q1) AT=95u
+.meas tran bas1 FIND V(q1) AT=101u
+.meas tran rc1 FIND V(rc1) AT=104.99u
+.meas tran fin1 FIND V(q1) AT=170u
+Vy2 y2 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0)
+Vd2 d2 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 107u 0 107.002u 1 165u 1 165.002u 0)
+Brc2 src2 0 V=V(y2)*3.465
+Rdel2 src2 rc2 4653
+Cdel2 rc2 0 4465p
+Sen2 un clk2 rc2 0 ent0
+Re2 clk2 0 100k
+Bz2 z2 0 V=1-V(y2)
+Atwo2 d2 0 clk2 0 z2 nb2 q2 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc2) V(q2) V(clk2)
+.meas tran avant2 FIND V(q2) AT=95u
+.meas tran bas2 FIND V(q2) AT=101u
+.meas tran rc2 FIND V(rc2) AT=104.99u
+.meas tran fin2 FIND V(q2) AT=170u
+Vy3 y3 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 105u 0 105.002u 1 330u 1 330.002u 0)
+Vd3 d3 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 115u 0 115.002u 1 165u 1 165.002u 0)
+Brc3 src3 0 V=V(y3)*3.465
+Rdel3 src3 rc3 4653
+Cdel3 rc3 0 4465p
+Sen3 un clk3 rc3 0 ent0
+Re3 clk3 0 100k
+Bz3 z3 0 V=1-V(y3)
+Atwo3 d3 0 clk3 0 z3 nb3 q3 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc3) V(q3) V(clk3)
+.meas tran avant3 FIND V(q3) AT=95u
+.meas tran bas3 FIND V(q3) AT=101u
+.meas tran rc3 FIND V(rc3) AT=104.99u
+.meas tran fin3 FIND V(q3) AT=170u
+Vy4 y4 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 105u 0 105.002u 1 330u 1 330.002u 0)
+Vd4 d4 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 107u 0 107.002u 1 165u 1 165.002u 0)
+Brc4 src4 0 V=V(y4)*3.094
+Rdel4 src4 rc4 4747
+Cdel4 rc4 0 4935p
+Sen4 un clk4 rc4 0 ent1
+Re4 clk4 0 100k
+Bz4 z4 0 V=1-V(y4)
+Atwo4 d4 0 clk4 0 z4 nb4 q4 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc4) V(q4) V(clk4)
+.meas tran avant4 FIND V(q4) AT=95u
+.meas tran bas4 FIND V(q4) AT=101u
+.meas tran rc4 FIND V(rc4) AT=104.99u
+.meas tran fin4 FIND V(q4) AT=170u
+Vy5 y5 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 105u 0 105.002u 1 330u 1 330.002u 0)
+Vd5 d5 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0)
+Brc5 src5 0 V=V(y5)*3.094
+Rdel5 src5 rc5 4747
+Cdel5 rc5 0 4935p
+Sen5 un clk5 rc5 0 ent1
+Re5 clk5 0 100k
+Bz5 z5 0 V=1-V(y5)
+Atwo5 d5 0 clk5 0 z5 nb5 q5 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc5) V(q5) V(clk5)
+.meas tran avant5 FIND V(q5) AT=95u
+.meas tran bas5 FIND V(q5) AT=101u
+.meas tran rc5 FIND V(rc5) AT=104.99u
+.meas tran fin5 FIND V(q5) AT=170u
+Vy6 y6 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0)
+Vd6 d6 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 107u 0 107.002u 1 165u 1 165.002u 0)
+Brc6 src6 0 V=V(y6)*3.094
+Rdel6 src6 rc6 4747
+Cdel6 rc6 0 4935p
+Sen6 un clk6 rc6 0 ent1
+Re6 clk6 0 100k
+Bz6 z6 0 V=1-V(y6)
+Atwo6 d6 0 clk6 0 z6 nb6 q6 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc6) V(q6) V(clk6)
+.meas tran avant6 FIND V(q6) AT=95u
+.meas tran bas6 FIND V(q6) AT=101u
+.meas tran rc6 FIND V(rc6) AT=104.99u
+.meas tran fin6 FIND V(q6) AT=170u
+Vy7 y7 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 105u 0 105.002u 1 330u 1 330.002u 0)
+Vd7 d7 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 115u 0 115.002u 1 165u 1 165.002u 0)
+Brc7 src7 0 V=V(y7)*3.094
+Rdel7 src7 rc7 4747
+Cdel7 rc7 0 4935p
+Sen7 un clk7 rc7 0 ent1
+Re7 clk7 0 100k
+Bz7 z7 0 V=1-V(y7)
+Atwo7 d7 0 clk7 0 z7 nb7 q7 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc7) V(q7) V(clk7)
+.meas tran avant7 FIND V(q7) AT=95u
+.meas tran bas7 FIND V(q7) AT=101u
+.meas tran rc7 FIND V(rc7) AT=104.99u
+.meas tran fin7 FIND V(q7) AT=170u
+Vy8 y8 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 120u 0 120.002u 1 330u 1 330.002u 0)
+Vd8 d8 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 122u 0 122.002u 1 180u 1 180.002u 0)
+Brc8 src8 0 V=V(y8)*3.465
+Rdel8 src8 rc8 4653
+Cdel8 rc8 0 4465p
+Sen8 un clk8 rc8 0 ent0
+Re8 clk8 0 100k
+Bz8 z8 0 V=1-V(y8)
+Atwo8 d8 0 clk8 0 z8 nb8 q8 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc8) V(q8) V(clk8)
+.meas tran avant8 FIND V(q8) AT=95u
+.meas tran bas8 FIND V(q8) AT=101u
+.meas tran rc8 FIND V(rc8) AT=119.99u
+.meas tran fin8 FIND V(q8) AT=185u
+Vy9 y9 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 120u 0 120.002u 1 330u 1 330.002u 0)
+Vd9 d9 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0)
+Brc9 src9 0 V=V(y9)*3.465
+Rdel9 src9 rc9 4653
+Cdel9 rc9 0 4465p
+Sen9 un clk9 rc9 0 ent0
+Re9 clk9 0 100k
+Bz9 z9 0 V=1-V(y9)
+Atwo9 d9 0 clk9 0 z9 nb9 q9 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc9) V(q9) V(clk9)
+.meas tran avant9 FIND V(q9) AT=95u
+.meas tran bas9 FIND V(q9) AT=101u
+.meas tran rc9 FIND V(rc9) AT=119.99u
+.meas tran fin9 FIND V(q9) AT=185u
+Vy10 y10 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0)
+Vd10 d10 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 122u 0 122.002u 1 180u 1 180.002u 0)
+Brc10 src10 0 V=V(y10)*3.465
+Rdel10 src10 rc10 4653
+Cdel10 rc10 0 4465p
+Sen10 un clk10 rc10 0 ent0
+Re10 clk10 0 100k
+Bz10 z10 0 V=1-V(y10)
+Atwo10 d10 0 clk10 0 z10 nb10 q10 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc10) V(q10) V(clk10)
+.meas tran avant10 FIND V(q10) AT=95u
+.meas tran bas10 FIND V(q10) AT=101u
+.meas tran rc10 FIND V(rc10) AT=119.99u
+.meas tran fin10 FIND V(q10) AT=185u
+Vy11 y11 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 120u 0 120.002u 1 330u 1 330.002u 0)
+Vd11 d11 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 130u 0 130.002u 1 180u 1 180.002u 0)
+Brc11 src11 0 V=V(y11)*3.465
+Rdel11 src11 rc11 4653
+Cdel11 rc11 0 4465p
+Sen11 un clk11 rc11 0 ent0
+Re11 clk11 0 100k
+Bz11 z11 0 V=1-V(y11)
+Atwo11 d11 0 clk11 0 z11 nb11 q11 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc11) V(q11) V(clk11)
+.meas tran avant11 FIND V(q11) AT=95u
+.meas tran bas11 FIND V(q11) AT=101u
+.meas tran rc11 FIND V(rc11) AT=119.99u
+.meas tran fin11 FIND V(q11) AT=185u
+Vy12 y12 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 120u 0 120.002u 1 330u 1 330.002u 0)
+Vd12 d12 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 122u 0 122.002u 1 180u 1 180.002u 0)
+Brc12 src12 0 V=V(y12)*3.094
+Rdel12 src12 rc12 4747
+Cdel12 rc12 0 4935p
+Sen12 un clk12 rc12 0 ent1
+Re12 clk12 0 100k
+Bz12 z12 0 V=1-V(y12)
+Atwo12 d12 0 clk12 0 z12 nb12 q12 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc12) V(q12) V(clk12)
+.meas tran avant12 FIND V(q12) AT=95u
+.meas tran bas12 FIND V(q12) AT=101u
+.meas tran rc12 FIND V(rc12) AT=119.99u
+.meas tran fin12 FIND V(q12) AT=185u
+Vy13 y13 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 120u 0 120.002u 1 330u 1 330.002u 0)
+Vd13 d13 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0)
+Brc13 src13 0 V=V(y13)*3.094
+Rdel13 src13 rc13 4747
+Cdel13 rc13 0 4935p
+Sen13 un clk13 rc13 0 ent1
+Re13 clk13 0 100k
+Bz13 z13 0 V=1-V(y13)
+Atwo13 d13 0 clk13 0 z13 nb13 q13 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc13) V(q13) V(clk13)
+.meas tran avant13 FIND V(q13) AT=95u
+.meas tran bas13 FIND V(q13) AT=101u
+.meas tran rc13 FIND V(rc13) AT=119.99u
+.meas tran fin13 FIND V(q13) AT=185u
+Vy14 y14 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0)
+Vd14 d14 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 122u 0 122.002u 1 180u 1 180.002u 0)
+Brc14 src14 0 V=V(y14)*3.094
+Rdel14 src14 rc14 4747
+Cdel14 rc14 0 4935p
+Sen14 un clk14 rc14 0 ent1
+Re14 clk14 0 100k
+Bz14 z14 0 V=1-V(y14)
+Atwo14 d14 0 clk14 0 z14 nb14 q14 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc14) V(q14) V(clk14)
+.meas tran avant14 FIND V(q14) AT=95u
+.meas tran bas14 FIND V(q14) AT=101u
+.meas tran rc14 FIND V(rc14) AT=119.99u
+.meas tran fin14 FIND V(q14) AT=185u
+Vy15 y15 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 120u 0 120.002u 1 330u 1 330.002u 0)
+Vd15 d15 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 130u 0 130.002u 1 180u 1 180.002u 0)
+Brc15 src15 0 V=V(y15)*3.094
+Rdel15 src15 rc15 4747
+Cdel15 rc15 0 4935p
+Sen15 un clk15 rc15 0 ent1
+Re15 clk15 0 100k
+Bz15 z15 0 V=1-V(y15)
+Atwo15 d15 0 clk15 0 z15 nb15 q15 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc15) V(q15) V(clk15)
+.meas tran avant15 FIND V(q15) AT=95u
+.meas tran bas15 FIND V(q15) AT=101u
+.meas tran rc15 FIND V(rc15) AT=119.99u
+.meas tran fin15 FIND V(q15) AT=185u
+Vy16 y16 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 140u 0 140.002u 1 330u 1 330.002u 0)
+Vd16 d16 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 142u 0 142.002u 1 200u 1 200.002u 0)
+Brc16 src16 0 V=V(y16)*3.465
+Rdel16 src16 rc16 4653
+Cdel16 rc16 0 4465p
+Sen16 un clk16 rc16 0 ent0
+Re16 clk16 0 100k
+Bz16 z16 0 V=1-V(y16)
+Atwo16 d16 0 clk16 0 z16 nb16 q16 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc16) V(q16) V(clk16)
+.meas tran avant16 FIND V(q16) AT=95u
+.meas tran bas16 FIND V(q16) AT=101u
+.meas tran rc16 FIND V(rc16) AT=139.99u
+.meas tran fin16 FIND V(q16) AT=205u
+Vy17 y17 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 140u 0 140.002u 1 330u 1 330.002u 0)
+Vd17 d17 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0)
+Brc17 src17 0 V=V(y17)*3.465
+Rdel17 src17 rc17 4653
+Cdel17 rc17 0 4465p
+Sen17 un clk17 rc17 0 ent0
+Re17 clk17 0 100k
+Bz17 z17 0 V=1-V(y17)
+Atwo17 d17 0 clk17 0 z17 nb17 q17 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc17) V(q17) V(clk17)
+.meas tran avant17 FIND V(q17) AT=95u
+.meas tran bas17 FIND V(q17) AT=101u
+.meas tran rc17 FIND V(rc17) AT=139.99u
+.meas tran fin17 FIND V(q17) AT=205u
+Vy18 y18 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0)
+Vd18 d18 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 142u 0 142.002u 1 200u 1 200.002u 0)
+Brc18 src18 0 V=V(y18)*3.465
+Rdel18 src18 rc18 4653
+Cdel18 rc18 0 4465p
+Sen18 un clk18 rc18 0 ent0
+Re18 clk18 0 100k
+Bz18 z18 0 V=1-V(y18)
+Atwo18 d18 0 clk18 0 z18 nb18 q18 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc18) V(q18) V(clk18)
+.meas tran avant18 FIND V(q18) AT=95u
+.meas tran bas18 FIND V(q18) AT=101u
+.meas tran rc18 FIND V(rc18) AT=139.99u
+.meas tran fin18 FIND V(q18) AT=205u
+Vy19 y19 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 140u 0 140.002u 1 330u 1 330.002u 0)
+Vd19 d19 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 150u 0 150.002u 1 200u 1 200.002u 0)
+Brc19 src19 0 V=V(y19)*3.465
+Rdel19 src19 rc19 4653
+Cdel19 rc19 0 4465p
+Sen19 un clk19 rc19 0 ent0
+Re19 clk19 0 100k
+Bz19 z19 0 V=1-V(y19)
+Atwo19 d19 0 clk19 0 z19 nb19 q19 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc19) V(q19) V(clk19)
+.meas tran avant19 FIND V(q19) AT=95u
+.meas tran bas19 FIND V(q19) AT=101u
+.meas tran rc19 FIND V(rc19) AT=139.99u
+.meas tran fin19 FIND V(q19) AT=205u
+Vy20 y20 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 140u 0 140.002u 1 330u 1 330.002u 0)
+Vd20 d20 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 142u 0 142.002u 1 200u 1 200.002u 0)
+Brc20 src20 0 V=V(y20)*3.094
+Rdel20 src20 rc20 4747
+Cdel20 rc20 0 4935p
+Sen20 un clk20 rc20 0 ent1
+Re20 clk20 0 100k
+Bz20 z20 0 V=1-V(y20)
+Atwo20 d20 0 clk20 0 z20 nb20 q20 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc20) V(q20) V(clk20)
+.meas tran avant20 FIND V(q20) AT=95u
+.meas tran bas20 FIND V(q20) AT=101u
+.meas tran rc20 FIND V(rc20) AT=139.99u
+.meas tran fin20 FIND V(q20) AT=205u
+Vy21 y21 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 140u 0 140.002u 1 330u 1 330.002u 0)
+Vd21 d21 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0)
+Brc21 src21 0 V=V(y21)*3.094
+Rdel21 src21 rc21 4747
+Cdel21 rc21 0 4935p
+Sen21 un clk21 rc21 0 ent1
+Re21 clk21 0 100k
+Bz21 z21 0 V=1-V(y21)
+Atwo21 d21 0 clk21 0 z21 nb21 q21 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc21) V(q21) V(clk21)
+.meas tran avant21 FIND V(q21) AT=95u
+.meas tran bas21 FIND V(q21) AT=101u
+.meas tran rc21 FIND V(rc21) AT=139.99u
+.meas tran fin21 FIND V(q21) AT=205u
+Vy22 y22 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0)
+Vd22 d22 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 142u 0 142.002u 1 200u 1 200.002u 0)
+Brc22 src22 0 V=V(y22)*3.094
+Rdel22 src22 rc22 4747
+Cdel22 rc22 0 4935p
+Sen22 un clk22 rc22 0 ent1
+Re22 clk22 0 100k
+Bz22 z22 0 V=1-V(y22)
+Atwo22 d22 0 clk22 0 z22 nb22 q22 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc22) V(q22) V(clk22)
+.meas tran avant22 FIND V(q22) AT=95u
+.meas tran bas22 FIND V(q22) AT=101u
+.meas tran rc22 FIND V(rc22) AT=139.99u
+.meas tran fin22 FIND V(q22) AT=205u
+Vy23 y23 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 140u 0 140.002u 1 330u 1 330.002u 0)
+Vd23 d23 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 150u 0 150.002u 1 200u 1 200.002u 0)
+Brc23 src23 0 V=V(y23)*3.094
+Rdel23 src23 rc23 4747
+Cdel23 rc23 0 4935p
+Sen23 un clk23 rc23 0 ent1
+Re23 clk23 0 100k
+Bz23 z23 0 V=1-V(y23)
+Atwo23 d23 0 clk23 0 z23 nb23 q23 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc23) V(q23) V(clk23)
+.meas tran avant23 FIND V(q23) AT=95u
+.meas tran bas23 FIND V(q23) AT=101u
+.meas tran rc23 FIND V(rc23) AT=139.99u
+.meas tran fin23 FIND V(q23) AT=205u
+Vy24 y24 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 180u 0 180.002u 1 330u 1 330.002u 0)
+Vd24 d24 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 182u 0 182.002u 1 240u 1 240.002u 0)
+Brc24 src24 0 V=V(y24)*3.465
+Rdel24 src24 rc24 4653
+Cdel24 rc24 0 4465p
+Sen24 un clk24 rc24 0 ent0
+Re24 clk24 0 100k
+Bz24 z24 0 V=1-V(y24)
+Atwo24 d24 0 clk24 0 z24 nb24 q24 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc24) V(q24) V(clk24)
+.meas tran avant24 FIND V(q24) AT=95u
+.meas tran bas24 FIND V(q24) AT=101u
+.meas tran rc24 FIND V(rc24) AT=179.99u
+.meas tran fin24 FIND V(q24) AT=245u
+Vy25 y25 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 180u 0 180.002u 1 330u 1 330.002u 0)
+Vd25 d25 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0)
+Brc25 src25 0 V=V(y25)*3.465
+Rdel25 src25 rc25 4653
+Cdel25 rc25 0 4465p
+Sen25 un clk25 rc25 0 ent0
+Re25 clk25 0 100k
+Bz25 z25 0 V=1-V(y25)
+Atwo25 d25 0 clk25 0 z25 nb25 q25 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc25) V(q25) V(clk25)
+.meas tran avant25 FIND V(q25) AT=95u
+.meas tran bas25 FIND V(q25) AT=101u
+.meas tran rc25 FIND V(rc25) AT=179.99u
+.meas tran fin25 FIND V(q25) AT=245u
+Vy26 y26 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0)
+Vd26 d26 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 182u 0 182.002u 1 240u 1 240.002u 0)
+Brc26 src26 0 V=V(y26)*3.465
+Rdel26 src26 rc26 4653
+Cdel26 rc26 0 4465p
+Sen26 un clk26 rc26 0 ent0
+Re26 clk26 0 100k
+Bz26 z26 0 V=1-V(y26)
+Atwo26 d26 0 clk26 0 z26 nb26 q26 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc26) V(q26) V(clk26)
+.meas tran avant26 FIND V(q26) AT=95u
+.meas tran bas26 FIND V(q26) AT=101u
+.meas tran rc26 FIND V(rc26) AT=179.99u
+.meas tran fin26 FIND V(q26) AT=245u
+Vy27 y27 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 180u 0 180.002u 1 330u 1 330.002u 0)
+Vd27 d27 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 190u 0 190.002u 1 240u 1 240.002u 0)
+Brc27 src27 0 V=V(y27)*3.465
+Rdel27 src27 rc27 4653
+Cdel27 rc27 0 4465p
+Sen27 un clk27 rc27 0 ent0
+Re27 clk27 0 100k
+Bz27 z27 0 V=1-V(y27)
+Atwo27 d27 0 clk27 0 z27 nb27 q27 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc27) V(q27) V(clk27)
+.meas tran avant27 FIND V(q27) AT=95u
+.meas tran bas27 FIND V(q27) AT=101u
+.meas tran rc27 FIND V(rc27) AT=179.99u
+.meas tran fin27 FIND V(q27) AT=245u
+Vy28 y28 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 180u 0 180.002u 1 330u 1 330.002u 0)
+Vd28 d28 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 182u 0 182.002u 1 240u 1 240.002u 0)
+Brc28 src28 0 V=V(y28)*3.094
+Rdel28 src28 rc28 4747
+Cdel28 rc28 0 4935p
+Sen28 un clk28 rc28 0 ent1
+Re28 clk28 0 100k
+Bz28 z28 0 V=1-V(y28)
+Atwo28 d28 0 clk28 0 z28 nb28 q28 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc28) V(q28) V(clk28)
+.meas tran avant28 FIND V(q28) AT=95u
+.meas tran bas28 FIND V(q28) AT=101u
+.meas tran rc28 FIND V(rc28) AT=179.99u
+.meas tran fin28 FIND V(q28) AT=245u
+Vy29 y29 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 180u 0 180.002u 1 330u 1 330.002u 0)
+Vd29 d29 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0)
+Brc29 src29 0 V=V(y29)*3.094
+Rdel29 src29 rc29 4747
+Cdel29 rc29 0 4935p
+Sen29 un clk29 rc29 0 ent1
+Re29 clk29 0 100k
+Bz29 z29 0 V=1-V(y29)
+Atwo29 d29 0 clk29 0 z29 nb29 q29 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc29) V(q29) V(clk29)
+.meas tran avant29 FIND V(q29) AT=95u
+.meas tran bas29 FIND V(q29) AT=101u
+.meas tran rc29 FIND V(rc29) AT=179.99u
+.meas tran fin29 FIND V(q29) AT=245u
+Vy30 y30 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0)
+Vd30 d30 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 182u 0 182.002u 1 240u 1 240.002u 0)
+Brc30 src30 0 V=V(y30)*3.094
+Rdel30 src30 rc30 4747
+Cdel30 rc30 0 4935p
+Sen30 un clk30 rc30 0 ent1
+Re30 clk30 0 100k
+Bz30 z30 0 V=1-V(y30)
+Atwo30 d30 0 clk30 0 z30 nb30 q30 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc30) V(q30) V(clk30)
+.meas tran avant30 FIND V(q30) AT=95u
+.meas tran bas30 FIND V(q30) AT=101u
+.meas tran rc30 FIND V(rc30) AT=179.99u
+.meas tran fin30 FIND V(q30) AT=245u
+Vy31 y31 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 180u 0 180.002u 1 330u 1 330.002u 0)
+Vd31 d31 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 190u 0 190.002u 1 240u 1 240.002u 0)
+Brc31 src31 0 V=V(y31)*3.094
+Rdel31 src31 rc31 4747
+Cdel31 rc31 0 4935p
+Sen31 un clk31 rc31 0 ent1
+Re31 clk31 0 100k
+Bz31 z31 0 V=1-V(y31)
+Atwo31 d31 0 clk31 0 z31 nb31 q31 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc31) V(q31) V(clk31)
+.meas tran avant31 FIND V(q31) AT=95u
+.meas tran bas31 FIND V(q31) AT=101u
+.meas tran rc31 FIND V(rc31) AT=179.99u
+.meas tran fin31 FIND V(q31) AT=245u
+Vy32 y32 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 250u 0 250.002u 1 330u 1 330.002u 0)
+Vd32 d32 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 252u 0 252.002u 1 310u 1 310.002u 0)
+Brc32 src32 0 V=V(y32)*3.465
+Rdel32 src32 rc32 4653
+Cdel32 rc32 0 4465p
+Sen32 un clk32 rc32 0 ent0
+Re32 clk32 0 100k
+Bz32 z32 0 V=1-V(y32)
+Atwo32 d32 0 clk32 0 z32 nb32 q32 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc32) V(q32) V(clk32)
+.meas tran avant32 FIND V(q32) AT=95u
+.meas tran bas32 FIND V(q32) AT=101u
+.meas tran rc32 FIND V(rc32) AT=249.99u
+.meas tran fin32 FIND V(q32) AT=315u
+Vy33 y33 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 250u 0 250.002u 1 330u 1 330.002u 0)
+Vd33 d33 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0)
+Brc33 src33 0 V=V(y33)*3.465
+Rdel33 src33 rc33 4653
+Cdel33 rc33 0 4465p
+Sen33 un clk33 rc33 0 ent0
+Re33 clk33 0 100k
+Bz33 z33 0 V=1-V(y33)
+Atwo33 d33 0 clk33 0 z33 nb33 q33 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc33) V(q33) V(clk33)
+.meas tran avant33 FIND V(q33) AT=95u
+.meas tran bas33 FIND V(q33) AT=101u
+.meas tran rc33 FIND V(rc33) AT=249.99u
+.meas tran fin33 FIND V(q33) AT=315u
+Vy34 y34 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0)
+Vd34 d34 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 252u 0 252.002u 1 310u 1 310.002u 0)
+Brc34 src34 0 V=V(y34)*3.465
+Rdel34 src34 rc34 4653
+Cdel34 rc34 0 4465p
+Sen34 un clk34 rc34 0 ent0
+Re34 clk34 0 100k
+Bz34 z34 0 V=1-V(y34)
+Atwo34 d34 0 clk34 0 z34 nb34 q34 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc34) V(q34) V(clk34)
+.meas tran avant34 FIND V(q34) AT=95u
+.meas tran bas34 FIND V(q34) AT=101u
+.meas tran rc34 FIND V(rc34) AT=249.99u
+.meas tran fin34 FIND V(q34) AT=315u
+Vy35 y35 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 250u 0 250.002u 1 330u 1 330.002u 0)
+Vd35 d35 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 260u 0 260.002u 1 310u 1 310.002u 0)
+Brc35 src35 0 V=V(y35)*3.465
+Rdel35 src35 rc35 4653
+Cdel35 rc35 0 4465p
+Sen35 un clk35 rc35 0 ent0
+Re35 clk35 0 100k
+Bz35 z35 0 V=1-V(y35)
+Atwo35 d35 0 clk35 0 z35 nb35 q35 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc35) V(q35) V(clk35)
+.meas tran avant35 FIND V(q35) AT=95u
+.meas tran bas35 FIND V(q35) AT=101u
+.meas tran rc35 FIND V(rc35) AT=249.99u
+.meas tran fin35 FIND V(q35) AT=315u
+Vy36 y36 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 250u 0 250.002u 1 330u 1 330.002u 0)
+Vd36 d36 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 252u 0 252.002u 1 310u 1 310.002u 0)
+Brc36 src36 0 V=V(y36)*3.094
+Rdel36 src36 rc36 4747
+Cdel36 rc36 0 4935p
+Sen36 un clk36 rc36 0 ent1
+Re36 clk36 0 100k
+Bz36 z36 0 V=1-V(y36)
+Atwo36 d36 0 clk36 0 z36 nb36 q36 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc36) V(q36) V(clk36)
+.meas tran avant36 FIND V(q36) AT=95u
+.meas tran bas36 FIND V(q36) AT=101u
+.meas tran rc36 FIND V(rc36) AT=249.99u
+.meas tran fin36 FIND V(q36) AT=315u
+Vy37 y37 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 250u 0 250.002u 1 330u 1 330.002u 0)
+Vd37 d37 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0)
+Brc37 src37 0 V=V(y37)*3.094
+Rdel37 src37 rc37 4747
+Cdel37 rc37 0 4935p
+Sen37 un clk37 rc37 0 ent1
+Re37 clk37 0 100k
+Bz37 z37 0 V=1-V(y37)
+Atwo37 d37 0 clk37 0 z37 nb37 q37 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc37) V(q37) V(clk37)
+.meas tran avant37 FIND V(q37) AT=95u
+.meas tran bas37 FIND V(q37) AT=101u
+.meas tran rc37 FIND V(rc37) AT=249.99u
+.meas tran fin37 FIND V(q37) AT=315u
+Vy38 y38 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0)
+Vd38 d38 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 252u 0 252.002u 1 310u 1 310.002u 0)
+Brc38 src38 0 V=V(y38)*3.094
+Rdel38 src38 rc38 4747
+Cdel38 rc38 0 4935p
+Sen38 un clk38 rc38 0 ent1
+Re38 clk38 0 100k
+Bz38 z38 0 V=1-V(y38)
+Atwo38 d38 0 clk38 0 z38 nb38 q38 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc38) V(q38) V(clk38)
+.meas tran avant38 FIND V(q38) AT=95u
+.meas tran bas38 FIND V(q38) AT=101u
+.meas tran rc38 FIND V(rc38) AT=249.99u
+.meas tran fin38 FIND V(q38) AT=315u
+Vy39 y39 0 PWL(0 0 1u 0 1.002u 1 100u 1 100.002u 0 250u 0 250.002u 1 330u 1 330.002u 0)
+Vd39 d39 0 PWL(0 0 2u 0 2.002u 1 70u 1 70.002u 0 260u 0 260.002u 1 310u 1 310.002u 0)
+Brc39 src39 0 V=V(y39)*3.094
+Rdel39 src39 rc39 4747
+Cdel39 rc39 0 4935p
+Sen39 un clk39 rc39 0 ent1
+Re39 clk39 0 100k
+Bz39 z39 0 V=1-V(y39)
+Atwo39 d39 0 clk39 0 z39 nb39 q39 0 DFLOP Vhigh=1 Td=40n Trise=1n
+.save V(rc39) V(q39) V(clk39)
+.meas tran avant39 FIND V(q39) AT=95u
+.meas tran bas39 FIND V(q39) AT=101u
+.meas tran rc39 FIND V(rc39) AT=249.99u
+.meas tran fin39 FIND V(q39) AT=315u
+.tran 0 335u 0 25n
+.end

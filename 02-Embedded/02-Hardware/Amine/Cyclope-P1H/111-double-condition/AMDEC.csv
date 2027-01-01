@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;Disparition de V33 avec DOVDD présent;Injection sur GPIO12 et décharge de CLK2 vers U110;Mesurer le courant et vérifier les limites sous tension partielle;Ouvert
+F4;GPIO12 relâché après le début du second ordre;RUN créé sans première préparation;Détecter le niveau physique avant confirmation et imposer un intervalle matériel;Ouvert
+F7;CLK2 résiduel ou front proche de ARM38;Démarrage manqué ou métastabilité;Contrôler la décharge et les marges réelles de préparation et maintien;Ouvert
+F9;Perte de GPIO12 pendant une impulsion ARM38;RESETB libéré hors demande;Faire dépendre la confirmation de la durée réelle du niveau haut;Ouvert
+F18;RUN persiste après arrêt tant que EN_CORE reste haut;PWDN et XCLK encore autorisables;Imposer l’ordre de coupure H60 et confirmer la remise à zéro avant toute reprise;Ouvert
