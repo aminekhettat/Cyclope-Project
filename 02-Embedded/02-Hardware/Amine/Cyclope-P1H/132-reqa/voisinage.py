@@ -1,0 +1,25 @@
+"""Mesure des longueurs voisines sur une même couche, hors vias et pastilles."""
+import csv
+from collections import defaultdict
+from shapely.geometry import LineString
+from shapely import union_all
+tracks=defaultdict(list)
+for line in open('pistes.txt'):
+ op,n,*rest=line.split()
+ if op!='T':continue
+ z,x,y,u,v,w=map(int,rest)
+ tracks[n,z].append((LineString([(x*.05,y*.05),(u*.05,v*.05)]),w/2000))
+with open('Voisinage.csv','w') as f:
+ out=csv.writer(f,delimiter=';',lineterminator='\n')
+ out.writerow(['Signal','Voisin','Longueur_pistes_mm','Jeu_minimal_mm','Longueur_jeu_au_plus_0.30_mm'])
+ for n,m in [('USB_DP','USB_DM'),('USB_DM','USB_DP'),('USB_DM','REQ_A'),('USB_DP','REQ_A'),('REQ_A','REQ_D'),('REQ_A','REQ_IO'),('REQ_A','ESP_EN')]:
+  length=near=0
+  gap=float('inf')
+  for z in range(3):
+   for g,r in tracks[n,z]:
+    length+=g.length
+    if not tracks[m,z]:continue
+    gap=min(gap,min(g.distance(q)-s-r for q,s in tracks[m,z]))
+    near+=g.intersection(union_all([q.buffer(r+s+.300001) for q,s in tracks[m,z]])).length
+  assert gap>=.15-1e-6 and 0<=near<=length+1e-6
+  out.writerow([n,m,round(length,3),round(gap,4) if gap<float('inf') else 'NA',round(near,3)])
