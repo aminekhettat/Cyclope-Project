@@ -19,3 +19,11 @@ Les valeurs indiquent les tranches dont la marge haute devient négative. En ne 
 ## Reproduction
 
 Exécuter controle.py sans argument pour la référence. Après les deux simulations sous LTspice 26.2.1, placer les journaux dans ce dossier. Lancer python3 controle.py DOSSIER_RAW 0 2 avec les RAW, les netlists et le modèle vérifié H07 dans le dossier indiqué. Comparer les extrema calculés au décalage théorique de ±61,6 mV. L’analyse refuse les traces incomplètes.
+
+## Premier croisement terminé · Source basse, pont haut
+
+[Journal LTspice](coin0H101.log) · [Enveloppes](coin0H101.csv) · [Comparaison](comparaison.csv)
+
+À 3,32 V de source avec 520 mΩ et 12 µF, le pont 56,56 kΩ / 9,99 kΩ donne 3,14695 V au creux de la pointe et 3,51971 V à la retombée au WROOM. À VOH supposé de 95 %, la pire marge H99 est de −64,82 mV. Dans les 85 tranches après la pointe, 28 présentent au moins un instant de marge négative, contre sept au pont bas. Le maximum dépasse le plafond de calcul H85 de 3,465 V de 54,71 mV, sans franchir la borne de fonctionnement de 3,6 V du module.
+
+Le simple décalage de consigne surestime le minimum en charge de 9,01 mV et sous-estime le maximum après décharge de 8,63 mV. H100 est donc utile pour trier les variantes, avec une erreur dynamique à prendre en compte. Le modèle conserve les avertissements numériques sur les diodes et ne couvre pas les limites de référence et de température. Le deuxième croisement reste à contrôler. Pour reproduire cette étape seule, passer uniquement 0 en dernier argument de controle.py.
