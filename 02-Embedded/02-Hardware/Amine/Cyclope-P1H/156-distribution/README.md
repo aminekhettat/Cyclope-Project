@@ -37,7 +37,7 @@ Pour reproduire, utiliser le Python de KiCad avec NumPy, SciPy, Shapely 2.2 et G
 ```bash
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 python3 temoins.py
-H='0.16 0.08 0.04 0.025' python3 cuivre4.py Bat.csv BAT
+H='0.16 0.08 0.04 0.025' python3 reprise.py Bat.csv BAT
 ```
 
 ## Première variante H156 sur copie
@@ -61,7 +61,7 @@ Le [comparatif des exports](Comparaison.csv) ne change que B.Cu et In2.Cu hors s
 ```bash
 python3 variante.py
 python3 parite.py
-BOARD=KiCad/Cyclope.kicad_pcb H='0.16 0.08 0.04 0.025' python3 cuivre4.py Bat156.csv BAT
+BOARD=KiCad/Cyclope.kicad_pcb H='0.16 0.08 0.04 0.025' python3 reprise.py Bat156.csv BAT
 ```
 
 ## Recherche de vias évitables
@@ -155,3 +155,9 @@ Le gain au point local en capture par rapport à H155 est inférieur à 0,003 °
 1. [Caméra](Camera.csv), [circuit](camera.cir). Option 0 représente C481 et C482 de 1 nF implantés. Option 1 reprend une pente 330 pF exploratoire de [H98](../98-commutateurs/sequence.csv) et [ses variantes](../98-commutateurs/ct.csv). Les trajets caméra sont communs aux deux cartes. Le coin 0 utilise 2,8 V, 20 °C et 80 mΩ de boucle. Le coin 1 impose 2,716 V, 70 °C et 294,2 mΩ. La séquence fixe IO à 1 ms, AV à 4 ms et cœur à 6 ms échoue avec 1 nF. IO vaut 1,35 à 1,40 V à 4 ms, AV est encore à zéro à 6 ms. Avec la pente plus rapide les deux contrôles passent, mais en charge auxiliaire IO tombe à 2,689 V au coin bas. Conserver 1 nF pour la comparaison et imposer des validations aval avant chaque étape. Le modèle commande la décharge en ordre inverse par des sources idéales. Il ne valide ni QOD, ni blocage inverse, ni injection par les GPIO.
 2. [Entrée USB](Transition.csv), [circuit](transition.cir). Front 5 V en 10 µs et 0,5 µH ou 100 ns et 2 µH au coin 1. Sans écrêtage de D5, la pointe calculée en entrée U2 passe de 5,15 à 9,36 V et de 0,195 à 1,55 A malgré une source 5 V. Ce résultat à vide de protection est un indicateur de l’énergie à caractériser. La rampe imposée de 2 ms limite le courant de C4 à 25 mA, à confirmer avec C37 de 3,3 nF et les capacités sous polarisation. En option 0 la coupure de U2 laisse encore environ 4,58 V sur C4 après 100 µs. L’option 1 impose 100 mΩ de défaut et environ 10 µs de délai sans limitation interne. Les 10 à 12 A prospectifs ne sont pas un courant de défaut prédit du TPS259474L. Vérifier la décharge locale de C4, le verrouillage, la non-réinjection et la tenue de D5 sur support adapté. Aucun essai IEC ni garantie de coupure à 6 V.
 3. [Transfert USB vers pack et retour](Transfert.csv), [circuit](transfert.cir). Option 0 H155, option 1 H156, délai de reprise 5 ou 50 µs. Charge constante équivalente du convertisseur de 1,866 W et 140 mA de caméra, source système plafonnée à 1 A sous condition d’autorisation. Le retrait à 100 µs ramène SYS de 4,310 à 2,983 V sur H155 et 2,988 V sur H156. Le minimum est en régime établi sur les deux délais. Sur H156 le pack atteint 773 mA, moyenne 624 mA et valeur efficace 685 à 687 mA sur 299 µs. Le retour USB à 400 µs rétablit 4,310 V à 699 µs. Le seuil historique de 3,20 V de H78 et le budget ALDO de 3,016 V échouent. Mesurer la coupure réelle du chargeur et le maintien de la veille fonctionnelle. Les quatre [essais initiaux écartés](Retrait.csv) avec [charge forcée](retrait.cir) ont convergé vers une tension initiale non physique de 1,117 V. La correction réduit la charge lorsque SYS baisse et initialise le solveur près du régime attendu.
+
+## Admission CPU à la reprise
+
+La règle révisée s’applique depuis la revue du pas de 0,212 mm par identifiants. [Journal](ChargeCPU.csv) en UTC. Les campagnes antérieures n’ont pas ces mesures. [charge_cpu.py](charge_cpu.py) lit la ligne globale de /proc/stat sur cinq secondes avant chaque admission. Seul idle est déduit, sans soustraire l’attente disque. Avec quatre cœurs logiques et une affinité d’un cœur le coût réservé vaut 25 points. Attente si la mesure manque, si Blender est actif ou si la somme atteint 70 %. Pendant le calcul, contrôle chaque seconde et suspension du seul groupe lancé en cas de surcharge. Reprise après une nouvelle fenêtre conforme. Ne jamais lancer Blender en parallèle. Le dépassement à 72,818 % sur le contrôle de géométrie a provoqué une suspension puis une reprise à 43,703 %.
+
+Les commandes historiques décrivent les calculs. Pour reproduire un cas isolé de calcul ou de contrôle sur cette machine, utiliser `python3 charge_cpu.py nom_du_cas programme arguments` dans jetable.py. Les lanceurs [cas.py](cas.py), [conversion.sh](conversion.sh) et [reprise.py](reprise.py) incluent déjà cette admission avant chaque nouveau lancement. Le dernier découpe les extractions par réseau et maillage. Se limiter à un lanceur à la fois. Ne pas relancer un calcul dont le journal complet est présent.

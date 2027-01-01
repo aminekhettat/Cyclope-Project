@@ -1,11 +1,11 @@
 """Un seul processus bloquant par cas, lié à un seul CPU, sans remplacement de journal."""
 from pathlib import Path
-import os,subprocess,re,hashlib
+import os,re,hashlib
+from charge_cpu import run
 from scenarios import table
 from depouiller import read
 read('conversion.log' if Path('conversion.log').exists() else 'Conversion.txt')
 dst=Path(os.environ['BS_SESSION_TMP'])
-cpu=str(min(os.sched_getaffinity(0)))
 for name in ['camera','transition','retrait','transfert']:
  source=Path(name+'.cir').read_text()
  measures=re.findall(r'^\.meas tran (\w+)',source,re.M)
@@ -19,7 +19,7 @@ for name in ['camera','transition','retrait','transfert']:
    if not record.exists():
     (dst/(stem+'.cir')).write_text(circuit)
     print('Début',stem,flush=True)
-    subprocess.run(['nice','-n','15','taskset','-c',cpu,'ltspice','-b',stem+'.cir'],cwd=dst,check=True)
+    run(stem,["ltspice","-b",stem+".cir"],cwd=dst)
     log=(dst/(stem+'.log')).read_text().replace('\r','')
     assert 'Total elapsed time:' in log and 'FAIL' not in log.upper()
     log=re.sub(r'Z:.*\\'+stem,stem,log)

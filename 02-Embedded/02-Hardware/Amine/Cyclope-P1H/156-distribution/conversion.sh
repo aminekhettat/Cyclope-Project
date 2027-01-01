@@ -15,8 +15,8 @@ if test -e Conversion.txt; then
 fi
 cp "$lib" conversion.cir "$dst/"
 cd "$dst"
-cpu=$(awk '/^Cpus_allowed_list:/{print $2}' /proc/self/status | cut -d, -f1 | cut -d- -f1)
-nice -n 15 taskset -c "$cpu" ltspice -b conversion.cir
+
+python3 "$here/charge_cpu.py" conversion ltspice -b conversion.cir
 sed 's/\r$//;s/ *$//' conversion.log > "$here/conversion.log"
 cd "$here"
 python3 depouiller.py conversion.log
