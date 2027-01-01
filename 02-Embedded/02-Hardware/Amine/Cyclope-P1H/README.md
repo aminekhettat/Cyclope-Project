@@ -2,6 +2,8 @@
 
 [H161 · Retrait de 0,30 mm et contrôles après remplissage](161-bord/README.md)
 
+[H162 · Essai à 318 vias écarté pour préserver le retour de CLR2_N](162-vias/README.md)
+
 [H160 · Renforcement de l’alimentation caméra AL1](160-sections/README.md)
 
 [H159 · Passage In2 à 0,11 mm et budget caméra](159-passage/README.md)

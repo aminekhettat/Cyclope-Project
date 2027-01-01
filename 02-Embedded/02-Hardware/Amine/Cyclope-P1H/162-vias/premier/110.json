@@ -1,0 +1,61 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-01T20:30:17+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.0961 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [PWDN] de Q2 sur B.Cu",
+                    "pos": {
+                        "x": 124.9425,
+                        "y": 78.975
+                    },
+                    "uuid": "591785dc-efde-438e-9c74-eb02538df03f"
+                },
+                {
+                    "description": "Piste [CLR2_N] sur B.Cu, long. 0.6788 mm",
+                    "pos": {
+                        "x": 123.92,
+                        "y": 79.13
+                    },
+                    "uuid": "85857ebc-add3-479f-9185-98f29bc295fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1421 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [PWDN] de Q2 sur B.Cu",
+                    "pos": {
+                        "x": 124.9425,
+                        "y": 78.975
+                    },
+                    "uuid": "591785dc-efde-438e-9c74-eb02538df03f"
+                },
+                {
+                    "description": "Piste [CLR2_N] sur B.Cu, long. 0.6364 mm",
+                    "pos": {
+                        "x": 125.55,
+                        "y": 79.61
+                    },
+                    "uuid": "9088471e-94db-4913-9e0c-bce414c19645"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}
