@@ -4,7 +4,7 @@ from scipy.optimize import linear_sum_assignment
 from collections import defaultdict
 def arranger(b,rows):
  group=defaultdict(list);anchors=defaultdict(list);wires=defaultdict(list)
- fixed={'C91','C92','C93','C94','C95','C96','R19','R20','R1','R2','C1','C7','C25','C26','C27','C28','C37','R10','R9','R3','R4','R16','R17','R18','C36','C12'}
+ fixed={'C8','C601','C301','C17','C18','C19','C151','C152','C153','C154','C155','C156','C481','C482','C161','R32','R95','C109','C110','C91','C92','C93','C94','C95','C96','R19','R20','R1','R2','C1','C7','C25','C26','C27','C28','C37','R10','R9','R3','R4','R16','R17','R18','C36','C12'}
  clusters={'U95':'C91 C92','U96':'C93 C94','U97':'C95 C96','U161':'C161 R32 R95','U151':'C151 C152 C481','U152':'C153 C154 C482','U153':'C155 C156','U109':'C109','U110':'C110','U301':'C301','U601':'C601','J2':'C17 C18 C19 R24 R25 R38 R39','U4':'R26 R35 R36 R37','U1':'R12 R13'}
  owner={r:u for u,v in clusters.items() for r in v.split()}
  def xyz(v):return tuple(map(float,v[:3]))

@@ -6,6 +6,7 @@ def x(v):return (v/1e6-76.5)*20
 def y(v):return (v/1e6-63)*20
 for f in b.GetFootprints():
  for p in f.Pads():
+  if not p.GetDrillSize().x and not (p.IsOnLayer(k.F_Cu) or p.IsOnLayer(k.B_Cu)):continue
   n=p.GetNetname() or 'hole';q=p.GetBoundingBox();h=int(f.GetLayer()!=0);dr=int(bool(p.GetDrillSize().x))
   e=2.2 if n=="hole" else 0;print('O',n,2 if dr else h,x(q.GetLeft())-e,y(q.GetTop())-e,x(q.GetRight())+e,y(q.GetBottom())+e,dr)
   if n.startswith('unconnected-') or n=='hole':continue

@@ -1,0 +1,11 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F1;BAT et données USB ouverts;Charge ou programmation indisponible;Reprendre les départs de U1 et USB puis vérifier limitation et retours;Ouvert
+F2;VSYS ouvert ou 3,3 V étranglé;Creux radio et redémarrage;Corriger les trois branches VSYS et mesurer V33 sur U4 en charge;Ouvert
+F3;Voies vidéo ou rails caméra ouverts;Capteur inutilisable;Raccorder les entrées A_D0 à A_D4 et A_HREF puis les sorties D6 HREF VSYNC et les rails;Ouvert
+F4;Retour discontinu sous les signaux rapides;Capture instable;Qualifier les transitions de couches et le décalage entre PCLK et données;Ouvert
+F5;Interfaces thermiques non qualifiées;Température excessive;Mesurer sur le montage final avec la plaque compacte;Ouvert
+F6;Encombrement et masse aux tolérances;Désalignement ou inconfort;Vérifier sur composants 3D réels et peser le produit complet;Ouvert
+F7;Commande des rails interrompue;Mauvais état à la réinitialisation;Fermer EN_CORE puis tester veille et remise en charge;Ouvert
+F8;Guide et boutons proches du capot;Accès tactile difficile;Essais sans vision avec pince des deux côtés;Ouvert
+F9;Repères sur cuivre ou superposés;Erreur de maintenance;Valider tous les repères à la taille imprimée et ajouter le marquage projet après routage;Ouvert
+F18;Autotest impossible sur carte ouverte;Diagnostic incomplet;Contrôler les TP et injecter les défauts après clôture électrique;Ouvert

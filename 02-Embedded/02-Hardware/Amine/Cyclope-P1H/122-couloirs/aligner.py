@@ -48,6 +48,7 @@ for i,z in enumerate([1.0,-3.85,-8.7]):
  fixed['U'+str(95+i)]=(0,15.75,z,0)
  fixed['C'+str(91+2*i)]=(0,14.75,z+2.10,180)
  fixed['C'+str(92+2*i)]=(0,16.75,z+2.10,0)
+fixed.update(C8=(0,42.985,-10.635,180),C601=(1,32.4,-11.6,180),C301=(1,24.4,-11.6,180),C17=(1,20.7,3.55,0),C18=(1,20.7,-4.95,0),C19=(1,20.7,4.65,0))
 for r,v in fixed.items():move(r,*v);print(r,box(fs[r]))
 print('zones',len(fs['U4'].Zones()))
 import numpy as np
@@ -73,8 +74,16 @@ targets={'U95':(13,-9),'U96':(15,-4),'U97':(15,1),'U151':(10,4),'U152':(13,4),'U
 for i in range(1,6):old['D'+str(i)]=(1,old['D'+str(i)][1],-2.25,old['D'+str(i)][3])
 targets.update(U153=(10,-8),U161=(11,-4))
 old.update(R32=(0,12,-4,90),R95=(0,12,-5,90),C161=(0,12,-3,90),R19=(0,20,-7,90),R20=(0,20,-8,90))
+local={
+ 'C151':(9.25,5.95,180),'C152':(11.45,5.95,0),'C481':(13,3.3,90),
+ 'C153':(9.35,1.8,180),'C154':(13.45,1.5,90),'C482':(12.9,-1.9,0),
+ 'C155':(8,-7,90),'C156':(13,-7,90),'D481':(9.5,-10.65,0),
+ 'C161':(12.95,-3.3,90),'R32':(13,-5,90),'R95':(13,-6.8,90),
+ 'C109':(54,5.95,0),'C110':(55,2.4,0)}
+for r,(x,z,a) in local.items():old[r]=(0,x,z,a)
+targets.update(U151=(10.45,3.65),U152=(11.65,-.05),U161=(10.6,-4.25),U153=(10.45,-8.25))
 placed=fixed.copy()
-for r in sorted(set(parts)-set(fixed),key=lambda r:(0 if r in ['U1','U3','L1','U2'] else 1 if r.startswith(('U','Q')) else 2 if r in ['D1','D2','D3','D4','D5','C8','C9','C5'] else 3 if r.startswith('TP') else 4,-size(r),key(r))):
+for r in sorted(set(parts)-set(fixed),key=lambda r:(0 if r in ['U1','U3','L1','U2'] else 1 if r.startswith(('U','Q')) else 1.5 if r in local else 2 if r in ['D1','D2','D3','D4','D5','C8','C9','C5'] else 3 if r.startswith('TP') else 4,-size(r),key(r))):
  h0,x0,z0,a0=old.get(r,(0,*targets.get(r,(16,-3) if page[r]>=7 else (48,-2)),0))
  links={p[2] for p in pins[r].values()}-{'GND','V33','NC'}
  near=[placed[j] for j in placed if links.intersection(v[2] for v in pins[j].values())]

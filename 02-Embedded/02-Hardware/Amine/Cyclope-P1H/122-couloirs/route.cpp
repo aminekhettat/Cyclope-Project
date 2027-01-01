@@ -59,7 +59,7 @@ void readBoard(){
   if(!a.id)a.id=nets.size();
   a.plane=n=="GND"||n=="V33";
   if(a.plane||n=="VIO"||n=="PRE"||n=="AVDD")a.w=1;
-  if(n=="V33"||n=="BAT"||n=="VSYS"||n=="LX1"||n=="LX2"||n=="VBUS"||n=="USB5"||n=="RC")a.w=2;
+  if(n=="BAT"||n=="VSYS"||n=="LX1"||n=="LX2"||n=="VBUS"||n=="USB5"||n=="RC")a.w=2;
   if(s=="O"){int z,h;double l,t,r,b;cin>>z>>l>>t>>r>>b>>h;reserve(a.id,z,l,t,r,b,0,h,true);}
   if(s=="V"){int x,y;cin>>x>>y;reserve(a.id,2,x,y,x,y,4,true);}
   if(s=="T"){int z;double x,y,u,v,r;cin>>z>>x>>y>>u>>v>>r;reserve(a.id,z,x,y,u,v,r+.55);}
@@ -161,7 +161,7 @@ void compute(Net& a){
  if(a.plane){
   for(int p:a.terms)wire(p,tree);
   if(a.name=="V33"&&!a.viaPoints.empty()){
-   trunk=true;a.plane=false;a.w=2;
+   trunk=true;a.plane=false;a.w=1;
    vector<int> left=a.viaPoints;
    sort(left.begin(),left.end(),[](int p,int q){return X(p)>X(q);});
    tree={left.front()+2*N};left.erase(left.begin());

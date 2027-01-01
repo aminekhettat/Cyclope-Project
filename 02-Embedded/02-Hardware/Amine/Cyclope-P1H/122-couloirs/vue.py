@@ -1,24 +1,24 @@
 """Plan de lecture orthographique des deux faces. Unité interne du SVG en mm carte."""
-import pcbnew as k,csv
+import csv
 from pathlib import Path
-b=k.LoadBoard('KiCad/Cyclope.kicad_pcb')
-def xy(p):return p.x/1e6-70,70-p.y/1e6
+tracks=[l.split() for l in open('pistes.txt')]
+def xy(a,b):return 6.5+int(a)/20,7-int(b)/20
 def dot(x,y,r,c):return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}"/>'
 s=['<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1440" viewBox="0 0 60 54" font-family="DejaVu Sans,sans-serif"><rect width="60" height="54" fill="#f3f5f8"/>']
-for h,layer in enumerate([k.F_Cu,k.B_Cu]):
+for h,layer in enumerate([0,1]):
  dz=10+25*h
  def x(a):return 62.25-a if h else a-2.25
  def point(a,c):return str(x(a))+','+str(dz-c)
  def label(a,c,t,size,color):s.append(f'<text x="{a}" y="{c}" font-size="{size}" fill="{color}">{t}</text>')
- label(4.25,dz-7.9,'CYCLOPE     /     H121      •      '+('B.Cu    côté verrou et batterie    /    vue retournée' if h else 'F.Cu    côté WROOM    /    premier routage'),.82,'#183853')
+ label(4.25,dz-7.9,'CYCLOPE     /     H122      •      '+('B.Cu    côté verrou et batterie    /    vue retournée' if h else 'F.Cu    côté WROOM    /    couloirs caméra'),.82,'#183853')
  s.append('<polygon fill="#123d46" points="'+' '.join(point(*p) for p in [(6.5,7),(58,7),(58,-12.55),(37,-12.55),(37,-13.45),(6.5,-13.45)])+'"/>')
- for t in b.GetTracks():
-  if isinstance(t,k.PCB_VIA) or t.GetLayer()!=layer:continue
-  color='#ffac5c' if t.GetNetname() in ['BAT','VBUS','VSYS','LX1','LX2','USB5'] else '#72d2be'
-  s.append(f'<polyline points="{point(*xy(t.GetStart()))} {point(*xy(t.GetEnd()))}" stroke="{color}" stroke-linecap="round" stroke-width="{t.GetWidth()/1e6}"/>')
- for t in b.GetTracks():
-  if isinstance(t,k.PCB_VIA):
-   a,c=xy(t.GetPosition());s.extend([dot(x(a),dz-c,.2,'#d7c999'),dot(x(a),dz-c,.1,'#193445')])
+ for t in tracks:
+  if t[0]!='T' or int(t[2])!=layer:continue
+  color='#ffac5c' if t[1] in ['BAT','VBUS','VSYS','LX1','LX2','USB5'] else '#72d2be'
+  s.append(f'<polyline points="{point(*xy(*t[3:5]))} {point(*xy(*t[5:7]))}" stroke="{color}" stroke-linecap="round" stroke-width="{int(t[7])/1000}"/>')
+ for t in tracks:
+  if t[0]=='V':
+   a,c=xy(*t[2:4]);s.extend([dot(x(a),dz-c,.2,'#d7c999'),dot(x(a),dz-c,.1,'#193445')])
  for row in csv.reader(open('Implantation.csv'),delimiter=';'):
   if row[1]!=str(h):continue
   r=row[0];l,u,v,w=map(float,row[5:])
