@@ -1,0 +1,30 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyclope • M50</title>
+<style>
+body{font:16px/1.5 system-ui;color:#162f43;background:#f4f6f7;margin:auto;max-width:970px;padding:4vw}header{font-weight:700;letter-spacing:2px;color:#10685f}h1{font-size:clamp(23px,4vw,36px);line-height:1.15}section{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}article,label{flex:1;min-width:170px}article,select,input{border:1px solid #c9d4db;border-radius:6px;padding:12px;background:white}select,input{color:inherit;display:block;font:inherit;width:100%;box-sizing:border-box}b{display:block;font-size:26px}strong{color:#983617}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:right;border-bottom:1px solid #c7d0d5;padding:7px}td:first-child,th:first-child{text-align:left}th{background:#18374a;color:white}div{overflow:auto}p{max-width:80ch}small{color:#455762}
+</style>
+<header>BLIND SYSTEMS　/　CYCLOPE GEN3　/　H74</header>
+<h1>Budget de masse · 50 g avec pince</h1>
+<p>Choisir la coque et la plaque. La masse du pack inclut sa protection et sa sonde. Le faisceau est compté séparément. <strong>Les maxima sont des hypothèses à confirmer.</strong></p>
+<section><label>Coque hors pince<select id="coque">@versions@</select></label><label>Aluminium<select id="alu"><option value="compacte">25 × 13 × 0,30 mm</option><option value="courte">25 × 13 × 0,50 mm</option><option value="mince">32 × 16 × 0,30 mm</option><option value="plan">32 × 16 × 0,50 mm</option><option value="sans">Sans plaque</option></select></label><label>Maximum pack, g<input type="number" step="0.01" min="0.01" max="100" required value="27" id="pack"></label></section>
+<main id="vue"></main>
+<script>
+const data=@bilan@,caps=@allocations@,parts=@postes@,temp=@temperatures@;
+const by=id=>document.getElementById(id),fmt=x=>Number(x).toFixed(2).replace('.',',');
+function calc(v,p,m){
+ const pick=r=>r.version===v&&r.plaque===p,r=data.find(pick),c=caps.find(pick);
+ const max=+r.max_modele_g+m-27;
+ return {r,c,max,margin:49.9-max,items:parts.filter(pick),degrees:temp.filter(t=>pick(t)&&t.ambiante==='35'&&t.air_mm==='0.0')};
+}
+function render(){
+ const m=by('pack').valueAsNumber;
+ if(!by('pack').checkValidity()){by('vue').innerHTML='Saisir une masse entre 0,01 et 100 g.';return}
+ const {r,c,max,margin,items,degrees}=calc(by('coque').value,by('alu').value,m);
+ by('vue').innerHTML='<section><article>Nominal initial<b>'+fmt(r.nom_g)+' g</b></article><article>Maximum simulé<b>'+fmt(max)+' g</b></article><article>Marge après 0,10 g<b>'+fmt(margin)+' g</b></article></section>'+
+ '<p><strong>'+(m<24?'Le pack saisi est plus léger que le nominal de référence. Vérifier la cohérence du scénario.':margin<0?'Limite dépassée dans ce scénario.':'Marge calculée à vérifier au banc.')+'</strong> Avec les autres hypothèses hautes inchangées, le pack peut peser au plus '+fmt(Math.floor(100*Number(r.pack_admissible_g))/100)+' g.</p>'+
+ '<div><table><tr><th>Poste</th><th>Nominal initial (g)</th><th>Maximum (g)</th></tr>'+items.map((x,i)=>'<tr><td>'+x.poste+'</td><td>'+fmt(x.nom_g)+'</td><td>'+fmt(i?x.max_modele_g:m)+'</td></tr>').join('')+'</table></div>'+
+ '<h2>Plafonds proposés, scénario distinct</h2><p>En maîtrisant tous les postes, avec un pack plafonné à 24 g, le total des plafonds serait de '+fmt(c.somme_plafonds)+' g. La marge après réserve de mesure de 0,10 g serait de '+fmt(c.reste_g)+' g. Ces plafonds restent à contractualiser.</p>'+
+ '<h2>Simulation à 35 °C après deux heures</h2><div><table><tr><th>Mode</th><th>Blindage</th><th>Point local</th><th>Côté peau</th><th>Cellule</th></tr>'+degrees.map(x=>'<tr><td>'+x.mode+'</td>'+['blindage','local','peau','cellule'].map(k=>'<td>'+fmt(x[k])+' °C</td>').join('')+'</tr>').join('')+'</table></div><p>Contact thermique ajusté. La saisie du poids ne modifie pas les paramètres LTspice. Températures de modèle sans qualification du port.</p>';
+}
+document.addEventListener('input',render);render()
+</script></html>

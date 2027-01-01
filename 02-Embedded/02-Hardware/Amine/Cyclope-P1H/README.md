@@ -2,6 +2,10 @@
 
 **Module imposé le 1er janvier 2027 · ESP32-S3-WROOM-1-N16R8 (U4).** Les variantes H71 sont archivées.
 
+**M50 · 50 g maximum au pire cas, produit complet avec pince.** [H74 · masse et thermique](74-masse/README.md) · [Comparatif interactif](74-masse/comparatif.html)
+
+[H73 · Séquenceur et détection au capteur](73-sequenceur/README.md)
+
 [H72 · Choix des dimensions avec le WROOM imposé](72-wroom/README.md)
 
 [Spécification H49](49-specification/README.md) · [Avancement des essais](49-specification/suivi.csv) · [Comparatif des pièces](51-interruption/budget.csv)

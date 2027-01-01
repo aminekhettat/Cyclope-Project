@@ -73,3 +73,5 @@ Pour V1, V3, V6, V8 et V9, [H70](../70-acces-marquage/README.md) vérifie la pro
 Pour V2, V3, V4, V6, V9 et V18, [H71](../71-esp32-s3/README.md) compare le WROOM au PICO et au S3R8. Le propriétaire impose U4 ESP32-S3-WROOM-1-N16R8, flash 16 Mio et PSRAM 8 Mio, avec son antenne intégrée. PICO et S3R8 restent uniquement des témoins. Vérifier la tension mémoire et les partitions sur cible sur le module imposé.
 
 Pour V1, V3 à V6, V8 et V9, [H72](../72-wroom/README.md) étudie les dimensions du PCBA et les interfaces mécaniques. La base reste 100 × 29 × 16 mm hors pince tant que le propriétaire ne valide pas de nouvelles cotes. La variante 105,5 × 30 × 17 mm est un gabarit à comparer sur maquette.
+
+Pour V5, V6 et V9, [H74](../74-masse/README.md) ventile la masse, les tolérances et le compromis thermique. La configuration X5.5 du gabarit H72 reste une option. Le scénario de plafonds de masse reste à démontrer. Pour V2, V3, V7 et V9, [H73](../73-sequenceur/README.md) écarte le remplacement direct de la logique caméra par les seuils fixes intégrés.
