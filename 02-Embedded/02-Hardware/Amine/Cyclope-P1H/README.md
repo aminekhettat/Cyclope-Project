@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H227 · Copie Liaisons avec SDA élargie](227-sda/README.md)
+
 [H226 · Perte de jeu entre EN_CORE et GPIO13](226-sda/README.md)
 
 [H225 · Témoin écarté pour isolement GPIO12 et GPIO13](225-commandes/README.md)
