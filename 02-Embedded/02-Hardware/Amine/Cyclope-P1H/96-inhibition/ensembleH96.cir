@@ -1,0 +1,323 @@
+* H96 simultaneous supply losses and additional intermediate level
+.subckt unit run clk rst pwd v av en kill params: test=0
+.param corner=if(mod(test,2),7,0) modified=if(test>=6,1,0)
+.param event=floor(mod(test,6)/2) partial=if(test>=12,1,0)
+.param rp=1515 rg=1000
+* D-type Schmitt and dual logic-level NMOS. HCS74 on V33, clock on DOVDD.
+.param vv=if(mod(corner,2),2.884,2.716)
+.param ri=if(mod(floor(corner/2),2),10k,100k)
+.param slow=if(corner>=4,1,0)
+.param rout=if(slow,180,60)
+.param gpio=if(slow,65,20)
+.param hi=if(slow,2.32,1.37)
+.param lo=if(slow,.69,1.24)
+.param cp=if(slow,150p,40p)
+.param cg=if(slow,60p,15p)
+.model input SW(Ron=1 Roff=1T Vt={(hi+lo)/2} Vh={(hi-lo)/2})
+.model pin SW(Ron={gpio} Roff=1T Vt=.5)
+Vone one 0 1
+S1 one ena en 0 input
+S2 one arm go 0 input
+R1 ena 0 100k
+R2 arm 0 100k
+* A = IO AND AV, B = A AND EN, active-low asynchronous clear.
+Sio one okio v 0 input
+Sav one okav av 0 input
+Rio okio 0 100k
+Rav okav 0 100k
+Bboth both 0 V=V(okio)*V(okav)
+Bclear clear 0 V=1-if(modified,delay(V(both),72n)*delay(V(ena),36n),V(ena))
+Afirst one 0 arm 0 clear inv aq 0 DFLOP Vhigh=1 Td=40n
+Asecond aq 0 arm 0 clear nq bq 0 DFLOP Vhigh=1 Td=40n
+Bkill q 0 V=V(nq)*3.3
+Rk q kill {if(slow,135,35)}
+Ck kill 0 10p
+Brun r 0 V=V(aq)*3.3
+Rr r run {if(slow,135,35)}
+Crun run 0 10p
+* GPIO11 held high as challenge, 1G08
+Bclock cl 0 V=if(V(run)>if(slow,.8,2),V(v),0)
+Rclk cl clk {gpio}
+Cclk clk 0 {cp}
+* RESETB pull-down and PWDN isolation, body tied to source
+.model mini NMOS(Level=1 Vto={if(slow,.95,.45)} Kp={if(slow,.65,1.2)} Rs=.25 Rd=.25 Is=1p)
+M1 rst kill 0 0 mini W=1u L=1u
+Rg run gate {rg}
+M2 pwd gate p p mini W=1u L=1u
+Cgs1 kill 0 19p
+Cgd1 kill rst 2.3p
+Cds1 rst 0 3.1p
+Cgs2 gate p 19p
+Cgd2 gate pwd 2.3p
+Cds2 pwd p 3.1p
+R153 en 0 4747
+R163 go 0 4747
+Cen en 0 {cg}
+Cgo go 0 {cg}
+Rrst v rst 1515
+Rri v rst {ri}
+Cr rst 0 {cp}
+Rpwd v pwd {rp}
+Rpi pwd 0 {ri}
+Cp pwd 0 {cp}
+Cpin p 0 15p
+Rpin p 0 100Meg
+S12 rst 0 g12 0 pin
+S13 p 0 g13 0 pin
+
+.param target=if(test>=18,.95,if(partial,2.55,0))
+.param endio=if(event==0,target,vv)
+.param endav=if(event==1,target,vv)
+.param enden=if(event==2,0,3.3)
+Vdd v 0 PWL(0 {vv} 5u {vv} 15u {endio} 22u {endio} 32u {vv})
+Van av 0 PWL(0 {vv} 5u {vv} 15u {endav} 22u {endav} 32u {vv})
+Ven en 0 PWL(0 0 .1u 0 .11u 3.3 5u 3.3 5.01u {enden} 32u {enden} 32.01u 3.3)
+Vgo go 0 PWL(0 0 .4u 0 .405u 3.3 1u 3.3 1.005u 0 2u 0 2.005u 3.3 34u 3.3 34.005u 0 35u 0 35.005u 3.3 36u 3.3 36.005u 0 37u 0 37.005u 3.3)
+V12 g12 0 0
+V13 g13 0 1
+
+.ends unit
+X0 run0 clk0 rst0 pwd0 v0 av0 en0 kill0 unit test=0
+.save V(run0) V(clk0) V(rst0) V(pwd0) V(v0) V(av0) V(en0) V(kill0)
+.meas tran debut_0 FIND V(rst0) AT=4u
+.meas tran perte_0 FIND V(run0) AT=20u
+.meas tran retour_0 MAX V(run0) FROM=32.5u TO=34u
+.meas tran horloge_0 MAX V(clk0) FROM=32.5u TO=34u
+.meas tran reset_0 MAX V(rst0) FROM=32.5u TO=34u
+.meas tran pwdn_0 MIN V(pwd0) FROM=32.5u TO=34u
+.meas tran unfront_0 FIND V(run0) AT=36u
+.meas tran reset1_0 FIND V(rst0) AT=36u
+.meas tran deuxfronts_0 FIND V(rst0) AT=38u
+X1 run1 clk1 rst1 pwd1 v1 av1 en1 kill1 unit test=1
+.save V(run1) V(clk1) V(rst1) V(pwd1) V(v1) V(av1) V(en1) V(kill1)
+.meas tran debut_1 FIND V(rst1) AT=4u
+.meas tran perte_1 FIND V(run1) AT=20u
+.meas tran retour_1 MAX V(run1) FROM=32.5u TO=34u
+.meas tran horloge_1 MAX V(clk1) FROM=32.5u TO=34u
+.meas tran reset_1 MAX V(rst1) FROM=32.5u TO=34u
+.meas tran pwdn_1 MIN V(pwd1) FROM=32.5u TO=34u
+.meas tran unfront_1 FIND V(run1) AT=36u
+.meas tran reset1_1 FIND V(rst1) AT=36u
+.meas tran deuxfronts_1 FIND V(rst1) AT=38u
+X2 run2 clk2 rst2 pwd2 v2 av2 en2 kill2 unit test=2
+.save V(run2) V(clk2) V(rst2) V(pwd2) V(v2) V(av2) V(en2) V(kill2)
+.meas tran debut_2 FIND V(rst2) AT=4u
+.meas tran perte_2 FIND V(run2) AT=20u
+.meas tran retour_2 MAX V(run2) FROM=32.5u TO=34u
+.meas tran horloge_2 MAX V(clk2) FROM=32.5u TO=34u
+.meas tran reset_2 MAX V(rst2) FROM=32.5u TO=34u
+.meas tran pwdn_2 MIN V(pwd2) FROM=32.5u TO=34u
+.meas tran unfront_2 FIND V(run2) AT=36u
+.meas tran reset1_2 FIND V(rst2) AT=36u
+.meas tran deuxfronts_2 FIND V(rst2) AT=38u
+X3 run3 clk3 rst3 pwd3 v3 av3 en3 kill3 unit test=3
+.save V(run3) V(clk3) V(rst3) V(pwd3) V(v3) V(av3) V(en3) V(kill3)
+.meas tran debut_3 FIND V(rst3) AT=4u
+.meas tran perte_3 FIND V(run3) AT=20u
+.meas tran retour_3 MAX V(run3) FROM=32.5u TO=34u
+.meas tran horloge_3 MAX V(clk3) FROM=32.5u TO=34u
+.meas tran reset_3 MAX V(rst3) FROM=32.5u TO=34u
+.meas tran pwdn_3 MIN V(pwd3) FROM=32.5u TO=34u
+.meas tran unfront_3 FIND V(run3) AT=36u
+.meas tran reset1_3 FIND V(rst3) AT=36u
+.meas tran deuxfronts_3 FIND V(rst3) AT=38u
+X4 run4 clk4 rst4 pwd4 v4 av4 en4 kill4 unit test=4
+.save V(run4) V(clk4) V(rst4) V(pwd4) V(v4) V(av4) V(en4) V(kill4)
+.meas tran debut_4 FIND V(rst4) AT=4u
+.meas tran perte_4 FIND V(run4) AT=20u
+.meas tran retour_4 MAX V(run4) FROM=32.5u TO=34u
+.meas tran horloge_4 MAX V(clk4) FROM=32.5u TO=34u
+.meas tran reset_4 MAX V(rst4) FROM=32.5u TO=34u
+.meas tran pwdn_4 MIN V(pwd4) FROM=32.5u TO=34u
+.meas tran unfront_4 FIND V(run4) AT=36u
+.meas tran reset1_4 FIND V(rst4) AT=36u
+.meas tran deuxfronts_4 FIND V(rst4) AT=38u
+X5 run5 clk5 rst5 pwd5 v5 av5 en5 kill5 unit test=5
+.save V(run5) V(clk5) V(rst5) V(pwd5) V(v5) V(av5) V(en5) V(kill5)
+.meas tran debut_5 FIND V(rst5) AT=4u
+.meas tran perte_5 FIND V(run5) AT=20u
+.meas tran retour_5 MAX V(run5) FROM=32.5u TO=34u
+.meas tran horloge_5 MAX V(clk5) FROM=32.5u TO=34u
+.meas tran reset_5 MAX V(rst5) FROM=32.5u TO=34u
+.meas tran pwdn_5 MIN V(pwd5) FROM=32.5u TO=34u
+.meas tran unfront_5 FIND V(run5) AT=36u
+.meas tran reset1_5 FIND V(rst5) AT=36u
+.meas tran deuxfronts_5 FIND V(rst5) AT=38u
+X6 run6 clk6 rst6 pwd6 v6 av6 en6 kill6 unit test=6
+.save V(run6) V(clk6) V(rst6) V(pwd6) V(v6) V(av6) V(en6) V(kill6)
+.meas tran debut_6 FIND V(rst6) AT=4u
+.meas tran perte_6 FIND V(run6) AT=20u
+.meas tran retour_6 MAX V(run6) FROM=32.5u TO=34u
+.meas tran horloge_6 MAX V(clk6) FROM=32.5u TO=34u
+.meas tran reset_6 MAX V(rst6) FROM=32.5u TO=34u
+.meas tran pwdn_6 MIN V(pwd6) FROM=32.5u TO=34u
+.meas tran unfront_6 FIND V(run6) AT=36u
+.meas tran reset1_6 FIND V(rst6) AT=36u
+.meas tran deuxfronts_6 FIND V(rst6) AT=38u
+X7 run7 clk7 rst7 pwd7 v7 av7 en7 kill7 unit test=7
+.save V(run7) V(clk7) V(rst7) V(pwd7) V(v7) V(av7) V(en7) V(kill7)
+.meas tran debut_7 FIND V(rst7) AT=4u
+.meas tran perte_7 FIND V(run7) AT=20u
+.meas tran retour_7 MAX V(run7) FROM=32.5u TO=34u
+.meas tran horloge_7 MAX V(clk7) FROM=32.5u TO=34u
+.meas tran reset_7 MAX V(rst7) FROM=32.5u TO=34u
+.meas tran pwdn_7 MIN V(pwd7) FROM=32.5u TO=34u
+.meas tran unfront_7 FIND V(run7) AT=36u
+.meas tran reset1_7 FIND V(rst7) AT=36u
+.meas tran deuxfronts_7 FIND V(rst7) AT=38u
+X8 run8 clk8 rst8 pwd8 v8 av8 en8 kill8 unit test=8
+.save V(run8) V(clk8) V(rst8) V(pwd8) V(v8) V(av8) V(en8) V(kill8)
+.meas tran debut_8 FIND V(rst8) AT=4u
+.meas tran perte_8 FIND V(run8) AT=20u
+.meas tran retour_8 MAX V(run8) FROM=32.5u TO=34u
+.meas tran horloge_8 MAX V(clk8) FROM=32.5u TO=34u
+.meas tran reset_8 MAX V(rst8) FROM=32.5u TO=34u
+.meas tran pwdn_8 MIN V(pwd8) FROM=32.5u TO=34u
+.meas tran unfront_8 FIND V(run8) AT=36u
+.meas tran reset1_8 FIND V(rst8) AT=36u
+.meas tran deuxfronts_8 FIND V(rst8) AT=38u
+X9 run9 clk9 rst9 pwd9 v9 av9 en9 kill9 unit test=9
+.save V(run9) V(clk9) V(rst9) V(pwd9) V(v9) V(av9) V(en9) V(kill9)
+.meas tran debut_9 FIND V(rst9) AT=4u
+.meas tran perte_9 FIND V(run9) AT=20u
+.meas tran retour_9 MAX V(run9) FROM=32.5u TO=34u
+.meas tran horloge_9 MAX V(clk9) FROM=32.5u TO=34u
+.meas tran reset_9 MAX V(rst9) FROM=32.5u TO=34u
+.meas tran pwdn_9 MIN V(pwd9) FROM=32.5u TO=34u
+.meas tran unfront_9 FIND V(run9) AT=36u
+.meas tran reset1_9 FIND V(rst9) AT=36u
+.meas tran deuxfronts_9 FIND V(rst9) AT=38u
+X10 run10 clk10 rst10 pwd10 v10 av10 en10 kill10 unit test=10
+.save V(run10) V(clk10) V(rst10) V(pwd10) V(v10) V(av10) V(en10) V(kill10)
+.meas tran debut_10 FIND V(rst10) AT=4u
+.meas tran perte_10 FIND V(run10) AT=20u
+.meas tran retour_10 MAX V(run10) FROM=32.5u TO=34u
+.meas tran horloge_10 MAX V(clk10) FROM=32.5u TO=34u
+.meas tran reset_10 MAX V(rst10) FROM=32.5u TO=34u
+.meas tran pwdn_10 MIN V(pwd10) FROM=32.5u TO=34u
+.meas tran unfront_10 FIND V(run10) AT=36u
+.meas tran reset1_10 FIND V(rst10) AT=36u
+.meas tran deuxfronts_10 FIND V(rst10) AT=38u
+X11 run11 clk11 rst11 pwd11 v11 av11 en11 kill11 unit test=11
+.save V(run11) V(clk11) V(rst11) V(pwd11) V(v11) V(av11) V(en11) V(kill11)
+.meas tran debut_11 FIND V(rst11) AT=4u
+.meas tran perte_11 FIND V(run11) AT=20u
+.meas tran retour_11 MAX V(run11) FROM=32.5u TO=34u
+.meas tran horloge_11 MAX V(clk11) FROM=32.5u TO=34u
+.meas tran reset_11 MAX V(rst11) FROM=32.5u TO=34u
+.meas tran pwdn_11 MIN V(pwd11) FROM=32.5u TO=34u
+.meas tran unfront_11 FIND V(run11) AT=36u
+.meas tran reset1_11 FIND V(rst11) AT=36u
+.meas tran deuxfronts_11 FIND V(rst11) AT=38u
+X12 run12 clk12 rst12 pwd12 v12 av12 en12 kill12 unit test=12
+.save V(run12) V(clk12) V(rst12) V(pwd12) V(v12) V(av12) V(en12) V(kill12)
+.meas tran debut_12 FIND V(rst12) AT=4u
+.meas tran perte_12 FIND V(run12) AT=20u
+.meas tran retour_12 MAX V(run12) FROM=32.5u TO=34u
+.meas tran horloge_12 MAX V(clk12) FROM=32.5u TO=34u
+.meas tran reset_12 MAX V(rst12) FROM=32.5u TO=34u
+.meas tran pwdn_12 MIN V(pwd12) FROM=32.5u TO=34u
+.meas tran unfront_12 FIND V(run12) AT=36u
+.meas tran reset1_12 FIND V(rst12) AT=36u
+.meas tran deuxfronts_12 FIND V(rst12) AT=38u
+X13 run13 clk13 rst13 pwd13 v13 av13 en13 kill13 unit test=13
+.save V(run13) V(clk13) V(rst13) V(pwd13) V(v13) V(av13) V(en13) V(kill13)
+.meas tran debut_13 FIND V(rst13) AT=4u
+.meas tran perte_13 FIND V(run13) AT=20u
+.meas tran retour_13 MAX V(run13) FROM=32.5u TO=34u
+.meas tran horloge_13 MAX V(clk13) FROM=32.5u TO=34u
+.meas tran reset_13 MAX V(rst13) FROM=32.5u TO=34u
+.meas tran pwdn_13 MIN V(pwd13) FROM=32.5u TO=34u
+.meas tran unfront_13 FIND V(run13) AT=36u
+.meas tran reset1_13 FIND V(rst13) AT=36u
+.meas tran deuxfronts_13 FIND V(rst13) AT=38u
+X14 run14 clk14 rst14 pwd14 v14 av14 en14 kill14 unit test=14
+.save V(run14) V(clk14) V(rst14) V(pwd14) V(v14) V(av14) V(en14) V(kill14)
+.meas tran debut_14 FIND V(rst14) AT=4u
+.meas tran perte_14 FIND V(run14) AT=20u
+.meas tran retour_14 MAX V(run14) FROM=32.5u TO=34u
+.meas tran horloge_14 MAX V(clk14) FROM=32.5u TO=34u
+.meas tran reset_14 MAX V(rst14) FROM=32.5u TO=34u
+.meas tran pwdn_14 MIN V(pwd14) FROM=32.5u TO=34u
+.meas tran unfront_14 FIND V(run14) AT=36u
+.meas tran reset1_14 FIND V(rst14) AT=36u
+.meas tran deuxfronts_14 FIND V(rst14) AT=38u
+X15 run15 clk15 rst15 pwd15 v15 av15 en15 kill15 unit test=15
+.save V(run15) V(clk15) V(rst15) V(pwd15) V(v15) V(av15) V(en15) V(kill15)
+.meas tran debut_15 FIND V(rst15) AT=4u
+.meas tran perte_15 FIND V(run15) AT=20u
+.meas tran retour_15 MAX V(run15) FROM=32.5u TO=34u
+.meas tran horloge_15 MAX V(clk15) FROM=32.5u TO=34u
+.meas tran reset_15 MAX V(rst15) FROM=32.5u TO=34u
+.meas tran pwdn_15 MIN V(pwd15) FROM=32.5u TO=34u
+.meas tran unfront_15 FIND V(run15) AT=36u
+.meas tran reset1_15 FIND V(rst15) AT=36u
+.meas tran deuxfronts_15 FIND V(rst15) AT=38u
+X16 run16 clk16 rst16 pwd16 v16 av16 en16 kill16 unit test=16
+.save V(run16) V(clk16) V(rst16) V(pwd16) V(v16) V(av16) V(en16) V(kill16)
+.meas tran debut_16 FIND V(rst16) AT=4u
+.meas tran perte_16 FIND V(run16) AT=20u
+.meas tran retour_16 MAX V(run16) FROM=32.5u TO=34u
+.meas tran horloge_16 MAX V(clk16) FROM=32.5u TO=34u
+.meas tran reset_16 MAX V(rst16) FROM=32.5u TO=34u
+.meas tran pwdn_16 MIN V(pwd16) FROM=32.5u TO=34u
+.meas tran unfront_16 FIND V(run16) AT=36u
+.meas tran reset1_16 FIND V(rst16) AT=36u
+.meas tran deuxfronts_16 FIND V(rst16) AT=38u
+X17 run17 clk17 rst17 pwd17 v17 av17 en17 kill17 unit test=17
+.save V(run17) V(clk17) V(rst17) V(pwd17) V(v17) V(av17) V(en17) V(kill17)
+.meas tran debut_17 FIND V(rst17) AT=4u
+.meas tran perte_17 FIND V(run17) AT=20u
+.meas tran retour_17 MAX V(run17) FROM=32.5u TO=34u
+.meas tran horloge_17 MAX V(clk17) FROM=32.5u TO=34u
+.meas tran reset_17 MAX V(rst17) FROM=32.5u TO=34u
+.meas tran pwdn_17 MIN V(pwd17) FROM=32.5u TO=34u
+.meas tran unfront_17 FIND V(run17) AT=36u
+.meas tran reset1_17 FIND V(rst17) AT=36u
+.meas tran deuxfronts_17 FIND V(rst17) AT=38u
+X18 run18 clk18 rst18 pwd18 v18 av18 en18 kill18 unit test=18
+.save V(run18) V(clk18) V(rst18) V(pwd18) V(v18) V(av18) V(en18) V(kill18)
+.meas tran debut_18 FIND V(rst18) AT=4u
+.meas tran perte_18 FIND V(run18) AT=20u
+.meas tran retour_18 MAX V(run18) FROM=32.5u TO=34u
+.meas tran horloge_18 MAX V(clk18) FROM=32.5u TO=34u
+.meas tran reset_18 MAX V(rst18) FROM=32.5u TO=34u
+.meas tran pwdn_18 MIN V(pwd18) FROM=32.5u TO=34u
+.meas tran unfront_18 FIND V(run18) AT=36u
+.meas tran reset1_18 FIND V(rst18) AT=36u
+.meas tran deuxfronts_18 FIND V(rst18) AT=38u
+X19 run19 clk19 rst19 pwd19 v19 av19 en19 kill19 unit test=19
+.save V(run19) V(clk19) V(rst19) V(pwd19) V(v19) V(av19) V(en19) V(kill19)
+.meas tran debut_19 FIND V(rst19) AT=4u
+.meas tran perte_19 FIND V(run19) AT=20u
+.meas tran retour_19 MAX V(run19) FROM=32.5u TO=34u
+.meas tran horloge_19 MAX V(clk19) FROM=32.5u TO=34u
+.meas tran reset_19 MAX V(rst19) FROM=32.5u TO=34u
+.meas tran pwdn_19 MIN V(pwd19) FROM=32.5u TO=34u
+.meas tran unfront_19 FIND V(run19) AT=36u
+.meas tran reset1_19 FIND V(rst19) AT=36u
+.meas tran deuxfronts_19 FIND V(rst19) AT=38u
+X20 run20 clk20 rst20 pwd20 v20 av20 en20 kill20 unit test=20
+.save V(run20) V(clk20) V(rst20) V(pwd20) V(v20) V(av20) V(en20) V(kill20)
+.meas tran debut_20 FIND V(rst20) AT=4u
+.meas tran perte_20 FIND V(run20) AT=20u
+.meas tran retour_20 MAX V(run20) FROM=32.5u TO=34u
+.meas tran horloge_20 MAX V(clk20) FROM=32.5u TO=34u
+.meas tran reset_20 MAX V(rst20) FROM=32.5u TO=34u
+.meas tran pwdn_20 MIN V(pwd20) FROM=32.5u TO=34u
+.meas tran unfront_20 FIND V(run20) AT=36u
+.meas tran reset1_20 FIND V(rst20) AT=36u
+.meas tran deuxfronts_20 FIND V(rst20) AT=38u
+X21 run21 clk21 rst21 pwd21 v21 av21 en21 kill21 unit test=21
+.save V(run21) V(clk21) V(rst21) V(pwd21) V(v21) V(av21) V(en21) V(kill21)
+.meas tran debut_21 FIND V(rst21) AT=4u
+.meas tran perte_21 FIND V(run21) AT=20u
+.meas tran retour_21 MAX V(run21) FROM=32.5u TO=34u
+.meas tran horloge_21 MAX V(clk21) FROM=32.5u TO=34u
+.meas tran reset_21 MAX V(rst21) FROM=32.5u TO=34u
+.meas tran pwdn_21 MIN V(pwd21) FROM=32.5u TO=34u
+.meas tran unfront_21 FIND V(run21) AT=36u
+.meas tran reset1_21 FIND V(rst21) AT=36u
+.meas tran deuxfronts_21 FIND V(rst21) AT=38u
+.tran 0 39u 0 10n
+.end

@@ -1,4 +1,10 @@
 Repère;Fonction;Source;Mode;État
+H96-1;F3;96-inhibition/AMDEC.csv;V33 absent avec IO et AV présents;Ouvert
+H96-2;F4;96-inhibition/AMDEC.csv;Alimentation descendue à 2,55 V;Ouvert
+H96-3;F7;96-inhibition/AMDEC.csv;Ordre maintenu pendant une perte totale de tension;Ouvert
+H96-4;F7;96-inhibition/AMDEC.csv;Deux fronts parasites après retour;Ouvert
+H96-5;F9;96-inhibition/AMDEC.csv;Réarmement automatique après perte caméra;Ouvert
+H96-6;F18;96-inhibition/AMDEC.csv;Entrée logique en zone indéterminée;Ouvert
 H95-1;F3;95-video/AMDEC.csv;Charge dynamique de XCLK et des trois traducteurs;Ouvert
 H95-2;F4;95-video/AMDEC.csv;Inversion des broches 7 à 12 du RUT;Ouvert
 H95-3;F4;95-video/AMDEC.csv;Propagation différente entre données et PCLK;Ouvert

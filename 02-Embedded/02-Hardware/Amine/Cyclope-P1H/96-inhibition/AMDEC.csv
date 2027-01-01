@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;V33 absent avec IO et AV présents;Réalimentation par les deux entrées de mesure;Mesurer le courant en défaut et le niveau résiduel. Rejeter une surveillance avec injection non maîtrisée;Ouvert
+F4;Alimentation descendue à 2,55 V;Sortie du domaine de fonctionnement avant blocage de XCLK;Mesurer la marge avec un dispositif de précision ou une alerte en amont;Ouvert
+F7;Ordre maintenu pendant une perte totale de tension;Reprise sans réarmement;Vérifier sur cible les quatre cas de maintien détectés par le modèle;Ouvert
+F7;Deux fronts parasites après retour;Libération prématurée de RESETB;Qualifier la durée et les conditions du réarmement en matériel;Ouvert
+F9;Réarmement automatique après perte caméra;Reprise de capture sur session invalide;Inhiber le séquenceur et journaliser le défaut avant tout nouvel essai;Ouvert
+F18;Entrée logique en zone indéterminée;Diagnostic incohérent;Ne pas qualifier la tension par lecture logique. Contrôler les rails au connecteur et la perte du cœur;Ouvert

@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H96 · Réarmement caméra](../96-inhibition/README.md)** · Vérifier la perte de chaque rail indépendamment de sa commande. Maintenir l’inhibition au retour de tension et contrôler les impulsions parasites. La lecture logique seule ne qualifie pas les rails.
+
 **[H95 · Isolation vidéo](../95-video/README.md)** · Préserver le retour actif au niveau bas de XCLK en cas de défaut. Toute substitution doit démontrer la maîtrise des impulsions et des retours hors tension.
 
 **[H94 · Capture et radio](../94-capture/README.md)** · Vérifier simultanément le niveau vidéo et le seuil du WROOM à la montée et à la retombée du courant. Conserver les contrôles de rails même avec envoi différé des images.
