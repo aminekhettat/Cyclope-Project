@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H174 · Horloge, traducteurs et charge du bus caméra](174-horloge/README.md)
+
 **[H173 · Décision sur les alimentations et le séquencement caméra](173-decision/README.md)**
 
 **[H167 · Bilan de référence, comparaison H155–H164 et points bloquants](167-bilan/README.md)**
