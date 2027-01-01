@@ -7,4 +7,6 @@ bash check.sh
 cp drc.rpt placement.rpt
 g++ -std=c++20 -O3 route.cpp -o "$v/router"
 bash priorites.sh > priorites.txt
-bash examen.sh
+cp "$v/router" "$v/syncrouter"
+bash essai.sh
+bash verifier.sh

@@ -38,9 +38,9 @@ void reserve(int id,int z,double a,double b,double c,double d,double r,bool dril
   }
   for(int j=0;j<4;j++)if(dist<radius[j]+3.1){
    int who=j==V&&((pad&&dist<5.2)||drill)?-1:id;
-   if(z!=1||j==V)grid[j][ix(x,y,0)].block(who);
-   if(z==2&&j!=V)grid[j][ix(x,y,2)].block(who);
-   if(z!=0&&j!=V)grid[j][ix(x,y,1)].block(who);
+   if((z!=1&&z!=3)||j==V)grid[j][ix(x,y,0)].block(who);
+   if((z==2||z==3)&&j!=V)grid[j][ix(x,y,2)].block(who);
+   if(z!=0&&z!=3&&j!=V)grid[j][ix(x,y,1)].block(who);
   }
  }
 }

@@ -10,7 +10,7 @@ for h,layer in enumerate([0,1]):
  def x(a):return 62.25-a if h else a-2.25
  def point(a,c):return str(x(a))+','+str(dz-c)
  def label(a,c,t,size,color):s.append(f'<text x="{a}" y="{c}" font-size="{size}" fill="{color}">{t}</text>')
- label(4.25,dz-7.9,'CYCLOPE     /     H122      •      '+('B.Cu    côté verrou et batterie    /    vue retournée' if h else 'F.Cu    côté WROOM    /    couloirs caméra'),.82,'#183853')
+ label(4.25,dz-7.9,'CYCLOPE     /     H123      •      '+('B.Cu    côté verrou et batterie    /    vue retournée' if h else 'F.Cu    côté WROOM    /    bus vidéo'),.82,'#183853')
  s.append('<polygon fill="#123d46" points="'+' '.join(point(*p) for p in [(6.5,7),(58,7),(58,-12.55),(37,-12.55),(37,-13.45),(6.5,-13.45)])+'"/>')
  for t in tracks:
   if t[0]!='T' or int(t[2])!=layer:continue
