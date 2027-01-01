@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F7;Événement B1 mémorisé avant reset;Relance indésirable après USB;Purger les causes et démontrer la fraîcheur sur TP7 et TP20 avant réarmement;Ouvert
+F7;Bouton maintenu ou collé;Relance après coupure;Conditionner le départ au relâchement et vérifier séparément le secours autonome du PMIC;Ouvert
+F3;Échantillon ADC antérieur au geste;Autorisation sur des mesures périmées;Tester génération et temps du relevé puis borner la latence acquisition vers décision;Ouvert
+F3;Contact de coupure bloqué malgré demande logicielle;Rail alimenté pendant reset;Mémoriser le masque des erreurs et vérifier les trois tensions aval avant toute reprise;Ouvert
+F3;Surveillance interrompue pendant H113;Perte de tension non détectée avant la vidéo;Garantir la surveillance durant les attentes et prouver le temps de réaction matériel;Ouvert
