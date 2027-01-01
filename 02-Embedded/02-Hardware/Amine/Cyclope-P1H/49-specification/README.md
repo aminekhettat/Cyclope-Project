@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H116 · Nappe et retour de J2](../116-retour-j2/README.md)** · La géométrie de J2 ne garantit pas la cible de 1 nH. Contrôler le flex avant placement.
+
 **[H115 · Motifs critiques des onze voies](../115-motifs/README.md)** · Comparer les quatre forces au retour de masse mesuré. Aucun passif ajouté.
 
 **[H114 · Commutation de HREF et VSYNC](../114-synchro/README.md)** · PCLK 10 MHz à vérifier sur mire. Contrôler les fronts parasites et les excursions avant routage.

@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H116-1;F3;116-retour-j2/AMDEC.csv;DGND porte seul le retour numérique;Ouvert
+H116-2;F4;116-retour-j2/AMDEC.csv;Rebond sur PCLK;Ouvert
+H116-3;F7;116-retour-j2/AMDEC.csv;Pli ou blindage modifié;Ouvert
+H116-4;F9;116-retour-j2/AMDEC.csv;Retour supposé par AGND ou une broche NC;Ouvert
+H116-5;F18;116-retour-j2/AMDEC.csv;Réglage compensant un seul lot de nappe;Ouvert
 H115-1;F3;115-motifs/AMDEC.csv;Retour par un chemin trop inductif;Ouvert
 H115-2;F4;115-motifs/AMDEC.csv;Changement du code de force par le pilote;Ouvert
 H115-3;F7;115-motifs/AMDEC.csv;VSYNC tombe pendant la montée des données;Ouvert

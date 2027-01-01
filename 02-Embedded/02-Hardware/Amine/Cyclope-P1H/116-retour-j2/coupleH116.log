@@ -1,0 +1,29 @@
+LTspice 26.2.1 for Windows
+Circuit: coupleH116.cir
+Start Time: Fri Jan  1 07:10:42 2027
+Options:plotwinsize=0 reltol=.0001
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.0001
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+coupleH116.cir
+
+mini0: MIN(V(v0x5))=-0.397853076458 FROM 0 TO 4e-08
+mini1: MIN(V(v1x5))=-0.132150515914 FROM 0 TO 4e-08
+mini2: MIN(V(v2x5))=-0.246347412467 FROM 0 TO 4e-08
+mini3: MIN(V(v3x5))=-0.0586697645485 FROM 0 TO 4e-08
+mini4: MIN(V(v4x5))=0.118385367095 FROM 0 TO 4e-08
+mini5: MIN(V(v5x5))=0.139925956726 FROM 0 TO 4e-08
+mini6: MIN(V(v6x5))=0.124939672649 FROM 0 TO 4e-08
+mini7: MIN(V(v7x5))=0.139993086457 FROM 0 TO 4e-08
+mini8: MIN(V(v8x5))=0.118296511471 FROM 0 TO 4e-08
+mini9: MIN(V(v9x5))=0.139515519142 FROM 0 TO 4e-08
+mini10: MIN(V(v10x5))=0.121875733137 FROM 0 TO 4e-08
+mini11: MIN(V(v11x5))=0.139666825533 FROM 0 TO 4e-08
+
+Total elapsed time: 35.359 seconds.
