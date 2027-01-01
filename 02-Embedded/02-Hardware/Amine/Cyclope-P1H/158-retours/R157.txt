@@ -1,0 +1,40 @@
+305efcd234bf260a5273839266d733fc0839c20f0913ace1a0fe6d6e1ec97ad2
+LTspice 26.2.1 for Windows
+Circuit: R157.cir
+Start Time: Fri Jan  1 19:29:34 2027
+Options:method=gear reltol=.001 numdgt=8
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+R157.cir
+TLV75515P_TRANS.lib
+
+module: V(ji,ret)=2.7027901244 at 0.0145
+bas_module: MIN(V(ji,ret))=2.70276271141 FROM 0.014 TO 0.015
+analog: V(ja,ga)=2.69882236271 at 0.0145
+bas_analog: MIN(V(ja,ga))=2.69878012804 FROM 0.014 TO 0.015
+core: V(jd,ret)=1.48577478463 at 0.0145
+bas_core: MIN(V(jd,ret))=1.47860330011 FROM 0.014 TO 0.015
+radio: V(esp,gr)=3.08364436166 at 0.0145
+bas_radio: MIN(V(esp,gr))=3.08353262883 FROM 0.014 TO 0.015
+masse: V(gi)=0.000272808559074 at 0.0145
+bas_masse: MIN(V(gi))=0.000115847819654 FROM 0.014 TO 0.015
+ecart: V(gi,gl)=0.000265784423831 at 0.0145
+bas_ecart: MIN(V(gi,gl))=-4.7645503616e-07 FROM 0.014 TO 0.015
+u95: V(oU95,gU95)=2.70707196815 at 0.0145
+bas_u95: MIN(V(oU95,gU95))=2.70704415703 FROM 0.014 TO 0.015
+u96: V(oU96,gU96)=2.70659109096 at 0.0145
+bas_u96: MIN(V(oU96,gU96))=2.70656329502 FROM 0.014 TO 0.015
+u97: V(oU97,gU97)=2.70612982721 at 0.0145
+bas_u97: MIN(V(oU97,gU97))=2.70610194773 FROM 0.014 TO 0.015
+u109: V(oU109,gU109)=2.70706718475 at 0.0145
+bas_u109: MIN(V(oU109,gU109))=2.70703214917 FROM 0.014 TO 0.015
+u161: V(oU161,gU161)=2.70677064094 at 0.0145
+bas_u161: MIN(V(oU161,gU161))=2.70674249523 FROM 0.014 TO 0.015
+
+Total elapsed time: 2.930 seconds.

@@ -1,0 +1,59 @@
+7d9b6ff9bb3f9cf4c5f1f1dc94a8ea4566642347ed44283cd10612458ccf23eb
+LTspice 26.2.1 for Windows
+Circuit: R156.cir
+Start Time: Fri Jan  1 19:29:01 2027
+Options:method=gear reltol=.001 numdgt=8
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+ERROR: Node gp is floating and connected to current source GGND_0_0
+ERROR: Node gi is floating and connected to current source GGND_4_0
+ERROR: Node gu95 is floating and connected to current source GGND_6_0
+ERROR: Node gu96 is floating and connected to current source GGND_7_0
+ERROR: Node gu97 is floating and connected to current source GGND_8_0
+ERROR: Node gu109 is floating and connected to current source GGND_9_0
+ERROR: Node gu161 is floating and connected to current source GGND_10_0
+ERROR: Node jo is floating and connected to current source GDOVDD_0_0
+ERROR: Node ou95 is floating and connected to current source GDOVDD_1_0
+ERROR: Node ou96 is floating and connected to current source GDOVDD_2_0
+ERROR: Node ou97 is floating and connected to current source GDOVDD_3_0
+ERROR: Node ou109 is floating and connected to current source GDOVDD_4_0
+ERROR: Node ou161 is floating and connected to current source GDOVDD_5_0
+ERROR: Node esp is floating and connected to current source GV33_0_0
+ERROR: Node pu95 is floating and connected to current source GV33_2_0
+ERROR: Node pu96 is floating and connected to current source GV33_3_0
+ERROR: Node pu97 is floating and connected to current source GV33_4_0
+ERROR: Node ja is floating and connected to current source Bja
+
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+R156.cir
+TLV75515P_TRANS.lib
+
+module: V(ji,ret)=2.70192005031 at 0.0145
+bas_module: MIN(V(ji,ret))=2.70188748593 FROM 0.014 TO 0.015
+analog: V(ja,ga)=2.69843352526 at 0.0145
+bas_analog: MIN(V(ja,ga))=2.69839033581 FROM 0.014 TO 0.015
+core: V(jd,ret)=1.48537793311 at 0.0145
+bas_core: MIN(V(jd,ret))=1.47820243372 FROM 0.014 TO 0.015
+radio: V(esp,gr)=3.0836443617 at 0.0145
+bas_radio: MIN(V(esp,gr))=3.08353323414 FROM 0.014 TO 0.015
+masse: V(gi)=0.00027280814057 at 0.0145
+bas_masse: MIN(V(gi))=0.000115847795419 FROM 0.014 TO 0.015
+ecart: V(gi,gl)=0.000265784423833 at 0.0145
+bas_ecart: MIN(V(gi,gl))=-4.76462322377e-07 FROM 0.014 TO 0.015
+u95: V(oU95,gU95)=2.70637934275 at 0.0145
+bas_u95: MIN(V(oU95,gU95))=2.70634694736 FROM 0.014 TO 0.015
+u96: V(oU96,gU96)=2.7057555039 at 0.0145
+bas_u96: MIN(V(oU96,gU96))=2.70572310207 FROM 0.014 TO 0.015
+u97: V(oU97,gU97)=2.7053282337 at 0.0145
+bas_u97: MIN(V(oU97,gU97))=2.70529586733 FROM 0.014 TO 0.015
+u109: V(oU109,gU109)=2.70631699265 at 0.0145
+bas_u109: MIN(V(oU109,gU109))=2.70628372381 FROM 0.014 TO 0.015
+u161: V(oU161,gU161)=2.70598547274 at 0.0145
+bas_u161: MIN(V(oU161,gU161))=2.70595321938 FROM 0.014 TO 0.015
+
+Total elapsed time: 1.181 seconds.
