@@ -2,7 +2,11 @@
 
 **Conserver [H227 Liaisons](../227-sda/Liaisons/Cyclope.kicad_pro) et instruire en priorité le procédé JLCPCB. Gel et fabrication refusés à ce stade.** Aucun changement de composant, de piste ou de schéma. L’ESP32-S3-WROOM-1-N16R8, l’AXP2101 et le TPS63802 restent les références. Origine du bilan électrique [H228](../228-bilan/README.md).
 
-## Décision actualisée après H235
+## Décision actualisée après H238
+
+**Sept copies évaluées.** Les [quatre placements H237](../237-placements/README.md) et les [trois projets H238](../238-druid/README.md) ont tous zéro connexion ouverte, zéro divergence de parité et zéro violation ERC. Les [24 contrôles DRC](../238-druid/Profils.csv) conservent les 96 écarts du projet. Les profils Druid produisent au minimum 964 signalements JLCPCB et 730 PCBWay. Aucun feu vert. H237-D gagne 8,2 % sur l’inductance estimée en entrée U3 mais augmente de 1 % la résistance des deux branches LX. H238-A laisse 255 vias sous la cible de diamètre économique JLCPCB. H238-B laisse 312 couronnes sous la cible du profil PCBWay. Le recuit H238-C ne justifie pas de changer le placement.
+
+**Caméra.** Le [budget RC H236](../236-marge-io/README.md) donne 2,700777 V au capteur en J pendant la séquence sans TX. À 20 mΩ par branche de nappe, un interrupteur idéal laisse encore 0,107 mV de déficit à la garde. Ne pas remplacer U151 seul. Il faut relever la résistance de chaque contact et conducteur, la tension AL1 réelle et le retour commun. La validation LTspice des nouvelles matrices reste ouverte.
 
 **Courant au pire cas non garanti.** La [synthèse par trajet](../232-courant/Synthese.csv) associe aux deux procédés les 27 chemins, leurs marges conditionnelles, incertitudes et mesures. Les [hypothèses de cuivre réduit](../232-courant/README.md) ne constituent pas des minima contractuels. L’[étude des boucles](../233-boucles/README.md) distingue la conduction et les transitoires. Les valeurs d’inductance sont des estimations géométriques.
 
@@ -37,6 +41,6 @@ L’[ancienne maquette X5.5](../81-prise/README.md) à 105,5 × 30 × 17 mm dép
 
 ## Dossier de reprise
 
-Le [registre](Registre.csv) consolide 232 observations historiques ouvertes dont 121 F3, avec recouvrements entre variantes. Les priorités d’arbitrage portent sur la surveillance aval et la tenue du cœur. Les données fournisseur et pesées manquent avant de pouvoir statuer sur la nappe et le plafond de masse. Ne pas lancer une nouvelle série de variantes sans élément discriminant.
+Le [registre](Registre.csv) consolide 239 observations historiques ouvertes dont 125 F3, avec recouvrements entre variantes. Les priorités d’arbitrage portent sur la surveillance aval et la tenue du cœur. Les données fournisseur et pesées manquent avant de pouvoir statuer sur la nappe et le plafond de masse. Ne pas lancer une nouvelle série de variantes sans élément discriminant.
 
 Sous jetable.py à priorité basse, utiliser `python3 cpu.py budgets python3 budgets.py`, `python3 cpu.py registre python3 registre.py` puis `python3 cpu.py controle python3 controle.py`. [Journal CPU](ChargeCPU.csv). Le calcul [Masse H175](../175-nappe/README.md) n’a pas finalisé son journal à la rédaction. Conserver ses traces et ne pas l’interrompre sans l’autorisation demandée.

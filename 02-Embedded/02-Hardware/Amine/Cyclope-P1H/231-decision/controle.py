@@ -5,7 +5,7 @@ def lire(name):
 for link in re.findall(r'\]\(([^)]+)\)',Path('README.md').read_text()):
  if not link.startswith('https://'):assert Path(link).exists(),link
 assert len(lire('Thermique'))==128 and len(lire('Masse'))==9
-assert len(lire('Registre'))==232 and sum(r['Fonction']=='F3' for r in lire('Registre'))==121
+assert len(lire('Registre'))==239 and sum(r['Fonction']=='F3' for r in lire('Registre'))==125
 assert len(lire('../175-nappe/Correspondance'))==24
 assert len(lire('../230-fabricabilite/Ecarts'))==96
 assert '2.70381474721' in Path('../229-coincidence/Pause.txt').read_text()
@@ -28,4 +28,15 @@ assert len(lire('../234-partage/Seuils'))==24
 q=lire('../235-coupes/Coupes')
 assert len(q)==16 and sum(r['Mode']=='Active' and float(r['Marge_A'])<0 for r in q)==6
 assert all(float(r['Marge_A'])<0 for r in q if r['Net']=='VBUS')
-print('Contrôles H230 à H235 terminés')
+cam=lire('../236-marge-io/Essais')
+assert len(cam)==24 and len(lire('../236-marge-io/Seuils'))==4
+assert any(r['Fab']=='J' and r['U151_mOhm']=='0' and r['Branche_mOhm']=='20' and r['TX']=='0' and float(r['Garde_IO_uV'])<0 for r in cam)
+assert len(lire('../237-placements/Comparaison'))==10
+assert len(lire('../237-placements/Boucles'))==5
+assert len(lire('../237-placements/Phases'))==200
+p=lire('../238-druid/Profils')
+assert len(p)==8 and all(int(t['Projet'])==96 and t['ERC']==t['Ouverts']==t['Parite']=='0' for t in p)
+assert all((int(t['JLCPCB']),int(t['PCBWay']))==((964,730) if t['Copie'] in ['A','B'] else (966,732)) for t in p)
+assert len(lire('../238-druid/Anneaux'))==69
+assert all(t['Parties_In1']=='1' for t in lire('../238-druid/Audit'))
+print('Contrôles H230 à H238 terminés')
