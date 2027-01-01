@@ -1,6 +1,8 @@
 # Cyclope GEN3 · P1H monocarte
 
 **[H167 · Bilan de référence, comparaison H155–H164 et points bloquants](167-bilan/README.md)**
+[H170 · Pertes et échauffement local des liaisons de bobine](170-lx/README.md)
+
 
 [H169 · Défauts brefs pendant l’armement vidéo](169-armement/README.md)
 
