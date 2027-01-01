@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H136 · Rappel de veille caméra](../136-pwdn/README.md)** · 15 ouvertures. J2.17 rejoint R39, drain Q2 encore isolé.
+
 **[H135 · Réinitialisation RESETB](../135-reset/README.md)** · 16 ouvertures. RESETB raccordé aux sept pastilles, sensibilité à SCK à qualifier.
 
 **[H134 · Commande EN_IO](../134-enio/README.md)** · 17 ouvertures. Trois commandes caméra raccordées, pont arrière V33 à qualifier.
