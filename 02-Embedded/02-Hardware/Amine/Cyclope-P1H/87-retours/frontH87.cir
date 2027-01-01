@@ -1,0 +1,26 @@
+* Loss of WROOM source at t=0. H87 envelope. C33 initially charged.
+.step param k list 5 7 8 16 17 23 25 26 34 35
+.param idx=k-3*floor(k/3) mode=floor(k/3)-3*floor(k/9) bank=floor(k/9)-2*floor(k/18) hi=floor(k/18)
+.param load=table(idx,0,33,1,6,2,1) cap=if(bank,44u,16u)
+.param wait=table(mode,0,0,1,10u,2,100u) vi=if(hi,2.884,2.716)
+* Optimistic: pads released instantly on inhibit. Two or four pullups retained.
+.subckt victim rail params: pads=11 pulls=4
+C33 rail 0 {cap} ic=3.3
+Rload rail 0 {load}
+Ven en 0 PWL(0 1 {wait-1n} 1 {wait} 0)
+Bpad 0 rail I=v(en)*pads*max(0,(vi-v(rail)-.3)/100)
+Bctrl 0 rail I=pulls*max(0,(vi*exp(-max(0,time-wait)/150u)-v(rail)-.3)/1550)
+.ends
+Xdir a victim
+Xiso b victim pads=0
+Xpair c victim pads=0 pulls=2
+Xnone d victim pads=0 pulls=0
+.save V(a) V(b) V(c) V(d)
+.options plotwinsize=0
+.tran 0 1m 0 .2u uic
+.meas tran low WHEN V(d)=3 FALL=1
+.meas tran clamp WHEN V(d)={vi-.3} FALL=1
+.meas tran direct MAX V(a,d)
+.meas tran inhibit MAX V(b,d)
+.meas tran pair MAX V(c,d)
+.end

@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H87 · Perte du rail récepteur](../87-retours/README.md)** · Vérifier simultanément les courants de retour vidéo et commandes, la libération des sorties et l’ordre des rails pendant une capture interrompue.
+
 **[H86 · Variante DVP](../86-adaptation/README.md)** · Vérifier la force des sorties, les seuils, les entrées flottantes et la coupure avant toute sélection du traducteur.
 
 **[H85 · Priorité caméra](../85-ov3660/exigences.md)** · OV3660 et WROOM prioritaires. USB 5 V sans PD, seuil voisin de 6 V à valider. Aucune exigence de tenue prolongée à 9 ou 20 V. Préserver ESD et protections transitoires et inverses. Cette décision prévaut sur les explorations H82 et H83.

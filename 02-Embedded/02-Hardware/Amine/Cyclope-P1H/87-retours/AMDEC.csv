@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;V33 haut et DOVDD local bas;Pixel ou synchronisation mal reconnu;Mesurer les rails simultanément à la sortie du capteur et au WROOM sur charge radio et variations de température;Ouvert
+F4;VOH sans garantie à 2,8 V;Mire altérée malgré alimentation correcte;Exiger des niveaux garantis en charge et mesurer toutes les voies avec marge de bruit;Ouvert
+F7;Défaut V33 avant inhibition;Injection simultanée par les sorties;Tester sur maquette à énergie limitée et vérifier le temps jusqu’à haute impédance;Ouvert
+F7;Rappels encore sous tension;Retour résiduel après disparition vidéo;Mesurer SDA SCL RESETB PWDN et V33 séparément en charge légère et en court-circuit simulé;Ouvert
+F9;Échantillon ADC ancien ou redémarrage;Relance de la capture pendant défaut;Inhiber tant que les mesures ne sont pas valides et journaliser après retour stable sans démarrer la capture;Ouvert
+F18;Oscilloscope sur carte seule;Défaut de nappe masqué;Exiger mesure différentielle locale de DOVDD et DGND sur fixture de test;Ouvert

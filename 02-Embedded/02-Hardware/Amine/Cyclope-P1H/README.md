@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H87 · Liaison directe et perte du 3,3 V pendant une capture](87-retours/README.md)
+
 [H86 · Adaptation des onze voies vidéo et réglage du capteur](86-adaptation/README.md)
 
 [H85 · Priorité caméra OV3660, WROOM, niveaux, horloges et retours](85-ov3660/README.md)
