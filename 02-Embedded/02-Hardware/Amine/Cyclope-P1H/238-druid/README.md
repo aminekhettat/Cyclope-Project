@@ -36,3 +36,7 @@ L’[audit](audit.py) vérifie que les 166 empreintes gardent leur brochage, que
 Sous jetable.py à priorité basse et avec les dépendances H232, exécuter `python3 cpu.py base python3 profils.py H227`, puis `PYTHONHASHSEED=0 python3 cpu.py trajectoire python3 recuit.py local Trajet`, `bash suite.sh A B C` et `python3 cpu.py audit python3 audit.py`. Pour les quatre copies précédentes utiliser `python3 cpu.py H237-A python3 profils.py H237-A` en adaptant la lettre.
 
 Les modules installés ont été inspectés localement. JLCPCB Tools version 2026.12.10 propose la préparation de nomenclature. Le code de KiCadToPCBWay prépare un transfert et une ouverture de navigateur. Aucun appel à ces actions. Les [guides de préparation](../237-placements/README.md) sont indépendants des profils de règles. Aucun dossier de production transmis.
+
+### Lecture des rapports
+
+Le [tableau des huit cartes](Profils.csv) contient les empreintes exactes des PCB, les compteurs par profil et les trois contrôles de connectivité et de cohérence. Le [classement](Classement.csv) distingue avertissements et erreurs. Le [détail des isolements](Isolements.csv) donne les deux objets en cause et leurs coordonnées. Sous PCBWay, 43 écarts concernent les trous de vias face aux pistes et six les trous métallisés de pastilles face aux pistes. Le [registre des risques](AMDEC.csv) conserve les observations ouvertes. Contrôler les rapports par `python3 cpu.py synthese python3 synthese.py`.
