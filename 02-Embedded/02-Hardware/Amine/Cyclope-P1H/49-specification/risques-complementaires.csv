@@ -1,4 +1,32 @@
 Repère;Fonction;Source;Mode;État
+H128-1;F1;128-sda/AMDEC.csv;USB asymétrique et protection non validée;Ouvert
+H128-2;F2;128-sda/AMDEC.csv;Chutes BAT et VSYS sous pointe;Ouvert
+H128-3;F3;128-sda/AMDEC.csv;Rails caméra ou reset ouverts;Ouvert
+H128-4;F4;128-sda/AMDEC.csv;Retours et retards vidéo mal maîtrisés;Ouvert
+H128-5;F5;128-sda/AMDEC.csv;Interfaces thermiques non qualifiées;Ouvert
+H128-6;F6;128-sda/AMDEC.csv;Encombrement et masse aux tolérances;Ouvert
+H128-7;F7;128-sda/AMDEC.csv;Commande des rails interrompue;Ouvert
+H128-8;F8;128-sda/AMDEC.csv;Guide et boutons proches du capot;Ouvert
+H128-9;F9;128-sda/AMDEC.csv;Retour de conflits de sérigraphie après déplacement;Ouvert
+H128-10;F18;128-sda/AMDEC.csv;Autotest impossible sur carte ouverte;Ouvert
+H128-11;F7;128-sda/AMDEC.csv;Détours et discontinuité de commande;Ouvert
+H128-12;F3;128-sda/AMDEC.csv;SIO_C reste interrompu;Ouvert
+H128-13;F9;128-sda/AMDEC.csv;Reprise de via au voisinage de SIO_D;Ouvert
+H128-14;F1;128-sda/AMDEC.csv;Déplacement des protections D3 et D5 et du retour de masse;Ouvert
+H128-15;F2;128-sda/AMDEC.csv;Réduction de la surface du plan V33 et détour VSYS;Ouvert
+H128-16;F7;128-sda/AMDEC.csv;VLOGIC continu avec deux vias et C28 au dos;Ouvert
+H128-17;F9;128-sda/AMDEC.csv;Repères éloignés ou masqués par le montage;Ouvert
+H128-18;F3;128-sda/AMDEC.csv;AL2 interrompu et chute DOVDD incertaine;Ouvert
+H128-19;F4;128-sda/AMDEC.csv;Horloge voisine de DOVDD et de D7;Ouvert
+H128-20;F7;128-sda/AMDEC.csv;REQ_D voisin de BTN3 ou ADC_A perturbé;Ouvert
+H128-21;F8;128-sda/AMDEC.csv;R23 au dos sous le trajet de la nappe;Ouvert
+H128-22;F2;128-sda/AMDEC.csv;Réduction du plan 3,3 V sous les commandes;Ouvert
+H128-23;F7;128-sda/AMDEC.csv;Bus direct à 3,3 V sans garantie des entrées AXP;Ouvert
+H128-24;F9;128-sda/AMDEC.csv;TP19 déplacé vers la face de U1;Ouvert
+H128-25;F4;128-sda/AMDEC.csv;RESETB commun aux traducteurs mais incomplet;Ouvert
+H128-26;F7;128-sda/AMDEC.csv;Commande PWROK absente de R89;Ouvert
+H128-27;F9;128-sda/AMDEC.csv;TP1 et TP17 déplacés et R33 non montée;Ouvert
+H128-28;F5;128-sda/AMDEC.csv;Rappel IO46 insuffisant face aux fuites;Ouvert
 H127-1;F1;127-axp/AMDEC.csv;USB asymétrique et protection non validée;Ouvert
 H127-2;F2;127-axp/AMDEC.csv;Chutes BAT et VSYS sous pointe;Ouvert
 H127-3;F3;127-axp/AMDEC.csv;Rails caméra ou reset ouverts;Ouvert

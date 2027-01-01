@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H128 · Bus AXP et démarrage](../128-sda/README.md)** · 26 ouvertures, bus continu et niveaux à qualifier.
+
 **[H127 · Horloge AXP et rail caméra](../127-axp/README.md)** · 31 ouvertures, SDA et commandes incomplètes.
 
 **[H126 · Commandes et caméra](../126-camera/README.md)** · CT1, LED_A et ADC_A raccordés.
