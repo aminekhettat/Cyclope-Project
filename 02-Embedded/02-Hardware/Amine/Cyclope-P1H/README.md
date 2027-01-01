@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H135 · Réinitialisation RESETB](135-reset/README.md)
+
 [H134 · Commande EN_IO](134-enio/README.md)
 
 [H133 · Commande analogique EN_A](133-ena/README.md)

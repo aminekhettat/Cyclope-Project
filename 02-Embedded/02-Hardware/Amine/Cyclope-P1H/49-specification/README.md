@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H135 · Réinitialisation RESETB](../135-reset/README.md)** · 16 ouvertures. RESETB raccordé aux sept pastilles, sensibilité à SCK à qualifier.
+
 **[H134 · Commande EN_IO](../134-enio/README.md)** · 17 ouvertures. Trois commandes caméra raccordées, pont arrière V33 à qualifier.
 
 **[H133 · Commande analogique EN_A](../133-ena/README.md)** · 18 ouvertures, EN_A raccordée et couplage étudié. EN_IO reste interrompue.
