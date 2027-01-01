@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H188 · Résistance critique du retour numérique J2.10](188-contact/README.md)
+
 [H187 · Bilan électrique, comparaison H155 à H182 et AMDEC](187-bilan/README.md)
 
 [H186 · Compromis de courant et de décharge de R95](186-r95/README.md)
