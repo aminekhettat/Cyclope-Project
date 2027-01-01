@@ -1,5 +1,8 @@
 # H49 · Spécification système GEN3 monocarte
 
+
+**M50 · exigence impérative du propriétaire au 1er janvier 2027.** La masse maximale du produit complet prêt à porter est de 50,00 g au pire cas, pince comprise, pour chaque variante et configuration. Inclure pack protégé et sonde, câblage et connecteurs, PCBA complet, caméra et nappe, boîtier, boutons, joints, fixations, plaque aluminium, pâte thermique, isolant et tous les consommables restant assemblés. Cumuler les maxima garantis et les tolérances sans compensation statistique. Réserver la marge de mesure et vérifier au banc sur balance étalonnée. Toute limite manquante maintient V6 ouvert.
+
 Cette révision gouverne les études suivantes. Les variantes P1E, P1F, P1G et H01 à H48 restent des témoins. Leurs conclusions ne sont applicables que pour les hypothèses conservées. Aucune dérogation implicite. La version physique historique ne met pas en œuvre cette spécification.
 Voir aussi [la branche pilote de chaque fonction et les feuilles matérielles prévues](../53-integration/branches.csv) et [les conditions de réception du dossier KiCad](../53-integration/README.md).
 
