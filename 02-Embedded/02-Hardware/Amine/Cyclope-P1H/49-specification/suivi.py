@@ -5,6 +5,7 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
+ 'H119':('119-butee','exigences.md','Plage.blend','plage.rpt','solution.rpt','verification.txt','jeux_plage.csv','plage.csv','chaine.csv','AMDEC.csv'),
  'H118':('118-contour','exigences.md','Axe.blend','axe14.rpt','erc.rpt','verification.txt','Integration.csv','Cyclope-P1.csv','Acces.csv','kicad.txt','AMDEC.csv'),
  'H117':('117-module','exigences.md','Rangs.blend','pastilles.csv','ordre.csv','axes.txt','comparatif.csv','releve.csv','verification.txt','AMDEC.csv'),
  'H116':('116-retour-j2','exigences.md','j2.csv','kicad.txt','nappeH116.log','coupleH116.log','ecarts.csv','verification.txt','sensibilite.csv','sensibilite_tem.csv','AMDEC.csv'),
@@ -135,6 +136,7 @@ for n in range(1,19):
  if n in (3,4,7,9,18):labels[n]+=' H116'
  if n in (3,4,7,9,18):labels[n]+=' H117'
  if n in (3,4,7,9,18):labels[n]+=' H118'
+ if n in (3,4,7,9,18):labels[n]+=' H119'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]
 for label,(folder,*files) in mapping.items():

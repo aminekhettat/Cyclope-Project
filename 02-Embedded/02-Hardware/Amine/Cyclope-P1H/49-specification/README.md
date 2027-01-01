@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H119 · Profondeur de J2 et trajet du flex](../119-butee/README.md)** · La cote de butée impose de revoir H118. Vérifier la languette IADIY et la polarité avant montage.
+
 **[H118 · Centrage de J2 et de la baie optique](../118-contour/README.md)** · Décalage vertical de 2,25 mm à qualifier. Extension locale écartée pour conflit avec la zone antenne.
 
 **[H117 · Alerte sur le sens des contacts de J2](../117-module/README.md)** · Vérifier hors tension le croisement possible des contacts 10 et 15 avant tout essai caméra.
