@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H131 · Commande du cœur caméra](../131-core/README.md)** · 21 ouvertures, EN_CORE raccordé, EN_IO et EN_A à reprendre.
+
 **[H130 · Rail AL2 et tensions à J2](../130-al2/README.md)** · 23 ouvertures, commandes caméra à raccorder.
 
 **[H129 · Rail AL1 et mesure amont](../129-rails/README.md)** · 24 ouvertures, AL2 reste à raccorder.

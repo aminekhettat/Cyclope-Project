@@ -1,0 +1,63 @@
+import csv
+from pathlib import Path
+import pcbnew as k
+src=Path('../130-al2')
+file=Path('KiCad/Cyclope.kicad_pcb')
+b=k.LoadBoard(str(src/file))
+table=list(csv.reader(open(src/'Implantation.csv'),delimiter=';'))
+def shift(r,x,y):
+ f=b.FindFootprintByReference(r);p=f.GetPosition();p.x+=round(x*50000);p.y+=round(y*50000);f.SetPosition(p)
+ q=f.GetBoundingBox(False,False)
+ row=next(row for row in table if row[0]==r)
+ for j,u in enumerate([p.x/1e6-70,70-p.y/1e6,f.GetOrientationDegrees(),q.GetLeft()/1e6-70,q.GetRight()/1e6-70,70-q.GetBottom()/1e6,70-q.GetTop()/1e6],2):row[j]=round(u,5)
+s=(src/'pistes.txt').read_text().splitlines()
+def remove(*lines):
+ for l in lines:
+  assert s.count(l)==1,l
+  s.remove(l)
+def trace(n,z,points,w=130):
+ for (x,y),(u,v) in zip(points,points[1:]):
+  assert x==u or y==v or abs(x-u)==abs(y-v),(n,x,y,u,v)
+  s.append(f'T {n} {z} {x} {y} {u} {v} {w}')
+def via(n,x,y):s.append(f'V {n} {x} {y}')
+def drop(n,z,points,w=130):
+ for (x,y),(u,v) in zip(points,points[1:]):remove(f'T {n} {z} {x} {y} {u} {v} {w}')
+shift('R33',0,-5.8)
+shift('TP1',0,-2)
+drop('BAT',1,[(420,225),(381,225),(373,233)],400)
+trace('BAT',1,[(420,225),(415,225),(414,224),(396,224),(395,225),(381,225)],340)
+trace('BAT',1,[(381,225),(373,233)],400)
+remove('V REQ_D 381 267')
+via('REQ_D',380,267)
+drop('REQ_D',2,[(379,278),(379,269),(381,267)])
+trace('REQ_D',2,[(379,278),(379,268),(380,267)])
+trace('REQ_D',0,[(380,267),(381,267)])
+remove('V GPIO44 410 260')
+via('GPIO44',381,256)
+drop('GPIO44',1,[(394,276),(410,260)])
+drop('GPIO44',0,[(410,260),(442,228)])
+trace('GPIO44',1,[(394,271),(394,269),(381,256)])
+trace('GPIO44',0,[(381,256),(414,256),(442,228)])
+drop('TP1_RX',1,[(406,242),(420,256),(420,269),(413,276)])
+trace('TP1_RX',1,[(406,240),(413,247),(413,271)])
+drop('USB_DP',1,[(459,288),(386,288),(379,281),(330,281)])
+trace('USB_DP',1,[(459,288),(423,288),(417,282),(382,282),(376,276),(347,276),(342,281),(330,281)])
+trace('EN_CORE',1,[(354,292),(354,285),(356,283),(374,283),(379,288),(390,288)])
+trace('EN_CORE',1,[(390,288),(400,288),(403,291),(403,307),(405,309)])
+via('EN_CORE',403,291)
+trace('EN_CORE',2,[(403,291),(392,291),(389,288),(381,288),(368,301),(324,301),(305,282),(298,282),(277,303),(234,303),(230,299),(227,299),(173,353),(118,353),(103,338)])
+trace('EN_CORE',0,[(103,338),(70,338),(56,324)])
+via('EN_CORE',103,338)
+remove('V ESP_EN 293 292')
+via('ESP_EN',301,291)
+drop('ESP_EN',1,[(293,307),(293,292)])
+trace('ESP_EN',1,[(293,307),(293,299),(301,291)])
+drop('ESP_EN',2,[(293,292),(313,312)])
+trace('ESP_EN',2,[(301,291),(301,300),(313,312)])
+drop('V33',2,[(149,379),(273,255)],180)
+trace('V33',2,[(149,379),(165,363)],180)
+trace('V33',2,[(243,285),(273,255)],180)
+with open('Implantation.csv','w') as stream:csv.writer(stream,delimiter=';',lineterminator='\n').writerows(table)
+k.SaveBoard(str(file),b)
+s=[l for l in s if not l.startswith('#')]
+Path('pistes.txt').write_text('\n'.join(s)+'\n')

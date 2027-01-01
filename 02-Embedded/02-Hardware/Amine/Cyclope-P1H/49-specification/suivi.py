@@ -5,6 +5,7 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
+ 'H131':('131-core','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','ViasV33.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv'),
  'H130':('130-al2','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','AL2.csv','MesureAL2.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv'),
  'H129':('129-rails','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','AL1.csv','Mesure.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv'),
  'H128':('128-sda','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Bus.csv','busH128.cir','busH128.log','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv'),
@@ -157,6 +158,7 @@ for n in range(1,19):
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H128'
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H129'
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H130'
+ if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H131'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]
 for label,(folder,*files) in mapping.items():

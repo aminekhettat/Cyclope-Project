@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H131 · Commande du cœur caméra](131-core/README.md)
+
 [H130 · Rail AL2 et tensions à J2](130-al2/README.md)
 
 [H129 · Rail AL1 et mesure amont](129-rails/README.md)

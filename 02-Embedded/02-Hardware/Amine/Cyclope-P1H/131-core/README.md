@@ -1,0 +1,107 @@
+# Cyclope GEN3 · H131 · Commande du cœur caméra
+
+**Fabrication et mise sous tension bloquées.** EN_CORE atteint U153. Il reste à raccorder EN_IO, EN_A et REQ_A avant de pouvoir commander les trois rails. Les autres ouvertures empêchent également les essais système.
+
+[Projet KiCad](KiCad/Cyclope.kicad_pro) · [Schéma PDF](Schema.pdf) · [PCB](KiCad/Cyclope.kicad_pcb) · [Plan interactif](Plan.html) · [Vue cuivre](Carte.svg) · [BOM](BOM.csv) · [Codes JLCPCB](Achats.csv) · [Exigences](exigences.md) · [AMDEC](AMDEC.csv)
+
+## Vérification de la carte
+
+| Indicateur | H130 | H131 |
+|---|---:|---:|
+| Connexions manquantes | 23 | 21 |
+| Réseaux incomplets sur 99 | 17 | 16 |
+| Vias traversants | 269 | 271 |
+| Pistes cumulées en mm, arrondies | 1 938 | 1 958 |
+| Cuivre V33 en mm² | 496,13 | 490,17 |
+
+[ERC](erc.rpt) sans erreur ni avertissement. [DRC et parité](drc.rpt) sans violation géométrique ni écart de schéma. Les [21 erreurs de connexion](Ouverts.csv) persistent. La [comparaison par réseau](Evolution.csv) ne montre aucune nouvelle interruption. Les [onze voies DVP](Video.csv) restent continues.
+
+## De GPIO41 à la broche EN du régulateur
+
+U4.34 rejoint U301.9 sur REQ_D. Quand ESP_EN et REQ_D sont tous deux hauts, la porte ET doit activer EN_CORE sur U301.8. Ce réseau dessert U153.3, U109.2, U601.1 et TP29. Il totalise 71,823 mm de pistes et cinq vias, dont deux nouveaux. Le trajet vers U153 emprunte In2 puis la face avant. La piste vers TP29 reste au dos. In1 conserve son rôle de plan de masse.
+
+Le [contrôle des commandes](commandes.py) vérifie les broches du schéma exporté, les résistances de la BOM et les ouvertures KiCad. Les [douze états attendus](Commandes.csv) décrivent la logique idéale. Sur la feuille F08, GPIO39 et GPIO40 ont chacun un rappel de 10 kΩ à la masse. GPIO41 utilise R153 de 4,7 kΩ. La continuité de la commande du cœur ne démontre ni les délais ni l’absence d’injection sur U109 lorsque DOVDD manque. Il faut mesurer les transitions au reset, à l’allumage et en arrêt forcé.
+
+| Commande | Entrée WROOM | Ouvertures sur la requête | Ouvertures en sortie U301 |
+|---|---|---:|---:|
+| EN_CORE | GPIO41 | 0 | 0 |
+| EN_A | GPIO40 | 2 | 1 |
+| EN_IO | GPIO39 | 0 | 1 |
+
+## Effet sur les réseaux voisins
+
+R33 et TP1 remontent respectivement de 0,29 et 0,10 mm en Y sur la vue KiCad. Le gabarit doit suivre ce déplacement. USB_DP prend 0,207 mm et conserve trois vias. BAT passe localement de 0,40 à 0,34 mm. À 70 °C la somme des résistances du cuivre BAT augmente de 0,58 mΩ. Revoir la paire USB et mesurer la chute de tension en pointe.
+
+Un premier tracé plaçait un via ESP_EN sur TP4, défaut que le DRC entre réseaux différents ne signale pas. Le [contrôle des perçages](Percages.csv) a conduit à décaler ce via. L’anneau garde maintenant 0,125 mm devant l’enveloppe de TP4. Le via ajouté près de TP29 conserve également 0,125 mm.
+
+Une section de piste V33 sur In2 a été retirée pour laisser passer EN_CORE. Après remplissage, le cuivre V33 reste connecté. Le [détail par via](ViasV33.csv) mesure la proximité de la région principale après érosion du cuivre de la demi-largeur testée. Les 27 vias restent proches à 0,18 mm. À 0,30 mm il en reste 24, comme sur H130. Ce contrôle géométrique ne calcule pas la densité de courant.
+
+
+## Quelle tension parvient à J2 ?
+
+AL2 relie U1.19, C482.2, R36.1, TP23, C153.1 et U152.1. Son cuivre totalise 71,532 mm et huit vias, dont six nouveaux. Il passe près de C20 et C35 puis franchit la piste TS en face avant. Un passage direct au dos aurait croisé TS. Le retour de masse sur In1 reste libre de pistes de signal.
+
+Les [84 scénarios continus](Camera.csv) considèrent une seule charge à J2, de 0 à 200 mA, à 20 ou 70 °C cuivre. Les valeurs de 0, 100 et 200 mΩ servent à mesurer la sensibilité à la résistance du commutateur. Elles ne constituent pas une garantie du fabricant. À 100 mA et 70 °C avec 100 mΩ pour U151 et U152, chaque commutateur actif dissiperait 1 mW.
+
+| Rail | Départ supposé | Perte amont avec pont | Commutateur | Piste aval | Tension à J2 |
+|---|---:|---:|---:|---:|---:|
+| AVDD, broche 21 | 2,8 V | 32,90 mV | 10 mV | 2,82 mV | 2,7543 V |
+| DOVDD, broche 14 | 2,8 V | 19,73 mV | 10 mV | 9,54 mV | 2,7607 V |
+| DVDD, broche 15 | 1,5 V en sortie U153 | hors calcul | sans objet | 20,02 mV | 1,4800 V |
+
+Le [modèle nodal](dovdd.py) emploie les segments de KiCad, les enveloppes des pastilles équipotentielles, 35 µm de cuivre externe, 18 µm interne et des trous de 0,2 mm métallisés sur 20 µm. Les résultats par charge isolée sont disponibles pour [AL2](AL2.csv), [AL1](AL1.csv), [AVDD](AVDD.csv), [DOVDD](DOVDD.csv) et [DVDD](DVDD.csv). Le [calcul à J2](camera.py) vérifie les composants et les connexions des ponts avant de cumuler les pertes.
+
+Les deux ponts de 10 kΩ + 10 kΩ sont modélisés avec un ADC idéal. À 100 mA et 70 °C, le double de la lecture [ADC_A](MesureAL2.csv) surestime U152.1 de 1,42 mV et celui de [ADC_IO](Mesure.csv) surestime U151.1 de 14,16 mV. Mesurer aussi en aval. La marge garantie au capteur reste inconnue. Il manque la dispersion des régulateurs et des ponts, la charge des traducteurs, les transitoires, le retour de masse, les contacts et la nappe. Aucun nouveau calcul LTspice sur cette révision.
+
+## Conséquences du passage d’AL2
+
+C35, R1 et R2 remontent de 0,25 mm et C20 de 0,05 mm sur le dessin KiCad. La [distance de C35 à VSYS](Proximite.csv) augmente de 0,005 mm. Le premier essai comportait notamment un conflit SCK et GND. Le déplacement du via et la reprise de SCK ont résolu ce conflit. SCK passe de 27,552 à 27,728 mm.
+
+VBUS et VSYS passent chacun à 0,18 mm sur 0,121 mm au voisinage du via AL2. À 0,20 mm sur cette portion, KiCad ne trouvait que 0,1472 mm de jeu pour 0,150 mm requis. Les [résistances cumulées des branches](Puissance.csv) à 70 °C passent de 45,97 à 46,68 mΩ pour VBUS et de 124,40 à 126,37 mΩ pour VSYS. Ces sommes ne représentent pas une résistance point à point. Contrôler les pointes et l’échauffement au banc.
+
+Les [plans](Plans.csv) GND et V33 forment chacun un polygone. Au test de largeur de 0,30 mm, 68 vias GND sur 68 et 24 vias V33 sur 27 restent proches de la région principale. Sur les [271 vias](Percages.csv), la distance minimale du bord du trou à une enveloppe CMS est de 0,137 mm près de TP14, avec 0,037 mm côté anneau. Confirmer le masque et les tolérances de perçage.
+
+## Essai LTspice du bus direct hérité de H128
+
+Le [banc](busH128.cir) et son [journal](busH128.log) couvrent 30 cas. Le [contrôle Python](bus.py) vérifie le repérage, les rappels et les nets, puis compare les temps de montée à la réponse exponentielle à moins de 0,2 %. Hypothèses de sensibilité par ligne, sans modèle constructeur des entrées ni extraction de capacité du PCB. V33 vaut 3,0, 3,3 ou 3,6 V, le rappel 2 178 ou 2 222 Ω, la fuite 10 µA vers la masse et le drain actif 80 Ω. La capacité représente toute la ligne, gabarit compris.
+
+| Capacité totale | Montée maximale 30–70 % | Marge sur 300 ns |
+|---|---:|---:|
+| 30 pF | 57,44 ns | +242,56 ns |
+| 100 pF | 191,46 ns | +108,54 ns |
+| 150 pF | 287,19 ns | +12,81 ns |
+| 160 pF | 306,34 ns | −6,34 ns |
+| 200 pF | 382,92 ns | −82,92 ns |
+
+[Résultats complets](Bus.csv). Le modèle donne au pire 0,127 V à l’état bas, 1,585 mA absorbés et 14,21 ns de descente. La marge haute minimale simulée face à 0,75 × V33 est de 0,727 V côté ESP32. Les 30 cas respectent le seul critère de montée de 1 000 ns du mode standard. 20 sur 30 respectent les 300 ns du mode rapide, dont deux des six cas à 160 pF. Référence [NXP UM10204, tableau des caractéristiques temporelles](https://www.nxp.com/docs/en/user-guide/UM10204.pdf).
+
+**Condition préalable au premier essai** — La table 5-5 étudiée en H02 caractérise le bus avec rappel à 1,8 V. La [présentation X-Powers](https://www.x-powers.com/en.php/Info/product_detail/article_id/95) ne garantit pas les niveaux à 3,3 V. Confirmer la compatibilité fonctionnelle et hors tension du lot. En cas d’incompatibilité, réexaminer la translation avant modification du schéma. Après confirmation, débuter à 100 kHz et mesurer les deux lignes, les acquittements et les retours hors alimentation. Le calcul RC ne prouve ni la conformité des broches ni la fréquence maximale du produit.
+
+## Reprises à effectuer
+
+Le [diagnostic de passage](Obstacles.csv) cherche un trajet par paire du DRC sur une grille de 50 µm, avec F, B et In2 codées 0, 1 et 2. Il donne des indices de conflit. Une recherche infructueuse ne démontre aucune impossibilité. Traiter en priorité EN_IO, EN_A et REQ_A en conservant le retour GND sur In1. Qualifier les transitions USB et le comportement avant firmware.
+## Montage et limites
+
+Une seule carte de 51,50 × 19,55 mm, largeur locale de 20,45 mm, quatre couches et épaisseur de 1 mm. Les 166 empreintes incluent 135 CMS avec 50 codes, R33 non monté et 30 TP. Sont conservés ESP32-S3-WROOM-1-N16R8, AXP2101 et trois TXU0104RUTR. Passifs normalisés de 0402 à 0805. Le stock et le préassemblage JLCPCB restent à confirmer. Face aux 84 pièces et 34 codes annoncés en P1E, le surcroît est de 51 pièces et 16 codes sur le périmètre codé. La réduction de BOM reste ouverte.
+
+Les [166 repères](Reperes.csv) sont visibles dans KiCad. Le contrôle par enveloppes Fab relève 35 recouvrements possibles et 35 textes à plus de 4 mm de leur origine. Contrôler leur lecture après assemblage. Le plan hors ligne permet de retrouver chaque référence sur les deux faces.
+
+Les [jeux](Jeux.csv) proviennent des enveloppes simplifiées de H121. La tentative de placement de R23 en face avant pénétrait un appui de 0,50 mm. Au dos, le jeu avec la nappe passe de 1,64 à 0,900 mm. Le minimum général reste 0,30 mm. Le verrou ouvert de J2 conserve 1,635 mm et le guide de J3 0,767 mm. Vérifier l’orientation des contacts avant alimentation. La nappe H119 ne garde que 0,018 mm de longueur nominale et peut subir une interférence latérale de 0,03 mm. Essayer l’accès aux deux connecteurs depuis la même face, sans retourner la carte ni déposer la plaque.
+
+La coque étudiée de 105,5 × 30 × 17 mm dépasse la cible de 5,5 × 1 × 1 mm hors pince. Le propriétaire n’a pas approuvé cet agrandissement. Vérifier la radio avec l’aluminium à 5,90 mm de l’antenne, les températures peau et cellule, l’étanchéité et la pince en vibration.
+
+[Masse](Masse.csv) nominale héritée de 43,056 g. Avec le pack de 23 g, le scénario haut donne 51,044 g, soit une marge de −1,044 g. À 10 mg par pièce supplémentaire, il atteint 51,554 g. La masse réelle du cuivre et des composants reste à mesurer. La cible de 50 g au pire cas n’est pas démontrée.
+
+## Reproduire les vérifications
+
+Dans une copie du dépôt avec H121 et H130 voisins, exécuter successivement les commandes suivantes avec KiCad 9 et Python équipé de pcbnew, NumPy, Pillow, SciPy et Shapely.
+
+```bash
+bash essayer.sh
+ltspice -b busH128.cir
+bash verifier.sh
+bash examiner.sh
+python3 tester_plan.py
+```
+
+La première commande reconstruit le PCB à partir de H130 et remplit les plans. La deuxième relance LTspice sous Wine. La troisième contrôle le placement, les jeux, les plans et les 21 ouvertures attendues de cette révision. La quatrième requiert g++ C++20 et H124 pour le diagnostic. La dernière teste le plan dans Chrome. Dans l’archive autonome, utiliser seulement `bash check.sh` pour reproduire les contrôles KiCad.
