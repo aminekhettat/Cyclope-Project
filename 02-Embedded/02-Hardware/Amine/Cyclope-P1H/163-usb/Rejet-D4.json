@@ -1,0 +1,38 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-01T20:40:15+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Recouvrement de sérigraphie",
+            "items": [
+                {
+                    "description": "Champ référence de D2",
+                    "pos": {
+                        "x": 112.71,
+                        "y": 70.87
+                    },
+                    "uuid": "236ac1e2-c725-4315-9e2a-d0b72f4909d1"
+                },
+                {
+                    "description": "Champ référence de D4",
+                    "pos": {
+                        "x": 112.25,
+                        "y": 71.1
+                    },
+                    "uuid": "f0b7fe8b-9d29-4197-890a-000c8e69b7ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

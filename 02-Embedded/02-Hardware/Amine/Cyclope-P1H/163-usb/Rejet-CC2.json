@@ -1,0 +1,153 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-01T20:37:46+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "L’ouverture du masque de soudure de dessous relie des éléments de différents nets",
+            "items": [
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 0.6000 mm",
+                    "pos": {
+                        "x": 112.3,
+                        "y": 72.5
+                    },
+                    "uuid": "b659b060-9d99-5c39-b3ed-2b5d623e4323"
+                },
+                {
+                    "description": "Pad 2 [GND] de D4 sur B.Cu",
+                    "pos": {
+                        "x": 112.275,
+                        "y": 72.625
+                    },
+                    "uuid": "6fd06775-720b-46e8-9fdd-98f490cb726c"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "L’ouverture du masque de soudure de dessous relie des éléments de différents nets",
+            "items": [
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 1.2728 mm",
+                    "pos": {
+                        "x": 113.2,
+                        "y": 73.4
+                    },
+                    "uuid": "b87a6312-34cf-5eb7-a992-4c27a7a5d955"
+                },
+                {
+                    "description": "Pad 2 [GND] de D4 sur B.Cu",
+                    "pos": {
+                        "x": 112.275,
+                        "y": 72.625
+                    },
+                    "uuid": "6fd06775-720b-46e8-9fdd-98f490cb726c"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Eléments court-circuitant deux nets (nets CC2 et  GND)",
+            "items": [
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 0.6000 mm",
+                    "pos": {
+                        "x": 112.3,
+                        "y": 72.5
+                    },
+                    "uuid": "b659b060-9d99-5c39-b3ed-2b5d623e4323"
+                },
+                {
+                    "description": "Piste [GND] sur B.Cu, long. 0.5000 mm",
+                    "pos": {
+                        "x": 112.25,
+                        "y": 72.55
+                    },
+                    "uuid": "da011343-519d-4522-b6db-e1e37c55ea76"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Eléments court-circuitant deux nets (nets GND et  CC2)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] de D4 sur B.Cu",
+                    "pos": {
+                        "x": 112.275,
+                        "y": 72.625
+                    },
+                    "uuid": "6fd06775-720b-46e8-9fdd-98f490cb726c"
+                },
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 0.6000 mm",
+                    "pos": {
+                        "x": 112.3,
+                        "y": 72.5
+                    },
+                    "uuid": "b659b060-9d99-5c39-b3ed-2b5d623e4323"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Eléments court-circuitant deux nets (nets CC2 et  GND)",
+            "items": [
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 1.2728 mm",
+                    "pos": {
+                        "x": 113.2,
+                        "y": 73.4
+                    },
+                    "uuid": "b87a6312-34cf-5eb7-a992-4c27a7a5d955"
+                },
+                {
+                    "description": "Piste [GND] sur B.Cu, long. 0.5000 mm",
+                    "pos": {
+                        "x": 112.25,
+                        "y": 72.55
+                    },
+                    "uuid": "da011343-519d-4522-b6db-e1e37c55ea76"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Eléments court-circuitant deux nets (nets GND et  CC2)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] de D4 sur B.Cu",
+                    "pos": {
+                        "x": 112.275,
+                        "y": 72.625
+                    },
+                    "uuid": "6fd06775-720b-46e8-9fdd-98f490cb726c"
+                },
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 1.2728 mm",
+                    "pos": {
+                        "x": 113.2,
+                        "y": 73.4
+                    },
+                    "uuid": "b87a6312-34cf-5eb7-a992-4c27a7a5d955"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        }
+    ]
+}

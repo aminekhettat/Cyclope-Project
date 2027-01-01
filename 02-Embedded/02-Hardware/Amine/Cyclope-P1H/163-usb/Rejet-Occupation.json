@@ -1,0 +1,76 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-01T20:39:28+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Zones d'occupation d'empreintes chevauchantes",
+            "items": [
+                {
+                    "description": "Empreinte D1",
+                    "pos": {
+                        "x": 115.275,
+                        "y": 72.225
+                    },
+                    "uuid": "456e68fd-b619-4b2f-8e21-70b825c8e40e"
+                },
+                {
+                    "description": "Empreinte D2",
+                    "pos": {
+                        "x": 113.835,
+                        "y": 71.875
+                    },
+                    "uuid": "7a8ffc50-c77e-4a29-beff-cd89ee7d6645"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1204 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [USB_DM] de D2 sur B.Cu",
+                    "pos": {
+                        "x": 114.185,
+                        "y": 71.875
+                    },
+                    "uuid": "6bb56219-972c-45f4-b14a-9b449a3be8f4"
+                },
+                {
+                    "description": "Piste [GND] sur B.Cu, long. 0.7778 mm",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 71.31
+                    },
+                    "uuid": "dee7233d-422f-5147-892c-6d1793ac38af"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Sérigraphie tronquée par masque de soudure",
+            "items": [
+                {
+                    "description": "Champ référence de D2",
+                    "pos": {
+                        "x": 113.65,
+                        "y": 71.25
+                    },
+                    "uuid": "236ac1e2-c725-4315-9e2a-d0b72f4909d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

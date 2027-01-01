@@ -1,0 +1,5 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F1;Dérivation de D1 ou retour de D2 trop inductif;Surtension aux broches USB du WROOM;Mesurer le résiduel aux deux entrées et le courant de retour puis qualifier selon IEC 61000-4-2 dans les deux orientations du câble;Ouvert
+F1;Plans discontinus et conversion en mode commun;Échec de programmation ou perte de liaison;Contrôler les deux orientations de J1 sur carte vierge et les formes d’onde pendant charge et capture;Ouvert
+F9;Coordonnées de D2 reprises de H161;Défaut de pose ou contact avec la coque;Contrôler les coordonnées de révision et la garde locale en CAO;Ouvert
+F3;Variation des plans près du convertisseur;Marge insuffisante aux bornes caméra;Recalculer les matrices et confirmer les tensions aval à chaud sur les trois rails;Ouvert

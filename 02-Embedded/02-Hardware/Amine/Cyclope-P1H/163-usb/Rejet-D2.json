@@ -1,0 +1,222 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-01T20:39:04+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1383 mm)",
+            "items": [
+                {
+                    "description": "Piste [USB_DP] sur B.Cu, long. 1.1455 mm",
+                    "pos": {
+                        "x": 112.9,
+                        "y": 71.73
+                    },
+                    "uuid": "5e14e4ad-8a6a-5c28-b1e3-d0393f9d6387"
+                },
+                {
+                    "description": "Pad 2 [GND] de D2 sur B.Cu",
+                    "pos": {
+                        "x": 113.425,
+                        "y": 71.875
+                    },
+                    "uuid": "edcacc1e-8683-48c1-be6f-7de7492d62ef"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1200 mm)",
+            "items": [
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 0.6364 mm",
+                    "pos": {
+                        "x": 113.2,
+                        "y": 72.85
+                    },
+                    "uuid": "0cc5ce7c-432a-4e6d-bd85-85e2df271be7"
+                },
+                {
+                    "description": "Piste [USB_DP] sur B.Cu, long. 0.4700 mm",
+                    "pos": {
+                        "x": 112.9,
+                        "y": 72.2
+                    },
+                    "uuid": "8a974946-7cc0-5042-91ce-8662b905f4ed"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.0821 mm)",
+            "items": [
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 0.6364 mm",
+                    "pos": {
+                        "x": 112.75,
+                        "y": 72.35
+                    },
+                    "uuid": "3231bd61-0305-4c2e-8554-782798e12b9a"
+                },
+                {
+                    "description": "Piste [USB_DP] sur B.Cu, long. 0.4700 mm",
+                    "pos": {
+                        "x": 112.9,
+                        "y": 72.2
+                    },
+                    "uuid": "8a974946-7cc0-5042-91ce-8662b905f4ed"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.0821 mm)",
+            "items": [
+                {
+                    "description": "Piste [USB_DP] sur B.Cu, long. 0.4700 mm",
+                    "pos": {
+                        "x": 112.9,
+                        "y": 72.2
+                    },
+                    "uuid": "8a974946-7cc0-5042-91ce-8662b905f4ed"
+                },
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 0.0500 mm",
+                    "pos": {
+                        "x": 112.75,
+                        "y": 72.4
+                    },
+                    "uuid": "a2ab27b4-e127-43cb-a4d7-f33b1a98ccb3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1175 mm)",
+            "items": [
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 1.4000 mm",
+                    "pos": {
+                        "x": 113.2,
+                        "y": 74.25
+                    },
+                    "uuid": "9c3b3a9b-ddec-4d4f-8271-e92976094cae"
+                },
+                {
+                    "description": "Piste [USB_DP] sur B.Cu, long. 1.0607 mm",
+                    "pos": {
+                        "x": 113.65,
+                        "y": 72.95
+                    },
+                    "uuid": "f1ba738f-5fe9-593e-ac7b-6e62e4dcc9e7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1175 mm)",
+            "items": [
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 0.6364 mm",
+                    "pos": {
+                        "x": 113.2,
+                        "y": 72.85
+                    },
+                    "uuid": "0cc5ce7c-432a-4e6d-bd85-85e2df271be7"
+                },
+                {
+                    "description": "Piste [USB_DP] sur B.Cu, long. 1.0607 mm",
+                    "pos": {
+                        "x": 113.65,
+                        "y": 72.95
+                    },
+                    "uuid": "f1ba738f-5fe9-593e-ac7b-6e62e4dcc9e7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.0821 mm)",
+            "items": [
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 0.6364 mm",
+                    "pos": {
+                        "x": 112.75,
+                        "y": 72.35
+                    },
+                    "uuid": "3231bd61-0305-4c2e-8554-782798e12b9a"
+                },
+                {
+                    "description": "Piste [USB_DP] sur B.Cu, long. 1.0607 mm",
+                    "pos": {
+                        "x": 113.65,
+                        "y": 72.95
+                    },
+                    "uuid": "f1ba738f-5fe9-593e-ac7b-6e62e4dcc9e7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.0821 mm)",
+            "items": [
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 0.0500 mm",
+                    "pos": {
+                        "x": 112.75,
+                        "y": 72.4
+                    },
+                    "uuid": "a2ab27b4-e127-43cb-a4d7-f33b1a98ccb3"
+                },
+                {
+                    "description": "Piste [USB_DP] sur B.Cu, long. 1.0607 mm",
+                    "pos": {
+                        "x": 113.65,
+                        "y": 72.95
+                    },
+                    "uuid": "f1ba738f-5fe9-593e-ac7b-6e62e4dcc9e7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Recouvrement de sérigraphie",
+            "items": [
+                {
+                    "description": "Champ référence de D2",
+                    "pos": {
+                        "x": 113.75,
+                        "y": 70.9
+                    },
+                    "uuid": "236ac1e2-c725-4315-9e2a-d0b72f4909d1"
+                },
+                {
+                    "description": "Champ référence de D1",
+                    "pos": {
+                        "x": 114.4,
+                        "y": 70.0
+                    },
+                    "uuid": "5dc9bea7-4da2-4f20-9b3c-8395d60efd9b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

@@ -1,0 +1,61 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-01T20:39:53+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation (netclasse 'Default' isolation 0.1500 mm; réel 0.1383 mm)",
+            "items": [
+                {
+                    "description": "Piste [USB_DP] sur B.Cu, long. 1.0607 mm",
+                    "pos": {
+                        "x": 113.65,
+                        "y": 72.82
+                    },
+                    "uuid": "e137f24f-4bb6-59ad-a2ba-8bcc6c24eda0"
+                },
+                {
+                    "description": "Pad 2 [GND] de D2 sur B.Cu",
+                    "pos": {
+                        "x": 113.415,
+                        "y": 71.915
+                    },
+                    "uuid": "edcacc1e-8683-48c1-be6f-7de7492d62ef"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Recouvrement de sérigraphie",
+            "items": [
+                {
+                    "description": "Champ référence de D2",
+                    "pos": {
+                        "x": 113.45,
+                        "y": 70.82
+                    },
+                    "uuid": "236ac1e2-c725-4315-9e2a-d0b72f4909d1"
+                },
+                {
+                    "description": "Champ référence de D1",
+                    "pos": {
+                        "x": 114.4,
+                        "y": 70.0
+                    },
+                    "uuid": "5dc9bea7-4da2-4f20-9b3c-8395d60efd9b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}
