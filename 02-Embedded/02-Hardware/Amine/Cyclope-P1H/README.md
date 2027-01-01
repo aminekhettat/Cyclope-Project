@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H225 · Témoin écarté pour isolement GPIO12 et GPIO13](225-commandes/README.md)
+
 [H224 · Obstacles aux élargissements et au retrait](224-retrait/README.md)
 
 [H223 · Copie Voyant et réduction des écarts de largeur](223-led/README.md)
