@@ -1,0 +1,14 @@
+* TPS3808G01. Quasistatic ramp. Leakage, threshold and hysteresis corners.
+.step param err list .001 .00325 .0035 .004 .005
+.step param dir list -1 1
+.step param leak list -25n 25n
+.step param k list -1 1
+.param vit=.405*(1+k*.02)
+Vbus port 0 PWL(0 0 1m 5.5 2m 0)
+Rh port sense {12100*(1+dir*err)}
+Rl sense 0 {1200*(1-dir*err)}
+Is sense 0 {leak}
+.tran 0 2m 0 10u
+.meas tran rise FIND V(port) WHEN V(sense)={vit*1.03} RISE=1
+.meas tran fall FIND V(port) WHEN V(sense)={vit} FALL=1
+.end

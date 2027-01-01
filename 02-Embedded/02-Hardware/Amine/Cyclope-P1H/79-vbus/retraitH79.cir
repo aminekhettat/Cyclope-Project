@@ -1,0 +1,30 @@
+* U2 delayed isolation envelope. No vendor BFET model. Worst no downstream load.
+.step param lag list 0 1m 1.5m 1.8m 2m 20m
+.step param rev list 0 100u
+.param cd=12u
+.step param cap list 264n 470n
+.param rh=12100*.9965 rl=1200*1.0035
+Vusb source 0 5.5
+Vc c 0 PWL(0 1 1m 1 1.00001m 0)
+Vs s 0 PWL(0 1 {1m+lag} 1 {1.00001m+lag} 0)
+Sc source port c 0 cable
+.model cable SW(Ron=.15 Roff=1G Vt=.5)
+Sbf port out s 0 bf
+.model bf SW(Ron=.045 Roff=1G Vt=.5)
+Brev out port I=rev*limit(1-V(s),0,1)*limit((V(out)-V(port))/.001,0,1)
+Cport port 0 {cap} Rser=.02
+Cout out 0 {cd} Rser=.02
+Ru port 0 {34900*1.0035}
+Ro port 0 {44800*1.0035}
+Rh port sense {rh}
+Rl sense 0 {rl}
+Isense sense 0 -25n
+Cs sense 0 25p
+.tran 0 4.1m 0 4u
+.save V(port) V(sense) V(out) I(Vusb)
+.meas tran input FIND -I(Vusb) at=.9m
+.meas tran initial FIND V(port) at=.9m
+.meas tran fin FIND V(port) at=3.98m
+.meas tran echant FIND V(sense) at=3.98m
+.meas tran aval FIND V(out) at=3.98m
+.end

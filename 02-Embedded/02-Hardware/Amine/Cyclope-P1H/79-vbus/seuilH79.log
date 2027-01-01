@@ -1,0 +1,220 @@
+LTspice 26.2.1 for Windows
+Circuit: seuilH79.cir
+Start Time: Fri Jan  1 02:08:48 2027
+
+.step err=0.001 dir=-1 leak=-2.5e-08 k=-1
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.00325 dir=-1 leak=-2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.0035 dir=-1 leak=-2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.004 dir=-1 leak=-2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.005 dir=-1 leak=-2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.001 dir=1 leak=-2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.00325 dir=1 leak=-2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.0035 dir=1 leak=-2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.004 dir=1 leak=-2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.005 dir=1 leak=-2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.001 dir=-1 leak=2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.00325 dir=-1 leak=2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.0035 dir=-1 leak=2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.004 dir=-1 leak=2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.005 dir=-1 leak=2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.001 dir=1 leak=2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.00325 dir=1 leak=2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.0035 dir=1 leak=2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.004 dir=1 leak=2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.005 dir=1 leak=2.5e-08 k=-1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.001 dir=-1 leak=-2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.00325 dir=-1 leak=-2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.0035 dir=-1 leak=-2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.004 dir=-1 leak=-2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.005 dir=-1 leak=-2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.001 dir=1 leak=-2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.00325 dir=1 leak=-2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.0035 dir=1 leak=-2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.004 dir=1 leak=-2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.005 dir=1 leak=-2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.001 dir=-1 leak=2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.00325 dir=-1 leak=2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.0035 dir=-1 leak=2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.004 dir=-1 leak=2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.005 dir=-1 leak=2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.001 dir=1 leak=2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.00325 dir=1 leak=2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.0035 dir=1 leak=2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.004 dir=1 leak=2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step err=0.005 dir=1 leak=2.5e-08 k=1
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+seuilH79.cir
+
+
+Measurement: rise
+  step	V(port)	at
+     1	4.52240599599	0.000822255633008
+     2	4.503935765	0.000818897398708
+     3	4.5018887038	0.000818525204602
+     4	4.49779737021	0.000817781323445
+     5	4.48962701243	0.000816295799212
+     6	4.53889403012	0.000825253466751
+     7	4.55752182714	0.000828640349506
+     8	4.55959680786	0.000829017619906
+     9	4.56375005344	0.000829772757823
+    10	4.57206847108	0.000831285202115
+    11	4.52301034986	0.000822365515871
+    12	4.50453863598	0.000819007011957
+    13	4.50249144816	0.000818634794827
+    14	4.49839990286	0.000817890875179
+    15	4.49022894946	0.000816405242652
+    16	4.53949959475	0.000825363569755
+    17	4.55812887899	0.000828750722915
+    18	4.56020393842	0.000829128007625
+    19	4.5643572698	0.000829883161143
+    20	4.57267679515	0.000831395806835
+    21	4.70700616331	0.000855819317851
+    22	4.68778209532	0.000852324021853
+    23	4.68565132613	0.000851936608063
+    24	4.68139302115	0.000851162368378
+    25	4.67288941418	0.000849616253194
+    26	4.72416725417	0.000858939525927
+    27	4.74355537231	0.000862464649318
+    28	4.74571514154	0.000862857335859
+    29	4.75003765115	0.000863643244502
+    30	4.75869595469	0.000865217472776
+    31	4.70761051718	0.000855929200715
+    32	4.68838496631	0.000852433635102
+    33	4.68625425191	0.000852046231274
+    34	4.68199572486	0.000851271951212
+    35	4.67349135122	0.000849725696634
+    36	4.7247728188	0.000859049628931
+    37	4.74416242416	0.000862575022727
+    38	4.74632214446	0.00086296770037
+    39	4.75064518767	0.000863753705075
+    40	4.7593039507	0.000865328016891
+
+Measurement: fall
+  step	V(port)	at
+     1	4.39067640807	0.00120169517781
+     2	4.37274426341	0.00120495557793
+     3	4.37075682783	0.00120531693098
+     4	4.36678473664	0.00120603913163
+     5	4.358852456	0.00120748136898
+     6	4.40668425166	0.00119878465171
+     7	4.42476955318	0.00119549640481
+     8	4.42678409182	0.00119513012391
+     9	4.43081638598	0.00119439698246
+    10	4.4388927165	0.00119292856688
+    11	4.39128087452	0.00120158527448
+    12	4.37334713439	0.00120484596468
+    13	4.37135943221	0.00120520736621
+    14	4.36738714651	0.00120592960222
+    15	4.35945439304	0.00120737192554
+    16	4.40728981629	0.00119867454871
+    17	4.42537660503	0.0011953860314
+    18	4.42739109076	0.00119501976013
+    19	4.43142360761	0.00119428657914
+    20	4.43950071251	0.00119281802276
+    21	4.56990049598	0.00116910901608
+    22	4.55123597922	0.00117250254575
+    23	4.54916724625	0.00117287867693
+    24	4.54503306427	0.00117363034221
+    25	4.536776814	0.00117513147143
+    26	4.58656160745	0.00116607973989
+    27	4.60538522382	0.00116265726287
+    28	4.60748198421	0.00116227603252
+    29	4.61167855117	0.00116151301796
+    30	4.62008474242	0.00115998461478
+    31	4.57050485509	0.00116899913321
+    32	4.55183885544	0.0011723929325
+    33	4.54977017726	0.00117276905372
+    34	4.54563549379	0.00117352081018
+    35	4.53737875104	0.00117502202799
+    36	4.58716717733	0.00116596963689
+    37	4.60599219783	0.00116254690361
+    38	4.60808898249	0.00116216566885
+    39	4.61228610025	0.00116140255415
+    40	4.62069273315	0.00115987407067
+
+Total elapsed time: 11.375 seconds.

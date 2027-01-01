@@ -1,0 +1,55 @@
+** Drc report for Presence.kicad_pcb **
+** Created on 2027-01-01T02:10:48+0100 **
+** Report includes: Erreurs, Avertissements **
+
+** Found 1 DRC violations **
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(101.0000 mm, 65.2000 mm): Champ référence de C681
+    @(97.5000 mm, 64.6000 mm): Champ référence de U681
+
+** Found 10 unconnected pads **
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(97.5000 mm, 68.0000 mm): Pad 7 [/GND] de U681 sur F.Cu
+    @(94.5100 mm, 70.6000 mm): Pad 2 [/GND] de R683 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(98.4750 mm, 68.0000 mm): Pad 5 [/GND] de U681 sur F.Cu
+    @(97.5000 mm, 68.0000 mm): Pad 7 [/GND] de U681 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101.4800 mm, 67.0000 mm): Pad 2 [/GND] de C681 sur F.Cu
+    @(98.4750 mm, 68.0000 mm): Pad 5 [/GND] de U681 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(94.5100 mm, 67.0000 mm): Pad 2 [/SENSE_USB] de R681 sur F.Cu
+    @(93.4900 mm, 70.6000 mm): Pad 1 [/SENSE_USB] de R683 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(96.5250 mm, 68.0000 mm): Pad 2 [/SENSE_USB] de U681 sur F.Cu
+    @(94.5100 mm, 67.0000 mm): Pad 2 [/SENSE_USB] de R681 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(98.4750 mm, 67.3500 mm): Pad 6 [/USB_PRESENT] de U681 sur F.Cu
+    @(101.5100 mm, 70.6000 mm): Pad 2 [/USB_PRESENT] de R684 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101.5100 mm, 70.6000 mm): Pad 2 [/USB_PRESENT] de R684 sur F.Cu
+    @(104.5000 mm, 70.6000 mm): Pad 1 [/USB_PRESENT] de TP31 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(96.5250 mm, 67.3500 mm): Pad 1 [/V33] de U681 sur F.Cu
+    @(98.4750 mm, 68.6500 mm): Pad 4 [/V33] de U681 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(98.4750 mm, 68.6500 mm): Pad 4 [/V33] de U681 sur F.Cu
+    @(100.5200 mm, 67.0000 mm): Pad 1 [/V33] de C681 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100.4900 mm, 70.6000 mm): Pad 1 [/V33] de R684 sur F.Cu
+    @(98.4750 mm, 68.6500 mm): Pad 4 [/V33] de U681 sur F.Cu
+
+** Found 0 Footprint errors **
+
+** End of Report **

@@ -1,0 +1,21 @@
+* Independent static OVP threshold sensitivity. TPS259474L. Not switching delay.
+.step param pick 0 5 1
+.step param spread list .001 .0035 .004 .005
+.step param edge list -1 1
+.param a=table(pick,0,34800,1,17400,2,10200,3,11500,4,14300,5,16900)
+.param b=table(pick,0,10000,1,4990,2,2940,3,3320,4,4120,5,4870)
+.param d=spread*edge
+.param von=if(edge>0,1.223,1.183) voff=if(edge>0,1.116,1.076)
+Vusb src 0 PWL(0 0 1m 6.5 2m 0)
+Ru src uv {24900*(1+d)}
+Rud uv 0 {10000*(1-d)}
+Ro src ov {a*(1+d)}
+Rod ov 0 {b*(1-d)}
+Iu uv 0 {edge*100n}
+Io ov 0 {edge*100n}
+.tran 0 2m 0 5u
+.meas tran uon FIND V(src) WHEN V(uv)={von} RISE=1
+.meas tran uoff FIND V(src) WHEN V(uv)={voff} FALL=1
+.meas tran ooff FIND V(src) WHEN V(ov)={von} RISE=1
+.meas tran orearm FIND V(src) WHEN V(ov)={voff} FALL=1
+.end

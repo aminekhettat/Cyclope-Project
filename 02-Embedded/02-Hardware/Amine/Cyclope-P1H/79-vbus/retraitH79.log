@@ -1,0 +1,221 @@
+LTspice 26.2.1 for Windows
+Circuit: retraitH79.cir
+Start Time: Fri Jan  1 02:09:06 2027
+
+.step lag=0 rev=0 cap=2.64e-07
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.001 rev=0 cap=2.64e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0015 rev=0 cap=2.64e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0018 rev=0 cap=2.64e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 rev=0 cap=2.64e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.02 rev=0 cap=2.64e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 rev=0.0001 cap=2.64e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.001 rev=0.0001 cap=2.64e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0015 rev=0.0001 cap=2.64e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0018 rev=0.0001 cap=2.64e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 rev=0.0001 cap=2.64e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.02 rev=0.0001 cap=2.64e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 rev=0 cap=4.7e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.001 rev=0 cap=4.7e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0015 rev=0 cap=4.7e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0018 rev=0 cap=4.7e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 rev=0 cap=4.7e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.02 rev=0 cap=4.7e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0 rev=0.0001 cap=4.7e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.001 rev=0.0001 cap=4.7e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0015 rev=0.0001 cap=4.7e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.0018 rev=0.0001 cap=4.7e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.002 rev=0.0001 cap=4.7e-07
+Direct Newton iteration succeeded in finding operating point.
+
+.step lag=0.02 rev=0.0001 cap=4.7e-07
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+retraitH79.cir
+
+
+Measurement: input
+  step	-I(Vusb)	at
+     1	0.000694091140758	0.0009
+     2	0.000694091140758	0.0009
+     3	0.000694091140758	0.0009
+     4	0.000694091140758	0.0009
+     5	0.000694091140758	0.0009
+     6	0.000694091140758	0.0009
+     7	0.000694091140758	0.0009
+     8	0.000694091140758	0.0009
+     9	0.000694091140758	0.0009
+    10	0.000694091140758	0.0009
+    11	0.000694091140758	0.0009
+    12	0.000694091140758	0.0009
+    13	0.000694091140758	0.0009
+    14	0.000694091140758	0.0009
+    15	0.000694091140758	0.0009
+    16	0.000694091140758	0.0009
+    17	0.000694091140758	0.0009
+    18	0.000694091140758	0.0009
+    19	0.000694091140758	0.0009
+    20	0.000694091140758	0.0009
+    21	0.000694091140758	0.0009
+    22	0.000694091140758	0.0009
+    23	0.000694091140758	0.0009
+    24	0.000694091140758	0.0009
+
+Measurement: initial
+  step	V(port)	at
+     1	5.4998960495	0.0009
+     2	5.4998960495	0.0009
+     3	5.4998960495	0.0009
+     4	5.4998960495	0.0009
+     5	5.4998960495	0.0009
+     6	5.4998960495	0.0009
+     7	5.4998960495	0.0009
+     8	5.4998960495	0.0009
+     9	5.4998960495	0.0009
+    10	5.4998960495	0.0009
+    11	5.4998960495	0.0009
+    12	5.4998960495	0.0009
+    13	5.4998960495	0.0009
+    14	5.4998960495	0.0009
+    15	5.4998960495	0.0009
+    16	5.4998960495	0.0009
+    17	5.4998960495	0.0009
+    18	5.4998960495	0.0009
+    19	5.4998960495	0.0009
+    20	5.4998960495	0.0009
+    21	5.4998960495	0.0009
+    22	5.4998960495	0.0009
+    23	5.4998960495	0.0009
+    24	5.4998960495	0.0009
+
+Measurement: fin
+  step	V(port)	at
+     1	1.3234313646	0.00398
+     2	2.11264376083	0.00398
+     3	2.66927165265	0.00398
+     4	3.07137399614	0.00398
+     5	3.37255991173	0.00398
+     6	5.33375994158	0.00398
+     7	1.925128203	0.00398
+     8	2.59747820149	0.00398
+     9	3.07106574675	0.00398
+    10	3.41294258778	0.00398
+    11	3.66890027638	0.00398
+    12	5.33375994158	0.00398
+    13	2.47087421992	0.00398
+    14	3.19935929465	0.00398
+    15	3.64058733346	0.00398
+    16	3.93401842213	0.00398
+    17	4.14266495242	0.00398
+    18	5.33646379039	0.00398
+    19	2.90723844993	0.00398
+    20	3.52606971226	0.00398
+    21	3.90038597258	0.00398
+    22	4.14914164162	0.00398
+    23	4.32594046145	0.00398
+    24	5.33646379039	0.00398
+
+Measurement: echant
+  step	V(sense)	at
+     1	0.120198906461	0.00398
+     2	0.191861763393	0.00398
+     3	0.242405234641	0.00398
+     4	0.278917337704	0.00398
+     5	0.30626592845	0.00398
+     6	0.484342564325	0.00398
+     7	0.174833850631	0.00398
+     8	0.235885247572	0.00398
+     9	0.278888408355	0.00398
+    10	0.309931855303	0.00398
+    11	0.333173581594	0.00398
+    12	0.484342564325	0.00398
+    13	0.224388868845	0.00398
+    14	0.29053711437	0.00398
+    15	0.330601740302	0.00398
+    16	0.357245984388	0.00398
+    17	0.376191617483	0.00398
+    18	0.484588066573	0.00398
+    19	0.264011301143	0.00398
+    20	0.320202720785	0.00398
+    21	0.35419156312	0.00398
+    22	0.376779192928	0.00398
+    23	0.392832938811	0.00398
+    24	0.484588066573	0.00398
+
+Measurement: aval
+  step	V(out)	at
+     1	5.49989509583	0.00398
+     2	5.4435915947	0.00398
+     3	5.41565561295	0.00398
+     4	5.39896297455	0.00398
+     5	5.38786268234	0.00398
+     6	5.33378950548	0.00398
+     7	5.47506197953	0.00398
+     8	5.42709104967	0.00398
+     9	5.40332182908	0.00398
+    10	5.38912908983	0.00398
+    11	5.37969582033	0.00398
+    12	5.33378950548	0.00398
+    13	5.49989557266	0.00398
+    14	5.44451761246	0.00398
+    15	5.41703701019	0.00398
+    16	5.40061569214	0.00398
+    17	5.38969564438	0.00398
+    18	5.33649287746	0.00398
+    19	5.47506341004	0.00398
+    20	5.42801849794	0.00398
+    21	5.40470502345	0.00398
+    22	5.39078323793	0.00398
+    23	5.38152973604	0.00398
+    24	5.33649287746	0.00398
+
+Total elapsed time: 9.074 seconds.

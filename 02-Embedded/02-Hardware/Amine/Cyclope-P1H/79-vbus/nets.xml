@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>KiCad/Presence.kicad_sch</source>
+    <date>2027-01-01T02:10:19+0100</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Cyclope GEN3   |   F01 F09 – Présence USB</title>
+        <company>BLIND SYSTEMS</company>
+        <rev>P1H-79</rev>
+        <date>2027-01-01</date>
+        <source>Presence.kicad_sch</source>
+        <comment number="1" value="Étude isolée • non fabricable"/>
+        <comment number="2" value="Codex • vérification V1 / V7 / V9"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C681">
+      <value>100 nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Presence" part="C681_Presence" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Presence.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>862afd5f-5b13-52f4-920d-23adfd114483</tstamps>
+    </comp>
+    <comp ref="J0">
+      <value>Frontière du banc</value>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Presence" part="J0_Presence" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Presence.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e1f5a464-3e78-59be-adb1-43b8db93936c</tstamps>
+    </comp>
+    <comp ref="R681">
+      <value>12,1 kΩ  0,1 %</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C281773</field>
+        <field name="MPN">RT0402BRD0712K1L</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Presence" part="R681_Presence" description=""/>
+      <property name="LCSC" value="C281773"/>
+      <property name="MPN" value="RT0402BRD0712K1L"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Presence.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>354b420b-c2c1-59a7-843a-f059a4441efe</tstamps>
+    </comp>
+    <comp ref="R683">
+      <value>1,2 kΩ  0,1 %</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C852606</field>
+        <field name="MPN">RT0402BRD071K2L</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Presence" part="R683_Presence" description=""/>
+      <property name="LCSC" value="C852606"/>
+      <property name="MPN" value="RT0402BRD071K2L"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Presence.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7af565d9-5ca2-581b-a29b-668ef843fa80</tstamps>
+    </comp>
+    <comp ref="R684">
+      <value>10 kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="MPN">0402WGF1002TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Presence" part="R684_Presence" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="MPN" value="0402WGF1002TCE"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Presence.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a10a8689-4e54-59b2-ac4f-821e88845648</tstamps>
+    </comp>
+    <comp ref="TP31">
+      <value>Détection</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Presence" part="TP31_Presence" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Presence.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>815e2fac-8b1b-5840-9e06-3706ed3ae76a</tstamps>
+    </comp>
+    <comp ref="U681">
+      <value>TPS3808G01DRVR</value>
+      <footprint>Cyclope:DRV0006</footprint>
+      <fields>
+        <field name="LCSC">C477447</field>
+        <field name="MPN">TPS3808G01DRVR</field>
+        <field name="Footprint">Cyclope:DRV0006</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Presence" part="U681_Presence" description=""/>
+      <property name="LCSC" value="C477447"/>
+      <property name="MPN" value="TPS3808G01DRVR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Presence.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>307e9b3f-0421-517f-a1e5-18a6e7eb8df3</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Presence" part="C681_Presence">
+      <fields>
+        <field name="Reference">C681</field>
+        <field name="Value">100 nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Presence" part="J0_Presence">
+      <fields>
+        <field name="Reference">J0</field>
+        <field name="Value">Frontière du banc</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TP10" type="power_out"/>
+        <pin num="2" name="V33" type="power_out"/>
+        <pin num="3" name="GND" type="power_out"/>
+        <pin num="4" name="DET" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="Presence" part="R681_Presence">
+      <fields>
+        <field name="Reference">R681</field>
+        <field name="Value">12,1 kΩ  0,1 %</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Presence" part="R683_Presence">
+      <fields>
+        <field name="Reference">R683</field>
+        <field name="Value">1,2 kΩ  0,1 %</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Presence" part="R684_Presence">
+      <fields>
+        <field name="Reference">R684</field>
+        <field name="Value">10 kΩ</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Presence" part="TP31_Presence">
+      <fields>
+        <field name="Reference">TP31</field>
+        <field name="Value">Détection</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Presence" part="U681_Presence">
+      <fields>
+        <field name="Reference">U681</field>
+        <field name="Value">TPS3808G01DRVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="SENSE" type="input"/>
+        <pin num="3" name="CT" type="passive"/>
+        <pin num="4" name="MR_N" type="input"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="RESET_N" type="open_collector"/>
+        <pin num="7" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Presence">
+      <uri>KiCad/Presence.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/GND" class="Default">
+      <node ref="C681" pin="2" pintype="passive"/>
+      <node ref="J0" pin="3" pinfunction="GND" pintype="power_out"/>
+      <node ref="R683" pin="2" pintype="passive"/>
+      <node ref="U681" pin="5" pinfunction="GND" pintype="power_in"/>
+      <node ref="U681" pin="7" pinfunction="EP" pintype="power_in"/>
+    </net>
+    <net code="2" name="/SENSE_USB" class="Default">
+      <node ref="R681" pin="2" pintype="passive"/>
+      <node ref="R683" pin="1" pintype="passive"/>
+      <node ref="U681" pin="2" pinfunction="SENSE" pintype="input"/>
+    </net>
+    <net code="3" name="/USB5" class="Default">
+      <node ref="J0" pin="1" pinfunction="TP10" pintype="power_out"/>
+      <node ref="R681" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="/USB_PRESENT" class="Default">
+      <node ref="J0" pin="4" pinfunction="DET" pintype="input"/>
+      <node ref="R684" pin="2" pintype="passive"/>
+      <node ref="TP31" pin="1" pintype="passive"/>
+      <node ref="U681" pin="6" pinfunction="RESET_N" pintype="open_collector"/>
+    </net>
+    <net code="5" name="/V33" class="Default">
+      <node ref="C681" pin="1" pintype="passive"/>
+      <node ref="J0" pin="2" pinfunction="V33" pintype="power_out"/>
+      <node ref="R684" pin="1" pintype="passive"/>
+      <node ref="U681" pin="1" pinfunction="VDD" pintype="power_in"/>
+      <node ref="U681" pin="4" pinfunction="MR_N" pintype="input"/>
+    </net>
+    <net code="6" name="unconnected-(U681-CT-Pad3)" class="Default">
+      <node ref="U681" pin="3" pinfunction="CT" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>
