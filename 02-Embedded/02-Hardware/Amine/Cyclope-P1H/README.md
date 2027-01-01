@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H218 · Contrôle des perçages et de la pâte](218-percages/README.md)
+
 [H216 · Surveillance caméra et reprise après reset](216-bilan/README.md)
 
 [H215 · Cadence de lecture des trois alimentations caméra](215-balayage/README.md)
