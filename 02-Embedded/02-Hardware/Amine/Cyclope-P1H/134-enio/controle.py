@@ -1,0 +1,38 @@
+"""Comparer la copie physique au témoin avec lecture directe du PCB KiCad."""
+from pathlib import Path
+import math,csv,hashlib
+import pcbnew as k
+def save(p,rows):
+ with open(p,'w') as f:csv.writer(f,delimiter=';',lineterminator='\n').writerows(rows)
+def read(folder):
+ b=k.LoadBoard(str(folder/'KiCad/Cyclope.kicad_pcb'))
+ assert b.GetCopperLayerCount()==4 and b.GetDesignSettings().GetBoardThickness()==1000000
+ pads={};signature=[];refs=set()
+ for f in b.GetFootprints():
+  r=f.GetReference()
+  assert r not in refs and f.Reference().IsVisible()
+  refs.add(r)
+  signature.append((r,f.GetValue(),str(f.GetFPID().GetLibItemName()),f.IsDNP()))
+  for p in f.Pads():
+   pp=p.GetPosition();n=p.GetNetname()
+   signature.append((r,p.GetNumber(),n))
+   pads[r,p.GetNumber()]=(n,pp.x/1e6,pp.y/1e6,f.GetLayer())
+ assert len(refs)==166
+ assert not any(t.GetLayer()==k.In1_Cu for t in b.GetTracks() if not isinstance(t,k.PCB_VIA))
+ return sorted(signature,key=str),pads
+src=Path('../133-ena')
+for p in [*src.glob('KiCad/*.kicad_sch'),src/'BOM.csv',src/'connexions.csv']:
+ assert p.read_bytes()==p.relative_to(src).read_bytes(),p
+sig,old=read(src);sig2,new=read(Path('.'));assert sig==sig2
+for addr in old:
+ if addr[0]=="R27":
+  n,x,y,z=old[addr];assert new[addr]==(n,x,round(y+.10,6),z);continue
+ assert old[addr]==new[addr],addr
+def distance(pads,u,c):
+ n,x,y,h=pads[c,'1']
+ return min((round(math.hypot(a-x,b-y),3),int(h!=z)) for (r,i),(net,a,b,z) in pads.items() if r==u and n==net)
+table=[['Circuit','Composant','Signal','H133_mm','H133_face_opposee','H134_mm','H134_face_opposee']]
+for u,cs in {'U1':'C28 C26 C25 C27 C35 C20','U95':'C91 C92','U96':'C93 C94','U97':'C95 C96','U151':'C151 C152 C481','U152':'C153 C154 C482','U153':'C155 C156','U161':'C161 R32','U601':'C601','U301':'C301'}.items():
+ for c in cs.split():table.append([u,c,new[c,'1'][0],*distance(old,u,c),*distance(new,u,c)])
+save('Proximite.csv',table)
+print('Parité H133, 166 repères visibles, R27 décalée de 0,10 mm en Y, 4 couches, épaisseur 1 mm et In1 sans piste de signal vérifiés.')

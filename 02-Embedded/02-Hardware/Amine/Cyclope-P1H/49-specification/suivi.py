@@ -5,6 +5,7 @@ src=Path('..')
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.reader(f,delimiter=';'))
 mapping={
+ 'H134':('134-enio','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Voisinage.csv','Pont.csv','ViasV33.csv','Video.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv'),
  'H133':('133-ena','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Voisinage.csv','Couplage.csv','couplageH133.cir','couplageH133.log','Video.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv'),
  'H132':('132-reqa','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','Voisinage.csv','ViasV33.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv'),
  'H131':('131-core','exigences.md','BOM.csv','erc.rpt','drc.rpt','KiCad/Cyclope.kicad_pcb','Ouverts.csv','Plans.csv','Jeux.csv','Commandes.csv','ViasV33.csv','Camera.csv','Percages.csv','Evolution.csv','Obstacles.csv','Reperes.csv','Plan.html','AMDEC.csv'),
@@ -163,6 +164,7 @@ for n in range(1,19):
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H131'
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H132'
  if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H133'
+ if n in (1,2,3,4,5,6,7,8,9,18):labels[n]+=' H134'
 out=[['Fonction','Essai','Dossiers de preuve','Risques complémentaires','État système']]
 faults=[['Repère','Fonction','Source','Mode','État']]
 for label,(folder,*files) in mapping.items():

@@ -1,0 +1,25 @@
+"""Contrôle du câblage logique de U301 et états attendus. Pas de modèle de délai."""
+import csv
+from itertools import product
+def rows(s):
+ with open(s+'.csv') as f:return list(csv.reader(f,delimiter=';'))[1:]
+nets={(r,p):n for r,p,_,_,n in rows('connexions')}
+values={r:v for _,r,v,*_ in rows('BOM')}
+opens={n:int(c) for n,c,*_ in rows('Reseaux')}
+assert values['U301']=='SN74HCS08BQAR'
+assert nets['U301','14']=='V33' and nets['U301','7']=='GND'
+data=[['Requête','GPIO','Rappel_GND','Broche_U301_A','Broche_U301_B','Broche_U301_Y','Commande','Récepteur','Ouverts_requête','Ouverts_ESP_EN','Ouverts_sortie','ESP_EN','REQ','Y_attendu']]
+for i,(req,y,pins,load,pad) in enumerate([('REQ_IO','EN_IO',(1,2,3),'U151','3'),('REQ_A','EN_A',(4,5,6),'U152','3'),('REQ_D','EN_CORE',(9,10,8),'U153','3')]):
+ r='R'+str(151+i)
+ assert values[r]==('10k','10k','4k7')[i] and nets[r,'1']==nets['U4',str(32+i)]==req and nets[r,'2']=='GND'
+ assert [nets['U301',str(p)] for p in pins]==[req,'ESP_EN',y]
+ assert nets[load,pad]==y
+ for enable,request in product((0,1),repeat=2):
+  data.append([req,39+i,values[r],*pins,y,load+'.'+pad,opens[req],opens['ESP_EN'],opens[y],enable,request,enable&request])
+assert {k for k,v in nets.items() if v=='EN_CORE'}=={('TP29','1'),('U301','8'),('U109','2'),('U601','1'),('U153','3')}
+assert {k for k,v in nets.items() if v=='EN_A'}=={('U301','6'),('U152','3')}
+assert {k for k,v in nets.items() if v=="EN_IO"}=={("U301","3"),("U151","3")}
+assert opens["EN_IO"]==opens["REQ_IO"]==0
+assert opens['EN_A']==opens['REQ_A']==0
+assert all(opens[n]==0 for n in ('EN_CORE','ESP_EN','REQ_D'))
+with open('Commandes.csv','w') as f:csv.writer(f,delimiter=';',lineterminator='\n').writerows(data)
