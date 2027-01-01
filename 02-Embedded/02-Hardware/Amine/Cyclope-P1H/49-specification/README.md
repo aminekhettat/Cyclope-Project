@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H105 · Autorisation des onze sorties](../105-autorisation-video/README.md)** · Qualifier la haute impédance avant coupure. Tout défaut impose de bloquer la capture, arrêter XCLK et remettre les deux bascules à zéro avant réarmement explicite.
+
 **[H104 · Adaptation octuple du bus vidéo](../104-octet/README.md)** · Conserver le comparatif de coût et de surface avec le récepteur octuple. Vérifier la libération de toutes les données si PWDN reste bas.
 
 **[H103 · Qualification vidéo aux tensions limites](../103-extremes-video/README.md)** · Comparer la liaison directe et la réception à hystérésis sur les onze lignes avant de sélectionner la BOM. Vérifier les délais à 2,8 V et les injections.

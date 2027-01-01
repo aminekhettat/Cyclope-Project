@@ -1,0 +1,857 @@
+* H105 active high OE vs actual camera reset, times compressed
+.options reltol=.0001 plotwinsize=0
+Vrun run 0 PWL(0 0 1u 0 1.005u 3.3 6u 3.3 6.005u 0)
+Vq q 0 PWL(0 0 2u 0 2.005u 3.3 6u 3.3 6.005u 0)
+Vreset reset 0 PWL(0 1 3u 1 3.001u 0 5u 0 5.001u 1)
+.model fast SW(Ron=20 Roff=1T Vt=.5)
+.model slow SW(Ron=65 Roff=1T Vt=.5)
+V0 v0 0 2.7
+R0 v0 z0 1485
+Ri0 v0 z0 100000
+C0 z0 0 40p
+I0 z0 0 0u
+S0 z0 0 reset 0 fast
+Rb0 run b0 60
+Cb0 b0 0 20.5p
+Ib0 b0 0 6u
+Rd0 b0 0 10k
+.meas tran on0 WHEN V(b0)=1.08 RISE=1
+.meas tran off0 WHEN V(b0)=0.56 FALL=1
+.meas tran rh0 WHEN V(z0)=2.16 RISE=1
+.meas tran rl0 WHEN V(z0)=0.54 FALL=1
+.meas tran low0 FIND V(z0) AT=0.9u
+.meas tran high0 FIND V(z0) AT=4.9u
+.meas tran first0 FIND V(b0) AT=1.9u
+.meas tran second0 FIND V(b0) AT=2.9u
+.meas tran stop0 FIND V(b0) AT=5.9u
+V1 v1 0 2.884
+R1 v1 z1 1485
+Ri1 v1 z1 10000
+C1 z1 0 40p
+I1 z1 0 0u
+S1 z1 0 reset 0 fast
+Rb1 run b1 180
+Cb1 b1 0 20.5p
+Ib1 b1 0 6u
+Rd1 b1 0 10k
+.meas tran on1 WHEN V(b1)=1.08 RISE=1
+.meas tran off1 WHEN V(b1)=0.56 FALL=1
+.meas tran rh1 WHEN V(z1)=2.3072 RISE=1
+.meas tran rl1 WHEN V(z1)=0.5768 FALL=1
+.meas tran low1 FIND V(z1) AT=0.9u
+.meas tran high1 FIND V(z1) AT=4.9u
+.meas tran first1 FIND V(b1) AT=1.9u
+.meas tran second1 FIND V(b1) AT=2.9u
+.meas tran stop1 FIND V(b1) AT=5.9u
+V2 v2 0 2.7
+R2 v2 z2 1485
+Ri2 v2 z2 100000
+C2 z2 0 40p
+I2 z2 0 0u
+S2 z2 0 reset 0 slow
+Rb2 run b2 60
+Cb2 b2 0 20.5p
+Ib2 b2 0 6u
+Rd2 b2 0 10k
+.meas tran on2 WHEN V(b2)=1.08 RISE=1
+.meas tran off2 WHEN V(b2)=0.56 FALL=1
+.meas tran rh2 WHEN V(z2)=2.16 RISE=1
+.meas tran rl2 WHEN V(z2)=0.54 FALL=1
+.meas tran low2 FIND V(z2) AT=0.9u
+.meas tran high2 FIND V(z2) AT=4.9u
+.meas tran first2 FIND V(b2) AT=1.9u
+.meas tran second2 FIND V(b2) AT=2.9u
+.meas tran stop2 FIND V(b2) AT=5.9u
+V3 v3 0 2.884
+R3 v3 z3 1485
+Ri3 v3 z3 10000
+C3 z3 0 40p
+I3 z3 0 0u
+S3 z3 0 reset 0 slow
+Rb3 run b3 180
+Cb3 b3 0 20.5p
+Ib3 b3 0 6u
+Rd3 b3 0 10k
+.meas tran on3 WHEN V(b3)=1.08 RISE=1
+.meas tran off3 WHEN V(b3)=0.56 FALL=1
+.meas tran rh3 WHEN V(z3)=2.3072 RISE=1
+.meas tran rl3 WHEN V(z3)=0.5768 FALL=1
+.meas tran low3 FIND V(z3) AT=0.9u
+.meas tran high3 FIND V(z3) AT=4.9u
+.meas tran first3 FIND V(b3) AT=1.9u
+.meas tran second3 FIND V(b3) AT=2.9u
+.meas tran stop3 FIND V(b3) AT=5.9u
+V4 v4 0 2.7
+R4 v4 z4 1485
+Ri4 v4 z4 100000
+C4 z4 0 150p
+I4 z4 0 0u
+S4 z4 0 reset 0 fast
+Rb4 run b4 60
+Cb4 b4 0 20.5p
+Ib4 b4 0 6u
+Rd4 b4 0 10k
+.meas tran on4 WHEN V(b4)=1.08 RISE=1
+.meas tran off4 WHEN V(b4)=0.56 FALL=1
+.meas tran rh4 WHEN V(z4)=2.16 RISE=1
+.meas tran rl4 WHEN V(z4)=0.54 FALL=1
+.meas tran low4 FIND V(z4) AT=0.9u
+.meas tran high4 FIND V(z4) AT=4.9u
+.meas tran first4 FIND V(b4) AT=1.9u
+.meas tran second4 FIND V(b4) AT=2.9u
+.meas tran stop4 FIND V(b4) AT=5.9u
+V5 v5 0 2.884
+R5 v5 z5 1485
+Ri5 v5 z5 10000
+C5 z5 0 150p
+I5 z5 0 0u
+S5 z5 0 reset 0 fast
+Rb5 run b5 180
+Cb5 b5 0 20.5p
+Ib5 b5 0 6u
+Rd5 b5 0 10k
+.meas tran on5 WHEN V(b5)=1.08 RISE=1
+.meas tran off5 WHEN V(b5)=0.56 FALL=1
+.meas tran rh5 WHEN V(z5)=2.3072 RISE=1
+.meas tran rl5 WHEN V(z5)=0.5768 FALL=1
+.meas tran low5 FIND V(z5) AT=0.9u
+.meas tran high5 FIND V(z5) AT=4.9u
+.meas tran first5 FIND V(b5) AT=1.9u
+.meas tran second5 FIND V(b5) AT=2.9u
+.meas tran stop5 FIND V(b5) AT=5.9u
+V6 v6 0 2.7
+R6 v6 z6 1485
+Ri6 v6 z6 100000
+C6 z6 0 150p
+I6 z6 0 0u
+S6 z6 0 reset 0 slow
+Rb6 run b6 60
+Cb6 b6 0 20.5p
+Ib6 b6 0 6u
+Rd6 b6 0 10k
+.meas tran on6 WHEN V(b6)=1.08 RISE=1
+.meas tran off6 WHEN V(b6)=0.56 FALL=1
+.meas tran rh6 WHEN V(z6)=2.16 RISE=1
+.meas tran rl6 WHEN V(z6)=0.54 FALL=1
+.meas tran low6 FIND V(z6) AT=0.9u
+.meas tran high6 FIND V(z6) AT=4.9u
+.meas tran first6 FIND V(b6) AT=1.9u
+.meas tran second6 FIND V(b6) AT=2.9u
+.meas tran stop6 FIND V(b6) AT=5.9u
+V7 v7 0 2.884
+R7 v7 z7 1485
+Ri7 v7 z7 10000
+C7 z7 0 150p
+I7 z7 0 0u
+S7 z7 0 reset 0 slow
+Rb7 run b7 180
+Cb7 b7 0 20.5p
+Ib7 b7 0 6u
+Rd7 b7 0 10k
+.meas tran on7 WHEN V(b7)=1.08 RISE=1
+.meas tran off7 WHEN V(b7)=0.56 FALL=1
+.meas tran rh7 WHEN V(z7)=2.3072 RISE=1
+.meas tran rl7 WHEN V(z7)=0.5768 FALL=1
+.meas tran low7 FIND V(z7) AT=0.9u
+.meas tran high7 FIND V(z7) AT=4.9u
+.meas tran first7 FIND V(b7) AT=1.9u
+.meas tran second7 FIND V(b7) AT=2.9u
+.meas tran stop7 FIND V(b7) AT=5.9u
+V8 v8 0 2.7
+R8 v8 z8 1515
+Ri8 v8 z8 100000
+C8 z8 0 40p
+I8 z8 0 0u
+S8 z8 0 reset 0 fast
+Rb8 run b8 60
+Cb8 b8 0 20.5p
+Ib8 b8 0 6u
+Rd8 b8 0 10k
+.meas tran on8 WHEN V(b8)=1.08 RISE=1
+.meas tran off8 WHEN V(b8)=0.56 FALL=1
+.meas tran rh8 WHEN V(z8)=2.16 RISE=1
+.meas tran rl8 WHEN V(z8)=0.54 FALL=1
+.meas tran low8 FIND V(z8) AT=0.9u
+.meas tran high8 FIND V(z8) AT=4.9u
+.meas tran first8 FIND V(b8) AT=1.9u
+.meas tran second8 FIND V(b8) AT=2.9u
+.meas tran stop8 FIND V(b8) AT=5.9u
+V9 v9 0 2.884
+R9 v9 z9 1515
+Ri9 v9 z9 10000
+C9 z9 0 40p
+I9 z9 0 0u
+S9 z9 0 reset 0 fast
+Rb9 run b9 180
+Cb9 b9 0 20.5p
+Ib9 b9 0 6u
+Rd9 b9 0 10k
+.meas tran on9 WHEN V(b9)=1.08 RISE=1
+.meas tran off9 WHEN V(b9)=0.56 FALL=1
+.meas tran rh9 WHEN V(z9)=2.3072 RISE=1
+.meas tran rl9 WHEN V(z9)=0.5768 FALL=1
+.meas tran low9 FIND V(z9) AT=0.9u
+.meas tran high9 FIND V(z9) AT=4.9u
+.meas tran first9 FIND V(b9) AT=1.9u
+.meas tran second9 FIND V(b9) AT=2.9u
+.meas tran stop9 FIND V(b9) AT=5.9u
+V10 v10 0 2.7
+R10 v10 z10 1515
+Ri10 v10 z10 100000
+C10 z10 0 40p
+I10 z10 0 0u
+S10 z10 0 reset 0 slow
+Rb10 run b10 60
+Cb10 b10 0 20.5p
+Ib10 b10 0 6u
+Rd10 b10 0 10k
+.meas tran on10 WHEN V(b10)=1.08 RISE=1
+.meas tran off10 WHEN V(b10)=0.56 FALL=1
+.meas tran rh10 WHEN V(z10)=2.16 RISE=1
+.meas tran rl10 WHEN V(z10)=0.54 FALL=1
+.meas tran low10 FIND V(z10) AT=0.9u
+.meas tran high10 FIND V(z10) AT=4.9u
+.meas tran first10 FIND V(b10) AT=1.9u
+.meas tran second10 FIND V(b10) AT=2.9u
+.meas tran stop10 FIND V(b10) AT=5.9u
+V11 v11 0 2.884
+R11 v11 z11 1515
+Ri11 v11 z11 10000
+C11 z11 0 40p
+I11 z11 0 0u
+S11 z11 0 reset 0 slow
+Rb11 run b11 180
+Cb11 b11 0 20.5p
+Ib11 b11 0 6u
+Rd11 b11 0 10k
+.meas tran on11 WHEN V(b11)=1.08 RISE=1
+.meas tran off11 WHEN V(b11)=0.56 FALL=1
+.meas tran rh11 WHEN V(z11)=2.3072 RISE=1
+.meas tran rl11 WHEN V(z11)=0.5768 FALL=1
+.meas tran low11 FIND V(z11) AT=0.9u
+.meas tran high11 FIND V(z11) AT=4.9u
+.meas tran first11 FIND V(b11) AT=1.9u
+.meas tran second11 FIND V(b11) AT=2.9u
+.meas tran stop11 FIND V(b11) AT=5.9u
+V12 v12 0 2.7
+R12 v12 z12 1515
+Ri12 v12 z12 100000
+C12 z12 0 150p
+I12 z12 0 0u
+S12 z12 0 reset 0 fast
+Rb12 run b12 60
+Cb12 b12 0 20.5p
+Ib12 b12 0 6u
+Rd12 b12 0 10k
+.meas tran on12 WHEN V(b12)=1.08 RISE=1
+.meas tran off12 WHEN V(b12)=0.56 FALL=1
+.meas tran rh12 WHEN V(z12)=2.16 RISE=1
+.meas tran rl12 WHEN V(z12)=0.54 FALL=1
+.meas tran low12 FIND V(z12) AT=0.9u
+.meas tran high12 FIND V(z12) AT=4.9u
+.meas tran first12 FIND V(b12) AT=1.9u
+.meas tran second12 FIND V(b12) AT=2.9u
+.meas tran stop12 FIND V(b12) AT=5.9u
+V13 v13 0 2.884
+R13 v13 z13 1515
+Ri13 v13 z13 10000
+C13 z13 0 150p
+I13 z13 0 0u
+S13 z13 0 reset 0 fast
+Rb13 run b13 180
+Cb13 b13 0 20.5p
+Ib13 b13 0 6u
+Rd13 b13 0 10k
+.meas tran on13 WHEN V(b13)=1.08 RISE=1
+.meas tran off13 WHEN V(b13)=0.56 FALL=1
+.meas tran rh13 WHEN V(z13)=2.3072 RISE=1
+.meas tran rl13 WHEN V(z13)=0.5768 FALL=1
+.meas tran low13 FIND V(z13) AT=0.9u
+.meas tran high13 FIND V(z13) AT=4.9u
+.meas tran first13 FIND V(b13) AT=1.9u
+.meas tran second13 FIND V(b13) AT=2.9u
+.meas tran stop13 FIND V(b13) AT=5.9u
+V14 v14 0 2.7
+R14 v14 z14 1515
+Ri14 v14 z14 100000
+C14 z14 0 150p
+I14 z14 0 0u
+S14 z14 0 reset 0 slow
+Rb14 run b14 60
+Cb14 b14 0 20.5p
+Ib14 b14 0 6u
+Rd14 b14 0 10k
+.meas tran on14 WHEN V(b14)=1.08 RISE=1
+.meas tran off14 WHEN V(b14)=0.56 FALL=1
+.meas tran rh14 WHEN V(z14)=2.16 RISE=1
+.meas tran rl14 WHEN V(z14)=0.54 FALL=1
+.meas tran low14 FIND V(z14) AT=0.9u
+.meas tran high14 FIND V(z14) AT=4.9u
+.meas tran first14 FIND V(b14) AT=1.9u
+.meas tran second14 FIND V(b14) AT=2.9u
+.meas tran stop14 FIND V(b14) AT=5.9u
+V15 v15 0 2.884
+R15 v15 z15 1515
+Ri15 v15 z15 10000
+C15 z15 0 150p
+I15 z15 0 0u
+S15 z15 0 reset 0 slow
+Rb15 run b15 180
+Cb15 b15 0 20.5p
+Ib15 b15 0 6u
+Rd15 b15 0 10k
+.meas tran on15 WHEN V(b15)=1.08 RISE=1
+.meas tran off15 WHEN V(b15)=0.56 FALL=1
+.meas tran rh15 WHEN V(z15)=2.3072 RISE=1
+.meas tran rl15 WHEN V(z15)=0.5768 FALL=1
+.meas tran low15 FIND V(z15) AT=0.9u
+.meas tran high15 FIND V(z15) AT=4.9u
+.meas tran first15 FIND V(b15) AT=1.9u
+.meas tran second15 FIND V(b15) AT=2.9u
+.meas tran stop15 FIND V(b15) AT=5.9u
+V16 v16 0 2.7
+R16 v16 z16 1485
+Ri16 v16 z16 100000
+C16 z16 0 40p
+I16 z16 0 0u
+S16 z16 0 reset 0 fast
+Rb16 q b16 60
+Cb16 b16 0 20.5p
+Ib16 b16 0 6u
+Rd16 b16 0 1T
+.meas tran on16 WHEN V(b16)=1.08 RISE=1
+.meas tran off16 WHEN V(b16)=0.56 FALL=1
+.meas tran rh16 WHEN V(z16)=2.16 RISE=1
+.meas tran rl16 WHEN V(z16)=0.54 FALL=1
+.meas tran low16 FIND V(z16) AT=0.9u
+.meas tran high16 FIND V(z16) AT=4.9u
+.meas tran first16 FIND V(b16) AT=1.9u
+.meas tran second16 FIND V(b16) AT=2.9u
+.meas tran stop16 FIND V(b16) AT=5.9u
+V17 v17 0 2.884
+R17 v17 z17 1485
+Ri17 v17 z17 10000
+C17 z17 0 40p
+I17 z17 0 0u
+S17 z17 0 reset 0 fast
+Rb17 q b17 180
+Cb17 b17 0 20.5p
+Ib17 b17 0 6u
+Rd17 b17 0 1T
+.meas tran on17 WHEN V(b17)=1.08 RISE=1
+.meas tran off17 WHEN V(b17)=0.56 FALL=1
+.meas tran rh17 WHEN V(z17)=2.3072 RISE=1
+.meas tran rl17 WHEN V(z17)=0.5768 FALL=1
+.meas tran low17 FIND V(z17) AT=0.9u
+.meas tran high17 FIND V(z17) AT=4.9u
+.meas tran first17 FIND V(b17) AT=1.9u
+.meas tran second17 FIND V(b17) AT=2.9u
+.meas tran stop17 FIND V(b17) AT=5.9u
+V18 v18 0 2.7
+R18 v18 z18 1485
+Ri18 v18 z18 100000
+C18 z18 0 40p
+I18 z18 0 0u
+S18 z18 0 reset 0 slow
+Rb18 q b18 60
+Cb18 b18 0 20.5p
+Ib18 b18 0 6u
+Rd18 b18 0 1T
+.meas tran on18 WHEN V(b18)=1.08 RISE=1
+.meas tran off18 WHEN V(b18)=0.56 FALL=1
+.meas tran rh18 WHEN V(z18)=2.16 RISE=1
+.meas tran rl18 WHEN V(z18)=0.54 FALL=1
+.meas tran low18 FIND V(z18) AT=0.9u
+.meas tran high18 FIND V(z18) AT=4.9u
+.meas tran first18 FIND V(b18) AT=1.9u
+.meas tran second18 FIND V(b18) AT=2.9u
+.meas tran stop18 FIND V(b18) AT=5.9u
+V19 v19 0 2.884
+R19 v19 z19 1485
+Ri19 v19 z19 10000
+C19 z19 0 40p
+I19 z19 0 0u
+S19 z19 0 reset 0 slow
+Rb19 q b19 180
+Cb19 b19 0 20.5p
+Ib19 b19 0 6u
+Rd19 b19 0 1T
+.meas tran on19 WHEN V(b19)=1.08 RISE=1
+.meas tran off19 WHEN V(b19)=0.56 FALL=1
+.meas tran rh19 WHEN V(z19)=2.3072 RISE=1
+.meas tran rl19 WHEN V(z19)=0.5768 FALL=1
+.meas tran low19 FIND V(z19) AT=0.9u
+.meas tran high19 FIND V(z19) AT=4.9u
+.meas tran first19 FIND V(b19) AT=1.9u
+.meas tran second19 FIND V(b19) AT=2.9u
+.meas tran stop19 FIND V(b19) AT=5.9u
+V20 v20 0 2.7
+R20 v20 z20 1485
+Ri20 v20 z20 100000
+C20 z20 0 150p
+I20 z20 0 0u
+S20 z20 0 reset 0 fast
+Rb20 q b20 60
+Cb20 b20 0 20.5p
+Ib20 b20 0 6u
+Rd20 b20 0 1T
+.meas tran on20 WHEN V(b20)=1.08 RISE=1
+.meas tran off20 WHEN V(b20)=0.56 FALL=1
+.meas tran rh20 WHEN V(z20)=2.16 RISE=1
+.meas tran rl20 WHEN V(z20)=0.54 FALL=1
+.meas tran low20 FIND V(z20) AT=0.9u
+.meas tran high20 FIND V(z20) AT=4.9u
+.meas tran first20 FIND V(b20) AT=1.9u
+.meas tran second20 FIND V(b20) AT=2.9u
+.meas tran stop20 FIND V(b20) AT=5.9u
+V21 v21 0 2.884
+R21 v21 z21 1485
+Ri21 v21 z21 10000
+C21 z21 0 150p
+I21 z21 0 0u
+S21 z21 0 reset 0 fast
+Rb21 q b21 180
+Cb21 b21 0 20.5p
+Ib21 b21 0 6u
+Rd21 b21 0 1T
+.meas tran on21 WHEN V(b21)=1.08 RISE=1
+.meas tran off21 WHEN V(b21)=0.56 FALL=1
+.meas tran rh21 WHEN V(z21)=2.3072 RISE=1
+.meas tran rl21 WHEN V(z21)=0.5768 FALL=1
+.meas tran low21 FIND V(z21) AT=0.9u
+.meas tran high21 FIND V(z21) AT=4.9u
+.meas tran first21 FIND V(b21) AT=1.9u
+.meas tran second21 FIND V(b21) AT=2.9u
+.meas tran stop21 FIND V(b21) AT=5.9u
+V22 v22 0 2.7
+R22 v22 z22 1485
+Ri22 v22 z22 100000
+C22 z22 0 150p
+I22 z22 0 0u
+S22 z22 0 reset 0 slow
+Rb22 q b22 60
+Cb22 b22 0 20.5p
+Ib22 b22 0 6u
+Rd22 b22 0 1T
+.meas tran on22 WHEN V(b22)=1.08 RISE=1
+.meas tran off22 WHEN V(b22)=0.56 FALL=1
+.meas tran rh22 WHEN V(z22)=2.16 RISE=1
+.meas tran rl22 WHEN V(z22)=0.54 FALL=1
+.meas tran low22 FIND V(z22) AT=0.9u
+.meas tran high22 FIND V(z22) AT=4.9u
+.meas tran first22 FIND V(b22) AT=1.9u
+.meas tran second22 FIND V(b22) AT=2.9u
+.meas tran stop22 FIND V(b22) AT=5.9u
+V23 v23 0 2.884
+R23 v23 z23 1485
+Ri23 v23 z23 10000
+C23 z23 0 150p
+I23 z23 0 0u
+S23 z23 0 reset 0 slow
+Rb23 q b23 180
+Cb23 b23 0 20.5p
+Ib23 b23 0 6u
+Rd23 b23 0 1T
+.meas tran on23 WHEN V(b23)=1.08 RISE=1
+.meas tran off23 WHEN V(b23)=0.56 FALL=1
+.meas tran rh23 WHEN V(z23)=2.3072 RISE=1
+.meas tran rl23 WHEN V(z23)=0.5768 FALL=1
+.meas tran low23 FIND V(z23) AT=0.9u
+.meas tran high23 FIND V(z23) AT=4.9u
+.meas tran first23 FIND V(b23) AT=1.9u
+.meas tran second23 FIND V(b23) AT=2.9u
+.meas tran stop23 FIND V(b23) AT=5.9u
+V24 v24 0 2.7
+R24 v24 z24 1515
+Ri24 v24 z24 100000
+C24 z24 0 40p
+I24 z24 0 0u
+S24 z24 0 reset 0 fast
+Rb24 q b24 60
+Cb24 b24 0 20.5p
+Ib24 b24 0 6u
+Rd24 b24 0 1T
+.meas tran on24 WHEN V(b24)=1.08 RISE=1
+.meas tran off24 WHEN V(b24)=0.56 FALL=1
+.meas tran rh24 WHEN V(z24)=2.16 RISE=1
+.meas tran rl24 WHEN V(z24)=0.54 FALL=1
+.meas tran low24 FIND V(z24) AT=0.9u
+.meas tran high24 FIND V(z24) AT=4.9u
+.meas tran first24 FIND V(b24) AT=1.9u
+.meas tran second24 FIND V(b24) AT=2.9u
+.meas tran stop24 FIND V(b24) AT=5.9u
+V25 v25 0 2.884
+R25 v25 z25 1515
+Ri25 v25 z25 10000
+C25 z25 0 40p
+I25 z25 0 0u
+S25 z25 0 reset 0 fast
+Rb25 q b25 180
+Cb25 b25 0 20.5p
+Ib25 b25 0 6u
+Rd25 b25 0 1T
+.meas tran on25 WHEN V(b25)=1.08 RISE=1
+.meas tran off25 WHEN V(b25)=0.56 FALL=1
+.meas tran rh25 WHEN V(z25)=2.3072 RISE=1
+.meas tran rl25 WHEN V(z25)=0.5768 FALL=1
+.meas tran low25 FIND V(z25) AT=0.9u
+.meas tran high25 FIND V(z25) AT=4.9u
+.meas tran first25 FIND V(b25) AT=1.9u
+.meas tran second25 FIND V(b25) AT=2.9u
+.meas tran stop25 FIND V(b25) AT=5.9u
+V26 v26 0 2.7
+R26 v26 z26 1515
+Ri26 v26 z26 100000
+C26 z26 0 40p
+I26 z26 0 0u
+S26 z26 0 reset 0 slow
+Rb26 q b26 60
+Cb26 b26 0 20.5p
+Ib26 b26 0 6u
+Rd26 b26 0 1T
+.meas tran on26 WHEN V(b26)=1.08 RISE=1
+.meas tran off26 WHEN V(b26)=0.56 FALL=1
+.meas tran rh26 WHEN V(z26)=2.16 RISE=1
+.meas tran rl26 WHEN V(z26)=0.54 FALL=1
+.meas tran low26 FIND V(z26) AT=0.9u
+.meas tran high26 FIND V(z26) AT=4.9u
+.meas tran first26 FIND V(b26) AT=1.9u
+.meas tran second26 FIND V(b26) AT=2.9u
+.meas tran stop26 FIND V(b26) AT=5.9u
+V27 v27 0 2.884
+R27 v27 z27 1515
+Ri27 v27 z27 10000
+C27 z27 0 40p
+I27 z27 0 0u
+S27 z27 0 reset 0 slow
+Rb27 q b27 180
+Cb27 b27 0 20.5p
+Ib27 b27 0 6u
+Rd27 b27 0 1T
+.meas tran on27 WHEN V(b27)=1.08 RISE=1
+.meas tran off27 WHEN V(b27)=0.56 FALL=1
+.meas tran rh27 WHEN V(z27)=2.3072 RISE=1
+.meas tran rl27 WHEN V(z27)=0.5768 FALL=1
+.meas tran low27 FIND V(z27) AT=0.9u
+.meas tran high27 FIND V(z27) AT=4.9u
+.meas tran first27 FIND V(b27) AT=1.9u
+.meas tran second27 FIND V(b27) AT=2.9u
+.meas tran stop27 FIND V(b27) AT=5.9u
+V28 v28 0 2.7
+R28 v28 z28 1515
+Ri28 v28 z28 100000
+C28 z28 0 150p
+I28 z28 0 0u
+S28 z28 0 reset 0 fast
+Rb28 q b28 60
+Cb28 b28 0 20.5p
+Ib28 b28 0 6u
+Rd28 b28 0 1T
+.meas tran on28 WHEN V(b28)=1.08 RISE=1
+.meas tran off28 WHEN V(b28)=0.56 FALL=1
+.meas tran rh28 WHEN V(z28)=2.16 RISE=1
+.meas tran rl28 WHEN V(z28)=0.54 FALL=1
+.meas tran low28 FIND V(z28) AT=0.9u
+.meas tran high28 FIND V(z28) AT=4.9u
+.meas tran first28 FIND V(b28) AT=1.9u
+.meas tran second28 FIND V(b28) AT=2.9u
+.meas tran stop28 FIND V(b28) AT=5.9u
+V29 v29 0 2.884
+R29 v29 z29 1515
+Ri29 v29 z29 10000
+C29 z29 0 150p
+I29 z29 0 0u
+S29 z29 0 reset 0 fast
+Rb29 q b29 180
+Cb29 b29 0 20.5p
+Ib29 b29 0 6u
+Rd29 b29 0 1T
+.meas tran on29 WHEN V(b29)=1.08 RISE=1
+.meas tran off29 WHEN V(b29)=0.56 FALL=1
+.meas tran rh29 WHEN V(z29)=2.3072 RISE=1
+.meas tran rl29 WHEN V(z29)=0.5768 FALL=1
+.meas tran low29 FIND V(z29) AT=0.9u
+.meas tran high29 FIND V(z29) AT=4.9u
+.meas tran first29 FIND V(b29) AT=1.9u
+.meas tran second29 FIND V(b29) AT=2.9u
+.meas tran stop29 FIND V(b29) AT=5.9u
+V30 v30 0 2.7
+R30 v30 z30 1515
+Ri30 v30 z30 100000
+C30 z30 0 150p
+I30 z30 0 0u
+S30 z30 0 reset 0 slow
+Rb30 q b30 60
+Cb30 b30 0 20.5p
+Ib30 b30 0 6u
+Rd30 b30 0 1T
+.meas tran on30 WHEN V(b30)=1.08 RISE=1
+.meas tran off30 WHEN V(b30)=0.56 FALL=1
+.meas tran rh30 WHEN V(z30)=2.16 RISE=1
+.meas tran rl30 WHEN V(z30)=0.54 FALL=1
+.meas tran low30 FIND V(z30) AT=0.9u
+.meas tran high30 FIND V(z30) AT=4.9u
+.meas tran first30 FIND V(b30) AT=1.9u
+.meas tran second30 FIND V(b30) AT=2.9u
+.meas tran stop30 FIND V(b30) AT=5.9u
+V31 v31 0 2.884
+R31 v31 z31 1515
+Ri31 v31 z31 10000
+C31 z31 0 150p
+I31 z31 0 0u
+S31 z31 0 reset 0 slow
+Rb31 q b31 180
+Cb31 b31 0 20.5p
+Ib31 b31 0 6u
+Rd31 b31 0 1T
+.meas tran on31 WHEN V(b31)=1.08 RISE=1
+.meas tran off31 WHEN V(b31)=0.56 FALL=1
+.meas tran rh31 WHEN V(z31)=2.3072 RISE=1
+.meas tran rl31 WHEN V(z31)=0.5768 FALL=1
+.meas tran low31 FIND V(z31) AT=0.9u
+.meas tran high31 FIND V(z31) AT=4.9u
+.meas tran first31 FIND V(b31) AT=1.9u
+.meas tran second31 FIND V(b31) AT=2.9u
+.meas tran stop31 FIND V(b31) AT=5.9u
+V32 v32 0 2.7
+R32 v32 z32 1485
+Ri32 v32 z32 100000
+C32 z32 0 50.5p
+I32 z32 0 6u
+S32 z32 0 reset 0 fast
+.meas tran on32 WHEN V(z32)=1.08 RISE=1
+.meas tran off32 WHEN V(z32)=0.56 FALL=1
+.meas tran rh32 WHEN V(z32)=2.16 RISE=1
+.meas tran rl32 WHEN V(z32)=0.54 FALL=1
+.meas tran low32 FIND V(z32) AT=0.9u
+.meas tran high32 FIND V(z32) AT=4.9u
+.meas tran first32 FIND V(z32) AT=1.9u
+.meas tran second32 FIND V(z32) AT=2.9u
+.meas tran stop32 FIND V(z32) AT=5.9u
+V33 v33 0 2.884
+R33 v33 z33 1485
+Ri33 v33 z33 10000
+C33 z33 0 50.5p
+I33 z33 0 -0.3u
+S33 z33 0 reset 0 fast
+.meas tran on33 WHEN V(z33)=1.08 RISE=1
+.meas tran off33 WHEN V(z33)=0.56 FALL=1
+.meas tran rh33 WHEN V(z33)=2.3072 RISE=1
+.meas tran rl33 WHEN V(z33)=0.5768 FALL=1
+.meas tran low33 FIND V(z33) AT=0.9u
+.meas tran high33 FIND V(z33) AT=4.9u
+.meas tran first33 FIND V(z33) AT=1.9u
+.meas tran second33 FIND V(z33) AT=2.9u
+.meas tran stop33 FIND V(z33) AT=5.9u
+V34 v34 0 2.7
+R34 v34 z34 1485
+Ri34 v34 z34 100000
+C34 z34 0 50.5p
+I34 z34 0 6u
+S34 z34 0 reset 0 slow
+.meas tran on34 WHEN V(z34)=1.08 RISE=1
+.meas tran off34 WHEN V(z34)=0.56 FALL=1
+.meas tran rh34 WHEN V(z34)=2.16 RISE=1
+.meas tran rl34 WHEN V(z34)=0.54 FALL=1
+.meas tran low34 FIND V(z34) AT=0.9u
+.meas tran high34 FIND V(z34) AT=4.9u
+.meas tran first34 FIND V(z34) AT=1.9u
+.meas tran second34 FIND V(z34) AT=2.9u
+.meas tran stop34 FIND V(z34) AT=5.9u
+V35 v35 0 2.884
+R35 v35 z35 1485
+Ri35 v35 z35 10000
+C35 z35 0 50.5p
+I35 z35 0 -0.3u
+S35 z35 0 reset 0 slow
+.meas tran on35 WHEN V(z35)=1.08 RISE=1
+.meas tran off35 WHEN V(z35)=0.56 FALL=1
+.meas tran rh35 WHEN V(z35)=2.3072 RISE=1
+.meas tran rl35 WHEN V(z35)=0.5768 FALL=1
+.meas tran low35 FIND V(z35) AT=0.9u
+.meas tran high35 FIND V(z35) AT=4.9u
+.meas tran first35 FIND V(z35) AT=1.9u
+.meas tran second35 FIND V(z35) AT=2.9u
+.meas tran stop35 FIND V(z35) AT=5.9u
+V36 v36 0 2.7
+R36 v36 z36 1485
+Ri36 v36 z36 100000
+C36 z36 0 160.5p
+I36 z36 0 6u
+S36 z36 0 reset 0 fast
+.meas tran on36 WHEN V(z36)=1.08 RISE=1
+.meas tran off36 WHEN V(z36)=0.56 FALL=1
+.meas tran rh36 WHEN V(z36)=2.16 RISE=1
+.meas tran rl36 WHEN V(z36)=0.54 FALL=1
+.meas tran low36 FIND V(z36) AT=0.9u
+.meas tran high36 FIND V(z36) AT=4.9u
+.meas tran first36 FIND V(z36) AT=1.9u
+.meas tran second36 FIND V(z36) AT=2.9u
+.meas tran stop36 FIND V(z36) AT=5.9u
+V37 v37 0 2.884
+R37 v37 z37 1485
+Ri37 v37 z37 10000
+C37 z37 0 160.5p
+I37 z37 0 -0.3u
+S37 z37 0 reset 0 fast
+.meas tran on37 WHEN V(z37)=1.08 RISE=1
+.meas tran off37 WHEN V(z37)=0.56 FALL=1
+.meas tran rh37 WHEN V(z37)=2.3072 RISE=1
+.meas tran rl37 WHEN V(z37)=0.5768 FALL=1
+.meas tran low37 FIND V(z37) AT=0.9u
+.meas tran high37 FIND V(z37) AT=4.9u
+.meas tran first37 FIND V(z37) AT=1.9u
+.meas tran second37 FIND V(z37) AT=2.9u
+.meas tran stop37 FIND V(z37) AT=5.9u
+V38 v38 0 2.7
+R38 v38 z38 1485
+Ri38 v38 z38 100000
+C38 z38 0 160.5p
+I38 z38 0 6u
+S38 z38 0 reset 0 slow
+.meas tran on38 WHEN V(z38)=1.08 RISE=1
+.meas tran off38 WHEN V(z38)=0.56 FALL=1
+.meas tran rh38 WHEN V(z38)=2.16 RISE=1
+.meas tran rl38 WHEN V(z38)=0.54 FALL=1
+.meas tran low38 FIND V(z38) AT=0.9u
+.meas tran high38 FIND V(z38) AT=4.9u
+.meas tran first38 FIND V(z38) AT=1.9u
+.meas tran second38 FIND V(z38) AT=2.9u
+.meas tran stop38 FIND V(z38) AT=5.9u
+V39 v39 0 2.884
+R39 v39 z39 1485
+Ri39 v39 z39 10000
+C39 z39 0 160.5p
+I39 z39 0 -0.3u
+S39 z39 0 reset 0 slow
+.meas tran on39 WHEN V(z39)=1.08 RISE=1
+.meas tran off39 WHEN V(z39)=0.56 FALL=1
+.meas tran rh39 WHEN V(z39)=2.3072 RISE=1
+.meas tran rl39 WHEN V(z39)=0.5768 FALL=1
+.meas tran low39 FIND V(z39) AT=0.9u
+.meas tran high39 FIND V(z39) AT=4.9u
+.meas tran first39 FIND V(z39) AT=1.9u
+.meas tran second39 FIND V(z39) AT=2.9u
+.meas tran stop39 FIND V(z39) AT=5.9u
+V40 v40 0 2.7
+R40 v40 z40 1515
+Ri40 v40 z40 100000
+C40 z40 0 50.5p
+I40 z40 0 6u
+S40 z40 0 reset 0 fast
+.meas tran on40 WHEN V(z40)=1.08 RISE=1
+.meas tran off40 WHEN V(z40)=0.56 FALL=1
+.meas tran rh40 WHEN V(z40)=2.16 RISE=1
+.meas tran rl40 WHEN V(z40)=0.54 FALL=1
+.meas tran low40 FIND V(z40) AT=0.9u
+.meas tran high40 FIND V(z40) AT=4.9u
+.meas tran first40 FIND V(z40) AT=1.9u
+.meas tran second40 FIND V(z40) AT=2.9u
+.meas tran stop40 FIND V(z40) AT=5.9u
+V41 v41 0 2.884
+R41 v41 z41 1515
+Ri41 v41 z41 10000
+C41 z41 0 50.5p
+I41 z41 0 -0.3u
+S41 z41 0 reset 0 fast
+.meas tran on41 WHEN V(z41)=1.08 RISE=1
+.meas tran off41 WHEN V(z41)=0.56 FALL=1
+.meas tran rh41 WHEN V(z41)=2.3072 RISE=1
+.meas tran rl41 WHEN V(z41)=0.5768 FALL=1
+.meas tran low41 FIND V(z41) AT=0.9u
+.meas tran high41 FIND V(z41) AT=4.9u
+.meas tran first41 FIND V(z41) AT=1.9u
+.meas tran second41 FIND V(z41) AT=2.9u
+.meas tran stop41 FIND V(z41) AT=5.9u
+V42 v42 0 2.7
+R42 v42 z42 1515
+Ri42 v42 z42 100000
+C42 z42 0 50.5p
+I42 z42 0 6u
+S42 z42 0 reset 0 slow
+.meas tran on42 WHEN V(z42)=1.08 RISE=1
+.meas tran off42 WHEN V(z42)=0.56 FALL=1
+.meas tran rh42 WHEN V(z42)=2.16 RISE=1
+.meas tran rl42 WHEN V(z42)=0.54 FALL=1
+.meas tran low42 FIND V(z42) AT=0.9u
+.meas tran high42 FIND V(z42) AT=4.9u
+.meas tran first42 FIND V(z42) AT=1.9u
+.meas tran second42 FIND V(z42) AT=2.9u
+.meas tran stop42 FIND V(z42) AT=5.9u
+V43 v43 0 2.884
+R43 v43 z43 1515
+Ri43 v43 z43 10000
+C43 z43 0 50.5p
+I43 z43 0 -0.3u
+S43 z43 0 reset 0 slow
+.meas tran on43 WHEN V(z43)=1.08 RISE=1
+.meas tran off43 WHEN V(z43)=0.56 FALL=1
+.meas tran rh43 WHEN V(z43)=2.3072 RISE=1
+.meas tran rl43 WHEN V(z43)=0.5768 FALL=1
+.meas tran low43 FIND V(z43) AT=0.9u
+.meas tran high43 FIND V(z43) AT=4.9u
+.meas tran first43 FIND V(z43) AT=1.9u
+.meas tran second43 FIND V(z43) AT=2.9u
+.meas tran stop43 FIND V(z43) AT=5.9u
+V44 v44 0 2.7
+R44 v44 z44 1515
+Ri44 v44 z44 100000
+C44 z44 0 160.5p
+I44 z44 0 6u
+S44 z44 0 reset 0 fast
+.meas tran on44 WHEN V(z44)=1.08 RISE=1
+.meas tran off44 WHEN V(z44)=0.56 FALL=1
+.meas tran rh44 WHEN V(z44)=2.16 RISE=1
+.meas tran rl44 WHEN V(z44)=0.54 FALL=1
+.meas tran low44 FIND V(z44) AT=0.9u
+.meas tran high44 FIND V(z44) AT=4.9u
+.meas tran first44 FIND V(z44) AT=1.9u
+.meas tran second44 FIND V(z44) AT=2.9u
+.meas tran stop44 FIND V(z44) AT=5.9u
+V45 v45 0 2.884
+R45 v45 z45 1515
+Ri45 v45 z45 10000
+C45 z45 0 160.5p
+I45 z45 0 -0.3u
+S45 z45 0 reset 0 fast
+.meas tran on45 WHEN V(z45)=1.08 RISE=1
+.meas tran off45 WHEN V(z45)=0.56 FALL=1
+.meas tran rh45 WHEN V(z45)=2.3072 RISE=1
+.meas tran rl45 WHEN V(z45)=0.5768 FALL=1
+.meas tran low45 FIND V(z45) AT=0.9u
+.meas tran high45 FIND V(z45) AT=4.9u
+.meas tran first45 FIND V(z45) AT=1.9u
+.meas tran second45 FIND V(z45) AT=2.9u
+.meas tran stop45 FIND V(z45) AT=5.9u
+V46 v46 0 2.7
+R46 v46 z46 1515
+Ri46 v46 z46 100000
+C46 z46 0 160.5p
+I46 z46 0 6u
+S46 z46 0 reset 0 slow
+.meas tran on46 WHEN V(z46)=1.08 RISE=1
+.meas tran off46 WHEN V(z46)=0.56 FALL=1
+.meas tran rh46 WHEN V(z46)=2.16 RISE=1
+.meas tran rl46 WHEN V(z46)=0.54 FALL=1
+.meas tran low46 FIND V(z46) AT=0.9u
+.meas tran high46 FIND V(z46) AT=4.9u
+.meas tran first46 FIND V(z46) AT=1.9u
+.meas tran second46 FIND V(z46) AT=2.9u
+.meas tran stop46 FIND V(z46) AT=5.9u
+V47 v47 0 2.884
+R47 v47 z47 1515
+Ri47 v47 z47 10000
+C47 z47 0 160.5p
+I47 z47 0 -0.3u
+S47 z47 0 reset 0 slow
+.meas tran on47 WHEN V(z47)=1.08 RISE=1
+.meas tran off47 WHEN V(z47)=0.56 FALL=1
+.meas tran rh47 WHEN V(z47)=2.3072 RISE=1
+.meas tran rl47 WHEN V(z47)=0.5768 FALL=1
+.meas tran low47 FIND V(z47) AT=0.9u
+.meas tran high47 FIND V(z47) AT=4.9u
+.meas tran first47 FIND V(z47) AT=1.9u
+.meas tran second47 FIND V(z47) AT=2.9u
+.meas tran stop47 FIND V(z47) AT=5.9u
+.tran 0 6.3u 0 2n
+.end

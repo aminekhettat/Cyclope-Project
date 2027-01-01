@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;Perte de DVDD avec EN maintenu ou perte de V33;État des autorisations indéterminé;Mesurer les rails réels et l’impédance des onze sorties pendant toute la transition;Ouvert
+F4;GPIO12 ouvert ou bloqué;Autorisation indue ou démarrage impossible;Tester RESETB à J2 et le rappel indépendant par KILL;Ouvert
+F7;Charge supplémentaire sur RESETB;Front de reset retardé;Mesurer le nœud physique sur le module verrouillé aux deux extrêmes de température;Ouvert
+F9;Retour IO ou AV avec RUN armé;Horloge active malgré vidéo isolée;Couper XCLK puis effacer les deux bascules et vérifier avant réarmement;Ouvert
+F18;Confirmation logique assimilée à la haute impédance;Retour de courant non détecté;Contrôler le courant par broche avec charges qualifiées et chronométrer la libération;Ouvert

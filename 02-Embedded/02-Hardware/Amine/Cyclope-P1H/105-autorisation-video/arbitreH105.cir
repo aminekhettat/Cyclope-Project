@@ -1,0 +1,144 @@
+* H105 reset inhibition and contention test, no physical short
+Vio v 0 2.884
+Vsw s 0 PWL(0 0 1u 0 1.001u 1)
+Vkill k 0 PWL(0 0 2u 0 2.001u 1)
+.model clamp SW(Ron=5 Roff=1T Vt=.5)
+.model gpio SW(Ron=65 Roff=1T Vt=.5)
+R0 v z0 1485
+Ri0 v z0 10000
+C0 z0 0 160.5p
+Roe0 z0 0 1.666667Meg
+S0 z0 0 s 0 gpio
+.meas tran initial0 FIND V(z0) AT=0.9u
+.meas tran logiciel0 FIND V(z0) AT=1.9u
+.meas tran materiel0 FIND V(z0) AT=2.9u
+R1 v z1 1485
+Ri1 v z1 100000
+C1 z1 0 160.5p
+Roe1 z1 0 1.666667Meg
+S1 z1 0 s 0 gpio
+.meas tran initial1 FIND V(z1) AT=0.9u
+.meas tran logiciel1 FIND V(z1) AT=1.9u
+.meas tran materiel1 FIND V(z1) AT=2.9u
+R2 v z2 1485
+Ri2 v z2 10000
+C2 z2 0 160.5p
+Roe2 z2 0 1.666667Meg
+S2 z2 0 s 0 gpio
+Sk2 z2 0 k 0 clamp
+.meas tran initial2 FIND V(z2) AT=0.9u
+.meas tran logiciel2 FIND V(z2) AT=1.9u
+.meas tran materiel2 FIND V(z2) AT=2.9u
+R3 v z3 1485
+Ri3 v z3 100000
+C3 z3 0 160.5p
+Roe3 z3 0 1.666667Meg
+S3 z3 0 s 0 gpio
+Sk3 z3 0 k 0 clamp
+.meas tran initial3 FIND V(z3) AT=0.9u
+.meas tran logiciel3 FIND V(z3) AT=1.9u
+.meas tran materiel3 FIND V(z3) AT=2.9u
+R4 v z4 1485
+Ri4 v z4 10000
+C4 z4 0 160.5p
+Roe4 z4 0 1.666667Meg
+.meas tran initial4 FIND V(z4) AT=0.9u
+.meas tran logiciel4 FIND V(z4) AT=1.9u
+.meas tran materiel4 FIND V(z4) AT=2.9u
+R5 v z5 1485
+Ri5 v z5 100000
+C5 z5 0 160.5p
+Roe5 z5 0 1.666667Meg
+.meas tran initial5 FIND V(z5) AT=0.9u
+.meas tran logiciel5 FIND V(z5) AT=1.9u
+.meas tran materiel5 FIND V(z5) AT=2.9u
+R6 v z6 1485
+Ri6 v z6 10000
+C6 z6 0 160.5p
+Roe6 z6 0 1.666667Meg
+Sk6 z6 0 k 0 clamp
+.meas tran initial6 FIND V(z6) AT=0.9u
+.meas tran logiciel6 FIND V(z6) AT=1.9u
+.meas tran materiel6 FIND V(z6) AT=2.9u
+R7 v z7 1485
+Ri7 v z7 100000
+C7 z7 0 160.5p
+Roe7 z7 0 1.666667Meg
+Sk7 z7 0 k 0 clamp
+.meas tran initial7 FIND V(z7) AT=0.9u
+.meas tran logiciel7 FIND V(z7) AT=1.9u
+.meas tran materiel7 FIND V(z7) AT=2.9u
+R8 v z8 1485
+Ri8 v z8 10000
+C8 z8 0 160.5p
+Roe8 z8 0 1.666667Meg
+Rd8 z8 0 65
+.meas tran initial8 FIND V(z8) AT=0.9u
+.meas tran logiciel8 FIND V(z8) AT=1.9u
+.meas tran materiel8 FIND V(z8) AT=2.9u
+R9 v z9 1485
+Ri9 v z9 100000
+C9 z9 0 160.5p
+Roe9 z9 0 1.666667Meg
+Rd9 z9 0 65
+.meas tran initial9 FIND V(z9) AT=0.9u
+.meas tran logiciel9 FIND V(z9) AT=1.9u
+.meas tran materiel9 FIND V(z9) AT=2.9u
+R10 v z10 1485
+Ri10 v z10 10000
+C10 z10 0 160.5p
+Roe10 z10 0 1.666667Meg
+Rd10 z10 0 65
+Sk10 z10 0 k 0 clamp
+.meas tran initial10 FIND V(z10) AT=0.9u
+.meas tran logiciel10 FIND V(z10) AT=1.9u
+.meas tran materiel10 FIND V(z10) AT=2.9u
+R11 v z11 1485
+Ri11 v z11 100000
+C11 z11 0 160.5p
+Roe11 z11 0 1.666667Meg
+Rd11 z11 0 65
+Sk11 z11 0 k 0 clamp
+.meas tran initial11 FIND V(z11) AT=0.9u
+.meas tran logiciel11 FIND V(z11) AT=1.9u
+.meas tran materiel11 FIND V(z11) AT=2.9u
+R12 v z12 1485
+Ri12 v z12 10000
+C12 z12 0 160.5p
+Roe12 z12 0 1.666667Meg
+S12 z12 0 s 0 gpio
+Rf12 v z12 100
+.meas tran initial12 FIND V(z12) AT=0.9u
+.meas tran logiciel12 FIND V(z12) AT=1.9u
+.meas tran materiel12 FIND V(z12) AT=2.9u
+R13 v z13 1485
+Ri13 v z13 100000
+C13 z13 0 160.5p
+Roe13 z13 0 1.666667Meg
+S13 z13 0 s 0 gpio
+Rf13 v z13 100
+.meas tran initial13 FIND V(z13) AT=0.9u
+.meas tran logiciel13 FIND V(z13) AT=1.9u
+.meas tran materiel13 FIND V(z13) AT=2.9u
+R14 v z14 1485
+Ri14 v z14 10000
+C14 z14 0 160.5p
+Roe14 z14 0 1.666667Meg
+S14 z14 0 s 0 gpio
+Rf14 v z14 100
+Sk14 z14 0 k 0 clamp
+.meas tran initial14 FIND V(z14) AT=0.9u
+.meas tran logiciel14 FIND V(z14) AT=1.9u
+.meas tran materiel14 FIND V(z14) AT=2.9u
+R15 v z15 1485
+Ri15 v z15 100000
+C15 z15 0 160.5p
+Roe15 z15 0 1.666667Meg
+S15 z15 0 s 0 gpio
+Rf15 v z15 100
+Sk15 z15 0 k 0 clamp
+.meas tran initial15 FIND V(z15) AT=0.9u
+.meas tran logiciel15 FIND V(z15) AT=1.9u
+.meas tran materiel15 FIND V(z15) AT=2.9u
+.tran 0 3u 0 1n
+.end

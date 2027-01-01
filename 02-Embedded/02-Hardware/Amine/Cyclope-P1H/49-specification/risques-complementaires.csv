@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H105-1;F3;105-autorisation-video/AMDEC.csv;Perte de DVDD avec EN maintenu ou perte de V33;Ouvert
+H105-2;F4;105-autorisation-video/AMDEC.csv;GPIO12 ouvert ou bloqué;Ouvert
+H105-3;F7;105-autorisation-video/AMDEC.csv;Charge supplémentaire sur RESETB;Ouvert
+H105-4;F9;105-autorisation-video/AMDEC.csv;Retour IO ou AV avec RUN armé;Ouvert
+H105-5;F18;105-autorisation-video/AMDEC.csv;Confirmation logique assimilée à la haute impédance;Ouvert
 H104-1;F3;104-octet/AMDEC.csv;DOVDD absent ou en rampe;Ouvert
 H104-2;F4;104-octet/AMDEC.csv;PWDN coincé bas;Ouvert
 H104-3;F7;104-octet/AMDEC.csv;Îlot thermique de comparaison simplifié;Ouvert

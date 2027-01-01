@@ -1,0 +1,298 @@
+* H105 RESETB as OE. Latched GPIO12 command at 7us for a fault starting at 5us.
+.subckt unit run clk rst pwd v av en kill params: test=0 action=0
+.param corner=if(mod(test,2),7,0) modified=0
+.param event=floor(mod(test,6)/2) partial=if(test>=12,1,0)
+.param rp=1515 rg=1000
+* D-type Schmitt and dual logic-level NMOS. HCS74 on V33, clock on DOVDD.
+.param vv=if(mod(corner,2),2.884,2.716)
+.param ri=if(mod(floor(corner/2),2),10k,100k)
+.param slow=if(corner>=4,1,0)
+.param rout=if(slow,180,60)
+.param gpio=if(slow,65,20)
+.param hi=if(slow,2.32,1.37)
+.param lo=if(slow,.69,1.24)
+.param cp=if(slow,150p,40p)
+.param cg=if(slow,60p,15p)
+.model input SW(Ron=1 Roff=1T Vt={(hi+lo)/2} Vh={(hi-lo)/2})
+.model pin SW(Ron={gpio} Roff=1T Vt=.5)
+Vone one 0 1
+S1 one ena en 0 input
+S2 one arm go 0 input
+R1 ena 0 100k
+R2 arm 0 100k
+* A = IO AND AV, B = A AND EN, active-low asynchronous clear.
+Sio one okio v 0 input
+Sav one okav av 0 input
+Rio okio 0 100k
+Rav okav 0 100k
+Bboth both 0 V=V(okio)*V(okav)
+Bclear clear 0 V=1-if(modified,delay(V(both),72n)*delay(V(ena),36n),V(ena))
+Afirst one 0 arm 0 clear inv aq 0 DFLOP Vhigh=1 Td=40n
+Asecond aq 0 arm 0 clear nq bq 0 DFLOP Vhigh=1 Td=40n
+Bkill q 0 V=V(nq)*3.3
+Rk q kill {if(slow,135,35)}
+Ck kill 0 10p
+Brun r 0 V=V(aq)*3.3
+Rr r run {if(slow,135,35)}
+Crun run 0 10p
+* GPIO11 held high as challenge, 1G08
+Bclock cl 0 V=if(V(run)>if(slow,.8,2),V(v),0)
+Rclk cl clk {gpio}
+Cclk clk 0 {cp}
+* RESETB pull-down and PWDN isolation, body tied to source
+.model mini NMOS(Level=1 Vto={if(slow,.95,.45)} Kp={if(slow,.65,1.2)} Rs=.25 Rd=.25 Is=1p)
+M1 rst kill 0 0 mini W=1u L=1u
+Rg run gate {rg}
+M2 pwd gate p p mini W=1u L=1u
+Cgs1 kill 0 19p
+Cgd1 kill rst 2.3p
+Cds1 rst 0 3.1p
+Cgs2 gate p 19p
+Cgd2 gate pwd 2.3p
+Cds2 pwd p 3.1p
+R153 en 0 4747
+R163 go 0 4747
+Cen en 0 {cg}
+Cgo go 0 {cg}
+Rrst v rst 1515
+Rri v rst {ri}
+Cr rst 0 {cp+10.5p}
+Roe rst 0 1.666667Meg
+Rpwd v pwd {rp}
+Rpi pwd 0 {ri}
+Cp pwd 0 {cp}
+Cpin p 0 15p
+Rpin p 0 100Meg
+S12 rst 0 g12 0 pin
+S13 p 0 g13 0 pin
+
+.param target=if(test>=18,.95,if(partial,2.55,0))
+.param endio=if(event==0,target,vv)
+.param endav=if(event==1,target,vv)
+.param enden=if(event==2,0,3.3)
+Vdd v 0 PWL(0 {vv} 5u {vv} 15u {endio} 22u {endio} 32u {vv})
+Van av 0 PWL(0 {vv} 5u {vv} 15u {endav} 22u {endav} 32u {vv})
+Ven en 0 PWL(0 0 .1u 0 .11u 3.3 5u 3.3 5.01u {enden} 32u {enden} 32.01u 3.3)
+Vgo go 0 PWL(0 0 .4u 0 .405u 3.3 1u 3.3 1.005u 0 2u 0 2.005u 3.3 34u 3.3 34.005u 0 35u 0 35.005u 3.3 36u 3.3 36.005u 0 37u 0 37.005u 3.3)
+V12 g12 0 PWL(0 0 7u 0 7.001u {action})
+V13 g13 0 1
+
+ .ends unit
+X0 r0 c0 z0 p0 v0 a0 e0 k0 unit test=0 action=0
+.meas tran init0 FIND V(z0) AT=4u
+.meas tran rst0 FIND V(z0) AT=20u
+.meas tran run0 FIND V(r0) AT=20u
+.meas tran retour0 FIND V(z0) AT=33u
+.meas tran clock0 FIND V(c0) AT=33u
+.meas tran arm0 FIND V(r0) AT=33u
+.meas tran apres0 FIND V(z0) AT=38u
+.save V(r0) V(z0) V(c0)
+X1 r1 c1 z1 p1 v1 a1 e1 k1 unit test=0 action=1
+.meas tran init1 FIND V(z1) AT=4u
+.meas tran rst1 FIND V(z1) AT=20u
+.meas tran run1 FIND V(r1) AT=20u
+.meas tran retour1 FIND V(z1) AT=33u
+.meas tran clock1 FIND V(c1) AT=33u
+.meas tran arm1 FIND V(r1) AT=33u
+.meas tran apres1 FIND V(z1) AT=38u
+.save V(r1) V(z1) V(c1)
+X2 r2 c2 z2 p2 v2 a2 e2 k2 unit test=1 action=0
+.meas tran init2 FIND V(z2) AT=4u
+.meas tran rst2 FIND V(z2) AT=20u
+.meas tran run2 FIND V(r2) AT=20u
+.meas tran retour2 FIND V(z2) AT=33u
+.meas tran clock2 FIND V(c2) AT=33u
+.meas tran arm2 FIND V(r2) AT=33u
+.meas tran apres2 FIND V(z2) AT=38u
+.save V(r2) V(z2) V(c2)
+X3 r3 c3 z3 p3 v3 a3 e3 k3 unit test=1 action=1
+.meas tran init3 FIND V(z3) AT=4u
+.meas tran rst3 FIND V(z3) AT=20u
+.meas tran run3 FIND V(r3) AT=20u
+.meas tran retour3 FIND V(z3) AT=33u
+.meas tran clock3 FIND V(c3) AT=33u
+.meas tran arm3 FIND V(r3) AT=33u
+.meas tran apres3 FIND V(z3) AT=38u
+.save V(r3) V(z3) V(c3)
+X4 r4 c4 z4 p4 v4 a4 e4 k4 unit test=2 action=0
+.meas tran init4 FIND V(z4) AT=4u
+.meas tran rst4 FIND V(z4) AT=20u
+.meas tran run4 FIND V(r4) AT=20u
+.meas tran retour4 FIND V(z4) AT=33u
+.meas tran clock4 FIND V(c4) AT=33u
+.meas tran arm4 FIND V(r4) AT=33u
+.meas tran apres4 FIND V(z4) AT=38u
+.save V(r4) V(z4) V(c4)
+X5 r5 c5 z5 p5 v5 a5 e5 k5 unit test=2 action=1
+.meas tran init5 FIND V(z5) AT=4u
+.meas tran rst5 FIND V(z5) AT=20u
+.meas tran run5 FIND V(r5) AT=20u
+.meas tran retour5 FIND V(z5) AT=33u
+.meas tran clock5 FIND V(c5) AT=33u
+.meas tran arm5 FIND V(r5) AT=33u
+.meas tran apres5 FIND V(z5) AT=38u
+.save V(r5) V(z5) V(c5)
+X6 r6 c6 z6 p6 v6 a6 e6 k6 unit test=3 action=0
+.meas tran init6 FIND V(z6) AT=4u
+.meas tran rst6 FIND V(z6) AT=20u
+.meas tran run6 FIND V(r6) AT=20u
+.meas tran retour6 FIND V(z6) AT=33u
+.meas tran clock6 FIND V(c6) AT=33u
+.meas tran arm6 FIND V(r6) AT=33u
+.meas tran apres6 FIND V(z6) AT=38u
+.save V(r6) V(z6) V(c6)
+X7 r7 c7 z7 p7 v7 a7 e7 k7 unit test=3 action=1
+.meas tran init7 FIND V(z7) AT=4u
+.meas tran rst7 FIND V(z7) AT=20u
+.meas tran run7 FIND V(r7) AT=20u
+.meas tran retour7 FIND V(z7) AT=33u
+.meas tran clock7 FIND V(c7) AT=33u
+.meas tran arm7 FIND V(r7) AT=33u
+.meas tran apres7 FIND V(z7) AT=38u
+.save V(r7) V(z7) V(c7)
+X8 r8 c8 z8 p8 v8 a8 e8 k8 unit test=4 action=0
+.meas tran init8 FIND V(z8) AT=4u
+.meas tran rst8 FIND V(z8) AT=20u
+.meas tran run8 FIND V(r8) AT=20u
+.meas tran retour8 FIND V(z8) AT=33u
+.meas tran clock8 FIND V(c8) AT=33u
+.meas tran arm8 FIND V(r8) AT=33u
+.meas tran apres8 FIND V(z8) AT=38u
+.save V(r8) V(z8) V(c8)
+X9 r9 c9 z9 p9 v9 a9 e9 k9 unit test=4 action=1
+.meas tran init9 FIND V(z9) AT=4u
+.meas tran rst9 FIND V(z9) AT=20u
+.meas tran run9 FIND V(r9) AT=20u
+.meas tran retour9 FIND V(z9) AT=33u
+.meas tran clock9 FIND V(c9) AT=33u
+.meas tran arm9 FIND V(r9) AT=33u
+.meas tran apres9 FIND V(z9) AT=38u
+.save V(r9) V(z9) V(c9)
+X10 r10 c10 z10 p10 v10 a10 e10 k10 unit test=5 action=0
+.meas tran init10 FIND V(z10) AT=4u
+.meas tran rst10 FIND V(z10) AT=20u
+.meas tran run10 FIND V(r10) AT=20u
+.meas tran retour10 FIND V(z10) AT=33u
+.meas tran clock10 FIND V(c10) AT=33u
+.meas tran arm10 FIND V(r10) AT=33u
+.meas tran apres10 FIND V(z10) AT=38u
+.save V(r10) V(z10) V(c10)
+X11 r11 c11 z11 p11 v11 a11 e11 k11 unit test=5 action=1
+.meas tran init11 FIND V(z11) AT=4u
+.meas tran rst11 FIND V(z11) AT=20u
+.meas tran run11 FIND V(r11) AT=20u
+.meas tran retour11 FIND V(z11) AT=33u
+.meas tran clock11 FIND V(c11) AT=33u
+.meas tran arm11 FIND V(r11) AT=33u
+.meas tran apres11 FIND V(z11) AT=38u
+.save V(r11) V(z11) V(c11)
+X12 r12 c12 z12 p12 v12 a12 e12 k12 unit test=12 action=0
+.meas tran init12 FIND V(z12) AT=4u
+.meas tran rst12 FIND V(z12) AT=20u
+.meas tran run12 FIND V(r12) AT=20u
+.meas tran retour12 FIND V(z12) AT=33u
+.meas tran clock12 FIND V(c12) AT=33u
+.meas tran arm12 FIND V(r12) AT=33u
+.meas tran apres12 FIND V(z12) AT=38u
+.save V(r12) V(z12) V(c12)
+X13 r13 c13 z13 p13 v13 a13 e13 k13 unit test=12 action=1
+.meas tran init13 FIND V(z13) AT=4u
+.meas tran rst13 FIND V(z13) AT=20u
+.meas tran run13 FIND V(r13) AT=20u
+.meas tran retour13 FIND V(z13) AT=33u
+.meas tran clock13 FIND V(c13) AT=33u
+.meas tran arm13 FIND V(r13) AT=33u
+.meas tran apres13 FIND V(z13) AT=38u
+.save V(r13) V(z13) V(c13)
+X14 r14 c14 z14 p14 v14 a14 e14 k14 unit test=13 action=0
+.meas tran init14 FIND V(z14) AT=4u
+.meas tran rst14 FIND V(z14) AT=20u
+.meas tran run14 FIND V(r14) AT=20u
+.meas tran retour14 FIND V(z14) AT=33u
+.meas tran clock14 FIND V(c14) AT=33u
+.meas tran arm14 FIND V(r14) AT=33u
+.meas tran apres14 FIND V(z14) AT=38u
+.save V(r14) V(z14) V(c14)
+X15 r15 c15 z15 p15 v15 a15 e15 k15 unit test=13 action=1
+.meas tran init15 FIND V(z15) AT=4u
+.meas tran rst15 FIND V(z15) AT=20u
+.meas tran run15 FIND V(r15) AT=20u
+.meas tran retour15 FIND V(z15) AT=33u
+.meas tran clock15 FIND V(c15) AT=33u
+.meas tran arm15 FIND V(r15) AT=33u
+.meas tran apres15 FIND V(z15) AT=38u
+.save V(r15) V(z15) V(c15)
+X16 r16 c16 z16 p16 v16 a16 e16 k16 unit test=14 action=0
+.meas tran init16 FIND V(z16) AT=4u
+.meas tran rst16 FIND V(z16) AT=20u
+.meas tran run16 FIND V(r16) AT=20u
+.meas tran retour16 FIND V(z16) AT=33u
+.meas tran clock16 FIND V(c16) AT=33u
+.meas tran arm16 FIND V(r16) AT=33u
+.meas tran apres16 FIND V(z16) AT=38u
+.save V(r16) V(z16) V(c16)
+X17 r17 c17 z17 p17 v17 a17 e17 k17 unit test=14 action=1
+.meas tran init17 FIND V(z17) AT=4u
+.meas tran rst17 FIND V(z17) AT=20u
+.meas tran run17 FIND V(r17) AT=20u
+.meas tran retour17 FIND V(z17) AT=33u
+.meas tran clock17 FIND V(c17) AT=33u
+.meas tran arm17 FIND V(r17) AT=33u
+.meas tran apres17 FIND V(z17) AT=38u
+.save V(r17) V(z17) V(c17)
+X18 r18 c18 z18 p18 v18 a18 e18 k18 unit test=15 action=0
+.meas tran init18 FIND V(z18) AT=4u
+.meas tran rst18 FIND V(z18) AT=20u
+.meas tran run18 FIND V(r18) AT=20u
+.meas tran retour18 FIND V(z18) AT=33u
+.meas tran clock18 FIND V(c18) AT=33u
+.meas tran arm18 FIND V(r18) AT=33u
+.meas tran apres18 FIND V(z18) AT=38u
+.save V(r18) V(z18) V(c18)
+X19 r19 c19 z19 p19 v19 a19 e19 k19 unit test=15 action=1
+.meas tran init19 FIND V(z19) AT=4u
+.meas tran rst19 FIND V(z19) AT=20u
+.meas tran run19 FIND V(r19) AT=20u
+.meas tran retour19 FIND V(z19) AT=33u
+.meas tran clock19 FIND V(c19) AT=33u
+.meas tran arm19 FIND V(r19) AT=33u
+.meas tran apres19 FIND V(z19) AT=38u
+.save V(r19) V(z19) V(c19)
+X20 r20 c20 z20 p20 v20 a20 e20 k20 unit test=18 action=0
+.meas tran init20 FIND V(z20) AT=4u
+.meas tran rst20 FIND V(z20) AT=20u
+.meas tran run20 FIND V(r20) AT=20u
+.meas tran retour20 FIND V(z20) AT=33u
+.meas tran clock20 FIND V(c20) AT=33u
+.meas tran arm20 FIND V(r20) AT=33u
+.meas tran apres20 FIND V(z20) AT=38u
+.save V(r20) V(z20) V(c20)
+X21 r21 c21 z21 p21 v21 a21 e21 k21 unit test=18 action=1
+.meas tran init21 FIND V(z21) AT=4u
+.meas tran rst21 FIND V(z21) AT=20u
+.meas tran run21 FIND V(r21) AT=20u
+.meas tran retour21 FIND V(z21) AT=33u
+.meas tran clock21 FIND V(c21) AT=33u
+.meas tran arm21 FIND V(r21) AT=33u
+.meas tran apres21 FIND V(z21) AT=38u
+.save V(r21) V(z21) V(c21)
+X22 r22 c22 z22 p22 v22 a22 e22 k22 unit test=19 action=0
+.meas tran init22 FIND V(z22) AT=4u
+.meas tran rst22 FIND V(z22) AT=20u
+.meas tran run22 FIND V(r22) AT=20u
+.meas tran retour22 FIND V(z22) AT=33u
+.meas tran clock22 FIND V(c22) AT=33u
+.meas tran arm22 FIND V(r22) AT=33u
+.meas tran apres22 FIND V(z22) AT=38u
+.save V(r22) V(z22) V(c22)
+X23 r23 c23 z23 p23 v23 a23 e23 k23 unit test=19 action=1
+.meas tran init23 FIND V(z23) AT=4u
+.meas tran rst23 FIND V(z23) AT=20u
+.meas tran run23 FIND V(r23) AT=20u
+.meas tran retour23 FIND V(z23) AT=33u
+.meas tran clock23 FIND V(c23) AT=33u
+.meas tran arm23 FIND V(r23) AT=33u
+.meas tran apres23 FIND V(z23) AT=38u
+.save V(r23) V(z23) V(c23)
+.tran 0 39u 0 10n
+.end

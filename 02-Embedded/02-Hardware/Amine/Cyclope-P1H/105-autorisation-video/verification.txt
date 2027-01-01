@@ -1,0 +1,6 @@
+RUN [('avance_ns', 2077.082, 2355.071), ('apres_GPIO12_ns', 1053.421, 1057.145), ('apres_reset_bas_ns', 1036.059, 1055.325), ('RESET_bas', 0.035705, 0.138042), ('RESET_haut', 2.69945, 2.884)]
+Q2 [('avance_ns', 1077.095, 1355.077), ('apres_GPIO12_ns', 1053.439, 1057.32), ('apres_reset_bas_ns', 1036.078, 1055.5), ('RESET_bas', 0.035705, 0.138042), ('RESET_haut', 2.69945, 2.884)]
+RESETB [('avance_ns', 74.423, 265.825), ('apres_GPIO12_ns', 50.122, 67.108), ('apres_reset_bas_ns', 47.533, 48.381), ('RESET_bas', 0.035587, 0.138061), ('RESET_haut', 2.69009, 2.884395)]
+0 OE bas, XCLK haut au retour, OE haut après deux fronts 2 10 12
+1 OE bas, XCLK haut au retour, OE haut après deux fronts 12 10 0
+Cas inhibés, courant maximal 12 29.5904
