@@ -52,4 +52,10 @@ for carte in ('H227','A','B','C'):
    lot=[v for v in f if (v['Carte'],v['Fab'],v['Net'])==(carte,fab,net)]
    assert len({v['Phase'] for v in lot})==4 and sum(float(v['Duree_ms']) for v in lot)==200
    assert all(abs(float(v['Aller_mV'])+float(v['Retour_mV'])-float(v['Somme_mV']))<2e-8 for v in lot)
+d=lire('../236-marge-io/Decouplage')
+assert len(d)==44 and len({(t['Fab'],t['Fraction'],t['Point']) for t in d})==44
+assert all(float(t['Garde_uV'])<0 for t in d if t['Point']=='bas')
+b=lire('../236-marge-io/CaptureJ-bref')
+assert len(b)==2 and all(abs(float(t['Ecart_uV']))<5 for t in b)
+assert sum(t['Phase']=='bref' for t in lire('../236-marge-io/CaptureJ-partiel'))==6
 print('Contrôles H230 à H238 terminés')

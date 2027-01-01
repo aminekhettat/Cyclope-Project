@@ -17,3 +17,20 @@ Les [croisements à 1 mΩ près](Seuils.csv) montrent, avec 20 mΩ par branche �
 Sous jetable.py à priorité basse, utiliser `python3 cpu.py bilan python3 marge.py`, puis `python3 cpu.py seuils python3 seuils.py` et `python3 cpu.py banc python3 banc.py`. Le premier essai s’est arrêté sur la garde logique de H174. Le solveur point.py restitue sa valeur négative et contrôle l’équilibre, la marge SYS, le WROOM et l’entrée de l’ALDO. Les quatre points de référence reproduisent les états H174 et les minima dynamiques H229. Les pas de 1/12 et 1/24 ns concordent à moins de 1 µV. Les hypothèses de résistance de U151 restent celles de [H221](../221-commutation/README.md).
 
 [Capture J](CaptureJ.cir) et [Capture P](CaptureP.cir) représentent le cas sans TX à 175 mΩ et 20 mΩ par branche. Les températures sont intégrées aux résistances. Le modèle ne simule ni la régulation interne de l’AXP ni les transitoires inductifs. Le lot `python3 ../174-horloge/lancer.py CaptureJ CaptureP` est à exécuter une seule fois. Vérifier la fin et les empreintes des journaux avant `python3 cpu.py verification python3 verifier.py`. Aucune validation LTspice revendiquée sans ces journaux.
+
+## Contrôle intermédiaire du découplage
+
+Le [premier acquittement J](CaptureJ-partiel.csv) suffit à constater que le modèle LTspice passe sous la cible de 2,705 V. Entre 5 et 7 µs, 16 128 points donnent un minimum de **2,701185 V** à la caméra et de 2,704269 V sur U161. La caméra reste à cet instant 1,185 mV au-dessus de 2,700 V. La fenêtre ne couvre ni l’acquittement long ni le maintien. Le résultat est provisoire.
+
+Le premier rapprochement donnait une différence de 363,21 µV. Les bancs LTspice utilisent 1 µF et six fois 100 nF, alors que le calcul de pire cas divise ces sept capacités par deux. Les 47 pF de ligne restent identiques. En conservant les deux bancs originaux et en rejouant le RC à capacité nominale, [l’écart tombe à 1,20 µV](CaptureJ-bref.csv) pour les deux pas. Le seuil de comparaison reste 5 µV. Le contrôle final compare séparément les six minima au nominal.
+
+| Cuivre | Capacité effective | Min IO sur 35 µs, RC | Min logique sur 35 µs, RC |
+|---|---:|---:|---:|
+| J | 50 % | 2,700777 V | 2,703810 V |
+| J | 100 % | 2,700915 V | 2,704008 V |
+| P | 50 % | 2,703123 V | 2,706161 V |
+| P | 100 % | 2,703254 V | 2,706340 V |
+
+Passer de 50 à 100 % récupère 139 µV en J et 131 µV en P à la caméra. Le déficit dépasse encore 1,74 mV dans le meilleur de ces quatre cas. Conserver la priorité à la résistance série et aux retours. Ces résultats ne justifient aucun ajout de capacité à eux seuls.
+
+Rejouer les [44 valeurs RC](Decouplage.csv) par `python3 cpu.py decouplage python3 nominal.py`. Pendant un calcul, `python3 cpu.py lecture python3 intermediaire.py /chemin/vers/CaptureJ.raw` lit les fenêtres terminées après contrôle du circuit et du pas. `python3 cpu.py bref-J python3 croiser.py J` vérifie le minimum sur l’acquittement bref. Les fenêtres sont semi-ouvertes. Le contrôle final sur journaux reste requis et la simulation à capacité nominale ne valide pas directement le coin à 50 %.

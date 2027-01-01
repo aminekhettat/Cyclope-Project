@@ -44,3 +44,7 @@ L’[ancienne maquette X5.5](../81-prise/README.md) à 105,5 × 30 × 17 mm dép
 Le [registre](Registre.csv) consolide 239 observations historiques ouvertes dont 125 F3, avec recouvrements entre variantes. Les priorités d’arbitrage portent sur la surveillance aval et la tenue du cœur. Les données fournisseur et pesées manquent avant de pouvoir statuer sur la nappe et le plafond de masse. Ne pas lancer une nouvelle série de variantes sans élément discriminant.
 
 Sous jetable.py à priorité basse, utiliser `python3 cpu.py budgets python3 budgets.py`, `python3 cpu.py registre python3 registre.py` puis `python3 cpu.py controle python3 controle.py`. [Journal CPU](ChargeCPU.csv). Le calcul [Masse H175](../175-nappe/README.md) n’a pas finalisé son journal à la rédaction. Conserver ses traces et ne pas l’interrompre sans l’autorisation demandée.
+
+### Décision après H238 et premier acquittement H236
+
+Conserver H227. Les [comparaisons à chaud](../238-druid/Comparaison.csv) ne justifient aucun remplacement. Le [premier acquittement simulé](../236-marge-io/CaptureJ-bref.csv) confirme un déficit de 3,815 mV au regard de la garde interne au nominal dans J. Le [balayage RC](../236-marge-io/Decouplage.csv) exclut de compter sur le seul rétablissement de la capacité nominale pour tenir cette garde. La comparaison LTspice des six minima sur la séquence complète reste ouverte.

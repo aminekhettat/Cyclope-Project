@@ -19,10 +19,11 @@ for fab in ('J','P'):
  assert 'Total elapsed time:' in text
  minima={u:float(a) for u,a in re.findall(r'^io_(bas|u\d+): .*?=([0-9.]+)',text,re.M)}
  assert len(minima)==6
- t,=[r for r in tests if r['Fab']==fab and r['TX']=='0' and r['Div']=='24']
- for label,key in [('bas','IO'),(min((u for u in minima if u!='bas'),key=minima.get),'logique')]:
+ ref={r["Point"]:float(r["Garde_uV"]) for r in read("Decouplage") if r["Fab"]==fab and r["Fraction"]=="1.0" and r["SHA256_cir"]==text.splitlines()[0]}
+ assert len(ref)==11
+ for label in minima:
   lt=(minima[label]-2.705)*1e6
-  rc=float(t['Garde_'+key+'_uV'])
+  rc=ref[label]
   print(fab,label,lt,rc,lt-rc)
   assert abs(lt-rc)<5
   rows.append([fab,label,minima[label],lt,rc,lt-rc])

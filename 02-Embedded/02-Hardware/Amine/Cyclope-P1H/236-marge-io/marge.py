@@ -56,13 +56,14 @@ def configuration(fab,tx):
   elif name=='IaU161':s[4]=str((a['U161']-rr)*1000/24/3)
   elif name=='I95':s[4]=str(2*rr)
  return high
-def simulation(sw,flex,div,total=None):
+def simulation(sw,flex,div,total=None,complet=False,scale=.5):
  for s in rc.lines:
   if s[0] in ('Rflex','Rret'):s[3]=str(flex*m.kf*.001)
  r=m.new['AL1','io']*m.k
  rs=r+sw*.001 if total is None else total*.001
  assert rs>0
- v=rc.sim(rs,1/div,.5,1000/24)
+ v=rc.sim(rs,1/div,scale,1000/24)
+ if complet:return v
  return [(v[4]-2.705)*1e6,(min(v[5:10])-2.705)*1e6,(v[10]-2.705)*1e6]
 if __name__=="__main__":
  rows=[];loss=[]
