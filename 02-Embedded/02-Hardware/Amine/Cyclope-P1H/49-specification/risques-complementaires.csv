@@ -1,4 +1,11 @@
 Repère;Fonction;Source;Mode;État
+H84-1;F1;84-vbus-axp/AMDEC.csv;VBUS_GOOD assimilé à une autorisation USB;Bloquant
+H84-2;F2;84-vbus-axp/AMDEC.csv;Retrait de la protection externe sur la foi du seuil interne 7 V;Bloquant
+H84-3;F5;84-vbus-axp/AMDEC.csv;Entrée TS exclue du chargeur par le profil usine;Bloquant
+H84-4;F7;84-vbus-axp/AMDEC.csv;Réinsertion USB interprétée comme commande de marche;Ouvert
+H84-5;F8;84-vbus-axp/AMDEC.csv;Ancienne interruption de terminaison ou état de limitation pris pour une charge complète;Ouvert
+H84-6;F9;84-vbus-axp/AMDEC.csv;Temps de précharge présumé à partir du texte;Bloquant
+H84-7;F18;84-vbus-axp/AMDEC.csv;Lecture I2C partielle ou ADC non actualisé;Ouvert
 H83-1;F1;83-ovp/AMDEC.csv;Ouverture des 316 ohms du pont de fenêtre;Bloquant
 H83-2;F2;83-ovp/AMDEC.csv;Sorties directes sur EN pendant un front rapide;Écartée
 H83-3;F7;83-ovp/AMDEC.csv;EN sous le seuil de réinitialisation pendant une anomalie USB;Bloquant

@@ -1,0 +1,115 @@
+* AXP2101 compliance: imposed input load after ramp. No active current limit.
+V0 src0 0 4.75
+Rw0 src0 port0 0.15
+Iaux0 port0 0 1.5m
+Rpass0 port0 ax0 0.045
+C0 ax0 0 10u
+I0 ax0 0 PWL(0m 0m 0.999m 0m 1m 30m 1.999m 30m 2m 100m 2.999m 100m 3m 320m 3.999m 320m 4m 440m 4.999m 440m 5m 500m 5.999m 500m 6m 900m 6.999m 900m 7m 1500m 7.999m 1500m 8m 30m 8.999m 30m)
+.meas tran p0t1 FIND V(ax0) AT=1.9m
+.meas tran p0t2 FIND V(ax0) AT=2.9m
+.meas tran p0t3 FIND V(ax0) AT=3.9m
+.meas tran p0t4 FIND V(ax0) AT=4.9m
+.meas tran p0t5 FIND V(ax0) AT=5.9m
+.meas tran p0t6 FIND V(ax0) AT=6.9m
+.meas tran p0t7 FIND V(ax0) AT=7.9m
+.meas tran p0t8 FIND V(ax0) AT=8.9m
+V1 src1 0 4.75
+Rw1 src1 port1 0.15
+Iaux1 port1 0 1.5m
+Rpass1 port1 ax1 0.18
+C1 ax1 0 10u
+I1 ax1 0 PWL(0m 0m 0.999m 0m 1m 30m 1.999m 30m 2m 100m 2.999m 100m 3m 320m 3.999m 320m 4m 440m 4.999m 440m 5m 500m 5.999m 500m 6m 900m 6.999m 900m 7m 1500m 7.999m 1500m 8m 30m 8.999m 30m)
+.meas tran p1t1 FIND V(ax1) AT=1.9m
+.meas tran p1t2 FIND V(ax1) AT=2.9m
+.meas tran p1t3 FIND V(ax1) AT=3.9m
+.meas tran p1t4 FIND V(ax1) AT=4.9m
+.meas tran p1t5 FIND V(ax1) AT=5.9m
+.meas tran p1t6 FIND V(ax1) AT=6.9m
+.meas tran p1t7 FIND V(ax1) AT=7.9m
+.meas tran p1t8 FIND V(ax1) AT=8.9m
+V2 src2 0 4.75
+Rw2 src2 port2 0.55
+Iaux2 port2 0 1.5m
+Rpass2 port2 ax2 0.045
+C2 ax2 0 10u
+I2 ax2 0 PWL(0m 0m 0.999m 0m 1m 30m 1.999m 30m 2m 100m 2.999m 100m 3m 320m 3.999m 320m 4m 440m 4.999m 440m 5m 500m 5.999m 500m 6m 900m 6.999m 900m 7m 1500m 7.999m 1500m 8m 30m 8.999m 30m)
+.meas tran p2t1 FIND V(ax2) AT=1.9m
+.meas tran p2t2 FIND V(ax2) AT=2.9m
+.meas tran p2t3 FIND V(ax2) AT=3.9m
+.meas tran p2t4 FIND V(ax2) AT=4.9m
+.meas tran p2t5 FIND V(ax2) AT=5.9m
+.meas tran p2t6 FIND V(ax2) AT=6.9m
+.meas tran p2t7 FIND V(ax2) AT=7.9m
+.meas tran p2t8 FIND V(ax2) AT=8.9m
+V3 src3 0 4.75
+Rw3 src3 port3 0.55
+Iaux3 port3 0 1.5m
+Rpass3 port3 ax3 0.18
+C3 ax3 0 10u
+I3 ax3 0 PWL(0m 0m 0.999m 0m 1m 30m 1.999m 30m 2m 100m 2.999m 100m 3m 320m 3.999m 320m 4m 440m 4.999m 440m 5m 500m 5.999m 500m 6m 900m 6.999m 900m 7m 1500m 7.999m 1500m 8m 30m 8.999m 30m)
+.meas tran p3t1 FIND V(ax3) AT=1.9m
+.meas tran p3t2 FIND V(ax3) AT=2.9m
+.meas tran p3t3 FIND V(ax3) AT=3.9m
+.meas tran p3t4 FIND V(ax3) AT=4.9m
+.meas tran p3t5 FIND V(ax3) AT=5.9m
+.meas tran p3t6 FIND V(ax3) AT=6.9m
+.meas tran p3t7 FIND V(ax3) AT=7.9m
+.meas tran p3t8 FIND V(ax3) AT=8.9m
+V4 src4 0 5.25
+Rw4 src4 port4 0.15
+Iaux4 port4 0 1.5m
+Rpass4 port4 ax4 0.045
+C4 ax4 0 10u
+I4 ax4 0 PWL(0m 0m 0.999m 0m 1m 30m 1.999m 30m 2m 100m 2.999m 100m 3m 320m 3.999m 320m 4m 440m 4.999m 440m 5m 500m 5.999m 500m 6m 900m 6.999m 900m 7m 1500m 7.999m 1500m 8m 30m 8.999m 30m)
+.meas tran p4t1 FIND V(ax4) AT=1.9m
+.meas tran p4t2 FIND V(ax4) AT=2.9m
+.meas tran p4t3 FIND V(ax4) AT=3.9m
+.meas tran p4t4 FIND V(ax4) AT=4.9m
+.meas tran p4t5 FIND V(ax4) AT=5.9m
+.meas tran p4t6 FIND V(ax4) AT=6.9m
+.meas tran p4t7 FIND V(ax4) AT=7.9m
+.meas tran p4t8 FIND V(ax4) AT=8.9m
+V5 src5 0 5.25
+Rw5 src5 port5 0.15
+Iaux5 port5 0 1.5m
+Rpass5 port5 ax5 0.18
+C5 ax5 0 10u
+I5 ax5 0 PWL(0m 0m 0.999m 0m 1m 30m 1.999m 30m 2m 100m 2.999m 100m 3m 320m 3.999m 320m 4m 440m 4.999m 440m 5m 500m 5.999m 500m 6m 900m 6.999m 900m 7m 1500m 7.999m 1500m 8m 30m 8.999m 30m)
+.meas tran p5t1 FIND V(ax5) AT=1.9m
+.meas tran p5t2 FIND V(ax5) AT=2.9m
+.meas tran p5t3 FIND V(ax5) AT=3.9m
+.meas tran p5t4 FIND V(ax5) AT=4.9m
+.meas tran p5t5 FIND V(ax5) AT=5.9m
+.meas tran p5t6 FIND V(ax5) AT=6.9m
+.meas tran p5t7 FIND V(ax5) AT=7.9m
+.meas tran p5t8 FIND V(ax5) AT=8.9m
+V6 src6 0 5.25
+Rw6 src6 port6 0.55
+Iaux6 port6 0 1.5m
+Rpass6 port6 ax6 0.045
+C6 ax6 0 10u
+I6 ax6 0 PWL(0m 0m 0.999m 0m 1m 30m 1.999m 30m 2m 100m 2.999m 100m 3m 320m 3.999m 320m 4m 440m 4.999m 440m 5m 500m 5.999m 500m 6m 900m 6.999m 900m 7m 1500m 7.999m 1500m 8m 30m 8.999m 30m)
+.meas tran p6t1 FIND V(ax6) AT=1.9m
+.meas tran p6t2 FIND V(ax6) AT=2.9m
+.meas tran p6t3 FIND V(ax6) AT=3.9m
+.meas tran p6t4 FIND V(ax6) AT=4.9m
+.meas tran p6t5 FIND V(ax6) AT=5.9m
+.meas tran p6t6 FIND V(ax6) AT=6.9m
+.meas tran p6t7 FIND V(ax6) AT=7.9m
+.meas tran p6t8 FIND V(ax6) AT=8.9m
+V7 src7 0 5.25
+Rw7 src7 port7 0.55
+Iaux7 port7 0 1.5m
+Rpass7 port7 ax7 0.18
+C7 ax7 0 10u
+I7 ax7 0 PWL(0m 0m 0.999m 0m 1m 30m 1.999m 30m 2m 100m 2.999m 100m 3m 320m 3.999m 320m 4m 440m 4.999m 440m 5m 500m 5.999m 500m 6m 900m 6.999m 900m 7m 1500m 7.999m 1500m 8m 30m 8.999m 30m)
+.meas tran p7t1 FIND V(ax7) AT=1.9m
+.meas tran p7t2 FIND V(ax7) AT=2.9m
+.meas tran p7t3 FIND V(ax7) AT=3.9m
+.meas tran p7t4 FIND V(ax7) AT=4.9m
+.meas tran p7t5 FIND V(ax7) AT=5.9m
+.meas tran p7t6 FIND V(ax7) AT=6.9m
+.meas tran p7t7 FIND V(ax7) AT=7.9m
+.meas tran p7t8 FIND V(ax7) AT=8.9m
+.tran 0 9m 0 5u
+.end

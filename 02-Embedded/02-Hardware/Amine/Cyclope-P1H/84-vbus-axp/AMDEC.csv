@@ -1,0 +1,8 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F1;VBUS_GOOD assimilé à une autorisation USB;Surcharge avant énumération ou sur carte vierge;Inhiber le chemin sans permission, mesurer courant total côté prise et révocation H66;Bloquant
+F2;Retrait de la protection externe sur la foi du seuil interne 7 V;Dépassement du domaine de service ou dommage à U1;Conserver protection externe, vérifier les fronts sur U1.37 et la cause 21h bit 4;Bloquant
+F5;Entrée TS exclue du chargeur par le profil usine;Charge hors plage thermique;Tester 50h et la coupure réelle à froid et à chaud avant écriture sur carte vierge;Bloquant
+F7;Réinsertion USB interprétée comme commande de marche;Acquisition involontaire et consommation;Tracer 20h, 21h et 49h, réarmer B1 après relâchement, vérifier rails caméra et radio;Ouvert
+F8;Ancienne interruption de terminaison ou état de limitation pris pour une charge complète;Retour vocal ou lumineux erroné;Décoder 00h et 01h de manière cohérente, essai de reprise sans retrait;Ouvert
+F9;Temps de précharge présumé à partir du texte;Mauvaise interprétation du défaut temporel;Lire 67h avant toute écriture et vérifier la durée sur émulateur de cellule;Bloquant
+F18;Lecture I2C partielle ou ADC non actualisé;Faux diagnostic après réinitialisation;Archiver les valeurs brutes avec validité, horodatage et cause de reset avant tout acquittement;Ouvert

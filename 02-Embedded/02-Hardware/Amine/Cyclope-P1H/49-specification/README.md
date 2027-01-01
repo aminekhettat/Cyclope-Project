@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H84 · Fin et reprise de charge](../84-vbus-axp/exigences.md)** · Vérifier sur la carte vierge la protection TS du profil usine. Distinguer présence USB, droit de tirage, phases de charge et limitations à la restitution utilisateur.
+
 **[H83 · Défauts successifs](../83-ovp/exigences.md)** · Distinguer une inhibition temporaire de l’acquittement du défaut de surintensité. Vérifier la combinaison des deux sur carte vierge et en veille.
 
 **[H82 · Chaîne amont USB](../82-entree/exigences.md)** · Vérifier simultanément D5, C36, les pentes sur IN et les deux entrées de commande de U2 avant validation des protections.
