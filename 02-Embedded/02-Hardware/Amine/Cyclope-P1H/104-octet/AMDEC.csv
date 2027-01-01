@@ -1,0 +1,6 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;DOVDD absent ou en rampe;Retour via les E/S et références;Mesurer les deux alimentations et les courants de fuite;Ouvert
+F4;PWDN coincé bas;Données encore actives malgré inhibition de PCLK;Forcer la panne et mesurer les huit sorties pendant la coupure;Ouvert
+F7;Îlot thermique de comparaison simplifié;Défaut de brasage;Interdire la fabrication et requalifier le plan TI si variante reprise;Ouvert
+F9;Capacité des entrées plus forte;Appel dynamique accru;Mesurer DOVDD sur motif alterné;Ouvert
+F18;Délais de deux technologies extrapolés;Erreur de capture;Vérifier le décalage entre composants à 2,8 V en température;Ouvert

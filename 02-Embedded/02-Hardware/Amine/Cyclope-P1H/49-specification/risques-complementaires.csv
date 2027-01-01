@@ -1,4 +1,9 @@
 Repère;Fonction;Source;Mode;État
+H104-1;F3;104-octet/AMDEC.csv;DOVDD absent ou en rampe;Ouvert
+H104-2;F4;104-octet/AMDEC.csv;PWDN coincé bas;Ouvert
+H104-3;F7;104-octet/AMDEC.csv;Îlot thermique de comparaison simplifié;Ouvert
+H104-4;F9;104-octet/AMDEC.csv;Capacité des entrées plus forte;Ouvert
+H104-5;F18;104-octet/AMDEC.csv;Délais de deux technologies extrapolés;Ouvert
 H103-1;F3;103-extremes-video/AMDEC.csv;Excursion hors rails avec commutation simultanée;Ouvert
 H103-2;F4;103-extremes-video/AMDEC.csv;VOH sous le seuil à 2,70 V;Ouvert
 H103-3;F7;103-extremes-video/AMDEC.csv;Inductance commune excessive;Ouvert
