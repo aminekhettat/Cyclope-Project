@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H86 · Adaptation des onze voies vidéo et réglage du capteur](86-adaptation/README.md)
+
 [H85 · Priorité caméra OV3660, WROOM, niveaux, horloges et retours](85-ov3660/README.md)
 
 [H84 · Charge autonome AXP2101 et diagnostic ESP32-S3](84-vbus-axp/README.md)

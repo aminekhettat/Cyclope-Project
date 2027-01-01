@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;DVDD en rampe ou surchargé;Défaut du cœur;Mesurer le creux et le courant avec découplage et onze sorties actives;Ouvert
+F4;Refranchissement PCLK;Décalage des pixels;Balayer commande de sortie et nappe puis mesurer PCLK et données ensemble;Ouvert
+F4;Entrées A flottantes au reset;Surconsommation et commutations;Vérifier polarisation réelle avant activation des sorties OV et en panne;Ouvert
+F7;Commande OE active avant les rails;Retour vers le WROOM;Observer OE et courants à la coupure de chaque rail et sur carte vierge;Ouvert
+F9;Pilote écrasant les bits réservés;État des broches incorrect;Relire 302C et vérifier par masque pour chaque mode;Ouvert
+F18;Espacement du boîtier insuffisant;Pont de soudure;Valider empreinte DGV et capacité JLCPCB avant placement;Ouvert

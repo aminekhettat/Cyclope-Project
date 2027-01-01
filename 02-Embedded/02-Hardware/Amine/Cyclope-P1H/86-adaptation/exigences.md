@@ -1,0 +1,3 @@
+# H86 · Adapter les onze retours avec un seul boîtier
+
+F3 et F4, carte unique CYCLOPE_GEN3_HW. DOVDD de l’OV3660 reste à 2,8 V. Étudier l’emploi du rail cœur externe DVDD à 1,5 V pour le seul côté A du traducteur. Côté B alimenté par le 3,3 V du WROOM. Vérifier les onze voies dans les deux sens de transition, seuils et limites de tension, PCLK 12, 24 et 40 MHz, dispersion de délai, consommation et charge sur le cœur. Interdire toute rétroalimentation et vérifier la désactivation pendant les rampes. F7, F9 et F18, garder les états sûrs sans firmware, AMDEC et contrôle des broches avant schéma. Appliquer H85, aucun nouveau rail ni routage avant qualification.

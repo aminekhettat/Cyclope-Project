@@ -1,4 +1,10 @@
 Repère;Fonction;Source;Mode;État
+H86-1;F3;86-adaptation/AMDEC.csv;DVDD en rampe ou surchargé;Ouvert
+H86-2;F4;86-adaptation/AMDEC.csv;Refranchissement PCLK;Ouvert
+H86-3;F4;86-adaptation/AMDEC.csv;Entrées A flottantes au reset;Ouvert
+H86-4;F7;86-adaptation/AMDEC.csv;Commande OE active avant les rails;Ouvert
+H86-5;F9;86-adaptation/AMDEC.csv;Pilote écrasant les bits réservés;Ouvert
+H86-6;F18;86-adaptation/AMDEC.csv;Espacement du boîtier insuffisant;Ouvert
 H85-1;F3;85-ov3660/AMDEC.csv;VOH caméra insuffisant pour le WROOM;Bloquant
 H85-2;F4;85-ov3660/AMDEC.csv;PCLK dépasse 40 MHz ou phase inversée;Bloquant
 H85-3;F3;85-ov3660/AMDEC.csv;Rappel interne SCCB ou entrée caméra trop chargée;Ouvert
