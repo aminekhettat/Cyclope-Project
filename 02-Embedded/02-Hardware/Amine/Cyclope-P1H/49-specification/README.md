@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H138 · Bus caméra SCCB](../138-sccb/README.md)** · 13 ouvertures. SIO_C et SIO_D raccordés, mesure de la marge de lecture requise.
+
 **[H137 · Veille caméra PWDN](../137-veille/README.md)** · 14 ouvertures. Drain de Q2 raccordé à J2.17, GPIO13 encore ouvert.
 
 **[H136 · Rappel de veille caméra](../136-pwdn/README.md)** · 15 ouvertures. J2.17 rejoint R39, drain Q2 encore isolé.
