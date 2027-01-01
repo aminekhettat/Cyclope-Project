@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H160 · Renforcement de l’alimentation caméra AL1](160-sections/README.md)
+
 [H159 · Passage In2 à 0,11 mm et budget caméra](159-passage/README.md)
 
 [H158 · Retours communs](158-retours/README.md) · [H157 · Séquence caméra](157-camera/README.md) · [H156 · Distribution](156-distribution/Synthese.md)
