@@ -42,3 +42,18 @@ Le modèle TI du TLV75515P est le même que dans H157. Courants de retour impos�
 [Journal H156](R156.txt), [journal H157](R157.txt) et [contre-calcul à 14,5 ms](Recoupement.csv). Les écarts absolus sont inférieurs à 0,05 mV pour les deux tensions 2,8 V, la logique, la radio et les masses. Les deux méthodes utilisent les mêmes paramètres physiques. Leur accord valide la traduction numérique, sans établir la justesse physique. Le modèle TI donne 34,38 mV de plus au cœur que la source basse de 1,47 V de l’étude de tolérance. Ne pas créditer ce supplément en production.
 
 La tension IO minimale entre 14 et 15 ms passe de 2,70189 à 2,70276 V. Il reste moins de 3 mV au-dessus de la cible. Reproduire après extraction par `python3 cpu.py generation python3 generer.py`, `python3 lancer.py` puis `python3 cpu.py verifier python3 verifier.py`. Le [lanceur](lancer.py) relit le journal de H156 et les empreintes des modèles avant lancement. Le [contrôle](verifier.py) compare les 44 mesures et vérifie les matrices.
+
+## Budget de courant des circuits alimentés par IO
+
+[72 recherches du plafond](Plafonds.csv) à source 3,32 V, cellule 140 mΩ, cuivre 70 °C et boucle 80 mΩ à 25 °C, sans émission simultanée. Le [solveur des rappels](rappels.py) ajoute cinq contacts réels aux ports DOVDD, dont R110.1 et R24.2, R25.2, R38.2, R39.2. Les deux premières tentatives d’extraction signalées en erreur dans le journal CPU proviennent du nom du dictionnaire et du contact de R110. Les quatre extractions corrigées sont complètes. Reproduction par `bash rappels.sh` puis `python3 cpu.py plafonds python3 plafond.py`. Les résultats initiaux Marges, Enveloppe et Recoupement ont été régénérés à l’identique après cette extension.
+
+En capture, PWDN est bas. R39 débite donc vers GPIO13 à travers Q2. R38 et R110 sont supposées relâchées. À l’état bas imposé pour les deux fils SCCB, les rappels R24 et R25 s’ajoutent, soit trois fois 2,716 V / 1 485 Ω, ou 5,487 mA. Il s’agit d’une majoration au coin bas étudié, avec drain idéal et résistances à −1 %. Pour le scénario Acquittement, le capteur absorbe le courant de R25 par la nappe et son retour partagé. La combinaison des deux lignes basses représente le recouvrement possible avant l’échantillonnage et non tout le cycle de bus.
+
+Le [calcul de plafond](plafond.py) déduit les rappels du budget total des auxiliaires, sans les compter deux fois. Il varie le courant restant sur les cinq circuits logiques selon la répartition de base, en conservant la consommation côté V33. La garde de 5 mV est une hypothèse de banc. Un champ vide signifie que les seuls rappels empêchent déjà de satisfaire le critère à charge capteur imposée.
+
+| Profil Fiche avec garde de 5 mV | Logique maximale H156 | Logique maximale H157 |
+|---|---:|---:|
+| Batterie et bus au repos | 8,68 mA | 10,34 mA |
+| USB autorisé à 500 mA et acquittement | 3,50 mA | 4,98 mA |
+
+Sur H157 Capture et batterie, la marge avec 5 mV de garde est déjà de −0,32 mV sans courant logique supplémentaire, bus au repos. Les 18 mA auxiliaires totaux des essais précédents sont une hypothèse à vérifier. Mesurer séparément la composante continue des rappels et le courant dynamique des trois TXU, U109 et U161 à cadence réelle. Planifier les accès SCCB hors rafale vidéo si le module l’autorise. Même un report complet de ces accès ne suffit pas à valider le scénario Capture. Ne pas diminuer le courant des rappels par changement de résistance sans revalider les fronts.

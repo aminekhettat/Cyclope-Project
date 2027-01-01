@@ -26,22 +26,28 @@ def power(d,c):
  assert ans>=-1e-10
  return ans*1000
 logic=('U95','U96','U97','U109','U161')
-def sim(rev,profile,tx,voc,cell,temp,flex,port,fine=True,split='base'):
+def sim(rev,profile,tx,voc,cell,temp,flex,port,fine=True,split='base',rappels=None,ack=False,total=None,reseau=None):
  core,io,aux,av,video={'Fiche':(.064,.006,.018,.028,.02),'Capture':(.080,.0128,.018,.035,.02),
  'Pointe':(.1,.06,.04,.04,.02),'Haute':(.1,.16,.04,.1,.03)}[profile]
+ if total is not None:aux=total
+ rappels=rappels or {}
+ tirage=sum(rappels.values())
+ assert 0<=tirage<=aux
+ distant=rappels.get('R25',0) if ack else 0
+ local=tirage-distant
  esp=.355 if tx else .095
  k=1+.00393*(temp-20)
  a=lambda net:matrix(net,rev,fine)
  def r(net,t):
   return k*(new.get((net,t),R[net,t]) if rev==157 else R[net,t])
- io_aux={u:aux*(.3 if u in logic[:3] else .05) for u in logic}
- if split!='base':io_aux={u:aux*int(u==split) for u in logic}
+ io_aux={u:(aux-tirage)*(.3 if u in logic[:3] else .05) for u in logic}
+ if split!='base':io_aux={u:(aux-tirage)*int(u==split) for u in logic}
  vid={u:video/3 for u in logic[:3]}
  c33={'radio':esp,'coeur':core,**vid}
- cio={'io':io,**io_aux}
+ cio={'io':io,**io_aux,**rappels}
  assert abs(sum(cio.values())-io-aux)<1e-10
  v33=drop(a('V33'),c33,k)
- vio=drop(a('DOVDD'),cio,k)
+ vio=drop(reseau or a('DOVDD'),cio,k)
  ext=cell+.04+.02+.04+r('BAT' if rev==155 else 'BAT156','pack')
  bus=.15+.05+.04+r('USB5','prise')+r('VBUS','entree')
  power33=3.3*(sum(c33.values())+.00001)/.84
@@ -50,7 +56,7 @@ def sim(rev,profile,tx,voc,cell,temp,flex,port,fine=True,split='base'):
  for _ in range(120):
   # Les trois traducteurs sont alimentés par U3 et U1. Leur retour V33
   # est Ux vers U1, puis U1 vers U3. Le sens du port buck est opposé.
-  gc={'pack':ib,'prise':iu,'buck':buck-video,'radio':esp,'io':io,'coeur':core,
+  gc={'pack':ib,'prise':iu,'buck':buck-video+local,'radio':esp+local,'io':io+distant,'coeur':core,
       'analogique':av,**{u:io_aux[u]+vid.get(u,0) for u in logic}}
   g=drop(a('GND'),gc,k)
   assert abs(g['io']-g['coeur']-g['buck'])<1e-8
@@ -72,14 +78,14 @@ def sim(rev,profile,tx,voc,cell,temp,flex,port,fine=True,split='base'):
  inlet=sys-sy['LDO']
  aldo=min(2.716,inlet-.30)
  trunk=aldo-(io+aux)*(r('AL1','io')+.175)
- io_j=trunk-vio['io']-g['io']-flex*(io+core/2)
+ io_j=trunk-vio['io']-g['io']-flex*(io+(core+distant)/2)
  logic_min=min(trunk-vio[u]-g[u] for u in logic)
  av_j=aldo-av*(r('AL2','analogique')+.175+r('AVDD','analogique')+flex)-g['analogique']
  ldo_in=3.094-v33['coeur']-.45-core*r('VIN_D','coeur')-g['ldo']
- dv_j=min(1.47,ldo_in-.50)-core*r('DVDD','coeur')+g['ldo']-g['coeur']-flex*(core+io/2)
+ dv_j=min(1.47,ldo_in-.50)-core*r('DVDD','coeur')+g['ldo']-g['coeur']-flex*(core+(io+distant)/2)
  wroom=3.094-v33['radio']-g['radio']
- fmax=(trunk-vio['io']-g['io']-2.7)/(io+core/2)
- dmax=(min(1.47,ldo_in-.50)-core*r('DVDD','coeur')+g['ldo']-g['coeur']-1.425)/(core+io/2)
+ fmax=(trunk-vio['io']-g['io']-2.7)/(io+(core+distant)/2)
+ dmax=(min(1.47,ldo_in-.50)-core*r('DVDD','coeur')+g['ldo']-g['coeur']-1.425)/(core+(io+distant)/2)
  return [ib,iu,bat,sys,vin,inlet,io_j,logic_min,av_j,ldo_in,dv_j,wroom,g['io']*1000,(g['coeur']-g['ldo'])*1000,
          power(g,gc),power(v33,c33),power(sy,sc),power(vio,cio),1000*min(fmax,dmax),
          int(sys>=3.2 and bat>=3 and inlet>=3.016 and io_j>=2.7 and logic_min>=2.7 and av_j>=2.6 and dv_j>=1.425 and wroom>=3)]
