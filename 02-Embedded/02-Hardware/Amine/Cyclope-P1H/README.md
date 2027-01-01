@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H240 · Masse, diffuseur et puissance thermique admissible](240-contact/README.md)
+
 [H239 · Batterie basse et surveillance caméra](239-seuils/README.md)
 
 [H238 · Profils Druid et CadMustNeo](238-druid/README.md)

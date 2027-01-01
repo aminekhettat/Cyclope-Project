@@ -41,7 +41,7 @@ L’[ancienne maquette X5.5](../81-prise/README.md) à 105,5 × 30 × 17 mm dép
 
 ## Dossier de reprise
 
-Le [registre](Registre.csv) consolide 241 observations historiques ouvertes dont 126 F3, avec recouvrements entre variantes. Les priorités d’arbitrage portent sur la surveillance aval et la tenue du cœur. Les données fournisseur et pesées manquent avant de pouvoir statuer sur la nappe et le plafond de masse. Ne pas lancer une nouvelle série de variantes sans élément discriminant.
+Le [registre](Registre.csv) consolide 243 observations historiques ouvertes dont 126 F3, avec recouvrements entre variantes. Les priorités d’arbitrage portent sur la surveillance aval et la tenue du cœur. Les données fournisseur et pesées manquent avant de pouvoir statuer sur la nappe et le plafond de masse. Ne pas lancer une nouvelle série de variantes sans élément discriminant.
 
 Sous jetable.py à priorité basse, utiliser `python3 cpu.py budgets python3 budgets.py`, `python3 cpu.py registre python3 registre.py` puis `python3 cpu.py controle python3 controle.py`. [Journal CPU](ChargeCPU.csv). Le calcul [Masse H175](../175-nappe/README.md) n’a pas finalisé son journal à la rédaction. Conserver ses traces et ne pas l’interrompre sans l’autorisation demandée.
 
@@ -52,3 +52,7 @@ Conserver H227. Les [comparaisons à chaud](../238-druid/Comparaison.csv) ne jus
 ### H239 · Autorisation caméra et émission
 
 Le [croisement batterie et surveillance](../239-seuils/README.md) remplace les frontières H206 et H208 pour les hypothèses J et P. Au pire cas J avec 400 mΩ, SYS peut chuter de 259,48 mV entre deux profils. Les 1 728 essais hôte confirment la mémorisation après coupure. Ils supposent des lectures aval absentes sur H227. L’autorisation d’émettre et la validation de la tension au capteur doivent rester séparées.
+
+### H240 · Masse et température
+
+Le [bilan couplé](../240-contact/README.md) maintient la plaque compacte pour les essais. Même sans ensemble thermique, l’enveloppe haute avec pack de 23 g atteint 50,339 g. À 35 °C, la cible exploratoire de 37,35 °C impose dans ce modèle un plafond stationnaire optimiste de 210,89 mW, contre 375,59 mW simulés en J. Mesurer l’énergie par image et le point local en façade séparément de la sonde cellule.

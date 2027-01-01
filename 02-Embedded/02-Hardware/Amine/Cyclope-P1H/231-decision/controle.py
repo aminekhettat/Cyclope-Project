@@ -5,7 +5,7 @@ def lire(name):
 for link in re.findall(r'\]\(([^)]+)\)',Path('README.md').read_text()):
  if not link.startswith('https://'):assert Path(link).exists(),link
 assert len(lire('Thermique'))==128 and len(lire('Masse'))==9
-assert len(lire('Registre'))==241 and sum(r['Fonction']=='F3' for r in lire('Registre'))==126
+assert len(lire('Registre'))==243 and sum(r['Fonction']=='F3' for r in lire('Registre'))==126
 assert len(lire('../175-nappe/Correspondance'))==24
 assert len(lire('../230-fabricabilite/Ecarts'))==96
 assert '2.70381474721' in Path('../229-coincidence/Pause.txt').read_text()
@@ -63,4 +63,11 @@ assert len(lire('../239-seuils/Capture'))==576
 t=lire('../239-seuils/Observations')
 assert len(t)==1728 and sum(int(v['Coupure']) for v in t)==1055 and not any(int(v['Reactivation']) for v in t)
 assert sum(float(v['IO_V'])<2.705 for v in lire('../239-seuils/Capture'))==497
-print('Contrôles H230 à H239 terminés')
+q=lire('../240-contact/Masse')
+assert len(q)==10 and min(float(t['Total18_g']) for t in q)>50
+assert len(lire('../240-contact/Cycles'))==144 and len(lire('../240-contact/Cadence'))==288
+assert len(lire('../240-contact/Franchissement'))==16
+e=lire('../240-contact/Evacuation')
+assert len(e)==32 and all(abs(float(t['W'])-float(t['Plafond_W'])-float(t['Deficit_W']))<2e-8 for t in e)
+assert all(float(t['Deficit_W'])>.16 for t in e if t['Amb_C']=='35')
+print('Contrôles H230 à H240 terminés')
