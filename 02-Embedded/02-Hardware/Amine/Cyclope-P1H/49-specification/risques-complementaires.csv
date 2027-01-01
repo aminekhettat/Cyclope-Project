@@ -1,4 +1,11 @@
 Repère;Fonction;Source;Mode;État
+H92-1;F3;92-horloges/AMDEC.csv;PLL source modifiée lors de la capture;Ouvert
+H92-2;F4;92-horloges/AMDEC.csv;Division tronquée de 160 MHz;Ouvert
+H92-3;F4;92-horloges/AMDEC.csv;Diviseur PCLK automatique au réveil;Ouvert
+H92-4;F7;92-horloges/AMDEC.csv;Sélection de source sous RUN actif;Ouvert
+H92-5;F9;92-horloges/AMDEC.csv;Retour à la PLL générique lors du formatage;Ouvert
+H92-6;F9;92-horloges/AMDEC.csv;Pilote activant les rappels internes ou la sortie push-pull;Ouvert
+H92-7;F18;92-horloges/AMDEC.csv;Confusion entre modèle et mesure de gigue;Ouvert
 H91-1;F3;91-force/AMDEC.csv;Drain SIOD insuffisant;Ouvert
 H91-2;F4;91-force/AMDEC.csv;Force de sortie excessive;Ouvert
 H91-3;F4;91-force/AMDEC.csv;Force insuffisante;Ouvert

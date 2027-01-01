@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H92 · Horloges XCLK et PCLK, profil JPEG XGA](92-horloges/README.md)
+
 [H91 · Force des sorties au démarrage et marge de lecture SCCB](91-force/README.md)
 
 [H90 · Repos actif des onze sorties avant arrêt volontaire](90-repos/README.md)

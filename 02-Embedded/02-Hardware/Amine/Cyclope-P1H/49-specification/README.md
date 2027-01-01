@@ -1,5 +1,7 @@
 # H49 · Spécification système GEN3 monocarte
 
+**[H92 · Cadence caméra](../92-horloges/README.md)** · Vérifier la fréquence réelle dès la première impulsion, la source S3 et les six réglages PLL avant réveil et après tout changement de format. Interdire la simple substitution de 24 MHz dans le pilote actuel.
+
 **[H91 · Force des sorties caméra](../91-force/README.md)** · Vérifier la force réellement appliquée avant et après sortie de veille, contrôler les retours SIOD et vidéo sur le même profil et inhiber la capture sur erreur.
 
 **[H90 · Repos volontaire](../90-repos/README.md)** · Vérifier le niveau des onze entrées vidéo avant et après libération, la suppression des rappels avant reprise et le recours immédiat à la protection matérielle si le logiciel échoue.

@@ -1,0 +1,189 @@
+* H92 2.8 V gated source, 55 ohm, 226 ps. No jitter added to source.
+Vref ref 0 PWL(0 0 3.00000000n 0 4.00000000n 2.8 28.00000000n 2.8 29.00000000n 0 53.00000000n 0 54.00000000n 2.8 78.00000000n 2.8 79.00000000n 0 103.00000000n 0 104.00000000n 2.8 128.00000000n 2.8 129.00000000n 0 153.00000000n 0 154.00000000n 2.8 178.00000000n 2.8 179.00000000n 0 203.00000000n 0 204.00000000n 2.8 228.00000000n 2.8 229.00000000n 0 253.00000000n 0 254.00000000n 2.8 278.00000000n 2.8 279.00000000n 0 303.00000000n 0 304.00000000n 2.8 328.00000000n 2.8 329.00000000n 0 353.00000000n 0 354.00000000n 2.8 378.00000000n 2.8 379.00000000n 0 403.00000000n 0 404.00000000n 2.8 428.00000000n 2.8 429.00000000n 0 453.00000000n 0 454.00000000n 2.8 478.00000000n 2.8 479.00000000n 0)
+Rrefc8r0 ref xrefc8r0 25
+Trefc8r0 xrefc8r0 0 refc8r0 0 Z0=55 TD=226p
+Crefc8r0 refc8r0 0 8p
+.save V(refc8r0)
+Rrefc8r22 ref xrefc8r22 47
+Trefc8r22 xrefc8r22 0 refc8r22 0 Z0=55 TD=226p
+Crefc8r22 refc8r22 0 8p
+.save V(refc8r22)
+Rrefc8r47 ref xrefc8r47 72
+Trefc8r47 xrefc8r47 0 refc8r47 0 Z0=55 TD=226p
+Crefc8r47 refc8r47 0 8p
+.save V(refc8r47)
+Rrefc15r0 ref xrefc15r0 25
+Trefc15r0 xrefc15r0 0 refc15r0 0 Z0=55 TD=226p
+Crefc15r0 refc15r0 0 15p
+.save V(refc15r0)
+Rrefc15r22 ref xrefc15r22 47
+Trefc15r22 xrefc15r22 0 refc15r22 0 Z0=55 TD=226p
+Crefc15r22 refc15r22 0 15p
+.save V(refc15r22)
+Rrefc15r47 ref xrefc15r47 72
+Trefc15r47 xrefc15r47 0 refc15r47 0 Z0=55 TD=226p
+Crefc15r47 refc15r47 0 15p
+.save V(refc15r47)
+Rrefc30r0 ref xrefc30r0 25
+Trefc30r0 xrefc30r0 0 refc30r0 0 Z0=55 TD=226p
+Crefc30r0 refc30r0 0 30p
+.save V(refc30r0)
+Rrefc30r22 ref xrefc30r22 47
+Trefc30r22 xrefc30r22 0 refc30r22 0 Z0=55 TD=226p
+Crefc30r22 refc30r22 0 30p
+.save V(refc30r22)
+Rrefc30r47 ref xrefc30r47 72
+Trefc30r47 xrefc30r47 0 refc30r47 0 Z0=55 TD=226p
+Crefc30r47 refc30r47 0 30p
+.save V(refc30r47)
+Vent ent 0 PWL(0 0 3.00000000n 0 4.00000000n 2.8 21.75000000n 2.8 22.75000000n 0 40.50000000n 0 41.50000000n 2.8 59.25000000n 2.8 60.25000000n 0 78.00000000n 0 79.00000000n 2.8 96.75000000n 2.8 97.75000000n 0 115.50000000n 0 116.50000000n 2.8 134.25000000n 2.8 135.25000000n 0 153.00000000n 0 154.00000000n 2.8 171.75000000n 2.8 172.75000000n 0 190.50000000n 0 191.50000000n 2.8 209.25000000n 2.8 210.25000000n 0 228.00000000n 0 229.00000000n 2.8 246.75000000n 2.8 247.75000000n 0 265.50000000n 0 266.50000000n 2.8 284.25000000n 2.8 285.25000000n 0 303.00000000n 0 304.00000000n 2.8 321.75000000n 2.8 322.75000000n 0 340.50000000n 0 341.50000000n 2.8 359.25000000n 2.8 360.25000000n 0)
+Rentc8r0 ent xentc8r0 25
+Tentc8r0 xentc8r0 0 entc8r0 0 Z0=55 TD=226p
+Centc8r0 entc8r0 0 8p
+.save V(entc8r0)
+Rentc8r22 ent xentc8r22 47
+Tentc8r22 xentc8r22 0 entc8r22 0 Z0=55 TD=226p
+Centc8r22 entc8r22 0 8p
+.save V(entc8r22)
+Rentc8r47 ent xentc8r47 72
+Tentc8r47 xentc8r47 0 entc8r47 0 Z0=55 TD=226p
+Centc8r47 entc8r47 0 8p
+.save V(entc8r47)
+Rentc15r0 ent xentc15r0 25
+Tentc15r0 xentc15r0 0 entc15r0 0 Z0=55 TD=226p
+Centc15r0 entc15r0 0 15p
+.save V(entc15r0)
+Rentc15r22 ent xentc15r22 47
+Tentc15r22 xentc15r22 0 entc15r22 0 Z0=55 TD=226p
+Centc15r22 entc15r22 0 15p
+.save V(entc15r22)
+Rentc15r47 ent xentc15r47 72
+Tentc15r47 xentc15r47 0 entc15r47 0 Z0=55 TD=226p
+Centc15r47 entc15r47 0 15p
+.save V(entc15r47)
+Rentc30r0 ent xentc30r0 25
+Tentc30r0 xentc30r0 0 entc30r0 0 Z0=55 TD=226p
+Centc30r0 entc30r0 0 30p
+.save V(entc30r0)
+Rentc30r22 ent xentc30r22 47
+Tentc30r22 xentc30r22 0 entc30r22 0 Z0=55 TD=226p
+Centc30r22 entc30r22 0 30p
+.save V(entc30r22)
+Rentc30r47 ent xentc30r47 72
+Tentc30r47 xentc30r47 0 entc30r47 0 Z0=55 TD=226p
+Centc30r47 entc30r47 0 30p
+.save V(entc30r47)
+Vfrac frac 0 PWL(0 0 3.00000000n 0 4.00000000n 2.8 24.87500000n 2.8 25.87500000n 0 46.75000000n 0 47.75000000n 2.8 68.62500000n 2.8 69.62500000n 0 90.50000000n 0 91.50000000n 2.8 109.25000000n 2.8 110.25000000n 0 128.00000000n 0 129.00000000n 2.8 149.87500000n 2.8 150.87500000n 0 171.75000000n 0 172.75000000n 2.8 193.62500000n 2.8 194.62500000n 0 215.50000000n 0 216.50000000n 2.8 234.25000000n 2.8 235.25000000n 0 253.00000000n 0 254.00000000n 2.8 274.87500000n 2.8 275.87500000n 0 296.75000000n 0 297.75000000n 2.8 318.62500000n 2.8 319.62500000n 0 340.50000000n 0 341.50000000n 2.8 359.25000000n 2.8 360.25000000n 0 378.00000000n 0 379.00000000n 2.8 399.87500000n 2.8 400.87500000n 0)
+Rfracc8r0 frac xfracc8r0 25
+Tfracc8r0 xfracc8r0 0 fracc8r0 0 Z0=55 TD=226p
+Cfracc8r0 fracc8r0 0 8p
+.save V(fracc8r0)
+Rfracc8r22 frac xfracc8r22 47
+Tfracc8r22 xfracc8r22 0 fracc8r22 0 Z0=55 TD=226p
+Cfracc8r22 fracc8r22 0 8p
+.save V(fracc8r22)
+Rfracc8r47 frac xfracc8r47 72
+Tfracc8r47 xfracc8r47 0 fracc8r47 0 Z0=55 TD=226p
+Cfracc8r47 fracc8r47 0 8p
+.save V(fracc8r47)
+Rfracc15r0 frac xfracc15r0 25
+Tfracc15r0 xfracc15r0 0 fracc15r0 0 Z0=55 TD=226p
+Cfracc15r0 fracc15r0 0 15p
+.save V(fracc15r0)
+Rfracc15r22 frac xfracc15r22 47
+Tfracc15r22 xfracc15r22 0 fracc15r22 0 Z0=55 TD=226p
+Cfracc15r22 fracc15r22 0 15p
+.save V(fracc15r22)
+Rfracc15r47 frac xfracc15r47 72
+Tfracc15r47 xfracc15r47 0 fracc15r47 0 Z0=55 TD=226p
+Cfracc15r47 fracc15r47 0 15p
+.save V(fracc15r47)
+Rfracc30r0 frac xfracc30r0 25
+Tfracc30r0 xfracc30r0 0 fracc30r0 0 Z0=55 TD=226p
+Cfracc30r0 fracc30r0 0 30p
+.save V(fracc30r0)
+Rfracc30r22 frac xfracc30r22 47
+Tfracc30r22 xfracc30r22 0 fracc30r22 0 Z0=55 TD=226p
+Cfracc30r22 fracc30r22 0 30p
+.save V(fracc30r22)
+Rfracc30r47 frac xfracc30r47 72
+Tfracc30r47 xfracc30r47 0 fracc30r47 0 Z0=55 TD=226p
+Cfracc30r47 fracc30r47 0 30p
+.save V(fracc30r47)
+Vexact exact 0 PWL(0 0 3.00000000n 0 4.00000000n 2.8 23.83333333n 2.8 24.83333333n 0 44.66666667n 0 45.66666667n 2.8 65.50000000n 2.8 66.50000000n 0 86.33333333n 0 87.33333333n 2.8 107.16666667n 2.8 108.16666667n 0 128.00000000n 0 129.00000000n 2.8 148.83333333n 2.8 149.83333333n 0 169.66666667n 0 170.66666667n 2.8 190.50000000n 2.8 191.50000000n 0 211.33333333n 0 212.33333333n 2.8 232.16666667n 2.8 233.16666667n 0 253.00000000n 0 254.00000000n 2.8 273.83333333n 2.8 274.83333333n 0 294.66666667n 0 295.66666667n 2.8 315.50000000n 2.8 316.50000000n 0 336.33333333n 0 337.33333333n 2.8 357.16666667n 2.8 358.16666667n 0 378.00000000n 0 379.00000000n 2.8 398.83333333n 2.8 399.83333333n 0)
+Rexactc8r0 exact xexactc8r0 25
+Texactc8r0 xexactc8r0 0 exactc8r0 0 Z0=55 TD=226p
+Cexactc8r0 exactc8r0 0 8p
+.save V(exactc8r0)
+Rexactc8r22 exact xexactc8r22 47
+Texactc8r22 xexactc8r22 0 exactc8r22 0 Z0=55 TD=226p
+Cexactc8r22 exactc8r22 0 8p
+.save V(exactc8r22)
+Rexactc8r47 exact xexactc8r47 72
+Texactc8r47 xexactc8r47 0 exactc8r47 0 Z0=55 TD=226p
+Cexactc8r47 exactc8r47 0 8p
+.save V(exactc8r47)
+Rexactc15r0 exact xexactc15r0 25
+Texactc15r0 xexactc15r0 0 exactc15r0 0 Z0=55 TD=226p
+Cexactc15r0 exactc15r0 0 15p
+.save V(exactc15r0)
+Rexactc15r22 exact xexactc15r22 47
+Texactc15r22 xexactc15r22 0 exactc15r22 0 Z0=55 TD=226p
+Cexactc15r22 exactc15r22 0 15p
+.save V(exactc15r22)
+Rexactc15r47 exact xexactc15r47 72
+Texactc15r47 xexactc15r47 0 exactc15r47 0 Z0=55 TD=226p
+Cexactc15r47 exactc15r47 0 15p
+.save V(exactc15r47)
+Rexactc30r0 exact xexactc30r0 25
+Texactc30r0 xexactc30r0 0 exactc30r0 0 Z0=55 TD=226p
+Cexactc30r0 exactc30r0 0 30p
+.save V(exactc30r0)
+Rexactc30r22 exact xexactc30r22 47
+Texactc30r22 xexactc30r22 0 exactc30r22 0 Z0=55 TD=226p
+Cexactc30r22 exactc30r22 0 30p
+.save V(exactc30r22)
+Rexactc30r47 exact xexactc30r47 72
+Texactc30r47 xexactc30r47 0 exactc30r47 0 Z0=55 TD=226p
+Cexactc30r47 exactc30r47 0 30p
+.save V(exactc30r47)
+Vlent lent 0 PWL(0 0 3.00000000n 0 4.00000000n 2.8 34.25000000n 2.8 35.25000000n 0 65.50000000n 0 66.50000000n 2.8 96.75000000n 2.8 97.75000000n 0 128.00000000n 0 129.00000000n 2.8 159.25000000n 2.8 160.25000000n 0 190.50000000n 0 191.50000000n 2.8 221.75000000n 2.8 222.75000000n 0 253.00000000n 0 254.00000000n 2.8 284.25000000n 2.8 285.25000000n 0 315.50000000n 0 316.50000000n 2.8 346.75000000n 2.8 347.75000000n 0 378.00000000n 0 379.00000000n 2.8 409.25000000n 2.8 410.25000000n 0 440.50000000n 0 441.50000000n 2.8 471.75000000n 2.8 472.75000000n 0 503.00000000n 0 504.00000000n 2.8 534.25000000n 2.8 535.25000000n 0 565.50000000n 0 566.50000000n 2.8 596.75000000n 2.8 597.75000000n 0)
+Rlentc8r0 lent xlentc8r0 25
+Tlentc8r0 xlentc8r0 0 lentc8r0 0 Z0=55 TD=226p
+Clentc8r0 lentc8r0 0 8p
+.save V(lentc8r0)
+Rlentc8r22 lent xlentc8r22 47
+Tlentc8r22 xlentc8r22 0 lentc8r22 0 Z0=55 TD=226p
+Clentc8r22 lentc8r22 0 8p
+.save V(lentc8r22)
+Rlentc8r47 lent xlentc8r47 72
+Tlentc8r47 xlentc8r47 0 lentc8r47 0 Z0=55 TD=226p
+Clentc8r47 lentc8r47 0 8p
+.save V(lentc8r47)
+Rlentc15r0 lent xlentc15r0 25
+Tlentc15r0 xlentc15r0 0 lentc15r0 0 Z0=55 TD=226p
+Clentc15r0 lentc15r0 0 15p
+.save V(lentc15r0)
+Rlentc15r22 lent xlentc15r22 47
+Tlentc15r22 xlentc15r22 0 lentc15r22 0 Z0=55 TD=226p
+Clentc15r22 lentc15r22 0 15p
+.save V(lentc15r22)
+Rlentc15r47 lent xlentc15r47 72
+Tlentc15r47 xlentc15r47 0 lentc15r47 0 Z0=55 TD=226p
+Clentc15r47 lentc15r47 0 15p
+.save V(lentc15r47)
+Rlentc30r0 lent xlentc30r0 25
+Tlentc30r0 xlentc30r0 0 lentc30r0 0 Z0=55 TD=226p
+Clentc30r0 lentc30r0 0 30p
+.save V(lentc30r0)
+Rlentc30r22 lent xlentc30r22 47
+Tlentc30r22 xlentc30r22 0 lentc30r22 0 Z0=55 TD=226p
+Clentc30r22 lentc30r22 0 30p
+.save V(lentc30r22)
+Rlentc30r47 lent xlentc30r47 72
+Tlentc30r47 xlentc30r47 0 lentc30r47 0 Z0=55 TD=226p
+Clentc30r47 lentc30r47 0 30p
+.save V(lentc30r47)
+.options plotwinsize=0
+.tran 0 640n 0 25p
+.end

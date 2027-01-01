@@ -1,0 +1,8 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;PLL source modifiée lors de la capture;Cadence erronée;Vérifier verrou d’alimentation et fréquence effective en charge et en veille;Ouvert
+F4;Division tronquée de 160 MHz;26,67 MHz au lieu de 24 MHz;Relire la source et le diviseur et mesurer GPIO11 et J2.13;Ouvert
+F4;Diviseur PCLK automatique au réveil;Premiers fronts potentiellement hors limite;Configurer en veille et vérifier PCLK dès la première sortie de reset;Ouvert
+F7;Sélection de source sous RUN actif;Impulsion tronquée;Vérifier l’état physique de la porte avant et après reconfiguration;Ouvert
+F9;Retour à la PLL générique lors du formatage;Perte du profil;Intercepter le réglage de taille JPEG XGA puis contrôler après le changement de format;Ouvert
+F9;Pilote activant les rappels internes ou la sortie push-pull;Injection par les commandes;Interdire le lancement matériel tant que le chemin SCCB et les deux commandes ne sont pas vérifiés;Ouvert
+F18;Confusion entre modèle et mesure de gigue;Marge temporelle surestimée;Mesurer le minimum et le maximum des périodes et la gigue réelle sur nappe avec radio active;Ouvert
