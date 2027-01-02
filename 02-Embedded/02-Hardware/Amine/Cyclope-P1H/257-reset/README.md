@@ -29,3 +29,7 @@ Tableau à 30 kΩ et 0,5 ns. Sur [48 cas](Couplage.csv), huit sortent du niveau 
 Le [journal](Reset.txt) contient 96 mesures. Écart maximal de 0,118 µV par rapport au [calcul RC](couplage.py) sur le minimum et la valeur à 12 ns. La durée sous VIH inclut le retour exponentiel calculé au-delà de la simulation de 13 ns. Les modèles sont passifs et linéaires. Il reste à qualifier les rebonds de masse et la réponse réelle des circuits, le maintien des demandes basses pendant le reset et la décharge effective. Aucune mise sous tension réalisée.
 
 Sous jetable.py à priorité basse, utiliser dans ce dossier `python3 cpu.py kicad /usr/bin/python3 extraire.py`, puis `python3 cpu.py calcul python3 couplage.py`. Sur banc vierge exécuter `python3 lancer.py`, puis `python3 cpu.py recoupe python3 couplage.py`. Le lanceur protège le journal déjà archivé.
+
+## Observation du témoin à 410 µs
+
+Les [franchissements interpolés](Montee.csv) montrent 3,15 V à 401,332 µs en sortie de U3 puis à 402,240 µs au port WROOM, soit 0,908 µs d’écart. La tension de U81 n’est pas observée à son propre port. À 410 µs, les deux tensions atteignent 3,373 et 3,353 V, avec PG encore sous 0,78 mV. U3 franchit déjà trois fois 3,3 V à la montée et deux fois à la descente. Le premier franchissement ne prouve donc pas la stabilisation. La fenêtre se termine pendant la montée. Vérifier la crête et la durée de stabilisation après la rampe complète. Reproduire avec `python3 cpu.py seuils python3 montee.py` sur les traces H254.

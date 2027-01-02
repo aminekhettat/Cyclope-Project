@@ -7,6 +7,7 @@
 | 300–360 | 0,525 A | 1,241 A | 3,2083 V | 3,0723 V |
 | 360–390 | 1,207 A | 1,521 A | 3,1831 V | 3,0231 V |
 | 390–400 | 1,037 A | 1,118 A | 3,2194 V | 3,1040 V |
+| 400–410 | 1,126 A | 1,232 A | 3,2091 V | 3,0827 V |
 
 La [source](Source.csv) culmine à 366,160 µs avec 2,310 A dans L1. Au pic de L1 à 363,139 µs, elle fournit 1,456 A. Le courant de la branche U3 dépasse les 0,771 A du scénario H232 pendant 50,469 µs sur 300 à 400 µs. Intégrer ce cas séparément au bilan de démarrage. Le courant du pack reste à établir avec le modèle de U1 et ses réserves locales.
 
