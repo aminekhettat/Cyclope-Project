@@ -1,0 +1,51 @@
+191a71e4b03a5bf0f7779cf375b94db7f298c6d882769a72e4ccb51feb292f43
+LTspice 26.2.1 for Windows
+Circuit: Direct.cir
+Start Time: Sat Jan  2 01:48:55 2027
+Options:method=trap reltol=.002 trtol=7
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.002
+trtol = 7
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Direct.cir
+TPS63802_TRANS.LIB
+
+pgon: V(pg)=2 AT 0.000440835432392
+dem: MAX(V(out))=3.44162511826 FROM 0 TO 0.00055
+creux: MIN(V(radio))=3.23082661629 FROM 0.0006 TO 0.0007001
+local: MIN(V(out))=3.28671216965 FROM 0.0006 TO 0.0007001
+vinbas: MIN(V(vin))=3.20386528969 FROM 0.0006 TO 0.0007001
+bobine: MAX(I(L1))=2.50614261627 FROM 0 TO 0.0008
+haut: MAX(V(radio))=3.29004216194 FROM 0.0007001 TO 0.0008
+mini: MIN(V(radio))=3.28713774681 FROM 0.00078 TO 0.0008
+maxi: MAX(V(radio))=3.2887635231 FROM 0.00078 TO 0.0008
+perte: AVG(V(out)-V(radio))=0.0624705237107 FROM 0.00065 TO 0.0007
+entree: AVG(-V(src)*I(Vsys))=1.69575996621 FROM 0.00065 TO 0.0007
+sortie: AVG(V(radio)*V(rf)+V(out)*V(aux))=1.54760550445 FROM 0.00065 TO 0.0007
+
+Total elapsed time: 6562.483 seconds.

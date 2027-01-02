@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H250](../250-temoin-u3/README.md) confirme douze mesures LTspice sur 800 µs. Le WROOM descend à 3,231 V sur l’échelon. SYS manque de 16,91 mV au démarrage et le pilote avec inductances reste en échec.
+
 [H268](../268-residuel/README.md) chiffre à 63,68 mA le budget résiduel mixte pour garder la moitié du gain de H264. À 3,45 V et 400 mΩ, même la radio seule échoue au critère SYS.
 
 [H267](../267-masse/README.md) propose un plafond cumulé de 42,015 g pour le pack hors faisceau, la coque et le PCBA avec plaque compacte. Sur X5.5 avec pack de 23 g et cuivre interne de 18 µm, les scénarios hauts dépassent la limite de 1,055 à 1,603 g.
