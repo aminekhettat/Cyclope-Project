@@ -1,6 +1,6 @@
 # H257 · Qui libère la caméra après la rampe ?
 
-Le [contrôle à 700 µs](Montee.csv) confirme que la tension WROOM reste supérieure à 3,15 V après son premier franchissement à 402,240 µs. La charge cumulée atteint 475 mA entre 600,1 et 700 µs. La descente de charge et la surveillance au point U81 restent à qualifier.
+Le [contrôle à 799 µs](Montee.csv) confirme que la tension WROOM reste supérieure à 3,15 V après son premier franchissement à 402,240 µs. La charge cumulée atteint 475 mA entre 600,1 et 700 µs. Le [bilan statique H269](../269-supervision/README.md) complète le contrôle de U81. Les transitoires locaux restent à mesurer.
 
 **Ne pas autoriser la caméra à partir du seul PG simulé dans Direct.** Sur H227 le superviseur U81 surveille V33. La chute estimée à 3,183 V de SYS dans [H255](../255-source/README.md) ne permet donc pas de déduire le comportement de son reset. Tant que ESP_EN est bas et que la logique est alimentée dans son domaine valide, U301 inhibe les trois demandes caméra. Après libération du WROOM, maintenir ces demandes basses jusqu’au contrôle logiciel de la source, des ALDO et de l’absence de tension résiduelle en aval. Garder les contrôles entre rails de [H168](../168-rearmement/rails.hpp).
 
