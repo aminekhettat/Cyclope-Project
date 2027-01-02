@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H275](../275-synthese/README.md) actualise la synthèse, les contrôles KiCad et le registre AMDEC jusqu’à H274. Les pertes de cuivre ne suffisent pas à qualifier VIN dans le cas de coupure à 5 ns.
+
 [H273](../273-fronts/README.md) montre que deux hypothèses d’amortissement font passer le même cas H227 de 5,954 à 6,166 V. Les 70 mesures LTspice portent sur le réseau passif. Aucun classement matériel sans fronts ni pertes réels.
 
 [H272](../272-feedback/README.md) donne 47,24 mV de garde minimale à U81 en PWM statique sur 10 880 cas. Les 96 mesures LTspice valident le calcul du pont. Conserver R9. Vérifier la transition PFM et la charge simultanée avant de conclure.

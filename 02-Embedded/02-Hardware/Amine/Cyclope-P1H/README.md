@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+**[H275 · Décisions, risques et contrôles](275-synthese/README.md)**
+
 [H274 · Pertes simultanées de la banque d’entrée](274-amortissement/README.md)
 
 [H273 · Sensibilité de VIN aux fronts et à l’amortissement](273-fronts/README.md)
