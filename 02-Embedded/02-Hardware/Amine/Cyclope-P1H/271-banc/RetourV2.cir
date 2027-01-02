@@ -1,0 +1,42 @@
+* H256 DirectV2 - test de sensibilite sans inductances locales
+.include TPS63802_TRANS.LIB
+Vsys src 0 3.32
+Lsrc src vin 20n Rser=0.188933899
+Ven en 0 PWL(0 0 5u 0 5.2u 3)
+Xreg 0 en fb 0 sw1 sw2 0 pg vin out TPS63802_TRANS
+L1 sw1 sw2 470n Rser=44.936598m
+R9 out fb 280k
+R10 fb 0 49.9k
+R11 out pg 100k
+C7 vin 0 500n Rser=20m
+C5 vin 0 5000n Rser=20m
+C6 vin 0 5000n Rser=20m
+C8 out 0 500n Rser=20m
+C9 out 0 11000n Rser=20m
+C10 out 0 11000n Rser=20m
+C11 out 0 11000n Rser=20m
+C12 radio 0 50n Rser=20m
+C22 radio 0 500n Rser=20m
+C21 radio 0 5000n Rser=20m
+C113 radio 0 50n Rser=20m
+LU3U4 out radio 49.9765904367n Rser=0.114761929916
+Vrf rf 0 PWL(0 0 550u 0 555u .095 600u .095 600.1u .355 700.1u .355 700.2u .095 800u .095)
+Vaux aux 0 PWL(0 0 550u 0 555u .100 600u .100 600.1u .120 700.1u .120 700.2u .100 800u .100)
+Bradio radio 0 I=V(rf)*limit(V(radio)/2.8,0,1)
+Baux out 0 I=V(aux)*limit(V(out)/2.8,0,1)
+.options method=trap reltol=.002 trtol=7
+.tran 0 800u 0 25n
+.save V(src) V(vin) V(out) V(radio) V(pg) I(L1) I(Vsys) V(rf) V(aux)
+.meas tran pgon WHEN V(pg)=2 RISE=1
+.meas tran dem MAX V(out) TO 550u
+.meas tran creux MIN V(radio) FROM 600u TO 700.1u
+.meas tran local MIN V(out) FROM 600u TO 700.1u
+.meas tran vinbas MIN V(vin) FROM 600u TO 700.1u
+.meas tran bobine MAX I(L1)
+.meas tran haut MAX V(radio) FROM 700.1u TO 800u
+.meas tran mini MIN V(radio) FROM 780u TO 800u
+.meas tran maxi MAX V(radio) FROM 780u TO 800u
+.meas tran perte AVG (V(out)-V(radio)) FROM 650u TO 700u
+.meas tran entree AVG (-V(src)*I(Vsys)) FROM 650u TO 700u
+.meas tran sortie AVG (V(radio)*V(rf)+V(out)*V(aux)) FROM 650u TO 700u
+.end

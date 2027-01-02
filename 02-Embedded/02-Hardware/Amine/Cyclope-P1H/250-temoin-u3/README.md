@@ -1,5 +1,7 @@
 # H250 · Diagnostic du démarrage TPS63802
 
+**Réserve H271.** Le banc utilise une liaison U3 vers U4 de 176,04 mΩ en J. La [correction du trajet de masse](../271-banc/README.md) donne 114,76 mΩ. Conserver ces résultats comme témoins historiques.
+
 **Banc témoin, aucune modification du PCB.** Le [pilote H248](../248-commutation/README.md) révèle une excursion de VIN pendant le démarrage. L’expérience sépare les effets des inductances de découplage et de leurs couplages du reste du circuit. La source, la bobine, les résistances, les onze capacités avec ESR, le pont de réglage, le modèle TI, le trajet de liaison U3 vers le WROOM, les charges et les paramètres LTspice restent inchangés.
 
 | Circuit | Inductances de découplage à l’entrée | Inductances de découplage à la sortie | Mutuelles conservées |

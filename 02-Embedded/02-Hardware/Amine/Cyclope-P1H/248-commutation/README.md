@@ -1,5 +1,7 @@
 # H248 · Essai à commutation du TPS63802
 
+**Réserve H271.** Le banc utilise une liaison U3 vers U4 de 176,04 mΩ en J. La [correction du trajet de masse](../271-banc/README.md) donne 114,76 mΩ. Conserver ces résultats comme témoins historiques.
+
 **Pilote H227 terminé, démarrage du modèle en échec.** Les trois autres circuits sont préparés et leur lancement reste suspendu au diagnostic H250.
 
 | Circuit | Géométrie | Valeurs |

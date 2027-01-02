@@ -1,5 +1,7 @@
 # H256 · Préparation des comparaisons de régulation
 
+**Réserve H271.** Le banc utilise une liaison U3 vers U4 de 176,04 mΩ en J. La [correction du trajet de masse](../271-banc/README.md) donne 114,76 mΩ. Conserver ces résultats comme témoins historiques.
+
 **Trois circuits préparés et contrôlés. Aucun résultat de régulation disponible pour ces trois cas.** Le [générateur](reduire.py) repart des quatre fichiers H248. Il reproduit [Direct](../250-temoin-u3/Direct.cir) à l’octet près, puis vérifie la liste exhaustive des [différences](Delta.csv). Les onze capacités conservent leur ESR de 20 mΩ. La liaison U3 vers le WROOM conserve son inductance, ainsi que la source. Les onze inductances locales et les 39 couplages retirés rendent ce contrôle impropre à qualifier le bruit de commutation. Conserver les analyses [H245](../245-cem/README.md) et [H246](../246-v33/README.md) pour les différences de géométrie.
 
 | Comparaison | Paramètre isolé |

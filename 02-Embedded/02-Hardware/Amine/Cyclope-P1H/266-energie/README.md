@@ -1,5 +1,7 @@
 # H266 · Bilan d’énergie du témoin Direct
 
+**Réserve H271.** Le banc utilise une liaison U3 vers U4 de 176,04 mΩ en J. La [correction du trajet de masse](../271-banc/README.md) donne 114,76 mΩ. Conserver ces résultats comme témoins historiques.
+
 **Conserver les hypothèses prudentes de dimensionnement.** De 650 à 700 µs, les deux charges reçoivent 91,26 % de l’énergie fournie par la source simulée de 3,32 V. Ce résultat porte sur un seul palier et exclut le pack, le chargeur et les alimentations de la caméra en amont de U3. Le [témoin Direct](../250-temoin-u3/Direct.cir) omet les inductances de découplage locales. Aucun gain d’autonomie garanti.
 
 ## Bilan aux bornes des charges

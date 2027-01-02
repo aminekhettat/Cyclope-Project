@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H270 · Calcul passif corrigé](270-retour/README.md) · [H271 · Retour de masse U4 vers U3](271-banc/README.md)
+
 [H269 · Tension différentielle aux bornes du superviseur](269-supervision/README.md)
 
 [H268 · Courant caméra pendant une émission différée](268-residuel/README.md)

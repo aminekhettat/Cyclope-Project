@@ -1,5 +1,7 @@
 # H246 · U3 et WROOM sur le même rail
 
+**Résultats historiques.** Utiliser [H270](../270-retour/README.md) pour les valeurs corrigées du retour U4 vers U3.
+
 **C22 mérite un essai à fronts rapides. Le gain dépend du front. H227 reste intacte.** Ce complément de [H245](../245-cem/README.md) réunit les deux banques V33 dans un seul réseau. Les cas C22 seul et C8 seul sont des hypothèses de calcul sur V1. Ils ne constituent pas deux nouvelles versions du PCB.
 
 ## Résultat

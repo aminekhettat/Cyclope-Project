@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H269](../269-supervision/README.md) exige au moins 3,15968 V à U3 dans le pire scénario étudié de charge active, avant réserve. [H270](../270-retour/README.md) remplace H246 et H247. [H271](../271-banc/README.md) révise la résistance de liaison en J de 176,04 à 114,76 mΩ. Les résultats Direct de H250 et H256 restent des témoins à résistance majorée.
+
 [H250](../250-temoin-u3/README.md) confirme douze mesures LTspice sur 800 µs. Le WROOM descend à 3,231 V sur l’échelon. SYS manque de 16,91 mV au démarrage et le pilote avec inductances reste en échec.
 
 [H268](../268-residuel/README.md) chiffre à 63,68 mA le budget résiduel mixte pour garder la moitié du gain de H264. À 3,45 V et 400 mΩ, même la radio seule échoue au critère SYS.

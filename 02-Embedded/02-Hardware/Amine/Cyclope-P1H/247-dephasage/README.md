@@ -1,5 +1,7 @@
 # H247 · Décalage des appels de courant sur V33
 
+**Résultats historiques.** Utiliser [H270](../270-retour/README.md) pour les valeurs corrigées du retour U4 vers U3.
+
 **Le test simultané sous-estime le pire pic local de U3.** Dans le calcul lent de V2, les deux rampes synchrones plafonnent à 38,43 mV. Lorsque le front U3 commence à la fin de l’impulsion radio, le pic atteint 51,67 mV en P et 50,57 mV en J à 25 % de capacité. Le budget interne de 50 mV est alors dépassé sur les deux scénarios cuivre.
 
 ## Ce qui change par rapport à H246

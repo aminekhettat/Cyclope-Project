@@ -1,5 +1,7 @@
 # H259 · Courant réel du modèle entre U3 et le port WROOM
 
+**Réserve H271.** Le banc utilise une liaison U3 vers U4 de 176,04 mΩ en J. La [correction du trajet de masse](../271-banc/README.md) donne 114,76 mΩ. Conserver ces résultats comme témoins historiques.
+
 ## Front de charge simulé
 
 Le [témoin Direct](../250-temoin-u3/Direct.cir) fait passer la charge du WROOM de 95 à 355 mA en 100 ns. La charge auxiliaire locale passe simultanément de 100 à 120 mA. Les 475 mA sont donc demandés en deux points. La liaison U3 vers le WROOM conduit seulement 93,46 mA à la fin de la rampe radio. Les condensateurs locaux prennent d’abord le relais. Ce résultat est simulé. Le calendrier du banc ne reproduit pas la temporisation de démarrage de [H257](../257-reset/README.md).
