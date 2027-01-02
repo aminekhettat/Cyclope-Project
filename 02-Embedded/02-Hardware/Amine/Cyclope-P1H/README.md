@@ -1,5 +1,9 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H248 · Essai à commutation du TPS63802](248-commutation/README.md)
+
+[H247 · Décalage des appels de courant sur V33](247-dephasage/README.md)
+
 [H246 · Couplage entre U3 et le WROOM](246-v33/README.md)
 
 [H245 · Comparaison CEM sur copies de H227](245-cem/README.md)
