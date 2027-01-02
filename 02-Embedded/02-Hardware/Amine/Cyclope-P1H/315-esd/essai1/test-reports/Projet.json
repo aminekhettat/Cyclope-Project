@@ -1,0 +1,38 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T07:46:11+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1150 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] de C5 sur F.Cu",
+                    "pos": {
+                        "x": 114.525,
+                        "y": 73.105
+                    },
+                    "uuid": "2f32d38e-ffbd-411d-bd63-12d92ccdee59"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.39,
+                        "y": 72.71
+                    },
+                    "uuid": "4c35e8cd-72b9-4390-90d7-d1288c18e710"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}
