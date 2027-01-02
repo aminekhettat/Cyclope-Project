@@ -19,3 +19,9 @@ La variation de 21,754 mV en J et 20,330 mV en P est un écart de calcul à cour
 4. Les essais H250 et H256 restent les témoins historiques à résistance majorée. Les courants, PG, spectres et bilans énergétiques qui en dépendent gardent cette hypothèse, y compris H254, H255, H257, H259, H265 et H266. Les nouvelles mesures doivent être confrontées à chacune des conclusions concernées avant tout choix.
 
 Sous environnement jetable à basse priorité, exécuter `python3 cpu.py banc python3 banc.py` puis `python3 lancer.py RetourH227`. Le lanceur contrôle le modèle TI, surveille le CPU et vérifie le journal final et ses douze mesures. L’archivage du binaire en cache local conserve son empreinte et celle du circuit. Attendre la qualification du témoin corrigé avant les trois comparaisons corrigées.
+
+## Contrôle en cours de rampe
+
+Sur [les fenêtres closes](Fenetres.csv) entre 310 et 340 µs, la sortie culmine à 0,82531 V pour RetourH227 contre 0,82647 V pour Direct. Les maxima de L1 valent respectivement 1,9293 et 1,9271 A, les minima de VIN 3,19706 et 3,19699 V. DirectV1 est également présent et conserve la résistance majorée. Les traces courtes ne couvrent pas encore PG ni l’échelon radio. Aucune conclusion de stabilité.
+
+[fenetres.py](fenetres.py) lit uniquement les intervalles terminés, interpole aux extrémités, change le signe de I(Vsys) pour compter positivement le courant fourni et associe chaque valeur à l’empreinte du circuit. La référence Direct est l’archive de H250. Pour une relecture, passer à `python3 lecture.py fenetres python3 fenetres.py` les chemins des binaires RetourH227.raw et DirectV1.raw, avec leur circuit homonyme à côté. Une trace complète ajoutera des fenêtres et peut modifier les arrondis si les données ont été recompressées. Le [journal de lecture](ChargeLecture.csv) est indépendant des journaux de calcul.
