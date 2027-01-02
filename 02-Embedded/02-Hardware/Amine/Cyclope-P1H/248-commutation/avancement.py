@@ -3,8 +3,8 @@ import re,sys,struct
 from pathlib import Path
 for arg in sys.argv[1:]:
  p=Path(arg)
- assert p.stem in ('U3H227','U3V1','U3V2','U3C22','CaptureJ','CaptureP')
- ref=Path('../236-marge-io' if p.stem.startswith('Capture') else '.',p.stem+'.cir')
+ assert p.stem in ('U3H227','U3V1','U3V2','U3C22','CaptureJ','CaptureP','Direct','Entree','Sortie')
+ ref=Path('../236-marge-io' if p.stem.startswith('Capture') else '../250-temoin-u3' if p.stem in ('Direct','Entree','Sortie') else '.',p.stem+'.cir')
  assert ref.read_bytes()==p.with_suffix('.cir').read_bytes()
  with p.open('rb') as f:
   h=f.read(4096);offset=h.index('Binary:\n'.encode('utf-16le'))+16

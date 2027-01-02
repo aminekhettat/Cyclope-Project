@@ -3,8 +3,8 @@ import re,sys,csv,hashlib
 import numpy as np
 from pathlib import Path
 src=Path(sys.argv[1])
-assert src.stem in ('U3H227','U3V1','U3V2','U3C22')
-c=Path(src.stem+'.cir').read_bytes()
+assert src.stem in ('U3H227','U3V1','U3V2','U3C22','Direct','Entree','Sortie')
+c=Path('../250-temoin-u3' if src.stem in ('Direct','Entree','Sortie') else '.',src.stem+'.cir').read_bytes()
 assert c==src.with_suffix('.cir').read_bytes()
 buf=src.read_bytes()
 p=buf.index('Binary:\n'.encode('utf-16le'))+16

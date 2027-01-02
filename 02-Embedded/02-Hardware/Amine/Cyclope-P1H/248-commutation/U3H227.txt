@@ -1,0 +1,51 @@
+83df5a20a2d1b1b841288afd6c4f8a72311def407533b8e391078c5bd6889e34
+LTspice 26.2.1 for Windows
+Circuit: U3H227.cir
+Start Time: Sat Jan  2 01:39:55 2027
+Options:method=trap reltol=.002 trtol=7
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.002
+trtol = 7
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+U3H227.cir
+TPS63802_TRANS.LIB
+
+Measurement "pgon" FAIL'ed
+dem: MAX(V(out))=0.0640912055969 FROM 0 TO 0.00055
+creux: MIN(V(radio))=0.00866399332881 FROM 0.0006 TO 0.0007001
+local: MIN(V(out))=0.00882271490991 FROM 0.0006 TO 0.0007001
+vinbas: MIN(V(vin))=3.31999993324 FROM 0.0006 TO 0.0007001
+bobine: MAX(I(L1))=1.04023313522 FROM 0 TO 0.0008
+haut: MAX(V(radio))=0.00880579091609 FROM 0.0007001 TO 0.0008
+mini: MIN(V(radio))=0.00731376744807 FROM 0.00078 TO 0.0008
+maxi: MAX(V(radio))=0.00758487814107 FROM 0.00078 TO 0.0008
+perte: AVG(V(out)-V(radio))=0.000177559213941 FROM 0.00065 TO 0.0007
+entree: AVG(-V(src)*I(Vsys))=1.09916070468e-07 FROM 0.00065 TO 0.0007
+sortie: AVG(V(radio)*V(rf)+V(out)*V(aux))=0.00462511563453 FROM 0.00065 TO 0.0007
+
+Total elapsed time: 768.575 seconds.

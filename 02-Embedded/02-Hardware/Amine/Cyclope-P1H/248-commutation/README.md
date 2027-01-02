@@ -1,6 +1,6 @@
 # H248 · Essai à commutation du TPS63802
 
-**Banc en cours de qualification.** Le premier lancement concerne uniquement H227. Les trois autres circuits sont préparés pour le même essai. Le succès du calcul du point de repos ne suffit pas pour conclure à la stabilité.
+**Pilote H227 terminé, démarrage du modèle en échec.** Les trois autres circuits sont préparés et leur lancement reste suspendu au diagnostic H250.
 
 | Circuit | Géométrie | Valeurs |
 |---|---|---|
@@ -34,3 +34,39 @@ Le [contrôle indépendant des quatre circuits](Controle.csv) relit les valeurs 
 Les [points autour des extrema](U3H227-pointes.csv) situent VIN à −0,588 V à 308,773657 µs puis à 54,475 V à 308,824090 µs, avec une crête de courant de 1,040 A sur L1. Les points adjacents au maximum de tension sont séparés de quelques dizaines de picosecondes. La commutation et les branches inductives rendent la réponse très sensible aux capacités parasites directement aux broches. Le macro-modèle ne fournit pas de preuve de validité sur cette échelle de temps. Ne pas employer ce maximum comme tension physique de conception ni pour dimensionner une protection. Une erreur numérique, un manque d’amortissement ou une incompatibilité de modèle restent à départager.
 
 Les scripts demarrage.py et pointes.py lisent la trace LTspice compressée en cours, après vérification de l’identité binaire du circuit, des colonnes et de la monotonie des temps. Les deux fichiers ne couvrent que la fenêtre initiale. Conserver le calcul intégral pour comparer les extrema aux commandes de mesure. Le [témoin H250](../250-temoin-u3/README.md) isole la contribution du réseau inductif des condensateurs.
+
+## Origine de la pointe et courant effectivement demandé
+
+Le [relevé de charge](U3H227-paliers.csv) explique pourquoi le pilote ne peut pas servir au classement. Entre 600,1 et 700 µs, les deux charges commandent ensemble 475 mA. La limitation sous 2,8 V ramène le courant effectivement appliqué entre 1,477 et 2,314 mA sur les échantillons enregistrés, soit moins de 0,49 % de la demande. La commande de puissance sortie du fichier .cir multiplie par la consigne. Rejeter sa valeur dès que la limitation intervient.
+
+[Reconstruction de l’entrée](U3H227-Impulsion.csv). Le courant fourni au port VIN est la somme du courant de source et des trois courants de condensateurs orientés vers VIN. Pour les retrouver, flux.py impose la tension LTspice par morceaux linéaires aux trois branches RLC couplées. Le calcul propage l’état par exponentielle matricielle. Les conditions initiales supposent les condensateurs chargés à la tension de source et des courants nuls. Les trois départs à 280, 300 et 307 µs concordent à moins de 1 µA sur la fenêtre d’intérêt.
+
+| Grandeur | Avant le maximum de VIN de 117,95 ps | Après le maximum de VIN de 115,10 ps |
+|---|---:|---:|
+| Courant reconstruit au port VIN | 1,04184 A | 0,00357 A |
+| Courant L1 simulé | 1,04021 A | 1,03953 A |
+
+Le [bilan de flux](U3H227-Flux.csv) sur ces 233,05 ps donne −4,38234 V·ns pour la variation de courant dans les 20 nH de source multipliée par leur inductance. L’intégrale de la tension de cette inductance après retrait de la chute résistive donne −4,38284 V·ns. L’écart de 0,0114 % confirme la cohérence interne de cette branche. Le temps de descente interpolé entre 90 et 10 % du courant reconstruit est de 99,5 ps. Cette durée dépend du macro-modèle et des points enregistrés avec compression. La pente physique du circuit intégré reste inconnue.
+
+### Sensibilité à la commutation
+
+[105 calculs linéaires](Sensibilite.csv) appliquent une diminution de courant de 1,03827 A en rampe autour d’un état figé, puis maintiennent la perturbation 20 ns. À haute fréquence, les trois branches couplées en parallèle avec les 20 nH de source donnent 4,206 nH en H227 et 3,916 nH en V1 et V2. Les tensions ci-dessous sont des variations positives maximales du modèle linéaire. Elles ne constituent ni des tensions absolues ni une mesure du composant.
+
+| Rampe complète | H227 sans capacité directe au port | H227 avec 100 pF hypothétiques directement au port |
+|---|---:|---:|
+| 124,4 ps, même durée 90–10 % | 35,12 V | 6,73 V |
+| 1 ns | 4,39 V | 6,09 V |
+
+À 5 ns sans capacité directe au port, les pics sont de 0,907 V sur H227, 0,849 V sur V1 et 0,831 V sur V2. La sensibilité montre qu’une capacité directement au port peut créer une oscillation et accroître le pic pour certains fronts. Elle ne justifie aucun ajout physique. Les 10 à 500 pF balayés sont des hypothèses de sensibilité, distinctes des capacités de carte et sans valeur attribuée au fabricant. L’écart maximal entre deux pas de calcul est de 4,71 mV. La rampe uniforme ne reproduit pas la pente instantanée maximale de l’événement LTspice.
+
+Conserver les témoins H250 et demander, avant validation, la plage de validité fréquentielle du modèle et les caractéristiques de commutation au boîtier. Relever VIN directement entre les pastilles 10 et 8 de U3 avec une boucle de mesure courte après autorisation. Comparer les bandes passantes et les traces à charge réelle équivalente.
+
+### Traçabilité
+
+Les scripts demarrage.py, pointes.py, flux.py et paliers.py prennent le chemin de la trace .raw vivante en argument. Les tableaux dérivés conservent les points utiles après nettoyage des temporaires. Le script sensibilite.py rejoue le balayage à partir de ces tableaux et des fichiers .cir seuls. Exécuter chaque commande sous jetable.py à priorité basse via python3 lecture.py suivi du libellé et de la commande python3 correspondante.
+
+## Résultat terminal du pilote
+
+Le [journal LTspice](U3H227.txt) couvre 800 µs simulées, avec 768,575 secondes d’exécution. Le solveur a terminé. Le contrôle final du lanceur a rejeté le lot car la mesure pgon a échoué. Les onze autres commandes ont produit des valeurs. Le maximum de sortie avant 550 µs est de 64,091 mV et la crête de L1 de 1,04023 A. Ces extrema recoupent les points sauvegardés avant 500 µs. Le minimum au WROOM sur le palier fort tombe à 8,664 mV. Entre 780 et 800 µs la tension reste comprise entre 7,314 et 7,585 mV. L’échec est établi pour ce banc uniquement.
+
+La [qualification](Qualification.csv) recense chaque mesure et garde l’échec explicite, sans relancer la simulation. La colonne Preselection vaut zéro quand PG manque ou qu’une mesure de tension aux paliers montre la limitation. Même lorsqu’elle vaut un, vérifier les traces et les intervalles non couverts avant toute comparaison. Rejouer python3 lecture.py journal python3 bilan.py U3H227 depuis ce dossier. Ajouter les témoins terminés en arguments. Le journal de suivi CPU porte le code de sortie du simulateur. La décision électrique est distincte.
