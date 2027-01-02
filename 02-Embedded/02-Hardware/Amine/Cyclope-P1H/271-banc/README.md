@@ -37,3 +37,9 @@ L’intervalle clos de 360 à 390 µs donne les valeurs suivantes. Les extrema s
 | DirectV1 | 3,0241 V | 2,8445 V | 2,8193 V | 2,5066 A | 1,5201 A |
 
 Le retour corrigé augmente le maximum radio de 8,86 mV sur cette fenêtre et le pic de courant de la bobine de 3,88 mA par rapport à Direct. Le courant de source simulé est celui du banc SYS. La batterie et le power path ne sont pas modélisés ici. PG reste sous 0,66 mV pendant cet intervalle. Conserver le reset actif. Les échelons après PG et les mesures de fin restent à vérifier.
+
+### Sortie à 410 µs et premier appel du témoin V1
+
+Entre 390 et 410 µs, RetourH227 atteint 3,3748 V en sortie de U3 et 3,3600 V au WROOM. PG reste sous 0,78 mV. Le franchissement de 3,15 V ne suffit donc pas à établir la disponibilité du système. [H279](../279-dynamique/README.md) distingue les tensions du superviseur et du WROOM pendant cette montée.
+
+Entre 550 et 600 µs, le minimum radio de DirectV1 est de 3,229538 V, celui de Direct de 3,229534 V. L’écart de 4 µV ne justifie aucune préférence de placement. Ces deux témoins conservent la résistance de liaison surestimée. Attendre les cas corrigés et les phases radio suivantes avant le classement.
