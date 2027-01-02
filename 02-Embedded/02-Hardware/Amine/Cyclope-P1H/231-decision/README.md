@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H286](../286-couloirs/README.md) conserve les règles et corrige les largeurs. Les contrôles restent bloquants avec 57 écarts projet, 958 JLCPCB et 728 PCBWay.
+
 [H284](../284-retour/README.md) exclut la piste directe R9 vers U3 à voisins constants. Les deux ouvertures de vias et la défaillance propre de R9 restent à traiter séparément.
 
 [H283](../283-boucles/README.md) recoupe les courants avec LTspice. La perte du via de R9 laisse le WROOM connecté et sans protection démontrée contre la surtension.

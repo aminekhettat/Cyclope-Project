@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H286 · Carte et contrôles KiCad, 57 écarts projet](286-couloirs/README.md)
+
 [H285 · Correction physique des largeurs et contrôles KiCad](285-correction/README.md)
 
 [H284 · Perte du retour de U3](284-retour/README.md)
