@@ -20,3 +20,7 @@ Ces franchissements ne démontrent aucun rebond du signal RESET. Ils dépendent 
 Sur [Direct](Superviseur.csv), le minimum de U81 entre 410 et 799 µs est 3,23647 V au premier échelon de charge, vers 590,711 µs. La garde de 86,47 mV est conditionnelle à ce témoin historique. Les résultats de U56 et U301 sont [séparés](Local.csv). Conserver le [bilan PWM H272](../272-feedback/README.md) et les réserves PFM.
 
 Reproduire dans un environnement jetable à basse priorité avec `python3 cpu.py transfert python3 local.py` suivi des chemins des traces LTspice actives ou des index d’archive correspondants. Le témoin Direct est relu automatiquement. Les fenêtres supplémentaires s’ajoutent après acquisition. Le premier essai exploratoire a utilisé la masse U1.41 directement pour les traducteurs. La correction vers U3.8 précède tous les tableaux conservés. [AMDEC](AMDEC.csv) et [journal CPU](ChargeCPU.csv).
+
+### Lecture après libération de PG
+
+À 596,248 µs de trace acquise, RetourH227 donne 440,971 µs au premier passage de PG à 2 V, soit environ 39,73 µs après le dernier franchissement montant de 3,15 V estimé sur U81 pendant la rampe. Cette date de PG provient du modèle réduit avec R11 seule. Elle ne modélise ni le nœud partagé avec U56 ni la temporisation de U81. La reconstruction locale entre 410 et 450 µs donne au moins 3,3863 V sur U81. La tension simulée de U4 culmine à 3,43755 V pendant ce même intervalle. Entre 450 et 550 µs, la charge de test reste à zéro. Le courant de source quasi nul du modèle ne convient pas à l’estimation de la veille réelle.

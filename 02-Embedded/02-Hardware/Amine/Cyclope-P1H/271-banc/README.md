@@ -43,3 +43,7 @@ Le retour corrigé augmente le maximum radio de 8,86 mV sur cette fenêtre et le
 Entre 390 et 410 µs, RetourH227 atteint 3,3748 V en sortie de U3 et 3,3600 V au WROOM. PG reste sous 0,78 mV. Le franchissement de 3,15 V ne suffit donc pas à établir la disponibilité du système. [H279](../279-dynamique/README.md) distingue les tensions du superviseur et du WROOM pendant cette montée.
 
 Entre 550 et 600 µs, le minimum radio de DirectV1 est de 3,229538 V, celui de Direct de 3,229534 V. L’écart de 4 µV ne justifie aucune préférence de placement. Ces deux témoins conservent la résistance de liaison surestimée. Attendre les cas corrigés et les phases radio suivantes avant le classement.
+
+### Palier avant connexion des charges
+
+La [lecture H279](../279-dynamique/Franchissements.csv) donne 440,971 µs pour PG à 2 V sur RetourH227. De 410 à 450 µs, la sortie culmine à 3,44121 V et la liaison radio à 3,43755 V. Les deux tensions dépassent nominalement 3,3 V à vide. Le modèle n’inclut pas les charges réelles de veille. Conserver les réserves sur le mode basse consommation.
