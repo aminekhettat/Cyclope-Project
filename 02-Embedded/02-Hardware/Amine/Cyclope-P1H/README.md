@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H266 · Bilan énergétique du convertisseur et relâchement de la charge](266-energie/README.md)
+
 [H265 · Couplage de l’horloge, nappe et résonance au module](265-module/README.md)
 
 [H264 · Effet du décalage entre capture, commandes caméra et émission radio](264-cadence/README.md)
