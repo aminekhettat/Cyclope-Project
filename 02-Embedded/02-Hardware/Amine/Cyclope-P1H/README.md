@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H309 · Essai de séparation des perçages](309-percages/README.md)
+
 [H308 · Centres et diamètres de vias](308-centres/README.md)
 
 [H307 · RESETB sous U96](307-u96/README.md)

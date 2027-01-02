@@ -1,0 +1,19 @@
+13297 74867 49
+Défaut initial 1.4088730182493236e-13
+optimiser.py:168: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  sol=linprog(cost,A_ub=A,b_ub=limit,bounds=bounds,method="highs",options=dict(threads=1))
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+Counter({500000: 219, 450000: 69, 400000: 30})
+Counter({'GND': 55, 'V33': 49, 'ESP_EN': 35, 'PWDN': 23, 'SCK': 22, 'SDA': 21, 'EN_CORE': 19, 'RUN': 18, 'Q2': 12, 'USB5': 12, 'CLR2_N': 9, 'EN_IO': 9, 'GPIO12': 9, 'SIO_C': 9, 'VBUS': 9, 'EN_SENSE': 8, 'GPIO13': 8, 'VSYNC': 8, 'AL2': 7, 'BTN3': 7, 'REQ_IO': 7, 'RESETB': 7, 'TS': 7, 'ARM38': 6, 'ARM_N': 6, 'REQ_D': 6, 'SIO_D': 6, 'VRTC': 6, 'AL1': 5, 'A_D3': 5, 'PCLK': 5, 'VSYS': 5, 'A_D1': 4, 'REQ_A': 4, 'GPIO44': 3, 'IRQ': 3, 'PWROK': 3, 'A_D2': 2, 'CC2': 2, 'PWRON': 2, 'VREF': 2, 'A_HREF': 1, 'A_PCLK': 1, 'A_VSYNC': 1, 'BOOT': 1, 'BTN2': 1, 'CHGLED': 1, 'DOVDD': 1, 'HREF': 1, 'IO45_PD': 1, 'MCLK_ESP': 1, 'UART_TX': 1})
+Déplacement C25 (0.00187, 0.00187)
+Déplacement C2 (0.00187, 0.00187)
+Déplacement C27 (-0.018379, 0.016408)
+Déplacement C601 (-0.019978, 0.009138)
+Déplacement R13 (-0.000104, 0.0)
+Violations trouvées 0
+Trouvé 0 éléments non connectés
+Trouvé 0 problèmes de parité de schématique
+Rapport DRC sauvegardé en test-reports/Projet.json
+Ouvertures 0 Parité 0
+Projet 0 96
+Counter()

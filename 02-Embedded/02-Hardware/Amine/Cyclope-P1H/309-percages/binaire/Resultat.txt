@@ -1,0 +1,18 @@
+13328 74898 49
+Défaut initial 1.4088730182493236e-13
+optimiser.py:173: RuntimeWarning: Unrecognized options detected: {'threads'}. These will be passed to HiGHS verbatim.
+  sol=milp(cost,integrality=ints,bounds=Bounds(*zip(*bounds)),constraints=LinearConstraint(A,-np.inf,limit),options=dict(threads=1,time_limit=95,mip_rel_gap=.001))
+The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+Traceback (most recent call last):
+  File "optimiser.py", line 175, in <module>
+    assert sol.x is not None and np.max(A@sol.x-limit)<1.e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "cpu.py", line 6, in <module>
+    charge_cpu.run(sys.argv[1],sys.argv[2:])
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "../156-distribution/charge_cpu.py", line 59, in run
+    if proc.returncode:raise subprocess.CalledProcessError(proc.returncode,args)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+subprocess.CalledProcessError: Command '['python3', 'optimiser.py']' returned non-zero exit status 1.
