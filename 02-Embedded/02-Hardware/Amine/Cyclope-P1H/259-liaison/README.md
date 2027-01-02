@@ -62,3 +62,7 @@ Sur la [trace archivée](../254-bobine/Trace-625-650.csv), le WROOM reçoit 3,24
 ## Plateau de 650 à 700 µs
 
 La [trace de 63 803 points intérieurs](../254-bobine/Trace-650-700.csv) conserve 475 mA au total. Le port WROOM varie de 3,24141 à 3,24315 V. La liaison conduit 354,95 mA efficaces. Sa perte aller et retour atteint 1,109 µJ sur 50 µs, soit 22,18 mW. Le [courant de L1](../254-bobine/Courants.csv) atteint 1,033 A et le minimum estimé de [SYS](../255-source/Source.csv) vaut 3,270 V. Cette fenêtre s’arrête avant la descente de charge à 700,1 µs.
+
+## Descente de charge à 700,1 µs
+
+Pendant les 100 ns de descente du courant radio de 355 à 95 mA, la [liaison](Port.csv) conduit encore 359,69 mA à la fin de la rampe. Les condensateurs locaux récupèrent [13,58 nC](Charge.csv) pendant cette rampe, puis 211,66 nC au cours des 4,8 µs suivantes. La tension simulée côté radio culmine à 3,29004 V sur cet intervalle. Entre 780 et 790 µs elle varie de 3,28714 à 3,28876 V. Le déséquilibre de charge intégré reste inférieur à 0,045 % sur chaque fenêtre analysée. Ces résultats dépendent du modèle Direct sans inductances locales de découplage.

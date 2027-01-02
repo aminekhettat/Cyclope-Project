@@ -28,3 +28,7 @@ La [trace H254](../254-bobine/README.md) est compressée. Chaque tronçon compre
 Le [calcul](source.py) intègre V × I avec l’intégrale exacte du produit de deux interpolants linéaires sur chaque intervalle. Le [bilan](Energie.csv) compare l’énergie fournie à 3,32 V avec l’énergie reçue à VIN, les pertes dans les trois résistances et la variation de ½ L I² des 20 nH. Le contrôle échoue si le résidu dépasse 0,1 % de l’énergie fournie. Cela vérifie les signes et l’échelle du modèle. La répartition des pertes repose sur les matrices H232. La batterie et le comportement de l’AXP restent hors de ce calcul.
 
 Rejouer dans ce dossier avec `python3 cpu.py bilan python3 source.py` après extraction H254. Les énergies en µJ et les charges en µC portent sur la fenêtre indiquée. Ne pas additionner le cumul et les tronçons.
+
+## Après l’émission
+
+Sur [700 à 790 µs](Source.csv), la source débite 216,91 mA en moyenne et 224,66 mA efficaces. Le minimum de SYS reconstruit vaut 3,27011 V. Sur la fenêtre cumulée de 300 à 790 µs, la [garde minimale](Limites.csv) reste de −16,91 mV face à 3,20 V. Les huit passages sous le seuil totalisent 9,235 µs. Cette comparaison sert au dimensionnement. Elle ne démontre ni une réinitialisation réelle ni un fonctionnement sûr du capteur. Vérifier SYS et l’entrée des LDO au démarrage avant de libérer la caméra.

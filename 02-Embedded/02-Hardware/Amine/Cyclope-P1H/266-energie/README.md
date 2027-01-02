@@ -16,7 +16,7 @@ Le [détail](Port.csv) de 650 à 700 µs attribue 2,477 µJ aux 189,56 mΩ de so
 
 ## Relâchement du courant
 
-La [lecture provisoire](Descente.csv) des fenêtres closes jusqu’à 725 µs montre la chute de charge de 475 à 195 mA de 700,1 à 700,2 µs. Au port WROOM, le maximum de cette fenêtre vaut 3,29004 V à 702,386 µs. L’interpolation utilise les points de la trace et les bornes exactes de chaque intervalle. Qualifier la fin jusqu’à 800 µs et les autres variantes avant toute conclusion sur la régulation.
+La [lecture provisoire](Descente.csv) des fenêtres closes jusqu’à 750 µs montre la chute de charge de 475 à 195 mA de 700,1 à 700,2 µs. Au port WROOM, le maximum de cette fenêtre vaut 3,29004 V à 702,386 µs. L’interpolation utilise les points de la trace et les bornes exactes de chaque intervalle. Qualifier la fin jusqu’à 800 µs et les autres variantes avant toute conclusion sur la régulation.
 
 ## Méthode et contrôles
 
