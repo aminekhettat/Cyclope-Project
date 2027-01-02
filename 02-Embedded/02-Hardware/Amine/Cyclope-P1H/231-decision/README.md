@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H344](../344-supervision/README.md) 48,74 mV de garde à U81 en PWM statique. Premier cycle et transitions à qualifier.
+
 [H343](../343-preuves/README.md) 37 injections détectées et 37 reprises vérifiées localement. CI distante non exécutée.
 
 [H340](../340-horloge/README.md) Excursion modélisée de 49 mV à J2 contre 26 mV sur H227 à front identique.

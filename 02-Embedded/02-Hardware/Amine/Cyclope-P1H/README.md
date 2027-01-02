@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H344 · Démarrage et supervision](344-supervision/README.md)
+
 [H343 · Contrôle des preuves de H333](343-preuves/README.md)
 
 [H340 · Couplage XCLK et DOVDD](340-horloge/README.md)

@@ -1,0 +1,4 @@
+Fonction;Mode;Effet;Mesure et essai;État
+Supervision;V33 sous le seuil local de U81;Blocage ou reset au démarrage;Mesurer le dernier franchissement local, vérifier la temporisation et les quatre récepteurs de ESP_EN;Ouvert
+Supervision;Perturbation de PG_MR par une piste voisine;Redémarrage non demandé;Corréler CLR2_N RUN PG_MR et ESP_EN avec les événements USB et défauts caméra;Ouvert
+Conversion;Pic radio à faible capacité utile;Baisse de tension du WROOM;Observer le premier cycle et les transitions PWM PFM sur la pire source avec charge locale;Ouvert
