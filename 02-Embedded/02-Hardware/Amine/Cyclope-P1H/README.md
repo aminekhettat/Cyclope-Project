@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H307 · RESETB sous U96](307-u96/README.md)
+
 [H306 · Isolement SCK](306-sck/README.md)
 
 [H305 · Dégagement des vias et contrôle des passages locaux](305-passifs/README.md)

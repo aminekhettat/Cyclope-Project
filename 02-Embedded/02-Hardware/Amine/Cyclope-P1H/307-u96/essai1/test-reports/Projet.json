@@ -1,0 +1,38 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T07:11:50+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1343 mm)",
+            "items": [
+                {
+                    "description": "Piste [A_D6] sur In2.Cu, long. 0.9334 mm",
+                    "pos": {
+                        "x": 85.89,
+                        "y": 73.19
+                    },
+                    "uuid": "96bba6d6-e686-4bd6-a7b6-3456f658c743"
+                },
+                {
+                    "description": "Via [RESETB] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 85.75,
+                        "y": 73.65
+                    },
+                    "uuid": "d010f1b1-a616-440f-9024-435dc26a1467"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}
