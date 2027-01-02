@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H263](../263-adc/README.md) conserve la consigne de 2,8 V. La copie avec ponts de 34,8 et 10 kΩ évite la bande indéterminée au reset dans le modèle statique. Elle ne prouve ni la précision en charge ni la présence des trois rails en aval.
+
 [H262](../262-pointe/README.md) limite à 0,378 µs la tenue calculée au-dessus de 2,700 V pour 100 mA en J avec U151 à 175 mΩ et aval idéal de 1,6 µF. La pointe et sa durée restent à mesurer.
 
 [H261](../261-bilan/README.md) compare les douze cartes et actualise le registre AMDEC. La résistance AL1 baisse de 19,6 % de H155 à H227 en J. Le déficit IO demeure.

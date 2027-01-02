@@ -1,0 +1,4 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;Lecture optimiste au point R35 distant de U151;Autorisation à tension insuffisante;Mesurer simultanément R35 et entrée puis sortie U151 et tension module avec retours locaux;Ouvert
+F3;Présélection nominale rejetée par erreur cumulée du pont et de l’ADC;Absence d’image à 2,8 V;Vérifier calibration individuelle à chaud avec et sans radio et résistance de source réelle;Ouvert
+F2;Redémarrage GPIO3 avec AL2 maintenu;Configuration incertaine et conflit de débogage;Contrôler CHIP_PU GPIO3 VDD et profil eFuse pendant les cinq premières millisecondes et identifier les retours avec VDD nul;Ouvert
