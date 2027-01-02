@@ -1,0 +1,50 @@
+15908 75041 48
+optimiser.py:168: RuntimeWarning: Unrecognized options detected: {'threads'}. These will be passed to HiGHS verbatim.
+  sol=milp(cost,integrality=ints,bounds=Bounds(*zip(*bounds)),constraints=LinearConstraint(A*1000,-np.inf,limit*1000),options=dict(threads=1,time_limit=130,mip_rel_gap=.001))
+Time limit reached. (HiGHS Status 13: Time limit reached)
+Counter({500000: 222, 450000: 72, 400000: 24})
+Counter({'GND': 51, 'V33': 44, 'ESP_EN': 35, 'VSYS': 24, 'EN_CORE': 22, 'SCK': 19, 'RUN': 16, 'USB5': 12, 'ARM38': 11, 'ARM_N': 11, 'VBUS': 11, 'EN_SENSE': 10, 'RESETB': 10, 'SDA': 9, 'SIO_C': 9, 'CLR2_N': 8, 'BTN3': 7, 'GPIO12': 7, 'GPIO13': 7, 'AL2': 6, 'CC1': 6, 'PWDN': 6, 'REQ_D': 6, 'REQ_IO': 6, 'SIO_D': 6, 'V33_EN': 6, 'A_D3': 5, 'CC2': 5, 'REQ_A': 4, 'VSYNC': 4, 'ADC_A': 3, 'A_D1': 3, 'CLK2': 3, 'GPIO44': 3, 'A_D2': 2, 'VREF': 2, 'AL1': 1, 'ARM_RC': 1, 'A_HREF': 1, 'A_PCLK': 1, 'A_VSYNC': 1, 'CHGLED': 1, 'EN_IO': 1, 'HREF': 1, 'IO45_PD': 1, 'MCLK_ESP': 1, 'PCLK': 1, 'Q2': 1, 'VRTC': 1})
+Déplacement C25 (0.013808, 0.025862)
+Déplacement C2 (0.013808, 0.025862)
+Déplacement R36 (0.0, -0.05)
+Déplacement C20 (0.0, -0.02694)
+Déplacement C11 (0.0, -0.020977)
+Déplacement R113 (0.015143, 0.0)
+Déplacement C601 (-0.016802, 0.009138)
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+Violations trouvées 2
+Trouvé 0 éléments non connectés
+Trouvé 0 problèmes de parité de schématique
+Rapport DRC sauvegardé en test-reports/Projet.json
+Ouvertures 0 Parité 0
+Projet 2 96
+Counter({'courtyards_overlap': 2})

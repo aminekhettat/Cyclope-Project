@@ -1,0 +1,61 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T07:40:01+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Zones d'occupation d'empreintes chevauchantes",
+            "items": [
+                {
+                    "description": "Empreinte C11",
+                    "pos": {
+                        "x": 107.925,
+                        "y": 79.643033
+                    },
+                    "uuid": "1c30e029-6656-44f1-84ef-fede7f83818a"
+                },
+                {
+                    "description": "Empreinte C112",
+                    "pos": {
+                        "x": 107.616,
+                        "y": 77.948
+                    },
+                    "uuid": "418809a4-b3f4-405b-ab1d-652d8d815351"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Zones d'occupation d'empreintes chevauchantes",
+            "items": [
+                {
+                    "description": "Empreinte R113",
+                    "pos": {
+                        "x": 104.725143,
+                        "y": 78.065
+                    },
+                    "uuid": "274482d1-9506-4f95-8039-2355fe72aff3"
+                },
+                {
+                    "description": "Empreinte R112",
+                    "pos": {
+                        "x": 105.655,
+                        "y": 78.1
+                    },
+                    "uuid": "85927ec6-077a-44bc-903a-0e0248b08ccb"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

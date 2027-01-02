@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H313](../313-axes/README.md) ramène JLCPCB à 48 et PCBWay à 128. Deux jonctions à reprendre.
+
 [H312](../312-haut/README.md) conserve 879 contacts. JLCPCB 52 et PCBWay 132.
 
 [H311](../311-al2/README.md) conserve les 879 contacts. JLCPCB 54 et PCBWay 132.
