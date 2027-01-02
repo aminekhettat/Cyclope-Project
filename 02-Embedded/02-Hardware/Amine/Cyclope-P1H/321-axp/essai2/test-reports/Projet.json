@@ -1,0 +1,130 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T08:09:43+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Zones d'occupation d'empreintes chevauchantes",
+            "items": [
+                {
+                    "description": "Empreinte D1",
+                    "pos": {
+                        "x": 115.275,
+                        "y": 72.045
+                    },
+                    "uuid": "456e68fd-b619-4b2f-8e21-70b825c8e40e"
+                },
+                {
+                    "description": "Empreinte D3",
+                    "pos": {
+                        "x": 116.76,
+                        "y": 72.475
+                    },
+                    "uuid": "e6fec1fc-8f7d-4120-8eb1-7dccfaeacbd7"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Zones d'occupation d'empreintes chevauchantes",
+            "items": [
+                {
+                    "description": "Empreinte J1",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 78.35
+                    },
+                    "uuid": "9629fb2d-a0b8-4b30-ab03-029bf9cd5c9a"
+                },
+                {
+                    "description": "Empreinte D5",
+                    "pos": {
+                        "x": 118.475,
+                        "y": 72.565
+                    },
+                    "uuid": "fd30a781-6d05-4621-8670-56b90a19d5be"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1470 mm)",
+            "items": [
+                {
+                    "description": "Piste [USB5] sur B.Cu, long. 0.6364 mm",
+                    "pos": {
+                        "x": 118.6,
+                        "y": 72.85
+                    },
+                    "uuid": "b7b4d7d2-1cdf-4f2e-a7ed-29bd1ffdae6a"
+                },
+                {
+                    "description": "Pad 2 [GND] de D5 sur B.Cu",
+                    "pos": {
+                        "x": 118.125,
+                        "y": 72.565
+                    },
+                    "uuid": "e6c1a395-a745-42a4-8fa5-ac882c8338aa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1391 mm)",
+            "items": [
+                {
+                    "description": "Piste [GND] sur B.Cu, long. 0.4592 mm",
+                    "pos": {
+                        "x": 118.635,
+                        "y": 72.084
+                    },
+                    "uuid": "8b82a9fd-fbc9-4057-b5fb-33da79ed03ae"
+                },
+                {
+                    "description": "Pad 1 [USB5] de D5 sur B.Cu",
+                    "pos": {
+                        "x": 118.825,
+                        "y": 72.565
+                    },
+                    "uuid": "f167c59e-ead1-4a2f-8ead-6ef0accf96fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1358 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [CC1] de D3 sur B.Cu",
+                    "pos": {
+                        "x": 117.11,
+                        "y": 72.475
+                    },
+                    "uuid": "a493606c-ee61-4169-8591-98708865f983"
+                },
+                {
+                    "description": "Piste [GND] sur B.Cu, long. 0.7071 mm",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 71.918666
+                    },
+                    "uuid": "f3999051-b7da-4c65-bac1-d4db14abe521"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

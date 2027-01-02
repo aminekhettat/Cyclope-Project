@@ -1,0 +1,176 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T08:09:00+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1394 mm)",
+            "items": [
+                {
+                    "description": "Via [AL1] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.704,
+                        "y": 71.705
+                    },
+                    "uuid": "94eb5905-0c5d-4f43-b41d-58259690bb45"
+                },
+                {
+                    "description": "Piste [VSYS] sur F.Cu, long. 0.1273 mm",
+                    "pos": {
+                        "x": 117.3,
+                        "y": 71.476
+                    },
+                    "uuid": "fffc3123-4b9d-444a-8a08-c03eb324f954"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1394 mm)",
+            "items": [
+                {
+                    "description": "Piste [VSYS] sur F.Cu, long. 0.4760 mm",
+                    "pos": {
+                        "x": 117.3,
+                        "y": 71.0
+                    },
+                    "uuid": "40b0c619-9419-46c7-8fb8-27fe57b20acc"
+                },
+                {
+                    "description": "Via [AL1] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.704,
+                        "y": 71.705
+                    },
+                    "uuid": "94eb5905-0c5d-4f43-b41d-58259690bb45"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.0786 mm)",
+            "items": [
+                {
+                    "description": "Piste [GND] sur B.Cu, long. 0.0400 mm",
+                    "pos": {
+                        "x": 118.675,
+                        "y": 72.084
+                    },
+                    "uuid": "4262dafa-abd1-4b96-9885-7aab0761fe1d"
+                },
+                {
+                    "description": "Pad 1 [USB5] de D5 sur B.Cu",
+                    "pos": {
+                        "x": 118.825,
+                        "y": 72.475
+                    },
+                    "uuid": "f167c59e-ead1-4a2f-8ead-6ef0accf96fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1039 mm)",
+            "items": [
+                {
+                    "description": "Piste [GND] sur B.Cu, long. 0.4102 mm",
+                    "pos": {
+                        "x": 117.530036,
+                        "y": 72.208702
+                    },
+                    "uuid": "5b75fc1a-e0fb-4bf1-956c-faee7932b8c7"
+                },
+                {
+                    "description": "Pad 1 [CC1] de D3 sur B.Cu",
+                    "pos": {
+                        "x": 117.175,
+                        "y": 72.475
+                    },
+                    "uuid": "a493606c-ee61-4169-8591-98708865f983"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.0754 mm)",
+            "items": [
+                {
+                    "description": "Piste [GND] sur B.Cu, long. 0.4592 mm",
+                    "pos": {
+                        "x": 118.635,
+                        "y": 72.084
+                    },
+                    "uuid": "8b82a9fd-fbc9-4057-b5fb-33da79ed03ae"
+                },
+                {
+                    "description": "Pad 1 [USB5] de D5 sur B.Cu",
+                    "pos": {
+                        "x": 118.825,
+                        "y": 72.475
+                    },
+                    "uuid": "f167c59e-ead1-4a2f-8ead-6ef0accf96fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.0786 mm)",
+            "items": [
+                {
+                    "description": "Piste [GND] sur B.Cu, long. 0.1768 mm",
+                    "pos": {
+                        "x": 118.8,
+                        "y": 71.959
+                    },
+                    "uuid": "eaea6981-351e-4867-a6d6-9c5340afd125"
+                },
+                {
+                    "description": "Pad 1 [USB5] de D5 sur B.Cu",
+                    "pos": {
+                        "x": 118.825,
+                        "y": 72.475
+                    },
+                    "uuid": "f167c59e-ead1-4a2f-8ead-6ef0accf96fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1446 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [CC1] de D3 sur B.Cu",
+                    "pos": {
+                        "x": 117.175,
+                        "y": 72.475
+                    },
+                    "uuid": "a493606c-ee61-4169-8591-98708865f983"
+                },
+                {
+                    "description": "Piste [GND] sur B.Cu, long. 0.2700 mm",
+                    "pos": {
+                        "x": 117.8,
+                        "y": 72.208702
+                    },
+                    "uuid": "fed1871f-c815-445a-a58f-ea53ed9fe6e1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}
