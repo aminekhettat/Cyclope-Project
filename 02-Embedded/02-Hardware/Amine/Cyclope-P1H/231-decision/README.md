@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H346](../346-protections/README.md) Détrompage physique et reprise après surtension à démontrer.
+
 [H345](../345-contact/README.md) Marge thermique négative à 35 °C.
 
 [H342](../342-video/README.md) PCLK à 24 MHz en déficit dans un cas de contrainte.

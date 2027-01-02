@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H346 · Protection USB et sens de la nappe](346-protections/README.md)
+
 [H345 · Températures, cadence et énergie](345-contact/README.md)
 
 [H342 · Vidéo et bus de commande](342-video/README.md)
