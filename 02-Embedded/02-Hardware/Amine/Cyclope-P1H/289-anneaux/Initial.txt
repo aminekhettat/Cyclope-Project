@@ -1,0 +1,5 @@
+Dimensions (28570, 2037)
+placement.py:69: RuntimeWarning: Unrecognized options detected: {'threads'}. These will be passed to HiGHS verbatim.
+  res=milp(cost,integrality=ints,bounds=Bounds(lower,upper),constraints=LinearConstraint(A,limits,np.inf),options=dict(time_limit=50,mip_rel_gap=.002,threads=1))
+Time limit reached. (HiGHS Status 13: Time limit reached) -1118.8817978301101 0.0
+Counter({0.5: 113, 0.4: 105, 0.45: 100})

@@ -1,0 +1,44 @@
+Dimensions (28576, 2039)
+placement.py:71: RuntimeWarning: Unrecognized options detected: {'threads'}. These will be passed to HiGHS verbatim.
+  res=milp(cost,integrality=ints,bounds=Bounds(lower,upper),constraints=LinearConstraint(A,limits,np.inf),options=dict(time_limit=300,mip_rel_gap=.002,threads=1))
+Optimization terminated successfully. (HiGHS Status 7: Optimal) -1106.5615690955067 0.0
+Counter({0.5: 111, 0.4: 105, 0.45: 102})
+Violations trouvées 57
+Trouvé 0 éléments non connectés
+Trouvé 0 problèmes de parité de schématique
+Rapport DRC sauvegardé en test-reports/Projet.json
+Ouvertures 0 Parité 0
+Projet 57 96
+Counter({'clearance': 38, 'copper_edge_clearance': 19})
+Violations trouvées 0
+Rapport ERC sauvegardé en test-reports/ERC.json
+Violations trouvées 258
+Trouvé 0 éléments non connectés
+Trouvé 0 problèmes de parité de schématique
+Rapport DRC sauvegardé en test-reports/JLCPCB.json
+Ouvertures 0 Parité 0
+JLCPCB 258 966
+Counter({'via_diameter': 105, 'annular_width': 105, 'clearance': 48})
+Violations trouvées 344
+Trouvé 0 éléments non connectés
+Trouvé 0 problèmes de parité de schématique
+Rapport DRC sauvegardé en test-reports/PCBWay.json
+Ouvertures 0 Parité 0
+PCBWay 344 732
+Counter({'annular_width': 199, 'hole_to_hole': 66, 'clearance': 54, 'hole_clearance': 25})
+Contacts 839 863 0.0006756713702951167 hors axe 65
+Vias Counter({'0.5': 111, '0.4': 105, '0.45': 102}) déplacés 245
+Projet clearance 38 38 0 0
+Projet copper_edge_clearance 19 19 0 0
+JLCPCB annular_width 199 105 43 137
+JLCPCB clearance 48 48 0 0
+JLCPCB via_diameter 199 105 43 137
+PCBWay annular_width 199 199 74 74
+PCBWay clearance 54 54 0 0
+PCBWay hole_clearance 46 25 0 21
+PCBWay hole_to_hole 85 66 0 19
+26 défauts injectés refusés et retours au succès
+Projet 57 Counter({'clearance': 38, 'copper_edge_clearance': 19})
+JLCPCB 258 Counter({'via_diameter': 105, 'annular_width': 105, 'clearance': 48})
+PCBWay 344 Counter({'annular_width': 199, 'hole_to_hole': 66, 'clearance': 54, 'hole_clearance': 25})
+Fabrication bloquée
