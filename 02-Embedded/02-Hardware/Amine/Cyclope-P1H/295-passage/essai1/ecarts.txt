@@ -1,0 +1,54 @@
+Projet 0 0 Counter({'copper_edge_clearance': 20, 'clearance': 11, 'shorting_items': 8, 'hole_clearance': 7, 'tracks_crossing': 4, 'solder_mask_bridge': 3})
+sol [124.300411, 78.95]Via [GPIO12] [124.9425, 78.975]Pad 3 [PWDN] de Q2 L’ouvertur
+sol [124.300411, 80.685589]Piste [GPIO12] [124.9425, 78.975]Pad 3 [PWDN] de Q2 L’ouvertur
+sol [99.65, 82.3]Piste [IO45_PD] [100.615, 81.945]Pad 2 [GND] de R28 L’ouvertur
+cop [76.5, 63.0]Segment [93.45, 63.365002]Piste [CHGLED]  0.3000 mm
+cop [76.5, 63.0]Segment [83.5, 63.575]Piste [CHGLED]  0.4190 mm
+cop [76.5, 63.0]Segment [107.457002, 63.484]Piste [CHGLED]  0.4190 mm
+cop [76.5, 63.0]Segment [105.844, 63.484]Piste [CHGLED]  0.3030 mm
+cop [76.5, 63.0]Segment [83.591, 63.484]Piste [CHGLED]  0.4190 mm
+cop [76.5, 63.0]Segment [93.568998, 63.484]Piste [CHGLED]  0.4190 mm
+cop [76.5, 63.0]Segment [87.041001, 63.484]Piste [CHGLED]  0.3000 mm
+cop [76.5, 63.0]Segment [105.96, 63.368]Piste [CHGLED]  0.3030 mm
+cop [76.5, 63.0]Segment [107.341002, 63.368]Piste [CHGLED]  0.3030 mm
+cop [76.5, 63.0]Segment [111.334, 63.484]Piste [CHGLED]  0.4190 mm
+cop [76.5, 63.0]Segment [87.159999, 63.365002]Piste [CHGLED]  0.3000 mm
+cop [107.0, 82.55]Segment [106.36, 82.37]Via [ESP_EN]  0.4648 mm
+cop [107.0, 82.55]Segment [106.125, 82.866]Piste [GPIO12]  0.3303 mm
+cop [128.0, 82.55]Segment [106.125, 82.866]Piste [GPIO12]  0.3303 mm
+cop [76.5, 63.0]Segment [86.85, 63.575]Piste [VRTC]  0.3000 mm
+cop [76.5, 63.0]Segment [105.3585, 63.3665]Piste [VRTC]  0.3015 mm
+cop [76.5, 63.0]Segment [87.059999, 63.365001]Piste [VRTC]  0.3000 mm
+cop [76.5, 63.0]Segment [105.15, 63.575]Piste [VRTC]  0.3015 mm
+cop [76.5, 63.0]Segment [120.482501, 63.3665]Piste [VRTC]  0.3015 mm
+cop [76.5, 63.0]Segment [93.460001, 63.365001]Piste [VRTC]  0.3000 mm
+sho [106.36, 82.37]Via [ESP_EN] [106.125, 82.866]Piste [GPIO12] Eléments c
+hol [106.125, 82.866]Piste [GPIO12] [106.36, 82.37]Via [ESP_EN]  0.0196 mm
+cle [106.36, 82.37]Piste [ESP_EN] [106.125, 82.866]Piste [GPIO12]  0.0546 mm
+cle [106.36, 82.289646]Piste [ESP_EN] [106.125, 82.866]Piste [GPIO12]  0.1114 mm
+tra [111.660684, 81.949648]Piste [ESP_EN] [106.125, 82.866]Piste [GPIO12] Pistes se
+sho [124.9425, 78.975]Pad 3 [PWDN] de Q2 [124.300411, 80.685589]Piste [GPIO12] Eléments c
+tra [115.269332, 78.341]Piste [ESP_EN] [107.045, 81.946]Piste [GPIO12] Pistes se
+sho [111.660684, 81.949648]Piste [ESP_EN] [107.045, 81.946]Piste [GPIO12] Eléments c
+cle [106.18, 82.04]Piste [GPIO13] [106.36, 82.37]Via [ESP_EN]  0.1109 mm
+hol [106.18, 82.04]Piste [GPIO13] [106.36, 82.37]Via [ESP_EN]  0.2109 mm
+sho [106.03, 82.04]Piste [ESP_EN] [106.18, 82.04]Piste [GPIO13] Eléments c
+cle [106.18, 82.04]Piste [GPIO13] [105.36, 82.04]Piste [ESP_EN]  0.0200 mm
+cle [106.36, 82.37]Via [ESP_EN] [102.64, 82.04]Piste [GPIO13]  0.1109 mm
+hol [102.64, 82.04]Piste [GPIO13] [106.36, 82.37]Via [ESP_EN]  0.2109 mm
+tra [106.03, 82.04]Piste [ESP_EN] [102.64, 82.04]Piste [GPIO13] Pistes se
+tra [102.64, 82.04]Piste [GPIO13] [105.1, 82.3]Piste [ESP_EN] Pistes se
+sho [102.64, 82.04]Piste [GPIO13] [105.36, 82.04]Piste [ESP_EN] Eléments c
+cle [97.548999, 82.3]Piste [ESP_EN] [102.64, 82.04]Piste [GPIO13]  0.1300 mm
+sho [122.9, 80.6]Piste [ARM_N] [124.300411, 78.95]Via [GPIO12] Eléments c
+hol [122.9, 80.6]Piste [ARM_N] [124.300411, 78.95]Via [GPIO12]  0.0115 mm
+cle [97.548999, 82.3]Piste [ESP_EN] [102.5, 81.9]Piste [GPIO13]  0.1300 mm
+sho [99.65, 82.3]Piste [IO45_PD] [100.615, 81.945]Pad 2 [GND] de R28 Eléments c
+cle [99.095, 82.6]Piste [BOOT] [96.634, 82.866]Piste [GPIO12]  0.1360 mm
+cle [96.634, 82.866]Piste [GPIO12] [103.960206, 82.6]Piste [BOOT]  0.1360 mm
+cle [96.634, 82.866]Piste [GPIO12] [98.715, 82.22]Piste [BOOT]  0.1360 mm
+sho [124.9425, 78.975]Pad 3 [PWDN] de Q2 [124.300411, 78.95]Via [GPIO12] Eléments c
+hol [124.9425, 78.975]Pad 3 [PWDN] de Q2 [124.300411, 78.95]Via [GPIO12]  0.0000 mm
+cle [105.8, 82.46]Via [RUN] [105.69, 82.866]Piste [GPIO12]  0.1410 mm
+hol [105.69, 82.866]Piste [GPIO12] [105.8, 82.46]Via [RUN]  0.2410 mm
+hol [124.9425, 78.975]Pad 3 [PWDN] de Q2 [124.300411, 78.95]Via [GPIO12]  0.0000 mm
