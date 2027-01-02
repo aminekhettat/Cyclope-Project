@@ -1,0 +1,14 @@
+Counter({(0.45, 'piste'): 202, (0.45, 'pad'): 65, (0.4, 'piste'): 54, (0.4, 'pad'): 19, (0.45, 'via'): 13, (0.4, 'via'): 5, (0.4, 'bord'): 4})
+Traceback (most recent call last):
+  File "/home/akhettat/Documents/Projects/Cyclope-BG/02-Embedded/02-Hardware/Amine/Cyclope-P1H/320-usb/contacts.py", line 34, in <module>
+    assert not perdus, "Revoir tout contact perdu"
+           ^^^^^^^^^^
+AssertionError: Revoir tout contact perdu
+Traceback (most recent call last):
+  File "/home/akhettat/Documents/Projects/Cyclope-BG/02-Embedded/02-Hardware/Amine/Cyclope-P1H/320-usb/lecture.py", line 6, in <module>
+    charge_cpu.run(sys.argv[1],sys.argv[2:])
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/akhettat/Documents/Projects/Cyclope-BG/02-Embedded/02-Hardware/Amine/Cyclope-P1H/320-usb/../156-distribution/charge_cpu.py", line 59, in run
+    if proc.returncode:raise subprocess.CalledProcessError(proc.returncode,args)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+subprocess.CalledProcessError: Command '['python3', 'contacts.py']' returned non-zero exit status 1.

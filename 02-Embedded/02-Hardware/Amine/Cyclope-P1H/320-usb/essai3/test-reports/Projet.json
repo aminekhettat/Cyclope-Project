@@ -1,0 +1,38 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T08:05:36+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1232 mm)",
+            "items": [
+                {
+                    "description": "Piste [Q2] sur F.Cu, long. 2.8553 mm",
+                    "pos": {
+                        "x": 105.446018,
+                        "y": 75.582239
+                    },
+                    "uuid": "420b80a8-e0db-4f81-9998-d0f70ef38d1d"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.848007,
+                        "y": 75.522612
+                    },
+                    "uuid": "5b7eba97-3d33-4436-bd78-19a4d67c65f9"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

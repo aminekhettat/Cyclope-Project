@@ -1,0 +1,107 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T08:01:26+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1326 mm)",
+            "items": [
+                {
+                    "description": "Via [V33] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.6508,
+                        "y": 78.5094
+                    },
+                    "uuid": "2793094a-bd79-4098-9e49-6bb5e5682a22"
+                },
+                {
+                    "description": "Piste [USB_DM] sur F.Cu, long. 0.8506 mm",
+                    "pos": {
+                        "x": 103.987,
+                        "y": 77.878
+                    },
+                    "uuid": "a1380ca5-5771-4f61-aeda-1416d6f26439"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.0918 mm)",
+            "items": [
+                {
+                    "description": "Piste [RESETB] sur In2.Cu, long. 0.7844 mm",
+                    "pos": {
+                        "x": 102.75,
+                        "y": 76.254688
+                    },
+                    "uuid": "35bf499b-6647-4b09-9318-83b2d79b0606"
+                },
+                {
+                    "description": "Via [GATE_PWDN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.21,
+                        "y": 76.37
+                    },
+                    "uuid": "dd7abe3f-6c22-4e7d-b079-d095f8d9c9cb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2418 mm)",
+            "items": [
+                {
+                    "description": "Piste [RESETB] sur In2.Cu, long. 0.7844 mm",
+                    "pos": {
+                        "x": 102.75,
+                        "y": 76.254688
+                    },
+                    "uuid": "35bf499b-6647-4b09-9318-83b2d79b0606"
+                },
+                {
+                    "description": "Via [GATE_PWDN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.21,
+                        "y": 76.37
+                    },
+                    "uuid": "dd7abe3f-6c22-4e7d-b079-d095f8d9c9cb"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Piste [RESETB] sur In2.Cu, long. 0.3607 mm",
+                    "pos": {
+                        "x": 102.75,
+                        "y": 76.615424
+                    },
+                    "uuid": "44afb7be-d42c-482c-8765-9995d02d1934"
+                },
+                {
+                    "description": "Via [GATE_PWDN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.21,
+                        "y": 76.37
+                    },
+                    "uuid": "dd7abe3f-6c22-4e7d-b079-d095f8d9c9cb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

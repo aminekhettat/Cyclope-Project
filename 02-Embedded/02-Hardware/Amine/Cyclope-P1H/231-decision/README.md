@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H320](../320-usb/README.md) Témoin PCBWay à 124. JLCPCB inchangé, reprise sur H319.
+
 [H319](../319-sioc/README.md) élargit le via caméra. JLCPCB 38 et PCBWay 126.
 
 [H318](../318-v33/README.md) ramène JLCPCB à 40 et maintient PCBWay à 126. Jeu de perçage à reprendre près de U601.
