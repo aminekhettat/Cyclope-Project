@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H292](../292-vrtc/README.md) teste C110 Murata. 50 écarts projet, 253 JLCPCB, 339 PCBWay. Aucun feu vert.
+
 [H291](../291-d6/README.md) part de H289 avec 52 écarts projet. Revoir la longueur du retour ESD de D6. H290 rejetée.
 
 [H288](../288-reperes/README.md) corrige les écarts de sérigraphie des deux profils. Les 57 défauts du cuivre projet, les vias et la lisibilité après montage restent ouverts.

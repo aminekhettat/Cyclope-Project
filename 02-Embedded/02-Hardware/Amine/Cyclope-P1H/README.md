@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H292 · Carte, nomenclature et rapports KiCad](292-vrtc/README.md)
+
 [H291 · Contournement de D6 et contrôles](291-d6/README.md) · [H290 · Essai C110 rejeté](290-c110/README.md)
 
 [H289 · Réduction des écarts sur les vias](289-anneaux/README.md)
