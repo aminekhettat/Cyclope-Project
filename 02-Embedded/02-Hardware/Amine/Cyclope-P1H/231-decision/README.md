@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H316](../316-q2/README.md) conserve la paire USB. JLCPCB 44 et PCBWay 126.
+
 [H315](../315-esd/README.md) supprime un écart de perçage et élargit la masse. JLCPCB 46 et PCBWay 126.
 
 [H314](../314-jonctions/README.md) conserve 880 contacts et redresse les deux jonctions. JLCPCB 48 et PCBWay 128.
