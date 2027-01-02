@@ -1,6 +1,6 @@
 # H254 · Courant de démarrage de L1 et des pistes LX1 et LX2
 
-[Résultats jusqu’au premier échelon de charge](../250-temoin-u3/README.md). La crête de L1 reste à 2,506 A sur la fenêtre étendue à 550 µs.
+[Résultats jusqu’au premier échelon de charge](../250-temoin-u3/README.md). La crête de L1 reste à 2,506 A sur la fenêtre étendue à 650 µs.
 
 **La crête H07 de 2,015 A ne couvre pas ce démarrage.** La [première fenêtre](Trace-300-360.csv) puis la [seconde](Trace-360-390.csv) portent la crête à 2,506 A à 363,139 µs. À 390 µs, la sortie atteint 2,844 V et PG reste bas. Le maximum est provisoire. Le [témoin Direct](../250-temoin-u3/README.md) omet les inductances locales des banques de condensateurs. Voir aussi la [chute de SYS](../255-source/README.md).
 

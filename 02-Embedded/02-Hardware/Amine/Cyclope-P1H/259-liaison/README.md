@@ -54,3 +54,7 @@ Dans ce répertoire sous jetable.py à priorité basse, utiliser `python3 cpu.py
 ## Suite du palier de 603 à 625 µs
 
 La [liaison](Port.csv) atteint 370,46 mA en crête et 357,97 mA efficaces. La tension simulée au WROOM reste entre 3,23083 et 3,24499 V. Sur 22 µs, la charge de 355 mA demande 7,810 µC et les condensateurs récupèrent 64,03 nC. La piste et son retour dissipent ensemble 0,4963 µJ. Le [recoupement](Charge.csv) des pertes donne un écart inférieur à 0,013 pJ sur ce tronçon. La fenêtre ne couvre pas encore la fin du palier.
+
+## Plateau de 625 à 650 µs
+
+Sur la [trace archivée](../254-bobine/Trace-625-650.csv), le WROOM reçoit 3,24176 à 3,24361 V. La [liaison](Port.csv) conduit en moyenne 354,814 mA, avec 354,868 mA efficaces et 365,985 mA crête. Les condensateurs locaux fournissent 4,62 nC sur 8,875 µC demandés. La perte résistive aller et retour atteint 0,5542 µJ en 25 µs, soit 22,17 mW pendant cette fenêtre. La charge totale de 475 mA est intégralement appliquée de 600,1 à 650 µs selon le [contrôle des paliers](../248-commutation/Direct-paliers.csv). La réponse à la suppression de cette charge reste à qualifier.
