@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H248](../248-commutation/README.md) relève une anomalie de démarrage du modèle actif avant la charge. Aucun classement des variantes sur ce banc jusqu’au diagnostic [H250](../250-temoin-u3/README.md). [H249](../249-couplage-camera/README.md) ne justifie aucun changement de C19 ou C161 pour le bruit d’horloge.
+
 [H247 · Appels décalés](../247-dephasage/README.md) demande de tester un décalage de +95 ns et de qualifier la capacité effective de C22. Le signal radio reste à mesurer et la marge de U3 est insuffisante dans le modèle passif. [H248](../248-commutation/README.md) étudie la réponse active.
 
 [H245 · Décision CEM](../245-cem/README.md) conserve H227. Le gain simulé de C22 reste à vérifier. La variante à six substitutions dégrade le délai de décharge des trois rails caméra. Aucun filtre supplémentaire retenu.

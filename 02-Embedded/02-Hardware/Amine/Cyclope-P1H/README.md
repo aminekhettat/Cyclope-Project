@@ -1,5 +1,9 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H250 · Témoins de démarrage du convertisseur](250-temoin-u3/README.md)
+
+[H249 · Couplage entre horloge et alimentation caméra](249-couplage-camera/README.md)
+
 [H248 · Essai à commutation du TPS63802](248-commutation/README.md)
 
 [H247 · Décalage des appels de courant sur V33](247-dephasage/README.md)
