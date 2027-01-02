@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H264](../264-cadence/README.md) estime à 68,68 mV le gain sur le seuil batterie en séparant les deux phases sous hypothèse de repos complet de la caméra en émission. Le déficit IO demeure sur H227.
+
 [H236 · Trace intégrale](../236-marge-io/README.md) confirme le déficit IO de 4,083 mV à capacité nominale sans émission en J. La moyenne sur les cinq dernières microsecondes reste 3,903 mV sous la garde.
 
 [H263](../263-adc/README.md) conserve la consigne de 2,8 V. La copie avec ponts de 34,8 et 10 kΩ évite la bande indéterminée au reset dans le modèle statique. Elle ne prouve ni la précision en charge ni la présence des trois rails en aval.

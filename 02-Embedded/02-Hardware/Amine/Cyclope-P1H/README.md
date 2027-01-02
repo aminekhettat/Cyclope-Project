@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H264 · Effet du décalage entre capture, commandes caméra et émission radio](264-cadence/README.md)
+
 [H263 · Ponts ADC et garantie de tension avant activation de la caméra](263-adc/README.md)
 
 [H262 · Tenue de la pointe caméra et vérification LTspice](262-pointe/README.md)
