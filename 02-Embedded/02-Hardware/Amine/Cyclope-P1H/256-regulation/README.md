@@ -1,0 +1,13 @@
+# H256 · Préparation des comparaisons de régulation
+
+**Trois circuits préparés et contrôlés. Aucun résultat de régulation disponible pour ces trois cas.** Le [générateur](reduire.py) repart des quatre fichiers H248. Il reproduit [Direct](../250-temoin-u3/Direct.cir) à l’octet près, puis vérifie la liste exhaustive des [différences](Delta.csv). Les onze capacités conservent leur ESR de 20 mΩ. La liaison U3 vers le WROOM conserve son inductance, ainsi que la source. Les onze inductances locales et les 39 couplages retirés rendent ce contrôle impropre à qualifier le bruit de commutation. Conserver les analyses [H245](../245-cem/README.md) et [H246](../246-v33/README.md) pour les différences de géométrie.
+
+| Comparaison | Paramètre isolé |
+|---|---|
+| [DirectV1](DirectV1.cir) face à Direct | −0,626 mΩ sur la source et +0,35 nΩ sur la liaison au WROOM. À 1,521 A figé, l’écart de chute source vaut 0,95 mV. |
+| [DirectC22](DirectC22.cir) face à DirectV1 | C22 effectif de 50 à 500 nF |
+| [DirectV2](DirectV2.cir) face à DirectC22 | C7 et C8 effectifs de 50 à 500 nF chacun |
+
+Les trois autres modifications de V2 sur les rails caméra restent hors de ce modèle. Le retard de décharge identifié en H245 reste bloquant.
+
+Le [lanceur](lancer.py) exige la présélection du témoin complet par [H248](../248-commutation/bilan.py) et son journal lié au circuit. Le seuil de 2,8 V du banc permet de vérifier que la charge commandée est effectivement appliquée. Il ne valide pas les tensions du WROOM. Le témoin est encore en rampe à 400 µs. Attendre la fin du calcul et la vérification des douze mesures avant tout lancement sous jetable.py. Comparer les échelons avec les mêmes fronts et vérifier aussi la fin de rampe, le relâchement et l’ondulation. Une réponse transitoire favorable seule ne prouve pas la marge de phase.

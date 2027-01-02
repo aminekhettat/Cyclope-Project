@@ -13,6 +13,8 @@
 | 340–360 | 1,648 | 1,696 | 2,440 |
 | 360–390 | 1,469 | 1,529 | 2,506 |
 | 300–390 | 1,203 | 1,343 | 2,506 |
+| 390–400 | 1,164 | 1,191 | 1,642 |
+| 300–400 | 1,199 | 1,329 | 2,506 |
 
 Sur 300 à 390 µs, les 45 dépassements de la référence H07 cumulent 8,102 µs. Le plus long atteint 369 ns. La chute crête des pistes LX atteint 12,37 mV et leurs pertes cumulées 0,802 µJ contre 6,497 µJ dans la résistance de L1.
 

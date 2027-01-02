@@ -1,15 +1,16 @@
 # H255 · Appel sur SYS au démarrage de U3
 
-**Garder la caméra inhibée pendant la rampe de U3.** Dans le témoin Direct, SYS estimé passe sous 3,20 V dès 361,269 µs. Le minimum de 3,1831 V laisse un déficit de 16,9 mV. Les huit excursions totalisent 9,235 µs, dont 7,768 µs en continu. PG reste sous 0,66 mV. Ce cas se produit avant la demande de charge radio et avant toute autorisation caméra. Il ne justifie donc pas un défaut caméra mémorisé à chaque démarrage.
+**Garder la caméra inhibée pendant la rampe de U3.** Dans le témoin Direct, SYS estimé passe sous 3,20 V dès 361,269 µs. Le minimum de 3,1831 V laisse un déficit de 16,9 mV. Les huit excursions totalisent 9,235 µs, dont 7,768 µs en continu. PG reste sous 0,72 mV à 400 µs. Ce cas se produit avant la demande de charge radio et avant toute autorisation caméra. Il ne justifie donc pas un défaut caméra mémorisé à chaque démarrage.
 
 | Fenêtre en µs | Courant source efficace | Pic source | Minimum SYS estimé | Minimum VIN |
 |---|---:|---:|---:|---:|
 | 300–360 | 0,525 A | 1,241 A | 3,2083 V | 3,0723 V |
 | 360–390 | 1,207 A | 1,521 A | 3,1831 V | 3,0231 V |
+| 390–400 | 1,037 A | 1,118 A | 3,2194 V | 3,1040 V |
 
-La [source](Source.csv) culmine à 366,160 µs avec 2,310 A dans L1. Au pic de L1 à 363,139 µs, elle fournit 1,456 A. Le courant de la branche U3 dépasse les 0,771 A du scénario H232 pendant 40,469 µs. Intégrer ce cas séparément au bilan de démarrage. Le courant du pack reste à établir avec le modèle de U1 et ses réserves locales.
+La [source](Source.csv) culmine à 366,160 µs avec 2,310 A dans L1. Au pic de L1 à 363,139 µs, elle fournit 1,456 A. Le courant de la branche U3 dépasse les 0,771 A du scénario H232 pendant 50,469 µs sur 300 à 400 µs. Intégrer ce cas séparément au bilan de démarrage. Le courant du pack reste à établir avec le modèle de U1 et ses réserves locales.
 
-Sur 90 µs, les 201,236 µJ fournis se répartissent entre 189,805 µJ transmis à VIN, 5,423 µJ dissipés en amont, 4,137 µJ à l’aller, 1,862 µJ au retour et 0,010 µJ stocké de plus dans les 20 nH. Le résidu absolu est inférieur à 0,12 nJ. À courant figé, la résistance amont maximale pour rester à 3,20 V serait de 78,88 mΩ au lieu de 90 mΩ. Toute modification réelle impose de recalculer la rampe.
+Sur les 90 premières µs, les 201,236 µJ fournis se répartissent entre 189,805 µJ transmis à VIN, 5,423 µJ dissipés en amont, 4,137 µJ à l’aller, 1,862 µJ au retour et 0,010 µJ stocké de plus dans les 20 nH. Le résidu absolu est inférieur à 0,12 nJ. À courant figé, la résistance amont maximale pour rester à 3,20 V serait de 78,88 mΩ au lieu de 90 mΩ. Toute modification réelle impose de recalculer la rampe.
 
 **Critère de reprise.** Attendre PG stable puis contrôler SYS et les rails caméra selon [H239](../239-seuils/README.md). Une lecture unique avant la rampe peut manquer la chute. Vérifier simultanément SYS à U1.34, VIN à U3.10, V33 au WROOM et PG sur un démarrage complet. La tenue de U1 pendant cette excursion et la durée de qualification restent ouvertes.
 

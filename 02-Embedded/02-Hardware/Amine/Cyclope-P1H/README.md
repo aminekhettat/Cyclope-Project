@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H256 · Bancs de régulation V1, C22 et V2](256-regulation/README.md)
+
 [H255 · Appel sur SYS avant autorisation caméra](255-source/README.md)
 
 [H254 · Courant de démarrage dans la bobine et les pistes LX](254-bobine/README.md)
