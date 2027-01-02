@@ -39,4 +39,21 @@ Rejouer les [44 valeurs RC](Decouplage.csv) par `python3 cpu.py decouplage pytho
 
 La fenêtre LTspice de 12 à 18 µs est terminée. Les 48 192 points de ce créneau donnent au minimum **2,700917 V** à 17,004 µs sur le module, avec 12,106 mV perdus à l’aller et 2,978 mV au retour au même instant. La tension reste sous la cible de 2,705 V pendant les 6 µs et ne passe jamais sous 2,700 V sur cette fenêtre. U161 atteint 2,704009 V. Le minimum de la caméra se dégrade de 0,269 mV face à l’acquittement bref.
 
-Le [contrôle aux pas natifs](duree.py) intègre les neuf états capacitifs en réintroduisant les changements de pente de l’excitation et les bascules de commande. Les [18 minima](CaptureJ-durees.csv) sur trois fenêtres sont recoupés à 1,342 µV près. Les durées sous seuil interpolent les franchissements entre échantillons LTspice. Reproduction à la suite de intermediaire.py avec `python3 cpu.py nonuniforme python3 duree.py /chemin/vers/CaptureJ.raw` sur le lot en cours. Les tableaux conservent les résultats partiels. La validation des journaux complets reste ouverte. La perte résistive persistante doit être distinguée du bruit inductif dans la comparaison CEM.
+Le [contrôle aux pas natifs](duree.py) intègre les neuf états capacitifs en réintroduisant les changements de pente de l’excitation et les bascules de commande. Les [24 minima](CaptureJ-durees.csv) sur quatre fenêtres sont recoupés à 1,342 µV près. Les durées sous seuil interpolent les franchissements entre échantillons LTspice. Reproduction à la suite de intermediaire.py avec `python3 cpu.py nonuniforme python3 duree.py /chemin/vers/CaptureJ.raw` sur le lot en cours. Les tableaux conservent les résultats partiels. La validation des journaux complets reste ouverte. La perte résistive persistante doit être distinguée du bruit inductif dans la comparaison CEM.
+
+## Trace J intégrale de 0 à 35 µs
+
+La [lecture directe](brut.py) des 280 833 points LTspice vérifie les 15 colonnes, l’empreinte du circuit, la monotonie du temps et la présence du dernier point à 35 µs. Les [13 mesures recalculées](CaptureJ-brut.csv) comprennent dix minima ou valeurs ponctuelles, la moyenne au module et deux moyennes de courant. Les onze tensions concordent à moins de 1,342 µV avec le modèle modal. Les deux courants moyens ne disposent pas de ce recoupement. Le processus reste actif après écriture de la trace, sans journal finalisé lors du relevé. La vérification du journal natif et la seconde exécution P restent en attente.
+
+| Point, capacités nominales sans TX | Tension minimale | Écart à 2,705 V |
+|---|---:|---:|
+| Module | 2,700917 V | −4,083 mV |
+| U95 | 2,705370 V | +0,370 mV |
+| U96 | 2,704240 V | −0,760 mV |
+| U97 | 2,704685 V | −0,315 mV |
+| U109 | 2,705438 V | +0,438 mV |
+| U161 | 2,704009 V | −0,991 mV |
+
+Le minimum au module apparaît à 17,004 µs. De 30 à 34,9 µs, les 39 279 points du [dernier créneau](CaptureJ-partiel.csv) restent sous la garde. Cette fenêtre entière dure 4,9 µs et reste au-dessus de 2,700 V. De 30 à 35 µs, la moyenne de 2,701097 V reste également sous la garde. L’écart persistant ne se résout donc pas en filtrant uniquement les pics. Ces conclusions concernent le modèle à pleine capacité. Le cas à demi-capacité en début de rapport est distinct.
+
+[Archive locale](conserver.py) sous `~/.cache/cyclope-validation/H236/CaptureJ-<SHA256_RAW>.raw.gz`, 24 898 851 octets, décompressée et comparée octet par octet. Pour rejouer, placer le RAW décompressé et le circuit homonyme dans le même dossier jetable. Exécuter successivement sous contrôle CPU intermediaire.py, duree.py et brut.py avec le chemin du RAW. [Mesures CPU de lecture](ChargeLecture.csv). Une fois le journal final disponible, verifier.py accepte J ou P séparément. Sans argument, les deux journaux restent requis.

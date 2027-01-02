@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H236 · Trace intégrale](../236-marge-io/README.md) confirme le déficit IO de 4,083 mV à capacité nominale sans émission en J. La moyenne sur les cinq dernières microsecondes reste 3,903 mV sous la garde.
+
 [H263](../263-adc/README.md) conserve la consigne de 2,8 V. La copie avec ponts de 34,8 et 10 kΩ évite la bande indéterminée au reset dans le modèle statique. Elle ne prouve ni la précision en charge ni la présence des trois rails en aval.
 
 [H262](../262-pointe/README.md) limite à 0,378 µs la tenue calculée au-dessus de 2,700 V pour 100 mA en J avec U151 à 175 mΩ et aval idéal de 1,6 µF. La pointe et sa durée restent à mesurer.
