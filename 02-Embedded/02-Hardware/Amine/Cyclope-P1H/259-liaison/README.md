@@ -50,3 +50,7 @@ Les [neuf inversions](Limites.csv) sont confirmées au pas maximal de 0,125 ns s
 ### Reproduction
 
 Dans ce répertoire sous jetable.py à priorité basse, utiliser `python3 cpu.py nom python3 script.py` pour chaque étape dans l’ordre liaison.py, transfert.py, sensibilite.py, comparer.py et coins.py. Les calculs de sensibilité utilisent un pas maximal de 0,5 ns sur les 3 µs après 600 µs. Les vérifications resserrent ce pas sur les points nominaux et les couples critiques. Les essais suivants doivent rester identifiés séparément de ce rejeu à tension imposée.
+
+## Suite du palier de 603 à 625 µs
+
+La [liaison](Port.csv) atteint 370,46 mA en crête et 357,97 mA efficaces. La tension simulée au WROOM reste entre 3,23083 et 3,24499 V. Sur 22 µs, la charge de 355 mA demande 7,810 µC et les condensateurs récupèrent 64,03 nC. La piste et son retour dissipent ensemble 0,4963 µJ. Le [recoupement](Charge.csv) des pertes donne un écart inférieur à 0,013 pJ sur ce tronçon. La fenêtre ne couvre pas encore la fin du palier.

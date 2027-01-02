@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H260 · Paire USB-C, retours et conversion entre modes](260-usb/README.md)
+
 [H259 · Courant au WROOM et sensibilité réelle du choix de C22 dans le modèle](259-liaison/README.md)
 
 [H258 · Couplage sur ESP_EN et tenue de DOVDD](258-inhibition/README.md)

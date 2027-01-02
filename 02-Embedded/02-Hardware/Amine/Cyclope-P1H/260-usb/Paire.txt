@@ -1,0 +1,33 @@
+7ede7fb77e5e10400f31b9423d0cf2df6b14d4db5cdfbf097d7d1acf4f679b3d
+LTspice 26.2.1 for Windows
+Circuit: Paire.cir
+Start Time: Sat Jan  2 02:43:43 2027
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+Paire.cir
+
+dif0: mag(V(c0x109,c0x45))=(-6.02560160085dB,0°) at 100000000
+somme0: mag(V(sum0))=(-43.7503425869dB,0°) at 100000000
+dif1: mag(V(c1x109,c1x45))=(-6.05092420348dB,0°) at 100000000
+somme1: mag(V(sum1))=(-44.8793812806dB,0°) at 100000000
+dif2: mag(V(c2x101,c2x49))=(-6.02657745731dB,0°) at 100000000
+somme2: mag(V(sum2))=(-42.7080128577dB,0°) at 100000000
+dif3: mag(V(c3x101,c3x49))=(-6.05029385559dB,0°) at 100000000
+somme3: mag(V(sum3))=(-44.1829733146dB,0°) at 100000000
+dif4: mag(V(c4x109,c4x45))=(-6.02251245909dB,0°) at 100000000
+somme4: mag(V(sum4))=(-46.2698694678dB,0°) at 100000000
+dif5: mag(V(c5x109,c5x45))=(-6.06656293562dB,0°) at 100000000
+somme5: mag(V(sum5))=(-42.5768739609dB,0°) at 100000000
+dif6: mag(V(c6x101,c6x49))=(-6.0225235176dB,0°) at 100000000
+somme6: mag(V(sum6))=(-44.5467778718dB,0°) at 100000000
+dif7: mag(V(c7x101,c7x49))=(-6.06484277688dB,0°) at 100000000
+somme7: mag(V(sum7))=(-42.0815654642dB,0°) at 100000000
+
+Total elapsed time: 1.203 seconds.
