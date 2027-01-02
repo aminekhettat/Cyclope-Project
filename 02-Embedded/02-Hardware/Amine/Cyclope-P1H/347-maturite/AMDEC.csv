@@ -1,0 +1,16 @@
+Priorité;Fonction;Mode de défaillance;Effet;Preuve;Action et critère de sortie;Responsable proposé;Statut
+P0;Distribution 3,3 V;Ouverture du via de R9 ou rupture de la chaîne FB;Tension de sortie potentiellement dangereuse sur les charges;H337 indice 13;Établir une limitation indépendante ou un comportement sûr démontré pour chaque rupture y compris R9, protéger toutes les charges;HW;Ouvert
+P0;Module caméra;Erreur de sens de nappe ou de carte achetée;Inversion de polarité du cœur;H117 et H346;Relever les 24 contacts hors tension et vérifier les masses et les trois rails avant toute alimentation;HW et intégration;Ouvert
+P0;Cœur caméra;Défaillance en court-circuit de U153;Surtension DVDD;H220 et H263;Confirmer la réaction à une perte de régulation, couvrir le défaut indépendamment du logiciel;HW;Ouvert
+P0;Charge et batterie;Mauvais profil usine, sonde absente ou inversée, limitation USB insuffisante;Surcharge ou échauffement;H84 H242 H345;Valider références pack et faisceau, NTC, limites avant logiciel, arrêt reprise et courant source;HW et qualification;Ouvert
+P1;Caméra;Amont valide et aval absent;Séquence incomplète;H339 Ouvert;Vérifier en aval sur les trois rails et verrouiller la reprise sur défaut;HW et firmware;Ouvert
+P1;Caméra;Décharge lente et reprise immédiate;Réarmement incomplet;H339 Bas;Inhiber chaque étape jusqu’à décharge constatée et vérifier le comportement au reset matériel;HW et firmware;Ouvert
+P1;Alimentation;DOVDD ou VSYS sous la garde;Image ou capture perdue;H334 H336;Mesurer contact et courant, limiter la simultanéité puis requalifier le chemin complet;HW et firmware;Ouvert
+P1;Commande;Réveil non sollicité ou bouton maintenu;Activation inattendue;H168 H257 H344;Surveillance PG_MR et EN, mémorisation sûre, appui long frais après relâchement, aucune caméra sur connexion USB;Firmware et HW;Ouvert
+P1;CEM;Couplage XCLK à J2, reset perturbé, retour USB discontinu;Trames perdues ou démarrage instable;H335 H340 H341 H342 H344;Mesurer signaux et rails corrélés avec nappe et températures réelles;HW et qualification;Ouvert
+P1;Protection;Décharge électrostatique, appel de courant ou court-circuit;Blocage ou dommage;H346;Vérifier tenue produit selon le plan IEC, inrush et retours sur équipement qualifié;Qualification;Ouvert
+P1;Thermique;Évacuation insuffisante au contact;Point chaud ou température cellule excessive;H345;Mesurer peau, cellule, PMIC et module en charge et en capture avec défaut de contact;Thermique et HW;Ouvert
+P1;Intégration;Dépassement de masse, hauteur ou encombrement;Inconfort, maintien ou fermeture impossibles;H338;Démontrer au pire cas 50 g tout compris et enveloppe approuvée avec pince réversible;CAO;Ouvert
+P1;Usage;Perte de tenue ou d’étanchéité et commande inaccessible;Montage incorrect ou interruption de service;H338;Essais vibrations, pénétration, montage et usage sans vision des deux côtés;CAO et utilisateurs;Ouvert
+P1;Autonomie;Capacité utile inférieure à la demande;Arrêt avant deux heures;H345;Confirmer deux heures avec cellules vieillies, seuils et profil de capture validé;Système;Ouvert
+P2;Assemblage;Écart de fabrication, de disponibilité ou de test;Lot non conforme ou non testable;H333 H338;Valider stackup, perçage, masque, BOM, gabarit et accès aux points de test avant dossier de lot;Industrialisation;Ouvert
