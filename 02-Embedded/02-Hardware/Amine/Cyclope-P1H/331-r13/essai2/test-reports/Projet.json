@@ -1,0 +1,222 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T08:40:26+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1257 mm)",
+            "items": [
+                {
+                    "description": "Piste [USB_DM] sur B.Cu, long. 0.8558 mm",
+                    "pos": {
+                        "x": 104.35,
+                        "y": 76.638
+                    },
+                    "uuid": "0df2c44d-4650-4430-9f11-974f5323e5d4"
+                },
+                {
+                    "description": "Pad 1 [ARM_RC] de R113 sur B.Cu",
+                    "pos": {
+                        "x": 104.725143,
+                        "y": 77.135
+                    },
+                    "uuid": "bbd86645-95bb-4418-987b-9f48987ab5e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.0738 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] de R5 sur B.Cu",
+                    "pos": {
+                        "x": 104.965,
+                        "y": 75.76
+                    },
+                    "uuid": "b48d6774-5eb2-4152-8ff2-b20cf1340443"
+                },
+                {
+                    "description": "Via [Q2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.558821,
+                        "y": 75.584792
+                    },
+                    "uuid": "c35bc862-353c-45c7-a79f-67eb6114145e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2238 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] de R5 sur B.Cu",
+                    "pos": {
+                        "x": 104.965,
+                        "y": 75.76
+                    },
+                    "uuid": "b48d6774-5eb2-4152-8ff2-b20cf1340443"
+                },
+                {
+                    "description": "Via [Q2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.558821,
+                        "y": 75.584792
+                    },
+                    "uuid": "c35bc862-353c-45c7-a79f-67eb6114145e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Eléments court-circuitant deux nets (nets REQ_IO et  GND)",
+            "items": [
+                {
+                    "description": "Piste [REQ_IO] sur F.Cu, long. 3.6411 mm",
+                    "pos": {
+                        "x": 106.09108,
+                        "y": 75.057592
+                    },
+                    "uuid": "0fed9af8-0652-4471-b6de-67aa35acb61d"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.848007,
+                        "y": 75.115
+                    },
+                    "uuid": "5b7eba97-3d33-4436-bd78-19a4d67c65f9"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Eléments court-circuitant deux nets (nets REQ_IO et  VLOGIC)",
+            "items": [
+                {
+                    "description": "Piste [REQ_IO] sur F.Cu, long. 3.6411 mm",
+                    "pos": {
+                        "x": 106.09108,
+                        "y": 75.057592
+                    },
+                    "uuid": "0fed9af8-0652-4471-b6de-67aa35acb61d"
+                },
+                {
+                    "description": "Via [VLOGIC] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.149459,
+                        "y": 75.16
+                    },
+                    "uuid": "7474ccba-49af-4fa2-902a-1653c67c6a64"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Piste [REQ_IO] sur F.Cu, long. 3.6411 mm",
+                    "pos": {
+                        "x": 106.09108,
+                        "y": 75.057592
+                    },
+                    "uuid": "0fed9af8-0652-4471-b6de-67aa35acb61d"
+                },
+                {
+                    "description": "Via [VLOGIC] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.149459,
+                        "y": 75.16
+                    },
+                    "uuid": "7474ccba-49af-4fa2-902a-1653c67c6a64"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Piste [REQ_IO] sur F.Cu, long. 3.6411 mm",
+                    "pos": {
+                        "x": 106.09108,
+                        "y": 75.057592
+                    },
+                    "uuid": "0fed9af8-0652-4471-b6de-67aa35acb61d"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.848007,
+                        "y": 75.115
+                    },
+                    "uuid": "5b7eba97-3d33-4436-bd78-19a4d67c65f9"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1203 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [VLOGIC] de R5 sur B.Cu",
+                    "pos": {
+                        "x": 103.945,
+                        "y": 75.76
+                    },
+                    "uuid": "1db51746-9911-42a2-ad7d-8c5c6791a94f"
+                },
+                {
+                    "description": "Via [RESETB] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.304688,
+                        "y": 75.612
+                    },
+                    "uuid": "dcdf4272-d079-424b-99a0-dbd078129af1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2238 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] de R5 sur B.Cu",
+                    "pos": {
+                        "x": 104.965,
+                        "y": 75.76
+                    },
+                    "uuid": "b48d6774-5eb2-4152-8ff2-b20cf1340443"
+                },
+                {
+                    "description": "Via [Q2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.558821,
+                        "y": 75.584792
+                    },
+                    "uuid": "c35bc862-353c-45c7-a79f-67eb6114145e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

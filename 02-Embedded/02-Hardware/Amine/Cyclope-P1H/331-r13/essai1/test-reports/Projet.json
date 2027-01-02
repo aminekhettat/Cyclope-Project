@@ -1,0 +1,314 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T08:39:24+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "L’ouverture du masque de soudure de dessous relie des éléments de différents nets",
+            "items": [
+                {
+                    "description": "Piste [USB_DM] sur B.Cu, long. 0.5841 mm",
+                    "pos": {
+                        "x": 104.4,
+                        "y": 77.0
+                    },
+                    "uuid": "0df2c44d-4650-4430-9f11-974f5323e5d4"
+                },
+                {
+                    "description": "Pad 1 [ARM_RC] de R113 sur B.Cu",
+                    "pos": {
+                        "x": 104.725143,
+                        "y": 77.135
+                    },
+                    "uuid": "bbd86645-95bb-4418-987b-9f48987ab5e3"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "L’ouverture du masque de soudure de dessous relie des éléments de différents nets",
+            "items": [
+                {
+                    "description": "Piste [USB_DM] sur B.Cu, long. 1.7500 mm",
+                    "pos": {
+                        "x": 106.15,
+                        "y": 77.0
+                    },
+                    "uuid": "ccae16d9-e74e-477d-bad2-b4f546f10cc0"
+                },
+                {
+                    "description": "Pad 1 [ARM_RC] de R113 sur B.Cu",
+                    "pos": {
+                        "x": 104.725143,
+                        "y": 77.135
+                    },
+                    "uuid": "bbd86645-95bb-4418-987b-9f48987ab5e3"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1301 mm)",
+            "items": [
+                {
+                    "description": "Piste [ARM38] sur F.Cu, long. 1.1243 mm",
+                    "pos": {
+                        "x": 104.575,
+                        "y": 79.325
+                    },
+                    "uuid": "40ee3df6-2919-40d9-8f25-eec4acb9da40"
+                },
+                {
+                    "description": "Piste [SCK] sur F.Cu, long. 0.5219 mm",
+                    "pos": {
+                        "x": 104.835118,
+                        "y": 79.284882
+                    },
+                    "uuid": "b0916e10-4867-4609-8f33-255d3b4345f2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1332 mm)",
+            "items": [
+                {
+                    "description": "Piste [ARM38] sur F.Cu, long. 1.1243 mm",
+                    "pos": {
+                        "x": 104.575,
+                        "y": 79.325
+                    },
+                    "uuid": "40ee3df6-2919-40d9-8f25-eec4acb9da40"
+                },
+                {
+                    "description": "Piste [SCK] sur F.Cu, long. 0.2615 mm",
+                    "pos": {
+                        "x": 105.02,
+                        "y": 79.1
+                    },
+                    "uuid": "dab4ecb7-369a-45b8-9f73-e8e4ce5e7087"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1295 mm)",
+            "items": [
+                {
+                    "description": "Piste [SCK] sur F.Cu, long. 0.5219 mm",
+                    "pos": {
+                        "x": 104.835118,
+                        "y": 79.284882
+                    },
+                    "uuid": "b0916e10-4867-4609-8f33-255d3b4345f2"
+                },
+                {
+                    "description": "Piste [ARM38] sur F.Cu, long. 1.0351 mm",
+                    "pos": {
+                        "x": 104.5913,
+                        "y": 78.29
+                    },
+                    "uuid": "c7c68199-18a6-49c7-88f9-da71d67fdda7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1295 mm)",
+            "items": [
+                {
+                    "description": "Piste [ARM38] sur F.Cu, long. 1.0351 mm",
+                    "pos": {
+                        "x": 104.5913,
+                        "y": 78.29
+                    },
+                    "uuid": "c7c68199-18a6-49c7-88f9-da71d67fdda7"
+                },
+                {
+                    "description": "Piste [SCK] sur F.Cu, long. 0.2615 mm",
+                    "pos": {
+                        "x": 105.02,
+                        "y": 79.1
+                    },
+                    "uuid": "dab4ecb7-369a-45b8-9f73-e8e4ce5e7087"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Eléments court-circuitant deux nets (nets USB_DM et  ARM_RC)",
+            "items": [
+                {
+                    "description": "Piste [USB_DM] sur B.Cu, long. 0.5841 mm",
+                    "pos": {
+                        "x": 104.4,
+                        "y": 77.0
+                    },
+                    "uuid": "0df2c44d-4650-4430-9f11-974f5323e5d4"
+                },
+                {
+                    "description": "Pad 1 [ARM_RC] de R113 sur B.Cu",
+                    "pos": {
+                        "x": 104.725143,
+                        "y": 77.135
+                    },
+                    "uuid": "bbd86645-95bb-4418-987b-9f48987ab5e3"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Eléments court-circuitant deux nets (nets ARM_RC et  USB_DM)",
+            "items": [
+                {
+                    "description": "Pad 1 [ARM_RC] de R113 sur B.Cu",
+                    "pos": {
+                        "x": 104.725143,
+                        "y": 77.135
+                    },
+                    "uuid": "bbd86645-95bb-4418-987b-9f48987ab5e3"
+                },
+                {
+                    "description": "Piste [USB_DM] sur B.Cu, long. 1.7500 mm",
+                    "pos": {
+                        "x": 106.15,
+                        "y": 77.0
+                    },
+                    "uuid": "ccae16d9-e74e-477d-bad2-b4f546f10cc0"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.0500 mm)",
+            "items": [
+                {
+                    "description": "Piste [ARM_RC] sur B.Cu, long. 1.0707 mm",
+                    "pos": {
+                        "x": 104.665143,
+                        "y": 77.18
+                    },
+                    "uuid": "c9f8b8e4-fb62-4b0a-b290-df15efb63e49"
+                },
+                {
+                    "description": "Piste [USB_DM] sur B.Cu, long. 1.7500 mm",
+                    "pos": {
+                        "x": 106.15,
+                        "y": 77.0
+                    },
+                    "uuid": "ccae16d9-e74e-477d-bad2-b4f546f10cc0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.0801 mm)",
+            "items": [
+                {
+                    "description": "Piste [ARM38] sur B.Cu, long. 0.5657 mm",
+                    "pos": {
+                        "x": 104.4,
+                        "y": 79.1
+                    },
+                    "uuid": "719c2ac8-5fb1-4917-a33f-e48e49f06a3d"
+                },
+                {
+                    "description": "Pad 1 [SCK] de R13 sur B.Cu",
+                    "pos": {
+                        "x": 104.604177,
+                        "y": 79.61201
+                    },
+                    "uuid": "89bf5f56-860e-422b-bd54-a49fe1e1da68"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1342 mm)",
+            "items": [
+                {
+                    "description": "Piste [ARM38] sur B.Cu, long. 0.6364 mm",
+                    "pos": {
+                        "x": 104.4,
+                        "y": 79.1
+                    },
+                    "uuid": "786a5a42-7eaf-42eb-ba5e-f94a31e7236d"
+                },
+                {
+                    "description": "Pad 1 [SCK] de R13 sur B.Cu",
+                    "pos": {
+                        "x": 104.604177,
+                        "y": 79.61201
+                    },
+                    "uuid": "89bf5f56-860e-422b-bd54-a49fe1e1da68"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1484 mm)",
+            "items": [
+                {
+                    "description": "Via [SCK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.02,
+                        "y": 79.1
+                    },
+                    "uuid": "71a67727-bf68-4201-b04e-b96f99e43dd6"
+                },
+                {
+                    "description": "Piste [ARM38] sur B.Cu, long. 0.6364 mm",
+                    "pos": {
+                        "x": 104.4,
+                        "y": 79.1
+                    },
+                    "uuid": "786a5a42-7eaf-42eb-ba5e-f94a31e7236d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.0925 mm)",
+            "items": [
+                {
+                    "description": "Piste [USB_DP] sur B.Cu, long. 3.1000 mm",
+                    "pos": {
+                        "x": 106.9925,
+                        "y": 76.7075
+                    },
+                    "uuid": "8d88ac76-c673-4e43-8f76-2433e9f1a9a9"
+                },
+                {
+                    "description": "Pad 1 [ARM_RC] de R113 sur B.Cu",
+                    "pos": {
+                        "x": 104.725143,
+                        "y": 77.135
+                    },
+                    "uuid": "bbd86645-95bb-4418-987b-9f48987ab5e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

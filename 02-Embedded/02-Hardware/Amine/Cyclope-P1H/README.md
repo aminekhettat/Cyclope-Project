@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H331 · SCK et R13 près du WROOM](331-r13/README.md)
+
 [H330 · SCK et CHGLED près de C2](330-sck/README.md)
 
 [H329 · CC2 et PWDN près de C2](329-cc/README.md)

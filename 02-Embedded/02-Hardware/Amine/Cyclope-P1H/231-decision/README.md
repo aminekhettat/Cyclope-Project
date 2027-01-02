@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H331](../331-r13/README.md) JLCPCB passe à 6 écarts sur 3 vias. Projet et ERC à zéro.
+
 [H330](../330-sck/README.md) JLCPCB passe à 8 écarts sur 4 vias. Projet et ERC à zéro.
 
 [H329](../329-cc/README.md) JLCPCB passe à 12 écarts sur 6 vias. Projet et ERC à zéro.
