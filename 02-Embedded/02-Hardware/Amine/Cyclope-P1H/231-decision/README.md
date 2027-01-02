@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H294](../294-diametres/README.md) donne 49 écarts projet, 180 JLCPCB et 318 PCBWay. Régression des distances aux perçages PCBWay.
+
 [H293](../293-jeux/README.md) conserve les 50 écarts projet. JLCPCB 248 et PCBWay 329.
 
 [H292](../292-vrtc/README.md) teste C110 Murata. 50 écarts projet, 253 JLCPCB, 339 PCBWay. Aucun feu vert.

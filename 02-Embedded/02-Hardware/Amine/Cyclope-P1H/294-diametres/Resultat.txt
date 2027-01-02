@@ -1,0 +1,14 @@
+13353 109884 209
+optimiser.py:142: RuntimeWarning: Unrecognized options detected: {'threads'}. These will be passed to HiGHS verbatim.
+  sol=milp(cost,integrality=ints,bounds=Bounds(*zip(*bounds)),constraints=LinearConstraint(A,-np.inf,limit),options=dict(threads=1,time_limit=240,mip_rel_gap=.001))
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+Counter({500000: 146, 450000: 94, 400000: 78})
+Counter({'V33': 56, 'RUN': 36, 'PWDN': 34, 'RESETB': 33, 'ESP_EN': 31, 'SDA': 30, 'GND': 29, 'ARM_N': 24, 'DOVDD': 24, 'GPIO12': 23, 'VBUS': 21, 'PWROK': 20, 'AL1': 19, 'ARM38': 18, 'EN_CORE': 18, 'EN_IO': 18, 'MCLK_ESP': 18, 'GATE_PWDN': 17, 'BTN3': 16, 'DVDD': 16, 'TS': 16, 'AL2': 15, 'Q2': 15, 'HREF': 14, 'SIO_D': 14, 'CLR2_N': 13, 'PCLK': 13, 'REQ_IO': 13, 'SIO_C': 12, 'VRTC': 12, 'CC2': 11, 'GPIO44': 10, 'KILL_LOCAL': 10, 'MCLK': 10, 'SCK': 10, 'VSYNC': 10, 'EN_A': 9, 'CHGLED': 8, 'AVDD': 7, 'VLOGIC': 7, 'BOOT': 6, 'CC1': 6, 'A_D2': 5, 'A_PCLK': 5, 'FB': 5, 'GPIO13': 5, 'PG_MR': 5, 'REQ_A': 5, 'UV': 5, 'A_D3': 4, 'REQ_D': 4, 'A_D0': 3, 'A_D1': 3, 'EN_SENSE': 3, 'IRQ': 3, 'USB5': 2})
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+Violations trouvées 49
+Trouvé 0 éléments non connectés
+Trouvé 0 problèmes de parité de schématique
+Rapport DRC sauvegardé en test-reports/Projet.json
+Ouvertures 0 Parité 0
+Projet 49 96
+Counter({'clearance': 32, 'copper_edge_clearance': 17})

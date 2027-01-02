@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H294 · Diamètres et isolements](294-diametres/README.md)
+
 [H293 · Jeux périphériques](293-jeux/README.md)
 
 [H292 · Carte, nomenclature et rapports KiCad](292-vrtc/README.md)
