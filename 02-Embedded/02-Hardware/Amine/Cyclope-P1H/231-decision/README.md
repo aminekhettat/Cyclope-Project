@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H297](../297-entree/README.md) conserve 17 écarts au bord, 169 JLCPCB et 297 PCBWay. Aucun feu vert.
+
 [H296](../296-in2/README.md) donne 39 écarts projet, 175 JLCPCB et 309 PCBWay, avec 317 vias.
 
 [H294](../294-diametres/README.md) donne 49 écarts projet, 180 JLCPCB et 318 PCBWay. Régression des distances aux perçages PCBWay.
