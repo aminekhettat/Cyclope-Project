@@ -1,5 +1,7 @@
 # H281 · Courant de la liaison radio et partage du cuivre
 
+[H282](../282-partage/README.md) place C10 et C11 après le via commun. Leurs courants de recharge modifient fortement le pic de ce via.
+
 **La pointe du WROOM ne dimensionne pas seule le départ de U3.** Dans le modèle concentré, un trou commun peut porter 495 mA quand la liaison radio atteint 375 mA. Le chiffre de 495 mA suppose que les 120 mA supplémentaires passent par le même départ vers D481. Le placement physique des condensateurs et leur courant de recharge peuvent encore changer cette valeur. Aucune suppression de via justifiée.
 
 ## Fenêtre de 600 à 603 µs
