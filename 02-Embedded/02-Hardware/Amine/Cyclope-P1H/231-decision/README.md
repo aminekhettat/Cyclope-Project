@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H278](../278-perte-v33/README.md) conserve D481. C155 peut rester chargé après arrêt. [H279](../279-dynamique/README.md) distingue la tension locale de U81 de celle du WROOM pendant la rampe.
+
 [H277](../277-rearmement/README.md) chiffre le délai admissible de décharge et teste le contrôle C++ de réarmement. La mesure aval reste indispensable.
 
 [H276](../276-limite-vin/README.md) conserve H227. Aucun réglage de la résistance de C7 testé à 5 ns ne suffit à garantir VIN.
