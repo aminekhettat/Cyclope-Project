@@ -1,0 +1,199 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T07:32:56+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1351 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [VMID] de C26 sur F.Cu",
+                    "pos": {
+                        "x": 115.556999,
+                        "y": 64.48603
+                    },
+                    "uuid": "7628421a-dfe6-40f0-a297-1cc6d0f9103c"
+                },
+                {
+                    "description": "Piste [IRQ] sur F.Cu, long. 0.8415 mm",
+                    "pos": {
+                        "x": 114.74,
+                        "y": 64.46
+                    },
+                    "uuid": "93fe167a-0048-4149-a440-eed1374bef89"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1307 mm)",
+            "items": [
+                {
+                    "description": "Via [DOVDD] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.783,
+                        "y": 64.008
+                    },
+                    "uuid": "0b20e7b7-f57d-4bb3-87c2-df1ca8235947"
+                },
+                {
+                    "description": "Piste [IRQ] sur F.Cu, long. 1.1455 mm",
+                    "pos": {
+                        "x": 113.83,
+                        "y": 63.65
+                    },
+                    "uuid": "d2d74d7e-3a35-426b-a49f-34684592f85a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1258 mm)",
+            "items": [
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 0.6535 mm",
+                    "pos": {
+                        "x": 116.588,
+                        "y": 65.7
+                    },
+                    "uuid": "1d2de568-918f-4e35-9bf7-c00599a02a39"
+                },
+                {
+                    "description": "Via [VBUS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.145,
+                        "y": 65.555
+                    },
+                    "uuid": "2282fd0b-10bf-4a1a-b759-f78610d2e325"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1432 mm)",
+            "items": [
+                {
+                    "description": "Via [VBUS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.145,
+                        "y": 65.555
+                    },
+                    "uuid": "2282fd0b-10bf-4a1a-b759-f78610d2e325"
+                },
+                {
+                    "description": "Pad 36 [VMID] de U1 sur F.Cu",
+                    "pos": {
+                        "x": 116.525,
+                        "y": 66.145
+                    },
+                    "uuid": "b3a98699-70dd-4321-9b96-1155001a763c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1217 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] de C26 sur F.Cu",
+                    "pos": {
+                        "x": 116.516999,
+                        "y": 64.48603
+                    },
+                    "uuid": "501a519f-2e82-4b51-846a-5eefd669c15c"
+                },
+                {
+                    "description": "Piste [VMID] sur F.Cu, long. 0.8754 mm",
+                    "pos": {
+                        "x": 116.37897,
+                        "y": 65.12
+                    },
+                    "uuid": "65b6ee5e-9c27-4219-bd1c-bd7b1bcf080e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1115 mm)",
+            "items": [
+                {
+                    "description": "Pad 40 [SCK] de U1 sur F.Cu",
+                    "pos": {
+                        "x": 114.925,
+                        "y": 66.145
+                    },
+                    "uuid": "299a2ec5-8f08-40d0-ac64-c7ef7bd39445"
+                },
+                {
+                    "description": "Via [SDA] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.263,
+                        "y": 65.555
+                    },
+                    "uuid": "507ff7af-3038-47e3-8237-9fa3355ea1df"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2365 mm)",
+            "items": [
+                {
+                    "description": "Pad 40 [SCK] de U1 sur F.Cu",
+                    "pos": {
+                        "x": 114.925,
+                        "y": 66.145
+                    },
+                    "uuid": "299a2ec5-8f08-40d0-ac64-c7ef7bd39445"
+                },
+                {
+                    "description": "Via [SDA] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.263,
+                        "y": 65.555
+                    },
+                    "uuid": "507ff7af-3038-47e3-8237-9fa3355ea1df"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2365 mm)",
+            "items": [
+                {
+                    "description": "Pad 40 [SCK] de U1 sur F.Cu",
+                    "pos": {
+                        "x": 114.925,
+                        "y": 66.145
+                    },
+                    "uuid": "299a2ec5-8f08-40d0-ac64-c7ef7bd39445"
+                },
+                {
+                    "description": "Via [SDA] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.263,
+                        "y": 65.555
+                    },
+                    "uuid": "507ff7af-3038-47e3-8237-9fa3355ea1df"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H312 · DOVDD près de SW1](312-haut/README.md)
+
 [H311 · AL2 et VSYS](311-al2/README.md)
 
 [H310 · Dégagement de GND et EN_SENSE](310-degagement/README.md)
