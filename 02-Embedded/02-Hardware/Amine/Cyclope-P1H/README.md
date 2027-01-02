@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H343 · Contrôle des preuves de H333](343-preuves/README.md)
+
 [H340 · Couplage XCLK et DOVDD](340-horloge/README.md)
 
 [H339 · Séquence LTspice de H333](339-sequence/README.md)
