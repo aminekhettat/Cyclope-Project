@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H318](../318-v33/README.md) ramène JLCPCB à 40 et maintient PCBWay à 126. Jeu de perçage à reprendre près de U601.
+
 [H317](../317-vsync/README.md) conserve le zéro projet. JLCPCB 42 et PCBWay 126.
 
 [H316](../316-q2/README.md) conserve la paire USB. JLCPCB 44 et PCBWay 126.
