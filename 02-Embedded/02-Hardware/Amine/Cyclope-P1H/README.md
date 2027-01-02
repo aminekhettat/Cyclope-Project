@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H272 · Réglage de V33 et marge de reset en PWM](272-feedback/README.md)
+
 [H270 · Calcul passif corrigé](270-retour/README.md) · [H271 · Retour de masse U4 vers U3](271-banc/README.md)
 
 [H269 · Tension différentielle aux bornes du superviseur](269-supervision/README.md)

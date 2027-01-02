@@ -1,0 +1,964 @@
+* H272 DC feedback at fixed voltage drops
+.options numdgt=12 reltol=1e-6
+Va0x0 ag0x0 0 -0.000284682196
+Vb0x0 bot0x0 0 -0.00149422108
+Vh0x0 out0x0 top0x0 0.013483073486
+Vref0x0 ref0x0 ag0x0 0.495
+E0x0 out0x0 0 ref0x0 fb0x0 1e9
+Rh0x0 top0x0 fb0x0 275952.60000000003
+Rl0x0 fb0x0 bot0x0 50006.093637499995
+I0x0 fb0x0 ag0x0 -1e-07
+.save V(out0x0)
+.meas tran pont0x0 FIND V(out0x0) AT=1u
+Va0x1 ag0x1 0 -0.000775461651
+Vb0x1 bot0x1 0 -0.004051840647
+Vh0x1 out0x1 top0x1 0.013483073486
+Vref0x1 ref0x1 ag0x1 0.505
+E0x1 out0x1 0 ref0x1 fb0x1 1e9
+Rh0x1 top0x1 fb0x1 284072.6
+Rl0x1 fb0x1 bot0x1 49794.0186375
+I0x1 fb0x1 ag0x1 1e-07
+.save V(out0x1)
+.meas tran pont0x1 FIND V(out0x1) AT=1u
+Va1x0 ag1x0 0 -8.78955e-07
+Vb1x0 bot1x0 0 -4.750209e-06
+Vh1x0 out1x0 top1x0 0.000139000758
+Vref1x0 ref1x0 ag1x0 0.495
+E1x0 out1x0 0 ref1x0 fb1x0 1e9
+Rh1x0 top1x0 fb1x0 275952.60000000003
+Rl1x0 fb1x0 bot1x0 50006.093637499995
+I1x0 fb1x0 ag1x0 -1e-07
+.save V(out1x0)
+.meas tran pont1x0 FIND V(out1x0) AT=1u
+Va1x1 ag1x1 0 -0.000622582536
+Vb1x1 bot1x1 0 -0.00325486685
+Vh1x1 out1x1 top1x1 0.013205071971000001
+Vref1x1 ref1x1 ag1x1 0.505
+E1x1 out1x1 0 ref1x1 fb1x1 1e9
+Rh1x1 top1x1 fb1x1 284072.6
+Rl1x1 fb1x1 bot1x1 49794.0186375
+I1x1 fb1x1 ag1x1 1e-07
+.save V(out1x1)
+.meas tran pont1x1 FIND V(out1x1) AT=1u
+Va2x0 ag2x0 0 1.4300630000000001e-06
+Vb2x0 bot2x0 0 7.9661835e-05
+Vh2x0 out2x0 top2x0 0.000139000758
+Vref2x0 ref2x0 ag2x0 0.495
+E2x0 out2x0 0 ref2x0 fb2x0 1e9
+Rh2x0 top2x0 fb2x0 275952.60000000003
+Rl2x0 fb2x0 bot2x0 50006.093637499995
+I2x0 fb2x0 ag2x0 -1e-07
+.save V(out2x0)
+.meas tran pont2x0 FIND V(out2x0) AT=1u
+Va2x1 ag2x1 0 -0.00034822655800000003
+Vb2x1 bot2x1 0 -0.001713898707
+Vh2x1 out2x1 top2x1 0.013205071971000001
+Vref2x1 ref2x1 ag2x1 0.505
+E2x1 out2x1 0 ref2x1 fb2x1 1e9
+Rh2x1 top2x1 fb2x1 284072.6
+Rl2x1 fb2x1 bot2x1 49794.0186375
+I2x1 fb2x1 ag2x1 1e-07
+.save V(out2x1)
+.meas tran pont2x1 FIND V(out2x1) AT=1u
+Va3x0 ag3x0 0 -3.6763e-08
+Vb3x0 bot3x0 0 7.1167696e-05
+Vh3x0 out3x0 top3x0 3.61402e-07
+Vref3x0 ref3x0 ag3x0 0.495
+E3x0 out3x0 0 ref3x0 fb3x0 1e9
+Rh3x0 top3x0 fb3x0 275952.60000000003
+Rl3x0 fb3x0 bot3x0 50006.093637499995
+I3x0 fb3x0 ag3x0 -1e-07
+.save V(out3x0)
+.meas tran pont3x0 FIND V(out3x0) AT=1u
+Va3x1 ag3x1 0 -3.6763e-08
+Vb3x1 bot3x1 0 7.1167696e-05
+Vh3x1 out3x1 top3x1 3.61402e-07
+Vref3x1 ref3x1 ag3x1 0.505
+E3x1 out3x1 0 ref3x1 fb3x1 1e9
+Rh3x1 top3x1 fb3x1 284072.6
+Rl3x1 fb3x1 bot3x1 49794.0186375
+I3x1 fb3x1 ag3x1 1e-07
+.save V(out3x1)
+.meas tran pont3x1 FIND V(out3x1) AT=1u
+Va4x0 ag4x0 0 -0.000232745071
+Vb4x0 bot4x0 0 -0.00122329051
+Vh4x0 out4x0 top4x0 0.013205071971000001
+Vref4x0 ref4x0 ag4x0 0.495
+E4x0 out4x0 0 ref4x0 fb4x0 1e9
+Rh4x0 top4x0 fb4x0 275952.60000000003
+Rl4x0 fb4x0 bot4x0 50006.093637499995
+I4x0 fb4x0 ag4x0 -1e-07
+.save V(out4x0)
+.meas tran pont4x0 FIND V(out4x0) AT=1u
+Va4x1 ag4x1 0 -0.000622582536
+Vb4x1 bot4x1 0 -0.00325486685
+Vh4x1 out4x1 top4x1 0.013205071971000001
+Vref4x1 ref4x1 ag4x1 0.505
+E4x1 out4x1 0 ref4x1 fb4x1 1e9
+Rh4x1 top4x1 fb4x1 284072.6
+Rl4x1 fb4x1 bot4x1 49794.0186375
+I4x1 fb4x1 ag4x1 1e-07
+.save V(out4x1)
+.meas tran pont4x1 FIND V(out4x1) AT=1u
+Va5x0 ag5x0 0 -5.0401e-08
+Vb5x0 bot5x0 0 -2.90672e-07
+Vh5x0 out5x0 top5x0 3.61402e-07
+Vref5x0 ref5x0 ag5x0 0.495
+E5x0 out5x0 0 ref5x0 fb5x0 1e9
+Rh5x0 top5x0 fb5x0 275952.60000000003
+Rl5x0 fb5x0 bot5x0 50006.093637499995
+I5x0 fb5x0 ag5x0 -1e-07
+.save V(out5x0)
+.meas tran pont5x0 FIND V(out5x0) AT=1u
+Va5x1 ag5x1 0 -6.0211e-08
+Vb5x1 bot5x1 0 -3.41794e-07
+Vh5x1 out5x1 top5x1 3.61402e-07
+Vref5x1 ref5x1 ag5x1 0.505
+E5x1 out5x1 0 ref5x1 fb5x1 1e9
+Rh5x1 top5x1 fb5x1 284072.6
+Rl5x1 fb5x1 bot5x1 49794.0186375
+I5x1 fb5x1 ag5x1 1e-07
+.save V(out5x1)
+.meas tran pont5x1 FIND V(out5x1) AT=1u
+Va6x0 ag6x0 0 -0.000203317696
+Vb6x0 bot6x0 0 -0.001067755387
+Vh6x0 out6x0 top6x0 0.010383037117000001
+Vref6x0 ref6x0 ag6x0 0.495
+E6x0 out6x0 0 ref6x0 fb6x0 1e9
+Rh6x0 top6x0 fb6x0 279545.175
+Rl6x0 fb6x0 bot6x0 49981.1186875
+I6x0 fb6x0 ag6x0 -1e-07
+.save V(out6x0)
+.meas tran pont6x0 FIND V(out6x0) AT=1u
+Va6x1 ag6x1 0 -0.000775461651
+Vb6x1 bot6x1 0 -0.004051840647
+Vh6x1 out6x1 top6x1 0.013483073486
+Vref6x1 ref6x1 ag6x1 0.505
+E6x1 out6x1 0 ref6x1 fb6x1 1e9
+Rh6x1 top6x1 fb6x1 280595.31499999994
+Rl6x1 fb6x1 bot6x1 49794.0186375
+I6x1 fb6x1 ag6x1 1e-07
+.save V(out6x1)
+.meas tran pont6x1 FIND V(out6x1) AT=1u
+Va7x0 ag7x0 0 -8.78955e-07
+Vb7x0 bot7x0 0 -4.750209e-06
+Vh7x0 out7x0 top7x0 0.000139000758
+Vref7x0 ref7x0 ag7x0 0.495
+E7x0 out7x0 0 ref7x0 fb7x0 1e9
+Rh7x0 top7x0 fb7x0 279405.315
+Rl7x0 fb7x0 bot7x0 50006.093637499995
+I7x0 fb7x0 ag7x0 -1e-07
+.save V(out7x0)
+.meas tran pont7x0 FIND V(out7x0) AT=1u
+Va7x1 ag7x1 0 -0.000622582536
+Vb7x1 bot7x1 0 -0.00325486685
+Vh7x1 out7x1 top7x1 0.013205071971000001
+Vref7x1 ref7x1 ag7x1 0.505
+E7x1 out7x1 0 ref7x1 fb7x1 1e9
+Rh7x1 top7x1 fb7x1 280595.31499999994
+Rl7x1 fb7x1 bot7x1 49794.0186375
+I7x1 fb7x1 ag7x1 1e-07
+.save V(out7x1)
+.meas tran pont7x1 FIND V(out7x1) AT=1u
+Va8x0 ag8x0 0 1.4300630000000001e-06
+Vb8x0 bot8x0 0 7.9661835e-05
+Vh8x0 out8x0 top8x0 0.000139000758
+Vref8x0 ref8x0 ag8x0 0.495
+E8x0 out8x0 0 ref8x0 fb8x0 1e9
+Rh8x0 top8x0 fb8x0 279405.315
+Rl8x0 fb8x0 bot8x0 50006.093637499995
+I8x0 fb8x0 ag8x0 -1e-07
+.save V(out8x0)
+.meas tran pont8x0 FIND V(out8x0) AT=1u
+Va8x1 ag8x1 0 -0.00034822655800000003
+Vb8x1 bot8x1 0 -0.001713898707
+Vh8x1 out8x1 top8x1 0.013205071971000001
+Vref8x1 ref8x1 ag8x1 0.505
+E8x1 out8x1 0 ref8x1 fb8x1 1e9
+Rh8x1 top8x1 fb8x1 280595.31499999994
+Rl8x1 fb8x1 bot8x1 49794.0186375
+I8x1 fb8x1 ag8x1 1e-07
+.save V(out8x1)
+.meas tran pont8x1 FIND V(out8x1) AT=1u
+Va9x0 ag9x0 0 -3.6763e-08
+Vb9x0 bot9x0 0 7.1167696e-05
+Vh9x0 out9x0 top9x0 3.61402e-07
+Vref9x0 ref9x0 ag9x0 0.495
+E9x0 out9x0 0 ref9x0 fb9x0 1e9
+Rh9x0 top9x0 fb9x0 279405.315
+Rl9x0 fb9x0 bot9x0 50006.093637499995
+I9x0 fb9x0 ag9x0 -1e-07
+.save V(out9x0)
+.meas tran pont9x0 FIND V(out9x0) AT=1u
+Va9x1 ag9x1 0 -3.6763e-08
+Vb9x1 bot9x1 0 7.1167696e-05
+Vh9x1 out9x1 top9x1 3.61402e-07
+Vref9x1 ref9x1 ag9x1 0.505
+E9x1 out9x1 0 ref9x1 fb9x1 1e9
+Rh9x1 top9x1 fb9x1 280595.31499999994
+Rl9x1 fb9x1 bot9x1 49794.0186375
+I9x1 fb9x1 ag9x1 1e-07
+.save V(out9x1)
+.meas tran pont9x1 FIND V(out9x1) AT=1u
+Va10x0 ag10x0 0 -0.000167542315
+Vb10x0 bot10x0 0 -0.000881110912
+Vh10x0 out10x0 top10x0 0.010168953877
+Vref10x0 ref10x0 ag10x0 0.495
+E10x0 out10x0 0 ref10x0 fb10x0 1e9
+Rh10x0 top10x0 fb10x0 279545.175
+Rl10x0 fb10x0 bot10x0 49981.1186875
+I10x0 fb10x0 ag10x0 -1e-07
+.save V(out10x0)
+.meas tran pont10x0 FIND V(out10x0) AT=1u
+Va10x1 ag10x1 0 -0.000622582536
+Vb10x1 bot10x1 0 -0.00325486685
+Vh10x1 out10x1 top10x1 0.013205071971000001
+Vref10x1 ref10x1 ag10x1 0.505
+E10x1 out10x1 0 ref10x1 fb10x1 1e9
+Rh10x1 top10x1 fb10x1 280595.31499999994
+Rl10x1 fb10x1 bot10x1 49794.0186375
+I10x1 fb10x1 ag10x1 1e-07
+.save V(out10x1)
+.meas tran pont10x1 FIND V(out10x1) AT=1u
+Va11x0 ag11x0 0 -5.0401e-08
+Vb11x0 bot11x0 0 -2.90672e-07
+Vh11x0 out11x0 top11x0 3.61402e-07
+Vref11x0 ref11x0 ag11x0 0.495
+E11x0 out11x0 0 ref11x0 fb11x0 1e9
+Rh11x0 top11x0 fb11x0 279405.315
+Rl11x0 fb11x0 bot11x0 50006.093637499995
+I11x0 fb11x0 ag11x0 -1e-07
+.save V(out11x0)
+.meas tran pont11x0 FIND V(out11x0) AT=1u
+Va11x1 ag11x1 0 -6.0211e-08
+Vb11x1 bot11x1 0 -3.41794e-07
+Vh11x1 out11x1 top11x1 3.61402e-07
+Vref11x1 ref11x1 ag11x1 0.505
+E11x1 out11x1 0 ref11x1 fb11x1 1e9
+Rh11x1 top11x1 fb11x1 280595.31499999994
+Rl11x1 fb11x1 bot11x1 49794.0186375
+I11x1 fb11x1 ag11x1 1e-07
+.save V(out11x1)
+.meas tran pont11x1 FIND V(out11x1) AT=1u
+Va12x0 ag12x0 0 -0.00027766160600000003
+Vb12x0 bot12x0 0 -0.001483139674
+Vh12x0 out12x0 top12x0 0.013419284679
+Vref12x0 ref12x0 ag12x0 0.495
+E12x0 out12x0 0 ref12x0 fb12x0 1e9
+Rh12x0 top12x0 fb12x0 275952.60000000003
+Rl12x0 fb12x0 bot12x0 50006.093637499995
+I12x0 fb12x0 ag12x0 -1e-07
+.save V(out12x0)
+.meas tran pont12x0 FIND V(out12x0) AT=1u
+Va12x1 ag12x1 0 -0.000756337875
+Vb12x1 bot12x1 0 -0.004021685378
+Vh12x1 out12x1 top12x1 0.013419284679
+Vref12x1 ref12x1 ag12x1 0.505
+E12x1 out12x1 0 ref12x1 fb12x1 1e9
+Rh12x1 top12x1 fb12x1 284072.6
+Rl12x1 fb12x1 bot12x1 49794.0186375
+I12x1 fb12x1 ag12x1 1e-07
+.save V(out12x1)
+.meas tran pont12x1 FIND V(out12x1) AT=1u
+Va13x0 ag13x0 0 -8.57279e-07
+Vb13x0 bot13x0 0 -4.715749e-06
+Vh13x0 out13x0 top13x0 0.000138343141
+Vref13x0 ref13x0 ag13x0 0.495
+E13x0 out13x0 0 ref13x0 fb13x0 1e9
+Rh13x0 top13x0 fb13x0 275952.60000000003
+Rl13x0 fb13x0 bot13x0 50006.093637499995
+I13x0 fb13x0 ag13x0 -1e-07
+.save V(out13x0)
+.meas tran pont13x0 FIND V(out13x0) AT=1u
+Va13x1 ag13x1 0 -0.000607228934
+Vb13x1 bot13x1 0 -0.0032306534870000002
+Vh13x1 out13x1 top13x1 0.013142598397
+Vref13x1 ref13x1 ag13x1 0.505
+E13x1 out13x1 0 ref13x1 fb13x1 1e9
+Rh13x1 top13x1 fb13x1 284072.6
+Rl13x1 fb13x1 bot13x1 49794.0186375
+I13x1 fb13x1 ag13x1 1e-07
+.save V(out13x1)
+.meas tran pont13x1 FIND V(out13x1) AT=1u
+Va14x0 ag14x0 0 1.394796e-06
+Vb14x0 bot14x0 0 7.9548281e-05
+Vh14x0 out14x0 top14x0 0.000138343141
+Vref14x0 ref14x0 ag14x0 0.495
+E14x0 out14x0 0 ref14x0 fb14x0 1e9
+Rh14x0 top14x0 fb14x0 275952.60000000003
+Rl14x0 fb14x0 bot14x0 50006.093637499995
+I14x0 fb14x0 ag14x0 -1e-07
+.save V(out14x0)
+.meas tran pont14x0 FIND V(out14x0) AT=1u
+Va14x1 ag14x1 0 -0.000339638891
+Vb14x1 bot14x1 0 -0.001700437802
+Vh14x1 out14x1 top14x1 0.013142598397
+Vref14x1 ref14x1 ag14x1 0.505
+E14x1 out14x1 0 ref14x1 fb14x1 1e9
+Rh14x1 top14x1 fb14x1 284072.6
+Rl14x1 fb14x1 bot14x1 49794.0186375
+I14x1 fb14x1 ag14x1 1e-07
+.save V(out14x1)
+.meas tran pont14x1 FIND V(out14x1) AT=1u
+Va15x0 ag15x0 0 -3.5855999999999994e-08
+Vb15x0 bot15x0 0 7.111171800000001e-05
+Vh15x0 out15x0 top15x0 3.59692e-07
+Vref15x0 ref15x0 ag15x0 0.495
+E15x0 out15x0 0 ref15x0 fb15x0 1e9
+Rh15x0 top15x0 fb15x0 275952.60000000003
+Rl15x0 fb15x0 bot15x0 50006.093637499995
+I15x0 fb15x0 ag15x0 -1e-07
+.save V(out15x0)
+.meas tran pont15x0 FIND V(out15x0) AT=1u
+Va15x1 ag15x1 0 -3.5855999999999994e-08
+Vb15x1 bot15x1 0 7.111171800000001e-05
+Vh15x1 out15x1 top15x1 3.59692e-07
+Vref15x1 ref15x1 ag15x1 0.505
+E15x1 out15x1 0 ref15x1 fb15x1 1e9
+Rh15x1 top15x1 fb15x1 284072.6
+Rl15x1 fb15x1 bot15x1 49794.0186375
+I15x1 fb15x1 ag15x1 1e-07
+.save V(out15x1)
+.meas tran pont15x1 FIND V(out15x1) AT=1u
+Va16x0 ag16x0 0 -0.00022700531
+Vb16x0 bot16x0 0 -0.0012142279579999999
+Vh16x0 out16x0 top16x0 0.013142598397
+Vref16x0 ref16x0 ag16x0 0.495
+E16x0 out16x0 0 ref16x0 fb16x0 1e9
+Rh16x0 top16x0 fb16x0 275952.60000000003
+Rl16x0 fb16x0 bot16x0 50006.093637499995
+I16x0 fb16x0 ag16x0 -1e-07
+.save V(out16x0)
+.meas tran pont16x0 FIND V(out16x0) AT=1u
+Va16x1 ag16x1 0 -0.000607228934
+Vb16x1 bot16x1 0 -0.0032306534870000002
+Vh16x1 out16x1 top16x1 0.013142598397
+Vref16x1 ref16x1 ag16x1 0.505
+E16x1 out16x1 0 ref16x1 fb16x1 1e9
+Rh16x1 top16x1 fb16x1 284072.6
+Rl16x1 fb16x1 bot16x1 49794.0186375
+I16x1 fb16x1 ag16x1 1e-07
+.save V(out16x1)
+.meas tran pont16x1 FIND V(out16x1) AT=1u
+Va17x0 ag17x0 0 -4.9158e-08
+Vb17x0 bot17x0 0 -2.8865e-07
+Vh17x0 out17x0 top17x0 3.59692e-07
+Vref17x0 ref17x0 ag17x0 0.495
+E17x0 out17x0 0 ref17x0 fb17x0 1e9
+Rh17x0 top17x0 fb17x0 275952.60000000003
+Rl17x0 fb17x0 bot17x0 50006.093637499995
+I17x0 fb17x0 ag17x0 -1e-07
+.save V(out17x0)
+.meas tran pont17x0 FIND V(out17x0) AT=1u
+Va17x1 ag17x1 0 -5.8726e-08
+Vb17x1 bot17x1 0 -3.39391e-07
+Vh17x1 out17x1 top17x1 3.59692e-07
+Vref17x1 ref17x1 ag17x1 0.505
+E17x1 out17x1 0 ref17x1 fb17x1 1e9
+Rh17x1 top17x1 fb17x1 284072.6
+Rl17x1 fb17x1 bot17x1 49794.0186375
+I17x1 fb17x1 ag17x1 1e-07
+.save V(out17x1)
+.meas tran pont17x1 FIND V(out17x1) AT=1u
+Va18x0 ag18x0 0 -0.000198303648
+Vb18x0 bot18x0 0 -0.001059840166
+Vh18x0 out18x0 top18x0 0.010333914671
+Vref18x0 ref18x0 ag18x0 0.495
+E18x0 out18x0 0 ref18x0 fb18x0 1e9
+Rh18x0 top18x0 fb18x0 279545.175
+Rl18x0 fb18x0 bot18x0 49981.1186875
+I18x0 fb18x0 ag18x0 -1e-07
+.save V(out18x0)
+.meas tran pont18x0 FIND V(out18x0) AT=1u
+Va18x1 ag18x1 0 -0.000756337875
+Vb18x1 bot18x1 0 -0.004021685378
+Vh18x1 out18x1 top18x1 0.013419284679
+Vref18x1 ref18x1 ag18x1 0.505
+E18x1 out18x1 0 ref18x1 fb18x1 1e9
+Rh18x1 top18x1 fb18x1 280595.31499999994
+Rl18x1 fb18x1 bot18x1 49794.0186375
+I18x1 fb18x1 ag18x1 1e-07
+.save V(out18x1)
+.meas tran pont18x1 FIND V(out18x1) AT=1u
+Va19x0 ag19x0 0 -8.57279e-07
+Vb19x0 bot19x0 0 -4.715749e-06
+Vh19x0 out19x0 top19x0 0.000138343141
+Vref19x0 ref19x0 ag19x0 0.495
+E19x0 out19x0 0 ref19x0 fb19x0 1e9
+Rh19x0 top19x0 fb19x0 279405.315
+Rl19x0 fb19x0 bot19x0 50006.093637499995
+I19x0 fb19x0 ag19x0 -1e-07
+.save V(out19x0)
+.meas tran pont19x0 FIND V(out19x0) AT=1u
+Va19x1 ag19x1 0 -0.000607228934
+Vb19x1 bot19x1 0 -0.0032306534870000002
+Vh19x1 out19x1 top19x1 0.013142598397
+Vref19x1 ref19x1 ag19x1 0.505
+E19x1 out19x1 0 ref19x1 fb19x1 1e9
+Rh19x1 top19x1 fb19x1 280595.31499999994
+Rl19x1 fb19x1 bot19x1 49794.0186375
+I19x1 fb19x1 ag19x1 1e-07
+.save V(out19x1)
+.meas tran pont19x1 FIND V(out19x1) AT=1u
+Va20x0 ag20x0 0 1.394796e-06
+Vb20x0 bot20x0 0 7.9548281e-05
+Vh20x0 out20x0 top20x0 0.000138343141
+Vref20x0 ref20x0 ag20x0 0.495
+E20x0 out20x0 0 ref20x0 fb20x0 1e9
+Rh20x0 top20x0 fb20x0 279405.315
+Rl20x0 fb20x0 bot20x0 50006.093637499995
+I20x0 fb20x0 ag20x0 -1e-07
+.save V(out20x0)
+.meas tran pont20x0 FIND V(out20x0) AT=1u
+Va20x1 ag20x1 0 -0.000339638891
+Vb20x1 bot20x1 0 -0.001700437802
+Vh20x1 out20x1 top20x1 0.013142598397
+Vref20x1 ref20x1 ag20x1 0.505
+E20x1 out20x1 0 ref20x1 fb20x1 1e9
+Rh20x1 top20x1 fb20x1 280595.31499999994
+Rl20x1 fb20x1 bot20x1 49794.0186375
+I20x1 fb20x1 ag20x1 1e-07
+.save V(out20x1)
+.meas tran pont20x1 FIND V(out20x1) AT=1u
+Va21x0 ag21x0 0 -3.5855999999999994e-08
+Vb21x0 bot21x0 0 7.111171800000001e-05
+Vh21x0 out21x0 top21x0 3.59692e-07
+Vref21x0 ref21x0 ag21x0 0.495
+E21x0 out21x0 0 ref21x0 fb21x0 1e9
+Rh21x0 top21x0 fb21x0 279405.315
+Rl21x0 fb21x0 bot21x0 50006.093637499995
+I21x0 fb21x0 ag21x0 -1e-07
+.save V(out21x0)
+.meas tran pont21x0 FIND V(out21x0) AT=1u
+Va21x1 ag21x1 0 -3.5855999999999994e-08
+Vb21x1 bot21x1 0 7.111171800000001e-05
+Vh21x1 out21x1 top21x1 3.59692e-07
+Vref21x1 ref21x1 ag21x1 0.505
+E21x1 out21x1 0 ref21x1 fb21x1 1e9
+Rh21x1 top21x1 fb21x1 280595.31499999994
+Rl21x1 fb21x1 bot21x1 49794.0186375
+I21x1 fb21x1 ag21x1 1e-07
+.save V(out21x1)
+.meas tran pont21x1 FIND V(out21x1) AT=1u
+Va22x0 ag22x0 0 -0.000163410528
+Vb22x0 bot22x0 0 -0.000874586347
+Vh22x0 out22x0 top22x0 0.010120844265
+Vref22x0 ref22x0 ag22x0 0.495
+E22x0 out22x0 0 ref22x0 fb22x0 1e9
+Rh22x0 top22x0 fb22x0 279545.175
+Rl22x0 fb22x0 bot22x0 49981.1186875
+I22x0 fb22x0 ag22x0 -1e-07
+.save V(out22x0)
+.meas tran pont22x0 FIND V(out22x0) AT=1u
+Va22x1 ag22x1 0 -0.000607228934
+Vb22x1 bot22x1 0 -0.0032306534870000002
+Vh22x1 out22x1 top22x1 0.013142598397
+Vref22x1 ref22x1 ag22x1 0.505
+E22x1 out22x1 0 ref22x1 fb22x1 1e9
+Rh22x1 top22x1 fb22x1 280595.31499999994
+Rl22x1 fb22x1 bot22x1 49794.0186375
+I22x1 fb22x1 ag22x1 1e-07
+.save V(out22x1)
+.meas tran pont22x1 FIND V(out22x1) AT=1u
+Va23x0 ag23x0 0 -4.9158e-08
+Vb23x0 bot23x0 0 -2.8865e-07
+Vh23x0 out23x0 top23x0 3.59692e-07
+Vref23x0 ref23x0 ag23x0 0.495
+E23x0 out23x0 0 ref23x0 fb23x0 1e9
+Rh23x0 top23x0 fb23x0 279405.315
+Rl23x0 fb23x0 bot23x0 50006.093637499995
+I23x0 fb23x0 ag23x0 -1e-07
+.save V(out23x0)
+.meas tran pont23x0 FIND V(out23x0) AT=1u
+Va23x1 ag23x1 0 -5.8726e-08
+Vb23x1 bot23x1 0 -3.39391e-07
+Vh23x1 out23x1 top23x1 3.59692e-07
+Vref23x1 ref23x1 ag23x1 0.505
+E23x1 out23x1 0 ref23x1 fb23x1 1e9
+Rh23x1 top23x1 fb23x1 280595.31499999994
+Rl23x1 fb23x1 bot23x1 49794.0186375
+I23x1 fb23x1 ag23x1 1e-07
+.save V(out23x1)
+.meas tran pont23x1 FIND V(out23x1) AT=1u
+Va24x0 ag24x0 0 -0.00025767913
+Vb24x0 bot24x0 0 -0.001251254903
+Vh24x0 out24x0 top24x0 0.009360508963
+Vref24x0 ref24x0 ag24x0 0.495
+E24x0 out24x0 0 ref24x0 fb24x0 1e9
+Rh24x0 top24x0 fb24x0 275952.60000000003
+Rl24x0 fb24x0 bot24x0 50006.093637499995
+I24x0 fb24x0 ag24x0 -1e-07
+.save V(out24x0)
+.meas tran pont24x0 FIND V(out24x0) AT=1u
+Va24x1 ag24x1 0 -0.0007106921699999999
+Vb24x1 bot24x1 0 -0.0034422966050000003
+Vh24x1 out24x1 top24x1 0.009360508963
+Vref24x1 ref24x1 ag24x1 0.505
+E24x1 out24x1 0 ref24x1 fb24x1 1e9
+Rh24x1 top24x1 fb24x1 284072.6
+Rl24x1 fb24x1 bot24x1 49794.0186375
+I24x1 fb24x1 ag24x1 1e-07
+.save V(out24x1)
+.meas tran pont24x1 FIND V(out24x1) AT=1u
+Va25x0 ag25x0 0 -8.777490000000001e-07
+Vb25x0 bot25x0 0 -4.324565e-06
+Vh25x0 out25x0 top25x0 9.6500092e-05
+Vref25x0 ref25x0 ag25x0 0.495
+E25x0 out25x0 0 ref25x0 fb25x0 1e9
+Rh25x0 top25x0 fb25x0 275952.60000000003
+Rl25x0 fb25x0 bot25x0 50006.093637499995
+I25x0 fb25x0 ag25x0 -1e-07
+.save V(out25x0)
+.meas tran pont25x0 FIND V(out25x0) AT=1u
+Va25x1 ag25x1 0 -0.000580320069
+Vb25x1 bot25x1 0 -0.002811616308
+Vh25x1 out25x1 top25x1 0.009167508778
+Vref25x1 ref25x1 ag25x1 0.505
+E25x1 out25x1 0 ref25x1 fb25x1 1e9
+Rh25x1 top25x1 fb25x1 284072.6
+Rl25x1 fb25x1 bot25x1 49794.0186375
+I25x1 fb25x1 ag25x1 1e-07
+.save V(out25x1)
+.meas tran pont25x1 FIND V(out25x1) AT=1u
+Va26x0 ag26x0 0 1.430015e-06
+Vb26x0 bot26x0 0 4.0586380999999996e-05
+Vh26x0 out26x0 top26x0 9.6500092e-05
+Vref26x0 ref26x0 ag26x0 0.495
+E26x0 out26x0 0 ref26x0 fb26x0 1e9
+Rh26x0 top26x0 fb26x0 275952.60000000003
+Rl26x0 fb26x0 bot26x0 50006.093637499995
+I26x0 fb26x0 ag26x0 -1e-07
+.save V(out26x0)
+.meas tran pont26x0 FIND V(out26x0) AT=1u
+Va26x1 ag26x1 0 -0.000337135318
+Vb26x1 bot26x1 0 -0.001583576155
+Vh26x1 out26x1 top26x1 0.009167508778
+Vref26x1 ref26x1 ag26x1 0.505
+E26x1 out26x1 0 ref26x1 fb26x1 1e9
+Rh26x1 top26x1 fb26x1 284072.6
+Rl26x1 fb26x1 bot26x1 49794.0186375
+I26x1 fb26x1 ag26x1 1e-07
+.save V(out26x1)
+.meas tran pont26x1 FIND V(out26x1) AT=1u
+Va27x0 ag27x0 0 -3.6764000000000004e-08
+Vb27x0 bot27x0 0 3.3095931e-05
+Vh27x0 out27x0 top27x0 2.509e-07
+Vref27x0 ref27x0 ag27x0 0.495
+E27x0 out27x0 0 ref27x0 fb27x0 1e9
+Rh27x0 top27x0 fb27x0 275952.60000000003
+Rl27x0 fb27x0 bot27x0 50006.093637499995
+I27x0 fb27x0 ag27x0 -1e-07
+.save V(out27x0)
+.meas tran pont27x0 FIND V(out27x0) AT=1u
+Va27x1 ag27x1 0 -3.6764000000000004e-08
+Vb27x1 bot27x1 0 3.3095931e-05
+Vh27x1 out27x1 top27x1 2.509e-07
+Vref27x1 ref27x1 ag27x1 0.505
+E27x1 out27x1 0 ref27x1 fb27x1 1e9
+Rh27x1 top27x1 fb27x1 284072.6
+Rl27x1 fb27x1 bot27x1 49794.0186375
+I27x1 fb27x1 ag27x1 1e-07
+.save V(out27x1)
+.meas tran pont27x1 FIND V(out27x1) AT=1u
+Va28x0 ag28x0 0 -0.000213171222
+Vb28x0 bot28x0 0 -0.001035865137
+Vh28x0 out28x0 top28x0 0.009167508778
+Vref28x0 ref28x0 ag28x0 0.495
+E28x0 out28x0 0 ref28x0 fb28x0 1e9
+Rh28x0 top28x0 fb28x0 275952.60000000003
+Rl28x0 fb28x0 bot28x0 50006.093637499995
+I28x0 fb28x0 ag28x0 -1e-07
+.save V(out28x0)
+.meas tran pont28x0 FIND V(out28x0) AT=1u
+Va28x1 ag28x1 0 -0.000580320069
+Vb28x1 bot28x1 0 -0.002811616308
+Vh28x1 out28x1 top28x1 0.009167508778
+Vref28x1 ref28x1 ag28x1 0.505
+E28x1 out28x1 0 ref28x1 fb28x1 1e9
+Rh28x1 top28x1 fb28x1 284072.6
+Rl28x1 fb28x1 bot28x1 49794.0186375
+I28x1 fb28x1 ag28x1 1e-07
+.save V(out28x1)
+.meas tran pont28x1 FIND V(out28x1) AT=1u
+Va29x0 ag29x0 0 -5.0401e-08
+Vb29x0 bot29x0 0 -2.56841e-07
+Vh29x0 out29x0 top29x0 2.509e-07
+Vref29x0 ref29x0 ag29x0 0.495
+E29x0 out29x0 0 ref29x0 fb29x0 1e9
+Rh29x0 top29x0 fb29x0 275952.60000000003
+Rl29x0 fb29x0 bot29x0 50006.093637499995
+I29x0 fb29x0 ag29x0 -1e-07
+.save V(out29x0)
+.meas tran pont29x0 FIND V(out29x0) AT=1u
+Va29x1 ag29x1 0 -6.0211e-08
+Vb29x1 bot29x1 0 -3.04287e-07
+Vh29x1 out29x1 top29x1 2.509e-07
+Vref29x1 ref29x1 ag29x1 0.505
+E29x1 out29x1 0 ref29x1 fb29x1 1e9
+Rh29x1 top29x1 fb29x1 284072.6
+Rl29x1 fb29x1 bot29x1 49794.0186375
+I29x1 fb29x1 ag29x1 1e-07
+.save V(out29x1)
+.meas tran pont29x1 FIND V(out29x1) AT=1u
+Va30x0 ag30x0 0 -0.00018792061099999997
+Vb30x0 bot30x0 0 -0.0009127195460000001
+Vh30x0 out30x0 top30x0 0.007208335109
+Vref30x0 ref30x0 ag30x0 0.495
+E30x0 out30x0 0 ref30x0 fb30x0 1e9
+Rh30x0 top30x0 fb30x0 279545.175
+Rl30x0 fb30x0 bot30x0 49981.1186875
+I30x0 fb30x0 ag30x0 -1e-07
+.save V(out30x0)
+.meas tran pont30x0 FIND V(out30x0) AT=1u
+Va30x1 ag30x1 0 -0.0007106921699999999
+Vb30x1 bot30x1 0 -0.0034422966050000003
+Vh30x1 out30x1 top30x1 0.009360508963
+Vref30x1 ref30x1 ag30x1 0.505
+E30x1 out30x1 0 ref30x1 fb30x1 1e9
+Rh30x1 top30x1 fb30x1 280595.31499999994
+Rl30x1 fb30x1 bot30x1 49794.0186375
+I30x1 fb30x1 ag30x1 1e-07
+.save V(out30x1)
+.meas tran pont30x1 FIND V(out30x1) AT=1u
+Va31x0 ag31x0 0 -8.777490000000001e-07
+Vb31x0 bot31x0 0 -4.324565e-06
+Vh31x0 out31x0 top31x0 9.6500092e-05
+Vref31x0 ref31x0 ag31x0 0.495
+E31x0 out31x0 0 ref31x0 fb31x0 1e9
+Rh31x0 top31x0 fb31x0 279405.315
+Rl31x0 fb31x0 bot31x0 50006.093637499995
+I31x0 fb31x0 ag31x0 -1e-07
+.save V(out31x0)
+.meas tran pont31x0 FIND V(out31x0) AT=1u
+Va31x1 ag31x1 0 -0.000580320069
+Vb31x1 bot31x1 0 -0.002811616308
+Vh31x1 out31x1 top31x1 0.009167508778
+Vref31x1 ref31x1 ag31x1 0.505
+E31x1 out31x1 0 ref31x1 fb31x1 1e9
+Rh31x1 top31x1 fb31x1 280595.31499999994
+Rl31x1 fb31x1 bot31x1 49794.0186375
+I31x1 fb31x1 ag31x1 1e-07
+.save V(out31x1)
+.meas tran pont31x1 FIND V(out31x1) AT=1u
+Va32x0 ag32x0 0 1.430015e-06
+Vb32x0 bot32x0 0 4.0586380999999996e-05
+Vh32x0 out32x0 top32x0 9.6500092e-05
+Vref32x0 ref32x0 ag32x0 0.495
+E32x0 out32x0 0 ref32x0 fb32x0 1e9
+Rh32x0 top32x0 fb32x0 279405.315
+Rl32x0 fb32x0 bot32x0 50006.093637499995
+I32x0 fb32x0 ag32x0 -1e-07
+.save V(out32x0)
+.meas tran pont32x0 FIND V(out32x0) AT=1u
+Va32x1 ag32x1 0 -0.000337135318
+Vb32x1 bot32x1 0 -0.001583576155
+Vh32x1 out32x1 top32x1 0.009167508778
+Vref32x1 ref32x1 ag32x1 0.505
+E32x1 out32x1 0 ref32x1 fb32x1 1e9
+Rh32x1 top32x1 fb32x1 280595.31499999994
+Rl32x1 fb32x1 bot32x1 49794.0186375
+I32x1 fb32x1 ag32x1 1e-07
+.save V(out32x1)
+.meas tran pont32x1 FIND V(out32x1) AT=1u
+Va33x0 ag33x0 0 -3.6764000000000004e-08
+Vb33x0 bot33x0 0 3.3095931e-05
+Vh33x0 out33x0 top33x0 2.509e-07
+Vref33x0 ref33x0 ag33x0 0.495
+E33x0 out33x0 0 ref33x0 fb33x0 1e9
+Rh33x0 top33x0 fb33x0 279405.315
+Rl33x0 fb33x0 bot33x0 50006.093637499995
+I33x0 fb33x0 ag33x0 -1e-07
+.save V(out33x0)
+.meas tran pont33x0 FIND V(out33x0) AT=1u
+Va33x1 ag33x1 0 -3.6764000000000004e-08
+Vb33x1 bot33x1 0 3.3095931e-05
+Vh33x1 out33x1 top33x1 2.509e-07
+Vref33x1 ref33x1 ag33x1 0.505
+E33x1 out33x1 0 ref33x1 fb33x1 1e9
+Rh33x1 top33x1 fb33x1 280595.31499999994
+Rl33x1 fb33x1 bot33x1 49794.0186375
+I33x1 fb33x1 ag33x1 1e-07
+.save V(out33x1)
+.meas tran pont33x1 FIND V(out33x1) AT=1u
+Va34x0 ag34x0 0 -0.00015630800200000001
+Vb34x0 bot34x0 0 -0.0007597274130000001
+Vh34x0 out34x0 top34x0 0.0070597096429999995
+Vref34x0 ref34x0 ag34x0 0.495
+E34x0 out34x0 0 ref34x0 fb34x0 1e9
+Rh34x0 top34x0 fb34x0 279545.175
+Rl34x0 fb34x0 bot34x0 49981.1186875
+I34x0 fb34x0 ag34x0 -1e-07
+.save V(out34x0)
+.meas tran pont34x0 FIND V(out34x0) AT=1u
+Va34x1 ag34x1 0 -0.000580320069
+Vb34x1 bot34x1 0 -0.002811616308
+Vh34x1 out34x1 top34x1 0.009167508778
+Vref34x1 ref34x1 ag34x1 0.505
+E34x1 out34x1 0 ref34x1 fb34x1 1e9
+Rh34x1 top34x1 fb34x1 280595.31499999994
+Rl34x1 fb34x1 bot34x1 49794.0186375
+I34x1 fb34x1 ag34x1 1e-07
+.save V(out34x1)
+.meas tran pont34x1 FIND V(out34x1) AT=1u
+Va35x0 ag35x0 0 -5.0401e-08
+Vb35x0 bot35x0 0 -2.56841e-07
+Vh35x0 out35x0 top35x0 2.509e-07
+Vref35x0 ref35x0 ag35x0 0.495
+E35x0 out35x0 0 ref35x0 fb35x0 1e9
+Rh35x0 top35x0 fb35x0 279405.315
+Rl35x0 fb35x0 bot35x0 50006.093637499995
+I35x0 fb35x0 ag35x0 -1e-07
+.save V(out35x0)
+.meas tran pont35x0 FIND V(out35x0) AT=1u
+Va35x1 ag35x1 0 -6.0211e-08
+Vb35x1 bot35x1 0 -3.04287e-07
+Vh35x1 out35x1 top35x1 2.509e-07
+Vref35x1 ref35x1 ag35x1 0.505
+E35x1 out35x1 0 ref35x1 fb35x1 1e9
+Rh35x1 top35x1 fb35x1 280595.31499999994
+Rl35x1 fb35x1 bot35x1 49794.0186375
+I35x1 fb35x1 ag35x1 1e-07
+.save V(out35x1)
+.meas tran pont35x1 FIND V(out35x1) AT=1u
+Va36x0 ag36x0 0 -0.000251324466
+Vb36x0 bot36x0 0 -0.001241937336
+Vh36x0 out36x0 top36x0 0.009309833196
+Vref36x0 ref36x0 ag36x0 0.495
+E36x0 out36x0 0 ref36x0 fb36x0 1e9
+Rh36x0 top36x0 fb36x0 275952.60000000003
+Rl36x0 fb36x0 bot36x0 50006.093637499995
+I36x0 fb36x0 ag36x0 -1e-07
+.save V(out36x0)
+.meas tran pont36x0 FIND V(out36x0) AT=1u
+Va36x1 ag36x1 0 -0.000693165683
+Vb36x1 bot36x1 0 -0.003416612454
+Vh36x1 out36x1 top36x1 0.009309833196
+Vref36x1 ref36x1 ag36x1 0.505
+E36x1 out36x1 0 ref36x1 fb36x1 1e9
+Rh36x1 top36x1 fb36x1 284072.6
+Rl36x1 fb36x1 bot36x1 49794.0186375
+I36x1 fb36x1 ag36x1 1e-07
+.save V(out36x1)
+.meas tran pont36x1 FIND V(out36x1) AT=1u
+Va37x0 ag37x0 0 -8.56103e-07
+Vb37x0 bot37x0 0 -4.292715e-06
+Vh37x0 out37x0 top37x0 9.5977662e-05
+Vref37x0 ref37x0 ag37x0 0.495
+E37x0 out37x0 0 ref37x0 fb37x0 1e9
+Rh37x0 top37x0 fb37x0 275952.60000000003
+Rl37x0 fb37x0 bot37x0 50006.093637499995
+I37x0 fb37x0 ag37x0 -1e-07
+.save V(out37x0)
+.meas tran pont37x0 FIND V(out37x0) AT=1u
+Va37x1 ag37x1 0 -0.000566008709
+Vb37x1 bot37x1 0 -0.0027906424460000002
+Vh37x1 out37x1 top37x1 0.009117877872
+Vref37x1 ref37x1 ag37x1 0.505
+E37x1 out37x1 0 ref37x1 fb37x1 1e9
+Rh37x1 top37x1 fb37x1 284072.6
+Rl37x1 fb37x1 bot37x1 49794.0186375
+I37x1 fb37x1 ag37x1 1e-07
+.save V(out37x1)
+.meas tran pont37x1 FIND V(out37x1) AT=1u
+Va38x0 ag38x0 0 1.394749e-06
+Vb38x0 bot38x0 0 4.050761e-05
+Vh38x0 out38x0 top38x0 9.5977662e-05
+Vref38x0 ref38x0 ag38x0 0.495
+E38x0 out38x0 0 ref38x0 fb38x0 1e9
+Rh38x0 top38x0 fb38x0 275952.60000000003
+Rl38x0 fb38x0 bot38x0 50006.093637499995
+I38x0 fb38x0 ag38x0 -1e-07
+.save V(out38x0)
+.meas tran pont38x0 FIND V(out38x0) AT=1u
+Va38x1 ag38x1 0 -0.00032882117300000004
+Vb38x1 bot38x1 0 -0.001571430111
+Vh38x1 out38x1 top38x1 0.009117877872
+Vref38x1 ref38x1 ag38x1 0.505
+E38x1 out38x1 0 ref38x1 fb38x1 1e9
+Rh38x1 top38x1 fb38x1 284072.6
+Rl38x1 fb38x1 bot38x1 49794.0186375
+I38x1 fb38x1 ag38x1 1e-07
+.save V(out38x1)
+.meas tran pont38x1 FIND V(out38x1) AT=1u
+Va39x0 ag39x0 0 -3.5857e-08
+Vb39x0 bot39x0 0 3.3070419e-05
+Vh39x0 out39x0 top39x0 2.49542e-07
+Vref39x0 ref39x0 ag39x0 0.495
+E39x0 out39x0 0 ref39x0 fb39x0 1e9
+Rh39x0 top39x0 fb39x0 275952.60000000003
+Rl39x0 fb39x0 bot39x0 50006.093637499995
+I39x0 fb39x0 ag39x0 -1e-07
+.save V(out39x0)
+.meas tran pont39x0 FIND V(out39x0) AT=1u
+Va39x1 ag39x1 0 -3.5857e-08
+Vb39x1 bot39x1 0 3.3070419e-05
+Vh39x1 out39x1 top39x1 2.49542e-07
+Vref39x1 ref39x1 ag39x1 0.505
+E39x1 out39x1 0 ref39x1 fb39x1 1e9
+Rh39x1 top39x1 fb39x1 284072.6
+Rl39x1 fb39x1 bot39x1 49794.0186375
+I39x1 fb39x1 ag39x1 1e-07
+.save V(out39x1)
+.meas tran pont39x1 FIND V(out39x1) AT=1u
+Va40x0 ag40x0 0 -0.000207914175
+Vb40x0 bot40x0 0 -0.0010281557329999999
+Vh40x0 out40x0 top40x0 0.009117877872
+Vref40x0 ref40x0 ag40x0 0.495
+E40x0 out40x0 0 ref40x0 fb40x0 1e9
+Rh40x0 top40x0 fb40x0 275952.60000000003
+Rl40x0 fb40x0 bot40x0 50006.093637499995
+I40x0 fb40x0 ag40x0 -1e-07
+.save V(out40x0)
+.meas tran pont40x0 FIND V(out40x0) AT=1u
+Va40x1 ag40x1 0 -0.000566008709
+Vb40x1 bot40x1 0 -0.0027906424460000002
+Vh40x1 out40x1 top40x1 0.009117877872
+Vref40x1 ref40x1 ag40x1 0.505
+E40x1 out40x1 0 ref40x1 fb40x1 1e9
+Rh40x1 top40x1 fb40x1 284072.6
+Rl40x1 fb40x1 bot40x1 49794.0186375
+I40x1 fb40x1 ag40x1 1e-07
+.save V(out40x1)
+.meas tran pont40x1 FIND V(out40x1) AT=1u
+Va41x0 ag41x0 0 -4.9158e-08
+Vb41x0 bot41x0 0 -2.54991e-07
+Vh41x0 out41x0 top41x0 2.49542e-07
+Vref41x0 ref41x0 ag41x0 0.495
+E41x0 out41x0 0 ref41x0 fb41x0 1e9
+Rh41x0 top41x0 fb41x0 275952.60000000003
+Rl41x0 fb41x0 bot41x0 50006.093637499995
+I41x0 fb41x0 ag41x0 -1e-07
+.save V(out41x0)
+.meas tran pont41x0 FIND V(out41x0) AT=1u
+Va41x1 ag41x1 0 -5.8726e-08
+Vb41x1 bot41x1 0 -3.02082e-07
+Vh41x1 out41x1 top41x1 2.49542e-07
+Vref41x1 ref41x1 ag41x1 0.505
+E41x1 out41x1 0 ref41x1 fb41x1 1e9
+Rh41x1 top41x1 fb41x1 284072.6
+Rl41x1 fb41x1 bot41x1 49794.0186375
+I41x1 fb41x1 ag41x1 1e-07
+.save V(out41x1)
+.meas tran pont41x1 FIND V(out41x1) AT=1u
+Va42x0 ag42x0 0 -0.000183286273
+Vb42x0 bot42x0 0 -0.000905924088
+Vh42x0 out42x0 top42x0 0.007169310745
+Vref42x0 ref42x0 ag42x0 0.495
+E42x0 out42x0 0 ref42x0 fb42x0 1e9
+Rh42x0 top42x0 fb42x0 279545.175
+Rl42x0 fb42x0 bot42x0 49981.1186875
+I42x0 fb42x0 ag42x0 -1e-07
+.save V(out42x0)
+.meas tran pont42x0 FIND V(out42x0) AT=1u
+Va42x1 ag42x1 0 -0.000693165683
+Vb42x1 bot42x1 0 -0.003416612454
+Vh42x1 out42x1 top42x1 0.009309833196
+Vref42x1 ref42x1 ag42x1 0.505
+E42x1 out42x1 0 ref42x1 fb42x1 1e9
+Rh42x1 top42x1 fb42x1 280595.31499999994
+Rl42x1 fb42x1 bot42x1 49794.0186375
+I42x1 fb42x1 ag42x1 1e-07
+.save V(out42x1)
+.meas tran pont42x1 FIND V(out42x1) AT=1u
+Va43x0 ag43x0 0 -8.56103e-07
+Vb43x0 bot43x0 0 -4.292715e-06
+Vh43x0 out43x0 top43x0 9.5977662e-05
+Vref43x0 ref43x0 ag43x0 0.495
+E43x0 out43x0 0 ref43x0 fb43x0 1e9
+Rh43x0 top43x0 fb43x0 279405.315
+Rl43x0 fb43x0 bot43x0 50006.093637499995
+I43x0 fb43x0 ag43x0 -1e-07
+.save V(out43x0)
+.meas tran pont43x0 FIND V(out43x0) AT=1u
+Va43x1 ag43x1 0 -0.000566008709
+Vb43x1 bot43x1 0 -0.0027906424460000002
+Vh43x1 out43x1 top43x1 0.009117877872
+Vref43x1 ref43x1 ag43x1 0.505
+E43x1 out43x1 0 ref43x1 fb43x1 1e9
+Rh43x1 top43x1 fb43x1 280595.31499999994
+Rl43x1 fb43x1 bot43x1 49794.0186375
+I43x1 fb43x1 ag43x1 1e-07
+.save V(out43x1)
+.meas tran pont43x1 FIND V(out43x1) AT=1u
+Va44x0 ag44x0 0 1.394749e-06
+Vb44x0 bot44x0 0 4.050761e-05
+Vh44x0 out44x0 top44x0 9.5977662e-05
+Vref44x0 ref44x0 ag44x0 0.495
+E44x0 out44x0 0 ref44x0 fb44x0 1e9
+Rh44x0 top44x0 fb44x0 279405.315
+Rl44x0 fb44x0 bot44x0 50006.093637499995
+I44x0 fb44x0 ag44x0 -1e-07
+.save V(out44x0)
+.meas tran pont44x0 FIND V(out44x0) AT=1u
+Va44x1 ag44x1 0 -0.00032882117300000004
+Vb44x1 bot44x1 0 -0.001571430111
+Vh44x1 out44x1 top44x1 0.009117877872
+Vref44x1 ref44x1 ag44x1 0.505
+E44x1 out44x1 0 ref44x1 fb44x1 1e9
+Rh44x1 top44x1 fb44x1 280595.31499999994
+Rl44x1 fb44x1 bot44x1 49794.0186375
+I44x1 fb44x1 ag44x1 1e-07
+.save V(out44x1)
+.meas tran pont44x1 FIND V(out44x1) AT=1u
+Va45x0 ag45x0 0 -3.5857e-08
+Vb45x0 bot45x0 0 3.3070419e-05
+Vh45x0 out45x0 top45x0 2.49542e-07
+Vref45x0 ref45x0 ag45x0 0.495
+E45x0 out45x0 0 ref45x0 fb45x0 1e9
+Rh45x0 top45x0 fb45x0 279405.315
+Rl45x0 fb45x0 bot45x0 50006.093637499995
+I45x0 fb45x0 ag45x0 -1e-07
+.save V(out45x0)
+.meas tran pont45x0 FIND V(out45x0) AT=1u
+Va45x1 ag45x1 0 -3.5857e-08
+Vb45x1 bot45x1 0 3.3070419e-05
+Vh45x1 out45x1 top45x1 2.49542e-07
+Vref45x1 ref45x1 ag45x1 0.505
+E45x1 out45x1 0 ref45x1 fb45x1 1e9
+Rh45x1 top45x1 fb45x1 280595.31499999994
+Rl45x1 fb45x1 bot45x1 49794.0186375
+I45x1 fb45x1 ag45x1 1e-07
+.save V(out45x1)
+.meas tran pont45x1 FIND V(out45x1) AT=1u
+Va46x0 ag46x0 0 -0.000152453267
+Vb46x0 bot46x0 0 -0.000754074195
+Vh46x0 out46x0 top46x0 0.007021489905
+Vref46x0 ref46x0 ag46x0 0.495
+E46x0 out46x0 0 ref46x0 fb46x0 1e9
+Rh46x0 top46x0 fb46x0 279545.175
+Rl46x0 fb46x0 bot46x0 49981.1186875
+I46x0 fb46x0 ag46x0 -1e-07
+.save V(out46x0)
+.meas tran pont46x0 FIND V(out46x0) AT=1u
+Va46x1 ag46x1 0 -0.000566008709
+Vb46x1 bot46x1 0 -0.0027906424460000002
+Vh46x1 out46x1 top46x1 0.009117877872
+Vref46x1 ref46x1 ag46x1 0.505
+E46x1 out46x1 0 ref46x1 fb46x1 1e9
+Rh46x1 top46x1 fb46x1 280595.31499999994
+Rl46x1 fb46x1 bot46x1 49794.0186375
+I46x1 fb46x1 ag46x1 1e-07
+.save V(out46x1)
+.meas tran pont46x1 FIND V(out46x1) AT=1u
+Va47x0 ag47x0 0 -4.9158e-08
+Vb47x0 bot47x0 0 -2.54991e-07
+Vh47x0 out47x0 top47x0 2.49542e-07
+Vref47x0 ref47x0 ag47x0 0.495
+E47x0 out47x0 0 ref47x0 fb47x0 1e9
+Rh47x0 top47x0 fb47x0 279405.315
+Rl47x0 fb47x0 bot47x0 50006.093637499995
+I47x0 fb47x0 ag47x0 -1e-07
+.save V(out47x0)
+.meas tran pont47x0 FIND V(out47x0) AT=1u
+Va47x1 ag47x1 0 -5.8726e-08
+Vb47x1 bot47x1 0 -3.02082e-07
+Vh47x1 out47x1 top47x1 2.49542e-07
+Vref47x1 ref47x1 ag47x1 0.505
+E47x1 out47x1 0 ref47x1 fb47x1 1e9
+Rh47x1 top47x1 fb47x1 280595.31499999994
+Rl47x1 fb47x1 bot47x1 49794.0186375
+I47x1 fb47x1 ag47x1 1e-07
+.save V(out47x1)
+.meas tran pont47x1 FIND V(out47x1) AT=1u
+.tran 0 2u 0 100n
+.end

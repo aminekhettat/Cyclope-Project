@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H272](../272-feedback/README.md) donne 47,24 mV de garde minimale à U81 en PWM statique sur 10 880 cas. Les 96 mesures LTspice valident le calcul du pont. Conserver R9. Vérifier la transition PFM et la charge simultanée avant de conclure.
+
 [H269](../269-supervision/README.md) exige au moins 3,15968 V à U3 dans le pire scénario étudié de charge active, avant réserve. [H270](../270-retour/README.md) remplace H246 et H247. [H271](../271-banc/README.md) révise la résistance de liaison en J de 176,04 à 114,76 mΩ. Les résultats Direct de H250 et H256 restent des témoins à résistance majorée.
 
 [H250](../250-temoin-u3/README.md) confirme douze mesures LTspice sur 800 µs. Le WROOM descend à 3,231 V sur l’échelon. SYS manque de 16,91 mV au démarrage et le pilote avec inductances reste en échec.
