@@ -1,0 +1,7 @@
+# H287 · Capacité du passage sous J1
+
+[H286](../286-couloirs/README.md) reste le témoin. Aucune modification du cuivre ici. Le [calcul de passage](libre.py) dilate les éléments de cuivre pour un tracé de 0,130 mm et un jeu de 0,151 mm, hors In1 réservé à la masse. Il cherche des composantes connexes et mesure des sections. Les sites de via sont des candidats géométriques avant contrôle des règles et du routage de leurs accès.
+
+En libérant les [quatre liaisons](Libre4.txt) de la rangée interne, à X 105,80 mm la bande utile en In2 va de Y 81,466 à 82,049 mm. Sa largeur de 0,583 mm autorise trois axes espacés de 0,280 mm. Il manque 0,257 mm pour quatre. À X 111,05 mm il manque encore 0,172 mm. Les deux faces extérieures ne permettent pas un transfert direct à X 105,80 mm. En libérant aussi [ESP_EN, RUN et CLR2_N](Libre7.txt), B.Cu présente un passage partant de X 104,113 mm. En ajoutant [BOOT et IO45_PD](Libre9.txt), le passage atteint X 97,013 mm mais à X 104,40 mm sa partie basse ne fait que 0,147 mm, soit un seul axe. Les emprises et les contacts traversants restent fixes.
+
+Ces suppressions virtuelles ne constituent aucune solution routée. Les accès de neuf liaisons doivent être résolus conjointement. Les plans, les dégagements de perçage, les raccords à 45° et la reconstruction des branches restent à contrôler. Pour reproduire, utiliser sous jetable.py `python3 cpu.py passage python3 libre.py 4`, puis 7 et 9. [Suivi](ChargeCPU.csv).
