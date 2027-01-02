@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H319 · Passage SIO_C](319-sioc/README.md)
+
 [H318 · V33 et branche USB_DM](318-v33/README.md)
 
 [H317 · Passage REQ_IO et VSYNC](317-vsync/README.md)
