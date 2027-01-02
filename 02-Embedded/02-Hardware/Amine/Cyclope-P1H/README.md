@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H288 · Sérigraphie corrigée, contrôles et limites](288-reperes/README.md)
+
 [H286 · Carte et contrôles KiCad, 57 écarts projet](286-couloirs/README.md)
 
 [H285 · Correction physique des largeurs et contrôles KiCad](285-correction/README.md)

@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H288](../288-reperes/README.md) corrige les écarts de sérigraphie des deux profils. Les 57 défauts du cuivre projet, les vias et la lisibilité après montage restent ouverts.
+
 [H286](../286-couloirs/README.md) conserve les règles et corrige les largeurs. Les contrôles restent bloquants avec 57 écarts projet, 958 JLCPCB et 728 PCBWay.
 
 [H284](../284-retour/README.md) exclut la piste directe R9 vers U3 à voisins constants. Les deux ouvertures de vias et la défaillance propre de R9 restent à traiter séparément.

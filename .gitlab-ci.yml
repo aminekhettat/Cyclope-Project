@@ -1,0 +1,8 @@
+cyclope_h288_controles:
+  stage: test
+  image: python:3.12-slim
+  tags: [bs-portable-docker, linux]
+  allow_failure: false
+  script:
+    - cd 02-Embedded/02-Hardware/Amine/Cyclope-P1H/288-reperes
+    - python3 -B pannes.py
