@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H291](../291-d6/README.md) part de H289 avec 52 écarts projet. Revoir la longueur du retour ESD de D6. H290 rejetée.
+
 [H288](../288-reperes/README.md) corrige les écarts de sérigraphie des deux profils. Les 57 défauts du cuivre projet, les vias et la lisibilité après montage restent ouverts.
 
 [H286](../286-couloirs/README.md) conserve les règles et corrige les largeurs. Les contrôles restent bloquants avec 57 écarts projet, 958 JLCPCB et 728 PCBWay.
