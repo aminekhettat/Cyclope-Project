@@ -24,3 +24,16 @@ Reproduire dans un environnement jetable à basse priorité avec `python3 cpu.py
 ### Lecture après libération de PG
 
 À 596,248 µs de trace acquise, RetourH227 donne 440,971 µs au premier passage de PG à 2 V, soit environ 39,73 µs après le dernier franchissement montant de 3,15 V estimé sur U81 pendant la rampe. Cette date de PG provient du modèle réduit avec R11 seule. Elle ne modélise ni le nœud partagé avec U56 ni la temporisation de U81. La reconstruction locale entre 410 et 450 µs donne au moins 3,3863 V sur U81. La tension simulée de U4 culmine à 3,43755 V pendant ce même intervalle. Entre 450 et 550 µs, la charge de test reste à zéro. Le courant de source quasi nul du modèle ne convient pas à l’estimation de la veille réelle.
+
+### Courants pendant les deux premières montées de charge
+
+Le [banc corrigé](../271-banc/RetourH227.cir) fait monter la charge radio de 0 à 95 mA de 550 à 555 µs puis de 95 à 355 mA de 600 à 600,1 µs. La charge auxiliaire augmente simultanément de 0 à 100 mA puis à 120 mA. Les valeurs du tableau sont obtenues sur les fenêtres closes de la trace acquise jusqu’à 606,072 µs.
+
+| Banc | Intervalle µs | Liaison max | Liaison efficace | Pertes résistives moyennes | Minimum estimé U81 |
+|---|---:|---:|---:|---:|---:|
+| Direct | 550–600 | 145,48 mA | 78,37 mA | 1,081 mW | 3,23647 V |
+| RetourH227 | 550–600 | 150,30 mA | 79,04 mA | 0,717 mW | 3,23647 V |
+| Direct | 600–603 | 358,87 mA | 289,87 mA | 14,792 mW | 3,27818 V |
+| RetourH227 | 600–603 | 375,44 mA | 314,74 mA | 11,369 mW | 3,27669 V |
+
+Le bilan de cuivre de la liaison doit donc inclure au minimum la pointe simulée de 375,44 mA sur ce profil, soit 20,44 mA au-dessus du seul courant de charge. La recharge des condensateurs et la réponse du convertisseur interviennent dans la différence. Les pertes de l’ancien banc sont surestimées malgré une crête inférieure. Le résidu moyen de charge à la radio sur 600–603 µs est de −1,14 µA. Aucune durée répétitive, température limite ni marge en régime prolongé ne découle de ces trois premières microsecondes.

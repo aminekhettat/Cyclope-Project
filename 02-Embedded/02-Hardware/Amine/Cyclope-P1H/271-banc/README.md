@@ -47,3 +47,7 @@ Entre 550 et 600 µs, le minimum radio de DirectV1 est de 3,229538 V, celui de D
 ### Palier avant connexion des charges
 
 La [lecture H279](../279-dynamique/Franchissements.csv) donne 440,971 µs pour PG à 2 V sur RetourH227. De 410 à 450 µs, la sortie culmine à 3,44121 V et la liaison radio à 3,43755 V. Les deux tensions dépassent nominalement 3,3 V à vide. Le modèle n’inclut pas les charges réelles de veille. Conserver les réserves sur le mode basse consommation.
+
+### Première montée de courant de 550 à 600 µs
+
+RetourH227 donne 3,23376 V au minimum sur U4 contre 3,22953 V sur Direct. Le calcul du retour de masse corrige donc ce minimum de 4,23 mV pour la rampe imposée jusqu’à 95 mA radio. La tension de sortie minimale de U3 vaut 3,24176 V sur les deux bancs. La [reconstruction de courant H279](../279-dynamique/Liaison.csv) inclut aussi le début de la transition suivante à 355 mA.
