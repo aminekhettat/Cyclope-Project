@@ -1,0 +1,7 @@
+Fonction;Mode;Effet;Mesure et essai;État
+Caméra;Déficit IO en capture ou pointe simultanée;Images invalides ou perte de liaison;Mesurer séparément courant permanent et pointe sur AL1 et nappe avec masse locale puis répéter aux limites de tension et température;Ouvert
+Caméra;Interférences des retours XCLK et DVP;Échantillonnage erroné;Corréler erreurs et décalage temporel à la masse du capteur avec nappe finale et radio en émission selon H249;Ouvert
+Caméra;Décharge ralentie sur V2;Redémarrage incomplet;Qualifier le temps hors tension et les courants de retour selon H245 avant modification des condensateurs;Ouvert
+Énergie;Pic de courant L1 supérieur au courant source;Saturation au démarrage;Vérifier Isat à chaud et courant cycle par cycle sur la fenêtre H254 puis sur démarrage complet;Ouvert
+Énergie;Pic sensible au front sur V1;Dépassement de tension à U3;Confronter les fronts de 5 et 50 ns au modèle actif et à la mesure différentielle H245 et H256;Ouvert
+Fabrication;Rapport plafonné ou règle fournisseur différente du projet;Défaut de marquage ou de cuivre non détecté;Exiger levée indépendante des violations projet et fabricant et contrôle exhaustif des paires selon H243;Ouvert

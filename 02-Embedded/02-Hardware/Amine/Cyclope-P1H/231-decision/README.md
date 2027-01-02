@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H261](../261-bilan/README.md) compare les douze cartes et actualise le registre AMDEC. La résistance AL1 baisse de 19,6 % de H155 à H227 en J. Le déficit IO demeure.
+
 [H260](../260-usb/README.md) identifie un écart de trajet USB de 5,43 à 7,21 mm selon le sens. Conserver les protections et mesurer les retours avant toute self. Le modèle à retour dégradé donne jusqu’à +3,69 dB de conversion à 100 MHz sous 45 Ω.
 
 [H259](../259-liaison/README.md) retrouve un gain initial pour C22 à 1 µF, puis neuf inversions sur 729 couples de paramètres à tension U3 imposée. Conserver 100 nF sur H227 jusqu’au contrôle actif et à la qualification de la capacité sous polarisation.
