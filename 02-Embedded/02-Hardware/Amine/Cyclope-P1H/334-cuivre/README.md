@@ -37,3 +37,16 @@ Les [coupes traversant tout le courant](Coupes.csv) confirment trois étrangleme
 La [recherche de consigne](LimiteCharge.csv) inclut les retours de masse. Pour rester à 264 mA efficaces dans ce filtre, elle donne 262,55 mA en charge seule et au plus 147,62 mA en charge active pour les deux limites d’entrée testées. Ce sont des bornes théoriques, sans tolérance de réglage, sans garantie du profil usine ni validation du courant USB autorisé. Vérifier la plus petite valeur programmable convenant à l’ensemble du cycle, les temps de charge et la terminaison avant toute décision. Ne pas modifier le profil AXP sur cette seule base.
 
 [AMDEC](AMDEC.csv) · [Détail des sections](Sections.csv) · [Journal](ChargeCPU.csv)
+
+## Conditions nécessaires pour autoriser une capture
+
+Le [balayage de tension à vide](Conditions.csv) trouve par dichotomie la limite où VSYS atteint 3,200 V. Le cas J à 70 °C donne les limites suivantes.
+
+| Sollicitation | Cellule 140 mΩ | Cellule 400 mΩ |
+|---|---:|---:|
+| Capture de 40 ms | 3,343 V | 3,423 V |
+| Pointe simultanée de 100 µs | 3,541 V | 3,731 V |
+
+Ce sont des tensions à vide issues d’un modèle statique. Ne pas les programmer comme seuils de coupure. Mesurer l’impédance du pack, la durée de recouvrement réelle et l’énergie des capacités. Le plafonnement du courant et la séparation temporelle capture / radio sont à étudier en premier. Même à 4,2 V à vide la cible IO reste manquée.
+
+Au point VSYS de 3,2 V, le budget AL1 + U151 est de 188 mΩ en capture. Il devient négatif à la pointe. Même un court-circuit idéal entre la sortie PMIC et le début du réseau aval ne suffirait donc pas au plateau simulé de 100 µs. Avec le chemin actuel et une hypothèse de ±3 %, le minimum théorique de consigne IO pour cette pointe serait de 2,846 V et le plafond à vide de 2,913 V pour rester à 3 V. Une consigne théorique de 2,9 V ne laisserait que 13 mV vers le haut avant transitoires. Aucune hausse autorisée sans vérifier les composants, la nappe et la dispersion du PMIC. Reproduire sous garde avec `python3 cpu.py seuils_systeme python3 seuils_systeme.py`.
