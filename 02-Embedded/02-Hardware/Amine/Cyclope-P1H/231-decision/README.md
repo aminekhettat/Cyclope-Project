@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H267](../267-masse/README.md) propose un plafond cumulé de 42,015 g pour le pack hors faisceau, la coque et le PCBA avec plaque compacte. Sur X5.5 avec pack de 23 g et cuivre interne de 18 µm, les scénarios hauts dépassent la limite de 1,055 à 1,603 g.
+
 [H266](../266-energie/README.md) retrouve 91,26 % de l’énergie de la source aux charges du banc Direct entre 650 et 700 µs. Ce rapport de palier ne valide pas les deux heures.
 
 [H265](../265-module/README.md) identifie un gain de nappe possible de 2,36 à 1,46 MHz. Le niveau réellement transmis de U3 vers J2 reste inconnu. Conserver C19.

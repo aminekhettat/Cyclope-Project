@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H267 · Masse issue du cuivre KiCad et budget thermique](267-masse/README.md)
+
 [H266 · Bilan énergétique du convertisseur et relâchement de la charge](266-energie/README.md)
 
 [H265 · Couplage de l’horloge, nappe et résonance au module](265-module/README.md)
