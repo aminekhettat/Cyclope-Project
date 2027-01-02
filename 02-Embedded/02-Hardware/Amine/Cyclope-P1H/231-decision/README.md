@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H338](../338-ensemble/README.md) 51,061 à 51,603 g aux bornes hautes avec kit compact et pack de 23 g.
+
 [H337](../337-coupures/README.md) Une ouverture isole R9 seule avec le WROOM connecté. Protection indépendante à justifier.
 
 [H335](../335-boucles/README.md) Gain en sortie de U3, entrée de U3 et alimentation de U161 à mesurer.

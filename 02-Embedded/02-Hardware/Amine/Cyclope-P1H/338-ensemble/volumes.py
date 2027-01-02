@@ -39,7 +39,7 @@ for n,a in sorted(env.items()):
 for n,t in [('Guide J3','Verrou ouvert'),('Aluminium','U4 antenne'),('102540','PCB unique'),('102540','Aluminium'),('102540','U4 antenne'),('CAM1 acier','PCB unique'),('Guide J3','SW3')]:
  a,b=[next(v for k,v in env.items() if k.startswith(j)) for j in (n,t)]
  rows.append([n,t,round(gap(a,b),5)])
-save('Jeux.csv',rows)
+save('JeuxVolumes.csv',rows)
 print('Minimum',min(rows[1:],key=lambda r:r[2]),'Projections en intersection',[r for r in rows[1:] if r[2]<0])
 assert len(items)==159
 extension=[6.5,37,3.3,4.3,-13.45,-12.55]
