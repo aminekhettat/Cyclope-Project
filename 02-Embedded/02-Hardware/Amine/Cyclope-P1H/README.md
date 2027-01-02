@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H332 · Via BOOT et raccordement à TP3](332-boot/README.md)
+
 [H331 · SCK et R13 près du WROOM](331-r13/README.md)
 
 [H330 · SCK et CHGLED près de C2](330-sck/README.md)
