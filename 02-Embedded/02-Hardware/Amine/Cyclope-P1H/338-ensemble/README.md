@@ -1,0 +1,5 @@
+# H338 · Masse et assemblage de H333
+
+La géométrie provient de [la monocarte remplie](../333-angle/Correction/Cyclope.kicad_pcb). Le plafond du produit est de 50 g tout compris, incertitude incluse. Le calcul conserve la décomposition de [H267](../267-masse/README.md) et remplace les surfaces de métal de chaque face et les parois des perçages. Le scénario X5.5 dépasse le gabarit d’origine de 5,5 × 1 × 1 mm. Toute utilisation de cette coque suppose un arbitrage préalable.
+
+Sous jetable.py à priorité basse, utiliser `bash recalcul.sh`. Le premier contrôle compare les champs de la [BOM](BOM.csv) aux instances KiCad. Le second recalcule les jeux et les surfaces internes. Une seconde méthode reconstruit les quatre faces, en déduisant les tubes avant de sommer les volumes. Les plafonds de masse des composants et de la soudure sont les provisions de H267. Le modèle thermique [H240](../240-contact/README.md) sert de scénario de contact à puissance imposée. L’extrapolation de masse vers la petite coque ne démontre ni les jeux ni le comportement thermique.
