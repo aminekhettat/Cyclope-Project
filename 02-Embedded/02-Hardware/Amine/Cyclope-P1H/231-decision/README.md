@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H311](../311-al2/README.md) conserve les 879 contacts. JLCPCB 54 et PCBWay 132.
+
 [H310](../310-degagement/README.md) remplace H308. JLCPCB 56 et PCBWay 132.
 
 [H309](../309-percages/README.md) est rejetée, sans gain face à H308.
