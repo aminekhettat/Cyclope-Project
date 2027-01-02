@@ -1,0 +1,7 @@
+# H345 · Thermique et énergie du produit avec H333
+
+Les [charges de H334](../334-cuivre/README.md) et les [masses de H338](../338-ensemble/README.md) alimentent le réseau de [H240](../240-contact/README.md). Le calcul à huit nœuds compare cinq kits avec une ambiance de 25 ou 35 °C et un contact peau imposé à 34 °C. Le cas avec lame d’air représente 0,35 mm de séparation. La limite de travail de 37,35 °C sert à classer les hypothèses. Elle ne constitue pas un seuil médical. Le modèle garde le gabarit X5.5 et les résistances thermiques historiques. La carte et son interface aluminium demandent un étalonnage physique.
+
+Le [balayage des paliers](paliers.py) reprend les hypothèses documentaires et les essais de [H242](../242-charge/README.md) sur le cuivre de H333. La charge seule est étudiée séparément de la capture. Le [calcul de sensibilité thermique](usage.py) maintient un point de charge constant pendant deux heures et suppose 5 V à l’entrée, 1,5 mA d’auxiliaires et une conversion linéaire. Les pertes de trajet sont affectées au PMIC de manière concentrée. Les variations de tension à mesure que le pack se remplit, la fin de charge et la régulation thermique sont exclues. Les trajectoires ne constituent pas une autorisation de charge.
+
+Relancer `bash recalcul.sh` en environnement jetable avec garde CPU. Les essais sans USB couvrent 144 régimes et 288 recherches de cadence. Le calcul de charge seule ajoute 360 points et celui de l’autonomie exprime le besoin en mAh au courant moyen de chaque régime imposé.
