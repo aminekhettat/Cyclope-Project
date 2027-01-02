@@ -1,0 +1,35 @@
+97436dd773c534953469657146228481880e55806640f4cfba80b2c3d87483d8
+LTspice 26.2.1 for Windows
+Circuit: Bas.cir
+Start Time: Sat Jan  2 09:16:12 2027
+Options:method=gear reltol=.001 numdgt=8
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = Gear
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Bas.cir
+TLV75515P_TRANS.lib
+
+io_up: V(ji,ret)=2.705 AT 0.00499396137246
+io_down: V(ji,ret)=.095 AT 0.0220097341178
+io_min: MIN(V(ji,ret))=2.70217381454 FROM 0.01401 TO 0.015
+io_reste: MAX(V(ji,ret))=0.0965547912737 FROM 0.022 TO 0.025
+av_up: V(ja,ga)=2.605 AT 0.010919736143
+av_down: V(ja,ga)=.095 AT 0.0201093139903
+av_min: MIN(V(ja,ga))=2.69443443707 FROM 0.01401 TO 0.015
+av_reste: MAX(V(ja,ga))=0.11297502041 FROM 0.02 TO 0.025
+dv_up: V(jd,ret)=1.43 AT 0.0133900418239
+dv_down: V(jd,ret)=.095 AT 0.0166960398099
+dv_min: MIN(V(jd,ret))=1.47420359405 FROM 0.01401 TO 0.015
+dv_reste: MAX(V(jd,ret))=0.000647521915972 FROM 0.018 TO 0.025
+amont: V(adc_io,gr)=1.35801329861 at 0.002
+charge: V(adc_io,gr)=1.35505924735 at 0.0145
+aux: V(adc_a,gr)=1.35097409659 at 0.0145
+local: V(local,gl)=2.70831463648 at 0.0145
+radio: V(esp,gr)=3.07635005969 at 0.0145
+
+Total elapsed time: 58.918 seconds.

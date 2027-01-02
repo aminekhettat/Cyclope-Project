@@ -1,0 +1,5 @@
+Fonction;Mode;Effet;Mesure et essai;État
+Caméra;U151 ouvert malgré AL1 valide;AVDD et DVDD présents sans IO;Détecter en aval avant autorisation AVDD, vérifier la réaction de sécurité avec défaut mémorisé;Ouvert
+Caméra;Charge IO au coin bas;Seuil de travail manqué sous charge;Mesurer le minimum au module sans assimiler le premier franchissement à une validation;Ouvert
+Caméra;Décharge lente du module;Recouvrement à la coupure puis réarmement partiel;Surveiller les trois tensions et interdire la reprise sur dépassement de délai;Ouvert
+Caméra;Reset de l’hôte pendant capture;Ordre de coupure non garanti;Qualifier l’arrêt asynchrone et les retours par les lignes de données;Ouvert
