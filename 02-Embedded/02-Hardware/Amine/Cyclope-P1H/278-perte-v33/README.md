@@ -1,5 +1,7 @@
 # H278 · Perte du 3,3 V et de la commande de U153
 
+**Réserve H280.** Le [contrôle des charges de reprise](../280-commande/Transfert.csv) montre que le modèle TI fournit davantage de charge en sortie qu’il n’en prélève à l’entrée dans deux cas. Ne pas dimensionner les protections sur les courants de la macro.
+
 **Conserver D481 et maintenir l’interdiction de redémarrage automatique.** Avec la diode intacte, aucun des 18 scénarios simulés ne dépasse la limite inverse de U153. Sa mise en court-circuit produit six dépassements sur six. C155 peut garder 2,86 V alors que DVDD est déjà déchargée. La confirmation d’arrêt des trois sorties ne prouve donc pas que la réserve amont du cœur est vide.
 
 ## Circuit et hypothèses

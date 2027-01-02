@@ -1,0 +1,342 @@
+* H280 Conditional EN under partial supply
+.include TLV75515P_TRANS.lib
+.model diode D(Is=90n N=1 Rs=.18 Eg=.69)
+.options method=gear reltol=.0005 numdgt=12
+.tran 0 240u 0 100n
+Ven0 e0 0 PWL(0 0 20u 0 20.01u 0 20.011000000000003u 0 20.02u 0)
+Vsrc0 a0 0 PWL(0 0 5u 0 15u 1.5)
+Rs0 a0 b0 0.2203642506515017
+D0 b0 k0 diode
+Ri0 k0 i0 0.014387067916056382
+Ci0 i0 0 0.47u Rser=30m
+.ic V(i0)=2.82716854204 V(o0)=0 V(z0)=0
+Bl0 i0 0 I=10u*limit(V(i0)/.1,0,1)
+Xreg0 e0 0 i0 o0 n0 TLV75515P_TRANS
+Co0 o0 0 1.1u Rser=20m
+Rd0 o0 z0 0.35821361566953175
+Cm0 z0 0 1u Rser=20m
+Rl0 z0 0 10000
+.meas tran m0_depart FIND V(i0) AT=19u
+.meas tran m0_avant FIND V(z0) AT=19u
+.meas tran m0_pic MAX V(z0) FROM=20u TO=240u
+.meas tran m0_local MAX V(o0) FROM=20u TO=240u
+.meas tran m0_vin MIN V(i0) FROM=20u TO=240u
+.meas tran m0_fin FIND V(z0) AT=239u
+.meas tran m0_alim INTEG (-I(Vsrc0)) FROM=20u TO=240u
+.meas tran m0_inverse MAX V(o0,i0) FROM=20u TO=240u
+Ven1 e1 0 PWL(0 0 20u 0 20.01u 1.2 25.01u 1.2 25.02u 0)
+Vsrc1 a1 0 PWL(0 0 5u 0 15u 1.5)
+Rs1 a1 b1 0.2203642506515017
+D1 b1 k1 diode
+Ri1 k1 i1 0.014387067916056382
+Ci1 i1 0 0.47u Rser=30m
+.ic V(i1)=2.82716854204 V(o1)=0 V(z1)=0
+Bl1 i1 0 I=10u*limit(V(i1)/.1,0,1)
+Xreg1 e1 0 i1 o1 n1 TLV75515P_TRANS
+Co1 o1 0 1.1u Rser=20m
+Rd1 o1 z1 0.35821361566953175
+Cm1 z1 0 1u Rser=20m
+Rl1 z1 0 10000
+.meas tran m1_depart FIND V(i1) AT=19u
+.meas tran m1_avant FIND V(z1) AT=19u
+.meas tran m1_pic MAX V(z1) FROM=20u TO=240u
+.meas tran m1_local MAX V(o1) FROM=20u TO=240u
+.meas tran m1_vin MIN V(i1) FROM=20u TO=240u
+.meas tran m1_fin FIND V(z1) AT=239u
+.meas tran m1_alim INTEG (-I(Vsrc1)) FROM=20u TO=240u
+.meas tran m1_inverse MAX V(o1,i1) FROM=20u TO=240u
+Ven2 e2 0 PWL(0 0 20u 0 20.01u 1.2 40.010000000000005u 1.2 40.019999999999996u 0)
+Vsrc2 a2 0 PWL(0 0 5u 0 15u 1.5)
+Rs2 a2 b2 0.2203642506515017
+D2 b2 k2 diode
+Ri2 k2 i2 0.014387067916056382
+Ci2 i2 0 0.47u Rser=30m
+.ic V(i2)=2.82716854204 V(o2)=0 V(z2)=0
+Bl2 i2 0 I=10u*limit(V(i2)/.1,0,1)
+Xreg2 e2 0 i2 o2 n2 TLV75515P_TRANS
+Co2 o2 0 1.1u Rser=20m
+Rd2 o2 z2 0.35821361566953175
+Cm2 z2 0 1u Rser=20m
+Rl2 z2 0 10000
+.meas tran m2_depart FIND V(i2) AT=19u
+.meas tran m2_avant FIND V(z2) AT=19u
+.meas tran m2_pic MAX V(z2) FROM=20u TO=240u
+.meas tran m2_local MAX V(o2) FROM=20u TO=240u
+.meas tran m2_vin MIN V(i2) FROM=20u TO=240u
+.meas tran m2_fin FIND V(z2) AT=239u
+.meas tran m2_alim INTEG (-I(Vsrc2)) FROM=20u TO=240u
+.meas tran m2_inverse MAX V(o2,i2) FROM=20u TO=240u
+Ven3 e3 0 PWL(0 0 20u 0 20.01u 1.2 120.01u 1.2 120.02u 0)
+Vsrc3 a3 0 PWL(0 0 5u 0 15u 1.5)
+Rs3 a3 b3 0.2203642506515017
+D3 b3 k3 diode
+Ri3 k3 i3 0.014387067916056382
+Ci3 i3 0 0.47u Rser=30m
+.ic V(i3)=2.82716854204 V(o3)=0 V(z3)=0
+Bl3 i3 0 I=10u*limit(V(i3)/.1,0,1)
+Xreg3 e3 0 i3 o3 n3 TLV75515P_TRANS
+Co3 o3 0 1.1u Rser=20m
+Rd3 o3 z3 0.35821361566953175
+Cm3 z3 0 1u Rser=20m
+Rl3 z3 0 10000
+.meas tran m3_depart FIND V(i3) AT=19u
+.meas tran m3_avant FIND V(z3) AT=19u
+.meas tran m3_pic MAX V(z3) FROM=20u TO=240u
+.meas tran m3_local MAX V(o3) FROM=20u TO=240u
+.meas tran m3_vin MIN V(i3) FROM=20u TO=240u
+.meas tran m3_fin FIND V(z3) AT=239u
+.meas tran m3_alim INTEG (-I(Vsrc3)) FROM=20u TO=240u
+.meas tran m3_inverse MAX V(o3,i3) FROM=20u TO=240u
+Ven4 e4 0 PWL(0 0 20u 0 20.01u 0 20.011000000000003u 0 20.02u 0)
+Vsrc4 a4 0 PWL(0 0 5u 0 15u 1.5)
+Rs4 a4 b4 0.2203642506515017
+D4 b4 k4 diode
+Ri4 k4 i4 0.014387067916056382
+Ci4 i4 0 1u Rser=30m
+.ic V(i4)=2.86141819272 V(o4)=0 V(z4)=0
+Bl4 i4 0 I=10u*limit(V(i4)/.1,0,1)
+Xreg4 e4 0 i4 o4 n4 TLV75515P_TRANS
+Co4 o4 0 1.1u Rser=20m
+Rd4 o4 z4 0.35821361566953175
+Cm4 z4 0 1u Rser=20m
+Rl4 z4 0 10000
+.meas tran m4_depart FIND V(i4) AT=19u
+.meas tran m4_avant FIND V(z4) AT=19u
+.meas tran m4_pic MAX V(z4) FROM=20u TO=240u
+.meas tran m4_local MAX V(o4) FROM=20u TO=240u
+.meas tran m4_vin MIN V(i4) FROM=20u TO=240u
+.meas tran m4_fin FIND V(z4) AT=239u
+.meas tran m4_alim INTEG (-I(Vsrc4)) FROM=20u TO=240u
+.meas tran m4_inverse MAX V(o4,i4) FROM=20u TO=240u
+Ven5 e5 0 PWL(0 0 20u 0 20.01u 1.2 25.01u 1.2 25.02u 0)
+Vsrc5 a5 0 PWL(0 0 5u 0 15u 1.5)
+Rs5 a5 b5 0.2203642506515017
+D5 b5 k5 diode
+Ri5 k5 i5 0.014387067916056382
+Ci5 i5 0 1u Rser=30m
+.ic V(i5)=2.86141819272 V(o5)=0 V(z5)=0
+Bl5 i5 0 I=10u*limit(V(i5)/.1,0,1)
+Xreg5 e5 0 i5 o5 n5 TLV75515P_TRANS
+Co5 o5 0 1.1u Rser=20m
+Rd5 o5 z5 0.35821361566953175
+Cm5 z5 0 1u Rser=20m
+Rl5 z5 0 10000
+.meas tran m5_depart FIND V(i5) AT=19u
+.meas tran m5_avant FIND V(z5) AT=19u
+.meas tran m5_pic MAX V(z5) FROM=20u TO=240u
+.meas tran m5_local MAX V(o5) FROM=20u TO=240u
+.meas tran m5_vin MIN V(i5) FROM=20u TO=240u
+.meas tran m5_fin FIND V(z5) AT=239u
+.meas tran m5_alim INTEG (-I(Vsrc5)) FROM=20u TO=240u
+.meas tran m5_inverse MAX V(o5,i5) FROM=20u TO=240u
+Ven6 e6 0 PWL(0 0 20u 0 20.01u 1.2 40.010000000000005u 1.2 40.019999999999996u 0)
+Vsrc6 a6 0 PWL(0 0 5u 0 15u 1.5)
+Rs6 a6 b6 0.2203642506515017
+D6 b6 k6 diode
+Ri6 k6 i6 0.014387067916056382
+Ci6 i6 0 1u Rser=30m
+.ic V(i6)=2.86141819272 V(o6)=0 V(z6)=0
+Bl6 i6 0 I=10u*limit(V(i6)/.1,0,1)
+Xreg6 e6 0 i6 o6 n6 TLV75515P_TRANS
+Co6 o6 0 1.1u Rser=20m
+Rd6 o6 z6 0.35821361566953175
+Cm6 z6 0 1u Rser=20m
+Rl6 z6 0 10000
+.meas tran m6_depart FIND V(i6) AT=19u
+.meas tran m6_avant FIND V(z6) AT=19u
+.meas tran m6_pic MAX V(z6) FROM=20u TO=240u
+.meas tran m6_local MAX V(o6) FROM=20u TO=240u
+.meas tran m6_vin MIN V(i6) FROM=20u TO=240u
+.meas tran m6_fin FIND V(z6) AT=239u
+.meas tran m6_alim INTEG (-I(Vsrc6)) FROM=20u TO=240u
+.meas tran m6_inverse MAX V(o6,i6) FROM=20u TO=240u
+Ven7 e7 0 PWL(0 0 20u 0 20.01u 1.2 120.01u 1.2 120.02u 0)
+Vsrc7 a7 0 PWL(0 0 5u 0 15u 1.5)
+Rs7 a7 b7 0.2203642506515017
+D7 b7 k7 diode
+Ri7 k7 i7 0.014387067916056382
+Ci7 i7 0 1u Rser=30m
+.ic V(i7)=2.86141819272 V(o7)=0 V(z7)=0
+Bl7 i7 0 I=10u*limit(V(i7)/.1,0,1)
+Xreg7 e7 0 i7 o7 n7 TLV75515P_TRANS
+Co7 o7 0 1.1u Rser=20m
+Rd7 o7 z7 0.35821361566953175
+Cm7 z7 0 1u Rser=20m
+Rl7 z7 0 10000
+.meas tran m7_depart FIND V(i7) AT=19u
+.meas tran m7_avant FIND V(z7) AT=19u
+.meas tran m7_pic MAX V(z7) FROM=20u TO=240u
+.meas tran m7_local MAX V(o7) FROM=20u TO=240u
+.meas tran m7_vin MIN V(i7) FROM=20u TO=240u
+.meas tran m7_fin FIND V(z7) AT=239u
+.meas tran m7_alim INTEG (-I(Vsrc7)) FROM=20u TO=240u
+.meas tran m7_inverse MAX V(o7,i7) FROM=20u TO=240u
+Ven8 e8 0 PWL(0 0 20u 0 20.01u 0 20.011000000000003u 0 20.02u 0)
+Vsrc8 a8 0 PWL(0 0 5u 0 15u 0)
+Rs8 a8 b8 0.2203642506515017
+D8 b8 k8 diode
+Ri8 k8 i8 0.014387067916056382
+Ci8 i8 0 1u Rser=30m
+.ic V(i8)=2.86141819272 V(o8)=0 V(z8)=0
+Bl8 i8 0 I=10u*limit(V(i8)/.1,0,1)
+Xreg8 e8 0 i8 o8 n8 TLV75515P_TRANS
+Co8 o8 0 1.1u Rser=20m
+Rd8 o8 z8 0.35821361566953175
+Cm8 z8 0 1u Rser=20m
+Rl8 z8 0 10000
+.meas tran m8_depart FIND V(i8) AT=19u
+.meas tran m8_avant FIND V(z8) AT=19u
+.meas tran m8_pic MAX V(z8) FROM=20u TO=240u
+.meas tran m8_local MAX V(o8) FROM=20u TO=240u
+.meas tran m8_vin MIN V(i8) FROM=20u TO=240u
+.meas tran m8_fin FIND V(z8) AT=239u
+.meas tran m8_alim INTEG (-I(Vsrc8)) FROM=20u TO=240u
+.meas tran m8_inverse MAX V(o8,i8) FROM=20u TO=240u
+Ven9 e9 0 PWL(0 0 20u 0 20.01u 1.2 25.01u 1.2 25.02u 0)
+Vsrc9 a9 0 PWL(0 0 5u 0 15u 0)
+Rs9 a9 b9 0.2203642506515017
+D9 b9 k9 diode
+Ri9 k9 i9 0.014387067916056382
+Ci9 i9 0 1u Rser=30m
+.ic V(i9)=2.86141819272 V(o9)=0 V(z9)=0
+Bl9 i9 0 I=10u*limit(V(i9)/.1,0,1)
+Xreg9 e9 0 i9 o9 n9 TLV75515P_TRANS
+Co9 o9 0 1.1u Rser=20m
+Rd9 o9 z9 0.35821361566953175
+Cm9 z9 0 1u Rser=20m
+Rl9 z9 0 10000
+.meas tran m9_depart FIND V(i9) AT=19u
+.meas tran m9_avant FIND V(z9) AT=19u
+.meas tran m9_pic MAX V(z9) FROM=20u TO=240u
+.meas tran m9_local MAX V(o9) FROM=20u TO=240u
+.meas tran m9_vin MIN V(i9) FROM=20u TO=240u
+.meas tran m9_fin FIND V(z9) AT=239u
+.meas tran m9_alim INTEG (-I(Vsrc9)) FROM=20u TO=240u
+.meas tran m9_inverse MAX V(o9,i9) FROM=20u TO=240u
+Ven10 e10 0 PWL(0 0 20u 0 20.01u 1.2 40.010000000000005u 1.2 40.019999999999996u 0)
+Vsrc10 a10 0 PWL(0 0 5u 0 15u 0)
+Rs10 a10 b10 0.2203642506515017
+D10 b10 k10 diode
+Ri10 k10 i10 0.014387067916056382
+Ci10 i10 0 1u Rser=30m
+.ic V(i10)=2.86141819272 V(o10)=0 V(z10)=0
+Bl10 i10 0 I=10u*limit(V(i10)/.1,0,1)
+Xreg10 e10 0 i10 o10 n10 TLV75515P_TRANS
+Co10 o10 0 1.1u Rser=20m
+Rd10 o10 z10 0.35821361566953175
+Cm10 z10 0 1u Rser=20m
+Rl10 z10 0 10000
+.meas tran m10_depart FIND V(i10) AT=19u
+.meas tran m10_avant FIND V(z10) AT=19u
+.meas tran m10_pic MAX V(z10) FROM=20u TO=240u
+.meas tran m10_local MAX V(o10) FROM=20u TO=240u
+.meas tran m10_vin MIN V(i10) FROM=20u TO=240u
+.meas tran m10_fin FIND V(z10) AT=239u
+.meas tran m10_alim INTEG (-I(Vsrc10)) FROM=20u TO=240u
+.meas tran m10_inverse MAX V(o10,i10) FROM=20u TO=240u
+Ven11 e11 0 PWL(0 0 20u 0 20.01u 1.2 120.01u 1.2 120.02u 0)
+Vsrc11 a11 0 PWL(0 0 5u 0 15u 0)
+Rs11 a11 b11 0.2203642506515017
+D11 b11 k11 diode
+Ri11 k11 i11 0.014387067916056382
+Ci11 i11 0 1u Rser=30m
+.ic V(i11)=2.86141819272 V(o11)=0 V(z11)=0
+Bl11 i11 0 I=10u*limit(V(i11)/.1,0,1)
+Xreg11 e11 0 i11 o11 n11 TLV75515P_TRANS
+Co11 o11 0 1.1u Rser=20m
+Rd11 o11 z11 0.35821361566953175
+Cm11 z11 0 1u Rser=20m
+Rl11 z11 0 10000
+.meas tran m11_depart FIND V(i11) AT=19u
+.meas tran m11_avant FIND V(z11) AT=19u
+.meas tran m11_pic MAX V(z11) FROM=20u TO=240u
+.meas tran m11_local MAX V(o11) FROM=20u TO=240u
+.meas tran m11_vin MIN V(i11) FROM=20u TO=240u
+.meas tran m11_fin FIND V(z11) AT=239u
+.meas tran m11_alim INTEG (-I(Vsrc11)) FROM=20u TO=240u
+.meas tran m11_inverse MAX V(o11,i11) FROM=20u TO=240u
+Ven12 e12 0 PWL(0 0 20u 0 20.01u 0 20.011000000000003u 0 20.02u 0)
+Vsrc12 a12 0 PWL(0 0 5u 0 15u 1.5)
+Rs12 a12 b12 0.2203642506515017
+D12 b12 k12 diode
+Ri12 k12 i12 0.014387067916056382
+Ci12 i12 0 1u Rser=30m
+.ic V(i12)=0 V(o12)=0 V(z12)=0
+Bl12 i12 0 I=10u*limit(V(i12)/.1,0,1)
+Xreg12 e12 0 i12 o12 n12 TLV75515P_TRANS
+Co12 o12 0 1.1u Rser=20m
+Rd12 o12 z12 0.35821361566953175
+Cm12 z12 0 1u Rser=20m
+Rl12 z12 0 10000
+.meas tran m12_depart FIND V(i12) AT=19u
+.meas tran m12_avant FIND V(z12) AT=19u
+.meas tran m12_pic MAX V(z12) FROM=20u TO=240u
+.meas tran m12_local MAX V(o12) FROM=20u TO=240u
+.meas tran m12_vin MIN V(i12) FROM=20u TO=240u
+.meas tran m12_fin FIND V(z12) AT=239u
+.meas tran m12_alim INTEG (-I(Vsrc12)) FROM=20u TO=240u
+.meas tran m12_inverse MAX V(o12,i12) FROM=20u TO=240u
+Ven13 e13 0 PWL(0 0 20u 0 20.01u 1.2 25.01u 1.2 25.02u 0)
+Vsrc13 a13 0 PWL(0 0 5u 0 15u 1.5)
+Rs13 a13 b13 0.2203642506515017
+D13 b13 k13 diode
+Ri13 k13 i13 0.014387067916056382
+Ci13 i13 0 1u Rser=30m
+.ic V(i13)=0 V(o13)=0 V(z13)=0
+Bl13 i13 0 I=10u*limit(V(i13)/.1,0,1)
+Xreg13 e13 0 i13 o13 n13 TLV75515P_TRANS
+Co13 o13 0 1.1u Rser=20m
+Rd13 o13 z13 0.35821361566953175
+Cm13 z13 0 1u Rser=20m
+Rl13 z13 0 10000
+.meas tran m13_depart FIND V(i13) AT=19u
+.meas tran m13_avant FIND V(z13) AT=19u
+.meas tran m13_pic MAX V(z13) FROM=20u TO=240u
+.meas tran m13_local MAX V(o13) FROM=20u TO=240u
+.meas tran m13_vin MIN V(i13) FROM=20u TO=240u
+.meas tran m13_fin FIND V(z13) AT=239u
+.meas tran m13_alim INTEG (-I(Vsrc13)) FROM=20u TO=240u
+.meas tran m13_inverse MAX V(o13,i13) FROM=20u TO=240u
+Ven14 e14 0 PWL(0 0 20u 0 20.01u 1.2 40.010000000000005u 1.2 40.019999999999996u 0)
+Vsrc14 a14 0 PWL(0 0 5u 0 15u 1.5)
+Rs14 a14 b14 0.2203642506515017
+D14 b14 k14 diode
+Ri14 k14 i14 0.014387067916056382
+Ci14 i14 0 1u Rser=30m
+.ic V(i14)=0 V(o14)=0 V(z14)=0
+Bl14 i14 0 I=10u*limit(V(i14)/.1,0,1)
+Xreg14 e14 0 i14 o14 n14 TLV75515P_TRANS
+Co14 o14 0 1.1u Rser=20m
+Rd14 o14 z14 0.35821361566953175
+Cm14 z14 0 1u Rser=20m
+Rl14 z14 0 10000
+.meas tran m14_depart FIND V(i14) AT=19u
+.meas tran m14_avant FIND V(z14) AT=19u
+.meas tran m14_pic MAX V(z14) FROM=20u TO=240u
+.meas tran m14_local MAX V(o14) FROM=20u TO=240u
+.meas tran m14_vin MIN V(i14) FROM=20u TO=240u
+.meas tran m14_fin FIND V(z14) AT=239u
+.meas tran m14_alim INTEG (-I(Vsrc14)) FROM=20u TO=240u
+.meas tran m14_inverse MAX V(o14,i14) FROM=20u TO=240u
+Ven15 e15 0 PWL(0 0 20u 0 20.01u 1.2 120.01u 1.2 120.02u 0)
+Vsrc15 a15 0 PWL(0 0 5u 0 15u 1.5)
+Rs15 a15 b15 0.2203642506515017
+D15 b15 k15 diode
+Ri15 k15 i15 0.014387067916056382
+Ci15 i15 0 1u Rser=30m
+.ic V(i15)=0 V(o15)=0 V(z15)=0
+Bl15 i15 0 I=10u*limit(V(i15)/.1,0,1)
+Xreg15 e15 0 i15 o15 n15 TLV75515P_TRANS
+Co15 o15 0 1.1u Rser=20m
+Rd15 o15 z15 0.35821361566953175
+Cm15 z15 0 1u Rser=20m
+Rl15 z15 0 10000
+.meas tran m15_depart FIND V(i15) AT=19u
+.meas tran m15_avant FIND V(z15) AT=19u
+.meas tran m15_pic MAX V(z15) FROM=20u TO=240u
+.meas tran m15_local MAX V(o15) FROM=20u TO=240u
+.meas tran m15_vin MIN V(i15) FROM=20u TO=240u
+.meas tran m15_fin FIND V(z15) AT=239u
+.meas tran m15_alim INTEG (-I(Vsrc15)) FROM=20u TO=240u
+.meas tran m15_inverse MAX V(o15,i15) FROM=20u TO=240u
+.end

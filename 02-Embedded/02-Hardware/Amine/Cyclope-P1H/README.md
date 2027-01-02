@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H280 · Réactivation du cœur et couplage des commandes](280-commande/README.md)
+
 [H279 · Superviseur en début de rampe](279-dynamique/README.md) · [H278 · Perte du 3,3 V caméra](278-perte-v33/README.md)
 
 [H277 · Réarmement caméra et incertitude de mesure](277-rearmement/README.md)

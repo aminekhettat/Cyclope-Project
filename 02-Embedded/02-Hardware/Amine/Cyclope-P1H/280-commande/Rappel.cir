@@ -1,0 +1,104 @@
+* H280 passive coupling and pull-downs
+.options reltol=1e-6 numdgt=12 method=trap
+V0 a0 0 PWL(0 0 1n 0 2n 3.3)
+Cm0 a0 y0 1.2174773802470553p
+C0 y0 0 10p
+R0 y0 0 50
+.meas tran m0_pic FIND V(y0) AT=2n
+V1 a1 0 PWL(0 0 1n 0 101n 3.3)
+Cm1 a1 y1 1.2174773802470553p
+C1 y1 0 10p
+R1 y1 0 50
+.meas tran m1_pic FIND V(y1) AT=101n
+V2 a2 0 PWL(0 0 1n 0 2n 3.3)
+Cm2 a2 y2 1.2174773802470553p
+C2 y2 0 10p
+R2 y2 0 4700
+.meas tran m2_pic FIND V(y2) AT=2n
+V3 a3 0 PWL(0 0 1n 0 101n 3.3)
+Cm3 a3 y3 1.2174773802470553p
+C3 y3 0 10p
+R3 y3 0 4700
+.meas tran m3_pic FIND V(y3) AT=101n
+V4 a4 0 PWL(0 0 1n 0 2n 3.3)
+Cm4 a4 y4 1.2174773802470553p
+C4 y4 0 10p
+R4 y4 0 10000
+.meas tran m4_pic FIND V(y4) AT=2n
+V5 a5 0 PWL(0 0 1n 0 101n 3.3)
+Cm5 a5 y5 1.2174773802470553p
+C5 y5 0 10p
+R5 y5 0 10000
+.meas tran m5_pic FIND V(y5) AT=101n
+V6 a6 0 PWL(0 0 1n 0 2n 3.3)
+Cm6 a6 y6 1.2174773802470553p
+C6 y6 0 10p
+R6 y6 0 47000
+.meas tran m6_pic FIND V(y6) AT=2n
+V7 a7 0 PWL(0 0 1n 0 101n 3.3)
+Cm7 a7 y7 1.2174773802470553p
+C7 y7 0 10p
+R7 y7 0 47000
+.meas tran m7_pic FIND V(y7) AT=101n
+V8 a8 0 PWL(0 0 1n 0 2n 3.3)
+Cm8 a8 y8 1.2174773802470553p
+C8 y8 0 10p
+R8 y8 0 1000000.0
+.meas tran m8_pic FIND V(y8) AT=2n
+V9 a9 0 PWL(0 0 1n 0 101n 3.3)
+Cm9 a9 y9 1.2174773802470553p
+C9 y9 0 10p
+R9 y9 0 1000000.0
+.meas tran m9_pic FIND V(y9) AT=101n
+V10 a10 0 PWL(0 0 1n 0 2n 3.3)
+Cm10 a10 y10 2.226642842637667p
+C10 y10 0 10p
+R10 y10 0 50
+.meas tran m10_pic FIND V(y10) AT=2n
+V11 a11 0 PWL(0 0 1n 0 101n 3.3)
+Cm11 a11 y11 2.226642842637667p
+C11 y11 0 10p
+R11 y11 0 50
+.meas tran m11_pic FIND V(y11) AT=101n
+V12 a12 0 PWL(0 0 1n 0 2n 3.3)
+Cm12 a12 y12 2.226642842637667p
+C12 y12 0 10p
+R12 y12 0 4700
+.meas tran m12_pic FIND V(y12) AT=2n
+V13 a13 0 PWL(0 0 1n 0 101n 3.3)
+Cm13 a13 y13 2.226642842637667p
+C13 y13 0 10p
+R13 y13 0 4700
+.meas tran m13_pic FIND V(y13) AT=101n
+V14 a14 0 PWL(0 0 1n 0 2n 3.3)
+Cm14 a14 y14 2.226642842637667p
+C14 y14 0 10p
+R14 y14 0 10000
+.meas tran m14_pic FIND V(y14) AT=2n
+V15 a15 0 PWL(0 0 1n 0 101n 3.3)
+Cm15 a15 y15 2.226642842637667p
+C15 y15 0 10p
+R15 y15 0 10000
+.meas tran m15_pic FIND V(y15) AT=101n
+V16 a16 0 PWL(0 0 1n 0 2n 3.3)
+Cm16 a16 y16 2.226642842637667p
+C16 y16 0 10p
+R16 y16 0 47000
+.meas tran m16_pic FIND V(y16) AT=2n
+V17 a17 0 PWL(0 0 1n 0 101n 3.3)
+Cm17 a17 y17 2.226642842637667p
+C17 y17 0 10p
+R17 y17 0 47000
+.meas tran m17_pic FIND V(y17) AT=101n
+V18 a18 0 PWL(0 0 1n 0 2n 3.3)
+Cm18 a18 y18 2.226642842637667p
+C18 y18 0 10p
+R18 y18 0 1000000.0
+.meas tran m18_pic FIND V(y18) AT=2n
+V19 a19 0 PWL(0 0 1n 0 101n 3.3)
+Cm19 a19 y19 2.226642842637667p
+C19 y19 0 10p
+R19 y19 0 1000000.0
+.meas tran m19_pic FIND V(y19) AT=101n
+.tran 0 110n 0 50p
+.end

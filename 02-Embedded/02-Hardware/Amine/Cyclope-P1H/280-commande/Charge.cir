@@ -1,0 +1,48 @@
+* H280 local charge accounting
+.include TLV75515P_TRANS.lib
+.model diode D(Is=90n N=1 Rs=.18 Eg=.69)
+.options method=gear reltol=.0001 numdgt=12 plotwinsize=0
+.tran 0 125u 0 50n
+Ven3 e3 0 PWL(0 0 20u 0 20.01u 1.2 120.01u 1.2 120.02u 0)
+Vsrc3 a3 0 PWL(0 0 5u 0 15u 1.5)
+Rs3 a3 b3 0.2203642506515017
+D3 b3 k3 diode
+Ri3 k3 i3 0.014387067916056382
+Ci3 i3 0 0.47u Rser=30m
+.ic V(i3)=2.82716854204 V(o3)=0 V(z3)=0
+Bl3 i3 0 I=10u*limit(V(i3)/.1,0,1)
+Vam3 i3 vin3 0
+Vav3 vout3 o3 0
+Xreg3 e3 0 vin3 vout3 n3 TLV75515P_TRANS
+Co3 o3 0 1.1u Rser=20m
+Rd3 o3 z3 0.35821361566953175
+Cm3 z3 0 1u Rser=20m
+Rl3 z3 0 10000
+.meas tran m3_entree INTEG (I(Vam3)) FROM=20u TO=120u
+.meas tran m3_sortie INTEG (I(Vav3)) FROM=20u TO=120u
+.meas tran m3_dispo INTEG (-I(Vsrc3)-I(Ci3)-I(Bl3)) FROM=20u TO=120u
+.meas tran m3_recu INTEG (I(Co3)+I(Cm3)+I(Rl3)) FROM=20u TO=120u
+.meas tran m3_fin FIND V(z3) AT=120u
+.meas tran m3_mini MIN V(i3) FROM=20u TO=120u
+Ven7 e7 0 PWL(0 0 20u 0 20.01u 1.2 120.01u 1.2 120.02u 0)
+Vsrc7 a7 0 PWL(0 0 5u 0 15u 1.5)
+Rs7 a7 b7 0.2203642506515017
+D7 b7 k7 diode
+Ri7 k7 i7 0.014387067916056382
+Ci7 i7 0 1u Rser=30m
+.ic V(i7)=2.86141819272 V(o7)=0 V(z7)=0
+Bl7 i7 0 I=10u*limit(V(i7)/.1,0,1)
+Vam7 i7 vin7 0
+Vav7 vout7 o7 0
+Xreg7 e7 0 vin7 vout7 n7 TLV75515P_TRANS
+Co7 o7 0 1.1u Rser=20m
+Rd7 o7 z7 0.35821361566953175
+Cm7 z7 0 1u Rser=20m
+Rl7 z7 0 10000
+.meas tran m7_entree INTEG (I(Vam7)) FROM=20u TO=120u
+.meas tran m7_sortie INTEG (I(Vav7)) FROM=20u TO=120u
+.meas tran m7_dispo INTEG (-I(Vsrc7)-I(Ci7)-I(Bl7)) FROM=20u TO=120u
+.meas tran m7_recu INTEG (I(Co7)+I(Cm7)+I(Rl7)) FROM=20u TO=120u
+.meas tran m7_fin FIND V(z7) AT=120u
+.meas tran m7_mini MIN V(i7) FROM=20u TO=120u
+.end

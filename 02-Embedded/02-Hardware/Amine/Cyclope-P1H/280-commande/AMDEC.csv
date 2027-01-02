@@ -1,0 +1,4 @@
+Fonction;Mode;Effet;Mesure et essai;État
+Séquence DVDD;Commande de U301 indéterminée pendant la rampe et C155 chargé;Remontée possible du cœur avant qualification;Observer EN_CORE et DVDD au retour de V33 et aux paliers sous 2 V;Ouvert
+Compatibilité électromagnétique;Couplage GPIO13 SDA et EN_A sur EN_CORE;Franchissement possible du niveau bas;Mesurer le front et la tension locale avec sonde caractérisée;Ouvert
+Validation;Écart de charge dans la macro du régulateur;Dimensionnement non justifié de la réserve et des retours;Vérifier le bilan des charges au banc et les rampes hors tension;Ouvert
