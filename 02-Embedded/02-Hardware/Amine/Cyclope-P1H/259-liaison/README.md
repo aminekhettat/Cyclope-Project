@@ -58,3 +58,7 @@ La [liaison](Port.csv) atteint 370,46 mA en crête et 357,97 mA efficaces. La te
 ## Plateau de 625 à 650 µs
 
 Sur la [trace archivée](../254-bobine/Trace-625-650.csv), le WROOM reçoit 3,24176 à 3,24361 V. La [liaison](Port.csv) conduit en moyenne 354,814 mA, avec 354,868 mA efficaces et 365,985 mA crête. Les condensateurs locaux fournissent 4,62 nC sur 8,875 µC demandés. La perte résistive aller et retour atteint 0,5542 µJ en 25 µs, soit 22,17 mW pendant cette fenêtre. La charge totale de 475 mA est intégralement appliquée de 600,1 à 650 µs selon le [contrôle des paliers](../248-commutation/Direct-paliers.csv). La réponse à la suppression de cette charge reste à qualifier.
+
+## Plateau de 650 à 700 µs
+
+La [trace de 63 803 points intérieurs](../254-bobine/Trace-650-700.csv) conserve 475 mA au total. Le port WROOM varie de 3,24141 à 3,24315 V. La liaison conduit 354,95 mA efficaces. Sa perte aller et retour atteint 1,109 µJ sur 50 µs, soit 22,18 mW. Le [courant de L1](../254-bobine/Courants.csv) atteint 1,033 A et le minimum estimé de [SYS](../255-source/Source.csv) vaut 3,270 V. Cette fenêtre s’arrête avant la descente de charge à 700,1 µs.

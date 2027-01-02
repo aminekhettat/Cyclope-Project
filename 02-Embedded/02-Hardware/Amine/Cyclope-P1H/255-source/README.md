@@ -1,6 +1,6 @@
 # H255 · Appel sur SYS au démarrage de U3
 
-[Suite du témoin Direct](../250-temoin-u3/README.md). Le PG du modèle franchit 2 V à 440,835 µs. La fenêtre de 300 à 650 µs conserve le creux de SYS estimé à 3,183 V.
+[Suite du témoin Direct](../250-temoin-u3/README.md). Le PG du modèle franchit 2 V à 440,835 µs. La fenêtre de 300 à 700 µs conserve le creux de SYS estimé à 3,183 V.
 
 **Garder la caméra inhibée pendant la rampe de U3.** Dans le témoin Direct, SYS estimé passe sous 3,20 V dès 361,269 µs. Le minimum de 3,1831 V laisse un déficit de 16,9 mV. Les huit excursions totalisent 9,235 µs, dont 7,768 µs en continu. PG reste sous 0,72 mV à 400 µs. Ce cas se produit avant la demande de charge radio et avant toute autorisation caméra. Il ne justifie donc pas un défaut caméra mémorisé à chaque démarrage.
 
