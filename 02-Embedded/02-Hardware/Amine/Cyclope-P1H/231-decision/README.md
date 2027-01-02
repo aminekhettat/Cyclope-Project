@@ -41,7 +41,7 @@ L’[ancienne maquette X5.5](../81-prise/README.md) à 105,5 × 30 × 17 mm dép
 
 ## Dossier de reprise
 
-Le [registre](Registre.csv) consolide 243 observations historiques ouvertes dont 126 F3, avec recouvrements entre variantes. Les priorités d’arbitrage portent sur la surveillance aval et la tenue du cœur. Les données fournisseur et pesées manquent avant de pouvoir statuer sur la nappe et le plafond de masse. Ne pas lancer une nouvelle série de variantes sans élément discriminant.
+Le [registre](Registre.csv) consolide 245 observations historiques ouvertes dont 127 F3, avec recouvrements entre variantes. Les priorités d’arbitrage portent sur la surveillance aval et la tenue du cœur. Les données fournisseur et pesées manquent avant de pouvoir statuer sur la nappe et le plafond de masse. Ne pas lancer une nouvelle série de variantes sans élément discriminant.
 
 Sous jetable.py à priorité basse, utiliser `python3 cpu.py budgets python3 budgets.py`, `python3 cpu.py registre python3 registre.py` puis `python3 cpu.py controle python3 controle.py`. [Journal CPU](ChargeCPU.csv). Le calcul [Masse H175](../175-nappe/README.md) n’a pas finalisé son journal à la rédaction. Conserver ses traces et ne pas l’interrompre sans l’autorisation demandée.
 
@@ -56,3 +56,7 @@ Le [croisement batterie et surveillance](../239-seuils/README.md) remplace les f
 ### H240 · Masse et température
 
 Le [bilan couplé](../240-contact/README.md) maintient la plaque compacte pour les essais. Même sans ensemble thermique, l’enveloppe haute avec pack de 23 g atteint 50,339 g. À 35 °C, la cible exploratoire de 37,35 °C impose dans ce modèle un plafond stationnaire optimiste de 210,89 mW, contre 375,59 mW simulés en J. Mesurer l’énergie par image et le point local en façade séparément de la sonde cellule.
+
+### H241 · Mesures prioritaires sur la chaîne image
+
+Le [banc de cadence](../241-images/README.md) isole le délai logiciel ajouté au temps de transmission. À 35 °C, la cible exploratoire de 37,35 °C ne laisse que 6,108 ms pour transmettre après une acquisition de 15 ms dans le scénario J en maintien à 5 mA. Identifier la route HTTP ou HTTPS et mesurer la durée ainsi que l’énergie du recadrage réel. L’ordonnancement seul ne suffit pas.

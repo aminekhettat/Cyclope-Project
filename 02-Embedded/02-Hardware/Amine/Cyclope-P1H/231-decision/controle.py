@@ -5,7 +5,7 @@ def lire(name):
 for link in re.findall(r'\]\(([^)]+)\)',Path('README.md').read_text()):
  if not link.startswith('https://'):assert Path(link).exists(),link
 assert len(lire('Thermique'))==128 and len(lire('Masse'))==9
-assert len(lire('Registre'))==243 and sum(r['Fonction']=='F3' for r in lire('Registre'))==126
+assert len(lire('Registre'))==245 and sum(r['Fonction']=='F3' for r in lire('Registre'))==127
 assert len(lire('../175-nappe/Correspondance'))==24
 assert len(lire('../230-fabricabilite/Ecarts'))==96
 assert '2.70381474721' in Path('../229-coincidence/Pause.txt').read_text()
@@ -70,4 +70,14 @@ assert len(lire('../240-contact/Franchissement'))==16
 e=lire('../240-contact/Evacuation')
 assert len(e)==32 and all(abs(float(t['W'])-float(t['Plafond_W'])-float(t['Deficit_W']))<2e-8 for t in e)
 assert all(float(t['Deficit_W'])>.16 for t in e if t['Amb_C']=='35')
-print('Contrôles H230 à H240 terminés')
+t=lire('../241-images/Cadence')
+assert len(t)==30 and all(float(v['IPS_delai'])<float(v['IPS_cadence'])<=5 for v in t)
+assert all((int(v['Depassements'])==0)==(float(v['IPS_cadence'])==5) for v in t)
+im=lire('../241-images/Images')
+assert len(im)==7680 and len({v['Objet'] for v in im})==24
+for v in im:
+ assert abs(float(v['TX_ms'])-int(v['Octets'])*.008/int(v['Mbps']))<1e-8
+ assert (float(v['Reste_ms'])>=0)==bool(v['Surface_C'])
+ if v['Surface_C']:assert (float(v['Surface_C'])<=float(v['Cible_C']))==bool(int(v['Thermique_OK']))
+assert len(lire('../241-images/Courant'))==96
+print('Contrôles H230 à H241 terminés')
