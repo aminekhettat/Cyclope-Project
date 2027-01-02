@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H268 · Courant caméra pendant une émission différée](268-residuel/README.md)
+
 [H267 · Masse issue du cuivre KiCad et budget thermique](267-masse/README.md)
 
 [H266 · Bilan énergétique du convertisseur et relâchement de la charge](266-energie/README.md)

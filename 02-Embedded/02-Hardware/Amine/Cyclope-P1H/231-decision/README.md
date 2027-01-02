@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H268](../268-residuel/README.md) chiffre à 63,68 mA le budget résiduel mixte pour garder la moitié du gain de H264. À 3,45 V et 400 mΩ, même la radio seule échoue au critère SYS.
+
 [H267](../267-masse/README.md) propose un plafond cumulé de 42,015 g pour le pack hors faisceau, la coque et le PCBA avec plaque compacte. Sur X5.5 avec pack de 23 g et cuivre interne de 18 µm, les scénarios hauts dépassent la limite de 1,055 à 1,603 g.
 
 [H266](../266-energie/README.md) retrouve 91,26 % de l’énergie de la source aux charges du banc Direct entre 650 et 700 µs. Ce rapport de palier ne valide pas les deux heures.
