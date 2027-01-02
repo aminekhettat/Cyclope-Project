@@ -1,0 +1,347 @@
+* H253 chute AL1, piste chaude, C151 amont et C152 avec decouplage aval
+.model gate SW(Ron=1m Roff=1T Vt=0.5 Vh=0)
+.model qod SW(Ron=1m Roff=1T Vt=-0.5 Vh=0)
+.options reltol=.00005 plotwinsize=0
+Vavant avant 0 PWL(0 1 8.999u 1 9u 0)
+Vapres apres 0 PWL(0 1 10.999u 1 11u 0)
+Vactif actif 0 1
+V5 s5 0 PWL(0 2.8 10u 2.8 15u 1.2)
+V50 s50 0 PWL(0 2.8 10u 2.8 60u 1.2)
+Ra0 s5 i0 0.24665040100960126
+Ca0 i0 0 1u
+Rs0 i0 p0 30m
+Sg0 p0 o0 avant 0 gate
+Co0 o0 0 1.6u
+Rl0 o0 0 218.75
+Sq0 o0 q0 0 avant qod
+Rq0 q0 0 299.999
+.save I(Ra0) I(Rs0) V(o0)
+.meas tran axppic0 MAX (-I(Ra0)) FROM=10u TO=65u
+.meas tran axpcharge0 INTEG max(-I(Ra0),0) FROM=10u TO=65u
+.meas tran canalpic0 MAX (-I(Rs0)) FROM=10u TO=65u
+.meas tran canalcharge0 INTEG max(-I(Rs0),0) FROM=10u TO=65u
+.meas tran fin0 FIND V(o0) AT=65u
+Ra1 s5 i1 0.24665040100960126
+Ca1 i1 0 1u
+Rs1 i1 p1 30m
+Sg1 p1 o1 apres 0 gate
+Co1 o1 0 1.6u
+Rl1 o1 0 218.75
+Sq1 o1 q1 0 apres qod
+Rq1 q1 0 299.999
+.save I(Ra1) I(Rs1) V(o1)
+.meas tran axppic1 MAX (-I(Ra1)) FROM=10u TO=65u
+.meas tran axpcharge1 INTEG max(-I(Ra1),0) FROM=10u TO=65u
+.meas tran canalpic1 MAX (-I(Rs1)) FROM=10u TO=65u
+.meas tran canalcharge1 INTEG max(-I(Rs1),0) FROM=10u TO=65u
+.meas tran fin1 FIND V(o1) AT=65u
+Ra2 s5 i2 0.24665040100960126
+Ca2 i2 0 1u
+Rs2 i2 p2 30m
+Sg2 p2 o2 actif 0 gate
+Co2 o2 0 1.6u
+Rl2 o2 0 218.75
+Sq2 o2 q2 0 actif qod
+Rq2 q2 0 299.999
+.save I(Ra2) I(Rs2) V(o2)
+.meas tran axppic2 MAX (-I(Ra2)) FROM=10u TO=65u
+.meas tran axpcharge2 INTEG max(-I(Ra2),0) FROM=10u TO=65u
+.meas tran canalpic2 MAX (-I(Rs2)) FROM=10u TO=65u
+.meas tran canalcharge2 INTEG max(-I(Rs2),0) FROM=10u TO=65u
+.meas tran fin2 FIND V(o2) AT=65u
+Ra3 s50 i3 0.24665040100960126
+Ca3 i3 0 1u
+Rs3 i3 p3 30m
+Sg3 p3 o3 avant 0 gate
+Co3 o3 0 1.6u
+Rl3 o3 0 218.75
+Sq3 o3 q3 0 avant qod
+Rq3 q3 0 299.999
+.save I(Ra3) I(Rs3) V(o3)
+.meas tran axppic3 MAX (-I(Ra3)) FROM=10u TO=65u
+.meas tran axpcharge3 INTEG max(-I(Ra3),0) FROM=10u TO=65u
+.meas tran canalpic3 MAX (-I(Rs3)) FROM=10u TO=65u
+.meas tran canalcharge3 INTEG max(-I(Rs3),0) FROM=10u TO=65u
+.meas tran fin3 FIND V(o3) AT=65u
+Ra4 s50 i4 0.24665040100960126
+Ca4 i4 0 1u
+Rs4 i4 p4 30m
+Sg4 p4 o4 apres 0 gate
+Co4 o4 0 1.6u
+Rl4 o4 0 218.75
+Sq4 o4 q4 0 apres qod
+Rq4 q4 0 299.999
+.save I(Ra4) I(Rs4) V(o4)
+.meas tran axppic4 MAX (-I(Ra4)) FROM=10u TO=65u
+.meas tran axpcharge4 INTEG max(-I(Ra4),0) FROM=10u TO=65u
+.meas tran canalpic4 MAX (-I(Rs4)) FROM=10u TO=65u
+.meas tran canalcharge4 INTEG max(-I(Rs4),0) FROM=10u TO=65u
+.meas tran fin4 FIND V(o4) AT=65u
+Ra5 s50 i5 0.24665040100960126
+Ca5 i5 0 1u
+Rs5 i5 p5 30m
+Sg5 p5 o5 actif 0 gate
+Co5 o5 0 1.6u
+Rl5 o5 0 218.75
+Sq5 o5 q5 0 actif qod
+Rq5 q5 0 299.999
+.save I(Ra5) I(Rs5) V(o5)
+.meas tran axppic5 MAX (-I(Ra5)) FROM=10u TO=65u
+.meas tran axpcharge5 INTEG max(-I(Ra5),0) FROM=10u TO=65u
+.meas tran canalpic5 MAX (-I(Rs5)) FROM=10u TO=65u
+.meas tran canalcharge5 INTEG max(-I(Rs5),0) FROM=10u TO=65u
+.meas tran fin5 FIND V(o5) AT=65u
+Ra6 s5 i6 0.24665040100960126
+Ca6 i6 0 1u
+Rs6 i6 p6 174m
+Sg6 p6 o6 avant 0 gate
+Co6 o6 0 1.6u
+Rl6 o6 0 218.75
+Sq6 o6 q6 0 avant qod
+Rq6 q6 0 299.999
+.save I(Ra6) I(Rs6) V(o6)
+.meas tran axppic6 MAX (-I(Ra6)) FROM=10u TO=65u
+.meas tran axpcharge6 INTEG max(-I(Ra6),0) FROM=10u TO=65u
+.meas tran canalpic6 MAX (-I(Rs6)) FROM=10u TO=65u
+.meas tran canalcharge6 INTEG max(-I(Rs6),0) FROM=10u TO=65u
+.meas tran fin6 FIND V(o6) AT=65u
+Ra7 s5 i7 0.24665040100960126
+Ca7 i7 0 1u
+Rs7 i7 p7 174m
+Sg7 p7 o7 apres 0 gate
+Co7 o7 0 1.6u
+Rl7 o7 0 218.75
+Sq7 o7 q7 0 apres qod
+Rq7 q7 0 299.999
+.save I(Ra7) I(Rs7) V(o7)
+.meas tran axppic7 MAX (-I(Ra7)) FROM=10u TO=65u
+.meas tran axpcharge7 INTEG max(-I(Ra7),0) FROM=10u TO=65u
+.meas tran canalpic7 MAX (-I(Rs7)) FROM=10u TO=65u
+.meas tran canalcharge7 INTEG max(-I(Rs7),0) FROM=10u TO=65u
+.meas tran fin7 FIND V(o7) AT=65u
+Ra8 s5 i8 0.24665040100960126
+Ca8 i8 0 1u
+Rs8 i8 p8 174m
+Sg8 p8 o8 actif 0 gate
+Co8 o8 0 1.6u
+Rl8 o8 0 218.75
+Sq8 o8 q8 0 actif qod
+Rq8 q8 0 299.999
+.save I(Ra8) I(Rs8) V(o8)
+.meas tran axppic8 MAX (-I(Ra8)) FROM=10u TO=65u
+.meas tran axpcharge8 INTEG max(-I(Ra8),0) FROM=10u TO=65u
+.meas tran canalpic8 MAX (-I(Rs8)) FROM=10u TO=65u
+.meas tran canalcharge8 INTEG max(-I(Rs8),0) FROM=10u TO=65u
+.meas tran fin8 FIND V(o8) AT=65u
+Ra9 s50 i9 0.24665040100960126
+Ca9 i9 0 1u
+Rs9 i9 p9 174m
+Sg9 p9 o9 avant 0 gate
+Co9 o9 0 1.6u
+Rl9 o9 0 218.75
+Sq9 o9 q9 0 avant qod
+Rq9 q9 0 299.999
+.save I(Ra9) I(Rs9) V(o9)
+.meas tran axppic9 MAX (-I(Ra9)) FROM=10u TO=65u
+.meas tran axpcharge9 INTEG max(-I(Ra9),0) FROM=10u TO=65u
+.meas tran canalpic9 MAX (-I(Rs9)) FROM=10u TO=65u
+.meas tran canalcharge9 INTEG max(-I(Rs9),0) FROM=10u TO=65u
+.meas tran fin9 FIND V(o9) AT=65u
+Ra10 s50 i10 0.24665040100960126
+Ca10 i10 0 1u
+Rs10 i10 p10 174m
+Sg10 p10 o10 apres 0 gate
+Co10 o10 0 1.6u
+Rl10 o10 0 218.75
+Sq10 o10 q10 0 apres qod
+Rq10 q10 0 299.999
+.save I(Ra10) I(Rs10) V(o10)
+.meas tran axppic10 MAX (-I(Ra10)) FROM=10u TO=65u
+.meas tran axpcharge10 INTEG max(-I(Ra10),0) FROM=10u TO=65u
+.meas tran canalpic10 MAX (-I(Rs10)) FROM=10u TO=65u
+.meas tran canalcharge10 INTEG max(-I(Rs10),0) FROM=10u TO=65u
+.meas tran fin10 FIND V(o10) AT=65u
+Ra11 s50 i11 0.24665040100960126
+Ca11 i11 0 1u
+Rs11 i11 p11 174m
+Sg11 p11 o11 actif 0 gate
+Co11 o11 0 1.6u
+Rl11 o11 0 218.75
+Sq11 o11 q11 0 actif qod
+Rq11 q11 0 299.999
+.save I(Ra11) I(Rs11) V(o11)
+.meas tran axppic11 MAX (-I(Ra11)) FROM=10u TO=65u
+.meas tran axpcharge11 INTEG max(-I(Ra11),0) FROM=10u TO=65u
+.meas tran canalpic11 MAX (-I(Rs11)) FROM=10u TO=65u
+.meas tran canalcharge11 INTEG max(-I(Rs11),0) FROM=10u TO=65u
+.meas tran fin11 FIND V(o11) AT=65u
+Ra12 s5 i12 0.1497886092909524
+Ca12 i12 0 1u
+Rs12 i12 p12 30m
+Sg12 p12 o12 avant 0 gate
+Co12 o12 0 1.6u
+Rl12 o12 0 218.75
+Sq12 o12 q12 0 avant qod
+Rq12 q12 0 299.999
+.save I(Ra12) I(Rs12) V(o12)
+.meas tran axppic12 MAX (-I(Ra12)) FROM=10u TO=65u
+.meas tran axpcharge12 INTEG max(-I(Ra12),0) FROM=10u TO=65u
+.meas tran canalpic12 MAX (-I(Rs12)) FROM=10u TO=65u
+.meas tran canalcharge12 INTEG max(-I(Rs12),0) FROM=10u TO=65u
+.meas tran fin12 FIND V(o12) AT=65u
+Ra13 s5 i13 0.1497886092909524
+Ca13 i13 0 1u
+Rs13 i13 p13 30m
+Sg13 p13 o13 apres 0 gate
+Co13 o13 0 1.6u
+Rl13 o13 0 218.75
+Sq13 o13 q13 0 apres qod
+Rq13 q13 0 299.999
+.save I(Ra13) I(Rs13) V(o13)
+.meas tran axppic13 MAX (-I(Ra13)) FROM=10u TO=65u
+.meas tran axpcharge13 INTEG max(-I(Ra13),0) FROM=10u TO=65u
+.meas tran canalpic13 MAX (-I(Rs13)) FROM=10u TO=65u
+.meas tran canalcharge13 INTEG max(-I(Rs13),0) FROM=10u TO=65u
+.meas tran fin13 FIND V(o13) AT=65u
+Ra14 s5 i14 0.1497886092909524
+Ca14 i14 0 1u
+Rs14 i14 p14 30m
+Sg14 p14 o14 actif 0 gate
+Co14 o14 0 1.6u
+Rl14 o14 0 218.75
+Sq14 o14 q14 0 actif qod
+Rq14 q14 0 299.999
+.save I(Ra14) I(Rs14) V(o14)
+.meas tran axppic14 MAX (-I(Ra14)) FROM=10u TO=65u
+.meas tran axpcharge14 INTEG max(-I(Ra14),0) FROM=10u TO=65u
+.meas tran canalpic14 MAX (-I(Rs14)) FROM=10u TO=65u
+.meas tran canalcharge14 INTEG max(-I(Rs14),0) FROM=10u TO=65u
+.meas tran fin14 FIND V(o14) AT=65u
+Ra15 s50 i15 0.1497886092909524
+Ca15 i15 0 1u
+Rs15 i15 p15 30m
+Sg15 p15 o15 avant 0 gate
+Co15 o15 0 1.6u
+Rl15 o15 0 218.75
+Sq15 o15 q15 0 avant qod
+Rq15 q15 0 299.999
+.save I(Ra15) I(Rs15) V(o15)
+.meas tran axppic15 MAX (-I(Ra15)) FROM=10u TO=65u
+.meas tran axpcharge15 INTEG max(-I(Ra15),0) FROM=10u TO=65u
+.meas tran canalpic15 MAX (-I(Rs15)) FROM=10u TO=65u
+.meas tran canalcharge15 INTEG max(-I(Rs15),0) FROM=10u TO=65u
+.meas tran fin15 FIND V(o15) AT=65u
+Ra16 s50 i16 0.1497886092909524
+Ca16 i16 0 1u
+Rs16 i16 p16 30m
+Sg16 p16 o16 apres 0 gate
+Co16 o16 0 1.6u
+Rl16 o16 0 218.75
+Sq16 o16 q16 0 apres qod
+Rq16 q16 0 299.999
+.save I(Ra16) I(Rs16) V(o16)
+.meas tran axppic16 MAX (-I(Ra16)) FROM=10u TO=65u
+.meas tran axpcharge16 INTEG max(-I(Ra16),0) FROM=10u TO=65u
+.meas tran canalpic16 MAX (-I(Rs16)) FROM=10u TO=65u
+.meas tran canalcharge16 INTEG max(-I(Rs16),0) FROM=10u TO=65u
+.meas tran fin16 FIND V(o16) AT=65u
+Ra17 s50 i17 0.1497886092909524
+Ca17 i17 0 1u
+Rs17 i17 p17 30m
+Sg17 p17 o17 actif 0 gate
+Co17 o17 0 1.6u
+Rl17 o17 0 218.75
+Sq17 o17 q17 0 actif qod
+Rq17 q17 0 299.999
+.save I(Ra17) I(Rs17) V(o17)
+.meas tran axppic17 MAX (-I(Ra17)) FROM=10u TO=65u
+.meas tran axpcharge17 INTEG max(-I(Ra17),0) FROM=10u TO=65u
+.meas tran canalpic17 MAX (-I(Rs17)) FROM=10u TO=65u
+.meas tran canalcharge17 INTEG max(-I(Rs17),0) FROM=10u TO=65u
+.meas tran fin17 FIND V(o17) AT=65u
+Ra18 s5 i18 0.1497886092909524
+Ca18 i18 0 1u
+Rs18 i18 p18 174m
+Sg18 p18 o18 avant 0 gate
+Co18 o18 0 1.6u
+Rl18 o18 0 218.75
+Sq18 o18 q18 0 avant qod
+Rq18 q18 0 299.999
+.save I(Ra18) I(Rs18) V(o18)
+.meas tran axppic18 MAX (-I(Ra18)) FROM=10u TO=65u
+.meas tran axpcharge18 INTEG max(-I(Ra18),0) FROM=10u TO=65u
+.meas tran canalpic18 MAX (-I(Rs18)) FROM=10u TO=65u
+.meas tran canalcharge18 INTEG max(-I(Rs18),0) FROM=10u TO=65u
+.meas tran fin18 FIND V(o18) AT=65u
+Ra19 s5 i19 0.1497886092909524
+Ca19 i19 0 1u
+Rs19 i19 p19 174m
+Sg19 p19 o19 apres 0 gate
+Co19 o19 0 1.6u
+Rl19 o19 0 218.75
+Sq19 o19 q19 0 apres qod
+Rq19 q19 0 299.999
+.save I(Ra19) I(Rs19) V(o19)
+.meas tran axppic19 MAX (-I(Ra19)) FROM=10u TO=65u
+.meas tran axpcharge19 INTEG max(-I(Ra19),0) FROM=10u TO=65u
+.meas tran canalpic19 MAX (-I(Rs19)) FROM=10u TO=65u
+.meas tran canalcharge19 INTEG max(-I(Rs19),0) FROM=10u TO=65u
+.meas tran fin19 FIND V(o19) AT=65u
+Ra20 s5 i20 0.1497886092909524
+Ca20 i20 0 1u
+Rs20 i20 p20 174m
+Sg20 p20 o20 actif 0 gate
+Co20 o20 0 1.6u
+Rl20 o20 0 218.75
+Sq20 o20 q20 0 actif qod
+Rq20 q20 0 299.999
+.save I(Ra20) I(Rs20) V(o20)
+.meas tran axppic20 MAX (-I(Ra20)) FROM=10u TO=65u
+.meas tran axpcharge20 INTEG max(-I(Ra20),0) FROM=10u TO=65u
+.meas tran canalpic20 MAX (-I(Rs20)) FROM=10u TO=65u
+.meas tran canalcharge20 INTEG max(-I(Rs20),0) FROM=10u TO=65u
+.meas tran fin20 FIND V(o20) AT=65u
+Ra21 s50 i21 0.1497886092909524
+Ca21 i21 0 1u
+Rs21 i21 p21 174m
+Sg21 p21 o21 avant 0 gate
+Co21 o21 0 1.6u
+Rl21 o21 0 218.75
+Sq21 o21 q21 0 avant qod
+Rq21 q21 0 299.999
+.save I(Ra21) I(Rs21) V(o21)
+.meas tran axppic21 MAX (-I(Ra21)) FROM=10u TO=65u
+.meas tran axpcharge21 INTEG max(-I(Ra21),0) FROM=10u TO=65u
+.meas tran canalpic21 MAX (-I(Rs21)) FROM=10u TO=65u
+.meas tran canalcharge21 INTEG max(-I(Rs21),0) FROM=10u TO=65u
+.meas tran fin21 FIND V(o21) AT=65u
+Ra22 s50 i22 0.1497886092909524
+Ca22 i22 0 1u
+Rs22 i22 p22 174m
+Sg22 p22 o22 apres 0 gate
+Co22 o22 0 1.6u
+Rl22 o22 0 218.75
+Sq22 o22 q22 0 apres qod
+Rq22 q22 0 299.999
+.save I(Ra22) I(Rs22) V(o22)
+.meas tran axppic22 MAX (-I(Ra22)) FROM=10u TO=65u
+.meas tran axpcharge22 INTEG max(-I(Ra22),0) FROM=10u TO=65u
+.meas tran canalpic22 MAX (-I(Rs22)) FROM=10u TO=65u
+.meas tran canalcharge22 INTEG max(-I(Rs22),0) FROM=10u TO=65u
+.meas tran fin22 FIND V(o22) AT=65u
+Ra23 s50 i23 0.1497886092909524
+Ca23 i23 0 1u
+Rs23 i23 p23 174m
+Sg23 p23 o23 actif 0 gate
+Co23 o23 0 1.6u
+Rl23 o23 0 218.75
+Sq23 o23 q23 0 actif qod
+Rq23 q23 0 299.999
+.save I(Ra23) I(Rs23) V(o23)
+.meas tran axppic23 MAX (-I(Ra23)) FROM=10u TO=65u
+.meas tran axpcharge23 INTEG max(-I(Ra23),0) FROM=10u TO=65u
+.meas tran canalpic23 MAX (-I(Rs23)) FROM=10u TO=65u
+.meas tran canalcharge23 INTEG max(-I(Rs23),0) FROM=10u TO=65u
+.meas tran fin23 FIND V(o23) AT=65u
+.tran 0 65.1u 0 2n
+.end

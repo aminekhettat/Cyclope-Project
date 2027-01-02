@@ -1,0 +1,5 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F3;Perte de la garde IO malgré une boucle de nappe apparemment acceptable;Tension au capteur insuffisante pendant acquittement;Mesurer séparément la chute à J2.14 et celle de J2.10 sous les charges simultanées et vérifier la liaison à J2.23;Ouvert
+F3;Retour par C151 malgré ouverture préalable de U151;Courant absorbé par ALDO1 hors spécification connue;Qualifier le courant inverse admissible et la capacité minimale de stabilité de ALDO1 puis vérifier la rampe et les deux courants du banc H253;Ouvert
+F3;Commande encore haute lors de la chute amont;Retour de DOVDD vers ALDO1 par le canal;Vérifier blocage en conduction et délai réel de coupure y compris en perte de SYS;Ouvert
+F3;Réarmement thermique autonome du candidat SLG59M610V;Remise sous tension sans séquence valide;Exiger une inhibition effective en défaut et vérifier le réarmement uniquement sur action volontaire avant toute substitution;Ouvert

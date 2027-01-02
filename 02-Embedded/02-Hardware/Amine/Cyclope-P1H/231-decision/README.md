@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H253](../253-interrupteur/README.md) conserve U151. Les 24 cas LTspice séparent le courant dans le canal et le retour de C151 côté ALDO1. La limite admissible de la source reste à obtenir. À 31 mΩ de canal et 20 mΩ à l’aller, le retour doit rester sous 12,5 mΩ dans J pour le cas simulé sans émission. Voir les [risques F3](../253-interrupteur/AMDEC.csv).
+
 [H252](../252-budget-al1/README.md) écarte un élargissement isolé sur In2. Avec U151 à 175 mΩ et 20 mΩ par branche de nappe, la marge IO reste négative même dans la borne géométrique optimiste. Mesurer la nappe et la chute dans U151 avant tout changement.
 
 [H251](../251-amorcage/README.md) isole la première commutation. PG ne franchit pas 2 V sur le pilote H248 et la charge réellement appliquée reste sous 2,4 mA pour 475 mA demandés au palier haut. Écarter toute conclusion de rendement ou de tenue en charge issue du pilote.
