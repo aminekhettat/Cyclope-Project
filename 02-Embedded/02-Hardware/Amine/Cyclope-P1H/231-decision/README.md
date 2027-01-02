@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H284](../284-retour/README.md) exclut la piste directe R9 vers U3 à voisins constants. Les deux ouvertures de vias et la défaillance propre de R9 restent à traiter séparément.
+
 [H283](../283-boucles/README.md) recoupe les courants avec LTspice. La perte du via de R9 laisse le WROOM connecté et sans protection démontrée contre la surtension.
 
 [H280](../280-commande/README.md) vérifie que R153 agit sur REQ_D. La réserve de C155 peut alimenter une remontée de DVDD. Contrôler EN_CORE pendant la montée de U301. La macro TI présente un écart de charge de 11 à 22 % en reprise.

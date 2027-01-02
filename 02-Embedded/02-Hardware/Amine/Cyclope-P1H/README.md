@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H284 · Perte du retour de U3](284-retour/README.md)
+
 [H283 · Courant du via commun](283-boucles/README.md) · [H282 · Continuité](282-partage/README.md) · [H281 · Cuivre](281-cuivre/README.md)
 
 [H280 · Réactivation du cœur et couplage des commandes](280-commande/README.md)
