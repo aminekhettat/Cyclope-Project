@@ -1,5 +1,7 @@
 # H245 · Comparaison CEM sur copies de H227
 
+[H246](../246-v33/README.md) complète les résultats par banque avec le couplage V33. Le gain de C22 se confirme sur les 18 fronts rapides et disparaît dans trois cas lents.
+
 **Essais de conception uniquement. Fabrication bloquée.** [H227](../227-sda/Liaisons/Cyclope.kicad_pro) reste la référence. Comparer à charges identiques évite de confondre réduction du courant et amélioration du routage.
 
 ## V1 · Deux condensateurs rapprochés, nomenclature constante

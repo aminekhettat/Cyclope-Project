@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H246 · Couplage entre U3 et le WROOM](246-v33/README.md)
+
 [H245 · Comparaison CEM sur copies de H227](245-cem/README.md)
 
 [H244 · Correction de sérigraphie sur copie KiCad](244-contours/README.md)
