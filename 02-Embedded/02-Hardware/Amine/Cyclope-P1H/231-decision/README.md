@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H247 · Appels décalés](../247-dephasage/README.md) demande de tester un décalage de +95 ns et de qualifier la capacité effective de C22. Le signal radio reste à mesurer et la marge de U3 est insuffisante dans le modèle passif. [H248](../248-commutation/README.md) étudie la réponse active.
+
 [H245 · Décision CEM](../245-cem/README.md) conserve H227. Le gain simulé de C22 reste à vérifier. La variante à six substitutions dégrade le délai de décharge des trois rails caméra. Aucun filtre supplémentaire retenu.
 
 **Conserver [H227 Liaisons](../227-sda/Liaisons/Cyclope.kicad_pro) et instruire en priorité le procédé JLCPCB. Gel et fabrication refusés à ce stade.** Aucun changement de composant, de piste ou de schéma. L’ESP32-S3-WROOM-1-N16R8, l’AXP2101 et le TPS63802 restent les références. Origine du bilan électrique [H228](../228-bilan/README.md).
