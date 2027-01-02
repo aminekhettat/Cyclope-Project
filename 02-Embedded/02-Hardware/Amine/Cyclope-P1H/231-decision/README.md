@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H299](../299-haut/README.md) corrige les 96 écarts projet. ERC, DRC projet, ouvertures et parité à zéro. JLCPCB 171, PCBWay 292. Fabrication bloquée.
+
 [H298](../298-bord/README.md) donne 12 écarts projet, 167 JLCPCB et 290 PCBWay. Réévaluer DOVDD, BAT, TS et les retours.
 
 [H297](../297-entree/README.md) conserve 17 écarts au bord, 169 JLCPCB et 297 PCBWay. Aucun feu vert.
