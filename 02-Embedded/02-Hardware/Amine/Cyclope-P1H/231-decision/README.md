@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H277](../277-rearmement/README.md) chiffre le délai admissible de décharge et teste le contrôle C++ de réarmement. La mesure aval reste indispensable.
+
 [H276](../276-limite-vin/README.md) conserve H227. Aucun réglage de la résistance de C7 testé à 5 ns ne suffit à garantir VIN.
 
 [H275](../275-synthese/README.md) actualise la synthèse, les contrôles KiCad et le registre AMDEC jusqu’à H274. Les pertes de cuivre ne suffisent pas à qualifier VIN dans le cas de coupure à 5 ns.
