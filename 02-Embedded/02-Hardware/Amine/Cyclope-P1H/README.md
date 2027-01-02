@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H274 · Pertes simultanées de la banque d’entrée](274-amortissement/README.md)
+
 [H273 · Sensibilité de VIN aux fronts et à l’amortissement](273-fronts/README.md)
 
 [H272 · Réglage de V33 et marge de reset en PWM](272-feedback/README.md)

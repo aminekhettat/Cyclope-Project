@@ -1,0 +1,27 @@
+0215cddc9cd7f46eb4d41c65540a771a5a7f785f161189b55996ab2c01752ac9
+LTspice 26.2.1 for Windows
+Circuit: Cuivre.cir
+Start Time: Sat Jan  2 04:06:52 2027
+Options:plotwinsize=0 reltol=1e-6 numdgt=12 method=trap
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 1e-06
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Cuivre.cir
+
+pic0: MAX(V(v0))=6.02637720479 FROM 1e-09 TO 1.01e-07
+pic1: MAX(V(v1))=5.07300256258 FROM 1e-09 TO 1.01e-07
+pic2: MAX(V(v2))=5.11598632943 FROM 1e-09 TO 1.01e-07
+pic3: MAX(V(v3))=5.75429292577 FROM 1e-09 TO 1.01e-07
+pic4: MAX(V(v4))=5.92854523089 FROM 1e-09 TO 1.01e-07
+pic5: MAX(V(v5))=5.83177962489 FROM 1e-09 TO 1.01e-07
+pic6: MAX(V(v6))=5.83399953087 FROM 1e-09 TO 1.01e-07
+pic7: MAX(V(v7))=5.87801660898 FROM 1e-09 TO 1.01e-07
+pic8: MAX(V(v8))=5.91225824075 FROM 1e-09 TO 1.01e-07
+
+Total elapsed time: 217.293 seconds.
