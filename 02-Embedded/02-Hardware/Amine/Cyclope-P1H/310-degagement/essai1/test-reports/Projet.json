@@ -1,0 +1,130 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T07:24:37+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1387 mm)",
+            "items": [
+                {
+                    "description": "Piste [AL1] sur B.Cu, long. 1.6278 mm",
+                    "pos": {
+                        "x": 105.75,
+                        "y": 67.099
+                    },
+                    "uuid": "9f797ac7-96d5-453b-8efb-b9c6e3534bc0"
+                },
+                {
+                    "description": "Pad 1 [ADC_IO] de R37 sur B.Cu",
+                    "pos": {
+                        "x": 107.195,
+                        "y": 67.745
+                    },
+                    "uuid": "cff251d7-90c0-42f6-8315-5e17cb084aed"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Piste [PWROK] sur F.Cu, long. 0.2121 mm",
+                    "pos": {
+                        "x": 119.6,
+                        "y": 67.15
+                    },
+                    "uuid": "040916a0-6ec7-4727-acfe-0363db38fc9d"
+                },
+                {
+                    "description": "Pad 1 [VRTC] de C27 sur F.Cu",
+                    "pos": {
+                        "x": 120.27,
+                        "y": 66.982
+                    },
+                    "uuid": "2f9a2a5c-bb71-4207-8e53-3f9d736ec5e0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1180 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] de C27 sur F.Cu",
+                    "pos": {
+                        "x": 120.27,
+                        "y": 66.022
+                    },
+                    "uuid": "5b6d7537-9ce9-4a11-ac15-0266b4d20d1d"
+                },
+                {
+                    "description": "Piste [PWROK] sur F.Cu, long. 0.3536 mm",
+                    "pos": {
+                        "x": 119.75,
+                        "y": 65.775239
+                    },
+                    "uuid": "8ca3f9f5-53cf-46e8-8675-0992829b4447"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [VRTC] de C27 sur F.Cu",
+                    "pos": {
+                        "x": 120.27,
+                        "y": 66.982
+                    },
+                    "uuid": "2f9a2a5c-bb71-4207-8e53-3f9d736ec5e0"
+                },
+                {
+                    "description": "Piste [PWROK] sur F.Cu, long. 1.2248 mm",
+                    "pos": {
+                        "x": 119.75,
+                        "y": 67.0
+                    },
+                    "uuid": "f76d7523-5def-467c-8491-885aef1423c6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] de C27 sur F.Cu",
+                    "pos": {
+                        "x": 120.27,
+                        "y": 66.022
+                    },
+                    "uuid": "5b6d7537-9ce9-4a11-ac15-0266b4d20d1d"
+                },
+                {
+                    "description": "Piste [PWROK] sur F.Cu, long. 1.2248 mm",
+                    "pos": {
+                        "x": 119.75,
+                        "y": 67.0
+                    },
+                    "uuid": "f76d7523-5def-467c-8491-885aef1423c6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

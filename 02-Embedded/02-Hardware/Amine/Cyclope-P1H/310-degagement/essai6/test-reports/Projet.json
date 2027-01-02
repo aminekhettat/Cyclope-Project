@@ -1,0 +1,130 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T07:28:35+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.0983 mm)",
+            "items": [
+                {
+                    "description": "Piste [RUN] sur B.Cu, long. 1.2283 mm",
+                    "pos": {
+                        "x": 122.069854,
+                        "y": 68.519828
+                    },
+                    "uuid": "0664e398-9962-4387-aa1e-94733b57b1cc"
+                },
+                {
+                    "description": "Piste [EN_SENSE] sur B.Cu, long. 1.5500 mm",
+                    "pos": {
+                        "x": 121.841567,
+                        "y": 67.655198
+                    },
+                    "uuid": "c324652c-88e7-46bd-a931-e3b7b5abda7d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.0983 mm)",
+            "items": [
+                {
+                    "description": "Piste [RUN] sur B.Cu, long. 0.8130 mm",
+                    "pos": {
+                        "x": 122.644722,
+                        "y": 67.94496
+                    },
+                    "uuid": "916d3d00-492c-4119-b2f7-4c319c4e978c"
+                },
+                {
+                    "description": "Piste [EN_SENSE] sur B.Cu, long. 1.5500 mm",
+                    "pos": {
+                        "x": 121.841567,
+                        "y": 67.655198
+                    },
+                    "uuid": "c324652c-88e7-46bd-a931-e3b7b5abda7d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.0983 mm)",
+            "items": [
+                {
+                    "description": "Piste [RUN] sur B.Cu, long. 1.2283 mm",
+                    "pos": {
+                        "x": 122.069854,
+                        "y": 68.519828
+                    },
+                    "uuid": "0664e398-9962-4387-aa1e-94733b57b1cc"
+                },
+                {
+                    "description": "Piste [EN_SENSE] sur B.Cu, long. 2.8872 mm",
+                    "pos": {
+                        "x": 121.841567,
+                        "y": 69.205198
+                    },
+                    "uuid": "facda76b-694c-485c-8514-62d60cc3671e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1133 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 120.48998,
+                        "y": 71.127067
+                    },
+                    "uuid": "bf20c720-b789-4200-9225-ff72bb5ba29f"
+                },
+                {
+                    "description": "Piste [EN_SENSE] sur B.Cu, long. 2.8872 mm",
+                    "pos": {
+                        "x": 121.841567,
+                        "y": 69.205198
+                    },
+                    "uuid": "facda76b-694c-485c-8514-62d60cc3671e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2382 mm)",
+            "items": [
+                {
+                    "description": "Piste [EN_SENSE] sur B.Cu, long. 2.8872 mm",
+                    "pos": {
+                        "x": 121.841567,
+                        "y": 69.205198
+                    },
+                    "uuid": "facda76b-694c-485c-8514-62d60cc3671e"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 120.48998,
+                        "y": 71.127067
+                    },
+                    "uuid": "bf20c720-b789-4200-9225-ff72bb5ba29f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}
