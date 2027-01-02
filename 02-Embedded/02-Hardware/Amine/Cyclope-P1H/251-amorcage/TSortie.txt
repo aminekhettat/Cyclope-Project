@@ -1,0 +1,51 @@
+ed878508891de379ff79c80fcd538333c72ce6adc326f57c3f3a0c89b9e2b423
+LTspice 26.2.1 for Windows
+Circuit: TSortie.cir
+Start Time: Sat Jan  2 01:59:23 2027
+Options:method=trap reltol=.002 trtol=7
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.002
+trtol = 7
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+d_d1: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+TSortie.cir
+TPS63802_TRANS.LIB
+
+vin_min: MIN(V(vin))=3.294662714 FROM 0.000307 TO 0.00031
+vin_max: MAX(V(vin))=3.31999993324 FROM 0.000307 TO 0.00031
+vin_fin: V(vin)=3.29758650559 at 0.0003119
+out_min: MIN(V(out))=-0.00741162803024 FROM 0.000307 TO 0.00031
+out_max: MAX(V(out))=0.0700330212712 FROM 0.000307 TO 0.00031
+out_fin: V(out)=0.0601805868611 at 0.0003119
+radio_min: MIN(V(radio))=0.0016511043068 FROM 0.000307 TO 0.00031
+radio_max: MAX(V(radio))=0.0183666795492 FROM 0.000307 TO 0.00031
+radio_fin: V(radio)=0.0490569926959 at 0.0003119
+il_min: MIN(I(L1))=-4.65959010398e-06 FROM 0.000307 TO 0.00031
+il_max: MAX(I(L1))=1.09158015251 FROM 0.000307 TO 0.00031
+il_fin: I(L1)=0.8775771778 at 0.0003119
+
+Total elapsed time: 318.146 seconds.
