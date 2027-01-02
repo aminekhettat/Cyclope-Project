@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H257](../257-reset/README.md) confirme que U81 surveille V33. Le délai de U56 et celui de U81 dépassent la fenêtre du banc Direct. Huit cas de couplage sur 48 quittent le niveau haut garanti de MR. Le reset et la libération caméra restent à vérifier.
+
 [H254](../254-bobine/README.md) et [H255](../255-source/README.md) distinguent la crête de 2,506 A dans L1 des 1,521 A en amont de U3. SYS estimé atteint 3,183 V avant PG dans le témoin Direct. Maintenir la caméra inhibée et vérifier la reprise après stabilisation.
 
 [H253](../253-interrupteur/README.md) conserve U151. Les 24 cas LTspice séparent le courant dans le canal et le retour de C151 côté ALDO1. La limite admissible de la source reste à obtenir. À 31 mΩ de canal et 20 mΩ à l’aller, le retour doit rester sous 12,5 mΩ dans J pour le cas simulé sans émission. Voir les [risques F3](../253-interrupteur/AMDEC.csv).

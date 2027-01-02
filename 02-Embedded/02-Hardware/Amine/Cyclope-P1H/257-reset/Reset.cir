@@ -1,0 +1,389 @@
+* H257 MR MAX811T - sensibilite RC, aucun modele actif
+Vcc v 0 3.16
+.options reltol=1e-6 plotwinsize=0
+.tran 0 13n 0 20p
+Rext0 v n0 101k
+Rint0 v n0 10k
+Ileak0 n0 0 500n
+Cmr0 n0 0 5p
+Cmut0 n0 a0 0.5p
+Va0 a0 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr0 MIN V(n0) FROM=2n TO=12n
+.meas tran finmr0 FIND V(n0) AT=12n
+Rext1 v n1 101k
+Rint1 v n1 10k
+Ileak1 n1 0 500n
+Cmr1 n1 0 5p
+Cmut1 n1 a1 0.5p
+Va1 a1 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr1 MIN V(n1) FROM=2n TO=12n
+.meas tran finmr1 FIND V(n1) AT=12n
+Rext2 v n2 101k
+Rint2 v n2 10k
+Ileak2 n2 0 500n
+Cmr2 n2 0 5p
+Cmut2 n2 a2 1p
+Va2 a2 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr2 MIN V(n2) FROM=2n TO=12n
+.meas tran finmr2 FIND V(n2) AT=12n
+Rext3 v n3 101k
+Rint3 v n3 10k
+Ileak3 n3 0 500n
+Cmr3 n3 0 5p
+Cmut3 n3 a3 1p
+Va3 a3 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr3 MIN V(n3) FROM=2n TO=12n
+.meas tran finmr3 FIND V(n3) AT=12n
+Rext4 v n4 101k
+Rint4 v n4 10k
+Ileak4 n4 0 500n
+Cmr4 n4 0 5p
+Cmut4 n4 a4 2p
+Va4 a4 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr4 MIN V(n4) FROM=2n TO=12n
+.meas tran finmr4 FIND V(n4) AT=12n
+Rext5 v n5 101k
+Rint5 v n5 10k
+Ileak5 n5 0 500n
+Cmr5 n5 0 5p
+Cmut5 n5 a5 2p
+Va5 a5 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr5 MIN V(n5) FROM=2n TO=12n
+.meas tran finmr5 FIND V(n5) AT=12n
+Rext6 v n6 101k
+Rint6 v n6 10k
+Ileak6 n6 0 500n
+Cmr6 n6 0 5p
+Cmut6 n6 a6 3p
+Va6 a6 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr6 MIN V(n6) FROM=2n TO=12n
+.meas tran finmr6 FIND V(n6) AT=12n
+Rext7 v n7 101k
+Rint7 v n7 10k
+Ileak7 n7 0 500n
+Cmr7 n7 0 5p
+Cmut7 n7 a7 3p
+Va7 a7 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr7 MIN V(n7) FROM=2n TO=12n
+.meas tran finmr7 FIND V(n7) AT=12n
+Rext8 v n8 101k
+Rint8 v n8 10k
+Ileak8 n8 0 500n
+Cmr8 n8 0 10p
+Cmut8 n8 a8 0.5p
+Va8 a8 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr8 MIN V(n8) FROM=2n TO=12n
+.meas tran finmr8 FIND V(n8) AT=12n
+Rext9 v n9 101k
+Rint9 v n9 10k
+Ileak9 n9 0 500n
+Cmr9 n9 0 10p
+Cmut9 n9 a9 0.5p
+Va9 a9 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr9 MIN V(n9) FROM=2n TO=12n
+.meas tran finmr9 FIND V(n9) AT=12n
+Rext10 v n10 101k
+Rint10 v n10 10k
+Ileak10 n10 0 500n
+Cmr10 n10 0 10p
+Cmut10 n10 a10 1p
+Va10 a10 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr10 MIN V(n10) FROM=2n TO=12n
+.meas tran finmr10 FIND V(n10) AT=12n
+Rext11 v n11 101k
+Rint11 v n11 10k
+Ileak11 n11 0 500n
+Cmr11 n11 0 10p
+Cmut11 n11 a11 1p
+Va11 a11 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr11 MIN V(n11) FROM=2n TO=12n
+.meas tran finmr11 FIND V(n11) AT=12n
+Rext12 v n12 101k
+Rint12 v n12 10k
+Ileak12 n12 0 500n
+Cmr12 n12 0 10p
+Cmut12 n12 a12 2p
+Va12 a12 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr12 MIN V(n12) FROM=2n TO=12n
+.meas tran finmr12 FIND V(n12) AT=12n
+Rext13 v n13 101k
+Rint13 v n13 10k
+Ileak13 n13 0 500n
+Cmr13 n13 0 10p
+Cmut13 n13 a13 2p
+Va13 a13 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr13 MIN V(n13) FROM=2n TO=12n
+.meas tran finmr13 FIND V(n13) AT=12n
+Rext14 v n14 101k
+Rint14 v n14 10k
+Ileak14 n14 0 500n
+Cmr14 n14 0 10p
+Cmut14 n14 a14 3p
+Va14 a14 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr14 MIN V(n14) FROM=2n TO=12n
+.meas tran finmr14 FIND V(n14) AT=12n
+Rext15 v n15 101k
+Rint15 v n15 10k
+Ileak15 n15 0 500n
+Cmr15 n15 0 10p
+Cmut15 n15 a15 3p
+Va15 a15 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr15 MIN V(n15) FROM=2n TO=12n
+.meas tran finmr15 FIND V(n15) AT=12n
+Rext16 v n16 101k
+Rint16 v n16 10k
+Ileak16 n16 0 500n
+Cmr16 n16 0 20p
+Cmut16 n16 a16 0.5p
+Va16 a16 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr16 MIN V(n16) FROM=2n TO=12n
+.meas tran finmr16 FIND V(n16) AT=12n
+Rext17 v n17 101k
+Rint17 v n17 10k
+Ileak17 n17 0 500n
+Cmr17 n17 0 20p
+Cmut17 n17 a17 0.5p
+Va17 a17 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr17 MIN V(n17) FROM=2n TO=12n
+.meas tran finmr17 FIND V(n17) AT=12n
+Rext18 v n18 101k
+Rint18 v n18 10k
+Ileak18 n18 0 500n
+Cmr18 n18 0 20p
+Cmut18 n18 a18 1p
+Va18 a18 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr18 MIN V(n18) FROM=2n TO=12n
+.meas tran finmr18 FIND V(n18) AT=12n
+Rext19 v n19 101k
+Rint19 v n19 10k
+Ileak19 n19 0 500n
+Cmr19 n19 0 20p
+Cmut19 n19 a19 1p
+Va19 a19 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr19 MIN V(n19) FROM=2n TO=12n
+.meas tran finmr19 FIND V(n19) AT=12n
+Rext20 v n20 101k
+Rint20 v n20 10k
+Ileak20 n20 0 500n
+Cmr20 n20 0 20p
+Cmut20 n20 a20 2p
+Va20 a20 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr20 MIN V(n20) FROM=2n TO=12n
+.meas tran finmr20 FIND V(n20) AT=12n
+Rext21 v n21 101k
+Rint21 v n21 10k
+Ileak21 n21 0 500n
+Cmr21 n21 0 20p
+Cmut21 n21 a21 2p
+Va21 a21 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr21 MIN V(n21) FROM=2n TO=12n
+.meas tran finmr21 FIND V(n21) AT=12n
+Rext22 v n22 101k
+Rint22 v n22 10k
+Ileak22 n22 0 500n
+Cmr22 n22 0 20p
+Cmut22 n22 a22 3p
+Va22 a22 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr22 MIN V(n22) FROM=2n TO=12n
+.meas tran finmr22 FIND V(n22) AT=12n
+Rext23 v n23 101k
+Rint23 v n23 10k
+Ileak23 n23 0 500n
+Cmr23 n23 0 20p
+Cmut23 n23 a23 3p
+Va23 a23 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr23 MIN V(n23) FROM=2n TO=12n
+.meas tran finmr23 FIND V(n23) AT=12n
+Rext24 v n24 101k
+Rint24 v n24 30k
+Ileak24 n24 0 500n
+Cmr24 n24 0 5p
+Cmut24 n24 a24 0.5p
+Va24 a24 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr24 MIN V(n24) FROM=2n TO=12n
+.meas tran finmr24 FIND V(n24) AT=12n
+Rext25 v n25 101k
+Rint25 v n25 30k
+Ileak25 n25 0 500n
+Cmr25 n25 0 5p
+Cmut25 n25 a25 0.5p
+Va25 a25 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr25 MIN V(n25) FROM=2n TO=12n
+.meas tran finmr25 FIND V(n25) AT=12n
+Rext26 v n26 101k
+Rint26 v n26 30k
+Ileak26 n26 0 500n
+Cmr26 n26 0 5p
+Cmut26 n26 a26 1p
+Va26 a26 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr26 MIN V(n26) FROM=2n TO=12n
+.meas tran finmr26 FIND V(n26) AT=12n
+Rext27 v n27 101k
+Rint27 v n27 30k
+Ileak27 n27 0 500n
+Cmr27 n27 0 5p
+Cmut27 n27 a27 1p
+Va27 a27 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr27 MIN V(n27) FROM=2n TO=12n
+.meas tran finmr27 FIND V(n27) AT=12n
+Rext28 v n28 101k
+Rint28 v n28 30k
+Ileak28 n28 0 500n
+Cmr28 n28 0 5p
+Cmut28 n28 a28 2p
+Va28 a28 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr28 MIN V(n28) FROM=2n TO=12n
+.meas tran finmr28 FIND V(n28) AT=12n
+Rext29 v n29 101k
+Rint29 v n29 30k
+Ileak29 n29 0 500n
+Cmr29 n29 0 5p
+Cmut29 n29 a29 2p
+Va29 a29 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr29 MIN V(n29) FROM=2n TO=12n
+.meas tran finmr29 FIND V(n29) AT=12n
+Rext30 v n30 101k
+Rint30 v n30 30k
+Ileak30 n30 0 500n
+Cmr30 n30 0 5p
+Cmut30 n30 a30 3p
+Va30 a30 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr30 MIN V(n30) FROM=2n TO=12n
+.meas tran finmr30 FIND V(n30) AT=12n
+Rext31 v n31 101k
+Rint31 v n31 30k
+Ileak31 n31 0 500n
+Cmr31 n31 0 5p
+Cmut31 n31 a31 3p
+Va31 a31 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr31 MIN V(n31) FROM=2n TO=12n
+.meas tran finmr31 FIND V(n31) AT=12n
+Rext32 v n32 101k
+Rint32 v n32 30k
+Ileak32 n32 0 500n
+Cmr32 n32 0 10p
+Cmut32 n32 a32 0.5p
+Va32 a32 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr32 MIN V(n32) FROM=2n TO=12n
+.meas tran finmr32 FIND V(n32) AT=12n
+Rext33 v n33 101k
+Rint33 v n33 30k
+Ileak33 n33 0 500n
+Cmr33 n33 0 10p
+Cmut33 n33 a33 0.5p
+Va33 a33 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr33 MIN V(n33) FROM=2n TO=12n
+.meas tran finmr33 FIND V(n33) AT=12n
+Rext34 v n34 101k
+Rint34 v n34 30k
+Ileak34 n34 0 500n
+Cmr34 n34 0 10p
+Cmut34 n34 a34 1p
+Va34 a34 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr34 MIN V(n34) FROM=2n TO=12n
+.meas tran finmr34 FIND V(n34) AT=12n
+Rext35 v n35 101k
+Rint35 v n35 30k
+Ileak35 n35 0 500n
+Cmr35 n35 0 10p
+Cmut35 n35 a35 1p
+Va35 a35 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr35 MIN V(n35) FROM=2n TO=12n
+.meas tran finmr35 FIND V(n35) AT=12n
+Rext36 v n36 101k
+Rint36 v n36 30k
+Ileak36 n36 0 500n
+Cmr36 n36 0 10p
+Cmut36 n36 a36 2p
+Va36 a36 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr36 MIN V(n36) FROM=2n TO=12n
+.meas tran finmr36 FIND V(n36) AT=12n
+Rext37 v n37 101k
+Rint37 v n37 30k
+Ileak37 n37 0 500n
+Cmr37 n37 0 10p
+Cmut37 n37 a37 2p
+Va37 a37 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr37 MIN V(n37) FROM=2n TO=12n
+.meas tran finmr37 FIND V(n37) AT=12n
+Rext38 v n38 101k
+Rint38 v n38 30k
+Ileak38 n38 0 500n
+Cmr38 n38 0 10p
+Cmut38 n38 a38 3p
+Va38 a38 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr38 MIN V(n38) FROM=2n TO=12n
+.meas tran finmr38 FIND V(n38) AT=12n
+Rext39 v n39 101k
+Rint39 v n39 30k
+Ileak39 n39 0 500n
+Cmr39 n39 0 10p
+Cmut39 n39 a39 3p
+Va39 a39 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr39 MIN V(n39) FROM=2n TO=12n
+.meas tran finmr39 FIND V(n39) AT=12n
+Rext40 v n40 101k
+Rint40 v n40 30k
+Ileak40 n40 0 500n
+Cmr40 n40 0 20p
+Cmut40 n40 a40 0.5p
+Va40 a40 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr40 MIN V(n40) FROM=2n TO=12n
+.meas tran finmr40 FIND V(n40) AT=12n
+Rext41 v n41 101k
+Rint41 v n41 30k
+Ileak41 n41 0 500n
+Cmr41 n41 0 20p
+Cmut41 n41 a41 0.5p
+Va41 a41 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr41 MIN V(n41) FROM=2n TO=12n
+.meas tran finmr41 FIND V(n41) AT=12n
+Rext42 v n42 101k
+Rint42 v n42 30k
+Ileak42 n42 0 500n
+Cmr42 n42 0 20p
+Cmut42 n42 a42 1p
+Va42 a42 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr42 MIN V(n42) FROM=2n TO=12n
+.meas tran finmr42 FIND V(n42) AT=12n
+Rext43 v n43 101k
+Rint43 v n43 30k
+Ileak43 n43 0 500n
+Cmr43 n43 0 20p
+Cmut43 n43 a43 1p
+Va43 a43 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr43 MIN V(n43) FROM=2n TO=12n
+.meas tran finmr43 FIND V(n43) AT=12n
+Rext44 v n44 101k
+Rint44 v n44 30k
+Ileak44 n44 0 500n
+Cmr44 n44 0 20p
+Cmut44 n44 a44 2p
+Va44 a44 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr44 MIN V(n44) FROM=2n TO=12n
+.meas tran finmr44 FIND V(n44) AT=12n
+Rext45 v n45 101k
+Rint45 v n45 30k
+Ileak45 n45 0 500n
+Cmr45 n45 0 20p
+Cmut45 n45 a45 2p
+Va45 a45 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr45 MIN V(n45) FROM=2n TO=12n
+.meas tran finmr45 FIND V(n45) AT=12n
+Rext46 v n46 101k
+Rint46 v n46 30k
+Ileak46 n46 0 500n
+Cmr46 n46 0 20p
+Cmut46 n46 a46 3p
+Va46 a46 0 PWL(0 3.6 2n 3.6 2.5n 0)
+.meas tran minmr46 MIN V(n46) FROM=2n TO=12n
+.meas tran finmr46 FIND V(n46) AT=12n
+Rext47 v n47 101k
+Rint47 v n47 30k
+Ileak47 n47 0 500n
+Cmr47 n47 0 20p
+Cmut47 n47 a47 3p
+Va47 a47 0 PWL(0 3.6 2n 3.6 7n 0)
+.meas tran minmr47 MIN V(n47) FROM=2n TO=12n
+.meas tran finmr47 FIND V(n47) AT=12n
+.end

@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H257 · Démarrage matériel et sensibilité de PG_MR](257-reset/README.md)
+
 [H256 · Bancs de régulation V1, C22 et V2](256-regulation/README.md)
 
 [H255 · Appel sur SYS avant autorisation caméra](255-source/README.md)

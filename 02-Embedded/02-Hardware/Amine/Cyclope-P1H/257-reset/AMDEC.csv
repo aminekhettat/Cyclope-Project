@@ -1,0 +1,4 @@
+Fonction;Mode;Effet;Contrôle restant;État
+F2;PG du modèle confondu avec ESP_EN;Autorisation prématurée au banc;Comparer U56 SENSE et V33 avec TP24 et TP4 jusqu’à libération de U81;Ouvert
+F3;Front cumulé sur PG_MR;Reset commun à U4 et aux trois commandes U301;Mesurer capacité et signal avec charge de sonde connue sur les deux faces de port;Ouvert
+F3;Couplage RUN ou GPIO12 vers ESP_EN;Inhibition possible des rails sans reset complet du WROOM;Observer ESP_EN à U4 et U301 avec les trois tensions caméra et mémorisation du défaut;Ouvert
