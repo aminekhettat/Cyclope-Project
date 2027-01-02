@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H337](../337-coupures/README.md) Une ouverture isole R9 seule avec le WROOM connecté. Protection indépendante à justifier.
+
 [H335](../335-boucles/README.md) Gain en sortie de U3, entrée de U3 et alimentation de U161 à mesurer.
 
 [H336](../336-camera/README.md) AL1 dépasse à elle seule le budget série du scénario J à 20 mΩ par branche.
