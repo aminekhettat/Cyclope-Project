@@ -1,0 +1,84 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T08:21:15+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1423 mm)",
+            "items": [
+                {
+                    "description": "Piste [ESP_EN] sur F.Cu, long. 2.7345 mm",
+                    "pos": {
+                        "x": 94.316434,
+                        "y": 75.720207
+                    },
+                    "uuid": "74a534b8-8417-4541-a1bb-9a0647c82ac5"
+                },
+                {
+                    "description": "Via [EN_CORE] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.698558,
+                        "y": 77.56502
+                    },
+                    "uuid": "f330671d-554b-4873-be30-11fbf83a49e5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1423 mm)",
+            "items": [
+                {
+                    "description": "Piste [ESP_EN] sur F.Cu, long. 0.3682 mm",
+                    "pos": {
+                        "x": 96.25,
+                        "y": 77.653772
+                    },
+                    "uuid": "0961735d-93b5-462a-be73-402a2a6eca33"
+                },
+                {
+                    "description": "Via [EN_CORE] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.698558,
+                        "y": 77.56502
+                    },
+                    "uuid": "f330671d-554b-4873-be30-11fbf83a49e5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1260 mm)",
+            "items": [
+                {
+                    "description": "Piste [ESP_EN] sur F.Cu, long. 2.7345 mm",
+                    "pos": {
+                        "x": 94.316434,
+                        "y": 75.720207
+                    },
+                    "uuid": "74a534b8-8417-4541-a1bb-9a0647c82ac5"
+                },
+                {
+                    "description": "Via [REQ_D] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.502575,
+                        "y": 76.318065
+                    },
+                    "uuid": "d9df7a5a-998a-4cbc-b5b7-50ad84167fe8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}
