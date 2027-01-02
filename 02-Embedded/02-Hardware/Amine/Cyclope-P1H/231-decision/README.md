@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H259](../259-liaison/README.md) retrouve un gain initial pour C22 à 1 µF, puis neuf inversions sur 729 couples de paramètres à tension U3 imposée. Conserver 100 nF sur H227 jusqu’au contrôle actif et à la qualification de la capacité sous polarisation.
+
 [H258](../258-inhibition/README.md) compare les trois cartes. En cuivre J, une interruption imposée de 50 ns sur U151 fait échouer H227 et V1 sur les 24 phases. V2 conserve 0,099 mV avant 2,700 V. La transmission réelle du parasite reste à établir.
 
 [H257](../257-reset/README.md) confirme que U81 surveille V33. Le délai de U56 et celui de U81 dépassent la fenêtre du banc Direct. Huit cas de couplage sur 48 quittent le niveau haut garanti de MR. Le reset et la libération caméra restent à vérifier.

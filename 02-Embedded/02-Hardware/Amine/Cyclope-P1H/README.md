@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H259 · Courant au WROOM et sensibilité réelle du choix de C22 dans le modèle](259-liaison/README.md)
+
 [H258 · Couplage sur ESP_EN et tenue de DOVDD](258-inhibition/README.md)
 
 [H257 · Démarrage matériel et sensibilité de PG_MR](257-reset/README.md)
