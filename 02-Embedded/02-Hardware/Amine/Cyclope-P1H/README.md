@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H252 · Limite du cuivre AL1 à implantation fixe](252-budget-al1/README.md)
+
 [H251 · Diagnostic de la première commutation du TPS63802](251-amorcage/README.md)
 
 [H250 · Témoins de démarrage du convertisseur](250-temoin-u3/README.md)

@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H252](../252-budget-al1/README.md) écarte un élargissement isolé sur In2. Avec U151 à 175 mΩ et 20 mΩ par branche de nappe, la marge IO reste négative même dans la borne géométrique optimiste. Mesurer la nappe et la chute dans U151 avant tout changement.
+
 [H251](../251-amorcage/README.md) isole la première commutation. PG ne franchit pas 2 V sur le pilote H248 et la charge réellement appliquée reste sous 2,4 mA pour 475 mA demandés au palier haut. Écarter toute conclusion de rendement ou de tenue en charge issue du pilote.
 
 [H248](../248-commutation/README.md) relève une anomalie de démarrage du modèle actif avant la charge. Aucun classement des variantes sur ce banc jusqu’au diagnostic [H250](../250-temoin-u3/README.md). [H249](../249-couplage-camera/README.md) ne justifie aucun changement de C19 ou C161 pour le bruit d’horloge.
