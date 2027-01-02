@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H258 · Couplage sur ESP_EN et tenue de DOVDD](258-inhibition/README.md)
+
 [H257 · Démarrage matériel et sensibilité de PG_MR](257-reset/README.md)
 
 [H256 · Bancs de régulation V1, C22 et V2](256-regulation/README.md)

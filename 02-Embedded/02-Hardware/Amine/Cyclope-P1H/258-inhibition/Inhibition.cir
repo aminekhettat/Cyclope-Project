@@ -1,0 +1,340 @@
+* H258 injection petit signal sur ESP_EN, origine au repos
+.options reltol=1e-6 plotwinsize=0
+.tran 0 13n 0 20p
+Rdriver0 n0 0 50
+Rpd0 n0 0 100k
+Cen0 n0 0 5p
+Cmut0 n0 a0 0.2788223133783061p
+Vstep0 a0 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic0 MAX V(n0) FROM=2n TO=12n
+.meas tran fin0 FIND V(n0) AT=12n
+Rdriver1 n1 0 50
+Rpd1 n1 0 100k
+Cen1 n1 0 5p
+Cmut1 n1 a1 0.2788223133783061p
+Vstep1 a1 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic1 MAX V(n1) FROM=2n TO=12n
+.meas tran fin1 FIND V(n1) AT=12n
+Rdriver2 n2 0 50
+Rpd2 n2 0 100k
+Cen2 n2 0 20p
+Cmut2 n2 a2 0.2788223133783061p
+Vstep2 a2 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic2 MAX V(n2) FROM=2n TO=12n
+.meas tran fin2 FIND V(n2) AT=12n
+Rdriver3 n3 0 50
+Rpd3 n3 0 100k
+Cen3 n3 0 20p
+Cmut3 n3 a3 0.2788223133783061p
+Vstep3 a3 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic3 MAX V(n3) FROM=2n TO=12n
+.meas tran fin3 FIND V(n3) AT=12n
+Rdriver4 n4 0 1200
+Rpd4 n4 0 100k
+Cen4 n4 0 5p
+Cmut4 n4 a4 0.2788223133783061p
+Vstep4 a4 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic4 MAX V(n4) FROM=2n TO=12n
+.meas tran fin4 FIND V(n4) AT=12n
+Rdriver5 n5 0 1200
+Rpd5 n5 0 100k
+Cen5 n5 0 5p
+Cmut5 n5 a5 0.2788223133783061p
+Vstep5 a5 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic5 MAX V(n5) FROM=2n TO=12n
+.meas tran fin5 FIND V(n5) AT=12n
+Rdriver6 n6 0 1200
+Rpd6 n6 0 100k
+Cen6 n6 0 20p
+Cmut6 n6 a6 0.2788223133783061p
+Vstep6 a6 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic6 MAX V(n6) FROM=2n TO=12n
+.meas tran fin6 FIND V(n6) AT=12n
+Rdriver7 n7 0 1200
+Rpd7 n7 0 100k
+Cen7 n7 0 20p
+Cmut7 n7 a7 0.2788223133783061p
+Vstep7 a7 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic7 MAX V(n7) FROM=2n TO=12n
+.meas tran fin7 FIND V(n7) AT=12n
+Rdriver8 n8 0 50
+Rpd8 n8 0 100k
+Cen8 n8 0 5p
+Cmut8 n8 a8 0.6162877625040872p
+Vstep8 a8 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic8 MAX V(n8) FROM=2n TO=12n
+.meas tran fin8 FIND V(n8) AT=12n
+Rdriver9 n9 0 50
+Rpd9 n9 0 100k
+Cen9 n9 0 5p
+Cmut9 n9 a9 0.6162877625040872p
+Vstep9 a9 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic9 MAX V(n9) FROM=2n TO=12n
+.meas tran fin9 FIND V(n9) AT=12n
+Rdriver10 n10 0 50
+Rpd10 n10 0 100k
+Cen10 n10 0 20p
+Cmut10 n10 a10 0.6162877625040872p
+Vstep10 a10 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic10 MAX V(n10) FROM=2n TO=12n
+.meas tran fin10 FIND V(n10) AT=12n
+Rdriver11 n11 0 50
+Rpd11 n11 0 100k
+Cen11 n11 0 20p
+Cmut11 n11 a11 0.6162877625040872p
+Vstep11 a11 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic11 MAX V(n11) FROM=2n TO=12n
+.meas tran fin11 FIND V(n11) AT=12n
+Rdriver12 n12 0 1200
+Rpd12 n12 0 100k
+Cen12 n12 0 5p
+Cmut12 n12 a12 0.6162877625040872p
+Vstep12 a12 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic12 MAX V(n12) FROM=2n TO=12n
+.meas tran fin12 FIND V(n12) AT=12n
+Rdriver13 n13 0 1200
+Rpd13 n13 0 100k
+Cen13 n13 0 5p
+Cmut13 n13 a13 0.6162877625040872p
+Vstep13 a13 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic13 MAX V(n13) FROM=2n TO=12n
+.meas tran fin13 FIND V(n13) AT=12n
+Rdriver14 n14 0 1200
+Rpd14 n14 0 100k
+Cen14 n14 0 20p
+Cmut14 n14 a14 0.6162877625040872p
+Vstep14 a14 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic14 MAX V(n14) FROM=2n TO=12n
+.meas tran fin14 FIND V(n14) AT=12n
+Rdriver15 n15 0 1200
+Rpd15 n15 0 100k
+Cen15 n15 0 20p
+Cmut15 n15 a15 0.6162877625040872p
+Vstep15 a15 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic15 MAX V(n15) FROM=2n TO=12n
+.meas tran fin15 FIND V(n15) AT=12n
+Rdriver16 n16 0 50
+Rpd16 n16 0 100k
+Cen16 n16 0 5p
+Cmut16 n16 a16 0.7259256376623603p
+Vstep16 a16 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic16 MAX V(n16) FROM=2n TO=12n
+.meas tran fin16 FIND V(n16) AT=12n
+Rdriver17 n17 0 50
+Rpd17 n17 0 100k
+Cen17 n17 0 5p
+Cmut17 n17 a17 0.7259256376623603p
+Vstep17 a17 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic17 MAX V(n17) FROM=2n TO=12n
+.meas tran fin17 FIND V(n17) AT=12n
+Rdriver18 n18 0 50
+Rpd18 n18 0 100k
+Cen18 n18 0 20p
+Cmut18 n18 a18 0.7259256376623603p
+Vstep18 a18 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic18 MAX V(n18) FROM=2n TO=12n
+.meas tran fin18 FIND V(n18) AT=12n
+Rdriver19 n19 0 50
+Rpd19 n19 0 100k
+Cen19 n19 0 20p
+Cmut19 n19 a19 0.7259256376623603p
+Vstep19 a19 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic19 MAX V(n19) FROM=2n TO=12n
+.meas tran fin19 FIND V(n19) AT=12n
+Rdriver20 n20 0 1200
+Rpd20 n20 0 100k
+Cen20 n20 0 5p
+Cmut20 n20 a20 0.7259256376623603p
+Vstep20 a20 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic20 MAX V(n20) FROM=2n TO=12n
+.meas tran fin20 FIND V(n20) AT=12n
+Rdriver21 n21 0 1200
+Rpd21 n21 0 100k
+Cen21 n21 0 5p
+Cmut21 n21 a21 0.7259256376623603p
+Vstep21 a21 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic21 MAX V(n21) FROM=2n TO=12n
+.meas tran fin21 FIND V(n21) AT=12n
+Rdriver22 n22 0 1200
+Rpd22 n22 0 100k
+Cen22 n22 0 20p
+Cmut22 n22 a22 0.7259256376623603p
+Vstep22 a22 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic22 MAX V(n22) FROM=2n TO=12n
+.meas tran fin22 FIND V(n22) AT=12n
+Rdriver23 n23 0 1200
+Rpd23 n23 0 100k
+Cen23 n23 0 20p
+Cmut23 n23 a23 0.7259256376623603p
+Vstep23 a23 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic23 MAX V(n23) FROM=2n TO=12n
+.meas tran fin23 FIND V(n23) AT=12n
+Rdriver24 n24 0 50
+Rpd24 n24 0 100k
+Cen24 n24 0 5p
+Cmut24 n24 a24 0.5573023240409287p
+Vstep24 a24 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic24 MAX V(n24) FROM=2n TO=12n
+.meas tran fin24 FIND V(n24) AT=12n
+Rdriver25 n25 0 50
+Rpd25 n25 0 100k
+Cen25 n25 0 5p
+Cmut25 n25 a25 0.5573023240409287p
+Vstep25 a25 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic25 MAX V(n25) FROM=2n TO=12n
+.meas tran fin25 FIND V(n25) AT=12n
+Rdriver26 n26 0 50
+Rpd26 n26 0 100k
+Cen26 n26 0 20p
+Cmut26 n26 a26 0.5573023240409287p
+Vstep26 a26 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic26 MAX V(n26) FROM=2n TO=12n
+.meas tran fin26 FIND V(n26) AT=12n
+Rdriver27 n27 0 50
+Rpd27 n27 0 100k
+Cen27 n27 0 20p
+Cmut27 n27 a27 0.5573023240409287p
+Vstep27 a27 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic27 MAX V(n27) FROM=2n TO=12n
+.meas tran fin27 FIND V(n27) AT=12n
+Rdriver28 n28 0 1200
+Rpd28 n28 0 100k
+Cen28 n28 0 5p
+Cmut28 n28 a28 0.5573023240409287p
+Vstep28 a28 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic28 MAX V(n28) FROM=2n TO=12n
+.meas tran fin28 FIND V(n28) AT=12n
+Rdriver29 n29 0 1200
+Rpd29 n29 0 100k
+Cen29 n29 0 5p
+Cmut29 n29 a29 0.5573023240409287p
+Vstep29 a29 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic29 MAX V(n29) FROM=2n TO=12n
+.meas tran fin29 FIND V(n29) AT=12n
+Rdriver30 n30 0 1200
+Rpd30 n30 0 100k
+Cen30 n30 0 20p
+Cmut30 n30 a30 0.5573023240409287p
+Vstep30 a30 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic30 MAX V(n30) FROM=2n TO=12n
+.meas tran fin30 FIND V(n30) AT=12n
+Rdriver31 n31 0 1200
+Rpd31 n31 0 100k
+Cen31 n31 0 20p
+Cmut31 n31 a31 0.5573023240409287p
+Vstep31 a31 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic31 MAX V(n31) FROM=2n TO=12n
+.meas tran fin31 FIND V(n31) AT=12n
+Rdriver32 n32 0 50
+Rpd32 n32 0 100k
+Cen32 n32 0 5p
+Cmut32 n32 a32 1.2029382479504016p
+Vstep32 a32 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic32 MAX V(n32) FROM=2n TO=12n
+.meas tran fin32 FIND V(n32) AT=12n
+Rdriver33 n33 0 50
+Rpd33 n33 0 100k
+Cen33 n33 0 5p
+Cmut33 n33 a33 1.2029382479504016p
+Vstep33 a33 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic33 MAX V(n33) FROM=2n TO=12n
+.meas tran fin33 FIND V(n33) AT=12n
+Rdriver34 n34 0 50
+Rpd34 n34 0 100k
+Cen34 n34 0 20p
+Cmut34 n34 a34 1.2029382479504016p
+Vstep34 a34 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic34 MAX V(n34) FROM=2n TO=12n
+.meas tran fin34 FIND V(n34) AT=12n
+Rdriver35 n35 0 50
+Rpd35 n35 0 100k
+Cen35 n35 0 20p
+Cmut35 n35 a35 1.2029382479504016p
+Vstep35 a35 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic35 MAX V(n35) FROM=2n TO=12n
+.meas tran fin35 FIND V(n35) AT=12n
+Rdriver36 n36 0 1200
+Rpd36 n36 0 100k
+Cen36 n36 0 5p
+Cmut36 n36 a36 1.2029382479504016p
+Vstep36 a36 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic36 MAX V(n36) FROM=2n TO=12n
+.meas tran fin36 FIND V(n36) AT=12n
+Rdriver37 n37 0 1200
+Rpd37 n37 0 100k
+Cen37 n37 0 5p
+Cmut37 n37 a37 1.2029382479504016p
+Vstep37 a37 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic37 MAX V(n37) FROM=2n TO=12n
+.meas tran fin37 FIND V(n37) AT=12n
+Rdriver38 n38 0 1200
+Rpd38 n38 0 100k
+Cen38 n38 0 20p
+Cmut38 n38 a38 1.2029382479504016p
+Vstep38 a38 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic38 MAX V(n38) FROM=2n TO=12n
+.meas tran fin38 FIND V(n38) AT=12n
+Rdriver39 n39 0 1200
+Rpd39 n39 0 100k
+Cen39 n39 0 20p
+Cmut39 n39 a39 1.2029382479504016p
+Vstep39 a39 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic39 MAX V(n39) FROM=2n TO=12n
+.meas tran fin39 FIND V(n39) AT=12n
+Rdriver40 n40 0 50
+Rpd40 n40 0 100k
+Cen40 n40 0 5p
+Cmut40 n40 a40 1.3944500882049669p
+Vstep40 a40 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic40 MAX V(n40) FROM=2n TO=12n
+.meas tran fin40 FIND V(n40) AT=12n
+Rdriver41 n41 0 50
+Rpd41 n41 0 100k
+Cen41 n41 0 5p
+Cmut41 n41 a41 1.3944500882049669p
+Vstep41 a41 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic41 MAX V(n41) FROM=2n TO=12n
+.meas tran fin41 FIND V(n41) AT=12n
+Rdriver42 n42 0 50
+Rpd42 n42 0 100k
+Cen42 n42 0 20p
+Cmut42 n42 a42 1.3944500882049669p
+Vstep42 a42 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic42 MAX V(n42) FROM=2n TO=12n
+.meas tran fin42 FIND V(n42) AT=12n
+Rdriver43 n43 0 50
+Rpd43 n43 0 100k
+Cen43 n43 0 20p
+Cmut43 n43 a43 1.3944500882049669p
+Vstep43 a43 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic43 MAX V(n43) FROM=2n TO=12n
+.meas tran fin43 FIND V(n43) AT=12n
+Rdriver44 n44 0 1200
+Rpd44 n44 0 100k
+Cen44 n44 0 5p
+Cmut44 n44 a44 1.3944500882049669p
+Vstep44 a44 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic44 MAX V(n44) FROM=2n TO=12n
+.meas tran fin44 FIND V(n44) AT=12n
+Rdriver45 n45 0 1200
+Rpd45 n45 0 100k
+Cen45 n45 0 5p
+Cmut45 n45 a45 1.3944500882049669p
+Vstep45 a45 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic45 MAX V(n45) FROM=2n TO=12n
+.meas tran fin45 FIND V(n45) AT=12n
+Rdriver46 n46 0 1200
+Rpd46 n46 0 100k
+Cen46 n46 0 20p
+Cmut46 n46 a46 1.3944500882049669p
+Vstep46 a46 0 PWL(0 0 2n 0 2.5n 3.6)
+.meas tran pic46 MAX V(n46) FROM=2n TO=12n
+.meas tran fin46 FIND V(n46) AT=12n
+Rdriver47 n47 0 1200
+Rpd47 n47 0 100k
+Cen47 n47 0 20p
+Cmut47 n47 a47 1.3944500882049669p
+Vstep47 a47 0 PWL(0 0 2n 0 7n 3.6)
+.meas tran pic47 MAX V(n47) FROM=2n TO=12n
+.meas tran fin47 FIND V(n47) AT=12n
+.end
