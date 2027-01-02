@@ -1,0 +1,7 @@
+# H290 · Essai rejeté sur les pastilles de C110
+
+**Repartir de H289.** Cette [copie expérimentale](Correction/Cyclope.kicad_pcb) réduit deux violations du net VRTC. Les rapports [projet](test-reports/Projet.json), [JLCPCB](test-reports/JLCPCB.json) et [PCBWay](test-reports/PCBWay.json) donnent 55, 256 et 342 écarts, sans connexion ouverte ni divergence. [ERC](test-reports/ERC.json) à zéro. La réduction des pastilles modifie la surface de brasure et ne respecte pas le tableau applicable à la référence retenue.
+
+La [fiche Samsung CL05B104KO5NNNC](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/609/CL05B104KO5NNNC.pdf) indique 1,00 × 0,50 mm avec une tolérance de ±0,05 mm. Dans le [manuel du composant §5.4](https://www.scribd.com/document/1091873502/CL05B104KO5NNNC-SERAMICCAPACITORDATASHEET-pdf), la ligne 1005 ±0,05 mm prévoit un intervalle de 0,35 à 0,40 mm et une largeur transversale de 0,50 à 0,55 mm. Les dimensions 0,45 et 0,60 mm testées dans H290 correspondent à une autre tolérance. Ne pas adopter ce changement. Contrôler également le dessin générique KiCad avant libération.
+
+Avec un axe VRTC de 0,130 mm et deux isolements de 0,150 mm, le canal exige 0,430 mm. Même à la borne haute du tableau il manque 0,030 mm. Déplacer la transition ou l’implantation sans traverser l’intervalle entre les deux pastilles. Le condensateur, la valeur et le code C1525 restent inchangés. [Historique des contrôles](Resultat.txt).
