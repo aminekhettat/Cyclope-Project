@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H296 · Passage sous J1](296-in2/README.md) · [H295 · Verso rejeté](295-passage/README.md)
+
 [H294 · Diamètres et isolements](294-diametres/README.md)
 
 [H293 · Jeux périphériques](293-jeux/README.md)
