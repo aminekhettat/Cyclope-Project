@@ -1,0 +1,56 @@
+8cbc5cf0da08774b631e1b460853d01f7e43a487c79eebfbb1773b1d648675f2
+LTspice 26.2.1 for Windows
+Circuit: Origine.cir
+Start Time: Sat Jan  2 05:00:57 2027
+Options:plotwinsize=0 reltol=1e-6 numdgt=12 method=trap
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 1e-06
+WARNING: Node u8x7 is floating.
+
+Per .tran options, skipping operating point for transient analysis.
+
+Files loaded:
+Origine.cir
+
+m10_via: V(via)=0.513787675449 at 1e-07
+m10_lien: I(Vx8)=0.016968842856 at 1e-07
+m10_c10: I(Vx2)=-0.145673911493 at 1e-07
+m10_c11: I(Vx3)=-0.231144921099 at 1e-07
+m25_via: V(via)=0.491611673254 at 2.5e-07
+m25_lien: I(Vx8)=0.0251567439279 at 2.5e-07
+m25_c10: I(Vx2)=-0.16442710453 at 2.5e-07
+m25_c11: I(Vx3)=-0.182027824797 at 2.5e-07
+m40_via: V(via)=0.215195625864 at 4e-07
+m40_lien: I(Vx8)=0.023848753301 at 4e-07
+m40_c10: I(Vx2)=-0.0579017923064 at 4e-07
+m40_c11: I(Vx3)=-0.0134450802561 at 4e-07
+m55_via: V(via)=0.222851243232 at 5.5e-07
+m55_lien: I(Vx8)=0.027258457781 at 5.5e-07
+m55_c10: I(Vx2)=-0.0428615824173 at 5.5e-07
+m55_c11: I(Vx3)=-0.0327312030336 at 5.5e-07
+m70_via: V(via)=0.519030568001 at 7e-07
+m70_lien: I(Vx8)=0.0502834487413 at 7e-07
+m70_c10: I(Vx2)=-0.170773138694 at 7e-07
+m70_c11: I(Vx3)=-0.177973980566 at 7e-07
+m85_via: V(via)=0.585391013822 at 8.5e-07
+m85_lien: I(Vx8)=0.0658335503291 at 8.5e-07
+m85_c10: I(Vx2)=-0.201464175471 at 8.5e-07
+m85_c11: I(Vx3)=-0.198093288022 at 8.5e-07
+m100_via: V(via)=0.433803359439 at 1e-06
+m100_lien: I(Vx8)=0.0702567770497 at 1e-06
+m100_c10: I(Vx2)=-0.124442389381 at 1e-06
+m100_c11: I(Vx3)=-0.119104193008 at 1e-06
+m115_via: V(via)=0.364263782851 at 1.15e-06
+m115_lien: I(Vx8)=0.0704472185218 at 1.15e-06
+m115_c10: I(Vx2)=-0.0847421841859 at 1.15e-06
+m115_c11: I(Vx3)=-0.0890743801433 at 1.15e-06
+m130_via: V(via)=0.25939743577 at 1.3e-06
+m130_lien: I(Vx8)=0.0605926727703 at 1.3e-06
+m130_c10: I(Vx2)=-0.0460680987831 at 1.3e-06
+m130_c11: I(Vx3)=-0.0327366642164 at 1.3e-06
+
+Total elapsed time: 44.223 seconds.

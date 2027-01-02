@@ -1,0 +1,54 @@
+0fb8ec7d0dc0ad290f34d37a7f4090fc4c59dd0503a22693b40dcb2431b3a9e4
+LTspice 26.2.1 for Windows
+Circuit: Boucle.cir
+Start Time: Sat Jan  2 04:58:40 2027
+Options:plotwinsize=0 reltol=1e-6 numdgt=12 method=trap
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 1e-06
+Per .tran options, skipping operating point for transient analysis.
+
+Files loaded:
+Boucle.cir
+
+m10_via: V(via)=0.652364092588 at 1e-07
+m10_lien: I(Vx8)=0.445049814934 at 1e-07
+m10_c10: I(Vx2)=-0.0450786460424 at 1e-07
+m10_c11: I(Vx3)=-0.0422356316121 at 1e-07
+m25_via: V(via)=0.631909620945 at 2.5e-07
+m25_lien: I(Vx8)=0.419936462065 at 2.5e-07
+m25_c10: I(Vx2)=-0.0583486749092 at 2.5e-07
+m25_c11: I(Vx3)=-0.0336244839709 at 2.5e-07
+m40_via: V(via)=0.350978959432 at 4e-07
+m40_lien: I(Vx8)=0.381693040212 at 4e-07
+m40_c10: I(Vx2)=0.0499756783247 at 4e-07
+m40_c11: I(Vx3)=0.100738402456 at 4e-07
+m55_via: V(via)=0.337681710249 at 5.5e-07
+m55_lien: I(Vx8)=0.354467792427 at 5.5e-07
+m55_c10: I(Vx2)=0.0695954577532 at 5.5e-07
+m55_c11: I(Vx3)=0.0671906244243 at 5.5e-07
+m70_via: V(via)=0.599490642017 at 7e-07
+m70_lien: I(Vx8)=0.352193004848 at 7e-07
+m70_c10: I(Vx2)=-0.0511837552767 at 7e-07
+m70_c11: I(Vx3)=-0.0761138818925 at 7e-07
+m85_via: V(via)=0.63280567057 at 8.5e-07
+m85_lien: I(Vx8)=0.345200482361 at 8.5e-07
+m85_c10: I(Vx2)=-0.0765994319227 at 8.5e-07
+m85_c11: I(Vx3)=-0.0910057562869 at 8.5e-07
+m100_via: V(via)=0.459673200177 at 1e-06
+m100_lien: I(Vx8)=0.334525399978 at 1e-06
+m100_c10: I(Vx2)=0.00280824699439 at 1e-06
+m100_c11: I(Vx3)=-0.00795604719315 at 1e-06
+m115_via: V(via)=0.378736773547 at 1.15e-06
+m115_lien: I(Vx8)=0.326849378798 at 1.15e-06
+m115_c10: I(Vx2)=0.042971419869 at 1.15e-06
+m115_c11: I(Vx3)=0.0251411853824 at 1.15e-06
+m130_via: V(via)=0.267182571442 at 1.3e-06
+m130_lien: I(Vx8)=0.31288951039 at 1.3e-06
+m130_c10: I(Vx2)=0.0813361722976 at 1.3e-06
+m130_c11: I(Vx3)=0.08437076665 at 1.3e-06
+
+Total elapsed time: 58.807 seconds.

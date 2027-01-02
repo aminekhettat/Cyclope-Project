@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H283](../283-boucles/README.md) recoupe les courants avec LTspice. La perte du via de R9 laisse le WROOM connecté et sans protection démontrée contre la surtension.
+
 [H280](../280-commande/README.md) vérifie que R153 agit sur REQ_D. La réserve de C155 peut alimenter une remontée de DVDD. Contrôler EN_CORE pendant la montée de U301. La macro TI présente un écart de charge de 11 à 22 % en reprise.
 
 [H278](../278-perte-v33/README.md) conserve D481. C155 peut rester chargé après arrêt. [H279](../279-dynamique/README.md) distingue la tension locale de U81 de celle du WROOM pendant la rampe.
