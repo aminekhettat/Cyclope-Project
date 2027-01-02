@@ -1,0 +1,61 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T08:37:11+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Zones d'occupation d'empreintes chevauchantes",
+            "items": [
+                {
+                    "description": "Empreinte C30",
+                    "pos": {
+                        "x": 110.865,
+                        "y": 67.404999
+                    },
+                    "uuid": "8277fd68-cb25-4d8c-95f3-c747a174c26e"
+                },
+                {
+                    "description": "Empreinte C31",
+                    "pos": {
+                        "x": 109.305,
+                        "y": 69.305
+                    },
+                    "uuid": "a549dad5-e06e-4e3c-b4ab-0fd9df1738bd"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Recouvrement de sérigraphie",
+            "items": [
+                {
+                    "description": "Champ référence de C30",
+                    "pos": {
+                        "x": 104.96,
+                        "y": 67.4
+                    },
+                    "uuid": "3230b1cb-d23a-446a-ade7-e2c5665e436c"
+                },
+                {
+                    "description": "Champ référence de C20",
+                    "pos": {
+                        "x": 105.1,
+                        "y": 68.86206
+                    },
+                    "uuid": "70d96ebb-1838-4004-832f-fb27b90b8cd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

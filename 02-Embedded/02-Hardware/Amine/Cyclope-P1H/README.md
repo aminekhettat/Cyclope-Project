@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H330 · SCK et CHGLED près de C2](330-sck/README.md)
+
 [H329 · CC2 et PWDN près de C2](329-cc/README.md)
 
 [H328 · Passage de TS près de BAT](328-ts/README.md)
