@@ -1,0 +1,38 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T08:29:36+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1362 mm)",
+            "items": [
+                {
+                    "description": "Via [TS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.9,
+                        "y": 64.46
+                    },
+                    "uuid": "81860f60-5416-44b4-9873-8c2b6731d4f5"
+                },
+                {
+                    "description": "Pad 1 [VSYS] de C2 sur F.Cu",
+                    "pos": {
+                        "x": 110.038813,
+                        "y": 64.580867
+                    },
+                    "uuid": "e4aa6ec4-cc9f-46de-977a-a77d51f10d97"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}
