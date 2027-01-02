@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H334 · Courants et tensions de H333](334-cuivre/README.md)
+
 [H333 · Jalon JLCPCB atteint](333-angle/README.md)
 
 [H332 · Via BOOT et raccordement à TP3](332-boot/README.md)

@@ -1,0 +1,5 @@
+Fonction;Mode;Effet;Mesure et essai;État
+F2;Réduction de section BAT USB5 VBUS et retour GND;Échauffement ou chute en charge;Coupe cuivre et thermographie avec contacts défavorables, vérifier le profil usine et la terminaison;Ouvert
+F2;VSYS sous 3,2 V avant épuisement du pack;Capture interrompue;Mesurer au PMIC sur pack froid et vieilli et valider inhibition et hystérésis;Ouvert
+F2;Résistance V33 accrue vers le WROOM;Baisse de marge aux fronts radio;Mesurer entre alimentation et masse du module en émission simultanée;Ouvert
+Caméra;DOVDD sous la garde de travail;Acquisition non garantie;Sonder au module avec retour commun et mesurer le courant des trois rails;Ouvert

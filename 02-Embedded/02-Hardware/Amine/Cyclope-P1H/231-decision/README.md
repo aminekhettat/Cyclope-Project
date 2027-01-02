@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H334](../334-cuivre/README.md) DOVDD et charge hors des marges de travail. Comparaison des pertes et des sections avec H227.
+
 [H333](../333-angle/README.md) Zéro ERC, DRC projet et JLCPCB, ouvertures et parité. PCBWay 131, fabrication bloquée.
 
 [H332](../332-boot/README.md) JLCPCB passe à 4 écarts sur 2 vias. Projet et ERC à zéro.
