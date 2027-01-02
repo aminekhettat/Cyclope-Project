@@ -1,0 +1,18 @@
+# H251 · Isoler l’anomalie à la première commutation de U3
+
+Le [pilote H248](../248-commutation/README.md) n’a pas atteint le niveau PG. Le premier [témoin H250](../250-temoin-u3/README.md) supprime les inductances des onze branches de condensateurs, tout en conservant la source, la bobine et la liaison vers le WROOM. Entre 307 et 310 µs, son entrée reste entre 3,291 et 3,320 V sur les 1 269 points archivés. Sur la même fenêtre, le pilote présente une excursion de −0,588 à 54,475 V. Ce contraste justifie de séparer les deux banques dès la première commutation. L’amorçage seul ne valide pas le régime établi.
+
+## Plan de comparaison
+
+| Banc | Entrée | Sortie | Fenêtre |
+|---|---|---|---|
+| H227 | Couplée | Couplée | Premiers extrema vérifiés sur la trace terminée |
+| Direct | Sans inductances locales | Sans inductances locales | Trace partielle jusqu’à 310 µs |
+| [TEntree](TEntree.cir) | Couplée | Sans inductances locales | 307 à 310 µs |
+| [TSortie](TSortie.cir) | Sans inductances locales | Couplée | 307 à 310 µs |
+
+Le [tableau](Comparaison.csv) ne contient que les cas effectivement vérifiés. Pour H227, les extrema des 500 premières microsecondes sont présents dans les points sauvegardés entre 307 et 310 µs. Pour Direct, la lecture de la trace compressée exclut la borne droite. Les témoins courts emploient les commandes de mesure du simulateur. La différence de méthode et la compression excluent une interprétation des écarts fins.
+
+Les deux témoins partiels s’arrêtent par construction à 312 µs. Les paramètres électriques et le pas maximal de 25 ns sont identiques aux versions longues, contrôlés par [isoler.py](isoler.py). Seuls l’horizon et les douze mesures changent. Le taux de réduction du pas interne reste à la discrétion du solveur. Des excursions observées avec la seule banque d’entrée orienteraient le diagnostic vers la commutation à VIN. Une anomalie propre au réseau complet demanderait de vérifier les interactions. Aucun résultat n’autorise à ignorer les inductances physiques ni à dimensionner une protection sur les pics du macro-modèle.
+
+Sous jetable.py à priorité basse, générer par python3 cpu.py banc python3 isoler.py puis exécuter python3 lancer.py TEntree TSortie. Les deux calculs sont admis individuellement et lancés en série. Rejouer python3 lecture.py comparaison python3 comparer.py après clôture. Les valeurs d’entrée de Direct ont été extraites par amorcage.py dans H248. Le fichier Comparaison.csv est partiel tant que les quatre lignes de données ne sont pas présentes.

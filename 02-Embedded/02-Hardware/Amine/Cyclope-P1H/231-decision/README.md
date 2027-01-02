@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H251](../251-amorcage/README.md) isole la première commutation. PG ne franchit pas 2 V sur le pilote H248 et la charge réellement appliquée reste sous 2,4 mA pour 475 mA demandés au palier haut. Écarter toute conclusion de rendement ou de tenue en charge issue du pilote.
+
 [H248](../248-commutation/README.md) relève une anomalie de démarrage du modèle actif avant la charge. Aucun classement des variantes sur ce banc jusqu’au diagnostic [H250](../250-temoin-u3/README.md). [H249](../249-couplage-camera/README.md) ne justifie aucun changement de C19 ou C161 pour le bruit d’horloge.
 
 [H247 · Appels décalés](../247-dephasage/README.md) demande de tester un décalage de +95 ns et de qualifier la capacité effective de C22. Le signal radio reste à mesurer et la marge de U3 est insuffisante dans le modèle passif. [H248](../248-commutation/README.md) étudie la réponse active.

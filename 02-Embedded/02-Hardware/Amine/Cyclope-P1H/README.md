@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H251 · Diagnostic de la première commutation du TPS63802](251-amorcage/README.md)
+
 [H250 · Témoins de démarrage du convertisseur](250-temoin-u3/README.md)
 
 [H249 · Couplage entre horloge et alimentation caméra](249-couplage-camera/README.md)

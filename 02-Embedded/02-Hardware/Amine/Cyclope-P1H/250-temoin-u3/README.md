@@ -9,6 +9,6 @@
 | [Entree](Entree.cir) | Oui | Non | 3 |
 | [Sortie](Sortie.cir) | Non | Oui | 36 |
 
-Seul Direct est lancé à ce stade. Si la sortie remonte et que PG franchit 2 V, les deux témoins partiels départageront les réseaux. Si Direct échoue également, vérifier les écarts avec H07 avant tout classement. Le retrait des inductances représente un témoin mathématique. Il n’autorise ni la suppression des condensateurs ni l’acceptation d’une tension calculée sur la carte.
+Seul Direct est lancé sur 800 µs à ce stade. Le contraste à 310 µs motive les [deux essais courts H251](../251-amorcage/README.md) pour départager les réseaux. Si Direct échoue également, vérifier les écarts avec H07 avant tout classement. Le retrait des inductances représente un témoin mathématique. Il n’autorise ni la suppression des condensateurs ni l’acceptation d’une tension calculée sur la carte.
 
 Sous jetable.py à priorité basse, python3 cpu.py banc python3 temoin.py reconstruit les circuits et contrôle leurs invariants. Utiliser python3 lancer.py Direct pour le témoin. Examiner le journal et les mesures de démarrage avant de comparer la réponse à la charge. L’absence de tension nominale invalide la comparaison des échelons dans ce modèle à charge limitée.
