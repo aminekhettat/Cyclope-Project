@@ -1,0 +1,15 @@
+13247 75003 71
+optimiser.py:147: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  sol=linprog(cost,A_ub=A,b_ub=limit,bounds=bounds,method='highs',options=dict(threads=1))
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+Différentiel USB_DM (111.4, 78.35) (109.91, 78.35) [-0.      -0.01505] [-0.01505 -0.01505]
+Différentiel USB_DM (113.4, 76.35) (111.4, 78.35) [-0.01505 -0.     ] [-0.      -0.01505]
+Différentiel USB_DM (109.91, 78.35) (108.71, 77.15) [-0.01505 -0.01505] [0. 0.]
+Counter({'V33': 69, 'ESP_EN': 52, 'GND': 35, 'DOVDD': 28, 'RUN': 28, 'DVDD': 25, 'SCK': 25, 'RESETB': 23, 'TS': 21, 'EN_IO': 19, 'PWDN': 19, 'SDA': 19, 'EN_CORE': 18, 'SIO_C': 14, 'USB5': 14, 'HREF': 13, 'MCLK_ESP': 13, 'PCLK': 13, 'AL2': 12, 'ARM_N': 12, 'BAT': 12, 'PG_MR': 11, 'REQ_IO': 11, 'BTN3': 10, 'EN_A': 10, 'EN_SENSE': 10, 'MCLK': 10, 'REQ_A': 10, 'CLR2_N': 9, 'Q2': 9, 'GPIO12': 8, 'VSYNC': 8, 'ARM38': 7, 'GPIO13': 7, 'REQ_D': 6, 'VSYS': 6, 'PWROK': 5, 'AL1': 4, 'A_PCLK': 4, 'GATE_PWDN': 4, 'IO45_PD': 4, 'SIO_D': 4, 'A_D1': 3, 'A_D7': 3, 'IRQ': 3, 'USB_DM': 3, 'V33_EN': 3, 'A_D2': 2, 'CC2': 2, 'GPIO44': 2, 'A_D6': 1, 'A_HREF': 1, 'A_VSYNC': 1, 'BTN2': 1, 'VLOGIC': 1, 'VRTC': 1})
+Violations trouvées 0
+Trouvé 0 éléments non connectés
+Trouvé 0 problèmes de parité de schématique
+Rapport DRC sauvegardé en test-reports/Projet.json
+Ouvertures 0 Parité 0
+Projet 0 96
+Counter()

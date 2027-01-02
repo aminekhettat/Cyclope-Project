@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H301](../301-traversants/README.md) maintient le zéro projet. JLCPCB 112 et PCBWay 192. Douze isolements communs restent à corriger.
+
 [H300](../300-profils/README.md) maintient le zéro projet. JLCPCB 114 et PCBWay 204. Contrôler le raccord de U601 en charge.
 
 [H299](../299-haut/README.md) corrige les 96 écarts projet. ERC, DRC projet, ouvertures et parité à zéro. JLCPCB 171, PCBWay 292. Fabrication bloquée.
