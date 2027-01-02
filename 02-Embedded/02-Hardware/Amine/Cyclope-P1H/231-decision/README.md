@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H306](../306-sck/README.md) supprime le défaut trou–piste. JLCPCB 64 et PCBWay 137.
+
 [H305](../305-passifs/README.md) conserve les 878 contacts initiaux. JLCPCB 64 et PCBWay 138.
 
 [H304](../304-anneaux/README.md) conserve les 318 perçages. JLCPCB 72 et PCBWay 144.

@@ -1,0 +1,975 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T07:09:19+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [AL1] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.70401,
+                        "y": 71.658013
+                    },
+                    "uuid": "94eb5905-0c5d-4f43-b41d-58259690bb45"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [AL2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.3,
+                        "y": 69.595
+                    },
+                    "uuid": "15c9944c-88ad-4dd4-8740-670838dbee8d"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [AL2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.316853,
+                        "y": 71.699838
+                    },
+                    "uuid": "8bc1aa83-714c-42a9-92ba-f6438bacfea2"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [ARM38] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.79603,
+                        "y": 80.06
+                    },
+                    "uuid": "41f1b0de-3035-4937-a0bb-fe88f1a0fff4"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [BOOT] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.646029,
+                        "y": 80.501029
+                    },
+                    "uuid": "2cb14636-d85d-4712-b92d-8e84c58581d1"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [CC2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.47409,
+                        "y": 66.003738
+                    },
+                    "uuid": "e8bc44ed-0516-442b-80e3-4f949d6933df"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [CHGLED] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.15,
+                        "y": 65.675005
+                    },
+                    "uuid": "017c4234-1910-4457-91f8-09295ab4636a"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [CHGLED] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.86,
+                        "y": 63.70402
+                    },
+                    "uuid": "52ef4360-3c25-4ffe-b8b4-34a4f788ed86"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [CLR2_N] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.925,
+                        "y": 80.71888
+                    },
+                    "uuid": "a90bb2ea-af08-4f07-8725-d16001a6532d"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [DOVDD] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.758,
+                        "y": 63.984038
+                    },
+                    "uuid": "0b20e7b7-f57d-4bb3-87c2-df1ca8235947"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [EN_SENSE] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 120.942949,
+                        "y": 67.205198
+                    },
+                    "uuid": "e131de31-9346-42ae-a74d-120bfacf2f10"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [ESP_EN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.305656,
+                        "y": 82.461041
+                    },
+                    "uuid": "64ba20fa-6635-481f-938b-5854676a77d4"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.403907,
+                        "y": 72.811841
+                    },
+                    "uuid": "4c35e8cd-72b9-4390-90d7-d1288c18e710"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.93099,
+                        "y": 79.22644
+                    },
+                    "uuid": "5b7f7b86-bf03-4c66-bf9b-e5ed8b7c4ce5"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 70.846107
+                    },
+                    "uuid": "cb7213d5-f5be-4272-a8cf-60cf5fa02274"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.12,
+                        "y": 63.98403
+                    },
+                    "uuid": "cf81f92d-5262-43cc-ab28-3ab0c351a8c3"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.533996,
+                        "y": 67.577966
+                    },
+                    "uuid": "d15d8bb4-2fbc-43c4-b688-e002534c40b5"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [HREF] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.14998,
+                        "y": 78.55909
+                    },
+                    "uuid": "ff200847-d065-4a1f-956a-1a3c51a633cc"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [MCLK_ESP] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.782431,
+                        "y": 77.81803
+                    },
+                    "uuid": "6e2da8eb-df5e-4537-af43-3ef33a145ab6"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [PWDN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.021302,
+                        "y": 65.935085
+                    },
+                    "uuid": "b0a261e4-e1e4-4635-98db-58a545794b30"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [Q2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.48842,
+                        "y": 77.81901
+                    },
+                    "uuid": "9d22a2f5-e82a-44cd-8eea-9d5d292c1aa5"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [REQ_IO] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.169573,
+                        "y": 80.863543
+                    },
+                    "uuid": "7cb7dd0d-8a42-4cd7-944c-30b8d28ccc24"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [RESETB] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 85.75,
+                        "y": 73.7
+                    },
+                    "uuid": "d010f1b1-a616-440f-9024-435dc26a1467"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [RUN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.78502,
+                        "y": 82.750001
+                    },
+                    "uuid": "38e9e010-7f07-4cbd-9e5a-0306d36ffe26"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [SCK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.684015,
+                        "y": 65.373064
+                    },
+                    "uuid": "133163bf-35c5-4e93-af59-88df1214b807"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [SCK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.010177,
+                        "y": 79.48201
+                    },
+                    "uuid": "71a67727-bf68-4201-b04e-b96f99e43dd6"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [SIO_C] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.801,
+                        "y": 73.35
+                    },
+                    "uuid": "013d2d11-54be-42a1-acb3-d6ccfffdb3c1"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [TS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.69685,
+                        "y": 64.98942
+                    },
+                    "uuid": "65713831-e246-409c-867b-89f2525c2e35"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [TS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.92,
+                        "y": 64.436
+                    },
+                    "uuid": "81860f60-5416-44b4-9873-8c2b6731d4f5"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [USB_DM] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.348957,
+                        "y": 79.191152
+                    },
+                    "uuid": "3c22424b-1024-42da-8c50-c6a4bb104d22"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [V33] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.651122,
+                        "y": 78.53099
+                    },
+                    "uuid": "2793094a-bd79-4098-9e49-6bb5e5682a22"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Diamètre via (configuration des contraintes du PCB diamètre min 0.4500 mm; réel 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [VSYS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.985987,
+                        "y": 66.324981
+                    },
+                    "uuid": "b973f586-e6ef-4a2f-bbe5-01e0a8148281"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [AL1] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.70401,
+                        "y": 71.658013
+                    },
+                    "uuid": "94eb5905-0c5d-4f43-b41d-58259690bb45"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [AL2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.3,
+                        "y": 69.595
+                    },
+                    "uuid": "15c9944c-88ad-4dd4-8740-670838dbee8d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [AL2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.316853,
+                        "y": 71.699838
+                    },
+                    "uuid": "8bc1aa83-714c-42a9-92ba-f6438bacfea2"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [ARM38] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.79603,
+                        "y": 80.06
+                    },
+                    "uuid": "41f1b0de-3035-4937-a0bb-fe88f1a0fff4"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [BOOT] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.646029,
+                        "y": 80.501029
+                    },
+                    "uuid": "2cb14636-d85d-4712-b92d-8e84c58581d1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [CC2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.47409,
+                        "y": 66.003738
+                    },
+                    "uuid": "e8bc44ed-0516-442b-80e3-4f949d6933df"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [CHGLED] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.15,
+                        "y": 65.675005
+                    },
+                    "uuid": "017c4234-1910-4457-91f8-09295ab4636a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [CHGLED] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.86,
+                        "y": 63.70402
+                    },
+                    "uuid": "52ef4360-3c25-4ffe-b8b4-34a4f788ed86"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [CLR2_N] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.925,
+                        "y": 80.71888
+                    },
+                    "uuid": "a90bb2ea-af08-4f07-8725-d16001a6532d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [DOVDD] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.758,
+                        "y": 63.984038
+                    },
+                    "uuid": "0b20e7b7-f57d-4bb3-87c2-df1ca8235947"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [EN_SENSE] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 120.942949,
+                        "y": 67.205198
+                    },
+                    "uuid": "e131de31-9346-42ae-a74d-120bfacf2f10"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [ESP_EN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.305656,
+                        "y": 82.461041
+                    },
+                    "uuid": "64ba20fa-6635-481f-938b-5854676a77d4"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.403907,
+                        "y": 72.811841
+                    },
+                    "uuid": "4c35e8cd-72b9-4390-90d7-d1288c18e710"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.93099,
+                        "y": 79.22644
+                    },
+                    "uuid": "5b7f7b86-bf03-4c66-bf9b-e5ed8b7c4ce5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 70.846107
+                    },
+                    "uuid": "cb7213d5-f5be-4272-a8cf-60cf5fa02274"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.12,
+                        "y": 63.98403
+                    },
+                    "uuid": "cf81f92d-5262-43cc-ab28-3ab0c351a8c3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.533996,
+                        "y": 67.577966
+                    },
+                    "uuid": "d15d8bb4-2fbc-43c4-b688-e002534c40b5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [HREF] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.14998,
+                        "y": 78.55909
+                    },
+                    "uuid": "ff200847-d065-4a1f-956a-1a3c51a633cc"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [MCLK_ESP] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.782431,
+                        "y": 77.81803
+                    },
+                    "uuid": "6e2da8eb-df5e-4537-af43-3ef33a145ab6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [PWDN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.021302,
+                        "y": 65.935085
+                    },
+                    "uuid": "b0a261e4-e1e4-4635-98db-58a545794b30"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [Q2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.48842,
+                        "y": 77.81901
+                    },
+                    "uuid": "9d22a2f5-e82a-44cd-8eea-9d5d292c1aa5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [REQ_IO] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.169573,
+                        "y": 80.863543
+                    },
+                    "uuid": "7cb7dd0d-8a42-4cd7-944c-30b8d28ccc24"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [RESETB] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 85.75,
+                        "y": 73.7
+                    },
+                    "uuid": "d010f1b1-a616-440f-9024-435dc26a1467"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [RUN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.78502,
+                        "y": 82.750001
+                    },
+                    "uuid": "38e9e010-7f07-4cbd-9e5a-0306d36ffe26"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [SCK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.684015,
+                        "y": 65.373064
+                    },
+                    "uuid": "133163bf-35c5-4e93-af59-88df1214b807"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [SCK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.010177,
+                        "y": 79.48201
+                    },
+                    "uuid": "71a67727-bf68-4201-b04e-b96f99e43dd6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [SIO_C] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.801,
+                        "y": 73.35
+                    },
+                    "uuid": "013d2d11-54be-42a1-acb3-d6ccfffdb3c1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [TS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.69685,
+                        "y": 64.98942
+                    },
+                    "uuid": "65713831-e246-409c-867b-89f2525c2e35"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [TS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.92,
+                        "y": 64.436
+                    },
+                    "uuid": "81860f60-5416-44b4-9873-8c2b6731d4f5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [USB_DM] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.348957,
+                        "y": 79.191152
+                    },
+                    "uuid": "3c22424b-1024-42da-8c50-c6a4bb104d22"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [V33] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.651122,
+                        "y": 78.53099
+                    },
+                    "uuid": "2793094a-bd79-4098-9e49-6bb5e5682a22"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'JLCPCB: Avoid 4-Wire Kelvin Test' largeur d'anneau min 0.1250 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [VSYS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.985987,
+                        "y": 66.324981
+                    },
+                    "uuid": "b973f586-e6ef-4a2f-bbe5-01e0a8148281"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        }
+    ]
+}
