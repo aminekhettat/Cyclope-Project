@@ -6,3 +6,5 @@ cyclope_h288_controles:
   script:
     - cd 02-Embedded/02-Hardware/Amine/Cyclope-P1H/288-reperes
     - python3 -B pannes.py
+    - cd ../300-profils
+    - python3 -B pannes.py

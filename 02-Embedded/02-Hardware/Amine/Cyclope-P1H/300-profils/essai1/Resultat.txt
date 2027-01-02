@@ -1,0 +1,13 @@
+13533 75868 119
+optimiser.py:147: RuntimeWarning: Unrecognized options detected: {'threads'}. These will be passed to HiGHS verbatim.
+  sol=milp(cost,integrality=ints,bounds=Bounds(*zip(*bounds)),constraints=LinearConstraint(A,-np.inf,limit),options=dict(threads=1,time_limit=240,mip_rel_gap=.001))
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+Counter({500000: 187, 450000: 81, 400000: 50})
+Counter({'GND': 149, 'V33': 140, 'DOVDD': 73, 'RESETB': 63, 'PWDN': 52, 'ESP_EN': 48, 'RUN': 48, 'AL2': 46, 'EN_CORE': 34, 'ARM_N': 31, 'SDA': 31, 'Q2': 29, 'CLR2_N': 27, 'DVDD': 27, 'SIO_D': 26, 'VRTC': 26, 'TS': 24, 'SCK': 23, 'AL1': 21, 'AVDD': 21, 'SIO_C': 21, 'BTN3': 20, 'MCLK_ESP': 20, 'PG_MR': 19, 'REQ_D': 19, 'EN_IO': 18, 'VBUS': 18, 'BAT': 16, 'CHGLED': 16, 'EN_A': 16, 'HREF': 16, 'USB5': 16, 'EN_SENSE': 15, 'GATE_PWDN': 15, 'GPIO44': 15, 'GPIO12': 14, 'PWROK': 14, 'REQ_IO': 14, 'MCLK': 13, 'PCLK': 13, 'IRQ': 12, 'VSYNC': 12, 'REQ_A': 11, 'A_D7': 10, 'A_HREF': 10, 'A_D1': 9, 'A_PCLK': 9, 'GPIO13': 9, 'A_D6': 8, 'UV': 8, 'ADC_IO': 7, 'A_D0': 7, 'A_D2': 7, 'A_VSYNC': 7, 'CC2': 7, 'IO45_PD': 7, 'UART_TX': 7, 'VLOGIC': 7, 'BOOT': 6, 'FB': 6, 'A_D3': 5, 'IO46_PD': 5, 'VSYS': 5, 'A_D4': 4, 'A_D5': 4, 'V33_EN': 4, 'ARM38': 3, 'BTN2': 3, 'ILIM': 3, 'KILL_LOCAL': 3, 'VIN_D': 3, 'CLK2': 2})
+Violations trouvées 0
+Trouvé 1 éléments non connectés
+Trouvé 0 problèmes de parité de schématique
+Rapport DRC sauvegardé en test-reports/Projet.json
+Ouvertures 1 Parité 0
+Projet 0 96
+Counter()

@@ -1,0 +1,107 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T06:45:51+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.0752 mm)",
+            "items": [
+                {
+                    "description": "Piste [ARM38] sur F.Cu, long. 1.0607 mm",
+                    "pos": {
+                        "x": 98.29855,
+                        "y": 79.0
+                    },
+                    "uuid": "24706463-9072-4215-a39e-b4a2e8d10383"
+                },
+                {
+                    "description": "Via [SDA] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.67,
+                        "y": 79.145
+                    },
+                    "uuid": "4fb5ea80-345a-4613-85b1-cbbf94e4d6f8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2002 mm)",
+            "items": [
+                {
+                    "description": "Piste [ARM38] sur F.Cu, long. 1.0607 mm",
+                    "pos": {
+                        "x": 98.29855,
+                        "y": 79.0
+                    },
+                    "uuid": "24706463-9072-4215-a39e-b4a2e8d10383"
+                },
+                {
+                    "description": "Via [SDA] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.67,
+                        "y": 79.145
+                    },
+                    "uuid": "4fb5ea80-345a-4613-85b1-cbbf94e4d6f8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1087 mm)",
+            "items": [
+                {
+                    "description": "Via [SDA] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.67,
+                        "y": 79.145
+                    },
+                    "uuid": "4fb5ea80-345a-4613-85b1-cbbf94e4d6f8"
+                },
+                {
+                    "description": "Piste [ARM38] sur F.Cu, long. 1.0339 mm",
+                    "pos": {
+                        "x": 97.264644,
+                        "y": 79.0
+                    },
+                    "uuid": "be64be58-9906-4c96-b255-c1cf22837d0b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (configuration des contraintes des trous isolation 0.2500 mm; réel 0.2337 mm)",
+            "items": [
+                {
+                    "description": "Piste [ARM38] sur F.Cu, long. 1.0339 mm",
+                    "pos": {
+                        "x": 97.264644,
+                        "y": 79.0
+                    },
+                    "uuid": "be64be58-9906-4c96-b255-c1cf22837d0b"
+                },
+                {
+                    "description": "Via [SDA] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.67,
+                        "y": 79.145
+                    },
+                    "uuid": "4fb5ea80-345a-4613-85b1-cbbf94e4d6f8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}
