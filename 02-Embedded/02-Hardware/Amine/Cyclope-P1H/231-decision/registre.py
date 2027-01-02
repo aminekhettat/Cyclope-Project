@@ -3,7 +3,7 @@ import csv
 from pathlib import Path
 from collections import Counter
 observations={}
-for rev in [*range(156,167),*range(168,173),*range(174,187),*range(188,197),*range(198,203),204,*range(206,211),*range(212,216),*range(217,222),*range(223,228),229,230,232,233,234,235,236,237,238,239,240,241]:
+for rev in [*range(156,167),*range(168,173),*range(174,187),*range(188,197),*range(198,203),204,*range(206,211),*range(212,216),*range(217,222),*range(223,228),229,230,232,233,234,235,236,237,238,239,240,241,242]:
  file,=Path('..').glob(f'{rev}-*/AMDEC.csv')
  with file.open() as f:
   head,*rows=csv.reader(f,delimiter=';')
@@ -17,7 +17,7 @@ with open('Registre.csv','w') as f:
  w.writerow(['Fonction','Mode historique','Effet','Mesure et essai','État','Sources'])
  for key,origin in sorted(observations.items()):w.writerow([*key,' | '.join(origin)])
 print(len(observations),Counter(k[0] for k in observations))
-for rev in range(157,242):
+for rev in range(157,243):
  file,=Path('..').glob(f'{rev}-*/ChargeCPU.csv')
  with file.open() as f:
   rows=list(csv.DictReader(f,delimiter=';'))

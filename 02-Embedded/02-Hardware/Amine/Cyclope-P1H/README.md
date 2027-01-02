@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H242 · Paliers AXP2101 et courant USB](242-charge/README.md)
+
 [H241 · Cadence, traitement et budget radio](241-images/README.md)
 
 [H240 · Masse, diffuseur et puissance thermique admissible](240-contact/README.md)

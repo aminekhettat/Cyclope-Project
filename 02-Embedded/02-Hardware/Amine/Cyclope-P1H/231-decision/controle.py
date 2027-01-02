@@ -5,7 +5,7 @@ def lire(name):
 for link in re.findall(r'\]\(([^)]+)\)',Path('README.md').read_text()):
  if not link.startswith('https://'):assert Path(link).exists(),link
 assert len(lire('Thermique'))==128 and len(lire('Masse'))==9
-assert len(lire('Registre'))==245 and sum(r['Fonction']=='F3' for r in lire('Registre'))==127
+assert len(lire('Registre'))==247 and sum(r['Fonction']=='F3' for r in lire('Registre'))==127
 assert len(lire('../175-nappe/Correspondance'))==24
 assert len(lire('../230-fabricabilite/Ecarts'))==96
 assert '2.70381474721' in Path('../229-coincidence/Pause.txt').read_text()
@@ -80,4 +80,9 @@ for v in im:
  assert (float(v['Reste_ms'])>=0)==bool(v['Surface_C'])
  if v['Surface_C']:assert (float(v['Surface_C'])<=float(v['Cible_C']))==bool(int(v['Thermique_OK']))
 assert len(lire('../241-images/Courant'))==96
-print('Contrôles H230 à H241 terminés')
+q=lire('../242-charge/Selection')
+assert len(q)==24 and {(v['Fab'],v['Mode'],v['Consigne_mA']) for v in q if v['Motif']=='Essai'}=={(f,'Charge_seule',n) for f in ('J','P') for n in ('175','200')}
+assert len(lire('../242-charge/Courants'))==216 and len(lire('../242-charge/Tensions'))==2160
+for v in lire('../242-charge/Suspension'):
+ if float(v['Plafond_AXP_A'])==.5:assert float(v['Marge500_A'])<0
+print('Contrôles H230 à H242 terminés')
