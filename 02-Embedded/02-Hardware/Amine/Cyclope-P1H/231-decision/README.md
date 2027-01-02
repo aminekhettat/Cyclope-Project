@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H254](../254-bobine/README.md) relève déjà 2,440 A sur L1 dans le témoin Direct avant 360 µs. La crête de H07 ne couvre plus tous les scénarios. Vérifier la saturation et les pertes après la rampe complète.
+
 [H253](../253-interrupteur/README.md) conserve U151. Les 24 cas LTspice séparent le courant dans le canal et le retour de C151 côté ALDO1. La limite admissible de la source reste à obtenir. À 31 mΩ de canal et 20 mΩ à l’aller, le retour doit rester sous 12,5 mΩ dans J pour le cas simulé sans émission. Voir les [risques F3](../253-interrupteur/AMDEC.csv).
 
 [H252](../252-budget-al1/README.md) écarte un élargissement isolé sur In2. Avec U151 à 175 mΩ et 20 mΩ par branche de nappe, la marge IO reste négative même dans la borne géométrique optimiste. Mesurer la nappe et la chute dans U151 avant tout changement.

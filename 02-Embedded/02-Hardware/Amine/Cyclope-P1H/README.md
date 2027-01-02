@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H254 · Courant de démarrage dans la bobine et les pistes LX](254-bobine/README.md)
+
 [H253 · Commutation de la caméra et courant inverse ALDO1](253-interrupteur/README.md)
 
 [H252 · Limite du cuivre AL1 à implantation fixe](252-budget-al1/README.md)
