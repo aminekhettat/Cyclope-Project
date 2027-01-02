@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H341](../341-usb/README.md) Écarts des trajets utiles de 5,796 et 7,576 mm. Mesurer les retours.
+
 [H344](../344-supervision/README.md) 48,74 mV de garde à U81 en PWM statique. Premier cycle et transitions à qualifier.
 
 [H343](../343-preuves/README.md) 37 injections détectées et 37 reprises vérifiées localement. CI distante non exécutée.

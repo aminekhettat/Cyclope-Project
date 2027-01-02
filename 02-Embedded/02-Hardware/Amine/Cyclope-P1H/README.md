@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H341 · USB et protection des données](341-usb/README.md)
+
 [H344 · Démarrage et supervision](344-supervision/README.md)
 
 [H343 · Contrôle des preuves de H333](343-preuves/README.md)
