@@ -1,0 +1,40 @@
+13410 75117 45
+optimiser.py:155: RuntimeWarning: Unrecognized options detected: {'threads'}. These will be passed to HiGHS verbatim.
+  sol=milp(cost,integrality=ints,bounds=Bounds(*zip(*bounds)),constraints=LinearConstraint(A,-np.inf,limit),options=dict(threads=1,time_limit=240,mip_rel_gap=.001))
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+Counter({500000: 214, 450000: 68, 400000: 36})
+Counter({'V33': 88, 'ESP_EN': 60, 'GND': 60, 'DOVDD': 35, 'RESETB': 35, 'RUN': 29, 'SCK': 28, 'AL2': 25, 'DVDD': 25, 'SIO_D': 25, 'PWDN': 22, 'Q2': 22, 'TS': 20, 'AL1': 19, 'EN_IO': 19, 'IRQ': 13, 'MCLK_ESP': 13, 'EN_CORE': 12, 'REQ_IO': 12, 'SIO_C': 12, 'BTN3': 11, 'MCLK': 11, 'VRTC': 10, 'ARM_N': 9, 'AVDD': 9, 'EN_A': 9, 'PG_MR': 9, 'REQ_A': 9, 'V33_EN': 9, 'VBUS': 9, 'VSYNC': 9, 'A_D1': 8, 'A_D7': 8, 'EN_SENSE': 8, 'REQ_D': 8, 'CC1': 7, 'HREF': 7, 'SDA': 7, 'ARM38': 6, 'A_D0': 6, 'A_D2': 6, 'A_VSYNC': 6, 'CHGLED': 5, 'PCLK': 5, 'PWROK': 5, 'ADC_IO': 4, 'A_HREF': 4, 'A_PCLK': 4, 'CLR2_N': 4, 'GATE_PWDN': 4, 'GPIO12': 4, 'VSYS': 4, 'GPIO44': 3, 'VIN_D': 3, 'A_D5': 2, 'A_D6': 2, 'CC2': 2, 'A_D3': 1, 'A_D4': 1, 'BTN2': 1, 'IO45_PD': 1, 'UART_TX': 1, 'VLOGIC': 1})
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+Violations trouvées 0
+Trouvé 0 éléments non connectés
+Trouvé 0 problèmes de parité de schématique
+Rapport DRC sauvegardé en test-reports/Projet.json
+Ouvertures 0 Parité 0
+Projet 0 96
+Counter()

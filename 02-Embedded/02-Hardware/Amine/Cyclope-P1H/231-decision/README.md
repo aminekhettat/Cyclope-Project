@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H304](../304-anneaux/README.md) conserve les 318 perçages. JLCPCB 72 et PCBWay 144.
+
 [H303](../303-j1/README.md) clôt les isolements cuivre communs. JLCPCB 100 et PCBWay 174.
 
 [H302](../302-batterie/README.md) résout les six isolements BAT sous U4. JLCPCB 106 et PCBWay 180.

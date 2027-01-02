@@ -1,0 +1,2495 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T07:01:31+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation des trous (règle 'PCBWay: Via to Trace' isolation 0.2540 mm; réel 0.2525 mm)",
+            "items": [
+                {
+                    "description": "Piste [USB_DM] sur F.Cu, long. 0.9500 mm",
+                    "pos": {
+                        "x": 103.85,
+                        "y": 78.95
+                    },
+                    "uuid": "0e364ebd-a893-438c-92c9-6ca6cb99fc74"
+                },
+                {
+                    "description": "Via [V33] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.652499,
+                        "y": 78.5325
+                    },
+                    "uuid": "2793094a-bd79-4098-9e49-6bb5e5682a22"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (règle 'PCBWay: Via to Trace' isolation 0.2540 mm; réel 0.2520 mm)",
+            "items": [
+                {
+                    "description": "Piste [ARM38] sur B.Cu, long. 1.0500 mm",
+                    "pos": {
+                        "x": 104.437,
+                        "y": 79.063
+                    },
+                    "uuid": "e064f3a3-bd09-42cc-a3d7-4fa6dd3fcee6"
+                },
+                {
+                    "description": "Via [SCK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.016,
+                        "y": 79.48
+                    },
+                    "uuid": "71a67727-bf68-4201-b04e-b96f99e43dd6"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (règle 'PCBWay: Via to Trace' isolation 0.2540 mm; réel 0.2520 mm)",
+            "items": [
+                {
+                    "description": "Piste [BAT] sur In2.Cu, long. 2.2740 mm",
+                    "pos": {
+                        "x": 111.967566,
+                        "y": 64.768068
+                    },
+                    "uuid": "50e4a52f-d716-412a-951a-6f3ce41a3fc2"
+                },
+                {
+                    "description": "Via [SCK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.68401,
+                        "y": 65.370065
+                    },
+                    "uuid": "133163bf-35c5-4e93-af59-88df1214b807"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (règle 'PCBWay: Via to Trace' isolation 0.2540 mm; réel 0.2534 mm)",
+            "items": [
+                {
+                    "description": "Piste [V33] sur In2.Cu, long. 0.4243 mm",
+                    "pos": {
+                        "x": 105.072999,
+                        "y": 80.05
+                    },
+                    "uuid": "de9fa2b4-2281-46e7-b7c7-63d5e20c68fa"
+                },
+                {
+                    "description": "Via [SCK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.016,
+                        "y": 79.48
+                    },
+                    "uuid": "71a67727-bf68-4201-b04e-b96f99e43dd6"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (règle 'PCBWay: Via to Trace' isolation 0.2540 mm; réel 0.2530 mm)",
+            "items": [
+                {
+                    "description": "Piste [DOVDD] sur F.Cu, long. 1.4219 mm",
+                    "pos": {
+                        "x": 115.17708,
+                        "y": 63.56502
+                    },
+                    "uuid": "dd439da9-7f20-42e8-bc56-2fecee1921c1"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.12,
+                        "y": 63.983
+                    },
+                    "uuid": "cf81f92d-5262-43cc-ab28-3ab0c351a8c3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Violation d'isolation des trous (règle 'PCBWay: Via to Trace' isolation 0.2540 mm; réel 0.2530 mm)",
+            "items": [
+                {
+                    "description": "Piste [VRTC] sur In2.Cu, long. 11.0429 mm",
+                    "pos": {
+                        "x": 109.63812,
+                        "y": 63.565
+                    },
+                    "uuid": "c92dd193-754c-44b4-abfa-d3e371b126f6"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.12,
+                        "y": 63.983
+                    },
+                    "uuid": "cf81f92d-5262-43cc-ab28-3ab0c351a8c3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [AL1] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.12498,
+                        "y": 64.29106
+                    },
+                    "uuid": "44dc7bf8-e47e-4195-aebe-c8069a07ee3d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [AL1] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.70401,
+                        "y": 71.680106
+                    },
+                    "uuid": "94eb5905-0c5d-4f43-b41d-58259690bb45"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [AL2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.3,
+                        "y": 69.595
+                    },
+                    "uuid": "15c9944c-88ad-4dd4-8740-670838dbee8d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [AL2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.316853,
+                        "y": 71.699418
+                    },
+                    "uuid": "8bc1aa83-714c-42a9-92ba-f6438bacfea2"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [ARM38] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.79603,
+                        "y": 80.06
+                    },
+                    "uuid": "41f1b0de-3035-4937-a0bb-fe88f1a0fff4"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [ARM38] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.05,
+                        "y": 81.07498
+                    },
+                    "uuid": "a58d32af-e2f8-417f-9e26-36cfa3b07fe5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [A_D0] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.47498,
+                        "y": 68.59002
+                    },
+                    "uuid": "2b7159a6-bb31-4b02-ace4-7b3aa63c0591"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [A_D6] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.4257,
+                        "y": 73.000138
+                    },
+                    "uuid": "31b65df5-debe-4ca9-8919-0b520745c870"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [A_D7] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.601338,
+                        "y": 71.962461
+                    },
+                    "uuid": "e0b1522d-f5a1-43ac-80f2-5e556e91a047"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [A_HREF] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.332859,
+                        "y": 78.034474
+                    },
+                    "uuid": "65225e87-219a-4c91-a714-e54036d0855f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [A_PCLK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.67002,
+                        "y": 79.294227
+                    },
+                    "uuid": "6987ccc5-13fc-474c-803d-189e6108a35f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [A_PCLK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.3757,
+                        "y": 74.233639
+                    },
+                    "uuid": "8aa9998a-0c3b-4d58-9fec-ad1b5651441d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [A_VSYNC] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.648372,
+                        "y": 78.59455
+                    },
+                    "uuid": "c9f0fe04-08be-42a2-91e7-f018545a0ed1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [BAT] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.225519,
+                        "y": 64.720097
+                    },
+                    "uuid": "32a474e7-8344-4cb9-b703-b00d11b8dd21"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [BOOT] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.646029,
+                        "y": 80.501029
+                    },
+                    "uuid": "2cb14636-d85d-4712-b92d-8e84c58581d1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [CC1] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.85,
+                        "y": 69.406
+                    },
+                    "uuid": "6a6338e7-5b56-4b61-9f28-8ec1a4de4931"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [CC1] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.049306,
+                        "y": 73.05
+                    },
+                    "uuid": "bbcffd32-652e-4645-9867-fe6fb3283ba4"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [CC2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.60502,
+                        "y": 66.892163
+                    },
+                    "uuid": "59a41747-47e6-448a-b6b4-4d7555f17344"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [CC2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.474904,
+                        "y": 66.004552
+                    },
+                    "uuid": "e8bc44ed-0516-442b-80e3-4f949d6933df"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [CHGLED] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.15,
+                        "y": 65.675
+                    },
+                    "uuid": "017c4234-1910-4457-91f8-09295ab4636a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [CHGLED] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.86,
+                        "y": 63.70402
+                    },
+                    "uuid": "52ef4360-3c25-4ffe-b8b4-34a4f788ed86"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [CHGLED] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.668727,
+                        "y": 63.72502
+                    },
+                    "uuid": "5bbfcdf4-caa3-4f7b-ba19-778c2f8caf4f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [CLR2_N] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.633067,
+                        "y": 80.653965
+                    },
+                    "uuid": "921d8c7c-0bad-4a25-9469-7d1fc417a54c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [CLR2_N] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.925,
+                        "y": 80.71888
+                    },
+                    "uuid": "a90bb2ea-af08-4f07-8725-d16001a6532d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [DOVDD] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.758,
+                        "y": 63.984038
+                    },
+                    "uuid": "0b20e7b7-f57d-4bb3-87c2-df1ca8235947"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [DOVDD] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.9681,
+                        "y": 74.04502
+                    },
+                    "uuid": "98f2c44a-e9e9-4c32-abf1-486172d5f170"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [DOVDD] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.90504,
+                        "y": 80.198502
+                    },
+                    "uuid": "d2487cfa-0cf9-44bf-9690-3e2bbfecfe9f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [DP] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 89.0,
+                        "y": 82.4
+                    },
+                    "uuid": "377bcf37-4273-424f-8276-dd8cade13abd"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [DVDD] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.643434,
+                        "y": 75.047155
+                    },
+                    "uuid": "0437e59f-e900-4524-8844-e02e187da99a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [EN_A] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.675201,
+                        "y": 77.49002
+                    },
+                    "uuid": "1fc05d6f-afc7-45a6-b052-5b9bb9868d5f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [EN_CORE] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.192678,
+                        "y": 81.016346
+                    },
+                    "uuid": "2349d944-565b-4b70-8356-14be45aed38f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [EN_SENSE] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 120.942949,
+                        "y": 67.205198
+                    },
+                    "uuid": "e131de31-9346-42ae-a74d-120bfacf2f10"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [ESP_EN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.743211,
+                        "y": 80.44581
+                    },
+                    "uuid": "47e11be8-7fb8-4f7e-b81b-973bcbfd96c0"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [ESP_EN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.305656,
+                        "y": 82.461039
+                    },
+                    "uuid": "64ba20fa-6635-481f-938b-5854676a77d4"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [ESP_EN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.912874,
+                        "y": 77.972257
+                    },
+                    "uuid": "6ed0a86c-be6e-4178-afd5-8217b513c5ee"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [ESP_EN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.650019,
+                        "y": 78.42996
+                    },
+                    "uuid": "b4fa49b1-5d6e-479f-9560-ee0781a34617"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.374981,
+                        "y": 77.517667
+                    },
+                    "uuid": "0219347b-7b18-477a-b3aa-09312b543ba5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.861344,
+                        "y": 64.548668
+                    },
+                    "uuid": "0c596dc3-1f8e-424b-9adb-214f11ce040c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.351349,
+                        "y": 80.279981
+                    },
+                    "uuid": "28f5d659-209b-4e37-9dc2-a2437124c5fb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.95998,
+                        "y": 76.001542
+                    },
+                    "uuid": "2f049c26-3880-40d4-859d-f903a81cadd2"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 122.864425,
+                        "y": 67.119999
+                    },
+                    "uuid": "3a0f62a1-5918-49e3-885a-99b8ab8cb5ac"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.3,
+                        "y": 77.5
+                    },
+                    "uuid": "4a2e1033-dacd-4289-9c2c-fdfca554d533"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.15998,
+                        "y": 81.07498
+                    },
+                    "uuid": "4c1dce6f-003c-428b-a815-bcc105d29fdb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.403909,
+                        "y": 72.811842
+                    },
+                    "uuid": "4c35e8cd-72b9-4390-90d7-d1288c18e710"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.968161,
+                        "y": 65.625071
+                    },
+                    "uuid": "50bd2ca8-3d94-4105-845d-fd2c3919cdd6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 109.2,
+                        "y": 70.9
+                    },
+                    "uuid": "58b28048-45da-4eb0-bb72-c90f4d21d530"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.93099,
+                        "y": 79.22644
+                    },
+                    "uuid": "5b7f7b86-bf03-4c66-bf9b-e5ed8b7c4ce5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.27498,
+                        "y": 65.88516
+                    },
+                    "uuid": "8e606687-f30e-47a4-9619-1bf8ab976b11"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.513375,
+                        "y": 81.05
+                    },
+                    "uuid": "936420f8-ceac-4da8-af9c-70b4bb04c27c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 120.48998,
+                        "y": 71.127067
+                    },
+                    "uuid": "bf20c720-b789-4200-9225-ff72bb5ba29f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.6,
+                        "y": 74.45
+                    },
+                    "uuid": "c0777ccd-297f-499e-9844-84f9327d1b48"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 70.846107
+                    },
+                    "uuid": "cb7213d5-f5be-4272-a8cf-60cf5fa02274"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.12,
+                        "y": 63.983
+                    },
+                    "uuid": "cf81f92d-5262-43cc-ab28-3ab0c351a8c3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.533996,
+                        "y": 67.577966
+                    },
+                    "uuid": "d15d8bb4-2fbc-43c4-b688-e002534c40b5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.608224,
+                        "y": 66.012123
+                    },
+                    "uuid": "e5fb8027-8a01-4052-bbb4-e2a80a51773d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 89.49,
+                        "y": 63.76498
+                    },
+                    "uuid": "fdf1fad0-7fe0-4e94-967a-53000b93819e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [HREF] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.104203,
+                        "y": 80.519846
+                    },
+                    "uuid": "7eb07a9e-1994-41a0-8841-42bc9a60ea76"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [HREF] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.14998,
+                        "y": 78.55909
+                    },
+                    "uuid": "ff200847-d065-4a1f-956a-1a3c51a633cc"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [IO45_PD] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.463759,
+                        "y": 81.013413
+                    },
+                    "uuid": "9b4d73a6-4a63-44e4-903c-5ed6a279ed47"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [MCLK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.373261,
+                        "y": 71.306071
+                    },
+                    "uuid": "6ca9b241-2494-4de9-bda7-5cea18175a7d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [MCLK_ESP] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.77277,
+                        "y": 77.81803
+                    },
+                    "uuid": "6e2da8eb-df5e-4537-af43-3ef33a145ab6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [MCLK_ESP] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.083405,
+                        "y": 70.77165
+                    },
+                    "uuid": "ff609e69-d935-4e92-95ba-438d9b95dfbd"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [PCLK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.990964,
+                        "y": 79.118279
+                    },
+                    "uuid": "20f61310-819d-4bac-b7b1-cd3545d563cd"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [PCLK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.18505999999999,
+                        "y": 79.556939
+                    },
+                    "uuid": "bc852b0c-2f84-45fb-a21a-ec3b157110ae"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [PWDN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.022117,
+                        "y": 65.935899
+                    },
+                    "uuid": "b0a261e4-e1e4-4635-98db-58a545794b30"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [PWROK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 121.843962,
+                        "y": 78.13495
+                    },
+                    "uuid": "1c96cd49-4b5f-407a-900a-6a906a9e2865"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [PWRON] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 119.554009,
+                        "y": 65.348948
+                    },
+                    "uuid": "07f4ce60-85a9-4afc-8336-2a83450f3d44"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [Q2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.48842,
+                        "y": 77.81901
+                    },
+                    "uuid": "9d22a2f5-e82a-44cd-8eea-9d5d292c1aa5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [REQ_A] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.05,
+                        "y": 79.220474
+                    },
+                    "uuid": "d4d34701-462c-431f-a1fe-e4ea5214cb40"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [REQ_D] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.49998,
+                        "y": 76.330389
+                    },
+                    "uuid": "d9df7a5a-998a-4cbc-b5b7-50ad84167fe8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [REQ_IO] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.169573,
+                        "y": 80.863543
+                    },
+                    "uuid": "7cb7dd0d-8a42-4cd7-944c-30b8d28ccc24"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [RESETB] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 85.75,
+                        "y": 73.7
+                    },
+                    "uuid": "d010f1b1-a616-440f-9024-435dc26a1467"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [RUN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.690692,
+                        "y": 80.657415
+                    },
+                    "uuid": "31157746-cf94-4d4f-9a63-a0dba56fc563"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [RUN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.78502,
+                        "y": 82.750001
+                    },
+                    "uuid": "38e9e010-7f07-4cbd-9e5a-0306d36ffe26"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [RUN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 81.071319,
+                        "y": 78.52498
+                    },
+                    "uuid": "56d7e38d-eff3-4459-838f-d0e13af00538"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [RUN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.1,
+                        "y": 77.5
+                    },
+                    "uuid": "61ed55f8-734f-4a84-ae9d-8851a696c4ef"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [RUN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 99.708434,
+                        "y": 76.619613
+                    },
+                    "uuid": "80646265-7c28-4aa9-82f2-d54f38674eba"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [SCK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.68401,
+                        "y": 65.370065
+                    },
+                    "uuid": "133163bf-35c5-4e93-af59-88df1214b807"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [SCK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.016,
+                        "y": 79.48
+                    },
+                    "uuid": "71a67727-bf68-4201-b04e-b96f99e43dd6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [SDA] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.724077,
+                        "y": 79.194213
+                    },
+                    "uuid": "4fb5ea80-345a-4613-85b1-cbbf94e4d6f8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [SDA] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.263,
+                        "y": 65.497
+                    },
+                    "uuid": "507ff7af-3038-47e3-8237-9fa3355ea1df"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [SDA] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.138216,
+                        "y": 80.954035
+                    },
+                    "uuid": "f309f7ac-b4e4-437d-be01-92b7d596e2a9"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [SIO_C] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.801,
+                        "y": 73.35
+                    },
+                    "uuid": "013d2d11-54be-42a1-acb3-d6ccfffdb3c1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [SIO_D] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.65145,
+                        "y": 73.198614
+                    },
+                    "uuid": "3d52973e-bc33-43bb-87d0-64948b298a36"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [TS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.69685,
+                        "y": 64.98942
+                    },
+                    "uuid": "65713831-e246-409c-867b-89f2525c2e35"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [TS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.92,
+                        "y": 64.436
+                    },
+                    "uuid": "81860f60-5416-44b4-9873-8c2b6731d4f5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [UART_TX] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.62498,
+                        "y": 73.14502
+                    },
+                    "uuid": "2788af6b-86ca-4a12-8b43-6bd7a9052659"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [USB_DM] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.348957,
+                        "y": 79.191152
+                    },
+                    "uuid": "3c22424b-1024-42da-8c50-c6a4bb104d22"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [USB_DM] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.375589,
+                        "y": 76.450743
+                    },
+                    "uuid": "7389e52e-9a46-454d-88df-33a0edff128a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [USB_DM] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.12628,
+                        "y": 78.099948
+                    },
+                    "uuid": "ba79bdec-19a6-4449-9b2d-63eecf160cda"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [USB_DP] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.649,
+                        "y": 72.95
+                    },
+                    "uuid": "0bc8cd83-985a-4ee0-84b8-b516f38b5493"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [USB_DP] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.514206,
+                        "y": 73.809462
+                    },
+                    "uuid": "3259933c-83ba-4ae5-bfb4-2ce4a1994b1f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [V33] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 85.45,
+                        "y": 82.749
+                    },
+                    "uuid": "0ff85bad-85ca-48dd-bdf8-bed19724e961"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [V33] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 94.553613,
+                        "y": 80.725065
+                    },
+                    "uuid": "1ba9260c-9104-4b91-b353-4e985f2c0da0"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [V33] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.652499,
+                        "y": 78.5325
+                    },
+                    "uuid": "2793094a-bd79-4098-9e49-6bb5e5682a22"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [V33] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.25,
+                        "y": 65.6312
+                    },
+                    "uuid": "a795f74d-365d-4549-a110-15aeeb734b39"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [V33] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 121.312067,
+                        "y": 67.79998
+                    },
+                    "uuid": "ddd2190b-e2c6-41b0-af8f-56f093004db5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [V33] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.9,
+                        "y": 80.376332
+                    },
+                    "uuid": "ec3fea29-701b-4185-b227-6261436e03cb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [VBUS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.145,
+                        "y": 65.497
+                    },
+                    "uuid": "2282fd0b-10bf-4a1a-b759-f78610d2e325"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [VBUS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 72.43498
+                    },
+                    "uuid": "61b4b795-aa2e-4e20-801c-f5346978e0a6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [VRTC] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 122.259273,
+                        "y": 67.165178
+                    },
+                    "uuid": "37860055-5715-46cf-81d3-61f5d672b2f0"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [VSYNC] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.667776,
+                        "y": 80.100514
+                    },
+                    "uuid": "82495b76-c477-48ba-b198-d102d2ce5979"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [VSYNC] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.12498,
+                        "y": 79.805344
+                    },
+                    "uuid": "8ab496a8-53f3-4f10-be01-cbdd0a7e536c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Largeur des anneaux (règle 'PCBWay: Via Annular Ring' largeur d'anneau min 0.1500 mm; réelle 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [VSYS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.982449,
+                        "y": 66.324981
+                    },
+                    "uuid": "b973f586-e6ef-4a2f-bbe5-01e0a8148281"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4131 mm)",
+            "items": [
+                {
+                    "description": "Via [AL2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.316853,
+                        "y": 71.699418
+                    },
+                    "uuid": "8bc1aa83-714c-42a9-92ba-f6438bacfea2"
+                },
+                {
+                    "description": "Via [AL1] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.70401,
+                        "y": 71.680106
+                    },
+                    "uuid": "94eb5905-0c5d-4f43-b41d-58259690bb45"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4159 mm)",
+            "items": [
+                {
+                    "description": "Via [ARM38] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.79603,
+                        "y": 80.06
+                    },
+                    "uuid": "41f1b0de-3035-4937-a0bb-fe88f1a0fff4"
+                },
+                {
+                    "description": "Via [CLR2_N] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.633067,
+                        "y": 80.653965
+                    },
+                    "uuid": "921d8c7c-0bad-4a25-9469-7d1fc417a54c"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4701 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.861344,
+                        "y": 64.548668
+                    },
+                    "uuid": "0c596dc3-1f8e-424b-9adb-214f11ce040c"
+                },
+                {
+                    "description": "Via [AVDD] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.362057,
+                        "y": 64.995581
+                    },
+                    "uuid": "3123f4fa-4ede-4a8b-a41c-4abf26a89a18"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4949 mm)",
+            "items": [
+                {
+                    "description": "Via [MCLK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.373261,
+                        "y": 71.306071
+                    },
+                    "uuid": "6ca9b241-2494-4de9-bda7-5cea18175a7d"
+                },
+                {
+                    "description": "Via [A_D7] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.601338,
+                        "y": 71.962461
+                    },
+                    "uuid": "e0b1522d-f5a1-43ac-80f2-5e556e91a047"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4918 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.79998,
+                        "y": 79.973722
+                    },
+                    "uuid": "075f0a9b-0af2-450f-86ec-80ab66ef7ee5"
+                },
+                {
+                    "description": "Via [A_PCLK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.67002,
+                        "y": 79.294227
+                    },
+                    "uuid": "6987ccc5-13fc-474c-803d-189e6108a35f"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4807 mm)",
+            "items": [
+                {
+                    "description": "Via [BAT] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.225519,
+                        "y": 64.720097
+                    },
+                    "uuid": "32a474e7-8344-4cb9-b703-b00d11b8dd21"
+                },
+                {
+                    "description": "Via [VSYS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.05302,
+                        "y": 65.37854
+                    },
+                    "uuid": "a501d12d-4de2-47d5-a1bb-e96046957b8b"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.3515 mm)",
+            "items": [
+                {
+                    "description": "Via [PWDN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.022117,
+                        "y": 65.935899
+                    },
+                    "uuid": "b0a261e4-e1e4-4635-98db-58a545794b30"
+                },
+                {
+                    "description": "Via [CC2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.474904,
+                        "y": 66.004552
+                    },
+                    "uuid": "e8bc44ed-0516-442b-80e3-4f949d6933df"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.3569 mm)",
+            "items": [
+                {
+                    "description": "Via [CHGLED] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.15,
+                        "y": 65.675
+                    },
+                    "uuid": "017c4234-1910-4457-91f8-09295ab4636a"
+                },
+                {
+                    "description": "Via [SCK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.68401,
+                        "y": 65.370065
+                    },
+                    "uuid": "133163bf-35c5-4e93-af59-88df1214b807"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4381 mm)",
+            "items": [
+                {
+                    "description": "Via [CHGLED] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.15,
+                        "y": 65.675
+                    },
+                    "uuid": "017c4234-1910-4457-91f8-09295ab4636a"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.608224,
+                        "y": 66.012123
+                    },
+                    "uuid": "e5fb8027-8a01-4052-bbb4-e2a80a51773d"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.3787 mm)",
+            "items": [
+                {
+                    "description": "Via [CLR2_N] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.633067,
+                        "y": 80.653965
+                    },
+                    "uuid": "921d8c7c-0bad-4a25-9469-7d1fc417a54c"
+                },
+                {
+                    "description": "Via [SDA] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.138216,
+                        "y": 80.954035
+                    },
+                    "uuid": "f309f7ac-b4e4-437d-be01-92b7d596e2a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4484 mm)",
+            "items": [
+                {
+                    "description": "Via [DM] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.03,
+                        "y": 81.21
+                    },
+                    "uuid": "158da5f4-1a2c-4c73-ac58-d4f721279616"
+                },
+                {
+                    "description": "Via [RUN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.690692,
+                        "y": 80.657415
+                    },
+                    "uuid": "31157746-cf94-4d4f-9a63-a0dba56fc563"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4778 mm)",
+            "items": [
+                {
+                    "description": "Via [EN_IO] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.999663,
+                        "y": 80.214665
+                    },
+                    "uuid": "15b8e62c-d6d5-4027-854e-67b1bc3d53b3"
+                },
+                {
+                    "description": "Via [VSYNC] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.667776,
+                        "y": 80.100514
+                    },
+                    "uuid": "82495b76-c477-48ba-b198-d102d2ce5979"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4516 mm)",
+            "items": [
+                {
+                    "description": "Via [EN_IO] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.999663,
+                        "y": 80.214665
+                    },
+                    "uuid": "15b8e62c-d6d5-4027-854e-67b1bc3d53b3"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.351349,
+                        "y": 80.279981
+                    },
+                    "uuid": "28f5d659-209b-4e37-9dc2-a2437124c5fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.3969 mm)",
+            "items": [
+                {
+                    "description": "Via [ESP_EN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.743211,
+                        "y": 80.44581
+                    },
+                    "uuid": "47e11be8-7fb8-4f7e-b81b-973bcbfd96c0"
+                },
+                {
+                    "description": "Via [REQ_IO] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.169573,
+                        "y": 80.863543
+                    },
+                    "uuid": "7cb7dd0d-8a42-4cd7-944c-30b8d28ccc24"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4433 mm)",
+            "items": [
+                {
+                    "description": "Via [ESP_EN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.743211,
+                        "y": 80.44581
+                    },
+                    "uuid": "47e11be8-7fb8-4f7e-b81b-973bcbfd96c0"
+                },
+                {
+                    "description": "Via [HREF] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.104203,
+                        "y": 80.519846
+                    },
+                    "uuid": "7eb07a9e-1994-41a0-8841-42bc9a60ea76"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.3955 mm)",
+            "items": [
+                {
+                    "description": "Via [RUN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.78502,
+                        "y": 82.750001
+                    },
+                    "uuid": "38e9e010-7f07-4cbd-9e5a-0306d36ffe26"
+                },
+                {
+                    "description": "Via [ESP_EN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.305656,
+                        "y": 82.461039
+                    },
+                    "uuid": "64ba20fa-6635-481f-938b-5854676a77d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4241 mm)",
+            "items": [
+                {
+                    "description": "Via [MCLK_ESP] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.77277,
+                        "y": 77.81803
+                    },
+                    "uuid": "6e2da8eb-df5e-4537-af43-3ef33a145ab6"
+                },
+                {
+                    "description": "Via [ESP_EN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.650019,
+                        "y": 78.42996
+                    },
+                    "uuid": "b4fa49b1-5d6e-479f-9560-ee0781a34617"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4120 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.95998,
+                        "y": 76.001542
+                    },
+                    "uuid": "2f049c26-3880-40d4-859d-f903a81cadd2"
+                },
+                {
+                    "description": "Via [USB_DM] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.375589,
+                        "y": 76.450743
+                    },
+                    "uuid": "7389e52e-9a46-454d-88df-33a0edff128a"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Pad Hole Clearance (Different Nets, inferred)' min 0.4995 mm; réel 0.4614 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.95998,
+                        "y": 76.001542
+                    },
+                    "uuid": "2f049c26-3880-40d4-859d-f903a81cadd2"
+                },
+                {
+                    "description": "Pad Non Métallisé de J1",
+                    "pos": {
+                        "x": 112.11,
+                        "y": 75.75
+                    },
+                    "uuid": "8c9d79f5-5268-4103-a0a8-e4d239b35e6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4068 mm)",
+            "items": [
+                {
+                    "description": "Via [VRTC] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 122.259273,
+                        "y": 67.165178
+                    },
+                    "uuid": "37860055-5715-46cf-81d3-61f5d672b2f0"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 122.864425,
+                        "y": 67.119999
+                    },
+                    "uuid": "3a0f62a1-5918-49e3-885a-99b8ab8cb5ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4338 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.403909,
+                        "y": 72.811842
+                    },
+                    "uuid": "4c35e8cd-72b9-4390-90d7-d1288c18e710"
+                },
+                {
+                    "description": "Via [USB_DM] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.797345,
+                        "y": 73.308686
+                    },
+                    "uuid": "bfc4ec29-c3b3-4b99-b877-0d17ed7f1485"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4477 mm)",
+            "items": [
+                {
+                    "description": "Via [PWRON] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 119.554009,
+                        "y": 65.348948
+                    },
+                    "uuid": "07f4ce60-85a9-4afc-8336-2a83450f3d44"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.968161,
+                        "y": 65.625071
+                    },
+                    "uuid": "50bd2ca8-3d94-4105-845d-fd2c3919cdd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4911 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.968161,
+                        "y": 65.625071
+                    },
+                    "uuid": "50bd2ca8-3d94-4105-845d-fd2c3919cdd6"
+                },
+                {
+                    "description": "Via [TS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.69685,
+                        "y": 64.98942
+                    },
+                    "uuid": "65713831-e246-409c-867b-89f2525c2e35"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.3831 mm)",
+            "items": [
+                {
+                    "description": "Via [USB_DM] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.348957,
+                        "y": 79.191152
+                    },
+                    "uuid": "3c22424b-1024-42da-8c50-c6a4bb104d22"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.93099,
+                        "y": 79.22644
+                    },
+                    "uuid": "5b7f7b86-bf03-4c66-bf9b-e5ed8b7c4ce5"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4919 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 95.654441,
+                        "y": 79.753196
+                    },
+                    "uuid": "ca3ba2b4-7bc2-4c2b-ab71-274fd929cc13"
+                },
+                {
+                    "description": "Via [MCLK_ESP] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.332379,
+                        "y": 79.61502
+                    },
+                    "uuid": "ecd9bb1d-bf95-4978-9642-9d6aa1f7b17f"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4465 mm)",
+            "items": [
+                {
+                    "description": "Via [SCK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.68401,
+                        "y": 65.370065
+                    },
+                    "uuid": "133163bf-35c5-4e93-af59-88df1214b807"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.608224,
+                        "y": 66.012123
+                    },
+                    "uuid": "e5fb8027-8a01-4052-bbb4-e2a80a51773d"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.3910 mm)",
+            "items": [
+                {
+                    "description": "Via [PWDN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.022117,
+                        "y": 65.935899
+                    },
+                    "uuid": "b0a261e4-e1e4-4635-98db-58a545794b30"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.608224,
+                        "y": 66.012123
+                    },
+                    "uuid": "e5fb8027-8a01-4052-bbb4-e2a80a51773d"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4052 mm)",
+            "items": [
+                {
+                    "description": "Via [HREF] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.104203,
+                        "y": 80.519846
+                    },
+                    "uuid": "7eb07a9e-1994-41a0-8841-42bc9a60ea76"
+                },
+                {
+                    "description": "Via [VSYNC] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.667776,
+                        "y": 80.100514
+                    },
+                    "uuid": "82495b76-c477-48ba-b198-d102d2ce5979"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.3814 mm)",
+            "items": [
+                {
+                    "description": "Via [PCLK] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.990964,
+                        "y": 79.118279
+                    },
+                    "uuid": "20f61310-819d-4bac-b7b1-cd3545d563cd"
+                },
+                {
+                    "description": "Via [HREF] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.14998,
+                        "y": 78.55909
+                    },
+                    "uuid": "ff200847-d065-4a1f-956a-1a3c51a633cc"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4886 mm)",
+            "items": [
+                {
+                    "description": "Via [Q2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.580217,
+                        "y": 77.680474
+                    },
+                    "uuid": "25e1f192-5ae1-476f-befd-b8adc9d6582d"
+                },
+                {
+                    "description": "Via [USB_DM] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.12628,
+                        "y": 78.099948
+                    },
+                    "uuid": "ba79bdec-19a6-4449-9b2d-63eecf160cda"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4505 mm)",
+            "items": [
+                {
+                    "description": "Via [RUN] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 99.708434,
+                        "y": 76.619613
+                    },
+                    "uuid": "80646265-7c28-4aa9-82f2-d54f38674eba"
+                },
+                {
+                    "description": "Via [Q2] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 99.746372,
+                        "y": 75.970247
+                    },
+                    "uuid": "d953597c-836c-42f0-a00e-c249eb0bb705"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4774 mm)",
+            "items": [
+                {
+                    "description": "Via [V33] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.46502,
+                        "y": 80.878874
+                    },
+                    "uuid": "b8d151c0-a4f6-4071-9efd-c0599886160d"
+                },
+                {
+                    "description": "Via [SDA] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.138216,
+                        "y": 80.954035
+                    },
+                    "uuid": "f309f7ac-b4e4-437d-be01-92b7d596e2a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Via Hole Clearance (Different Nets)' min 0.4995 mm; réel 0.4415 mm)",
+            "items": [
+                {
+                    "description": "Via [V33] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.652499,
+                        "y": 78.5325
+                    },
+                    "uuid": "2793094a-bd79-4098-9e49-6bb5e5682a22"
+                },
+                {
+                    "description": "Via [USB_DM] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.12628,
+                        "y": 78.099948
+                    },
+                    "uuid": "ba79bdec-19a6-4449-9b2d-63eecf160cda"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (règle 'PCBWay: Via Hole to Pad Hole Clearance (Different Nets, inferred)' min 0.4995 mm; réel 0.4614 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.95998,
+                        "y": 76.001542
+                    },
+                    "uuid": "2f049c26-3880-40d4-859d-f903a81cadd2"
+                },
+                {
+                    "description": "Pad Non Métallisé de J1",
+                    "pos": {
+                        "x": 112.11,
+                        "y": 75.75
+                    },
+                    "uuid": "8c9d79f5-5268-4103-a0a8-e4d239b35e6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        }
+    ]
+}

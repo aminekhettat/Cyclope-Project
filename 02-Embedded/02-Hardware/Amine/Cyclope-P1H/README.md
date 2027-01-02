@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H304 · Anneaux et obstacles](304-anneaux/README.md)
+
 [H303 · Isolement autour de J1](303-j1/README.md)
 
 [H302 · Passage batterie sous U4](302-batterie/README.md)
