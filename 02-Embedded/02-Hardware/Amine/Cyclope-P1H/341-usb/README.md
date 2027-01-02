@@ -1,0 +1,3 @@
+# H341 · USB de H333
+
+Comparer les quatre trajets au [banc H260](../260-usb/README.md). Le calcul suit les pistes utiles de J1 à U4 via R19 ou R20. Les deux sens d’insertion ont des embranchements différents. La projection utilise In1 GND sous F.Cu et In2 V33 sous B.Cu. Une surface V33 ne garantit pas la continuité d’un retour à la masse. Le rayon retiré de 0,352 mm autour des vias de signal est conservé pour la comparaison. Les impédances de ligne et les terminaisons du modèle sont imposées. La simulation modale de la self éventuelle ne modifie aucun composant. Reproduire sous garde CPU avec `bash recalcul.sh`.

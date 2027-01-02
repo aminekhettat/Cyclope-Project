@@ -1,0 +1,3 @@
+# H340 · Couplage entre U161 et l’alimentation caméra
+
+La méthode de [H249](../249-couplage-camera/README.md) est appliquée à H333. Les [retours](../335-boucles/README.md) et les [résistances](../334-cuivre/README.md) proviennent du même cuivre. Six ports, sept condensateurs et cinq liaisons sont couplés par une matrice d’inductances mutuelles. Le courant de référence du tampon d’horloge est périodique à 24 MHz. Le calcul jusqu’à la douzième harmonique ignore le continu et la dynamique de la source. Une excursion alternative crête à crête ne se soustrait pas directement de la marge continue. Le banc teste la sensibilité à la durée du front, à la capacité effective, à l’ESR et à l’ESL. Rejouer avec `bash recalcul.sh` après H334 et H335 sous garde CPU.
