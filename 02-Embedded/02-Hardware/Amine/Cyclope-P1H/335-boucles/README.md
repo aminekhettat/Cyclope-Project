@@ -1,0 +1,3 @@
+# H335 · Boucles d’alimentation et retours de H333
+
+Comparer les [boucles de H227](../233-boucles/README.md) et la [géométrie de H333](../333-angle/Correction/Cyclope.kicad_pcb) à excitation identique. Les 19 chemins comprennent les deux côtés du convertisseur et la bobine, les alimentations de la caméra, le tampon XCLK et la radio. L’inductance dépend de la distribution réelle du courant dans la masse. Le plus court chemin sur le cuivre et un rayon de filament imposé donnent une estimation. Le modèle ne remplace ni un solveur de champ ni les mesures sur prototype. Les résultats des 56 cas de partage intègrent les mêmes hypothèses de front que H233.
