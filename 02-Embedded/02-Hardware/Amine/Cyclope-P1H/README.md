@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H305 · Dégagement des vias et contrôle des passages locaux](305-passifs/README.md)
+
 [H304 · Anneaux et obstacles](304-anneaux/README.md)
 
 [H303 · Isolement autour de J1](303-j1/README.md)
