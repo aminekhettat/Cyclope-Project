@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H302](../302-batterie/README.md) résout les six isolements BAT sous U4. JLCPCB 106 et PCBWay 180.
+
 [H301](../301-traversants/README.md) maintient le zéro projet. JLCPCB 112 et PCBWay 192. Douze isolements communs restent à corriger.
 
 [H300](../300-profils/README.md) maintient le zéro projet. JLCPCB 114 et PCBWay 204. Contrôler le raccord de U601 en charge.
