@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H335 · Boucles de découplage de H333](335-boucles/README.md)
+
 [H336 · Alimentations caméra et acquittement SCCB](336-camera/README.md)
 
 [H334 · Courants et tensions de H333](334-cuivre/README.md)
