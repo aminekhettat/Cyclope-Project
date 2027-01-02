@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H293 · Jeux périphériques](293-jeux/README.md)
+
 [H292 · Carte, nomenclature et rapports KiCad](292-vrtc/README.md)
 
 [H291 · Contournement de D6 et contrôles](291-d6/README.md) · [H290 · Essai C110 rejeté](290-c110/README.md)

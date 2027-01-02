@@ -1,0 +1,12 @@
+13147 113234 315
+optimiser.py:125: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  sol=linprog(cost,A_ub=A,b_ub=[-y for _,y in eq],bounds=bounds,method='highs',options={'threads':1})
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+Counter({'ESP_EN': 15, 'RUN': 14, 'GND': 12, 'CHGLED': 11, 'CLR2_N': 11, 'GPIO12': 11, 'V33': 11, 'AL1': 10, 'AL2': 9, 'SDA': 9, 'IO45_PD': 6, 'SIO_D': 5, 'TS': 5, 'VSYS': 5, 'ARM38': 4, 'DOVDD': 4, 'GPIO13': 4, 'HREF': 4, 'ARM_N': 3, 'EN_CORE': 3, 'PWDN': 3, 'VRTC': 3})
+Violations trouvées 50
+Trouvé 0 éléments non connectés
+Trouvé 0 problèmes de parité de schématique
+Rapport DRC sauvegardé en test-reports/Projet.json
+Ouvertures 0 Parité 0
+Projet 50 96
+Counter({'clearance': 33, 'copper_edge_clearance': 17})
