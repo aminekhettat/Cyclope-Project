@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H244 · Correction de sérigraphie sur copie KiCad](244-contours/README.md)
+
 [H243 · Comptage indépendant des écarts de sérigraphie et de vias](243-plafonds/README.md)
 
 [H242 · Paliers AXP2101 et courant USB](242-charge/README.md)

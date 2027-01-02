@@ -5,7 +5,7 @@ def lire(name):
 for link in re.findall(r'\]\(([^)]+)\)',Path('README.md').read_text()):
  if not link.startswith('https://'):assert Path(link).exists(),link
 assert len(lire('Thermique'))==128 and len(lire('Masse'))==9
-assert len(lire('Registre'))==248 and sum(r['Fonction']=='F3' for r in lire('Registre'))==127
+assert len(lire('Registre'))==249 and sum(r['Fonction']=='F3' for r in lire('Registre'))==127
 assert len(lire('../175-nappe/Correspondance'))==24
 assert len(lire('../230-fabricabilite/Ecarts'))==96
 assert '2.70381474721' in Path('../229-coincidence/Pause.txt').read_text()
@@ -93,4 +93,11 @@ assert len(p)==sum(int(x['Paires_net']) for x in q) and sum(int(v['Signale']) fo
 t=lire('../243-plafonds/Traits')
 assert len(t)==sum(v['Nature']=='Texte' for v in p) and max(float(v['Ecart_poly_mm']) for v in t)<.0002
 assert {(v['Ref'],v['Pad']) for v in t if v['KiCad_mm'] and float(v['Ecart_trait_mm'])>.0003}=={('C93','U95.7'),('U3','U3.5'),('U151','U152.6')}
-print('Contrôles H230 à H243 terminés')
+assert len(lire('../244-contours/Affectations'))==79
+assert len(lire('../244-contours/Restes'))==176
+z=lire('../244-contours/Zones')
+assert len(z)==2 and all(float(v['Difference_mm2'])==0 for v in z)
+q=lire('../244-contours/test-reports/Contours/Profils')
+assert [int(r['Violations']) for r in q]==[96,943,709]
+assert all(r['Parite']==r['Ouverts']=='0' for r in q)
+print('Contrôles H230 à H244 terminés')
