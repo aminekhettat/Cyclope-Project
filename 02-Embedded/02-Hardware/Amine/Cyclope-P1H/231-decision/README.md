@@ -41,7 +41,7 @@ L’[ancienne maquette X5.5](../81-prise/README.md) à 105,5 × 30 × 17 mm dép
 
 ## Dossier de reprise
 
-Le [registre](Registre.csv) consolide 247 observations historiques ouvertes dont 127 F3, avec recouvrements entre variantes. Les priorités d’arbitrage portent sur la surveillance aval et la tenue du cœur. Les données fournisseur et pesées manquent avant de pouvoir statuer sur la nappe et le plafond de masse. Ne pas lancer une nouvelle série de variantes sans élément discriminant.
+Le [registre](Registre.csv) consolide 248 observations historiques ouvertes dont 127 F3, avec recouvrements entre variantes. Les priorités d’arbitrage portent sur la surveillance aval et la tenue du cœur. Les données fournisseur et pesées manquent avant de pouvoir statuer sur la nappe et le plafond de masse. Ne pas lancer une nouvelle série de variantes sans élément discriminant.
 
 Sous jetable.py à priorité basse, utiliser `python3 cpu.py budgets python3 budgets.py`, `python3 cpu.py registre python3 registre.py` puis `python3 cpu.py controle python3 controle.py`. [Journal CPU](ChargeCPU.csv). Le calcul [Masse H175](../175-nappe/README.md) n’a pas finalisé son journal à la rédaction. Conserver ses traces et ne pas l’interrompre sans l’autorisation demandée.
 
@@ -64,3 +64,7 @@ Le [banc de cadence](../241-images/README.md) isole le délai logiciel ajouté a
 ### H242 · Charge seule
 
 La [sélection des paliers](../242-charge/README.md) conserve 200 mA et 175 mA comme candidats d’essai sur port autorisé à 500 mA. Le courant de calcul de 320 mA ne correspond à aucun code de charge. En activité, la suspension de charge seule peut encore laisser une demande de 501,5 mA au connecteur. La qualification de l’entrée avant firmware et la terminaison du pack restent ouvertes.
+
+### H243 · Lecture des rapports de fabrication
+
+Le [contrôle de toutes les paires](../243-plafonds/README.md) retrouve 471 couples sous le seuil sérigraphie–pastille sur H227, dont 362 sur les dessins d’empreintes et 109 sur les textes. Les deux profils en signalent chacun 199. Les fichiers natifs de H238 restent inchangés. Pour la future correction des contours et des références, utiliser la liste géométrique complète.

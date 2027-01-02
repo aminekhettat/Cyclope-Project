@@ -5,7 +5,7 @@ def lire(name):
 for link in re.findall(r'\]\(([^)]+)\)',Path('README.md').read_text()):
  if not link.startswith('https://'):assert Path(link).exists(),link
 assert len(lire('Thermique'))==128 and len(lire('Masse'))==9
-assert len(lire('Registre'))==247 and sum(r['Fonction']=='F3' for r in lire('Registre'))==127
+assert len(lire('Registre'))==248 and sum(r['Fonction']=='F3' for r in lire('Registre'))==127
 assert len(lire('../175-nappe/Correspondance'))==24
 assert len(lire('../230-fabricabilite/Ecarts'))==96
 assert '2.70381474721' in Path('../229-coincidence/Pause.txt').read_text()
@@ -85,4 +85,12 @@ assert len(q)==24 and {(v['Fab'],v['Mode'],v['Consigne_mA']) for v in q if v['Mo
 assert len(lire('../242-charge/Courants'))==216 and len(lire('../242-charge/Tensions'))==2160
 for v in lire('../242-charge/Suspension'):
  if float(v['Plafond_AXP_A'])==.5:assert float(v['Marge500_A'])<0
-print('Contrôles H230 à H242 terminés')
+q=lire('../243-plafonds/Synthese')
+assert len(q)==16 and all(int(v['Paires_net'])==(473 if v['Carte'] in ('H237-B','H237-D') else 471) and int(v['Dessins'])==362 and int(v['Proches_seuil'])==0 for v in q)
+assert len(lire('../243-plafonds/Ecarts'))==8
+p=lire('../243-plafonds/Mesures')
+assert len(p)==sum(int(x['Paires_net']) for x in q) and sum(int(v['Signale']) for v in p)==3184
+t=lire('../243-plafonds/Traits')
+assert len(t)==sum(v['Nature']=='Texte' for v in p) and max(float(v['Ecart_poly_mm']) for v in t)<.0002
+assert {(v['Ref'],v['Pad']) for v in t if v['KiCad_mm'] and float(v['Ecart_trait_mm'])>.0003}=={('C93','U95.7'),('U3','U3.5'),('U151','U152.6')}
+print('Contrôles H230 à H243 terminés')
