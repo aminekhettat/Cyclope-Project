@@ -1,6 +1,6 @@
 # H254 · Courant de démarrage de L1 et des pistes LX1 et LX2
 
-**Le pic H07 de 2,015 A ne couvre pas ce démarrage.** La [trace du témoin Direct](Trace-300-360.csv) montre déjà 2,440 A à 359,491 µs. La fenêtre analysée se termine à 360 µs. Le démarrage continue, la tension locale atteint seulement 1,70 V et le signal PG est encore bas. La valeur de 2,440 A est un minimum pour le maximum de ce calcul, sans portée de limite matérielle. Ce témoin omet les inductances locales des banques de condensateurs. Voir les [conditions H250](../250-temoin-u3/README.md).
+**La crête H07 de 2,015 A ne couvre pas ce démarrage.** La [première fenêtre](Trace-300-360.csv) puis la [seconde](Trace-360-390.csv) portent la crête à 2,506 A à 363,139 µs. À 390 µs, la sortie atteint 2,844 V et PG reste bas. Le maximum est provisoire. Le [témoin Direct](../250-temoin-u3/README.md) omet les inductances locales des banques de condensateurs. Voir aussi la [chute de SYS](../255-source/README.md).
 
 ## Résultats provisoires
 
@@ -11,6 +11,10 @@
 | 310–320 | 0,809 | 0,848 | 1,379 |
 | 320–340 | 1,105 | 1,156 | 1,927 |
 | 340–360 | 1,648 | 1,696 | 2,440 |
+| 360–390 | 1,469 | 1,529 | 2,506 |
+| 300–390 | 1,203 | 1,343 | 2,506 |
+
+Sur 300 à 390 µs, les 45 dépassements de la référence H07 cumulent 8,102 µs. Le plus long atteint 369 ns. La chute crête des pistes LX atteint 12,37 mV et leurs pertes cumulées 0,802 µJ contre 6,497 µJ dans la résistance de L1.
 
 [Durées calculées](Durees.csv). Sur 300 à 360 µs, 29 passages au-dessus de 2,0154385 A totalisent 3,953 µs. Le plus long atteint 280 ns. Trois intervalles au-dessus de 2,4 A totalisent environ 49 ns. Le pas maximal sur la fenêtre atteint 25 ns et les données LTspice sont compressées. Les durées les plus courtes demandent un contrôle à pas fin sans compression. Le taux de présence de 6,59 % au-dessus de l’ancien pic se rapporte seulement à la fenêtre et ne donne pas une cadence de redémarrage du produit.
 

@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H255 · Appel sur SYS avant autorisation caméra](255-source/README.md)
+
 [H254 · Courant de démarrage dans la bobine et les pistes LX](254-bobine/README.md)
 
 [H253 · Commutation de la caméra et courant inverse ALDO1](253-interrupteur/README.md)

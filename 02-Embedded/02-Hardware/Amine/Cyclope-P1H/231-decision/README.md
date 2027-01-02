@@ -1,6 +1,6 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
-[H254](../254-bobine/README.md) relève déjà 2,440 A sur L1 dans le témoin Direct avant 360 µs. La crête de H07 ne couvre plus tous les scénarios. Vérifier la saturation et les pertes après la rampe complète.
+[H254](../254-bobine/README.md) et [H255](../255-source/README.md) distinguent la crête de 2,506 A dans L1 des 1,521 A en amont de U3. SYS estimé atteint 3,183 V avant PG dans le témoin Direct. Maintenir la caméra inhibée et vérifier la reprise après stabilisation.
 
 [H253](../253-interrupteur/README.md) conserve U151. Les 24 cas LTspice séparent le courant dans le canal et le retour de C151 côté ALDO1. La limite admissible de la source reste à obtenir. À 31 mΩ de canal et 20 mΩ à l’aller, le retour doit rester sous 12,5 mΩ dans J pour le cas simulé sans émission. Voir les [risques F3](../253-interrupteur/AMDEC.csv).
 
