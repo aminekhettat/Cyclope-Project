@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H347](../347-maturite/README.md) Zéro écart de dessin projet et JLCPCB. Blocages de sécurité, mécanique et thermique ouverts.
+
 [H346](../346-protections/README.md) Détrompage physique et reprise après surtension à démontrer.
 
 [H345](../345-contact/README.md) Marge thermique négative à 35 °C.
