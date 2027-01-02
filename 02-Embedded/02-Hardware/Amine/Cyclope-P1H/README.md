@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H327 · TS au droit de SW1](327-sonde/README.md)
+
 [H326 · Retour de C26 et perçage VBUS](326-retour/README.md)
 
 [H325 · Horloge de la caméra avant translation](325-mclk/README.md)
