@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H245 · Décision CEM](../245-cem/README.md) conserve H227. Le gain simulé de C22 reste à vérifier. La variante à six substitutions dégrade le délai de décharge des trois rails caméra. Aucun filtre supplémentaire retenu.
+
 **Conserver [H227 Liaisons](../227-sda/Liaisons/Cyclope.kicad_pro) et instruire en priorité le procédé JLCPCB. Gel et fabrication refusés à ce stade.** Aucun changement de composant, de piste ou de schéma. L’ESP32-S3-WROOM-1-N16R8, l’AXP2101 et le TPS63802 restent les références. Origine du bilan électrique [H228](../228-bilan/README.md).
 
 ## Décision actualisée après H238
