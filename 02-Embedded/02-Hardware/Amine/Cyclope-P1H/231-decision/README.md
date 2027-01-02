@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H340](../340-horloge/README.md) Excursion modélisée de 49 mV à J2 contre 26 mV sur H227 à front identique.
+
 [H339](../339-sequence/README.md) L’ADC amont reste à 1,400 V avec U151 ouvert. La décharge peut dépasser 2 ms.
 
 [H338](../338-ensemble/README.md) 51,061 à 51,603 g aux bornes hautes avec kit compact et pack de 23 g.
