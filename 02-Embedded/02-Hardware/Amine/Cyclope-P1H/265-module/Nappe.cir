@@ -1,0 +1,100 @@
+* H265 gain differentiel conditionnel entre J2 et le module
+Vac j2 0 AC 1
+.ac lin 3 1.440000meg 1.480000meg
+Lf0 j2 m0 10.0n Rser=0.023537
+Lc0 m0 c0 0.25n Rser=.02
+Cm0 c0 0 100.0n
+.meas AC nappe0 FIND V(m0) AT=1.460000Meg
+Lf1 j2 m1 10.0n Rser=0.023537
+Lc1 m1 c1 0.5n Rser=.02
+Cm1 c1 0 100.0n
+.meas AC nappe1 FIND V(m1) AT=1.460000Meg
+Lf2 j2 m2 10.0n Rser=0.023537
+Lc2 m2 c2 1.0n Rser=.02
+Cm2 c2 0 100.0n
+.meas AC nappe2 FIND V(m2) AT=1.460000Meg
+Lf3 j2 m3 10.0n Rser=0.023537
+Lc3 m3 c3 0.25n Rser=.02
+Cm3 c3 0 1000.0n
+.meas AC nappe3 FIND V(m3) AT=1.460000Meg
+Lf4 j2 m4 10.0n Rser=0.023537
+Lc4 m4 c4 0.5n Rser=.02
+Cm4 c4 0 1000.0n
+.meas AC nappe4 FIND V(m4) AT=1.460000Meg
+Lf5 j2 m5 10.0n Rser=0.023537
+Lc5 m5 c5 1.0n Rser=.02
+Cm5 c5 0 1000.0n
+.meas AC nappe5 FIND V(m5) AT=1.460000Meg
+Lf6 j2 m6 50.0n Rser=0.023537
+Lc6 m6 c6 0.25n Rser=.02
+Cm6 c6 0 100.0n
+.meas AC nappe6 FIND V(m6) AT=1.460000Meg
+Lf7 j2 m7 50.0n Rser=0.023537
+Lc7 m7 c7 0.5n Rser=.02
+Cm7 c7 0 100.0n
+.meas AC nappe7 FIND V(m7) AT=1.460000Meg
+Lf8 j2 m8 50.0n Rser=0.023537
+Lc8 m8 c8 1.0n Rser=.02
+Cm8 c8 0 100.0n
+.meas AC nappe8 FIND V(m8) AT=1.460000Meg
+Lf9 j2 m9 50.0n Rser=0.023537
+Lc9 m9 c9 0.25n Rser=.02
+Cm9 c9 0 1000.0n
+.meas AC nappe9 FIND V(m9) AT=1.460000Meg
+Lf10 j2 m10 50.0n Rser=0.023537
+Lc10 m10 c10 0.5n Rser=.02
+Cm10 c10 0 1000.0n
+.meas AC nappe10 FIND V(m10) AT=1.460000Meg
+Lf11 j2 m11 50.0n Rser=0.023537
+Lc11 m11 c11 1.0n Rser=.02
+Cm11 c11 0 1000.0n
+.meas AC nappe11 FIND V(m11) AT=1.460000Meg
+Lf12 j2 m12 10.0n Rser=0.047074
+Lc12 m12 c12 0.25n Rser=.02
+Cm12 c12 0 100.0n
+.meas AC nappe12 FIND V(m12) AT=1.460000Meg
+Lf13 j2 m13 10.0n Rser=0.047074
+Lc13 m13 c13 0.5n Rser=.02
+Cm13 c13 0 100.0n
+.meas AC nappe13 FIND V(m13) AT=1.460000Meg
+Lf14 j2 m14 10.0n Rser=0.047074
+Lc14 m14 c14 1.0n Rser=.02
+Cm14 c14 0 100.0n
+.meas AC nappe14 FIND V(m14) AT=1.460000Meg
+Lf15 j2 m15 10.0n Rser=0.047074
+Lc15 m15 c15 0.25n Rser=.02
+Cm15 c15 0 1000.0n
+.meas AC nappe15 FIND V(m15) AT=1.460000Meg
+Lf16 j2 m16 10.0n Rser=0.047074
+Lc16 m16 c16 0.5n Rser=.02
+Cm16 c16 0 1000.0n
+.meas AC nappe16 FIND V(m16) AT=1.460000Meg
+Lf17 j2 m17 10.0n Rser=0.047074
+Lc17 m17 c17 1.0n Rser=.02
+Cm17 c17 0 1000.0n
+.meas AC nappe17 FIND V(m17) AT=1.460000Meg
+Lf18 j2 m18 50.0n Rser=0.047074
+Lc18 m18 c18 0.25n Rser=.02
+Cm18 c18 0 100.0n
+.meas AC nappe18 FIND V(m18) AT=1.460000Meg
+Lf19 j2 m19 50.0n Rser=0.047074
+Lc19 m19 c19 0.5n Rser=.02
+Cm19 c19 0 100.0n
+.meas AC nappe19 FIND V(m19) AT=1.460000Meg
+Lf20 j2 m20 50.0n Rser=0.047074
+Lc20 m20 c20 1.0n Rser=.02
+Cm20 c20 0 100.0n
+.meas AC nappe20 FIND V(m20) AT=1.460000Meg
+Lf21 j2 m21 50.0n Rser=0.047074
+Lc21 m21 c21 0.25n Rser=.02
+Cm21 c21 0 1000.0n
+.meas AC nappe21 FIND V(m21) AT=1.460000Meg
+Lf22 j2 m22 50.0n Rser=0.047074
+Lc22 m22 c22 0.5n Rser=.02
+Cm22 c22 0 1000.0n
+.meas AC nappe22 FIND V(m22) AT=1.460000Meg
+Lf23 j2 m23 50.0n Rser=0.047074
+Lc23 m23 c23 1.0n Rser=.02
+Cm23 c23 0 1000.0n
+.meas AC nappe23 FIND V(m23) AT=1.460000Meg
+.end

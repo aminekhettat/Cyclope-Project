@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H265](../265-module/README.md) identifie un gain de nappe possible de 2,36 à 1,46 MHz. Le niveau réellement transmis de U3 vers J2 reste inconnu. Conserver C19.
+
 [H264](../264-cadence/README.md) estime à 68,68 mV le gain sur le seuil batterie en séparant les deux phases sous hypothèse de repos complet de la caméra en émission. Le déficit IO demeure sur H227.
 
 [H236 · Trace intégrale](../236-marge-io/README.md) confirme le déficit IO de 4,083 mV à capacité nominale sans émission en J. La moyenne sur les cinq dernières microsecondes reste 3,903 mV sous la garde.
