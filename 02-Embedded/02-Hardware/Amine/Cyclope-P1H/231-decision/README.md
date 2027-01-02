@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H303](../303-j1/README.md) clôt les isolements cuivre communs. JLCPCB 100 et PCBWay 174.
+
 [H302](../302-batterie/README.md) résout les six isolements BAT sous U4. JLCPCB 106 et PCBWay 180.
 
 [H301](../301-traversants/README.md) maintient le zéro projet. JLCPCB 112 et PCBWay 192. Douze isolements communs restent à corriger.
