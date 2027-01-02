@@ -12,3 +12,11 @@
 Seul Direct est lancé sur 800 µs à ce stade. Le contraste à 310 µs motive les [deux essais courts H251](../251-amorcage/README.md) pour départager les réseaux. Si Direct échoue également, vérifier les écarts avec H07 avant tout classement. Le retrait des inductances représente un témoin mathématique. Il n’autorise ni la suppression des condensateurs ni l’acceptation d’une tension calculée sur la carte.
 
 Sous jetable.py à priorité basse, python3 cpu.py banc python3 temoin.py reconstruit les circuits et contrôle leurs invariants. Utiliser python3 lancer.py Direct pour le témoin. Examiner le journal et les mesures de démarrage avant de comparer la réponse à la charge. L’absence de tension nominale invalide la comparaison des échelons dans ce modèle à charge limitée.
+
+## Résultat intermédiaire de Direct au premier palier
+
+Le [journal de démarrage extrait](../248-commutation/Direct-demarrage.csv) et les [franchissements](../257-reset/Montee.csv) situent PG à 2 V vers 440,835 µs après le début du banc. Crête locale de 3,442 V et crête WROOM de 3,437 V. Sur 480 à 500 µs, les deux ports restent autour de 3,436 V à vide. Le modèle maintient une tension supérieure à la consigne nominale pendant cette phase. Le premier [palier](../248-commutation/Direct-paliers.csv) de 555 à 599,9 µs impose la totalité des 195 mA demandés, avec 3,230 V minimum au WROOM et 3,242 V à U3. L’écart entre extrema au WROOM sur ce palier atteint 184 mV en incluant la réponse à la mise en charge. La mesure d’ondulation établie reste à faire séparément.
+
+Entre 300 et 550 µs, [L1](../254-bobine/Courants.csv) atteint 2,506 A avec 0,886 A efficaces. La résistance de bobine dissipe 7,845 µJ et les pistes LX 0,968 µJ. La [source](../255-source/Energie.csv) fournit 289,301 µJ, dont 272,783 µJ transmis à VIN. La branche avant U3 atteint 1,521 A, dépasse le scénario H232 durant 63,219 µs au total et reste sous 3,20 V sur SYS estimé durant 9,235 µs. Les deux pics de courant surviennent à des instants distincts.
+
+Le PG de ce modèle ne représente pas la libération de ESP_EN détaillée en [H257](../257-reset/README.md). La mise en charge à 550 µs est une sollicitation indépendante. Attendre la fin de la charge à 475 mA, le relâchement et le contrôle de tous les résultats du témoin avant d’admettre les circuits H256.
