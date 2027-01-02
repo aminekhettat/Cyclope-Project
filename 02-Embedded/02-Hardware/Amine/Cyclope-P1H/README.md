@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H262 · Tenue de la pointe caméra et vérification LTspice](262-pointe/README.md)
+
 [H261 · Comparaison électrique H155 et H227, douze cartes et décision](261-bilan/README.md)
 
 [H260 · Paire USB-C, retours et conversion entre modes](260-usb/README.md)

@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H262](../262-pointe/README.md) limite à 0,378 µs la tenue calculée au-dessus de 2,700 V pour 100 mA en J avec U151 à 175 mΩ et aval idéal de 1,6 µF. La pointe et sa durée restent à mesurer.
+
 [H261](../261-bilan/README.md) compare les douze cartes et actualise le registre AMDEC. La résistance AL1 baisse de 19,6 % de H155 à H227 en J. Le déficit IO demeure.
 
 [H260](../260-usb/README.md) identifie un écart de trajet USB de 5,43 à 7,21 mm selon le sens. Conserver les protections et mesurer les retours avant toute self. Le modèle à retour dégradé donne jusqu’à +3,69 dB de conversion à 100 MHz sous 45 Ω.

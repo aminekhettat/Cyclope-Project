@@ -1,0 +1,121 @@
+* H262 AL1 100 mA, retour et condensateurs ideaux
+Vref ref 0 2.716
+.options reltol=1e-7 plotwinsize=0
+Ra0 ref o0 0.24665040100960126
+Ca0 o0 0 1u
+Co0 o0 0 1.6u
+I0 o0 0 PWL(0 0 1u 0 1.0001u 100m)
+.save V(o0)
+.meas tran volt0t0 FIND V(o0) AT=1.10005u
+.meas tran volt0t1 FIND V(o0) AT=2.00005u
+.meas tran volt0t2 FIND V(o0) AT=6.00005u
+.meas tran volt0t3 FIND V(o0) AT=101.00005u
+Ra1 ref o1 0.24665040100960126
+Ca1 o1 0 1u
+Co1 o1 0 2.5u
+I1 o1 0 PWL(0 0 1u 0 1.0001u 100m)
+.save V(o1)
+.meas tran volt1t0 FIND V(o1) AT=1.10005u
+.meas tran volt1t1 FIND V(o1) AT=2.00005u
+.meas tran volt1t2 FIND V(o1) AT=6.00005u
+.meas tran volt1t3 FIND V(o1) AT=101.00005u
+Ra2 ref a2 0.24665040100960126
+Rs2 a2 o2 0.031
+Ca2 a2 0 1u
+Co2 o2 0 1.6u
+I2 o2 0 PWL(0 0 1u 0 1.0001u 100m)
+.save V(o2)
+.meas tran volt2t0 FIND V(o2) AT=1.10005u
+.meas tran volt2t1 FIND V(o2) AT=2.00005u
+.meas tran volt2t2 FIND V(o2) AT=6.00005u
+.meas tran volt2t3 FIND V(o2) AT=101.00005u
+Ra3 ref a3 0.24665040100960126
+Rs3 a3 o3 0.031
+Ca3 a3 0 1u
+Co3 o3 0 2.5u
+I3 o3 0 PWL(0 0 1u 0 1.0001u 100m)
+.save V(o3)
+.meas tran volt3t0 FIND V(o3) AT=1.10005u
+.meas tran volt3t1 FIND V(o3) AT=2.00005u
+.meas tran volt3t2 FIND V(o3) AT=6.00005u
+.meas tran volt3t3 FIND V(o3) AT=101.00005u
+Ra4 ref a4 0.24665040100960126
+Rs4 a4 o4 0.175
+Ca4 a4 0 1u
+Co4 o4 0 1.6u
+I4 o4 0 PWL(0 0 1u 0 1.0001u 100m)
+.save V(o4)
+.meas tran volt4t0 FIND V(o4) AT=1.10005u
+.meas tran volt4t1 FIND V(o4) AT=2.00005u
+.meas tran volt4t2 FIND V(o4) AT=6.00005u
+.meas tran volt4t3 FIND V(o4) AT=101.00005u
+Ra5 ref a5 0.24665040100960126
+Rs5 a5 o5 0.175
+Ca5 a5 0 1u
+Co5 o5 0 2.5u
+I5 o5 0 PWL(0 0 1u 0 1.0001u 100m)
+.save V(o5)
+.meas tran volt5t0 FIND V(o5) AT=1.10005u
+.meas tran volt5t1 FIND V(o5) AT=2.00005u
+.meas tran volt5t2 FIND V(o5) AT=6.00005u
+.meas tran volt5t3 FIND V(o5) AT=101.00005u
+Ra6 ref o6 0.14978860929095242
+Ca6 o6 0 1u
+Co6 o6 0 1.6u
+I6 o6 0 PWL(0 0 1u 0 1.0001u 100m)
+.save V(o6)
+.meas tran volt6t0 FIND V(o6) AT=1.10005u
+.meas tran volt6t1 FIND V(o6) AT=2.00005u
+.meas tran volt6t2 FIND V(o6) AT=6.00005u
+.meas tran volt6t3 FIND V(o6) AT=101.00005u
+Ra7 ref o7 0.14978860929095242
+Ca7 o7 0 1u
+Co7 o7 0 2.5u
+I7 o7 0 PWL(0 0 1u 0 1.0001u 100m)
+.save V(o7)
+.meas tran volt7t0 FIND V(o7) AT=1.10005u
+.meas tran volt7t1 FIND V(o7) AT=2.00005u
+.meas tran volt7t2 FIND V(o7) AT=6.00005u
+.meas tran volt7t3 FIND V(o7) AT=101.00005u
+Ra8 ref a8 0.14978860929095242
+Rs8 a8 o8 0.031
+Ca8 a8 0 1u
+Co8 o8 0 1.6u
+I8 o8 0 PWL(0 0 1u 0 1.0001u 100m)
+.save V(o8)
+.meas tran volt8t0 FIND V(o8) AT=1.10005u
+.meas tran volt8t1 FIND V(o8) AT=2.00005u
+.meas tran volt8t2 FIND V(o8) AT=6.00005u
+.meas tran volt8t3 FIND V(o8) AT=101.00005u
+Ra9 ref a9 0.14978860929095242
+Rs9 a9 o9 0.031
+Ca9 a9 0 1u
+Co9 o9 0 2.5u
+I9 o9 0 PWL(0 0 1u 0 1.0001u 100m)
+.save V(o9)
+.meas tran volt9t0 FIND V(o9) AT=1.10005u
+.meas tran volt9t1 FIND V(o9) AT=2.00005u
+.meas tran volt9t2 FIND V(o9) AT=6.00005u
+.meas tran volt9t3 FIND V(o9) AT=101.00005u
+Ra10 ref a10 0.14978860929095242
+Rs10 a10 o10 0.175
+Ca10 a10 0 1u
+Co10 o10 0 1.6u
+I10 o10 0 PWL(0 0 1u 0 1.0001u 100m)
+.save V(o10)
+.meas tran volt10t0 FIND V(o10) AT=1.10005u
+.meas tran volt10t1 FIND V(o10) AT=2.00005u
+.meas tran volt10t2 FIND V(o10) AT=6.00005u
+.meas tran volt10t3 FIND V(o10) AT=101.00005u
+Ra11 ref a11 0.14978860929095242
+Rs11 a11 o11 0.175
+Ca11 a11 0 1u
+Co11 o11 0 2.5u
+I11 o11 0 PWL(0 0 1u 0 1.0001u 100m)
+.save V(o11)
+.meas tran volt11t0 FIND V(o11) AT=1.10005u
+.meas tran volt11t1 FIND V(o11) AT=2.00005u
+.meas tran volt11t2 FIND V(o11) AT=6.00005u
+.meas tran volt11t3 FIND V(o11) AT=101.00005u
+.tran 0 101.1u 0 8n
+.end
