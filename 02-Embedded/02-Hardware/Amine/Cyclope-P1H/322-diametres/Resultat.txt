@@ -1,0 +1,15 @@
+15767 74463 0
+optimiser.py:169: RuntimeWarning: Unrecognized options detected: {'threads'}. These will be passed to HiGHS verbatim.
+  sol=milp(cost,integrality=ints,bounds=Bounds(*zip(*bounds)),constraints=LinearConstraint(A*1000,-np.inf,limit*1000),options=dict(threads=1,time_limit=80,mip_rel_gap=.001))
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+Counter({500000: 223, 450000: 81, 400000: 14})
+Counter({'PCLK': 11, 'HREF': 5, 'USB_DM': 5, 'VSYNC': 5, 'DOVDD': 4, 'USB_DP': 4, 'EN_A': 3, 'EN_CORE': 3, 'V33': 3, 'A_PCLK': 2, 'EN_IO': 2, 'GND': 1, 'VSYS': 1})
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+Violations trouvées 0
+Trouvé 0 éléments non connectés
+Trouvé 0 problèmes de parité de schématique
+Rapport DRC sauvegardé en test-reports/Projet.json
+Ouvertures 0 Parité 0
+Projet 0 96
+Counter()

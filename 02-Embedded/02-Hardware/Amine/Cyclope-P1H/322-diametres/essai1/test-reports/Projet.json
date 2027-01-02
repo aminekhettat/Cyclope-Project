@@ -1,0 +1,38 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T08:12:33+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Zones d'occupation d'empreintes chevauchantes",
+            "items": [
+                {
+                    "description": "Empreinte R152",
+                    "pos": {
+                        "x": 91.387597,
+                        "y": 78.656315
+                    },
+                    "uuid": "3e584e2a-f25f-42ad-ac82-674645179882"
+                },
+                {
+                    "description": "Empreinte U301",
+                    "pos": {
+                        "x": 93.975,
+                        "y": 78.9375
+                    },
+                    "uuid": "a51c6977-6ea6-4e32-9288-0cf97f209079"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

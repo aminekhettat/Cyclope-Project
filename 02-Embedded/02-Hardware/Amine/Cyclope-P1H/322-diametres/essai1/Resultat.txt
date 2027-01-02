@@ -1,0 +1,20 @@
+15779 74463 12
+optimiser.py:168: RuntimeWarning: Unrecognized options detected: {'threads'}. These will be passed to HiGHS verbatim.
+  sol=milp(cost,integrality=ints,bounds=Bounds(*zip(*bounds)),constraints=LinearConstraint(A*1000,-np.inf,limit*1000),options=dict(threads=1,time_limit=80,mip_rel_gap=.001))
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+Counter({500000: 223, 450000: 82, 400000: 13})
+Counter({'ESP_EN': 31, 'GND': 31, 'BAT': 14, 'USB5': 14, 'EN_CORE': 12, 'PCLK': 11, 'SCK': 11, 'VSYS': 10, 'ARM_N': 9, 'HREF': 9, 'FB': 8, 'USB_DM': 8, 'GPIO12': 7, 'GPIO13': 7, 'PWDN': 6, 'SDA': 6, 'USB_DP': 6, 'V33': 6, 'REQ_A': 5, 'RUN': 5, 'VSYNC': 5, 'DOVDD': 4, 'EN_A': 4, 'TS': 4, 'CLR2_N': 3, 'VLOGIC': 3, 'A_PCLK': 2, 'EN_IO': 2, 'VREF': 2, 'CC2': 1, 'CHGLED': 1, 'MCLK_ESP': 1})
+Déplacement C25 (-0.000928, -0.000903)
+Déplacement C2 (-0.000928, -0.000903)
+Déplacement R152 (0.037597, -0.018685)
+Déplacement C6 (0.0, -0.000847)
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+Violations trouvées 1
+Trouvé 0 éléments non connectés
+Trouvé 0 problèmes de parité de schématique
+Rapport DRC sauvegardé en test-reports/Projet.json
+Ouvertures 0 Parité 0
+Projet 1 96
+Counter({'courtyards_overlap': 1})
