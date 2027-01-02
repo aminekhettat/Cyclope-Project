@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H317 · Passage REQ_IO et VSYNC](317-vsync/README.md)
+
 [H316 · Passage Q2 et SIO_D](316-q2/README.md)
 
 [H315 · Retour de masse ESD D1 et D3](315-esd/README.md)
