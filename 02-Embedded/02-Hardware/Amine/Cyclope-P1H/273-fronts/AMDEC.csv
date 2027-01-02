@@ -1,0 +1,4 @@
+Fonction;Mode;Effet;Action;État
+Conversion;Tension de broche VIN hors domaine au changement de conduction;Perte de régulation ou dommage;Capturer fronts de courant et extrêmes de tension au boîtier sur batterie et sur charge;Ouvert
+Simulation;Amortissement parallèle implicite différent du réseau calculé;Masquage possible du franchissement de 6 V;Rendre le choix de Rpar explicite et conserver les résultats témoins;Contrôle numérique sur neuf maxima
+Séquence;Forme de courant du premier cycle confondue avec une commutation en conduction;Mauvaise estimation du pic de démarrage;Séparer les rampes issues de V sur L et les essais à courant commuté;Ouvert

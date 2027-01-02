@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H273](../273-fronts/README.md) montre que deux hypothèses d’amortissement font passer le même cas H227 de 5,954 à 6,166 V. Les 70 mesures LTspice portent sur le réseau passif. Aucun classement matériel sans fronts ni pertes réels.
+
 [H272](../272-feedback/README.md) donne 47,24 mV de garde minimale à U81 en PWM statique sur 10 880 cas. Les 96 mesures LTspice valident le calcul du pont. Conserver R9. Vérifier la transition PFM et la charge simultanée avant de conclure.
 
 [H269](../269-supervision/README.md) exige au moins 3,15968 V à U3 dans le pire scénario étudié de charge active, avant réserve. [H270](../270-retour/README.md) remplace H246 et H247. [H271](../271-banc/README.md) révise la résistance de liaison en J de 176,04 à 114,76 mΩ. Les résultats Direct de H250 et H256 restent des témoins à résistance majorée.

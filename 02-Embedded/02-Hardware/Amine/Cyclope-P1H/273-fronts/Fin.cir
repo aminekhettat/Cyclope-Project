@@ -1,0 +1,36 @@
+* H273 input pulse, volts with respect to U3.8
+.options plotwinsize=0 reltol=1e-5 numdgt=12 method=trap
+Vs4 s4 0 3.32
+Ip4 v4 0 PWL(0 0 1n 0 3.0n 1.0382726095842716 81n 1.0382726095842716 83.0n 0)
+Cp4 v4 0 10p
+Lsrcb4 s4 v4 20n Rser=0.188933899 Rpar=1T
+C7b4 xC7b4 0 50n Rser=20m
+LC7b4 xC7b4 v4 5.11350145185n Rser=0 Rpar=1T
+C5b4 xC5b4 0 5000n Rser=20m
+LC5b4 xC5b4 v4 7.95431653774n Rser=0 Rpar=1T
+KC5_C7b4 LC5b4 LC7b4 0.647830722283
+C6b4 xC6b4 0 5000n Rser=20m
+LC6b4 xC6b4 v4 19.5277485712n Rser=0 Rpar=1T
+KC6_C7b4 LC6b4 LC7b4 0.375325213269
+KC6_C5b4 LC6b4 LC5b4 0.431961840032
+.save V(v4)
+.meas tran pic4min MIN V(v4) FROM 1n TO 401n
+.meas tran pic4max MAX V(v4) FROM 1n TO 401n
+Vs8 s8 0 3.32
+Ip8 v8 0 PWL(0 0 1n 0 3.0n 1.0382726095842716 81n 1.0382726095842716 83.0n 0)
+Cp8 v8 0 10p
+Lsrcb8 s8 v8 20n Rser=0.188933899 Rpar=1T
+C7b8 xC7b8 0 500n Rser=20m
+LC7b8 xC7b8 v8 5.11350145185n Rser=0 Rpar=1T
+C5b8 xC5b8 0 5000n Rser=20m
+LC5b8 xC5b8 v8 7.95431653774n Rser=0 Rpar=1T
+KC5_C7b8 LC5b8 LC7b8 0.647830722283
+C6b8 xC6b8 0 5000n Rser=20m
+LC6b8 xC6b8 v8 19.5277485712n Rser=0 Rpar=1T
+KC6_C7b8 LC6b8 LC7b8 0.375325213269
+KC6_C5b8 LC6b8 LC5b8 0.431961840032
+.save V(v8)
+.meas tran pic8min MIN V(v8) FROM 1n TO 401n
+.meas tran pic8max MAX V(v8) FROM 1n TO 401n
+.tran 0 402n 0 2.5p
+.end

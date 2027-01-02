@@ -1,0 +1,22 @@
+efff368b07de34e1082b6f948c919e70ebb07e97d28bf8f7922decb840202657
+LTspice 26.2.1 for Windows
+Circuit: Fin.cir
+Start Time: Sat Jan  2 04:01:10 2027
+Options:plotwinsize=0 reltol=1e-5 numdgt=12 method=trap
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 1e-05
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Fin.cir
+
+pic4min: MIN(V(v4))=-2.88551624049 FROM 1e-09 TO 4.01e-07
+pic4max: MAX(V(v4))=9.64781064648 FROM 1e-09 TO 4.01e-07
+pic8min: MIN(V(v8))=-2.94292088809 FROM 1e-09 TO 4.01e-07
+pic8max: MAX(V(v8))=9.55032731888 FROM 1e-09 TO 4.01e-07
+
+Total elapsed time: 116.713 seconds.

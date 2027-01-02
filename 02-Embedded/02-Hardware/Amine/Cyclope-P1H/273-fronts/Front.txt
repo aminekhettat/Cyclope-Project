@@ -1,0 +1,42 @@
+db65a56c736f36359733853f96ae8b5211185712ddfd7928977f48fb5d46711c
+LTspice 26.2.1 for Windows
+Circuit: Front.cir
+Start Time: Sat Jan  2 03:54:00 2027
+Options:plotwinsize=0 reltol=1e-5 numdgt=12 method=trap
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+reltol = 1e-05
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+Front.cir
+
+pic0min: MIN(V(v0))=-1.02106092082 FROM 1e-09 TO 4.01e-07
+pic0max: MAX(V(v0))=7.45000059228 FROM 1e-09 TO 4.01e-07
+pic1min: MIN(V(v1))=1.58357563167 FROM 1e-09 TO 4.01e-07
+pic1max: MAX(V(v1))=5.00537776943 FROM 1e-09 TO 4.01e-07
+pic2min: MIN(V(v2))=-3.42682489162 FROM 1e-09 TO 4.01e-07
+pic2max: MAX(V(v2))=10.359680557 FROM 1e-09 TO 4.01e-07
+pic3min: MIN(V(v3))=1.57292724136 FROM 1e-09 TO 4.01e-07
+pic3max: MAX(V(v3))=5.31384002061 FROM 1e-09 TO 4.01e-07
+pic4min: MIN(V(v4))=-0.721779619153 FROM 1e-09 TO 4.01e-07
+pic4max: MAX(V(v4))=7.57100238054 FROM 1e-09 TO 4.01e-07
+pic5min: MIN(V(v5))=1.70328815234 FROM 1e-09 TO 4.01e-07
+pic5max: MAX(V(v5))=4.98250390954 FROM 1e-09 TO 4.01e-07
+pic6min: MIN(V(v6))=-2.83029374447 FROM 1e-09 TO 4.01e-07
+pic6max: MAX(V(v6))=9.62368279751 FROM 1e-09 TO 4.01e-07
+pic7min: MIN(V(v7))=1.52010835298 FROM 1e-09 TO 4.01e-07
+pic7max: MAX(V(v7))=5.85569354832 FROM 1e-09 TO 4.01e-07
+pic8min: MIN(V(v8))=-0.721646954819 FROM 1e-09 TO 4.01e-07
+pic8max: MAX(V(v8))=7.4861950027 FROM 1e-09 TO 4.01e-07
+pic9min: MIN(V(v9))=1.70334121807 FROM 1e-09 TO 4.01e-07
+pic9max: MAX(V(v9))=4.89936650806 FROM 1e-09 TO 4.01e-07
+pic10min: MIN(V(v10))=-2.85464776807 FROM 1e-09 TO 4.01e-07
+pic10max: MAX(V(v10))=9.48614780663 FROM 1e-09 TO 4.01e-07
+pic11min: MIN(V(v11))=1.4544924074 FROM 1e-09 TO 4.01e-07
+pic11max: MAX(V(v11))=5.77383648788 FROM 1e-09 TO 4.01e-07
+
+Total elapsed time: 156.988 seconds.
