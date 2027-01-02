@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H345](../345-contact/README.md) Marge thermique négative à 35 °C.
+
 [H342](../342-video/README.md) PCLK à 24 MHz en déficit dans un cas de contrainte.
 
 [H341](../341-usb/README.md) Écarts des trajets utiles de 5,796 et 7,576 mm. Mesurer les retours.
