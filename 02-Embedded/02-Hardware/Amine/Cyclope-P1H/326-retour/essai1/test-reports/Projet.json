@@ -1,0 +1,176 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-02T08:24:00+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "Cyclope.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1445 mm)",
+            "items": [
+                {
+                    "description": "Piste [BAT] sur In2.Cu, long. 0.5802 mm",
+                    "pos": {
+                        "x": 115.119796,
+                        "y": 64.868068
+                    },
+                    "uuid": "0e595d4c-44c1-4978-afba-80d8e2471c44"
+                },
+                {
+                    "description": "Piste [TS] sur In2.Cu, long. 0.4660 mm",
+                    "pos": {
+                        "x": 115.883952,
+                        "y": 64.447
+                    },
+                    "uuid": "1ad95639-0cf8-41b6-9cc9-2f1b661343f4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1445 mm)",
+            "items": [
+                {
+                    "description": "Piste [TS] sur In2.Cu, long. 0.4660 mm",
+                    "pos": {
+                        "x": 115.883952,
+                        "y": 64.447
+                    },
+                    "uuid": "1ad95639-0cf8-41b6-9cc9-2f1b661343f4"
+                },
+                {
+                    "description": "Piste [BAT] sur In2.Cu, long. 0.0635 mm",
+                    "pos": {
+                        "x": 115.7,
+                        "y": 64.868068
+                    },
+                    "uuid": "ab268da1-2674-44d9-8a07-a0c731181a31"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1445 mm)",
+            "items": [
+                {
+                    "description": "Piste [BAT] sur In2.Cu, long. 0.5802 mm",
+                    "pos": {
+                        "x": 115.119796,
+                        "y": 64.868068
+                    },
+                    "uuid": "0e595d4c-44c1-4978-afba-80d8e2471c44"
+                },
+                {
+                    "description": "Piste [TS] sur In2.Cu, long. 0.0622 mm",
+                    "pos": {
+                        "x": 115.84,
+                        "y": 64.403048
+                    },
+                    "uuid": "9555c709-d88c-43a5-9f90-4cd188074e9a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1445 mm)",
+            "items": [
+                {
+                    "description": "Piste [TS] sur In2.Cu, long. 0.0622 mm",
+                    "pos": {
+                        "x": 115.84,
+                        "y": 64.403048
+                    },
+                    "uuid": "9555c709-d88c-43a5-9f90-4cd188074e9a"
+                },
+                {
+                    "description": "Piste [BAT] sur In2.Cu, long. 0.0635 mm",
+                    "pos": {
+                        "x": 115.7,
+                        "y": 64.868068
+                    },
+                    "uuid": "ab268da1-2674-44d9-8a07-a0c731181a31"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1202 mm)",
+            "items": [
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 0.1259 mm",
+                    "pos": {
+                        "x": 116.125897,
+                        "y": 66.162103
+                    },
+                    "uuid": "41368bdb-73ee-492a-8b40-9b4027064abc"
+                },
+                {
+                    "description": "Piste [VBUS] sur B.Cu, long. 0.9122 mm",
+                    "pos": {
+                        "x": 116.145,
+                        "y": 65.543
+                    },
+                    "uuid": "909e336f-9b58-43fa-8eb5-9c6331c484f2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1343 mm)",
+            "items": [
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 0.6535 mm",
+                    "pos": {
+                        "x": 116.588,
+                        "y": 65.7
+                    },
+                    "uuid": "1d2de568-918f-4e35-9bf7-c00599a02a39"
+                },
+                {
+                    "description": "Via [VBUS] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.145,
+                        "y": 65.543
+                    },
+                    "uuid": "2282fd0b-10bf-4a1a-b759-f78610d2e325"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Violation d'isolation ( isolation 0.1500 mm; réel 0.1202 mm)",
+            "items": [
+                {
+                    "description": "Piste [VBUS] sur B.Cu, long. 0.9122 mm",
+                    "pos": {
+                        "x": 116.145,
+                        "y": 65.543
+                    },
+                    "uuid": "909e336f-9b58-43fa-8eb5-9c6331c484f2"
+                },
+                {
+                    "description": "Piste [CC2] sur B.Cu, long. 2.6379 mm",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 68.8
+                    },
+                    "uuid": "bcfbcf9d-d1eb-4315-b48c-2630da8bbeb0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

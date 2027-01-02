@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H326 · Retour de C26 et perçage VBUS](326-retour/README.md)
+
 [H325 · Horloge de la caméra avant translation](325-mclk/README.md)
 
 [H324 · USB_DM près du WROOM](324-dm/README.md)
