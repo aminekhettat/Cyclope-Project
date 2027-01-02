@@ -1,5 +1,7 @@
 # Cyclope Gen3 · H231 · Décision de conception
 
+[H333](../333-angle/README.md) Zéro ERC, DRC projet et JLCPCB, ouvertures et parité. PCBWay 131, fabrication bloquée.
+
 [H332](../332-boot/README.md) JLCPCB passe à 4 écarts sur 2 vias. Projet et ERC à zéro.
 
 [H331](../331-r13/README.md) JLCPCB passe à 6 écarts sur 3 vias. Projet et ERC à zéro.
