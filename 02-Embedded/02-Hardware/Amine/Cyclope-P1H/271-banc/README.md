@@ -25,3 +25,15 @@ Sous environnement jetable à basse priorité, exécuter `python3 cpu.py banc py
 Sur [les fenêtres closes](Fenetres.csv) entre 310 et 340 µs, la sortie culmine à 0,82531 V pour RetourH227 contre 0,82647 V pour Direct. Les maxima de L1 valent respectivement 1,9293 et 1,9271 A, les minima de VIN 3,19706 et 3,19699 V. DirectV1 est également présent et conserve la résistance majorée. Les traces courtes ne couvrent pas encore PG ni l’échelon radio. Aucune conclusion de stabilité.
 
 [fenetres.py](fenetres.py) lit uniquement les intervalles terminés, interpole aux extrémités, change le signe de I(Vsys) pour compter positivement le courant fourni et associe chaque valeur à l’empreinte du circuit. La référence Direct est l’archive de H250. Pour une relecture, passer à `python3 lecture.py fenetres python3 fenetres.py` les chemins des binaires RetourH227.raw et DirectV1.raw, avec leur circuit homonyme à côté. Une trace complète ajoutera des fenêtres et peut modifier les arrondis si les données ont été recompressées. Le [journal de lecture](ChargeLecture.csv) est indépendant des journaux de calcul.
+
+### Palier de courant avant PG
+
+L’intervalle clos de 360 à 390 µs donne les valeurs suivantes. Les extrema sont calculés séparément et peuvent survenir à des instants différents.
+
+| Banc | VIN min | Sortie max | Radio max | Crête L1 | Crête source |
+|---|---:|---:|---:|---:|---:|
+| Direct | 3,0231 V | 2,8440 V | 2,8192 V | 2,5061 A | 1,5212 A |
+| RetourH227 | 3,0220 V | 2,8441 V | 2,8281 V | 2,5100 A | 1,5262 A |
+| DirectV1 | 3,0241 V | 2,8445 V | 2,8193 V | 2,5066 A | 1,5201 A |
+
+Le retour corrigé augmente le maximum radio de 8,86 mV sur cette fenêtre et le pic de courant de la bobine de 3,88 mA par rapport à Direct. Le courant de source simulé est celui du banc SYS. La batterie et le power path ne sont pas modélisés ici. PG reste sous 0,66 mV pendant cet intervalle. Conserver le reset actif. Les échelons après PG et les mesures de fin restent à vérifier.
