@@ -40,6 +40,11 @@ for fab,inner in [('J',14),('P',30)]:
     budget=float(ref['Serie_bas_mOhm'])
     high=float(ref['Serie_haut_mOhm'])
     lim.append([fab,ref['Branche_mOhm'],budget,high,budget-175,high-175-fixed-lb,budget-fixed-new,budget-total])
+for step in ("0.04","0.02"):
+ j,p=[r for r in out if r[1]==step]
+ assert j[0]=="J" and p[0]=="P" and abs(j[4]*14/30-p[4])<1e-5
+ assert abs(j[8]-p[8])<1e-5
+assert max(abs(out[i][-1]-out[i+1][-1]) for i in (0,2))<.14
 save('Contributions','Fab Pas_mm Recto In1 In2 Verso Vias Total Fixe Borne_In2 Borne_totale In2_etendu Total_etendu',out)
 save('Bornes','Fab Via1 Via2 Distance_utile_mm Aire_max_mm2 R_carre_mOhm R_min_mOhm',parts)
 save('Budget','Fab Nappe_mOhm Serie_basse Serie_haute AL1_cible Marge_optimiste_175 U151_max_etendu U151_max_actuel',lim)
