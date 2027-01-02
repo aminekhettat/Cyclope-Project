@@ -18,10 +18,12 @@ for card in ('H333',):
  for r in lines:
   l=r['Couche'];n=r['Net']
   if l!='via':nodes[n,l].update((coords(r,'1'),coords(r,'2')))
+ from projection import contacts
+ mapping=contacts(lines,nodes,add,coords)
  for r in lines:
   l=r['Couche'];n=r['Net'];a,b=coords(r,'1'),coords(r,'2')
   if l=='via':
-   ls=[z for z in zs if a in nodes[n,z]]
+   ls=mapping[n,a]
    assert len(ls)==2,(a,ls)
    add((n,ls[0],a),(n,ls[1],a),'via',abs(zs[ls[0]]-zs[ls[1]]),r)
    continue
@@ -40,14 +42,14 @@ for card in ('H333',):
   for y,k,d,r in neighbors:
    if x<y:edges.append([card,x[0],x[1],*x[2],y[1],*y[2],k,d,0 if k not in zs else float(r["Hors_halo_mm"])*d/float(r["L_mm"])])
  def route(p,q):
-  queue=[(0,pins[p],[])];seen=set()
+  serial=__import__('itertools').count();queue=[(0,next(serial),pins[p],[])];seen=set()
   while queue:
-   cost,x,path=heapq.heappop(queue)
+   cost,_,x,path=heapq.heappop(queue)
    if x in seen:continue
    seen.add(x)
    if x==pins[q]:return path
    for y,k,d,r in adj[x]:
-    if y not in seen:heapq.heappush(queue,(cost+d,y,path+[(x,y,k,d,r)]))
+    if y not in seen:heapq.heappush(queue,(cost+d,next(serial),y,path+[(x,y,k,d,r)]))
   raise ValueError((p,q))
  def endpoint(net,prefix):
   p,=[key for key,v in pins.items() if v[0]==net and key.startswith(prefix)]
@@ -55,7 +57,8 @@ for card in ('H333',):
  def extract(n,p,q):
   legs=route(p,q)
   assert all(a[0]==b[0]==n for a,b,*_ in legs)
-  lengths=[sum(e[3] for e in legs if e[2]==k) for k in [*zs,'pad','via']]
+  lengths=[sum(e[3] for e in legs if e[2]==k) for k in [*zs,"pad","via"]]
+  lengths[3]+=sum(e[3] for e in legs if e[2]=="raccord")
   off=sum(float(r['Hors_halo_mm'])*d/float(r['L_mm']) for a,b,k,d,r in legs if k in zs)
   rows.append([n,p,q,sum(lengths),*lengths,sum(e[2]=='via' for e in legs),off])
   return sum(lengths)

@@ -1,0 +1,19 @@
+H333 293
+Traceback (most recent call last):
+  File "chemins.py", line 72, in <module>
+    extract(n,p,q)
+    ~~~~~~~^^^^^^^
+  File "chemins.py", line 58, in extract
+    legs=route(p,q)
+  File "chemins.py", line 52, in route
+    if y not in seen:heapq.heappush(queue,(cost+d,y,path+[(x,y,k,d,r)]))
+                     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'dict' and 'dict'
+Traceback (most recent call last):
+  File "cpu.py", line 6, in <module>
+    charge_cpu.run(sys.argv[1],sys.argv[2:])
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "../156-distribution/charge_cpu.py", line 59, in run
+    if proc.returncode:raise subprocess.CalledProcessError(proc.returncode,args)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+subprocess.CalledProcessError: Command '['python3', 'chemins.py']' returned non-zero exit status 1.

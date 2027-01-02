@@ -1,5 +1,7 @@
 # Cyclope GEN3 · P1H monocarte
 
+[H342 · Vidéo et bus de commande](342-video/README.md)
+
 [H341 · USB et protection des données](341-usb/README.md)
 
 [H344 · Démarrage et supervision](344-supervision/README.md)

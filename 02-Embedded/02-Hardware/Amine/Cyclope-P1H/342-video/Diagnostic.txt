@@ -1,0 +1,14 @@
+H333 293
+Traceback (most recent call last):
+  File "chemins.py", line 25, in <module>
+    assert len(ls)==2,(a,ls)
+           ^^^^^^^^^^
+AssertionError: ((84.47498, 68.59002), [])
+Traceback (most recent call last):
+  File "cpu.py", line 6, in <module>
+    charge_cpu.run(sys.argv[1],sys.argv[2:])
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "../156-distribution/charge_cpu.py", line 59, in run
+    if proc.returncode:raise subprocess.CalledProcessError(proc.returncode,args)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+subprocess.CalledProcessError: Command '['python3', 'chemins.py']' returned non-zero exit status 1.
